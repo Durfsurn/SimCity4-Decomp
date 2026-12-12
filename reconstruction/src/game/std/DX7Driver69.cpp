@@ -721,6 +721,75 @@ struct sEnumTexCtx
 	bool found;
 };
 
+uint32_t CountSetBits(uint32_t value);   // 0x00886DE0
+extern const uint32_t kPixTab[9][5];   // 0x00AC49F0
+
+struct sEnumTexCtx2
+{
+	std::vector<s28> *list;
+	bool found;
+};
+
+#pragma code_seg(".text$008883F0")
+long __stdcall EnumTexFormatsCallback(void *fmtp, void *context)
+{
+	sDDPixelFormat *fmt = (sDDPixelFormat *)fmtp;
+	sEnumTexCtx2 *ctx = (sEnumTexCtx2 *)context;
+	if (fmt->data[1] & 4)
+	{
+		uint32_t fc = fmt->data[2];
+		if ((fc & 0xFFFFFF) != 0x545844)
+			return 1;
+		int idx = (int)(fc >> 24) - 0x31;
+		if (idx < 0 || idx > 4)
+			return 1;
+		ctx->found = true;
+		s28 e;
+		e.d[6] = fmt->data[3];
+		e.d[4] = fmt->data[1];
+		e.d[5] = fmt->data[2];
+		e.d[0] = fmt->data[7];
+		e.d[3] = fmt->data[6];
+		e.d[1] = fmt->data[4];
+		e.d[2] = fmt->data[5];
+		e.d[7] = CountSetBits(e.d[1] | e.d[2] | e.d[3]);
+		e.d[8] = CountSetBits(e.d[0]);
+		e.d[9] = idx + 9;
+		ctx->list->push_back(e);
+	}
+	if ((fmt->data[1] & 0xEBE3A) != 0 || !(fmt->data[1] & 0x40) || fmt->data[3] <= 8)
+		return 1;
+	int i;
+	for (i = 8; i >= 0; i--)
+	{
+		if (fmt->data[3] == kPixTab[i][0] && fmt->data[7] == kPixTab[i][1] && fmt->data[4] == kPixTab[i][2]
+			&& fmt->data[5] == kPixTab[i][3] && fmt->data[6] == kPixTab[i][4])
+			break;
+	}
+	if (i < 0)
+		return 1;
+	s28 e;
+	e.d[6] = fmt->data[3];
+	e.d[4] = fmt->data[1];
+	e.d[5] = fmt->data[2];
+	e.d[0] = fmt->data[7];
+	e.d[3] = fmt->data[6];
+	e.d[1] = fmt->data[4];
+	e.d[2] = fmt->data[5];
+	uint32_t v = e.d[1] | e.d[2] | e.d[3];
+	uint32_t n = 0;
+	while (v) { v &= v - 1; n++; }
+	e.d[7] = n;
+	uint32_t a = e.d[0];
+	n = 0;
+	while (a) { a &= a - 1; n++; }
+	e.d[8] = n;
+	e.d[9] = i;
+	ctx->list->push_back(e);
+	return 1;
+}
+#pragma code_seg()
+
 #pragma code_seg(".text$00888590")
 bool cGDriver::FindTextureFormat(uint32_t unused, uint32_t format, bool *found)
 {

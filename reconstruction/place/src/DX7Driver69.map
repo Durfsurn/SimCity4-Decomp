@@ -18,11 +18,9 @@ K ?_M_insert_overflow@?$vector@UsStage@nSGLDX7@@V?$allocator@UsStage@nSGLDX7@@@_
 S ?_M_insert_overflow@?$vector@UsDXMode@nSGLDX7@@V?$allocator@UsDXMode@nSGLDX7@@@_STL@@@_STL@@IAEXPAUsDXMode@nSGLDX7@@ABU34@ABU__false_type@2@I_N@Z .text$00887D80
 K ?_M_insert_overflow@?$vector@UsDXMode@nSGLDX7@@V?$allocator@UsDXMode@nSGLDX7@@@_STL@@@_STL@@IAEXPAUsDXMode@nSGLDX7@@ABU34@ABU__false_type@2@I_N@Z
 S ?_M_insert_overflow@?$vector@Us28@nSGLDX7@@V?$allocator@Us28@nSGLDX7@@@_STL@@@_STL@@IAEXPAUs28@nSGLDX7@@ABU34@ABU__false_type@2@I_N@Z .text$00887EA0
-K ?_M_insert_overflow@?$vector@Us28@nSGLDX7@@V?$allocator@Us28@nSGLDX7@@@_STL@@@_STL@@IAEXPAUs28@nSGLDX7@@ABU34@ABU__false_type@2@I_N@Z
 S ?_M_fill_insert@?$vector@UsStage@nSGLDX7@@V?$allocator@UsStage@nSGLDX7@@@_STL@@@_STL@@QAEXPAUsStage@nSGLDX7@@IABU34@@Z .text$00887FD0
 K ?_M_fill_insert@?$vector@UsStage@nSGLDX7@@V?$allocator@UsStage@nSGLDX7@@@_STL@@@_STL@@QAEXPAUsStage@nSGLDX7@@IABU34@@Z
 S ?push_back@?$vector@Us28@nSGLDX7@@V?$allocator@Us28@nSGLDX7@@@_STL@@@_STL@@QAEXABUs28@nSGLDX7@@@Z .text$008882B0
-K ?push_back@?$vector@Us28@nSGLDX7@@V?$allocator@Us28@nSGLDX7@@@_STL@@@_STL@@QAEXABUs28@nSGLDX7@@@Z
 R ?__copy_trivial@_STL@@YAPAXPBX0PAX@Z
 R ??$uninitialized_fill_n@PAUsStage@nSGLDX7@@IU12@@_STL@@YAPAUsStage@nSGLDX7@@PAU12@IABU12@@Z
 R ??$__copy@PBUsStage@nSGLDX7@@PAU12@H@_STL@@YAPAUsStage@nSGLDX7@@PBU12@0PAU12@ABUrandom_access_iterator_tag@0@PAH@Z

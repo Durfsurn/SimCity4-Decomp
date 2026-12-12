@@ -21,3 +21,21 @@ struct K_81D440 : std::string { virtual void d0(); unsigned rc; };
 struct L_81D440 { bool operator()(const K_81D440 &a, const K_81D440 &b) const { return G1748Less_4B5CA0_004B5CA0(&a, &b); } };
 template std::_Rb_tree<K_81D440, K_81D440, std::_Identity<K_81D440>, L_81D440, std::allocator<K_81D440> >::iterator
 std::_Rb_tree<K_81D440, K_81D440, std::_Identity<K_81D440>, L_81D440, std::allocator<K_81D440> >::insert_unique(iterator, const K_81D440 &);
+
+// @place 006632B0 ?insert_unique@?$_Rb_tree@UK_6632B0_006632B0@@U1@U?$_Identity@UK_6632B0_006632B0@@@_STL@@UL_6632B0_006632B0@@V?$allocator@UK_6632B0_006632B0@@@3@@_STL@@QAE?AU?$_Rb_tree_iterator@UK_6632B0_006632B0@@U?$_Nonconst_traits@UK_6632B0_006632B0@@@_STL@@@2@U32@ABUK_6632B0_006632B0@@@Z
+#pragma code_seg()
+struct K_6632B0_006632B0 : std::string { virtual void d0(); unsigned rc; };
+struct L_6632B0_006632B0 { bool operator()(const K_6632B0_006632B0 &a, const K_6632B0_006632B0 &b) const { return G1748Less_4B5CA0_004B5CA0(&a, &b); } };
+template std::_Rb_tree<K_6632B0_006632B0, K_6632B0_006632B0, std::_Identity<K_6632B0_006632B0>, L_6632B0_006632B0, std::allocator<K_6632B0_006632B0> >::iterator
+std::_Rb_tree<K_6632B0_006632B0, K_6632B0_006632B0, std::_Identity<K_6632B0_006632B0>, L_6632B0_006632B0, std::allocator<K_6632B0_006632B0> >::insert_unique(iterator, const K_6632B0_006632B0 &);
+// submitted: c1-a; model opus
+// merge-into: src/game/std/GM1748_004B5CA0_MU.cpp
+// merge-vas: 006632B0
+
+// @place 006819E0 ?insert_unique@?$_Rb_tree@UK_6819E0_006819E0@@U1@U?$_Identity@UK_6819E0_006819E0@@@_STL@@UL_6819E0_006819E0@@V?$allocator@UK_6819E0_006819E0@@@3@@_STL@@QAE?AU?$_Rb_tree_iterator@UK_6819E0_006819E0@@U?$_Nonconst_traits@UK_6819E0_006819E0@@@_STL@@@2@U32@ABUK_6819E0_006819E0@@@Z
+#pragma code_seg()
+struct K_6819E0_006819E0 : std::string { virtual void d0(); unsigned rc; };
+struct L_6819E0_006819E0 { bool operator()(const K_6819E0_006819E0 &a, const K_6819E0_006819E0 &b) const { return G1748Less_4B5CA0_004B5CA0(&a, &b); } };
+template std::_Rb_tree<K_6819E0_006819E0, K_6819E0_006819E0, std::_Identity<K_6819E0_006819E0>, L_6819E0_006819E0, std::allocator<K_6819E0_006819E0> >::iterator
+std::_Rb_tree<K_6819E0_006819E0, K_6819E0_006819E0, std::_Identity<K_6819E0_006819E0>, L_6819E0_006819E0, std::allocator<K_6819E0_006819E0> >::insert_unique(iterator, const K_6819E0_006819E0 &);
+// merge-vas: 006819E0

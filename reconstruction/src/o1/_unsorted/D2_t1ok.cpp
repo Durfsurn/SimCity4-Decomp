@@ -7,7 +7,7 @@ typedef unsigned char uchar;
 typedef unsigned short ushort;
 struct tsiMemObject;
 struct InputStream { uchar *privateBase; int (*ReadToRamFunc)(void *, uchar *, unsigned long, unsigned long); char pad[0x230]; uchar f238; };
-struct GlyphClass { char pad[0x24]; long *f24; long f28; long f2c; char pad30[4]; short f34; short numPts; char pad3a[10]; short *y; short *x; };
+struct GlyphClass { char pad[0x34]; short curveType; char pad36[2]; short pointCount; char pad3a[10]; short *oox; short *ooy; };
 struct T1Font {
 	tsiMemObject *mem;      // 0
 	long f4;
@@ -113,3 +113,67 @@ template<int N> struct cD2T1Anchor
 	}
 };
 template struct cD2T1Anchor<0>;
+
+// NM 008A1834 New_T1Font: orig 195 B, ours 200 B, 128 diff lines; logic transcribed from the disassembly; remaining differences are register allocation and instruction order
+void GlyphFinish(GlyphClass *g);   // 0x0089F5C3
+#pragma code_seg(".text$008A0B02")
+#define HEAD \
+GlyphClass *T1_GetGlyph_008A0B02(T1Font *t, ushort index, ushort *aWidth, ushort *aHeight, long work, long workLimit) \
+{ \
+	LIMIT_T limit = t->numGlyphs; \
+	uchar *p; \
+	GlyphClass *glyph; \
+	t->glyph = NewEmptyGlyph(t->mem, 0, 0, 0, 0); \
+	t->glyph->curveType = 3; \
+	t->f48 = 0; \
+	if (LIMIT_C) { \
+		p = t->charStr[index]; \
+		if (p != 0) { \
+			int byteCount = T1ParseBack(p - 5); \
+			t->f18 = 0; \
+			t->f1c = 0; \
+			t->f20 = 0; \
+			if (work) \
+				T1Interp(t, p + t->lenIV, byteCount - t->lenIV, 0, work, workLimit); \
+			else \
+				T1Interp(t, p + t->lenIV, byteCount - t->lenIV, 0, 0, 0); \
+			GlyphPostA(t->glyph); \
+		} \
+	} \
+	glyph = t->glyph; \
+	glyph->ooy[glyph->pointCount + 0] = 0; \
+	glyph->oox[glyph->pointCount + 0] = 0; \
+	glyph->ooy[glyph->pointCount + 1] = (short)t->f1dc; \
+	glyph->oox[glyph->pointCount + 1] = (short)t->f1d8; \
+	*aWidth = (ushort)t->f1d8;
+#define TAIL \
+	t->glyph = 0; \
+	GlyphFinish(glyph); \
+	return glyph; \
+}
+#define LIMIT_T int
+#define LIMIT_C index < (ushort)limit
+HEAD
+	{
+		ushort ah;
+		int i, pointCount = glyph->pointCount;
+		short *oox = glyph->oox;
+		int xMid = (oox[pointCount + 1] + oox[pointCount]) >> 1;
+		short *ooy = glyph->ooy;
+		short yMax = ooy[0];
+		for (i = 1; i < pointCount; i++) {
+			if (ooy[i] > yMax) yMax = ooy[i];
+		}
+		ah = (ushort)t->f1e0;
+		ooy[glyph->pointCount + 2] = (short)(yMax + ah / 10);
+		glyph->oox[glyph->pointCount + 2] = (short)xMid;
+		ooy[glyph->pointCount + 3] = (short)(ooy[glyph->pointCount + 2] - ah);
+		glyph->oox[glyph->pointCount + 3] = (short)xMid;
+		*aHeight = ah;
+	}
+TAIL
+#pragma code_seg()
+// submitted: f1-a; model claude-fable-5-2
+// merge-into: src/o1/_unsorted/D2_t1ok.cpp
+// merge-vas: 008A0B02
+

@@ -225,8 +225,15 @@ def merge(base, new, KW, HDR, log):
     keep = [apply(c, ren) for c in keep]
     log('  %s: %d names unified with base, %d renamed, %d chunks added, base blocks kept for %s' % (
         nva, len(mp), len(ren), len(keep), ' '.join(sorted(dropped_va)) or '-'))
+    # (@place lines carry mangled names: rewrite renamed class names in them; in a mangled name a
+    # class follows U/V/T (W4 for an enum) or ?, @, $ and ends at '@')
+    for m_ in (mp, ren):
+        if m_:
+            mpat = re.compile(r'(?:(?<=[UVT?@$])|(?<=W4))(' + '|'.join(sorted(map(re.escape, m_), key=len, reverse=True))
+                              + r')(?=@)')
+            keep = [re.sub(r'(?m)^([ \t]*//[ \t]*@place[ \t]+\S+[ \t]+)(\S+)',
+                           lambda x: x.group(1) + mpat.sub(lambda y: m_[y.group(1)], x.group(2)), c) for c in keep]
     body = base.rstrip('\n') + '\n\n' + '\n'.join(keep) + '\n'
-    # (@place lines carry mangled names: rewrite renamed class names in them)
     return body, nvas
 
 

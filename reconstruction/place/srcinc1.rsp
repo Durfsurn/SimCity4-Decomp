@@ -1510,6 +1510,7 @@
 /INCLUDE:??_7cKeyedTrack@@6BcITrack@@@
 /INCLUDE:??_7cLengthCmd@@6B@
 /INCLUDE:??_7cMouseMessage@@6B@
+/INCLUDE:??_7cMpegBase@@6B@
 /INCLUDE:??_7cMsgHandlerR@@6B@
 /INCLUDE:??_7cNetCache@@6B@
 /INCLUDE:??_7cNotifierF31@@6B@
@@ -1782,4 +1783,3 @@
 /INCLUDE:??_7cTabWin2_152@@6BcIGZTabsB152@@@
 /INCLUDE:??_7cTableCmd@@6B@
 /INCLUDE:??_7cTexMgr@nSGLDX7@@6B@
-/INCLUDE:??_7cTextRef@@6B@

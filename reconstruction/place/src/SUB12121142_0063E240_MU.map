@@ -1,0 +1,15 @@
+# COMDATs of src/game/cSC4NetworkTool/SUB12121142_0063E240_MU.cpp placed at their original addresses (tools/check.py)
+S ??_C@_08JDANMAOM@Monorail?$AA@ .rdata$00A92008
+S ??_C@_06IJLDJAHJ@Subway?$AA@ .rdata$00A92020
+S ??_C@_06JNAPPNME@Avenue?$AA@ .rdata$00A92028
+S ??_C@_04LJLIIBC@Pipe?$AA@ .rdata$00A9203C
+S ??_C@_06GKLIJNNL@Street?$AA@ .rdata$00A92044
+S ??_C@_07IDDIAIBL@Highway?$AA@ .rdata$00A9204C
+S ??_C@_04HGNKNACL@Rail?$AA@ .rdata$00A92054
+S ??_C@_04FAMPHMKI@Road?$AA@ .rdata$00A9205C
+S ??_C@_09NFPAHLGG@LightRail?$AA@ .rdata$00AA1B1C
+S ??_C@_09JOKEHMLM@PowerLine?$AA@ .rdata$00AA1B28
+S ??_C@_0O@NCGPNDOI@GroundHighway?$AA@ .rdata$00AA858C
+S ??_C@_08NHHKPIFF@DirtRoad?$AA@ .rdata$00AA859C
+S ??_C@_0L@DPAPMGNP@OneWayRoad?$AA@ .rdata$00AA85A8
+S ??_C@_0BG@FHFGBDBJ@IntersectionSolutions?$AA@ .rdata$00AA8C98

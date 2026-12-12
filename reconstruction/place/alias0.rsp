@@ -383,7 +383,7 @@
 "/alternatename:??$__make_heap@PAMULess_06D0@@MH@_STL@@YAXPAM0ULess_06D0@@0PAH@Z=?G63_00705550_0062EC70@@YAXPAPAH0PAX@Z"
 "/alternatename:??$__median@KUG14c_Cmp@@@_STL@@YAABKABK00UG14c_Cmp@@@Z=?G1017m_Median_006A31F0@@YAABIABI00UG1017m_Cmp_006A31F0@@@Z"
 "/alternatename:??$__merge_adaptive@PAHHPAHUSortCmp@@@_STL@@YAXPAH00HH0HUSortCmp@@@Z=?f155MergeAdaptive@@YAXPAH00HH0HUSortCmp@@@Z"
-"/alternatename:??$__merge_without_buffer@PAHHUSortCmp@@@_STL@@YAXPAH00HHUSortCmp@@@Z=_sub_009AADB3"
+"/alternatename:??$__merge_without_buffer@PAHHUSortCmp@@@_STL@@YAXPAH00HHUSortCmp@@@Z=?f155MergeWithoutBuffer@@YAXPAH00HHUSortCmp@@@Z"
 "/alternatename:??$__partial_sort@PAUP@@U1@UCmp@@@_STL@@YAXPAUP@@000UCmp@@@Z=?FUN_0058f9d0_0058F9D0@@YAXPAM00II@Z"
 "/alternatename:??$__partial_sort@PAURec_008054A0@@U1@U?$less@URec_008054A0@@@_STL@@@_STL@@YAXPAURec_008054A0@@000U?$less@URec_008054A0@@@0@@Z=?F806990_00806990@@YAXPAUE806990_00806990@@00HH@Z"
 "/alternatename:??$__pop_heap@PAHHUCmp6A@@H@_STL@@YAXPAH00HUCmp6A@@0@Z=?PopHeap_7B60@@YAXPAH00HUCmp_7B60@@@Z"

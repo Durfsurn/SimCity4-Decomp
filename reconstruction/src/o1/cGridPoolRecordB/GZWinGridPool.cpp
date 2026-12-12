@@ -87,27 +87,75 @@ int GridCompareValues(const cGridValue *a, const cGridValue *b)
 }
 
 
-// (the less-than the grid's sort hands to the STL: index arguments into the
-// value array, through a compare function, optionally reversed)
-struct cGridSortData
+// Merge helpers of the grid column sort (continues GZWinGridSort.cpp and
+// GZWinGridSort2.cpp): the original's merge, __linear_insert and
+// __merge_adaptive call private copies of the memmove-based copy helpers
+// (0x00462D10 forward, 0x009A96E2 backward), so they are written out here.
+#include <algorithm>
+typedef unsigned int u32;
+struct SortCmp
 {
-	void **items;
+	int (__cdecl *fn)(u32, u32);
+	u32 ***items;
+	bool forward;
+	bool operator()(const int &a, const int &b) const;   // 0x009A8888
 };
-struct cGridSortCompare
-{
-	int (__cdecl *compare)(void *a, void *b);
-	cGridSortData *data;
-	bool ascending;   // +8
-	bool operator()(const int *a, const int *b) const;   // 0x009A8888
-};
+template void std::sort<int *, SortCmp>(int *, int *, SortCmp);
+template void std::partial_sort<int *, SortCmp>(int *, int *, int *, SortCmp);
+template void std::make_heap<int *, SortCmp>(int *, int *, SortCmp);
+template int *std::lower_bound<int *, int, SortCmp>(int *, int *, const int &, SortCmp);
+template int *std::upper_bound<int *, int, SortCmp>(int *, int *, const int &, SortCmp);
+template void std::stable_sort<int *, SortCmp>(int *, int *, SortCmp);
+template void std::inplace_merge<int *, SortCmp>(int *, int *, int *, SortCmp);
+template int *std::merge<int *, int *, int *, SortCmp>(int *, int *, int *, int *, int *, SortCmp);
+
+void *f155CopyFwd(const void *first, const void *last, void *result);   // 0x00462D10
+void *f155CopyBwd(const void *first, const void *last, void *result);   // 0x009A96E2
+int *f155Merge(int *first1, int *last1, int *first2, int *last2, int *result, SortCmp comp);
+int *f155MergeBackward(int *first1, int *last1, int *first2, int *last2, int *result, SortCmp comp);
+int *f155RotateAdaptive(int *first, int *middle, int *last, int len1, int len2, int *buffer, int bufferSize);
 
 #pragma code_seg(".text$009A8888")
-bool cGridSortCompare::operator()(const int *a, const int *b) const
+bool SortCmp::operator()(const int &a, const int &b) const
 {
-	void **items = data->items;
-	if (ascending)
-		return compare(items[*a], items[*b]) < 0;
-	return compare(items[*b], items[*a]) < 0;
+	u32 **it = *items;
+	if (forward)
+		return fn((u32)it[a], (u32)it[b]) < 0;
+	return fn((u32)it[b], (u32)it[a]) < 0;
+}
+
+#pragma code_seg(".text$009AADB3")
+void f155MergeWithoutBuffer(int *first, int *middle, int *last, int len1, int len2, SortCmp comp)
+{
+	if (len1 == 0 || len2 == 0)
+		return;
+	if (len1 + len2 == 2)
+	{
+		if (comp(*middle, *first))
+			std::iter_swap(first, middle);
+		return;
+	}
+	int *firstCut = first;
+	int *secondCut = middle;
+	int len11 = 0;
+	int len22 = 0;
+	if (len1 > len2)
+	{
+		len11 = len1 / 2;
+		std::advance(firstCut, len11);
+		secondCut = std::lower_bound(middle, last, *firstCut, comp);
+		len22 += std::distance(middle, secondCut);
+	}
+	else
+	{
+		len22 = len2 / 2;
+		std::advance(secondCut, len22);
+		firstCut = std::upper_bound(first, middle, *secondCut, comp);
+		len11 += std::distance(first, firstCut);
+	}
+	int *newMiddle = std::rotate(firstCut, middle, secondCut);
+	f155MergeWithoutBuffer(first, firstCut, newMiddle, len11, len22, comp);
+	f155MergeWithoutBuffer(newMiddle, secondCut, last, len1 - len11, len2 - len22, comp);
 }
 
 #pragma code_seg()

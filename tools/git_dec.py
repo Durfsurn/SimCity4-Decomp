@@ -63,7 +63,7 @@ def main():
     for i in range(0, len(add), 500):
         git('add', '-f', '--', *add[i:i + 500])
     for i in range(0, len(drop), 500):
-        git('rm', '--cached', '-q', '--', *drop[i:i + 500])
+        git('rm', '--cached', '-f', '-q', '--', *drop[i:i + 500])
     # files already tracked and still wanted: stage their edits too
     keep = sorted(want & have)
     for i in range(0, len(keep), 500):

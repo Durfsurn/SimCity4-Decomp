@@ -1,0 +1,13 @@
+# COMDATs of src/game/cSC4MySim/SUB12121142_00425BD0_MU.cpp placed at their original addresses (tools/check.py)
+S ??_C@_0N@OGKFHKNC@job_location?$AA@ .rdata$00A85008
+S ??_C@_0O@FPMBOMIH@home_location?$AA@ .rdata$00A85018
+S ??_C@_0BE@NEDDOGCH@last_local_disaster?$AA@ .rdata$00A85028
+S ??_C@_07MOFOGFKO@is_male?$AA@ .rdata$00A8503C
+S ??_C@_06POHAOCBM@zodiac?$AA@ .rdata$00A85044
+S ??_C@_07CHAMEAKN@retired?$AA@ .rdata$00A8504C
+S ??_C@_0L@JMCFNPDK@generation?$AA@ .rdata$00A85054
+S ??_C@_06DIBLGHKI@wealth?$AA@ .rdata$00A85060
+S ??_C@_03IDDPCMC@age?$AA@ .rdata$00A85068
+S ??_C@_05HDBKIDE@state?$AA@ .rdata$00A8506C
+R __real@41f0000000000000
+R ??_C@_04MEMAJGDJ@name?$AA@
