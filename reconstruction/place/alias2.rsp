@@ -865,6 +865,7 @@
 "/alternatename:??0RZStrC_0078D810@@QAE@PBD@Z=?Ctor@Z408_00408480@@QAEPAU1@PBD@Z"
 "/alternatename:??0RZStrI@@QAE@PBD@Z=?Ctor@Z408_00408480@@QAEPAU1@PBD@Z"
 "/alternatename:??0RZStr_00425BD0@@QAE@ABUIStr_00425BD0@@@Z=??0cRZString@@QAE@ABVcIGZString@@@Z"
+"/alternatename:??0RZStr_005FC9B0@@QAE@PBD@Z=?Ctor@Z408_00408480@@QAEPAU1@PBD@Z"
 "/alternatename:??0RZStr_0078D810@@QAE@XZ=??0gm1269_578390@@QAE@XZ"
 "/alternatename:??0RZTimer6_004F6140@@QAE@H@Z=??0cSpinTimer@@QAE@H@Z"
 "/alternatename:??0RZU_00440F30_00440F30@@QAE@XZ=??0cRZUnknown@@QAE@XZ"
@@ -965,4 +966,3 @@
 "/alternatename:??0StdStr_005A08E0@@QAE@XZ=??0?$basic_string@DV?$char_traits@D@_STL@@V?$allocator@D@2@@_STL@@QAE@XZ"
 "/alternatename:??0Str2_0047E650@@QAE@XZ=??0gm1269_578390@@QAE@XZ"
 "/alternatename:??0Str2_005A20C0@@QAE@XZ=??0?$basic_string@DV?$char_traits@D@_STL@@V?$allocator@D@2@@_STL@@QAE@XZ"
-"/alternatename:??0Str474_00474B30@@QAE@PBD@Z=?Ctor@Z408_00408480@@QAEPAU1@PBD@Z"

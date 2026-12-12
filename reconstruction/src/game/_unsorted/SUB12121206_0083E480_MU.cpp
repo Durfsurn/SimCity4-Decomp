@@ -1,15 +1,15 @@
-struct Surf_0083E480 { char* base; int pitch; unsigned w; unsigned h; int a4; int a5; };
-struct Par_0083E480 { unsigned x; unsigned y; int a2; int a3; int k; unsigned alpha; unsigned c; };
-inline unsigned Blend_0083E480(unsigned d, unsigned s, int a)
+struct Surf_0083E480_0083E480 { char* base; int pitch; unsigned w; unsigned h; int a4; int a5; };
+struct Par_0083E480_0083E480 { unsigned x; unsigned y; int a2; int a3; int k; unsigned alpha; unsigned c; };
+inline unsigned Blend_0083E480_0083E480(unsigned d, unsigned s, int a)
 {
     unsigned g = ((s & 0x7e0) - (d & 0x7e0)) * a + (((d & 0xffffffe0) + 0x10) << 5);
     unsigned rb = ((s & 0xf81f) - (d & 0xf81f)) * a + ((d & 0xfffff81f) << 5) + 0x8010;
     return ((g & 0xfc00) + (rb & 0x1f03e0)) >> 5;
 }
-inline unsigned Conv_0083E480(unsigned c) { return ((c & 0xffffffe0) + (((c >> 4) & 0x20) + c)) & 0xffff; }
+inline unsigned Conv_0083E480_0083E480(unsigned c) { return ((c & 0xffffffe0) + (((c >> 4) & 0x20) + c)) & 0xffff; }
 #pragma code_seg(".text$0083E480")
-#define BODY { unsigned v = *sp; unsigned dv = *d; unsigned t = Conv_0083E480(v); *d = (unsigned short)Blend_0083E480(dv, t, a); }
-void __cdecl FUN_0083E480(unsigned* spans, int n, Surf_0083E480 dst, Surf_0083E480 src, Par_0083E480 p)
+#define BODY { unsigned v = *sp; unsigned dv = *d; unsigned t = Conv_0083E480_0083E480(v); *d = (unsigned short)Blend_0083E480_0083E480(dv, t, a); }
+void __cdecl FUN_0083E480_0083E480(unsigned* spans, int n, Surf_0083E480_0083E480 dst, Surf_0083E480_0083E480 src, Par_0083E480_0083E480 p)
 {
     int a = p.alpha >> 27;
     do {

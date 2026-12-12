@@ -1,9 +1,9 @@
-struct Surf_008333E0 { char* base; int pitch; unsigned w; unsigned h; int a4; int a5; };
-struct Par_008333E0 { unsigned x; unsigned y; int a2; int a3; int k; unsigned alpha; unsigned c; };
-unsigned short Blend_83c490(unsigned d, unsigned s, unsigned a);
-inline unsigned Conv_008333E0(unsigned c) { return c | 0xffff0000; }
+struct Surf_008333E0_008333E0 { char* base; int pitch; unsigned w; unsigned h; int a4; int a5; };
+struct Par_008333E0_008333E0 { unsigned x; unsigned y; int a2; int a3; int k; unsigned alpha; unsigned c; };
+unsigned short Blend_83c490_008333E0(unsigned d, unsigned s, unsigned a);
+inline unsigned Conv_008333E0_008333E0(unsigned c) { return c | 0xffff0000; }
 #pragma code_seg(".text$008333E0")
-void __cdecl FUN_008333E0(unsigned* spans, int n, Surf_008333E0 dst, Surf_008333E0 src, Par_008333E0 p)
+void __cdecl FUN_008333E0_008333E0(unsigned* spans, int n, Surf_008333E0_008333E0 dst, Surf_008333E0_008333E0 src, Par_008333E0_008333E0 p)
 {
     unsigned a = p.alpha >> 27;
     do {
@@ -17,7 +17,7 @@ void __cdecl FUN_008333E0(unsigned* spans, int n, Surf_008333E0 dst, Surf_008333
         for (unsigned len = e - s; len; --len) {
             unsigned v = *sp;
             unsigned dv = *d;
-            *d = Blend_83c490(dv, Conv_008333E0(v), a);
+            *d = Blend_83c490_008333E0(dv, Conv_008333E0_008333E0(v), a);
             d++;
             sp++;
         }

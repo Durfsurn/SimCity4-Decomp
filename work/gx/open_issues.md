@@ -75,6 +75,15 @@ Format: id, status, what, where, next step. Update in place; move done items to 
   004F35F0 / 00660E80, both DIFF); 006457E0 (00644FD0 file) and 006C3B10 (006CBF40 file) held as duplicates
   (also MATCH in dec/sub12030252_006457E0_nm.cpp / sub12042053_006CBF40_nm.cpp): a match-only copy would
   integrate them. 0067C8C0/0067DA00 are improvements (rel 0.135/0.244), not matches: no merge into GM1342 needed yet.
+  PR #19/#20 (noratheexplora): integrated 12 Dec (queue q_sub12121206, 15 match files + merge 00685AE0 into
+  SUB12030113_006695A0_MU.cpp via the normal tumerge flow; 16 OK, CMP-IDENTICAL, fullverify IDENTICAL; 19
+  functions / 4411 B incl. 00425EA0, 0058E720 and 006457E0 from the same files). 40 improved files into
+  dec/sub12121206_*_nm.cpp (004DEDF0 fixes-bug; 007E4800/0081F180 replace volatile bests, both beat the best
+  clean draft), 16 notes recorded. Held (.local/pr1920/held/): 004CDF80.cpp (004CE320 0.409 vs clean gm1017 0.27;
+  also carries 004CE440 0.145 < 0.154) and 004EDE20.cpp (helper MATCH, caller 004EE560 0.287 vs clean if_ 0.27):
+  both would supersede the volatile best with a draft worse than the best clean one. 006C3B10 (109 B) is NOT
+  integrable by a match-only copy (the earlier note above was wrong): a register-arg file-static (non-static copy
+  rel 0.53); it needs its caller 006CBF40 (near 0.049, dec/sub12042053_006CBF40_nm.cpp) to match.
 - I-09 Integrator: serial lld bisection (several worker trees would test singles in parallel);
   utilisation ~42% host CPU peak. INTQ_CHAIN_LINKS / INTQ_CONFIRM_SKIP unvalidated, off.
 - I-10 MMX: byte stores of MulColor(..)>>24 get one extra `mov esi,eax` (00863830 rel 0.008 and 4

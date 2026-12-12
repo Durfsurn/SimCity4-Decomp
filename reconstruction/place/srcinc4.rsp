@@ -1,3 +1,5 @@
+/INCLUDE:?Release@cSC424HourClock@@WBA@AEIXZ
+/INCLUDE:?Release@cSC424HourClock@@WM@AEIXZ
 /INCLUDE:?Release@cSC4Advice@@UAEIXZ
 /INCLUDE:?Release@cSC4Advice@@W3AEIXZ
 /INCLUDE:?Release@cSC4Advice@@WM@AEIXZ
@@ -565,4 +567,3 @@
 /INCLUDE:?_M_reallocate_map@?$deque@Us12@@V?$allocator@Us12@@@_STL@@@_STL@@IAEXI_N@Z
 /INCLUDE:?_M_reallocate_map@?$deque@UsInst@@V?$allocator@UsInst@@@_STL@@@_STL@@IAEXI_N@Z
 /INCLUDE:?_M_reserve_map_at_back@?$deque@PAUf15D1@@V?$allocator@PAUf15D1@@@_STL@@@_STL@@IAEXI@Z
-/INCLUDE:?_M_reserve_map_at_back@?$deque@PAVcIGZPersistDBSegment@@V?$allocator@PAVcIGZPersistDBSegment@@@_STL@@@_STL@@IAEXI@Z

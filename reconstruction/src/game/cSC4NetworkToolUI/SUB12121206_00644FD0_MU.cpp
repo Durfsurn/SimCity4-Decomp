@@ -3,31 +3,31 @@
 #define V1 virtual void VP(vslot,__COUNTER__)();
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
-struct g868e_Vec3 { float x, y, z; };
-struct g868e_Camera { void GetDirection(g868e_Vec3*); bool Ground(int x, int y, g868e_Vec3* out); };
-struct g868e_ViewPort { V4 V4 virtual g868e_Camera* GetCamera(); };
-extern float g868e_init;
-struct g868e_Src { V16 V16 V4 V4 V4 V1 V1 virtual int Get46(); };
-struct g868e_View { V4 virtual g868e_ViewPort* GetViewPort(); V16 V4 V4 V4 V1 V1 V1 virtual bool Pick(int x, int y, g868e_Vec3* out, int z); };
-struct g868e_Grid { V4 V1 V1 virtual float CellSize(); virtual int Width(); virtual int Height(); };
-extern g868e_Grid* g868e_grid;
-struct g868e_Tool {
-  char pad[0x14]; g868e_Src* src; int pad18; g868e_View* view;
+struct g868e_Vec3_00644FD0 { float x, y, z; };
+struct g868e_Camera_00644FD0 { void GetDirection(g868e_Vec3_00644FD0*); bool Ground(int x, int y, g868e_Vec3_00644FD0* out); };
+struct g868e_ViewPort_00644FD0 { V4 V4 virtual g868e_Camera_00644FD0* GetCamera(); };
+extern float g868e_init_00644FD0;
+struct g868e_Src_00644FD0 { V16 V16 V4 V4 V4 V1 V1 virtual int Get46(); };
+struct g868e_View_00644FD0 { V4 virtual g868e_ViewPort_00644FD0* GetViewPort(); V16 V4 V4 V4 V1 V1 V1 virtual bool Pick(int x, int y, g868e_Vec3_00644FD0* out, int z); };
+struct g868e_Grid_00644FD0 { V4 V1 V1 virtual float CellSize(); virtual int Width(); virtual int Height(); };
+extern g868e_Grid_00644FD0* g868e_grid_00644FD0;
+struct g868e_Tool_00644FD0 {
+  char pad[0x14]; g868e_Src_00644FD0* src; int pad18; g868e_View_00644FD0* view;
   bool UpdateAnchorPoint(int sx, int sy, int* cell, float* outH, bool clamp, float planeH, float minH, float maxH);
 };
 #pragma code_seg(".text$00644FD0")
-static bool GetViewportPointIntersectionWithPlane(g868e_View* view, g868e_Vec3* out, int x, int y, float h)
+static bool GetViewportPointIntersectionWithPlane_00644FD0(g868e_View_00644FD0* view, g868e_Vec3_00644FD0* out, int x, int y, float h)
 {
     if (view == 0)
         return false;
     else {
-        g868e_ViewPort* vp = view->GetViewPort();
+        g868e_ViewPort_00644FD0* vp = view->GetViewPort();
         if (vp == 0)
             return false;
         else {
-            g868e_Camera* cam = vp->GetCamera();
+            g868e_Camera_00644FD0* cam = vp->GetCamera();
             if (cam) {
-        g868e_Vec3 a, b;
+        g868e_Vec3_00644FD0 a, b;
         a.z = 0; a.x = 0; b.z = 0; b.y = 0; b.x = 0; a.y = 1.0f;
         cam->GetDirection(&b);
         cam->GetDirection(&a);
@@ -42,14 +42,14 @@ static bool GetViewportPointIntersectionWithPlane(g868e_View* view, g868e_Vec3* 
 }
 #pragma code_seg()
 #pragma code_seg(".text$006457E0")
-bool g868e_Tool::UpdateAnchorPoint(int sx, int sy, int* cell, float* outH, bool clamp, float planeH, float minH, float maxH)
+bool g868e_Tool_00644FD0::UpdateAnchorPoint(int sx, int sy, int* cell, float* outH, bool clamp, float planeH, float minH, float maxH)
 {
     if (!view)
         return false;
-    g868e_Vec3 pos;
-    pos.x = g868e_init;
-    pos.y = g868e_init;
-    pos.z = g868e_init;
+    g868e_Vec3_00644FD0 pos;
+    pos.x = g868e_init_00644FD0;
+    pos.y = g868e_init_00644FD0;
+    pos.z = g868e_init_00644FD0;
     if (view->Pick(sx, sy, &pos, src->Get46()))
     {
         if (clamp)
@@ -61,8 +61,8 @@ bool g868e_Tool::UpdateAnchorPoint(int sx, int sy, int* cell, float* outH, bool 
                 h = maxH;
             else
                 goto done;
-            g868e_Vec3 t;
-            if (!GetViewportPointIntersectionWithPlane(view, &t, sx, sy, h))
+            g868e_Vec3_00644FD0 t;
+            if (!GetViewportPointIntersectionWithPlane_00644FD0(view, &t, sx, sy, h))
                 return false;
             pos = t;
         }
@@ -71,14 +71,14 @@ bool g868e_Tool::UpdateAnchorPoint(int sx, int sy, int* cell, float* outH, bool 
     {
         if (!clamp)
             return false;
-        g868e_Vec3 t;
-        if (GetViewportPointIntersectionWithPlane(view, &t, sx, sy, planeH))
+        g868e_Vec3_00644FD0 t;
+        if (GetViewportPointIntersectionWithPlane_00644FD0(view, &t, sx, sy, planeH))
             pos = t;
         else
             return false;
     }
 done:
-    g868e_Grid* g = g868e_grid;
+    g868e_Grid_00644FD0* g = g868e_grid_00644FD0;
     float cs = g->CellSize();
     int w = g->Width();
     int hh = g->Height();

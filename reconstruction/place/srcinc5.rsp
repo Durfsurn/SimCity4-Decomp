@@ -1,3 +1,4 @@
+/INCLUDE:?_M_reserve_map_at_back@?$deque@PAVcIGZPersistDBSegment@@V?$allocator@PAVcIGZPersistDBSegment@@@_STL@@@_STL@@IAEXI@Z
 /INCLUDE:?_M_reserve_map_at_back@?$deque@PAXU?$A@PAX$00@@@_STL@@IAEXI@Z
 /INCLUDE:?_M_reserve_map_at_front@?$deque@PAVcIGZPersistDBSegment@@V?$allocator@PAVcIGZPersistDBSegment@@@_STL@@@_STL@@IAEXI@Z
 /INCLUDE:?_M_skip_to_next@?$_Hashtable_iterator@U?$pair@$$CBVcRZString@@UsCacheEntry@@@_STL@@VcRZString@@UsCacheHash@@U?$_Select1st@U?$pair@$$CBVcRZString@@UsCacheEntry@@@_STL@@@2@UsCacheEq@@V?$allocator@U?$pair@$$CBVcRZString@@UsCacheEntry@@@_STL@@@2@@_STL@@QAEPAU?$_Hashtable_node@U?$pair@$$CBVcRZString@@UsCacheEntry@@@_STL@@@2@XZ
