@@ -12,6 +12,7 @@
                                         --notes prints every recorded note in full
     ./sc4 status-of <VA ...|FILE|->     status, size, rel, best file, integrated source of many VAs at once
     ./sc4 note <VA> "<text>"            leave what you learned for the next contributor (shown in packets)
+    ./sc4 claims [status|list|busy|check|claim|done|abandon]  optional advisory work claims (see AGENTS.md)
     ./sc4 release <VA> [VA ...]         give back a function `next` reserved that you will not work on
                                         (`next` leaves released/noted functions out for 12 h)
     ./sc4 check <file.cpp> [--json]     compile in the container and grade every function in the file
@@ -329,6 +330,81 @@ def excluded(include_released=False, asm_too=True):
     return ex
 
 
+# ----------------------------------------------------------------- advisory claims (tools/claims.py)
+# Optional: one GitHub discussion thread tells workers which functions others started. Everything here fails
+# open: any problem turns claims off for the rest of the run and never prints a traceback.
+_CL = {'dead': False, 'busy': None, 'me': None, 'claimed': []}
+
+
+def claims_enabled(a=()):
+    return not (_CL['dead'] or '--no-claims' in a or os.environ.get('SC4_CLAIMS') == '0')
+
+
+def claims_off(why):
+    _CL['dead'] = True
+    print('claims: skipped (%s)' % str(why)[:120], file=sys.stderr)
+
+
+def claims_busy(a=()):
+    """{VA: claim} of live claims by others, read once per run; {} when claims are off or unavailable."""
+    if not claims_enabled(a):
+        return {}
+    if _CL['busy'] is None:
+        try:
+            import claims
+            _CL['me'] = claims.handle_default()
+            _CL['busy'] = {v: c for v, c in claims.busy(_CL['me']).items()}
+        except Exception as e:
+            claims_off(e)
+            return {}
+    return _CL['busy']
+
+
+def claims_claim(vas, a=(), check=False):
+    """Post a claim for each VA; returns (kept, taken): VAs somebody else holds are in `taken`."""
+    if not claims_enabled(a) or _CL['busy'] is None:
+        return list(vas), []
+    kept, taken = [], []
+    for v in vas:
+        if not claims_enabled(a):
+            kept.append(v)
+            continue
+        try:
+            import claims
+            posted, other = claims.claim(v, _CL['me'], check=check)
+        except Exception as e:
+            claims_off(e)
+            kept.append(v)
+            continue
+        if other:
+            taken.append(v)
+            _CL['busy'][v] = other
+        else:
+            kept.append(v)
+            _CL['claimed'].append(v)
+    return kept, taken
+
+
+def claims_end(vas, how, a=()):
+    """claims.done / claims.abandon for each VA (best effort, silent)."""
+    if not claims_enabled(a):
+        return
+    for v in vas:
+        if not claims_enabled(a):
+            return
+        try:
+            import claims
+            getattr(claims, how)(v)
+        except Exception as e:
+            claims_off(e)
+
+
+def cmd_claims(a):
+    """Advisory work claims (tools/claims.py): status | list | busy | check VA.. | claim VA | done VA | abandon VA"""
+    import claims
+    return claims.main(list(a))
+
+
 def cmd_note(a):
     """Leave what you learned about a function for the next contributor (what you tried, what
     is left, a wrong best draft, an unusual frame): filed under submissions/notes/, recorded in
@@ -353,6 +429,7 @@ def cmd_note(a):
     open(p, 'w', encoding='utf-8', newline='\n').write('%s\t%s\t%s\n' % (va, author, text))
     rel = os.path.relpath(p, ROOT).replace(os.sep, '/')
     out({'note': rel, 'next': 'commit it with your submissions'}, '--json' in a, 'Noted in %s' % rel)
+    claims_end([va], 'abandon', a)
     return OK
 
 
@@ -572,7 +649,8 @@ def cmd_next(a):
                  12 hours; by default they stay out so `next` does not hand them straight back
     --handle H   your handle for work sharing (default $SC4_HANDLE or git user.name; use your GitHub login):
                  functions whose home is another recently active contributor are dealt last
-    --no-share   deal without work sharing (also SC4_SHARE=0)"""
+    --no-share   deal without work sharing (also SC4_SHARE=0)
+    --no-claims  do not read or post advisory work claims (also SC4_CLAIMS=0; see ./sc4 claims)"""
     as_json = '--json' in a
     opt = lambda k, d=None: a[a.index(k) + 1] if k in a and a.index(k) + 1 < len(a) else d
     slim, nb = '--full' not in a, int(opt('--batch', 1))
@@ -582,7 +660,15 @@ def cmd_next(a):
     rows = queue_rows(db, ex)
     pref, share_info = share_order(a, db)
     pref = pref or (lambda vas: vas)
-    rnd = random.Random(int(opt('--seed')) if opt('--seed') else None)
+    busy_now = claims_busy(a)          # {} when claims are off or unavailable
+    if busy_now:
+        pref0, skipped = pref, set()
+
+        def pref(vas):
+            r = pref0(vas)
+            skipped.update(v for v in r if v in busy_now)
+            return [v for v in r if v not in busy_now]
+    rnd =random.Random(int(opt('--seed')) if opt('--seed') else None)
     li = lane_info(opt('--lane')) if (opt('--lane') or nb > 1) else {}
     if opt('--from'):
         # an explicit list may name asm-allowed (MMX) functions: those are left out of the queues only
@@ -625,6 +711,20 @@ def cmd_next(a):
     if not cand:
         out({'queue': name, 'next': 'nothing left to deal here, try another queue'}, as_json, '%s is empty.' % name)
         return NOTHING
+    cl_info = {}
+    if claims_enabled(a) and _CL['busy'] is not None:
+        cand, taken = claims_claim(cand, a, check=(nb == 1))
+        skipped_n = len(skipped | set(taken)) if busy_now else len(taken)
+        if skipped_n:
+            print('claims: skipped %d function(s) other contributors are working on' % skipped_n, file=sys.stderr)
+        cl_info = {'on': True, 'skipped': skipped_n, 'claimed': list(cand) if claims_enabled(a) else []}
+        if not cand:
+            if taken and _CL.get('retry', 0) < 3:       # someone claimed it a moment ago: deal again
+                _CL['retry'] = _CL.get('retry', 0) + 1
+                return cmd_next(a)
+            out({'queue': name, 'next': 'all candidates are claimed by others, try again later', 'claims': cl_info},
+                as_json, 'All candidates are claimed by others; try again later.')
+            return NOTHING
     infos = [prepare(va, db[va], slim, packet=len(cand) == 1) for va in cand]
     if len(cand) > 1:       # all packets in one parallel run
         run([PY, os.path.join(TOOLS, 'pkt.py')] + cand + ['--out', os.path.join('.local', 'work', '{VA}'), '--jobs', '6']
@@ -639,6 +739,8 @@ def cmd_next(a):
         (i['start_file'] or '.local/work/%s/%s.cpp' % (i['va'], i['va']),) * 2 + (i['va'],))
     if nb == 1:
         info = dict(infos[0], next=chk(infos[0]))
+        if cl_info:
+            info['claims'] = cl_info
         out(info, as_json, '\n'.join([
             'Function %s (%s, %d B, %s) from %s' % (info['va'], info['name'][:60], info['size'], info['status'], name),
             'Packet:     %s' % info['packet'],
@@ -659,7 +761,7 @@ def cmd_next(a):
             f.write('%s\t%d\t%s\t%s\t%s\t%d\t%s\t%s\n' % (i['va'], i['size'], i['status'], i.get('kind', '-'),
                                                        i.get('diff_lines', '-'), tried, i['packet'], i['start_file']))
     r_ = os.path.relpath(idx, ROOT).replace(os.sep, '/')
-    out({'batch': r_, 'functions': infos, 'next': 'work through %s in order' % r_}, as_json,
+    out(dict({'batch': r_, 'functions': infos, 'next': 'work through %s in order' % r_}, **({'claims': cl_info} if cl_info else {})), as_json,
         open(idx, encoding='utf-8').read() + ''.join('%s: %s\n' % (i['va'], i['start_note'])
                                                     for i in infos if i.get('start_note')) + 'Index: %s' % r_)
     return OK
@@ -1139,6 +1241,13 @@ def submit_replace(src, vas, opts, as_json):
 
 
 def cmd_submit(a):
+    rc = _cmd_submit(a)
+    if rc == OK and '--dry-run' not in a:
+        claims_end([x.upper() for x in a if re.fullmatch(r'(?:0[xX])?[0-9A-Fa-f]{8}', x)], 'done', a)
+    return rc
+
+
+def _cmd_submit(a):
     """File your work under submissions/ for a pull request. List the VAs of the functions you
     worked on (not ones that are already integrated; those are dropped).
       all listed VAs MATCH   -> submissions/match/<VA>.cpp, a match-only copy, after the
@@ -1425,6 +1534,15 @@ def checks():
     add('buildroot/SC4000Projects/Ep1 (build tree, synced)',
         os.path.exists(os.path.join(ROOT, 'buildroot', 'SC4000Projects', 'Ep1', 'flags.rsp')),
         './sc4 setup (runs tools/sync.py)')
+    try:
+        import claims
+        tr, num = claims.thread()
+        r = subprocess.run([claims.GH, 'auth', 'status'], capture_output=True, text=True, timeout=15)
+        add('claims thread %s#%d (gh logged in)' % (tr, num), r.returncode == 0,
+            'optional, recommended: install the GitHub CLI and run `gh auth login` so `next` can skip functions others are working on (SC4_CLAIMS=0 turns it off)', required=False)
+    except Exception as e:
+        add('claims (gh installed and logged in, thread set)', False,
+            'optional, recommended: install the GitHub CLI and run `gh auth login` (%s)' % str(e)[:80], required=False)
     add('ext/win (Ghidra pseudocode for packets)', os.path.isdir(os.path.join(ROOT, 'ext', 'win')),
         'optional: copy ext/ from an existing machine; packets then lack pseudocode', required=False)
     add('external/ (community RE data)', os.path.isdir(os.path.join(ROOT, 'external')),
@@ -1872,10 +1990,13 @@ def cmd_release(a):
     out({'released': sorted(vas), 'next': './sc4 next'}, '--json' in a,
         'Released %d (back in the queues after %d hours; ./sc4 next --include-released deals them now).'
         % (len(lines) - len(keep), RELEASE_COOLDOWN // 3600))
+    claims_end(sorted(vas), 'abandon', a)
     return OK
 
 
-COMMANDS = {'asm': cmd_asm, 'bytes': cmd_bytes, 'doctor': cmd_doctor, 'setup': cmd_setup, 'next': cmd_next, 'queues': cmd_queues, 'packet': cmd_packet,
+cmd_submit.__doc__ = _cmd_submit.__doc__
+
+COMMANDS = {'claims': cmd_claims, 'asm': cmd_asm, 'bytes': cmd_bytes, 'doctor': cmd_doctor, 'setup': cmd_setup, 'next': cmd_next, 'queues': cmd_queues, 'packet': cmd_packet,
             'note': cmd_note, 'release': cmd_release, 'status-of': cmd_status_of,
             'check': cmd_check, 'submit': cmd_submit, 'status': cmd_status, 'readme': cmd_readme,
             'integrate': cmd_integrate}

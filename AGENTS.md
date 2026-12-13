@@ -132,6 +132,15 @@ during a long one. Functions get integrated all the time; with a stale checkout
   repeat those attempts. Run `./sc4 next` again. Submitting an improvement is
   worth it.
 
+Optional but recommended: **work claims**. When several people deal functions at the
+same time, `./sc4 next` can read one shared GitHub discussion thread and skip functions
+somebody else started in the last 3 hours, and post your own claim for each function it
+deals. `submit` marks it done, `release` and `note` remove it. It is advisory only (nothing
+is locked) and fails open: without the GitHub CLI (`gh`), without `gh auth login`, or offline,
+everything works as before. Claims expire by themselves. Only the VA and your GitHub handle
+are posted. `./sc4 next --no-claims` or `SC4_CLAIMS=0` turns it off; `./sc4 claims status|list`
+shows it and `./sc4 doctor` reports it as an optional check.
+
 Every command takes `--json` and then prints one JSON object with a `next`
 field. Exit codes: 0 ok, 1 check failed, 2 usage, 3 compile/binding error,
 5 input missing (run doctor), 6 nothing to do.

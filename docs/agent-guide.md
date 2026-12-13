@@ -50,6 +50,7 @@ get stuck there.
 | `./sc4 submit ... --dry-run` | grade and run the pre-checks, print where it would be filed, write nothing |
 | `./sc4 submit <file> <helper VAs> --with-caller <VA>` | file-static register-argument helpers that MATCH while their caller does not: filed as an improvement recording the helpers' matches |
 | `./sc4 submit <file> <VAs> --replaces-volatile "<why>"` | a clean match for every function of an integrated source that uses volatile/`__asm`/`_emit`: replaces that source |
+| `./sc4 claims [status\|list\|busy\|check\|claim\|done\|abandon]` | optional advisory work claims on a shared GitHub thread (`tools/claims.py`): `next` skips functions others started and posts yours; needs `gh auth login`; off with `--no-claims` or `SC4_CLAIMS=0`; claims expire after 3 h (done: 24 h); only VA and handle are posted |
 
 Write your own small variant scripts in `.local/` if you need them.
 
