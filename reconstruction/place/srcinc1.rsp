@@ -1,3 +1,4 @@
+/INCLUDE:??0tRecData@@QAE@XZ
 /INCLUDE:??1?$_Deque_base@UGeneralMessageTargetInfo@cGZMessageServer@@V?$allocator@UGeneralMessageTargetInfo@cGZMessageServer@@@_STL@@@_STL@@QAE@XZ
 /INCLUDE:??1?$_List_base@HV?$allocator@H@_STL@@@_STL@@QAE@XZ
 /INCLUDE:??1?$_List_base@HV?$cPoolAllocF@H@_STL@@@_STL@@QAE@XZ
@@ -1492,6 +1493,7 @@
 /INCLUDE:??_7cISC424HourClock@@6B@
 /INCLUDE:??_7cISC4AdviceSubject2@@6B@
 /INCLUDE:??_7cISC4Advisor@@6B@
+/INCLUDE:??_7cISC4City_00459F30@@6B@
 /INCLUDE:??_7cISC4Lot6C_006C2340@@6B@
 /INCLUDE:??_7cISC4LotX6C_006C2340@@6B@
 /INCLUDE:??_7cISC4PathInfo_005408B0@@6B@
@@ -1781,5 +1783,3 @@
 /INCLUDE:??_7cTabStrip152@@6BcIGZTabsA152@@@
 /INCLUDE:??_7cTabWin2_152@@6BcGZWin@@@
 /INCLUDE:??_7cTabWin2_152@@6BcIGZTabsB152@@@
-/INCLUDE:??_7cTableCmd@@6B@
-/INCLUDE:??_7cTexMgr@nSGLDX7@@6B@

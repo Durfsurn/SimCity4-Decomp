@@ -1,0 +1,7 @@
+# COMDATs of src/game/_unsorted/SUB12130631_005D49A0_MU.cpp placed at their original addresses (tools/check.py)
+S ??_C@_0BF@NDAFMACL@GetProcessMemoryInfo?$AA@ .rdata$00AA26DC
+S ??_C@_0BD@CIEGPBCN@GetMappedFileNameA?$AA@ .rdata$00AA26F4
+S ??_C@_0BA@NCBDADEG@QueryWorkingSet?$AA@ .rdata$00AA2708
+S _gGetMappedFileName .bss$00B23018
+L _gGetMappedFileName
+R ??_C@_09LOPACEED@psapi?4dll?$AA@

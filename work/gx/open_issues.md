@@ -3,6 +3,159 @@
 Format: id, status, what, where, next step. Update in place; move done items to "Closed".
 
 ## Open
+- I-28 (13 Dec, done) f1-a + c4-a filings (ploppable-llama), queue work/gx/q_sub12130553.txt: 2 match files
+  00690270/006902D0 (cSC4BudgetSimulator GetEstIncome/GetEstExpenses, 172 B, were scaffold) 2 OK, 0 FAIL,
+  CMP-IDENTICAL (06:01), fullverify IDENTICAL. Game 2,191,232 -> 2,191,404 B (48.95%), +172 B. 19 improved
+  near misses to dec/sub12130553_*_nm.cpp, each re-checked first (.local/intc6/recheck.log): all lower rel
+  than the recorded best except 006F9670 (0.234 vs 0.207), accepted because the recorded best
+  dec/gm1515_006F9670.cpp uses volatile in code (submit's baseline rule: a volatile best does not count; not
+  the --replaces-volatile route, which is for integrated sources). Grading oddity: 8 c4-a VAs (00851960
+  00851E20 00852780 00852C80 008535B0 00853A20 008542A0 00854750) had fndb status near with rel 1.000 / score
+  4 from 1-byte prmb_*.c stubs (regraded now: rel 0.982 rough); their new drafts (rel 0.31-0.45) set them to
+  rough/draft, so near-or-better fell 67.77 -> 67.75% though every rel improved. Next: find why a stub got
+  status near (fndb/regrade). Held aside and returned: merge/0089F6B3. Nothing arrived during the run.
+  dec/ untracking 24: 0 suspects (untrack.py).
+- I-27 (13 Dec, fixed) Tool fixes for waves c2-c4 (tools/sc4.py, tools/pkt.py; backups .local/backup_tl/*.1213,
+  tests .local/tests/t_tl1213.py, t_fndb_race.py). (1) `next --from` now deals asm-allowed (mmx/asmok) VAs and
+  reserves them; queues/lanes still leave them out; packets print an "asm policy:" line for asmok VAs.
+  (2) `--lane clone` never dealt the fresh tier (score 999, cut by the 40-easiest pool): the batch is now split
+  over the tiers by size (`--tier T` for one tier); fresh smallest first; families/template groups dealt
+  together, lead first; the packet names lead and members. (3) "not a function start" for VAs that are in
+  fndb.tsv: readers read the file unlocked while fndb.py rewrote it in place (repro: 4/15 unlocked reads
+  miss the row); sc4/pkt now read under work/fndb.tsv.lock and retry a cut-off read. (4) packets mark cut
+  notes, list pending submissions/notes files; `./sc4 packet <VA> --notes` prints all in full. (5) ./sc4 is
+  sh (WinError 193 from subprocess), bare sc4.cmd not found (WinError 2): documented in AGENTS.md.
+  (6) `status-of` shows asmok and clone tier/family (lead VA) or template.
+- I-26 (13 Dec, done) Wave c4-a continued (ploppable-llama, still filing), queue work/gx/q_sub12130433.txt:
+  60 match files (MMX span blenders 0x8573E0-0x864A90 via sc4_mmx.h) 60 OK, 0 FAIL, CMP-IDENTICAL (04:39),
+  fullverify IDENTICAL. Game 2,173,065 -> 2,187,565 B (48.87%), +14,500 B = the 60 functions' sizes exactly
+  (all were rough before, none match). 1 improved near miss to dec/: 00850620 rough 1.000 -> near 0.089
+  (re-checked). The integrator ran all its steps itself this time (nohup, waited for exit). Held aside and
+  returned: 14 improved files 00850AA0-00854C50 that arrived after the snapshot, note
+  00850620_20261213043403.txt, merge/0089F6B3. dec/ untracking 46 drafts: 0 suspects (untrack.py).
+  Integrator-side gotcha (not a tool bug): submit seems to write files by rename with an earlier mtime, so a
+  file can be newer than a `ls` snapshot while carrying an older mtime; compare size+mtime, not mtime order.
+- I-25 (13 Dec, done) Wave c4 (ploppable-llama; c4-b finished, c4-a still filing) integrated, queue
+  work/gx/q_sub12130406.txt: 125 match files (MMX span blenders through sc4_mmx.h MulColor/SC4_EMMS,
+  __forceinline helpers, no raw __asm; sc4_mmx.h unchanged, tools/mmx_equiv.py OK) 125 OK, 0 FAIL,
+  CMP-IDENTICAL (04:18), fullverify IDENTICAL. Game 2,137,753 -> 2,173,065 B (48.54%), +35,312 B = the 125
+  functions' sizes exactly (none had status match before; c4-b 35 fns 13,392 B at 0x831-0x846, c4-a 90 fns
+  21,920 B at 0x855-0x863). 008603E0 arrived after the snapshot, between the last aside sweep and the
+  integrator's listing, and went in with the rest (matched, identical). 0085F780 (rewritten 4 s after the
+  snapshot), 8 later c4-a matches and 0089F6B3 (merge) were held aside and returned. 46 improved near misses
+  to dec/ (each re-checked: lower rel than the recorded best; 44 near, 00850100 draft 0.322, 00853ED0 rough
+  0.627). Nine are --fixes-bug 4444 packs (00848260 00848630 00849390 00849DE0 0084A2C0 0084B270 0084C270
+  0084D1A0 0084DC20): verified, the original listing masks 0xf000/0xf00 on the store, the replaced c3 drafts
+  (dec/sub12130234_*_nm.cpp, rel 0.119-0.143) pack 1555 (0x8000/0x7c00/0x3e0) and the new ones pack 4444.
+  The `./sc4 integrate` shell was stopped by the agent's own 10-minute timeout right after job.sh finished;
+  the remaining steps (fndb scan --new, regrade.sh, git_dec.py, readme) were run by hand in the same order.
+  dec/ untracking: c3 untracked 96 and c4 153 drafts; checked against fndb before/after (.local/intc4/untrack.py):
+  every one is the superseded best of a function now covered or whose new best draft is tracked (0 suspects).
+ Wave c3 (ploppable-llama; c3-a, plus c2 leftovers 00838B30 00839960 0083A830 0083B640
+  0083D1D0; c3-b filed no files) integrated, queue work/gx/q_sub12130234.txt: 78 match files (MMX span
+  blenders via sc4_mmx.h MulColor/SC4_EMMS, per-file __forceinline Expand/Unpack1555/Pack1555/Pack565
+  helpers, no flags line) 78 OK, 0 FAIL, CMP-IDENTICAL (02:41), fullverify IDENTICAL; no duplicate-symbol or
+  alignment trouble (helpers are all __forceinline, no plain file-scope functions). Game 2,109,588 ->
+  2,137,753 B (47.75%), +28,165 B = the 78 functions' sizes exactly (none had status match before).
+  22 improved near misses to dec/ (all recorded bests were rel 1.000; new 0.013-0.287, 20 near, 2 draft:
+  0085D830 0.287, 00862700 0.268). tools/mmx_equiv.py and --cpp: ALL OK. 0089F6B3 (merge) held aside and
+  restored, still waiting.
+- I-23 (13 Dec, watch) Wave c2 (ploppable-llama) integrated, queue work/gx/q_sub12130135.txt: 13 match files OK,
+  0 FAIL, CMP-IDENTICAL, fullverify IDENTICAL; game 2,107,996 -> 2,109,588 B (47.13%), +1,592 B = the 13
+  functions' sizes exactly (none had status match before). The five MMX blenders (0085B6C0 0085BFE0 0085D260
+  0085DB60 0085E450) go through sc4_mmx.h MulColor/SC4_EMMS (guard inside the header, no raw `__asm` in the
+  files): accepted and byte-identical. Six vc6 Miles files went in with their `// flags: vc6 ...` line unchanged.
+  9 improved near misses to dec/ (all beat the recorded best). Watch: the regrade records 008664F0 at rel 0.150
+  and 00866910 at 0.227, while `./sc4 check` of their own submission files gives 0.050 and 0.115 (the multi-
+  function Miles files grade differently per file); 0089F6B3 (merge) and late arrivals (match 00839960,
+  improved 00862700, plus 00838B30 0083A830 0083B640 0083D1D0) were not part of this run.
+- I-22 (13 Dec, held) Clone-lane match files 0040D9D0 (_M_erase, 51 B) and 0040E440 (map::erase, 70 B) were
+  not integrated: both VAs are already placed by src/game/cSC4Advisor/SC4Advisor.cpp (recovered under I-21);
+  a second placement would collide. Files kept in .local/intclone/held/; drop them unless SC4Advisor.cpp loses
+  those placements again. Same run (queue work/gx/q_sub12130115.txt): the other 14 clone files, 38 functions,
+  1,720 B (none had status match before), 14 OK incl. the multi-function files 005958E0 (11 fns) and 008665A0
+  (8 vc6 Miles fns), CMP-IDENTICAL, fullverify IDENTICAL; game 2,106,276 -> 2,107,996 B (47.09%).
+- I-21 (13 Dec, fixed; watch) Unexplained drops in "game integrated" (README / tools/mkreadme.py = fndb status
+  covered + match). (Numbered I-19 at first; I-19 is the clone lane's.)
+  FIXED 13 Dec: tools/check.py keeps a set `bound_only` (names whose known_at entry comes only from a
+  symbols.txt binding; dropped again when another source's map S line places the name) and skips the
+  "library already supplies it" shortcut for them (backup .local/backup_ck/). tools/intq2.py: register /
+  register_many record the source's decompiled.txt text rows before filtering them, and register fails with
+  `LOSS re-registration places N function(s) fewer ...` when the re-registration places fewer
+  (INTQ_ALLOW_LOSS=1 accepts). Filtering the source's bindings out of symbols.txt was not done: symbols.txt rows
+  carry no source tag. Tests: .local/tests/test_rereg_keeps.py (compiles a copy of an integrated source,
+  re-registers it against private copies of the binding files with old and new check.py; SC4Advisor.cpp: old
+  loses the 8, new keeps all 47) and 32 other sources (20 random + 12 with >= 8 functions): MATCH/PLACE lines
+  identical old vs new. Audit (.local/tests/audit_lost.py: text VAs any earlier decompiled.txt state (git
+  history, intq2_snap, .local/prof, intv3 before) placed that nothing places now): 2 sources, 10 functions,
+  384 B: SC4Advisor.cpp (8, 305 B, this cause) and o1/std/GZWinListBoxSort.cpp (2, 79 B: 009C9DDB _List_base
+  ctor, 009CA01B list::erase; another cause: merge 009C94AD's file had dropped `template class
+  std::list<cLBItem>;` and the two @place hints). Both re-integrated (queue work/gx/q_fx1213.txt,
+  dec/fx1213_*.cpp, the second with the two lines restored).
+  Integrators: when reporting a wave's gain, subtract functions that already had fndb status `match` before the
+  run (they move match -> covered without raising the headline; see (b): 006457E0 and 0058E720, 628 B).
+  Two causes, both found exactly (.local/intv3/cmpdb.py, m2c.py, qsum.py compare fndb snapshots):
+  (a) Wave v2 (2,104,047 -> 2,103,906 B although +164 B integrated): a real loss of 305 B. The merge 00413730
+  re-registered src/game/cSC4Advisor/SC4Advisor.cpp (`dec/mg12122101_00413730_m.cpp:!SC4Advisor.cpp`); its
+  re-run of tools/check.py no longer PLACEd 8 code COMDATs the first registration had placed: 0040D9D0 _M_erase
+  (51), 0040DE90 _M_find (144), 0040E440 map::erase (70), adjustor thunks 0040F370/0040F380/0040F390 and
+  0057DB80/0057DB90 (8 each). Since the first registration the derived advisors (SC4AdvisorCitySituations,
+  Finance, Safety, Traffic, Utility, PRM_004137C0_M) had added absolute bindings for these names to
+  reconstruction/symbols.txt at the same address; check.py's `known_at` includes symbols.txt, and the branch
+  `if t.comdat_sel == 2 and known_at.get(t.label()) == tva` (meant for "the library placement already supplies
+  this COMDAT") then drops this file's copy and binds it. intq2.register filters only decompiled.txt /
+  symbols_src.txt rows of the source, not those bindings. The build stays identical (the scaffold supplies the
+  original bytes), so nothing fails: the code is simply no longer from source. Any merge or `!` replacement of
+  an integrated source can lose placements this way.
+  Fix (tested in memory first; applied 13 Dec, see FIXED above):
+  track names whose known_at entry comes only from symbols.txt (`bound_only`; discard a name when another
+  source map's S line or library defined.txt places it) and skip the shortcut for them
+  (`... == tva and t.label() not in bound_only`). .local/intv3/fx/run_fix.py runs check.py with this patch:
+  on work/mg12122101_00413730_m.obj it PLACEs all 8 again (25 PLACE lines vs 17, same sizes as HEAD's
+  decompiled.txt rows; no WRONG/CONFLICT/UNPLACED). Coexisting placement + binding is what HEAD already had
+  (--defs writes `X` lines so no absolute symbol is emitted for names the file defines). Recovery after the
+  fix: re-integrate SC4Advisor.cpp unchanged as `dec/<copy>.cpp:!SC4Advisor.cpp` (+305 B game).
+  (b) PR #19/#20 (+3,783 B headline vs 4,411 B in the intq2 tally): no loss. The 4,411 B is the MATCH bytes of
+  the 16 OK items minus the merge base's already covered 006695A0/0066AB50 (912 B). Two of its functions were
+  already counted as status `match` (an exact match in a dec/ improved file, counted as integrated by
+  definition): 006457E0 (409 B, MATCH in dec/sub12030252_006457E0_nm.cpp) and 0058E720 (219 B, MATCH in
+  dec/sub12120006_0058E720_nm.cpp, PR #14). 409 + 219 = 628 B exactly. Integrating a `match`-status function
+  moves it to `covered` and does not raise the headline; the integrator's byte tally should subtract them
+  (compare fndb status before the run) when reporting the gain. Also checked: no superseded.tsv row drops a
+  MATCH (006C3B10 is still `match`), no VA left the integrated set between HEAD and 12 Dec 21:05 except (a).
+  Wave v3 (13 Dec): +2,065 B = 811 + 753 + 501 exactly (2,103,906 -> 2,105,971), no losses.
+- I-18 (12 Dec, fixed; watch) Intel C++ switch jump tables: icl emits a switch's table into the object's plain,
+  symbol-less, non-COMDAT `.data1` section (32-byte aligned, zero padded; the original has them packed the same
+  way, e.g. 00A25EA0's table at 0xBBDD40, 0x60 bytes incl. padding). tools/check.py refused every non-COMDAT
+  reference target ("uses non-COMDAT .data1 (.data1); avoid file-level statics"), so `./sc4 check` said
+  UNPLACED with identical code bytes (PR #23 note on 00A25EA0; earlier m2-a note). objplace/gen_scaffold already
+  handle `.data1$<VA>` (place.py does it for library float packets), so only check.py was in the way. Fix
+  (backup .local/backup_pr23/check.py): a non-COMDAT `.data1` data section with no external symbol may be a
+  placement target like a COMDAT (same data_matches / one-address checks); kind_at returns `data1` for it in the
+  original's .data1, so the map line is `S .data1~1 .data1$<VA>`, the PLACE line and --ranges say `data1` (the
+  intq2 overlap precheck and gen_scaffold's data1 holes take it as is). Test: 00A25EA0 (96 B, switch on 17
+  cases) MATCH, integrated alone, CMP-IDENTICAL + fullverify IDENTICAL. Caveat: the section is always linked; a
+  file with an icl switch function that does not match would still link its table unplaced (no such file
+  integrated now).
+  I-18b (13 Dec, fixed) TU-static data: a file's statics (`static float k = 0.0625f;`, static consts and
+  tables, $SG literals) sit in its plain non-COMDAT `.data`/`.rdata`/`.bss` section without an external
+  symbol; check.py refused it the same way. Fix (tools/check.py only, backup .local/backup_sd/check.py):
+  static_data_problem() lets such a section (statics only, no external symbol) be placed as a whole at the
+  address the original code's operand implies (all references must agree on one base, so two statics of
+  one section work when the original has them at the same distance), when its bytes (zero for .bss) equal
+  the original's there, the kind agrees (bss with bss, data/rdata with data/rdata) and no other source or
+  placed code overlaps it. Map: `S <static name> .data$<VA>` (or .rdata$/.bss$) plus `L <static name>`
+  (keeps mkincludes from writing /INCLUDE for a non-external name: without it an .rdata static failed the
+  lld precheck with "undefined symbol: _kMaxDrop"). A static another source already places at that very
+  address (a sibling function's file, header-static copies) is used through the COMDAT alias path:
+  `R <name>`, `N <name> <name>$<VA>`, binding `<VA> D <name>$<VA>`. Not done: splitting one section
+  whose statics the original keeps apart (define only the statics the function needs, or all of the TU's
+  in original order). Tests: regression on 61 random integrated sources + 00A25EA0: PLACE/MATCH/map
+  identical (no integrated source had a non-COMDAT data section before); integrated 00753210 (static
+  placed), 00752E80 (alias path), 004593B0 + 00459F30 (cSC4City, gCellsPerUnit 0xB07F28), 00695610
+  (0xB0D1DC), 005D4A20 (.bss static 0xB23020), 00537130 (.rdata kMaxDrop 0xA98F9C; compare written
+  against the literal, address of the static): all CMP-IDENTICAL, fullverify IDENTICAL. Maps of
+  00753210/004593B0/005D4A20/00695610 were written before the L line (harmless for .data/.bss).
 - I-13 (12 Dec) Merge submissions: `./sc4 integrate` could merge none of the 6 (all "needs a manual merge").
   Causes and what was done (all 5 integrable ones integrated by hand, queue work/gx/q_i05mg.txt, CMP-IDENTICAL):
   (a) tools/tumerge.py renamed colliding class names but not the mangled names in `// @place` lines (the code
@@ -98,6 +251,23 @@ Format: id, status, what, where, next step. Update in place; move done items to 
   clean draft), 16 notes recorded. Held (.local/pr1920/held/): 004CDF80.cpp (004CE320 0.409 vs clean gm1017 0.27;
   also carries 004CE440 0.145 < 0.154) and 004EDE20.cpp (helper MATCH, caller 004EE560 0.287 vs clean if_ 0.27):
   both would supersede the volatile best with a draft worse than the best clean one.
+  PR #23 (noratheexplora, batch 22; mirror 46117373): integrated 12 Dec (queue q_sub12121952, 27 match files,
+  27 OK, 0 FAIL, CMP-IDENTICAL, fullverify IDENTICAL; 27 functions / 9444 B). 8 improved files into
+  dec/sub12121952_*_nm.cpp, 3 notes recorded (fndb). No collisions; nothing held. 0047F750.cpp carried our old
+  draft's provenance trailer (wave11-d / fixes-bug / improves): dropped in the copy (comments only, still MATCH).
+  Its note on 00A25EA0 (icl switch table in .data1, UNPLACED) led to I-18; 00A25EA0 itself then integrated as a
+  test (queue q_sub12122011, CMP-IDENTICAL, fullverify IDENTICAL). submissions/merge/0089F6B3.cpp is still the
+  old I-14 leftover (NOT READY on every run).
+  Wave v3 (ploppable-llama, v3-a/b/c): integrated 13 Dec (queue q_sub12130045, 3 match files 0077B960 811 B,
+  00646D00 753 B, 00645370 501 B: 3 OK, CMP-IDENTICAL). 7 improved files into dec/sub12130045_*_nm.cpp, all now
+  the fndb best_file: 0063D080 0.054->0.018, 00714740 0.238->0.006 and 00714BE0 0.209->0.010 (both carry the
+  integrated register-convention helper 0070DE70 from SUB11301925_0070DE70_MU.cpp: `needs-merge-with` line;
+  improvements, not matches), 0077A6F0 0.251->0.128 (--fixes-bug), 007103B0 0.225->0.153 (the 0.07 prmb draft
+  is volatile), 00645AC0 --fixes-bug 0.343 vs 0.323 (verified with ./sc4 asm: the recorded prmb draft's Cells
+  is vtable slot 24 = +0x60, the original calls +0x5c; it also applies the z min/max after the box test),
+  0077A960 --cleaner (same 0.093; note the recorded best was already volatile-free via devol-tool: the new file
+  drops the unused generated vtable types and artificial scopes). 16 notes recorded. Nothing held.
+  0089F6B3 moved aside for the run and put back.
 - I-09 Integrator: serial lld bisection (several worker trees would test singles in parallel);
   utilisation ~42% host CPU peak. INTQ_CHAIN_LINKS / INTQ_CONFIRM_SKIP unvalidated, off.
   12 Dec (tools/intq2.py): fewer probes instead of parallel ones. The dec.sh precheck now fails
@@ -154,6 +324,22 @@ Format: id, status, what, where, next step. Update in place; move done items to 
   even as `anchor` (cSC4App slots 50-53 are one slot off: 0044B520 is IsRunFirstTimeAfterInstall, as gzcom-dll
   and our source say), so ours stay preferred. names.tsv used the converter's junk test; 1,284 of its rows now
   have a real integrated name and are not shown.
+- I-19 (13 Dec) Clone lane: unmatched game functions whose normalised instruction shape equals (or nearly
+  equals) an integrated function's, plus never-attempted `scaffold` functions. Data: work/burn/lane_clone.tsv
+  (lane columns + `tier` exact/shape/near/similar/family/fresh, `templates` VA:size:src like lane_vslot, `diff`
+  = template value -> needed value for disp/imm/callees). Regenerate: `venv/Scripts/python.exe
+  .local/clone/clone_scan.py` (capstone over work/reference.exe with fndb bounds, ~1 min; cache
+  .local/clone/sigs.pkl is rebuilt when fndb.tsv is newer; VAs filed in submissions/match are skipped; report in
+  .local/clone/clone_report.txt, unmatched-only families in .local/clone/families.tsv). Adapter:
+  `.local/clone/adapt.py <VA> [<template VA>]` copies the template file (flags line included), keeps its block,
+  renames the VA, rewrites changed literal offsets/constants (not struct-layout offsets). Dealing it needs
+  .local/clone/sc4_clone.patch (sc4.py: lane_extra also takes `scaffold` for lane clone; pkt.py: a `templates:`
+  block from lane_clone.tsv); not applied. Findings: exact+shape+near clones of integrated code are nearly used
+  up (48 fn / 6 KB at scan time), the unmatched-only families (194, 432 fn / 151 KB) and the 95 `scaffold`
+  functions (39.5 KB, never dealt by any queue) are the cheap pool. First pass: 40 functions / 1,841 B
+  submitted (submissions/match, author ploppable-llama), 3 of them near misses that failed earlier and match
+  with the template's `// flags: o1`. Unsolved: Miles 00866550/008664C0 (load order), 00866790/008667C0 (cl
+  duplicates the epilogue; vc6 flags, 5 loop forms tried).
 
 ## Closed
 - I-05 (closed 12 Dec) PR #14 bug-fix improvements 0043F330, 0051C3D0, 00740750, 00829A20: verified against

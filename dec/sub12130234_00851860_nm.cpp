@@ -1,0 +1,25 @@
+#include "sc4_mmx.h"
+struct SpanSurface { int bits; int stride; int w, h, f4, f5; };
+struct ARGB { unsigned a, r, g, b; };
+#pragma code_seg(".text$00851860")
+extern "C" void __cdecl FUN_00851860(unsigned *spans, int count, SpanSurface dst, SpanSurface src,
+                                     int, int, int, int, int, unsigned color)
+{
+    do {
+        unsigned a = spans[0];
+        unsigned b = spans[1];
+        spans += 2;
+        unsigned x = a & 0xffff, y = a >> 16;
+        unsigned short *d = (unsigned short *)(dst.bits + dst.stride * y) + x;
+        unsigned *s = (unsigned *)(src.bits + src.stride * y) + x;
+        for (int n = b - a; n != 0; --n) {
+            unsigned v = MulColor((*s & 0xffffff) + 0xff000000, color);
+            ARGB p; p.a = (v >> 16) & 0xf000; p.r = (v >> 12) & 0xf00; p.g = (v >> 8) & 0xf0; p.b = (v >> 4) & 0xf; *d = (unsigned short)(((p.r & 0xf00) + (p.g & 0xf0) + (p.b & 0xf)) | (p.a & 0xf000));
+            ++d; ++s;
+        }
+    } while (--count);
+    SC4_EMMS();
+}
+#pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// improves: 00851860

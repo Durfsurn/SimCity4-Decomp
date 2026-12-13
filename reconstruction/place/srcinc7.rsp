@@ -1,3 +1,7 @@
+/INCLUDE:?pop_back@?$list@V?$cRZAutoRefCount@VcIGZUnknown@@@@V?$allocator@V?$cRZAutoRefCount@VcIGZUnknown@@@@@_STL@@@_STL@@QAEXXZ
+/INCLUDE:?pop_front@?$deque@PAVcIGZPersistDBSegment@@V?$allocator@PAVcIGZPersistDBSegment@@@_STL@@@_STL@@QAEXXZ
+/INCLUDE:?pop_front@?$deque@UGeneralMessageTargetInfo@cGZMessageServer2@@V?$allocator@UGeneralMessageTargetInfo@cGZMessageServer2@@@_STL@@@_STL@@QAEXXZ
+/INCLUDE:?pop_front@?$list@PAVcIGZUnknown@@V?$allocator@PAVcIGZUnknown@@@_STL@@@_STL@@QAEXXZ
 /INCLUDE:?pop_front@?$list@UDelayedAddOrRemove@cGZMessageServer2@@V?$allocator@UDelayedAddOrRemove@cGZMessageServer2@@@_STL@@@_STL@@QAEXXZ
 /INCLUDE:?pop_front@?$list@UcGZMessage@@V?$allocator@UcGZMessage@@@_STL@@@_STL@@QAEXXZ
 /INCLUDE:?pop_front@?$list@V?$cRZAutoRefCount@VcIGZMessageTarget2@@@@V?$allocator@V?$cRZAutoRefCount@VcIGZMessageTarget2@@@@@_STL@@@_STL@@QAEXXZ

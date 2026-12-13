@@ -1,3 +1,5 @@
+/INCLUDE:??_7cTableCmd@@6B@
+/INCLUDE:??_7cTexMgr@nSGLDX7@@6B@
 /INCLUDE:??_7cTextRef@@6B@
 /INCLUDE:??_7cTypeTable@@6B@
 /INCLUDE:??_7cWaveStream@@6B@
@@ -1621,6 +1623,7 @@
 /INCLUDE:??_C@_0BA@MFJALCMN@Set?5Lot?5Name?4?4?4?$AA@
 /INCLUDE:??_C@_0BA@MFKGAJCM@IGZWinScrollbar?$AA@
 /INCLUDE:??_C@_0BA@MJGLFHML@g_num_buildings?$AA@
+/INCLUDE:??_C@_0BA@NCBDADEG@QueryWorkingSet?$AA@
 /INCLUDE:??_C@_0BA@NJJIDNPG@glFogCoordfvEXT?$AA@
 /INCLUDE:??_C@_0BA@NOECDCHD@?5?$CIself?5control?$CJ?$AA@
 /INCLUDE:??_C@_0BA@NOKABHED@bynameascending?$AA@
@@ -1803,6 +1806,7 @@
 /INCLUDE:??_C@_0BD@BPJHEOHN@Building?5Selection?$AA@
 /INCLUDE:??_C@_0BD@CAHBGNLM@g_garbage_produced?$AA@
 /INCLUDE:??_C@_0BD@CFFEJJPG@GetFileAttributesW?$AA@
+/INCLUDE:??_C@_0BD@CIEGPBCN@GetMappedFileNameA?$AA@
 /INCLUDE:??_C@_0BD@CMAIDBCG@?$CFs?$CFs?5?$CF03d_?$CF03d?4jpg?$AA@
 /INCLUDE:??_C@_0BD@CMCDIIE@winflag_pbufferase?$AA@
 /INCLUDE:??_C@_0BD@DAODCIDH@combodownarrowrect?$AA@
@@ -1994,6 +1998,7 @@
 /INCLUDE:??_C@_0BF@MJPLDEIN@glMultiTexCoord4dARB?$AA@
 /INCLUDE:??_C@_0BF@MNGCJMAC@glMultiTexCoord2sARB?$AA@
 /INCLUDE:??_C@_0BF@NCGEBFIC@g_highway_tile_count?$AA@
+/INCLUDE:??_C@_0BF@NDAFMACL@GetProcessMemoryInfo?$AA@
 /INCLUDE:??_C@_0BF@NEBKOEOC@defaultselectionname?$AA@
 /INCLUDE:??_C@_0BF@NEPOAEDF@glMultiTexCoord3dARB?$AA@
 /INCLUDE:??_C@_0BF@NFDFKPKE@invalid?5filter?5level?$AA@
@@ -2202,6 +2207,7 @@
 /INCLUDE:??_C@_0BJ@LFOOCJEN@g_monorail_station_count?$AA@
 /INCLUDE:??_C@_0BJ@LIELKFBI@CrashRunAgroundRollTotal?$AA@
 /INCLUDE:??_C@_0BJ@LMMBGAJA@g_water_burst_pipe_count?$AA@
+/INCLUDE:??_C@_0BJ@MIOBCDKH@Lot?5configuration?5saved?4?$AA@
 /INCLUDE:??_C@_0BJ@MPDIIEED@?5model?30x?$CF8x?50x?$CF8x?50x?$CF8x?$AA@
 /INCLUDE:??_C@_0BJ@NAFMMENP@l_power_plant_funding_pl?$AA@
 /INCLUDE:??_C@_0BJ@OGFECCBM@g_power_plant_count_coal?$AA@
@@ -2211,7 +2217,3 @@
 /INCLUDE:??_C@_0BJ@PBJNGLJH@glClientActiveTextureARB?$AA@
 /INCLUDE:??_C@_0BJ@PLJJMPPN@?$CFs?$DN?$CI?$CFu?0?$CFu?0?$CFu?$CJ?$CI?$CFu?0?$CFu?0?$CFu?$CJ?5?$AA@
 /INCLUDE:??_C@_0BK@A@Portable?5Network?5Graphics?$AA@
-/INCLUDE:??_C@_0BK@BGMMMHDI@defaultselectionextension?$AA@
-/INCLUDE:??_C@_0BK@CCNLFCGP@Wrong?5number?5of?5arguments?$AA@
-/INCLUDE:??_C@_0BK@CGOINHGF@get_reward_building_state?$AA@
-/INCLUDE:??_C@_0BK@CIBKLOLF@glCompressedTexImage3DARB?$AA@

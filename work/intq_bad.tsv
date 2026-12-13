@@ -6,3 +6,4 @@ i0312_00A7F8C0	1f99da29ad0ef68e267cfd20ac35ac6372832b24	range 00AE4D64+4 (rdata)
 gm1732_00420270	bce13ded8df6063dd6934504d57318493fe6d89e	range 00A83AC0+8 (rdata) overlaps 00A83AC0+4 of src/game/cSC4AdvisorUIImageWinProc/GM1208_00420B70_M.cpp (gen_scaffold would refuse the build)
 gm1523_00683AF0	12bd1e8b66686fccf560ed19a7861c99c4d55c83	range 00AAF7D4+18 (rdata) overlaps 00AAF7D4+C of src/game/_unsorted/GM1525_006837D0_MU.cpp (gen_scaffold would refuse the build)
 gm1194_004766F0	66a591d0d6fa11f2e87d3437f413c031e1c2ad02	range 00A8A6B8+1 overlaps or leaves its section
+sub12131530_00537130_mu	be047df564e6b0414282f01c0b3e37ba3cd0d1be	lld-link: error: <root>: undefined symbol: _kMaxDrop

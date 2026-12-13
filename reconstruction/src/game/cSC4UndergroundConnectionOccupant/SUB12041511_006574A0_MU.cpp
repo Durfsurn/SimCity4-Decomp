@@ -118,3 +118,81 @@ bool S_00657590_006574A0::F(Stream_006574A0 *s)
 }
 #pragma code_seg()
 // submitted: pilot1-a; model claude-opus-5-5
+
+#pragma code_seg()
+struct Pos_0065E510 { float v[4]; };
+struct Str_0065E510 { char c; };
+void __cdecl ReadPos_0065E510(Stream_006574A0 *s, Pos_0065E510 *p);
+void __cdecl ReadBool_0065E510(Stream_006574A0 *s, bool *p);
+struct UOcc_0065E510 {
+    char p0[0x48];
+    unsigned char m48, m49;
+    char p4a[0x58 - 0x4a];
+    float m58;
+    char p5c[0x174 - 0x5c];
+    unsigned m174;
+    PtVec_006574A0 m178, m184, m190, m19c;
+    char p1a8[4];
+    PtVec_006574A0 m1ac, m1b8;
+    char p1c4[0x1f4 - 0x1c4];
+    Pos_0065E510 m1f4;
+    char p204[0x234 - 0x204];
+    int m234, m238;
+    char p23c[4];
+    bool m240, m241, m242;
+    char p243;
+    float m244[4];
+    float m254;
+    char m258, m259, m25a, m25b;
+    unsigned m25c, m260;
+    char ReadBase(Stream_006574A0 *s);
+    bool Read(Stream_006574A0 *s);
+};
+#pragma code_seg(".text$0065E510")
+bool UOcc_0065E510::Read(Stream_006574A0 *s)
+{
+    unsigned short ver;
+    int t;
+    s->GetU16(&ver);
+    if (ver != 3)
+        return false;
+    if (ReadBase(s))
+    {
+        s->GetU8(&m48);
+        s->GetU8(&m49);
+        s->GetF32(&m58);
+        s->GetU32(&m174);
+        ReadPts_006574A0(s, &m178);
+        ReadPts_006574A0(s, &m184);
+        ReadPts_006574A0(s, &m190);
+        ReadPts_006574A0(s, &m19c);
+        ReadPts_006574A0(s, &m1ac);
+        ReadPts_006574A0(s, &m1b8);
+        ReadPos_0065E510(s, &m1f4);
+        s->GetI32(&t);
+        m234 = t;
+        s->GetI32(&t);
+        m238 = t;
+        ReadBool_0065E510(s, &m240);
+        ReadBool_0065E510(s, &m241);
+        ReadBool_0065E510(s, &m242);
+        float *p = m244;
+        int n = 4;
+        do
+        {
+            s->GetF32(p);
+            p++;
+        }
+        while (--n);
+        s->GetF32(&m254);
+        s->GetU32(&m25c);
+        s->GetU32(&m260);
+        m259 = 1;
+        m25a = 0;
+    }
+    return s->Failed() == 0;
+}
+#pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// merge-into: src/game/cSC4UndergroundConnectionOccupant/SUB12041511_006574A0_MU.cpp
+// merge-vas: 0065E510

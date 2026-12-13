@@ -1,0 +1,34 @@
+#include "sc4_mmx.h"
+struct Surf_00864270_00864270 { int p; int pitch; unsigned w, h; int e, f; };
+struct Fl_00864270_00864270 { unsigned uo, vo; int c, d, e; unsigned col, key; };
+// 8888 component struct: the alpha-only destination unpacks the coloured texel and keeps its a
+struct ARGB8888_00864270_00864270 { unsigned a, r, g, b; };
+__forceinline void Unpack8888_00864270_00864270(ARGB8888_00864270_00864270 &p, unsigned c) { p.a = c >> 24; p.r = (c >> 16) & 0xff; p.g = (c >> 8) & 0xff; p.b = c & 0xff; }
+
+#pragma code_seg(".text$00864270")
+void FUN_00864270_00864270(unsigned *r, int n, Surf_00864270_00864270 ds, Surf_00864270_00864270 ss, Fl_00864270_00864270 fl)
+{
+    do {
+        unsigned a = r[0];
+        unsigned b = r[1];
+        r += 2;
+        unsigned y = a >> 16;
+        unsigned x = a & 0xffff;
+        unsigned char *d = (unsigned char *)(ds.pitch * y + ds.p) + x;
+        unsigned u = (x + fl.uo) % ss.w;
+        unsigned v = (y + fl.vo) % ss.h;
+        unsigned char *row = (unsigned char *)(v * ss.pitch + ss.p);
+        unsigned char *s = row + u;
+        for (int c = b - a; c; --c) {
+            ARGB8888_00864270_00864270 p;
+            Unpack8888_00864270_00864270(p, MulColor((*s << 24) + 0xffffff, fl.col));
+            *d = (unsigned char)p.a;
+            ++d; ++s;
+            if (++u >= ss.w) { u = 0; s = row; }
+        }
+    } while (--n);
+    SC4_EMMS();
+}
+#pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// submitted: ploppable-llama; model claude-opus-5-5

@@ -34,9 +34,67 @@ def sh(args):
     return (r.stdout + r.stderr).decode(errors='replace')
 
 
+_DB = None
+
+
 def fndb():
-    with open(os.path.join(D, 'work', 'fndb.tsv'), encoding='utf-8', errors='replace') as f:
-        return {r['va'].upper(): r for r in csv.DictReader(f, delimiter='\t')}
+    global _DB
+    if _DB is not None:
+        return _DB
+    import io
+    from sc4 import fndb_text      # read under work/fndb.tsv.lock: an unlocked read can see a half-written file
+    _DB = {r['va'].upper(): r for r in csv.DictReader(io.StringIO(fndb_text()), delimiter='\t')}
+    return _DB
+
+
+_ASMOK = None
+
+
+def asm_ok_vas():
+    """VAs on work/gx/asmok.txt (inline asm allowed under #ifdef SC4_SUPPORTS_*, owner policy 11 Dec 2026)."""
+    global _ASMOK
+    if _ASMOK is None:
+        _ASMOK = set()
+        try:
+            for l in open(os.path.join(D, 'work', 'gx', 'asmok.txt'), encoding='utf-8', errors='replace'):
+                if l.strip() and not l.startswith('#'):
+                    _ASMOK.add(l.split()[0].upper().zfill(8))
+        except OSError:
+            pass
+    return _ASMOK
+
+
+def pending_notes(va):
+    """[(repo-relative path, text)] of notes filed with ./sc4 note and not yet integrated into work/fndb.tsv
+    (submissions/notes/<VA>_<time>.txt; .txt.taken while an integration is recording them)."""
+    nd, res = os.path.join(D, 'submissions', 'notes'), []
+    for f in (sorted(os.listdir(nd)) if os.path.isdir(nd) else []):
+        if f.upper().startswith(va.upper() + '_') and f.endswith(('.txt', '.txt.taken')):
+            try:
+                txt = open(os.path.join(nd, f), encoding='utf-8', errors='replace').read()
+            except OSError:
+                continue
+            txt = ' '.join(l.split('\t', 2)[-1].strip() for l in txt.splitlines() if l.strip())
+            res.append(('submissions/notes/' + f, txt))
+    return res
+
+
+def full_notes(row):
+    """Every recorded note of a function, untruncated (./sc4 packet <VA> --notes)."""
+    va = row['va'].upper()
+    out = ['# notes %s  %s' % (va, row.get('name', '')),
+           'source: work/fndb.tsv row %s, column "tried" (./sc4 note, recorded at integration; '
+           '`python tools/fndb.py show %s --full` shows the row)' % (va, va)]
+    tried = [t.strip() for t in (row.get('tried') or '').split(' | ') if t.strip()]
+    out.append('tried before (%d, oldest first):' % len(tried))
+    out += ['  - ' + t for t in tried] or ['  (none)']
+    pend = pending_notes(va)
+    out.append('not yet integrated (submissions/notes/):')
+    out += ['  - %s: %s' % (p, t) for p, t in pend] or ['  (none)']
+    notes = [n.strip() for n in (row.get('notes') or '').split(' | ') if n.strip()]
+    out.append('notes (column "notes": // NM headers of dec/ drafts, near-miss and draft-pass summaries):')
+    out += ['  - ' + n for n in notes] or ['  (none)']
+    return '\n'.join(out)
 
 
 def block(text, va):
@@ -171,6 +229,24 @@ def known_callees(asm, limit=12):
     return out[:limit]
 
 
+_INTEG = None
+
+
+def integrated_src(va):
+    """reconstruction/src source that builds VA (any decompiled.txt row naming a src/ file, including
+    every VA of a merged multi-function source), or None."""
+    global _INTEG
+    if _INTEG is None:
+        m_ = {}
+        for l in open(os.path.join(D, 'reconstruction', 'decompiled.txt'), encoding='utf-8', errors='replace'):
+            if re.match(r'[0-9A-Fa-f]{8}\b', l):
+                m = re.search(r'\s(src/\S+)\s*$', l)
+                if m:
+                    m_.setdefault(l[:8].upper(), m.group(1))
+        _INTEG = m_
+    return _INTEG.get(va.upper())
+
+
 _NEIGH = None
 
 
@@ -256,7 +332,7 @@ def sibling_templates(va):
         _LANE = lane
     r = _LANE.get(va.upper())
     if not r:
-        return []
+        return clone_templates(va)
     out = ['templates: %s overrides the virtual slot %s of %s (%s); integrated siblings in the same slot, closest '
            'size first (same signature and convention; copy their types and shape):' % (
                va, r['slot'], r['root_vftable'], r['method'] or r['class'])]
@@ -264,6 +340,85 @@ def sibling_templates(va):
         tva, tsize, src = t.split(':', 2)
         out.append('  %s (%s B) reconstruction/%s' % (tva, tsize, src))
     return out
+
+
+_CLONE = None
+
+
+def clone_templates(va):
+    """Integrated functions with the same instruction shape (work/burn/lane_clone.tsv, .local/clone/clone_scan.py):
+    copy the template's source (and its flags line), then change what the diff line lists."""
+    global _CLONE
+    if _CLONE is None:
+        _CLONE = {}
+        p = os.path.join(D, 'work', 'burn', 'lane_clone.tsv')
+        if os.path.exists(p):
+            with open(p, encoding='utf-8', errors='replace') as f:
+                for r in csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE):
+                    _CLONE[r['va'].upper()] = r
+    r = _CLONE.get(va.upper())
+    if not r:
+        return []
+    fam = clone_families().get(va.upper(), {})
+    about = {'exact': 'identical to an integrated function up to relocations: copy its source and flags line, change the VA',
+             'shape': 'same instructions as an integrated function; only offsets/constants/callees differ',
+             'near': 'same length as an integrated function; a few instructions differ in shape',
+             'similar': 'close to an integrated function (different length)',
+             'family': 'no integrated template, but other unmatched functions share this shape',
+             'fresh': 'never attempted (scaffold): write it from the assembly; small ones are usually one try'}.get(tier, tier)
+    out = ['templates: clone lane, tier %s: %s' % (tier, about)]
+    for t in r.get('templates', '').split():
+        tva, tsize, src = t.split(':', 2)
+        out.append('  %s (%s B) reconstruction/%s' % (tva, tsize, src))
+    if r.get('diff'):
+        out.append('  diff (template value -> this function): %s' % r['diff'])
+    if fam.get('family'):
+        others = [m for m in fam['members'] if m != va.upper()]
+        if fam['family'] == va.upper():
+            out.append('  family %s: you have the lead; once it matches, copy it to the members: %s' % (
+                fam['family'], ' '.join(others)))
+        else:
+            out.append('  family %s: lead %s (match or copy it first); other members: %s' % (
+                fam['family'], fam['family'], ' '.join(m for m in others if m != fam['family']) or '-'))
+    return out
+
+
+_FAMS = None
+
+
+def clone_families():
+    """VA -> {'tier', 'family', 'template', 'members'} from work/burn/lane_clone.tsv. family = the lead VA of an
+    unmatched-only family (clone_scan.py picks the lead; members say "same shape as <lead>"), template = the
+    first integrated template VA (rows of the other tiers sharing it form a group); members = the family's (or
+    the template group's) VAs in file order."""
+    global _FAMS
+    if _FAMS is not None:
+        return _FAMS
+    _FAMS, rows = {}, []
+    p = os.path.join(D, 'work', 'burn', 'lane_clone.tsv')
+    if os.path.exists(p):
+        with open(p, encoding='utf-8', errors='replace') as f:
+            rows = list(csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE))
+    groups = collections.defaultdict(list)
+    for r in rows:
+        va, tier, d = r['va'].upper(), r.get('tier', ''), r.get('diff') or ''
+        fam = tmpl = None
+        if tier == 'family':
+            m = re.search(r'same shape as ([0-9A-Fa-f]{8})', d)
+            fam = m.group(1).upper() if m and not d.startswith('family lead') else va
+        elif (r.get('templates') or '').strip():
+            tmpl = r['templates'].split()[0].split(':')[0].upper()
+        _FAMS[va] = {'tier': tier, 'family': fam, 'template': tmpl, 'members': []}
+        if fam or tmpl:
+            groups[('F', fam) if fam else ('T', tmpl)].append(va)
+    for va, x in _FAMS.items():
+        k = ('F', x['family']) if x['family'] else ('T', x['template']) if x['template'] else None
+        if k:
+            g = groups[k]
+            if k[0] == 'F' and k[1] in g:       # the lead first
+                g = [k[1]] + [v for v in g if v != k[1]]
+            x['members'] = g
+    return _FAMS
 
 
 def ct_name(va, ours):
@@ -323,9 +478,16 @@ def one(row, outdir):
     va = row['va'].upper()
     bf = row['best_file']
     slim_asm = SLIM and row['status'] in ('near', 'match', 'covered') and bf and int(row['size'] or 0) > 150
+    try:
+        isrc = integrated_src(va)
+    except OSError:
+        isrc = None
+    st = row['status']
+    if isrc:        # decompiled.txt is the ground truth; work/fndb.tsv can lag behind an integration
+        st = 'INTEGRATED (%s)' % isrc + ('' if row['status'] == 'covered' else '; fndb still says %s' % row['status'])
     parts = ['# packet %s  %s' % (va, row['name']),
              'size %s  status %s  score %s  rel %s  shape %s  triage %s' % (
-                 row['size'], row['status'], row['score'], row['rel'], row['shape'], row['triage'] or '-'),
+                 row['size'], st, row['score'], row['rel'], row['shape'], row['triage'] or '-'),
              'best_file %s' % bf]
     try:
         nl = ct_name(va, row['name'])
@@ -336,11 +498,21 @@ def one(row, outdir):
     notes = '; '.join(n.strip() for n in (row.get('notes') or '').split(' | ')
                       if n.strip() and not re.fullmatch(r'[\w.]+( \d+)?:\s*', n.strip()))
     if notes:
-        parts.append('notes: ' + notes[:400])
+        parts.append('notes: ' + notes[:400] + (' ...' if len(notes) > 400 else ''))
+    if va in asm_ok_vas():
+        parts.append('asm policy: %s is on work/gx/asmok.txt: inline asm is allowed only as `#ifdef SC4_SUPPORTS_MMX` '
+                     '(or _SSE/_3DNOW) exact __asm `#else` portable C/C++ with the same logic `#endif`, or through '
+                     'reconstruction/include/sc4_mmx.h (MulColor, SC4_EMMS); see AGENTS.md hard rules.' % va)
     tried = [t.strip() for t in (row.get('tried') or '').split(' | ') if t.strip()]
-    if tried:
+    pend = pending_notes(va)
+    if tried or pend:
         parts.append('tried before (do not repeat; newest last):')
-        parts += ['  - ' + t[:300] for t in tried[-8:]]
+        parts += ['  - ' + t[:300] + (' ...' if len(t) > 300 else '') for t in tried[-8:]]
+        parts += ['  - (not yet integrated) %s: %s' % (p, txt[:300] + (' ...' if len(txt) > 300 else ''))
+                  for p, txt in pend]
+        if len(tried) > 8 or any(len(t) > 300 for t in tried) or len(notes) > 400 or any(len(t) > 300 for _, t in pend):
+            parts.append('  full text: ./sc4 packet %s --notes (work/fndb.tsv columns tried/notes%s)' % (
+                va, '; ' + ', '.join(p for p, _ in pend) if pend else ''))
     p0 = os.path.join(D, bf) if bf else ''
     if p0 and os.path.exists(p0):
         src0 = re.sub(r'//[^\n]*|/\*.*?\*/', ' ', open(p0, encoding='utf-8', errors='replace').read(), flags=re.S)
@@ -391,11 +563,9 @@ def one(row, outdir):
                          'often a sign of wrong code: check that block against the asm first): '
                          + ' | '.join(d.strip() for d in dead[:3]))
     try:
-        known_callees('')           # loads the integrated set (reconstruction/decompiled.txt)
-        if int(va, 16) in _NAMES:
+        if isrc:
             parts.insert(1, 'WARNING: already integrated (reconstruction/%s): nothing to match. Only a clean '
-                            'rewrite of a volatile/asm source is wanted (./sc4 submit --replaces-volatile).'
-                         % _NAMES[int(va, 16)][1])
+                            'rewrite of a volatile/asm source is wanted (./sc4 submit --replaces-volatile).' % isrc)
     except Exception:
         pass
     try:
@@ -458,9 +628,7 @@ def one(row, outdir):
                          'original source and cannot be matched under the rules. Leave a note and move on.')
         # callees with a custom register convention: only compile next to their caller
         try:
-            import csv
-            with open(os.path.join(D, 'work', 'fndb.tsv'), encoding='utf-8', errors='replace') as f:
-                dbr = {r['va'].upper().zfill(8): r for r in csv.DictReader(f, delimiter='\t')}
+            dbr = {k.zfill(8): r for k, r in fndb().items()}
         except Exception:
             dbr = None
         regcallees = []

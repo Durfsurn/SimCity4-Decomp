@@ -1319,6 +1319,7 @@ bool cGZWinListBox::GZOnMouseDownL(int32_t x, int32_t z, uint32_t flags)
 
 
 template class std::vector<cLBItem>;
+template class std::list<cLBItem>;
 #pragma code_seg()
 // @place 009C8F4C ??RcLBCmp70@@QBE_NABUcLBItem@@0@Z
 // @place 009CA172 ??$__uninitialized_fill_n@PAUcLBItem@@IU1@@_STL@@YAPAUcLBItem@@PAU1@IABU1@ABU__false_type@0@@Z
@@ -1348,6 +1349,8 @@ template class std::vector<cLBItem>;
 // @place 009CB082 ??$partial_sort@PAUcLBItem@@UcLBCmp70@@@_STL@@YAXPAUcLBItem@@00UcLBCmp70@@@Z
 // @place 009CB09D ??$__introsort_loop@PAUcLBItem@@U1@HUcLBCmp70@@@_STL@@YAXPAUcLBItem@@00HUcLBCmp70@@@Z
 // @place 009CB124 ??$sort@PAUcLBItem@@UcLBCmp70@@@_STL@@YAXPAUcLBItem@@0UcLBCmp70@@@Z
+// @place 009CA01B ?erase@?$list@UcLBItem@@V?$allocator@UcLBItem@@@_STL@@@_STL@@QAE?AU?$_List_iterator@UcLBItem@@U?$_Nonconst_traits@UcLBItem@@@_STL@@@2@U32@0@Z
+// @place 009C9DDB ??0?$_List_base@UcLBItem@@V?$allocator@UcLBItem@@@_STL@@@_STL@@QAE@ABV?$allocator@UcLBItem@@@1@@Z
 
 #pragma code_seg(".text$009CA9FA")
 bool cGZWinListBox::Ext16()

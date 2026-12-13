@@ -854,3 +854,34 @@ void cSC4AdvisorBase::simulate_day()
 }
 
 #pragma code_seg()
+
+#pragma code_seg()
+class cSC4AdvisorCitySituations_00413730 : public cSC4Advisor
+{
+public:
+	virtual bool RetireAdvice(cISC4Advice *advice);
+};
+#pragma code_seg(".text$00413730")
+bool cSC4AdvisorCitySituations_00413730::RetireAdvice(cISC4Advice *advice)
+{
+    if (advice && advice->CheckFlags(2))
+    {
+        std::map<cAdvRef<cISC4Advice>, int32_t, cAdviceLess>::iterator it = mPending.find(advice);
+        if (it != mPending.end())
+        {
+            uint32_t idx = it->second;
+            if (idx < mAdvices.size())
+            {
+                sAdviceEntry *entry = &mAdvices[idx];
+                mPending.erase(it);
+                OnAdviceDeactivation(entry);
+            }
+        }
+        return true;
+    }
+    return false;
+}
+#pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// merge-into: src/game/cSC4Advisor/SC4Advisor.cpp
+// merge-vas: 00413730

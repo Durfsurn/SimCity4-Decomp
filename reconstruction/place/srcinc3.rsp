@@ -1,3 +1,7 @@
+/INCLUDE:??_C@_0BK@BGMMMHDI@defaultselectionextension?$AA@
+/INCLUDE:??_C@_0BK@CCNLFCGP@Wrong?5number?5of?5arguments?$AA@
+/INCLUDE:??_C@_0BK@CGOINHGF@get_reward_building_state?$AA@
+/INCLUDE:??_C@_0BK@CIBKLOLF@glCompressedTexImage3DARB?$AA@
 /INCLUDE:??_C@_0BK@DAJCEJJC@Format?3?5?$CFs?6Output?3?5?$DMnone?$DO?$AA@
 /INCLUDE:??_C@_0BK@DDKGHIFK@Application?1module?5path?3?5?$AA@
 /INCLUDE:??_C@_0BK@DKCFJNDD@mission_pursuit_generator?$AA@
@@ -125,6 +129,7 @@
 /INCLUDE:??_C@_0CA@KOKEKKLM@ga_subway_station_utilization_p?$AA@
 /INCLUDE:??_C@_0CA@LIMDBJJA@g_nd_connection_present_garbage?$AA@
 /INCLUDE:??_C@_0CA@LMALOIB@Current?5thread?5ID?3?5?$CFu?5?$CI0x?$CF08x?$CJ?4?$AA@
+/INCLUDE:??_C@_0CA@NKPHHKOP@Error?5saving?5lot?5configuration?4?$AA@
 /INCLUDE:??_C@_0CA@NLGDAKCL@drivenameforegroundcolorhilited?$AA@
 /INCLUDE:??_C@_0CA@NNELANCN@drivenamebackgroundcolorhilited?$AA@
 /INCLUDE:??_C@_0CA@PCCKBDBN@All?5unspecified?5groups?5showing?5?$AA@
@@ -242,6 +247,7 @@
 /INCLUDE:??_C@_0DH@KEDFDOCD@?$CIDebug?5information?5?$CI?4pdb?5files?$CJ?5@
 /INCLUDE:??_C@_0DI@NDIDLKPM@Unknown?5zodiac?5symbol?5?$CC?$CFs?$CC?5encou@
 /INCLUDE:??_C@_0DI@OCGJDOJB@?8zoom_level?8?5was?5not?5specified?5o@
+/INCLUDE:??_C@_0DJ@COJJFFMD@HKEY_LOCAL_MACHINE?2Software?2Maxi@
 /INCLUDE:??_C@_0DJ@FFLFONEL@?8eventGUID?8?5was?5not?5specified?5or@
 /INCLUDE:??_C@_0DJ@JIPJMBHK@DbgHelp?4dll?5load?5failed?4?5Attempt@
 /INCLUDE:??_C@_0DJ@NNOLPKOO@?$CFs?5?9?9input?5?$CFs?5?9?9output?5?$CFs?4bmp?5?9?9@
@@ -256,6 +262,7 @@
 /INCLUDE:??_C@_0DO@IEPBCLKD@?$CIMinimal?5info?5present?5due?5to?5out@
 /INCLUDE:??_C@_0DP@LGHPNFNJ@This?5lot?5has?5components?5that?5hav@
 /INCLUDE:??_C@_0EA@IFIDKHCD@The?5lot?5you?5are?5trying?5to?5delete@
+/INCLUDE:??_C@_0EA@NFGHEJMC@HKEY_LOCAL_MACHINE?2Software?2Maxi@
 /INCLUDE:??_C@_0EB@HLGIHMGO@?6?6Reason?3?5The?5footprint?5was?5out?5@
 /INCLUDE:??_C@_0ED@NONNPNNA@Failed?5to?5load?5the?5requested?5dll@
 /INCLUDE:??_C@_0EG@HKPPEBJK@QGT?3?$CFu?5MST?3?$CFu?5MTC?3?$CFu?0?5MC1?3?$CFu?5MDC@
@@ -1902,13 +1909,3 @@
 /INCLUDE:?Release@cPersistMgr@@WBA@AEIXZ
 /INCLUDE:?Release@cPieWinB2@@WCCM@AEIXZ
 /INCLUDE:?Release@cPieWinD4@@WCCM@AEIXZ
-/INCLUDE:?Release@cPropMap28@@WBI@AEIXZ
-/INCLUDE:?Release@cRZCOMDllDirector@@W3AEIXZ
-/INCLUDE:?Release@cRZRadio@@W3AEIXZ
-/INCLUDE:?Release@cRZRadio@@WBM@AEIXZ
-/INCLUDE:?Release@cRZRadio@@WCA@AEIXZ
-/INCLUDE:?Release@cRZSchedulerService@@W3AEIXZ
-/INCLUDE:?Release@cRZSchedulerService@@W7AEIXZ
-/INCLUDE:?Release@cRZSystemService@@W3AEIXZ
-/INCLUDE:?Release@cSC424HourClock@@W3AEIXZ
-/INCLUDE:?Release@cSC424HourClock@@W7AEIXZ

@@ -1,0 +1,18 @@
+# COMDATs of src/game/cSC4City/SUB12131530_004593B0_MU.cpp placed at their original addresses (tools/check.py)
+S ??_7cISC4City_00459F30@@6B@ .rdata$00A873C0
+S _gCellsPerUnit .data$00B07F28
+R ??0cIGZUnknown@@QAE@XZ
+R ??_7cIGZUnknown@@6B@
+R ??_7cIGZMessageTarget2_00459F30@@6B@
+R ??_7cIGZSerializable_00459F30@@6B@
+R ??0?$_STLP_alloc_proxy@PADDV?$allocator@D@_STL@@@_STL@@QAE@ABV?$allocator@D@1@PAD@Z
+R ??0?$_String_base@DV?$allocator@D@_STL@@@_STL@@QAE@ABV?$allocator@D@1@@Z
+R ??0?$basic_string@DV?$char_traits@D@_STL@@V?$allocator@D@2@@_STL@@QAE@XZ
+R ??0cRZString@@QAE@XZ
+R ??_7cRZString@@6B@
+R ??1cRZString@@UAE@XZ
+R ??_GcRZString@@UAEPAXI@Z
+R ??_7cSC4City_00459F30@@6BcGZPersistResource_00459F30@@@
+R ??_7cSC4City_00459F30@@6BcIGZSerializable_00459F30@@@
+R ??_7cSC4City_00459F30@@6BcIGZMessageTarget2_00459F30@@@
+R ??_7cSC4City_00459F30@@6BcISC4City_00459F30@@@

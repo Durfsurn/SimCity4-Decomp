@@ -541,7 +541,34 @@ def extra_functions(it, out):
     return None
 
 
+def _text_vas(rels):
+    """(13 Dec, I-21) the code addresses decompiled.txt places from these sources (src/ paths)"""
+    tags = tuple('  src/' + r for r in rels)
+    out = set()
+    for line in open(os.path.join(EP1, 'decompiled.txt')):
+        w = line.split(None, 3)
+        if len(w) > 2 and w[2] == 'text' and line.rstrip().endswith(tags):
+            out.add(w[0].upper())
+    return out
+
+
+def lost_placements(it):
+    """(13 Dec, I-21) a re-registration (merge, `!` replacement) that places fewer functions than
+    the source placed before: an error naming them, unless INTQ_ALLOW_LOSS=1. (A loss leaves the
+    build identical, the scaffold supplies the bytes, so nothing else would notice it.)"""
+    prev = getattr(it, 'prev_text', None)
+    if not prev or os.environ.get('INTQ_ALLOW_LOSS') == '1':
+        return None
+    lost = sorted(prev - _text_vas([it.full]))
+    if lost:
+        return ('LOSS re-registration places %d function(s) fewer than src/%s did: %s '
+                '(work/gx/open_issues.md I-21; INTQ_ALLOW_LOSS=1 accepts)' % (
+                    len(lost), it.old or it.full, ' '.join(lost[:8])))
+    return None
+
+
 def register(it):
+    it.prev_text = _text_vas(sorted(set([it.full, it.old or it.full])))
     for rel in sorted(set([it.full, it.old or it.full])):
         filter_lines(os.path.join(EP1, 'decompiled.txt'), '  src/' + rel)
         filter_lines(os.path.join(EP1, 'symbols_src.txt'), '  # src/' + rel)
@@ -557,6 +584,9 @@ def register(it):
     if m:
         # (a name another file binds elsewhere: rename the declaration)
         return m.group(0)[:200]
+    err = lost_placements(it)
+    if err:
+        return err
     dest = os.path.join(EP1, 'src', it.full)
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     shutil.copy(it.src, dest)
@@ -677,6 +707,7 @@ def register_many(batch):
     t0 = time.time()
     sys.path.insert(0, os.path.join(D, 'tools'))
     for it in batch:
+        it.prev_text = _text_vas(sorted(set([it.full, it.old or it.full])))
         for rel in sorted(set([it.full, it.old or it.full])):
             filter_lines(os.path.join(EP1, 'decompiled.txt'), '  src/' + rel)
             filter_lines(os.path.join(EP1, 'symbols_src.txt'), '  # src/' + rel)
@@ -787,6 +818,9 @@ def register_tail(it, out, refresh=False):
     m = re.search(r'^BINDING CONFLICT .*$', out, re.M)
     if m:
         return m.group(0)[:200]
+    err = lost_placements(it)
+    if err:
+        return err
     dest = os.path.join(EP1, 'src', it.full)
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     shutil.copy(it.src, dest)

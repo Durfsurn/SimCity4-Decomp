@@ -48,6 +48,11 @@ during a long one. Functions get integrated all the time; with a stale checkout
   packet, start file). A lane groups functions with the same kind of
   difference, so a lever that works on one often works on the next: try it
   there first. Work them one at a time and read only the current packet.
+- From a script (Python `subprocess`) on Windows, `./sc4` cannot be started (it is a sh script:
+  WinError 193) and a bare `sc4.cmd` is not found (WinError 2): run
+  `[r'<repo>\venv\Scripts\python.exe', r'<repo>\tools\sc4.py', ...]` or the absolute path of
+  `sc4.cmd`. Long "tried before" notes are cut short in packets: `./sc4 packet <VA> --notes` prints
+  them in full.
 - The **packet** has notes left by earlier attempts, the current best
   draft's diff against the original (with context), and for drafts and rough
   functions the original assembly and Ghidra pseudocode. For near misses it
@@ -78,6 +83,9 @@ during a long one. Functions get integrated all the time; with a stale checkout
   variant as a standalone file to check and submit. `python tools/var.py diff <file> <VA>` shows one function
   side by side. `./sc4 packet <VA>` prepares a packet and start file for any
   function (a caller, a sibling) without taking it from the queues.
+- `./sc4 status-of <VA> [VA ...]` (or a ledger/list file, or `-` for VAs on
+  stdin) prints status (INTEGRATED with its source), size, rel and best file
+  of many functions in one fast call: use it instead of one `packet` per VA.
 - Use repository-relative paths with the Python tools (`.local/work/...`):
   they run on Windows Python, which cannot open `/e/...` paths. Name your
   scratch files with the VA in them (`.local/work/<VA>/<VA>_b.cpp`): `check`
@@ -163,6 +171,8 @@ field. Exit codes: 0 ok, 1 check failed, 2 usage, 3 compile/binding error,
   Write such a helper `static __declspec(noinline)` above its caller (keeps
   cl from inlining it). Helpers that MATCH while the caller does not yet:
   `submit <file> <helper VAs> --with-caller <caller VA>`.
+  File-static DATA (not functions) is fine when the match needs it
+  (`static float k = 0.0625f;`): `check` places it at the original's address.
 - Names of globals and callees do not matter for matching; correct code
   does. Old drafts carry generator scaffolding (`W_prmw<T>`, `W_addr`,
   `char pN[...]` padding, `CONCAT` macros): it only steers the compiler, so

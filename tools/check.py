@@ -146,6 +146,7 @@ def main():
     hinted_idx = set()   # sections placed through @place hints
     weak_names = set()  # weak externals that resolve to this object's code
     drops = set()    # COMDAT functions replaced by the original's copy (absolute symbols)
+    static_drops = {}   # file-static data sections another source places: index -> section
     # code addresses other objects already fill: placed library code and the
     # other decompiled files
     occupied = set()
@@ -169,6 +170,14 @@ def main():
     # in a placed copy to a code COMDAT that would be dropped for another
     # object's code must resolve by name to the address the original calls
     known_at = {}
+    # (13 Dec, I-21) names known only from an absolute symbols.txt binding: such a
+    # binding is often just another file's reference to a COMDAT this very source
+    # placed when it was first registered (e.g. derived advisors binding the
+    # SC4Advisor.cpp STL members). Re-registering the source (a merge or a `!`
+    # replacement) filters its own decompiled.txt and map lines, not those
+    # bindings, so the "library already supplies it" shortcut below would drop
+    # its copies and the code would quietly come from the scaffold again.
+    bound_only = set()
     for path, col in ((os.path.join(ep1, 'place', 'libs', 'defined.txt'), 1),
                       (os.path.join(ep1, 'place', 'libs', 'externs.txt'), 2),
                       (os.path.join(ep1, 'symbols.txt'), 2)):
@@ -176,6 +185,8 @@ def main():
             for line in open(path):
                 w = line.split()
                 if len(w) > col and not w[0].startswith('#') and int(w[0], 16):
+                    if w[col] not in known_at and path.endswith('symbols.txt'):
+                        bound_only.add(w[col])
                     known_at.setdefault(w[col], int(w[0], 16))
     # (and COMDATs other decompiled files place, e.g. a vtable or string literal
     # one file already puts at that address: use that copy, not a second one)
@@ -192,6 +203,7 @@ def main():
                         re.search(r'\$([0-9A-Fa-f]{8})$', w[2])
                     if m:
                         known_at.setdefault(w[1], int(m.group(1), 16))
+                        bound_only.discard(w[1])   # (another source places it: old rule)
 
     def kind_at(t, va):
         """the kind of section the original has at va: a constant the
@@ -201,11 +213,32 @@ def main():
             return t.kind
         for name, sva, vsize, raw, rsize in img.secs:
             if sva <= va < sva + vsize:
+                if name == '.data1' and t.name == '.data1':
+                    return 'data1'      # (an Intel C++ jump table, see above)
                 if name == '.rdata':
                     return 'rdata'
                 if name == '.data':
                     return 'data' if va < sva + rsize else 'bss'
         return t.kind
+
+    def static_data_problem(t, tva, overlap=True):
+        """None if non-COMDAT data section t (file statics) may be placed at tva, else why not"""
+        if t.is_code or any(s2.external for s2 in t.symbols):
+            return 'not a section of file statics only; avoid file-level statics'
+        if not re.match(r'\.(data|rdata|bss)(\$|$)', t.name):
+            return 'section kind not supported; avoid file-level statics'
+        k = kind_at(t, tva)
+        if (t.kind == 'bss') != (k == 'bss') or k not in ('data', 'rdata', 'bss'):
+            return 'the original keeps it in %s, the object in %s' % (k, t.kind)
+        end = tva + t.size
+        if not overlap:
+            return None
+        for a, n in occupied_data.items():
+            if a < end and tva < a + n:
+                return 'its range 0x%08X-0x%08X overlaps data another source places at 0x%08X' % (tva, end, a)
+        if any(tva <= a < end for a in occupied):
+            return 'its range 0x%08X-0x%08X overlaps placed code' % (tva, end)
+        return None
 
     def misbinds(t, tva):
         """True if a call in code COMDAT t, placed at tva, goes to a select-any
@@ -302,6 +335,7 @@ def main():
         # code they point to) are placed at the address the original uses
         problem = None
         new_bind, new_place, new_drop = {}, {}, set()
+        new_sdrop = {}
         ref_target = {}
         work = [(sec, va)]
         while work and not problem:
@@ -352,17 +386,44 @@ def main():
                     if int(tm.group(1), 16) != tva:
                         problem = 'calls %s at 0x%08X, but it is placed at %s' % (sym.name, tva, tm.group(1))
                     continue
-                if not t.is_comdat:
-                    problem = 'uses non-COMDAT %s (%s); avoid file-level statics' % (sym.name, t.name)
-                    break
+                if not t.is_comdat and not (t.name == '.data1' and not t.is_code
+                                            and not any(s2.external for s2 in t.symbols)):
+                    # (pr23: Intel C++ puts a switch's jump table in the object's
+                    # plain .data1 section, symbol-less: placed by section name
+                    # and position, "S .data1~k .data1$<VA>", once its bytes and
+                    # relocations match the original there)
+                    # (13 Dec, I-18b) file-static data: a translation unit's statics
+                    # and constants (`static float k = 0.0625f;`, static tables,
+                    # $SG literals) share its plain .data/.rdata/.bss section,
+                    # which has no external symbol. Placed as a whole like a COMDAT
+                    # ("S <static name> .data$<VA>"): the address comes from the
+                    # original code's operand, every reference must agree on it,
+                    # and the bytes (zero for .bss) must equal the original's there.
+                    sd = static_data_problem(t, tva)
+                    if sd and t.size <= occupied_data.get(tva, -1) and sym.value == 0 and \
+                            len(t.symbols) == 1 and data_matches(img, t, tva) and \
+                            not static_data_problem(t, tva, overlap=False):
+                        # another source already places this static's copy there
+                        # (a sibling function's file): use that copy through a
+                        # per-address alias (objplace R, then N), like a COMDAT
+                        alias = '%s$%08X' % (sym.name, tva)
+                        new_bind[alias] = (target, 'D')
+                        alias_renames.append((sym.name, alias))
+                        new_drop.add(sym.name)
+                        new_sdrop[t.index] = t
+                        continue
+                    if sd:
+                        problem = 'uses non-COMDAT %s (%s): %s' % (sym.name, t.name, sd)
+                        break
                 key = t.index
                 if key in placements or key in new_place:
                     if placements.get(key, new_place.get(key))[0] != tva:
                         problem = '%s needed at two addresses' % sym.name
                     continue
-                if t.comdat_sel == 2 and known_at.get(t.label()) == tva:
+                if t.comdat_sel == 2 and known_at.get(t.label()) == tva and t.label() not in bound_only:
                     # the library placement already supplies this very COMDAT
                     # there (e.g. STLport's _Stl_prime table): use that copy
+                    # (not for a name only a symbols.txt binding puts there: I-21)
                     new_bind[sym.name] = (target, 'F' if typ == coff.REL_REL32 else 'D')
                     new_drop.add(sym.name)
                     continue
@@ -415,6 +476,7 @@ def main():
             print('UNPLACED %08X %4d %s: %s' % (va, len(sec.data), label, problem))
             continue
         drops.update(new_drop)
+        static_drops.update(new_sdrop)
         for name, b in new_bind.items():
             prev = bindings.get(name)
             if prev and prev != b:
@@ -497,7 +559,7 @@ def main():
             print('CONFLICT %s: placed at 0x%08X, but code here calls it at 0x%08X' % (t.label(), tva, b[0]))
     print('== %d matched, %d different' % (len(matched) + n_hinted, len(failed)))
     for key, (tva, t) in sorted(placements.items(), key=lambda x: x[1][0]):
-        print('PLACE %08X %4d %-5s %s' % (tva, t.size, t.kind, t.label()))
+        print('PLACE %08X %4d %-5s %s' % (tva, t.size, 'data1' if kind_at(t, tva) == 'data1' else t.kind, t.label()))
         if t.label() == t.name:
             # no symbol: placed as the k-th section of that name (see --place),
             # so sections of this name must keep their relative order
@@ -563,7 +625,7 @@ def main():
             with open(ph_path, 'a', newline='\n') as f:
                 f.writelines(ph)
             print('%d placeholder symbols' % len(ph))
-    prefix = {'text': '.text', 'rdata': '.rdata', 'data': '.data', 'bss': '.bss'}
+    prefix = {'text': '.text', 'rdata': '.rdata', 'data': '.data', 'bss': '.bss', 'data1': '.data1'}
     # a placed COMDAT whose name the placed libraries reference at another
     # address (two different copies of one template instance in the original)
     # stays local to this object, so their references keep the other copy
@@ -646,7 +708,11 @@ def main():
                     same = sorted(s.index for s in obj.sections if s.name == t.name)
                     label = '%s~%d' % (t.name, same.index(t.index) + 1)
                 f.write('S %s %s$%08X\n' % (label, prefix[kind_at(t, tva)], tva))
-                if t.label() in localized:
+                if t.label() in localized or (not t.is_comdat and label == t.label()
+                                              and not any(s2.external for s2 in t.symbols)):
+                    # (I-18b: a file static's name is local to this object: the L
+                    # line keeps mkincludes from writing /INCLUDE for it and other
+                    # sources' checks from taking it for a global placed here)
                     f.write('L %s\n' % t.label())
                 if t.index in hinted_idx and tva not in kept_at:
                     kept_at.add(tva)   # (one per address: the original folded the rest)
@@ -680,6 +746,9 @@ def main():
                 name = t.label()
                 if t.comdat_sel == 2 and t.index not in placements and (name in libdefs or name in drops):
                     f.write('R %s\n' % name)
+            for key, t in sorted(static_drops.items()):
+                if key not in placements:
+                    f.write('R %s\n' % t.label())
             # (after R, which leaves the name undefined: N renames undefined symbols)
             for name, alias in sorted(set(alias_renames)):
                 if alias in bindings:

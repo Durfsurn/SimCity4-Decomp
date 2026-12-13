@@ -1,0 +1,559 @@
+va	size	diff_lines	primary	tags	stl	best_file	region	tier	templates	diff
+007FC480	40		clone_shape	rough		dec/d28_007F8340_nm.cpp	game	shape	007FB680:40:src/game/_unsorted/SUB12012016_007FB680_MU.cpp	disp 0x35->0x39 x2; disp 0x5C->0x60; disp 0x60->0x64; disp 0x64->0x68; disp 0x34->0x38
+007A12D0	53		clone_shape	near		dec/gm365_007A12D0.cpp	game	shape	0079FB90:53:src/game/cSC4WinMapView/GM1611_0079FB90_MU.cpp 00556380:62:src/game/cSC4TrailerVehicle/GM1734_00556380_MU.cpp	disp 0x10->0x1C; disp 0x14->0x20; imm 0xC->0x18; call 0051CA60->005BFE60 ?FUN_005bfe60@@YIXPAHHPAI1IID@Z
+00852090	325		clone_shape	near		dec/sub12121142_00852090_nm.cpp	game	shape	0083B060:325:src/game/_unsorted/SUB12121142_0083B060_MU.cpp	imm 0x5->0x4 x3; imm 0x1F->0xF x2; imm 0x3E0->0xF00 x2; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0x3->0x4; imm 0x6->0xC; imm 0x9->0x8; disp -0x8000->-0x1000; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+008529E0	339		clone_shape	near		dec/sub12121142_008529E0_nm.cpp	game	shape	0083B9B0:339:src/game/_unsorted/SUB12110016_0083B9B0_M.cpp	imm 0x5->0x4 x3; imm 0x3E0->0xF00 x2; imm 0x1F->0xF x2; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0x6->0xC; imm 0x3->0x4; imm 0x9->0x8; disp -0x8000->-0x1000; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+00852F30	356		clone_shape	near		dec/sub12121142_00852F30_nm.cpp	game	shape	0083BF00:356:src/game/_unsorted/SUB12121142_0083BF00_MU.cpp	imm 0x5->0x4 x3; imm 0x3E0->0xF00 x2; imm 0x1F->0xF x2; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0x6->0xC; imm 0x3->0x4; imm 0x9->0x8; disp -0x8000->-0x1000; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+005403B0	28		clone_near	near		dec/d26_00540160_nm.cpp	game	near	006C2130:27:src/game/cSC4Lot/M27_006C2080.cpp 006C21C0:27:src/game/cSC4Lot/M27_006C2080.cpp 006C2230:27:src/game/cSC4Lot/M27_006C2080.cpp	1 instr differ in shape; disp 0x79->0x30 x2; imm 0x40->0x1; imm 0xBF->0xFE
+00804A60	83		clone_near	draft		dec/ac2_00804A60.cpp	game	near	008048D0:84:src/game/_unsorted/SUB12081157_008048D0_MU.cpp	1 instr differ in shape; call 008045B0->00616490 @FUN_00616490@4
+00793ED0	92		clone_near	near,issued		dec/sub12101000_00793ED0_nm.cpp	game	near	00793080:88:src/game/cSC4WinAdviceList/PRM_00793080_MU.cpp	2 instr differ in shape; imm 0xCA1492A2->0xCA5D3290; disp 0xD8->0xE0
+00862A60	129		clone_near	near,issued		dec/sub12090937_00862A60_nm.cpp	game	near	008641F0:126:src/game/_unsorted/SUB12110211_008641F0_MU.cpp	5 instr differ in shape
+00669470	163		clone_near	near		dec/gm1046_00669470.cpp	game	near	0067C380:161:src/game/cSCResExemplar/GM1342_0067C380_MU.cpp	4 instr differ in shape
+008517A0	183		clone_near	near		dec/sub12121206_008517A0_nm.cpp	game	near	00844720:178:src/game/_unsorted/SUB12110815_00844720_M.cpp	3 instr differ in shape; imm 0x7E0->0xF00 x2; imm 0x1F->0xF x2; imm 0x1B->0x1C; imm 0x3->0x4; imm 0xF800->0xF0; imm 0xFFFFF800->0xF0; call 00845450->0084BD40
+00728000	288		clone_near	near,issued		dec/co_00728000_1.cpp	game	near	005E0700:288:src/game/std/GM299_005E0700_M.cpp	4 instr differ in shape; call 00637E20->007266F0 ?FUN_007266f0@@YAXPAI00@Z x2; call 005DEBB0->007D2A50 x2; call 00725810->00725860 ?FUN_00725860@@YAXHHPAI@Z; call 004AE420->004BDEC0 ?FUN_004bdec0@@YAXPAIH0@Z; call 00638C60->004F5D50 ?FUN_004f5d50@@YIXPAHHIPAIIID@Z
+0084C130	319		clone_near	near		dec/sub12121142_0084C130_nm.cpp	game	near	0083AB80:319:src/game/_unsorted/SUB12110016_0083AB80_M.cpp	4 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x1F->0xF x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0x6->0x3; imm 0x3->0x1; imm 0x3E0->0xF00; disp -0x8000->-0x1000; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; disp 0x4010->0x808; imm 0x7C00->0xF00; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+0084DFC0	319		clone_near	near		dec/sub12121142_0084DFC0_nm.cpp	game	near	0083AB80:319:src/game/_unsorted/SUB12110016_0083AB80_M.cpp	4 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x1F->0xF x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0x6->0x4; imm 0x3->0x1; imm 0x3E0->0xF00; disp -0x8000->-0x1000; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; disp 0x4010->0x808; imm 0x7C00->0xF00; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+00851BB0	319		clone_near	near		dec/sub12121142_00851BB0_nm.cpp	game	near	0083AB80:319:src/game/_unsorted/SUB12110016_0083AB80_M.cpp	3 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x1F->0xF x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0x6->0xC; imm 0x3->0x4; imm 0x3E0->0xF00; disp -0x8000->-0x1000; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; disp 0x4010->0x808; imm 0x7C00->0xF00; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+0084C650	325		clone_near	near		dec/sub12121142_0084C650_nm.cpp	game	near	0083B060:325:src/game/_unsorted/SUB12121142_0083B060_MU.cpp	2 instr differ in shape; imm 0x5->0x4 x3; imm 0x1F->0xF x2; imm 0x3E0->0xF00 x2; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0x3->0x1; imm 0x6->0x3; imm 0x9->0x2; disp -0x8000->-0x1000; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000; imm 0x4->0x2
+0084E500	325		clone_near	near		dec/sub12121142_0084E500_nm.cpp	game	near	0083B060:325:src/game/_unsorted/SUB12121142_0083B060_MU.cpp	2 instr differ in shape; imm 0x5->0x4 x3; imm 0x1F->0xF x2; imm 0x3E0->0xF00 x2; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0x3->0x1; imm 0x6->0x4; imm 0x9->0x3; disp -0x8000->-0x1000; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000; imm 0x4->0x2
+0084D040	339		clone_near	near		dec/sub12121142_0084D040_nm.cpp	game	near	0083B9B0:339:src/game/_unsorted/SUB12110016_0083B9B0_M.cpp	1 instr differ in shape; imm 0x5->0x4 x3; imm 0x3E0->0xF00 x2; imm 0x1F->0xF x2; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0xFFFFFF->0x7FFF; imm 0x6->0x3; imm 0x3->0x1; imm 0x9->0x2; disp -0x8000->-0x1000; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+0084EF20	339		clone_near	near		dec/sub12121142_0084EF20_nm.cpp	game	near	0083B9B0:339:src/game/_unsorted/SUB12110016_0083B9B0_M.cpp	1 instr differ in shape; imm 0x5->0x4 x3; imm 0x3E0->0xF00 x2; imm 0x1F->0xF x2; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0xFFFFFF->0xFFFF; imm 0x6->0x4; imm 0x3->0x1; imm 0x9->0x3; disp -0x8000->-0x1000; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+00670300	366		clone_near	near,issued		dec/gm1746_00670300_nm.cpp	game	near	00670010:366:src/game/_unsorted/GM279_00670010_M.cpp 0066FEA0:368:src/game/_unsorted/GM279_0066FEA0_M.cpp 0066FD30:366:src/game/_unsorted/GM279_0066FD30_M.cpp	6 instr differ in shape; call 009EF84A->00910991 x2
+005FA520	17		clone_similar	near		dec/prmb_005FA520.cpp	game	similar	008C5350:12:src/game/_unsorted/LuaStateStatics.cpp	ratio 0.91, 6 vs 5 instr: insert 1; call 008C8370->005FA340 ?FUN_005fa340@@YAXPAUArgJ@@@Z
+006C6CA0	79		clone_similar	draft,issued		dec/gm1529_006C6CA0.cpp	game	similar	00475F70:82:src/game/std/SUB11301925_00475F70_M.cpp	4 instr differ in shape; imm 0x14->0xC
+00579AE0	88		clone_similar	near		dec/gm1258_00579AE0.cpp	game	similar	0057EDF0:66:src/game/cSC4DisasterInstanceToxic/GM1187_0057EDF0_M.cpp 0057FE00:66:src/game/cSC4DisasterInstanceVolcano/GM1187_0057FE00_M.cpp	ratio 0.86, 24 vs 20 instr: insert 4, replace 1; imm 0x28->0x2C; disp 0x8->0x24; disp 0x24->0x28; 5 global addr
+00805390	88		clone_similar	rough		dec/vc2_00805390.cpp	game	similar	00662B80:82:src/game/std/GM1304_00662B80_M.cpp	ratio 0.88, 34 vs 32 instr: insert 3, replace 3; imm 0x28->0x30
+005BE1E0	91		clone_similar	near		dec/gm1196_005BE1E0.cpp	game	similar	005C87A0:91:src/game/std/SUB12110049_005C87A0_MU.cpp 0076D370:91:src/game/cSC4GraphsViewWinProc/GM1711_0076D370_MU.cpp	14 instr differ in shape; call 005C8730->005BE170 @FUN_005be170@16; disp 0x8->0xC
+005ABDC0	99		clone_similar	near		dec/gm1187_005ABDC0.cpp	game	similar	005C87A0:91:src/game/std/SUB12110049_005C87A0_MU.cpp 0076D370:91:src/game/cSC4GraphsViewWinProc/GM1711_0076D370_MU.cpp	ratio 0.91, 29 vs 28 instr: insert 1, replace 2; imm 0x14->0x18 x2; disp 0x1C->0x20 x2; imm 0x0->0xFFFFFFFF; call 005C8730->005ABD50 ?FUN_005abd50@@YIXPAHHII@Z
+00862690	104		clone_similar	near,issued		dec/sub12090937_00862690_nm.cpp	game	similar	0085F9E0:114:src/game/_unsorted/SUB12090937_0085F9E0_MU.cpp	ratio 0.86, 40 vs 44 instr: insert 1, replace 8; identical up to relocations
+00802B90	111		clone_similar	draft		dec/ac2_00802B90.cpp	game	similar	007C3D50:92:src/game/cSC43DRender/GM1263_007C3D50_M.cpp	ratio 0.87, 29 vs 24 instr: insert 4, replace 2; disp 0x1C->0x14 x2; disp 0x20->0x18 x2; disp 0x24->0x1C x2; disp 0x28->0x20 x2; disp 0x2C->0x24 x2; disp 0x30->0x28 x2; disp 0x4->0x6; 6 global addr
+0079B6B0	119		clone_similar	near		dec/gm1276_0079B6B0.cpp	game	similar	00812840:94:src/game/_unsorted/GM1256_00812840_M.cpp 008B5E70:94:src/game/cISC4MySimPool/LuaDbgVec80.cpp	ratio 0.88, 40 vs 33 instr: insert 5, replace 3; disp 0xC->0x8 x2; disp 0x10->0xC x2; disp 0x14->0x10 x2; disp 0x20->0x1C x2; disp 0x24->0x20 x2; disp 0x28->0x24 x2; disp 0x8->0x4; disp 0x18->0x14; disp 0x2C->0x34
+00862850	129		clone_similar	near		dec/sub12090937_00862850_nm.cpp	game	similar	00863FD0:128:src/game/_unsorted/SUB12090937_00863FD0_MU.cpp	5 instr differ in shape
+008284F0	133		clone_similar	draft		dec/sub12121142_008284F0_nm.cpp	game	similar	00828C20:133:src/game/_unsorted/SUB12121142_00828C20_MU.cpp	8 instr differ in shape; imm 0xC->0x6; imm 0xF00->0x3E0; imm 0xF->0x1F
+0066ECF0	139		clone_similar	draft,issued		dec/gm1086_0066ECF0.cpp	game	similar	006AAF80:123:src/game/std/GM264_006AAF80_M.cpp 0040FD10:123:src/game/std/GM264_0040FD10_M.cpp	ratio 0.95, 52 vs 49 instr: insert 3, replace 1; imm 0x10->0x14 x3; disp 0x20->0x24 x3; disp 0xC->0x10; disp 0x28->0x2C; disp 0x24->0x28; call 006AA7B0->0066E660 @FUN_0066e660@20; imm 0x18->0x14; disp 0x18->0x14
+0085EA30	146		clone_similar	rough		dec/sub12090937_0085EA30_nm.cpp	game	similar	008604E0:156:src/game/_unsorted/SUB12090937_008604E0_MU.cpp	ratio 0.86, 55 vs 57 instr: delete 1, insert 1, replace 8; imm 0xF->0x4
+00862E70	146		clone_similar	near,issued		dec/sub12090937_00862E70_nm.cpp	game	similar	008604E0:156:src/game/_unsorted/SUB12090937_008604E0_MU.cpp	ratio 0.91, 55 vs 57 instr: delete 3, replace 4; imm 0x7FFF->0xFFFFFF
+00844680	154		clone_similar	near		dec/sub12121206_00844680_nm.cpp	game	similar	00851700:159:src/game/_unsorted/SUB12110049_00851700_M.cpp	8 instr differ in shape; imm 0xF00->0x7E0 x2; imm 0xC->0x5
+0082CF40	156		clone_similar	near,issued		dec/gm1767_0082CF40.cpp	game	similar	009320D0:154:src/game/std/SpanListReserve.cpp	ratio 0.85, 66 vs 65 instr: insert 1, replace 9; imm 0x3->0x2 x3; disp 0x18->0x1C; call 00931FF0->0048C980 ?FUN_0048c980@@YAXPAIH0@Z; imm 0x10->0x14
+0083A6D0	159		clone_similar	draft		dec/sub12121142_0083A6D0_nm.cpp	game	similar	00851700:159:src/game/_unsorted/SUB12110049_00851700_M.cpp	8 instr differ in shape; imm 0xF00->0x3E0 x2; imm 0xC->0x6
+00827CE0	164		clone_similar	rough		dec/sub12121142_00827CE0_nm.cpp	game	similar	008280E0:159:src/game/_unsorted/SUB12121142_008280E0_MU.cpp	ratio 0.94, 56 vs 55 instr: delete 2, insert 3, replace 1; imm 0x5->0x6; imm 0x8->0x9; imm 0x7E0->0x3E0; imm 0xF800->0x7C00; imm 0xF800->0xFC00
+00828580	164		clone_similar	near		dec/sub12121142_00828580_nm.cpp	game	similar	008280E0:159:src/game/_unsorted/SUB12121142_008280E0_MU.cpp	7 instr differ in shape; imm 0x5->0x6; imm 0xF800->0x7C00
+0085B9A0	172		clone_similar	rough		dec/gxs_0085B9A0_nm.c	game	similar	0085CC00:172:src/game/_unsorted/SUB12112103_00862DC0_M.cpp	6 instr differ in shape
+00863830	176		clone_similar	rough		dec/gxs_00863310_nm.c	game	similar	008638E0:173:src/game/_unsorted/SUB12112103_00862DC0_M.cpp	ratio 0.85, 59 vs 58 instr: replace 9; identical up to relocations
+008452B0	180		clone_similar	near		dec/sub12121206_008452B0_nm.cpp	game	similar	008524C0:185:src/game/_unsorted/SUB12110049_008524C0_M.cpp	12 instr differ in shape; imm 0xC->0x5; imm 0xF0->0xF800; imm 0xF00->0x7E0
+0083A770	185		clone_similar	near		dec/sub12121206_0083A770_nm.cpp	game	similar	00844720:178:src/game/_unsorted/SUB12110815_00844720_M.cpp	12 instr differ in shape; imm 0x5->0x3; imm 0x7E0->0x1F; call 00845450->0083C490
+0083B490	185		clone_similar	near		dec/sub12121142_0083B490_nm.cpp	game	similar	008524C0:185:src/game/_unsorted/SUB12110049_008524C0_M.cpp	13 instr differ in shape; imm 0xC->0x6
+0084BC70	196		clone_similar	near		dec/sub12121206_0084BC70_nm.cpp	game	similar	00836B80:187:src/game/_unsorted/SUB12110211_00836B80_M.cpp	ratio 0.91, 66 vs 63 instr: delete 1, insert 2, replace 5; imm 0x7C00->0xF x2; imm 0x3E0->0xF00 x2; imm 0x1B->0x1C; imm 0x1->0x3; imm 0x1F->0xF0; disp -0x8000->-0x1000; call 0083C490->0084BD40
+0084DB50	196		clone_similar	near		dec/sub12121206_0084DB50_nm.cpp	game	similar	00836B80:187:src/game/_unsorted/SUB12110211_00836B80_M.cpp	ratio 0.91, 66 vs 63 instr: delete 1, insert 2, replace 5; imm 0x7C00->0xF x2; imm 0x3E0->0xF00 x2; imm 0x1B->0x1C; imm 0x1->0x4; imm 0x1F->0xF0; disp -0x8000->-0x1000; call 0083C490->0084BD40
+0084FDC0	208		clone_similar	near		dec/sub12121142_0084FDC0_nm.cpp	game	similar	00838D90:208:src/game/_unsorted/SUB12110049_00838D90_M.cpp	9 instr differ in shape; imm 0x7C00->0xF000 x2; imm 0x6->0xC; imm 0x3E0->0xF00; imm 0x9->0x10; imm 0x1F->0xF
+0080B830	215		clone_similar	rough		dec/prmb_0080B830.cpp	game	similar	0080B910:214:src/game/nS3D/GM1710_0080B910_MU.cpp 0080BAD0:214:src/game/nS3D/GM1710_0080BAD0_MU.cpp	ratio 0.87, 75 vs 74 instr: delete 5, insert 6, replace 4; disp 0x8->0x4 x5; disp 0x4->0x8 x2; disp 0xC->0x14; disp 0x18->0x20; imm 0x41->0x5; disp 0x14->0xC; disp 0x20->0x18; disp 0x10->0xC; disp 0x1C->0x18; disp 0x14->0x10; disp 0x20->0x1C
+0080B9F0	215		clone_similar	rough		dec/prmb_0080B9F0.cpp	game	similar	0080BAD0:214:src/game/nS3D/GM1710_0080BAD0_MU.cpp 0080B910:214:src/game/nS3D/GM1710_0080B910_MU.cpp	ratio 0.87, 75 vs 74 instr: delete 5, insert 6, replace 4; disp 0x8->0x4 x4; disp 0x4->0x8 x2; disp 0x4->0x1C; disp 0x8->0x20; imm 0x41->0x5; disp 0x1C->0x4; disp 0x20->0x8; disp 0x10->0x4; disp 0x14->0x8; disp 0x18->0xC; disp 0x1C->0x10; disp 0x20->0x14
+008553E0	218		clone_similar	rough		dec/gxs_008553E0_nm.c	game	similar	00855270:166:src/game/_unsorted/SUB12081157_00855270_MU.cpp	ratio 0.87, 73 vs 60 instr: insert 1, replace 14; identical up to relocations
+0084CB80	225		clone_similar	near		dec/sub12121206_0084CB80_nm.cpp	game	similar	00837A50:216:src/game/_unsorted/SUB12110211_00837A50_M.cpp	ratio 0.88, 74 vs 71 instr: delete 1, insert 2, replace 7; imm 0x3E0->0xF00 x2; imm 0x1B->0x1C; imm 0xFFFF->0x7FFF; imm 0x1->0x3; imm 0x7C00->0xF0; imm 0x1F->0xF; call 0083C490->0084BD40
+0084EA40	225		clone_similar	near		dec/sub12121206_0084EA40_nm.cpp	game	similar	00837A50:216:src/game/_unsorted/SUB12110211_00837A50_M.cpp	ratio 0.88, 74 vs 71 instr: delete 1, insert 2, replace 7; imm 0x3E0->0xF00 x2; imm 0x1B->0x1C; imm 0x1->0x4; imm 0x7C00->0xF0; imm 0x1F->0xF; call 0083C490->0084BD40
+00693EC0	229		clone_similar	near,issued		dec/gm1785_00693EC0_nm.cpp	game	similar	004712E0:212:src/game/std/SUB12110049_004712E0_M.cpp	ratio 0.89, 88 vs 81 instr: insert 7, replace 6; call 004702B0->00692E80 _FUN_00692e80; imm 0x10->0x1C
+00850890	254		clone_similar	near		dec/sub12121206_00850890_nm.cpp	game	similar	00839860:254:src/game/_unsorted/SUB12110815_00839860_M.cpp	16 instr differ in shape; imm 0x1B->0x1C; imm 0x1F->0xF; imm 0x7C00->0xF0; call 0083C490->0084BD40
+008572D0	264		clone_similar	rough		dec/prmb_008572D0.c	game	similar	00857100:200:src/game/_unsorted/SUB12071742_00857100_MU.cpp	ratio 0.85, 85 vs 72 instr: delete 1, insert 14, replace 4; disp 0x18->0x1C x2; disp 0x40->0x44 x2; disp 0x24->0x28; disp 0x20->0x24; disp 0x50->0x54; disp 0x54->0x58; disp 0x38->0x3C; disp 0x44->0x48; disp 0x3C->0x40; disp 0x1C->0x20
+00806090	277		clone_similar	scaffold			game	similar	005A4820:283:src/game/std/GM1786_005A4820_M.cpp	ratio 0.94, 106 vs 107 instr: delete 1, replace 6; disp 0x18->0x1C x2; disp 0x28->0x24 x2; call 00586BF0->00804340 ?G190_F_00804340@@YAPAUG190_S_00804340@@ x2; call 005A3D60->00804A20 ?G103U_00804A20@@YAXPAUG103U_List_00804A x2; disp 0x24->0x20 x2; disp 0x2C->0x30; call 00586E30->00804AC0 ?F_00586CF0_00804AC0@@YAPAPAUG319O_00804; call 00586C30->00804370; disp 0x24->0x28; call 005B1C80->0061649 ...
+00805270	278		clone_similar	scaffold			game	similar	005A4820:283:src/game/std/GM1786_005A4820_M.cpp	ratio 0.94, 106 vs 107 instr: delete 1, replace 6; disp 0x18->0x1C x2; disp 0x28->0x24 x2; call 00586BF0->008043A0 ?G190_F_008043A0@@YAPAUG190_S_008043A0@@ x2; call 005A3D60->00804800 x2; disp 0x24->0x20 x2; disp 0x2C->0x30; call 00586E30->00804730; call 00586C30->008043D0; disp 0x24->0x28; call 005B1C80->008045B0 ?FUN_008045b0@@YIFH@Z; call 00588190->00804FD0
+00857B40	278		clone_similar	near		dec/prmb_00857B40.c	game	similar	00857960:217:src/game/_unsorted/SUB12090937_00857960_MU.cpp	ratio 0.85, 87 vs 73 instr: insert 3, replace 17; disp 0x14->0x18 x3; disp 0x54->0x58 x2; disp 0xC->0x10; disp 0x20->0x24; disp 0x1C->0x20; disp 0x58->0x5C; disp 0x50->0x54; disp 0x34->0x38; disp 0x38->0x3C; disp 0x4C->0x50; disp 0x64->0x68; disp 0x18->0x1C
+00857F90	280		clone_similar	rough		dec/prmb_00857F90.c	game	similar	00857D80:216:src/game/_unsorted/SUB12090937_00857D80_MU.cpp	ratio 0.85, 90 vs 77 instr: insert 1, replace 18; disp 0x18->0x1C x2; disp 0x40->0x44 x2; disp 0x24->0x28; disp 0x20->0x24; disp 0x50->0x54; disp 0x54->0x58; disp 0x38->0x3C; disp 0x44->0x48; disp 0x3C->0x40; disp 0x68->0x6C; disp 0x1C->0x20
+00462170	289		clone_similar	draft,issued		dec/gm1475_00462170.cpp	game	similar	004629B0:294:src/game/cV304/SUB12040549_004629B0_MU.cpp	ratio 0.87, 115 vs 113 instr: replace 16; imm 0x2->0x1 x2; call 00462D10->004622A0 ?FUN_004622a0@@YAXHHPAG@Z x2; imm 0x4->0x2 x2; call 004186F0->00465890; call 0051CA60->004622D0 ?Ovf@G259V_004622D0@@QAEXPAFABFHI_N@Z
+00465760	289		clone_similar	draft,issued		dec/gm1475_00465760.cpp	game	similar	004629B0:294:src/game/cV304/SUB12040549_004629B0_MU.cpp	ratio 0.87, 115 vs 113 instr: replace 16; imm 0x2->0x1 x2; call 00462D10->004622A0 ?FUN_004622a0@@YAXHHPAG@Z x2; imm 0x4->0x2 x2; call 004186F0->00465890; call 0051CA60->004658B0 @FUN_004658b0@28
+0075BBE0	292		clone_similar	near,issued		dec/sub12030252_0075BBE0_nm.cpp	game	similar	00700200:289:src/game/std/SUB12110049_00700200_M.cpp 0051A7D0:289:src/game/std/GM1745_0051A7D0_M.cpp	43 instr differ in shape; call 006FCC10->0075AEC0 ?Ctor@P317@@QAEPAU1@PAPAU1@@Z; call 006FCE10->0075B170 ?G325Fn_0075B170@@YAPAIPAI00@Z; call 006FBA70->0075AFD0 _FUN_0075afd0; call 006FCC50->0075AF00 _FUN_0075af00; call 006FE720->0075B340 ?Ovf@G315_V@@QAEXPAPAUG315_N@@ABQAU2@HI_
+0083EC90	298		clone_similar	near		dec/sub12121206_0083EC90_nm.cpp	game	similar	00843550:282:src/game/_unsorted/SUB12110049_00843550_M.cpp	ratio 0.93, 91 vs 86 instr: replace 9; imm 0xFFFF->0xFFFFFF
+004F63B0	318		clone_similar	near,issued		dec/sub12110211_004F63B0_nm.cpp	game	similar	007D5C20:318:src/game/std/SUB12071201_007D5C20_M.cpp	17 instr differ in shape
+0084A170	334		clone_similar	near		dec/sub12121142_0084A170_nm.cpp	game	similar	00838E60:335:src/game/_unsorted/SUB12110016_00838E60_M.cpp	ratio 0.89, 101 vs 100 instr: delete 4, insert 8, replace 8; imm 0x3E0->0xF0 x3; imm 0x5->0x4 x3; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0x10->0xF; imm 0x9->0x3; imm 0x3->0x1; imm 0x1F->0xF; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; disp 0x4010->0x808; imm 0x7C00->0xF00; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+0084FE90	335		clone_similar	near		dec/sub12121142_0084FE90_nm.cpp	game	similar	00838E60:335:src/game/_unsorted/SUB12110016_00838E60_M.cpp	14 instr differ in shape; imm 0x5->0x4 x3; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0x3E0->0xF00; imm 0x8000->0xFFFFF000; imm 0x7C00->0xF0; imm 0x1F->0xF; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; disp 0x4010->0x808; imm 0x7C00->0xF00; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+0084B110	352		clone_similar	near		dec/sub12121142_0084B110_nm.cpp	game	similar	00839CF0:353:src/game/_unsorted/SUB12110016_00839CF0_M.cpp	ratio 0.88, 106 vs 105 instr: delete 4, insert 8, replace 7; imm 0x7C00->0xF00 x3; imm 0x5->0x4 x3; imm 0x8000->0xF000 x2; imm 0x1F->0xF x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0xFFFFFF->0x7FFF; imm 0x10->0xF; imm 0x9->0x3; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; disp 0x4010->0x808; imm 0xF83E0->0xF0F0
+00850D20	353		clone_similar	near		dec/sub12121142_00850D20_nm.cpp	game	similar	00839CF0:353:src/game/_unsorted/SUB12110016_00839CF0_M.cpp	16 instr differ in shape; imm 0x5->0x4 x3; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0x7C00->0xF0; imm 0x1F->0xF; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+0084A6D0	364		clone_similar	near		dec/sub12121142_0084A6D0_nm.cpp	game	similar	00839350:365:src/game/_unsorted/SUB12110049_00839350_M.cpp	ratio 0.88, 109 vs 108 instr: delete 6, insert 8, replace 6; imm 0x5->0x4 x3; imm 0x1F->0xF x2; imm 0x7C00->0xF00 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0x10->0xF; imm 0x8000->0x1; imm 0x3->0x1; imm 0x9->0x3; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000; imm 0x4->0x2
+00850380	365		clone_similar	near		dec/sub12121206_00850380_nm.cpp	game	similar	00839350:365:src/game/_unsorted/SUB12110049_00839350_M.cpp	13 instr differ in shape; imm 0x5->0x4 x3; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0x9->0x8; imm 0x3E0->0xF00; imm 0x7C00->0xF0; imm 0x1F->0xF; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; disp 0x4010->0x808; imm 0x7C00->0xF00; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+0084D5D0	366		clone_similar	near		dec/sub12121142_0084D5D0_nm.cpp	game	similar	0083BF00:356:src/game/_unsorted/SUB12121142_0083BF00_MU.cpp	ratio 0.93, 109 vs 106 instr: insert 3, replace 6; imm 0x5->0x4 x3; imm 0x3E0->0xF00 x2; imm 0x1F->0xF x2; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0xFFFFFF->0x7FFF; imm 0x6->0x3; imm 0x3->0x1; imm 0x9->0x2; disp -0x8000->-0x1000; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0-> ...
+0084F4E0	366		clone_similar	near		dec/sub12121142_0084F4E0_nm.cpp	game	similar	0083BF00:356:src/game/_unsorted/SUB12121142_0083BF00_MU.cpp	ratio 0.93, 109 vs 106 instr: insert 3, replace 6; imm 0x5->0x4 x3; imm 0x3E0->0xF00 x2; imm 0x1F->0xF x2; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0xFFFFFF->0xFFFF; imm 0x6->0x4; imm 0x3->0x1; imm 0x9->0x3; disp -0x8000->-0x1000; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0-> ...
+0084B6C0	395		clone_similar	near		dec/sub12121206_0084B6C0_nm.cpp	game	similar	0083A240:396:src/game/_unsorted/SUB12110049_0083A240_M.cpp	ratio 0.88, 117 vs 116 instr: delete 7, insert 7, replace 7; imm 0x5->0x4 x3; imm 0x1F->0xF x2; imm 0x7C00->0xF00 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0xFFFFFF->0x7FFF; imm 0x10->0xF; imm 0x3->0x1; imm 0x9->0x3; imm 0xFFFF8000->0xF000; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000; ...
+00851270	396		clone_similar	near		dec/sub12121206_00851270_nm.cpp	game	similar	0083A240:396:src/game/_unsorted/SUB12110049_0083A240_M.cpp	15 instr differ in shape; imm 0x5->0x4 x3; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0x7C00->0xF0; imm 0x1F->0xF; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+00821C69	427		clone_similar	rough		dec/gm1560_00821C69.cpp	game	similar	008216E0:431:src/game/cRZURL/SUB12022117_008216E0_MU.cpp	ratio 0.89, 123 vs 124 instr: delete 8, insert 1, replace 12; imm 0x8->0xFFFFFFFF; call 0090CF54->004089B0 ?Sub_4089B0@d26Str@@QAEPAU1@PAU1@II@Z; imm 0x24->0x20
+00530CC0	1804		clone_similar	near,issued		dec/sub12071742_00530CC0_nm.cpp	game	similar	005313D0:1913:src/game/std/SUB12042207_00531D90_M.cpp	ratio 0.95, 549 vs 578 instr: delete 6, insert 6, replace 38; disp 0x2C->0x30 x2; disp 0x88->0x6C; disp 0x8C->0x70; disp 0x70->0x74; disp 0x20->0x88; call 005302D0->005303C0 ?G390F_005303C0@@YA?AUG390V4_005303C0@@U
+00449659	12		clone_family	rough		dec/gx_00448130_nm.c	game	family		family lead (3 members): match this first, then copy to 004EDF99 004F2069
+004EDF99	12		clone_family	rough		dec/gx_004ED3F0_nm.c	game	family		family member: same shape as 00449659 (rough); 1 global addr
+004F2069	12		clone_family	rough		dec/gx_004F0D40_nm.c	game	family		family member: same shape as 00449659 (rough); 1 global addr
+00866790	42		clone_family	scaffold			game	family		family lead (2 members): match this first, then copy to 008667C0
+0086D7A0	44		clone_family	rough		dec/sub12090937_0086D7A0_nm.cpp	game	family		family lead (2 members): match this first, then copy to 0086D7D0
+0086D7D0	44		clone_family	rough,issued		dec/sub12081157_0086D7D0_nm.cpp	game	family		family member: same shape as 0086D7A0 (rough); disp 0xF0->0xEC; disp 0xC4->0xC0
+008667C0	45		clone_family	scaffold			game	family		family member: same shape as 00866790 (scaffold); 2 instr differ in shape
+00820450	65		clone_family	scaffold			game	family		family member: same shape as 00821320 (near); 25 vs 26 instr: replace 3; identical up to relocations
+0079D6B0	67		clone_family	near,issued		dec/sub12090937_0079D6B0_nm.cpp	game	family		family lead (2 members): match this first, then copy to 0066B1D0
+0066B1D0	71		clone_family	near		dec/gm1747_0066B1D0.cpp	game	family		family member: same shape as 0079D6B0 (near); 2 instr differ in shape
+00821320	72		clone_family	near		dec/gm1583_00821320.cpp	game	family		family lead (2 members): match this first, then copy to 00820450
+00690270	86		clone_family	scaffold			game	family		family lead (2 members): match this first, then copy to 006902D0
+006902D0	86		clone_family	scaffold			game	family		family member: same shape as 00690270 (scaffold); disp 0x40->0x38; disp 0x28->0x30
+00741830	86		clone_family	near		dec/gm1747_00741830_nm.cpp	game	family		family lead (3 members): match this first, then copy to 00741890 007418F0
+00741890	86		clone_family	near		dec/prmb_00741890.cpp	game	family		family member: same shape as 00741830 (near); imm 0x20->0x40; imm 0xDF->0xBF
+007418F0	86		clone_family	near		dec/gm1747_007418F0_nm.cpp	game	family		family member: same shape as 00741830 (near); imm 0x20->0x60; imm 0xDF->0x9F
+005C65B0	92		clone_family	near		dec/sub12081157_005C65B0_nm.cpp	game	family		family lead (2 members): match this first, then copy to 00668570
+00668570	92		clone_family	draft		dec/prmb_00668570.cpp	game	family		family member: same shape as 005C65B0 (near); call 005C5F90->00667C00 ?FUN_00667c00@@YIHPAHHPAI@Z; call 0081D050->00667BB0 ?FUN_00667bb0@@YIHPAHHPAI@Z; call 005C5EC0->00667E10 ?FUN_00667e10@@YIXPAHHHH@Z
+0057BA00	109		clone_family	draft,issued		dec/sub12022227_0057BA00_nm.cpp	game	family		family member: same shape as 0057BA70 (near); 46 vs 50 instr: delete 4, replace 1; imm 0x10->0x8 x2; disp 0x14->0xC; disp 0x10->0x8; disp 0x28->0x24
+0061AF90	114		clone_family	draft		dec/sub12090937_0061AF90_nm.cpp	game	family		family member: same shape as 00649D00 (near); disp 0x8->0x4 x2; disp 0x69->0x65 x2; disp 0x68->0x64 x2; disp 0x40->0x3C x2; disp 0x90->0x8C; disp 0x94->0x90; disp 0x98->0x94
+00649D00	114		clone_family	near,issued		dec/sub11302232_00649D00_nm.cpp	game	family		family lead (2 members): match this first, then copy to 0061AF90
+007E3550	117		clone_family	near		dec/gm1750_007E3550.cpp	game	family		family lead (2 members): match this first, then copy to 007E35D0
+007E35D0	117		clone_family	near		dec/gm1750_007E35D0.cpp	game	family		family member: same shape as 007E3550 (near); imm 0x20->0x28 x2; disp 0x30->0x38; call 007E3480->007E34E0 ?Fn@G187R_007E34E0@@QAEXII@Z
+0057BA70	119		clone_family	near		dec/gm1750_0057BA70.cpp	game	family		family lead (3 members): match this first, then copy to 0057B980 0057BA00
+00493750	124		clone_family	draft		dec/sub12101000_00493750_nm.cpp	game	family		family member: same shape as 00494310 (near); 49 vs 50 instr: delete 1, replace 2; imm 0x8->0x2; call 00493B90->00493340 ?FUN_00493340@@YIIHHPAHI@Z
+0057B980	124		clone_family	draft		dec/sub12101000_0057B980_nm.cpp	game	family		family member: same shape as 0057BA70 (near); 52 vs 50 instr: insert 2, replace 1; disp 0x10->0x14 x3; imm 0x10->0x14 x2; disp 0x14->0x18; disp 0x28->0x1C
+00494310	126		clone_family	near,issued		dec/prmb_00494310.cpp	game	family		family lead (2 members): match this first, then copy to 00493750
+00828060	128		clone_family	near		dec/sub12121142_00828060_nm.cpp	game	family		family member: same shape as 00827C50 (near); 48 vs 49 instr: delete 2, insert 1, replace 1; imm 0x3E0->0x7E0 x2; imm 0x6->0x5; imm 0x9->0x8; imm 0x7C00->0xF800; imm 0xFC00->0xF800
+00476160	129		clone_family	near,issued		dec/gm1058_00476160.cpp	game	family		family member: same shape as 004761F0 (near); 44 vs 46 instr: insert 1, replace 5; imm 0x14->0x10 x2; disp 0x68->0x64
+00827C50	133		clone_family	near		dec/sub12121142_00827C50_nm.cpp	game	family		family lead (2 members): match this first, then copy to 00828060
+004761F0	136		clone_family	near,issued		dec/gm1170_004761F0.cpp	game	family		family lead (2 members): match this first, then copy to 00476160
+004A86F0	148		clone_family	near		dec/gm193_004A86F0.cpp	game	family		family lead (2 members): match this first, then copy to 004A8790
+004A8790	148		clone_family	near,issued		dec/sub12101000_004A8790_nm.cpp	game	family		family member: same shape as 004A86F0 (near); 3 global addr
+0059FDB0	158		clone_family	draft,issued		dec/gm1517_0059FDB0.cpp	game	family		family lead (2 members): match this first, then copy to 005A2620
+005A2620	158		clone_family	draft,issued		dec/gm1517_005A2620.cpp	game	family		family member: same shape as 0059FDB0 (draft); call 0059FCD0->005A26C0 @FUN_005a26c0@28
+0086D610	158		clone_family	near,issued		dec/sub12022117_0086D610_nm.cpp	game	family		family lead (2 members): match this first, then copy to 0086FA10
+0086FA10	158		clone_family	near,issued		dec/sub12081157_0086FA10_nm.cpp	game	family		family member: same shape as 0086D610 (near); call 0087089D->0086F9E0 @FUN_0086f9e0@16 x3; call 00870880->0086F9B0 _FUN_0086f9b0
+004B28C0	161		clone_family	near,issued		dec/gm1354_004B28C0.cpp	game	family		family lead (2 members): match this first, then copy to 004B2970
+004B2970	161		clone_family	near,issued		dec/gm1354_004B2970.cpp	game	family		family member: same shape as 004B28C0 (near); imm 0x4->0x8 x2; imm 0x8->0x4
+00862700	161		clone_family	rough		dec/gxs_00862700_nm.c	game	family		family lead (2 members): match this first, then copy to 00863310
+008389B0	163		clone_family	near		dec/sub12121142_008389B0_nm.cpp	game	family		family lead (2 members): match this first, then copy to 0084F9E0
+0084F9E0	163		clone_family	near		dec/sub12121142_0084F9E0_nm.cpp	game	family		family member: same shape as 008389B0 (near); 8 instr differ in shape; imm 0x3E0->0xF00 x2; imm 0x7C00->0xF000 x2; imm 0x6->0xC; imm 0x9->0x10
+00863310	171		clone_family	rough		dec/gxs_00863310_nm.c	game	family		family member: same shape as 00862700 (rough); 57 vs 55 instr: insert 2, replace 3; identical up to relocations
+006638F0	174		clone_family	near,issued		dec/gm1479_006638F0.cpp	game	family		family member: same shape as 00681CE0 (near); 66 vs 71 instr: delete 6, replace 3; call 006819E0->006632B0 ?Ins@TT@@QAE?AUIt@@U2@ABUK@@@Z
+005DC220	177		clone_family	near,issued		dec/gm1341_005DC220.cpp	game	family		family lead (2 members): match this first, then copy to 005DC2E0
+005DC2E0	177		clone_family	near,issued		dec/gm1341_005DC2E0.cpp	game	family		family member: same shape as 005DC220 (near); imm 0x0->0x1; imm 0x1->0x0; call 005DC070->005DC1A0 ?FUN_005dc1a0@@YAEIPAI@Z
+00828630	177		clone_family	near		dec/sub12121142_00828630_nm.cpp	game	family		family lead (2 members): match this first, then copy to 00828D60
+00828D60	177		clone_family	near		dec/sub12121142_00828D60_nm.cpp	game	family		family member: same shape as 00828630 (near); 8 instr differ in shape; imm 0x3E0->0xF00 x2; imm 0x7C00->0xF000 x2; imm 0x6->0xC; imm 0x9->0x10
+0085B1C0	179		clone_family	rough		dec/vc4_0085B1C0.cpp	game	family		family member: same shape as 0085C3A0 (rough); 62 vs 67 instr: delete 5, replace 2; identical up to relocations
+00474F70	183		clone_family	near,issued		dec/gm1757_00474F70_nm.cpp	game	family		family lead (2 members): match this first, then copy to 00475030
+00475030	183		clone_family	near,issued		dec/gm1757_00475030_nm.cpp	game	family		family member: same shape as 00474F70 (near); disp 0x3C->0x40 x3; 1 global addr
+0085DEF0	183		clone_family	rough		dec/vc4_0085DEF0.cpp	game	family		family lead (2 members): match this first, then copy to 0085D630
+008629A0	184		clone_family	rough		dec/prmb_008629A0.cpp	game	family		family member: same shape as 008647E0 (rough); 62 vs 67 instr: delete 4, insert 1, replace 4; identical up to relocations
+0085D630	185		clone_family	rough		dec/vc4_0085D630.cpp	game	family		family member: same shape as 0085DEF0 (rough); 4 instr differ in shape
+00862BD0	185		clone_family	rough		dec/prmb_00862BD0.cpp	game	family		family member: same shape as 00863D40 (rough); 67 vs 71 instr: delete 4, replace 2; identical up to relocations
+0085B3C0	186		clone_family	rough		dec/gxs_0085B120_nm.c	game	family		family lead (5 members): match this first, then copy to 00845910 0085BC80 0085CEF0 0085E110
+00681CE0	187		clone_family	near,issued		dec/gm1780_00681CE0.cpp	game	family		family lead (2 members): match this first, then copy to 006638F0
+008628E0	190		clone_family	rough		dec/prmb_008628E0.c	game	family		family member: same shape as 00863AF0 (rough); 65 vs 67 instr: delete 5, insert 1, replace 4; identical up to relocations
+006F9670	191		clone_family	draft		dec/gm1515_006F9670.cpp	game	family		family lead (2 members): match this first, then copy to 006F9730
+006F9730	191		clone_family	draft,issued		dec/sub12011938_006F9730_nm.cpp	game	family		family member: same shape as 006F9670 (draft); disp 0x1A8->0x1B4 x3; disp 0x1AC->0x1B8 x2; disp 0x18->0x1C; disp 0x134->0xD4; imm 0x1A03->0x1A02; imm 0x292453C5->0x92453CB
+00864120	193		clone_family	rough		dec/prmb_00864120.cpp	game	family		family member: same shape as 008647E0 (rough); 64 vs 67 instr: delete 4, insert 1, replace 1; identical up to relocations
+00864350	193		clone_family	rough		dec/prmb_00864350.cpp	game	family		family member: same shape as 00864A90 (rough); 69 vs 72 instr: delete 4, insert 1, replace 2; identical up to relocations
+0085D830	194		clone_family	rough		dec/gxs_0085D580_nm.c	game	family		family lead (2 members): match this first, then copy to 0085C5C0
+00863540	194		clone_family	rough		dec/prmb_00863540.cpp	game	family		family member: same shape as 008647E0 (rough); 64 vs 67 instr: delete 4, insert 1, replace 4; identical up to relocations
+0085C5C0	195		clone_family	rough		dec/gxs_0085C2F0_nm.c	game	family		family member: same shape as 0085D830 (rough); 3 instr differ in shape
+008636E0	195		clone_family	rough		dec/prmb_008636E0.cpp	game	family		family member: same shape as 00863D40 (rough); 69 vs 71 instr: replace 5; identical up to relocations
+00862FE0	198		clone_family	rough		dec/prmb_00862FE0.cpp	game	family		family member: same shape as 008647E0 (rough); 66 vs 67 instr: delete 3, replace 6; identical up to relocations
+00864050	199		clone_family	rough		dec/prmb_00864050.c	game	family		family member: same shape as 00863AF0 (rough); 22 instr differ in shape
+0067BF90	200		clone_family	draft,issued		dec/sub12072141_0067BF90_nm.cpp	game	family		family lead (2 members): match this first, then copy to 0067C060
+0085BC80	200		clone_family	rough		dec/gxs_0085B9A0_nm.c	game	family		family member: same shape as 0085B3C0 (rough); 66 vs 62 instr: delete 1, insert 5, replace 1; identical up to relocations
+00863470	200		clone_family	rough		dec/gxs_00863310_nm.c	game	family		family member: same shape as 00863AF0 (rough); 22 instr differ in shape
+00864A90	200		clone_family	rough		dec/prmb_00864A90.cpp	game	family		family lead (2 members): match this first, then copy to 00864350
+00863D40	201		clone_family	rough		dec/prmb_00863D40.cpp	game	family		family lead (3 members): match this first, then copy to 00862BD0 008636E0
+008647E0	201		clone_family	rough		dec/d28_00862DC0_nm.cpp	game	family		family lead (5 members): match this first, then copy to 008629A0 00862FE0 00863540 00864120
+00863AF0	202		clone_family	rough		dec/prmb_00863AF0.cpp	game	family		family lead (7 members): match this first, then copy to 008628E0 00862F10 00863470 00863A20 00864050 00864710
+0085B6C0	203		clone_family	rough		dec/gxs_0085B120_nm.c	game	family		family member: same shape as 0085BFE0 (near); 70 vs 75 instr: delete 5, replace 2; identical up to relocations
+0085E110	203		clone_family	rough		dec/gxs_0085DE40_nm.c	game	family		family member: same shape as 0085B3C0 (rough); 67 vs 62 instr: delete 2, insert 5, replace 3; identical up to relocations
+0085C3A0	204		clone_family	rough		dec/vc4_0085C3A0.cpp	game	family		family lead (2 members): match this first, then copy to 0085B1C0
+0085CEF0	204		clone_family	rough		dec/gxs_0085CC00_nm.c	game	family		family member: same shape as 0085B3C0 (rough); 67 vs 62 instr: delete 1, insert 6, replace 1; identical up to relocations
+00862F10	204		clone_family	rough		dec/gxs_00862700_nm.c	game	family		family member: same shape as 00863AF0 (rough); 69 vs 67 instr: delete 1, replace 9; identical up to relocations
+00860C20	205		clone_family	rough		dec/prmb_00860C20.cpp	game	family		family lead (2 members): match this first, then copy to 00860B50
+0085B480	206		clone_family	rough		dec/vc4_0085B480.cpp	game	family		family member: same shape as 0085E1E0 (rough); 72 vs 77 instr: delete 5, insert 2, replace 4; identical up to relocations
+00860B50	207		clone_family	rough		dec/gxs_00860B50_nm.c	game	family		family member: same shape as 00860C20 (rough); 67 vs 66 instr: replace 3; identical up to relocations
+00864710	207		clone_family	rough		dec/prmb_00864710.c	game	family		family member: same shape as 00863AF0 (rough); 70 vs 67 instr: replace 12; imm 0xFF000000->0xFFFFFF
+00838A60	208		clone_family	near		dec/sub12121206_00838A60_nm.cpp	game	family		family lead (2 members): match this first, then copy to 0084FA90
+0084FA90	208		clone_family	near		dec/sub12121206_0084FA90_nm.cpp	game	family		family member: same shape as 00838A60 (near); 16 instr differ in shape; imm 0x1B->0x1C; imm 0x1F->0xF; imm 0x7C00->0xF0; call 0083C490->0084BD40
+00863A20	208		clone_family	rough		dec/gxs_00863310_nm.c	game	family		family member: same shape as 00863AF0 (rough); 70 vs 67 instr: replace 6; identical up to relocations
+0085DB60	211		clone_family	rough		dec/gxs_0085D580_nm.c	game	family		family member: same shape as 0085BFE0 (near); 72 vs 75 instr: replace 12; identical up to relocations
+00862AF0	212		clone_family	rough		dec/gxs_00862700_nm.c	game	family		family lead (3 members): match this first, then copy to 00863150 00863C50
+0067DA00	216		clone_family	draft		dec/sub12121142_0067DA00_nm.cpp	game	family		family lead (2 members): match this first, then copy to 0067DCE0
+0067DCE0	216		clone_family	draft		dec/sub12121142_0067DA00_nm.cpp	game	family		family member: same shape as 0067DA00 (draft); imm 0x853D11F1->0xC53D10AA
+0085D900	216		clone_family	rough		dec/vc4_0085D900.cpp	game	family		family member: same shape as 0085E1E0 (rough); 74 vs 77 instr: delete 5, insert 2, replace 1; identical up to relocations
+00863150	216		clone_family	rough		dec/gxs_00862700_nm.c	game	family		family member: same shape as 00862AF0 (rough); 75 vs 74 instr: delete 3, insert 4, replace 3; identical up to relocations
+0085E950	217		clone_family	rough		dec/prmb_0085E950.cpp	game	family		family lead (2 members): match this first, then copy to 0085E870
+008649B0	217		clone_family	rough		dec/gxs_008649B0_nm.c	game	family		family lead (2 members): match this first, then copy to 00864270
+004E3840	218		clone_family	near,issued		dec/gm1566_004E3840.cpp	game	family		family member: same shape as 004E3A10 (near); 2 instr differ in shape; imm 0x2->0x1; imm 0x7->0x3
+004E3A10	218		clone_family	near,issued		dec/gm1738_004E3A10.cpp	game	family		family lead (2 members): match this first, then copy to 004E3840
+0085C690	218		clone_family	rough		dec/vc4_0085C690.cpp	game	family		family member: same shape as 0085E1E0 (rough); 74 vs 77 instr: delete 5, insert 2, replace 4; identical up to relocations
+0085FB40	218		clone_family	rough		dec/prmb_0085FB40.cpp	game	family		family lead (2 members): match this first, then copy to 0085FA60
+0085E870	219		clone_family	rough		dec/gxs_0085E870_nm.c	game	family		family member: same shape as 0085E950 (rough); 73 vs 72 instr: replace 4; identical up to relocations
+006AD950	220		clone_family	draft,issued		dec/gm1720_006AD950_nm.cpp	game	family		family lead (2 members): match this first, then copy to 006E0F90
+006E0F90	220		clone_family	draft,issued		dec/gm1720_006E0F90_nm.cpp	game	family		family member: same shape as 006AD950 (draft); disp 0xF0->0x134; 3 global addr
+0085FA60	220		clone_family	rough		dec/gxs_0085FA60_nm.c	game	family		family member: same shape as 0085FB40 (rough); 72 vs 71 instr: replace 3; identical up to relocations
+00864270	220		clone_family	rough		dec/prmb_00864270.c	game	family		family member: same shape as 008649B0 (rough); 6 instr differ in shape
+0085BFE0	221		clone_family	near		dec/prmb_0085BFE0.c	game	family		family lead (5 members): match this first, then copy to 0085B6C0 0085D260 0085DB60 0085E450
+008618D0	221		clone_family	rough		dec/prmb_008618D0.cpp	game	family		family lead (3 members): match this first, then copy to 008599C0 008617F0
+008599C0	222		clone_family	rough		dec/gxs_008599C0_nm.c	game	family		family member: same shape as 008618D0 (rough); 5 instr differ in shape
+0085E450	222		clone_family	near		dec/prmb_0085E450.c	game	family		family member: same shape as 0085BFE0 (near); 76 vs 75 instr: replace 10; identical up to relocations
+008617F0	223		clone_family	rough		dec/prmb_008617F0.c	game	family		family member: same shape as 008618D0 (rough); 73 vs 72 instr: replace 3; identical up to relocations
+00858430	224		clone_family	rough		dec/vc4_00858430.cpp	game	family		family lead (2 members): match this first, then copy to 00856C40
+0085E1E0	224		clone_family	rough		dec/vc4_0085E1E0.cpp	game	family		family lead (4 members): match this first, then copy to 0085B480 0085C690 0085D900
+0085D260	225		clone_family	near		dec/prmb_0085D260.c	game	family		family member: same shape as 0085BFE0 (near); 76 vs 75 instr: replace 7; identical up to relocations
+00845910	227		clone_family	rough		dec/prmb_00845910.c	game	family		family member: same shape as 0085B3C0 (rough); 73 vs 62 instr: delete 1, insert 12, replace 2; imm 0x4->0x2
+0067C6C0	228		clone_family	near,issued		dec/sub12071242_0067C6C0_nm.cpp	game	family		family lead (2 members): match this first, then copy to 0067C8C0
+0067C8C0	228		clone_family	near,issued		dec/sub12121142_0067C8C0_nm.cpp	game	family		family member: same shape as 0067C6C0 (near); imm 0x853D11F1->0xC53D10AA
+0083B550	229		clone_family	near		dec/sub12121206_0083B550_nm.cpp	game	family		family member: same shape as 00852580 (near); 11 instr differ in shape; imm 0x1C->0x1B; imm 0xF00->0x7C00; imm 0xF->0x1F; call 0084BD40->0083C490
+00852580	229		clone_family	near		dec/sub12121206_00852580_nm.cpp	game	family		family lead (2 members): match this first, then copy to 0083B550
+00861200	230		clone_family	rough		dec/prmb_00861200.cpp	game	family		family lead (2 members): match this first, then copy to 00861110
+00863C50	230		clone_family	rough		dec/gxs_00863310_nm.c	game	family		family member: same shape as 00862AF0 (rough); 79 vs 74 instr: insert 5, replace 2; identical up to relocations
+0067C060	232		clone_family	draft,issued		dec/sub12012016_0067C060_nm.cpp	game	family		family member: same shape as 0067BF90 (draft); 77 vs 67 instr: insert 2, replace 10; disp 0x18->0x1C x3; imm 0x34->0x38 x2; disp 0x14->0x18 x2; disp 0x1C->0x20 x2; disp 0x44->0x48 x2; disp 0x24->0x28 x2; disp 0x20->0x24; imm 0x2->0x3; disp 0x28->0x2C; imm 0x14->0x28; disp 0x4->0x8; 1 global addr
+00838B30	232		clone_family	rough		dec/gxs_008387B0_nm.c	game	family		family lead (2 members): match this first, then copy to 0083A830
+0084FB60	232		clone_family	rough		dec/gxs_0084FB60_nm.c	game	family		family lead (2 members): match this first, then copy to 00851860
+005FF770	233		clone_family	near,issued		dec/gm1755_005FF770_nm.cpp	game	family		family lead (3 members): match this first, then copy to 005FF860 005FF950
+00861110	236		clone_family	rough		dec/prmb_00861110.c	game	family		family member: same shape as 00861200 (rough); 74 vs 73 instr: replace 4; identical up to relocations
+00855F30	238		clone_family	near		dec/prmb_00855F30.c	game	family		family lead (2 members): match this first, then copy to 00856020
+005FF860	239		clone_family	near,issued		dec/bf_005FF860.cpp	game	family		family member: same shape as 005FF770 (near); disp 0x68->0xE0 x2
+005FF950	239		clone_family	near,issued		dec/bf_005FF950.cpp	game	family		family member: same shape as 005FF770 (near); disp 0x68->0xF4 x2
+0083C500	239		clone_family	rough		dec/gxs_0083C1B0_nm.c	game	family		family lead (2 members): match this first, then copy to 008534C0
+008534C0	239		clone_family	rough		dec/gxs_008534C0_nm.c	game	family		family member: same shape as 0083C500 (rough); 10 instr differ in shape; imm 0x7C00->0xF000 x2; imm 0x6->0xC; imm 0x3E0->0xF00; imm 0x9->0x10
+00856C40	239		clone_family	rough		dec/gxs_00856B60_nm.c	game	family		family member: same shape as 00858430 (rough); 78 vs 73 instr: delete 1, replace 8; imm 0x1F->0xFF000000
+0083A830	242		clone_family	rough		dec/gxs_0083A510_nm.c	game	family		family member: same shape as 00838B30 (rough); 76 vs 74 instr: insert 2, replace 1; identical up to relocations
+00851860	242		clone_family	rough		dec/gxs_00851860_nm.c	game	family		family member: same shape as 0084FB60 (rough); 76 vs 74 instr: insert 2, replace 1; identical up to relocations
+00860E00	245		clone_family	rough		dec/prmb_00860E00.cpp	game	family		family lead (3 members): match this first, then copy to 008612F0 00861400
+0085F1D0	246		clone_family	rough		dec/prmb_0085F1D0.cpp	game	family		family lead (2 members): match this first, then copy to 0085F0D0
+0085EBD0	247		clone_family	rough		dec/prmb_0085EBD0.cpp	game	family		family lead (2 members): match this first, then copy to 0085EAD0
+008603E0	247		clone_family	rough		dec/prmb_008603E0.cpp	game	family		family lead (2 members): match this first, then copy to 008602E0
+0085B790	248		clone_family	rough		dec/vc4_0085B790.cpp	game	family		family lead (2 members): match this first, then copy to 0085C9D0
+0085F0D0	248		clone_family	rough		dec/prmb_0085F0D0.c	game	family		family member: same shape as 0085F1D0 (rough); 80 vs 79 instr: replace 4; identical up to relocations
+0085EAD0	249		clone_family	rough		dec/gxs_0085E870_nm.c	game	family		family member: same shape as 0085EBD0 (rough); 82 vs 81 instr: replace 3; identical up to relocations
+008602E0	249		clone_family	rough		dec/gxs_0085FA60_nm.c	game	family		family member: same shape as 008603E0 (rough); 79 vs 78 instr: replace 4; identical up to relocations
+00861FE0	250		clone_family	rough		dec/prmb_00861FE0.cpp	game	family		family lead (2 members): match this first, then copy to 00861EE0
+00861AB0	251		clone_family	rough		dec/prmb_00861AB0.cpp	game	family		family lead (2 members): match this first, then copy to 008619B0
+00861EE0	252		clone_family	rough		dec/prmb_00861EE0.c	game	family		family member: same shape as 00861FE0 (rough); 80 vs 79 instr: replace 4; identical up to relocations
+008619B0	253		clone_family	rough		dec/gxs_008617F0_nm.c	game	family		family member: same shape as 00861AB0 (rough); 82 vs 81 instr: replace 3; identical up to relocations
+008587B0	255		clone_family	rough		dec/vc4_008587B0.cpp	game	family		family member: same shape as 00856FF0 (near); 83 vs 88 instr: insert 1, replace 8; imm 0xFF000000->0x1F
+0085DC40	256		clone_family	rough		dec/vc4_0085DC40.cpp	game	family		family member: same shape as 0085E530 (rough); 86 vs 90 instr: delete 4, insert 2, replace 5; identical up to relocations
+00839960	258		clone_family	near		dec/prmb_00839960.c	game	family		family lead (2 members): match this first, then copy to 0083B640
+00850990	258		clone_family	near		dec/prmb_00850990.c	game	family		family lead (2 members): match this first, then copy to 00852670
+0085C9D0	258		clone_family	rough		dec/vc4_0085C9D0.cpp	game	family		family member: same shape as 0085B790 (rough); 86 vs 84 instr: insert 2, replace 3; identical up to relocations
+0083D1D0	259		clone_family	near		dec/prmb_0083D1D0.c	game	family		family lead (2 members): match this first, then copy to 00854190
+00854190	259		clone_family	near		dec/prmb_00854190.c	game	family		family member: same shape as 0083D1D0 (near); 10 instr differ in shape; imm 0x3E0->0xF00 x2; imm 0x7C00->0xF000 x2; imm 0x9->0x10
+00860CF0	259		clone_family	rough		dec/prmb_00860CF0.c	game	family		family member: same shape as 0085FE20 (rough); 82 vs 84 instr: delete 1, insert 5, replace 8; imm 0xFF000000->0x1F
+0083B640	260		clone_family	near		dec/prmb_0083B640.c	game	family		family member: same shape as 00839960 (near); 5 instr differ in shape
+00852670	260		clone_family	near		dec/prmb_00852670.c	game	family		family member: same shape as 00850990 (near); 5 instr differ in shape
+00856020	260		clone_family	rough		dec/vc4_00856020.cpp	game	family		family member: same shape as 00855F30 (near); 84 vs 76 instr: insert 8, replace 2; identical up to relocations
+004E4260	261		clone_family	near,issued		dec/sub12030328_004E4260_nm.cpp	game	family		family lead (3 members): match this first, then copy to 004E45A0 004E48A0
+004E45A0	261		clone_family	near,issued		dec/sub12030328_004E45A0_nm.cpp	game	family		family member: same shape as 004E4260 (near); imm 0x2->0x5
+004E48A0	261		clone_family	near,issued		dec/sub12012016_004E48A0_nm.cpp	game	family		family member: same shape as 004E4260 (near); imm 0x2->0x1
+008600D0	263		clone_family	rough		dec/prmb_008600D0.cpp	game	family		family lead (2 members): match this first, then copy to 0085FFC0
+0085FFC0	265		clone_family	rough		dec/gxs_0085FA60_nm.c	game	family		family member: same shape as 008600D0 (rough); 86 vs 85 instr: delete 1, insert 2, replace 2; identical up to relocations
+00861400	265		clone_family	rough		dec/prmb_00861400.cpp	game	family		family member: same shape as 00860E00 (rough); 82 vs 77 instr: delete 1, insert 6, replace 1; identical up to relocations
+00742A00	266		clone_family	near		dec/prmb_00742A00.cpp	game	family		family member: same shape as 007443C0 (near); 95 vs 101 instr: delete 6, replace 5; disp 0x24->0x6C x5
+00856FF0	266		clone_family	near		dec/prmb_00856FF0.c	game	family		family lead (2 members): match this first, then copy to 008587B0
+008616E0	266		clone_family	rough		dec/d28_0085FA60_nm.cpp	game	family		family member: same shape as 00860A30 (rough); 85 vs 90 instr: insert 1, replace 10; imm 0xFF000000->0x1F
+00862280	266		clone_family	rough		dec/prmb_00862280.cpp	game	family		family lead (2 members): match this first, then copy to 00862170
+008591C0	267		clone_family	rough		dec/gm1760_008591C0_nm.cpp	game	family		family lead (2 members): match this first, then copy to 00841D40
+0085FE20	268		clone_family	rough		dec/prmb_0085FE20.cpp	game	family		family lead (3 members): match this first, then copy to 0085FD00 00860CF0
+0067C7B0	269		clone_family	draft,issued		dec/sub12101000_0067C7B0_nm.cpp	game	family		family lead (2 members): match this first, then copy to 0067C9B0
+0067C9B0	269		clone_family	draft		dec/sub12101000_0067C9B0_nm.cpp	game	family		family member: same shape as 0067C7B0 (draft); imm 0x853D11F1->0xC53D10AA
+00859600	269		clone_family	rough		dec/prmb_00859600.c	game	family		family lead (2 members): match this first, then copy to 00842290
+0085A940	269		clone_family	rough		dec/gxs_0085A540_nm.c	game	family		family lead (2 members): match this first, then copy to 00843670
+0085E530	271		clone_family	rough		dec/vc4_0085E530.cpp	game	family		family lead (2 members): match this first, then copy to 0085DC40
+008612F0	271		clone_family	rough		dec/gxs_00860B50_nm.c	game	family		family member: same shape as 00860E00 (rough); 85 vs 77 instr: delete 1, insert 9, replace 1; identical up to relocations
+00862170	272		clone_family	rough		dec/gxs_008617F0_nm.c	game	family		family member: same shape as 00862280 (rough); 89 vs 86 instr: replace 6; identical up to relocations
+008592D0	273		clone_family	rough		dec/vc4_008592D0.cpp	game	family		family member: same shape as 00857C60 (rough); 88 vs 93 instr: insert 1, replace 9; imm 0xFF000000->0x1F
+0085FD00	274		clone_family	rough		dec/gxs_0085FA60_nm.c	game	family		family member: same shape as 0085FE20 (rough); 87 vs 84 instr: delete 1, insert 4, replace 1; identical up to relocations
+0085C0C0	275		clone_family	rough		dec/vc4_0085C0C0.cpp	game	family		family member: same shape as 0085D350 (rough); 11 instr differ in shape
+00834FF0	276		clone_family	near		dec/prmb_00834FF0.c	game	family		family lead (2 members): match this first, then copy to 0084BDB0
+0084BDB0	276		clone_family	near		dec/prmb_0084BDB0.c	game	family		family member: same shape as 00834FF0 (near); 8 instr differ in shape; imm 0x3E0->0xF00 x2; imm 0x7C00->0xF000 x2; imm 0x6->0xC; imm 0x9->0x10
+00860730	276		clone_family	rough		dec/gr_00860730.cpp	game	family		family lead (2 members): match this first, then copy to 00860610
+00861D50	276		clone_family	rough		dec/prmb_00861D50.cpp	game	family		family lead (2 members): match this first, then copy to 00861C30
+0085D350	277		clone_family	rough		dec/vc4_0085D350.cpp	game	family		family lead (2 members): match this first, then copy to 0085C0C0
+00860A30	277		clone_family	rough		dec/prmb_00860A30.cpp	game	family		family lead (2 members): match this first, then copy to 008616E0
+00861C30	278		clone_family	rough		dec/gxs_008617F0_nm.c	game	family		family member: same shape as 00861D50 (rough); 90 vs 89 instr: delete 1, insert 2, replace 2; identical up to relocations
+00671AE0	282		clone_family	near,issued		dec/gm1786_00671AE0.cpp	game	family		family member: same shape as 00671CC0 (near); 2 instr differ in shape; call 004B63A0->00670470 _FUN_00670470
+00671CC0	282		clone_family	near,issued		dec/gm1787_00671CC0.cpp	game	family		family lead (2 members): match this first, then copy to 00671AE0
+007443C0	282		clone_family	near,issued		dec/fs_007443C0_1.cpp	game	family		family lead (2 members): match this first, then copy to 00742A00
+00860610	282		clone_family	rough		dec/gxs_0085FA60_nm.c	game	family		family member: same shape as 00860730 (rough); 90 vs 87 instr: replace 6; identical up to relocations
+00838FB0	283		clone_family	near		dec/prmb_00838FB0.c	game	family		family lead (3 members): match this first, then copy to 0083ACC0 0083C930
+0084FFE0	283		clone_family	near		dec/prmb_0084FFE0.c	game	family		family lead (3 members): match this first, then copy to 00851CF0 008538F0
+00833470	287		clone_family	near		dec/prmb_00833470.c	game	family		family lead (2 members): match this first, then copy to 00849DE0
+00849DE0	287		clone_family	near		dec/prmb_00849DE0.c	game	family		family member: same shape as 00833470 (near); 8 instr differ in shape; imm 0x3E0->0xF00 x2; imm 0x7C00->0xF000 x2; imm 0x6->0xC; imm 0x9->0x10
+00831680	288		clone_family	near		dec/prmb_00831680.c	game	family		family lead (2 members): match this first, then copy to 00848260
+00848260	288		clone_family	near		dec/prmb_00848260.c	game	family		family member: same shape as 00831680 (near); 8 instr differ in shape; imm 0x3E0->0xF00 x2; imm 0x7C00->0xF000 x2; imm 0x6->0xC; imm 0x9->0x10
+00857C60	288		clone_family	rough		dec/vc4_00857C60.cpp	game	family		family lead (2 members): match this first, then copy to 008592D0
+00841D40	290		clone_family	rough		dec/prmb_00841D40.c	game	family		family member: same shape as 008591C0 (rough); 88 vs 82 instr: replace 10; imm 0x4->0x2
+00648A90	291		clone_family	near,issued		dec/gm1764_00648A90.cpp	game	family		family lead (2 members): match this first, then copy to 00653640
+00653640	291		clone_family	near,issued		dec/gm989_00653640.cpp	game	family		family member: same shape as 00648A90 (near); 18 global addr
+00836C40	292		clone_family	near		dec/prmb_00836C40.c	game	family		family lead (2 members): match this first, then copy to 0084DC20
+008394C0	292		clone_family	rough		dec/prmb_008394C0.c	game	family		family lead (3 members): match this first, then copy to 0083B1B0 0083CDE0
+00842290	292		clone_family	rough		dec/prmb_00842290.c	game	family		family member: same shape as 00859600 (rough); 91 vs 85 instr: replace 11; imm 0x4->0x2
+0084DC20	292		clone_family	near		dec/prmb_0084DC20.c	game	family		family member: same shape as 00836C40 (near); 8 instr differ in shape; imm 0x3E0->0xF00 x2; imm 0x7C00->0xF000 x2; imm 0x6->0xC; imm 0x9->0x10
+008504F0	292		clone_family	rough		dec/prmb_008504F0.c	game	family		family lead (3 members): match this first, then copy to 008521E0 00853DA0
+008615B0	292		clone_family	rough		dec/prmb_008615B0.c	game	family		family lead (2 members): match this first, then copy to 00860900
+0083C930	293		clone_family	near		dec/prmb_0083C930.c	game	family		family member: same shape as 00838FB0 (near); 88 vs 86 instr: replace 4; identical up to relocations
+008538F0	293		clone_family	near		dec/prmb_008538F0.c	game	family		family member: same shape as 0084FFE0 (near); 88 vs 86 instr: replace 4; identical up to relocations
+0083ACC0	295		clone_family	near		dec/prmb_0083ACC0.c	game	family		family member: same shape as 00838FB0 (near); 88 vs 86 instr: insert 2, replace 1; identical up to relocations
+00851CF0	295		clone_family	near		dec/prmb_00851CF0.c	game	family		family member: same shape as 0084FFE0 (near); 88 vs 86 instr: insert 2, replace 1; identical up to relocations
+00843670	296		clone_family	rough		dec/prmb_00843670.c	game	family		family member: same shape as 0085A940 (rough); 92 vs 86 instr: replace 10; imm 0x4->0x2
+0085F8B0	297		clone_family	rough		dec/prmb_0085F8B0.cpp	game	family		family lead (2 members): match this first, then copy to 0085F780
+00839E60	299		clone_family	near		dec/prmb_00839E60.c	game	family		family lead (3 members): match this first, then copy to 0083BB10 0083D650
+00850E90	299		clone_family	near		dec/prmb_00850E90.c	game	family		family lead (3 members): match this first, then copy to 00852B40 00854610
+0083CDE0	300		clone_family	rough		dec/prmb_0083CDE0.c	game	family		family member: same shape as 008394C0 (rough); 93 vs 91 instr: replace 7; identical up to relocations
+00853DA0	300		clone_family	rough		dec/prmb_00853DA0.c	game	family		family member: same shape as 008504F0 (rough); 93 vs 91 instr: replace 7; identical up to relocations
+00862560	301		clone_family	rough		dec/prmb_00862560.cpp	game	family		family lead (2 members): match this first, then copy to 00862420
+00843E50	302		clone_family	near		dec/prmb_00843E50.c	game	family		family lead (2 members): match this first, then copy to 008448B0
+0085F780	303		clone_family	rough		dec/prmb_0085F780.c	game	family		family member: same shape as 0085F8B0 (rough); 99 vs 96 instr: replace 7; identical up to relocations
+00860900	303		clone_family	rough		dec/prmb_00860900.c	game	family		family member: same shape as 008615B0 (rough); 98 vs 93 instr: delete 1, replace 10; imm 0x1F->0xFF000000
+0065F510	304		clone_family	draft,issued		dec/prmb_0065F510.cpp	game	family		family lead (2 members): match this first, then copy to 0065F720
+0065F720	304		clone_family	draft,issued		dec/sub12091957_0065F720_nm.cpp	game	family		family member: same shape as 0065F510 (draft); 4 instr differ in shape; disp 0x48->0x40 x2
+0083B1B0	304		clone_family	rough		dec/prmb_0083B1B0.c	game	family		family member: same shape as 008394C0 (rough); 93 vs 91 instr: insert 2, replace 2; identical up to relocations
+008521E0	304		clone_family	rough		dec/prmb_008521E0.c	game	family		family member: same shape as 008504F0 (rough); 93 vs 91 instr: insert 2, replace 2; identical up to relocations
+0085ADA0	304		clone_family	rough		dec/prmb_0085ADA0.c	game	family		family lead (2 members): match this first, then copy to 00843B40
+0083BB10	305		clone_family	near		dec/prmb_0083BB10.c	game	family		family member: same shape as 00839E60 (near); 5 instr differ in shape
+0083D650	305		clone_family	near		dec/prmb_0083D650.c	game	family		family member: same shape as 00839E60 (near); 9 instr differ in shape
+00852B40	305		clone_family	near		dec/prmb_00852B40.c	game	family		family member: same shape as 00850E90 (near); 5 instr differ in shape
+00854610	305		clone_family	near		dec/prmb_00854610.c	game	family		family member: same shape as 00850E90 (near); 9 instr differ in shape
+00862420	307		clone_family	rough		dec/prmb_00862420.c	game	family		family member: same shape as 00862560 (rough); 99 vs 96 instr: replace 7; identical up to relocations
+00835D90	308		clone_family	near		dec/prmb_00835D90.c	game	family		family lead (2 members): match this first, then copy to 00834170
+0084CC70	308		clone_family	near		dec/prmb_0084CC70.c	game	family		family lead (2 members): match this first, then copy to 0084AD30
+00851400	310		clone_family	rough		dec/prmb_00851400.c	game	family		family lead (3 members): match this first, then copy to 008530A0 00854B10
+005819E0	311		clone_family	draft		dec/prmb_005819E0.cpp	game	family		family lead (2 members): match this first, then copy to 005BE4E0
+005BE4E0	311		clone_family	draft		dec/prmb_005BE4E0.cpp	game	family		family member: same shape as 005819E0 (draft); disp 0x14->0x10; disp 0x18->0x14; disp 0x1C->0x18
+0083A3D0	313		clone_family	rough		dec/prmb_0083A3D0.c	game	family		family lead (2 members): match this first, then copy to 0083C070
+00854B10	314		clone_family	rough		dec/prmb_00854B10.c	game	family		family member: same shape as 00851400 (rough); 9 instr differ in shape
+008530A0	316		clone_family	rough		dec/prmb_008530A0.c	game	family		family member: same shape as 00851400 (rough); 5 instr differ in shape
+00834170	319		clone_family	near		dec/prmb_00834170.c	game	family		family member: same shape as 00835D90 (near); 97 vs 92 instr: delete 1, replace 9; imm 0x1F->0xFF000000
+0083C070	319		clone_family	rough		dec/prmb_0083C070.c	game	family		family member: same shape as 0083A3D0 (rough); 5 instr differ in shape
+0084AD30	319		clone_family	near		dec/prmb_0084AD30.c	game	family		family member: same shape as 0084CC70 (near); 97 vs 92 instr: delete 1, replace 9; imm 0x1F->0xFF000000
+00832570	320		clone_family	rough		dec/prmb_00832570.c	game	family		family lead (2 members): match this first, then copy to 00848ED0
+00848ED0	320		clone_family	rough		dec/prmb_00848ED0.c	game	family		family member: same shape as 00832570 (rough); 10 instr differ in shape; imm 0x3E0->0xF00 x2; imm 0x7C00->0xF000 x2; imm 0x9->0x10
+008448B0	323		clone_family	near		dec/prmb_008448B0.c	game	family		family member: same shape as 00843E50 (near); 97 vs 92 instr: insert 5, replace 2; identical up to relocations
+00837B30	324		clone_family	near		dec/prmb_00837B30.c	game	family		family lead (2 members): match this first, then copy to 0084EB30
+0084EB30	324		clone_family	near		dec/prmb_0084EB30.c	game	family		family member: same shape as 00837B30 (near); 10 instr differ in shape; imm 0x3E0->0xF00 x2; imm 0x7C00->0xF000 x2; imm 0x9->0x10
+00835450	329		clone_family	near		dec/prmb_00835450.c	game	family		family lead (2 members): match this first, then copy to 008338D0
+0084C270	329		clone_family	near		dec/prmb_0084C270.c	game	family		family lead (2 members): match this first, then copy to 0084A2C0
+00843B40	331		clone_family	rough		dec/prmb_00843B40.c	game	family		family member: same shape as 0085ADA0 (rough); 102 vs 96 instr: replace 11; imm 0x4->0x2
+006F9DD0	334		clone_family	draft,issued		dec/gm1534_006F9DD0.cpp	game	family		family lead (2 members): match this first, then copy to 006F9F20
+006F9F20	334		clone_family	draft		dec/gm1534_006F9F20.cpp	game	family		family member: same shape as 006F9DD0 (draft); disp 0x1B4->0x1A8 x3; disp 0x1B8->0x1AC x2; disp 0x6C->0x68
+0084C7A0	337		clone_family	rough		dec/prmb_0084C7A0.c	game	family		family lead (2 members): match this first, then copy to 0084A840
+00835940	338		clone_family	rough		dec/prmb_00835940.c	game	family		family lead (2 members): match this first, then copy to 00833D20
+008338D0	340		clone_family	near		dec/prmb_008338D0.c	game	family		family member: same shape as 00835450 (near); 103 vs 98 instr: delete 1, replace 8; imm 0x1F->0xFF000000
+0084A2C0	340		clone_family	near		dec/prmb_0084A2C0.c	game	family		family member: same shape as 0084C270 (near); 103 vs 98 instr: delete 1, replace 8; imm 0x1F->0xFF000000
+00831B50	341		clone_family	near		dec/prmb_00831B50.c	game	family		family lead (2 members): match this first, then copy to 00848630
+00848630	341		clone_family	near		dec/prmb_00848630.c	game	family		family member: same shape as 00831B50 (near); 11 instr differ in shape; imm 0x7C00->0xF000 x2; imm 0x3E0->0xF00; imm 0x9->0x10; imm 0x1F->0xF
+00843F80	343		clone_family	rough		dec/gxs_00843320_nm.c	game	family		family lead (3 members): match this first, then copy to 00844CE0 008462C0
+008440E0	347		clone_family	rough		dec/prmb_008440E0.c	game	family		family lead (3 members): match this first, then copy to 00845140 00846500
+0084A840	348		clone_family	rough		dec/prmb_0084A840.c	game	family		family member: same shape as 0084C7A0 (rough); 108 vs 103 instr: delete 1, replace 9; imm 0x1F->0xFF000000
+0080F1E0	349		clone_family	near,issued		dec/gm1785_0080F1E0_nm.cpp	game	family		family lead (4 members): match this first, then copy to 0080F340 0080F4A0 0080F600
+0080F340	349		clone_family	near,issued		dec/sub12072141_0080F340_nm.cpp	game	family		family member: same shape as 0080F1E0 (near); 12 global addr
+0080F4A0	349		clone_family	near,issued		dec/sub12072141_0080F4A0_nm.cpp	game	family		family member: same shape as 0080F1E0 (near); 12 global addr
+0080F600	349		clone_family	near,issued		dec/gm1785_0080F600.cpp	game	family		family member: same shape as 0080F1E0 (near); 12 global addr
+00833D20	349		clone_family	rough		dec/prmb_00833D20.c	game	family		family member: same shape as 00835940 (rough); 108 vs 103 instr: delete 1, replace 9; imm 0x1F->0xFF000000
+00836260	350		clone_family	near		dec/prmb_00836260.c	game	family		family lead (2 members): match this first, then copy to 00834630
+0084D1A0	350		clone_family	near		dec/prmb_0084D1A0.c	game	family		family lead (2 members): match this first, then copy to 0084B270
+00840BE0	353		clone_family	near		dec/prmb_00840BE0.c	game	family		family lead (4 members): match this first, then copy to 0083EFD0 0083FFD0 00842700
+008462C0	353		clone_family	rough		dec/gxs_008460D0_nm.c	game	family		family member: same shape as 00843F80 (rough); 105 vs 103 instr: replace 4; identical up to relocations
+00844CE0	355		clone_family	rough		dec/prmb_00844CE0.c	game	family		family member: same shape as 00843F80 (rough); 105 vs 103 instr: insert 2, replace 1; identical up to relocations
+00846500	356		clone_family	rough		dec/prmb_00846500.c	game	family		family member: same shape as 008440E0 (rough); 109 vs 107 instr: delete 2, insert 4, replace 8; disp 0x1C->0x10
+00845140	359		clone_family	rough		dec/prmb_00845140.c	game	family		family member: same shape as 008440E0 (rough); 109 vs 107 instr: insert 2, replace 2; identical up to relocations
+00834630	361		clone_family	near		dec/prmb_00834630.c	game	family		family member: same shape as 00836260 (near); 108 vs 103 instr: delete 1, replace 9; imm 0x1F->0xFF000000
+0084B270	361		clone_family	near		dec/prmb_0084B270.c	game	family		family member: same shape as 0084D1A0 (near); 108 vs 103 instr: delete 1, replace 9; imm 0x1F->0xFF000000
+00832AB0	362		clone_family	near		dec/prmb_00832AB0.c	game	family		family lead (2 members): match this first, then copy to 00849390
+0083C5F0	362		clone_family	near		dec/prmb_0083C5F0.c	game	family		family lead (4 members): match this first, then copy to 0083D2E0 008535B0 008542A0
+00849390	362		clone_family	near		dec/prmb_00849390.c	game	family		family member: same shape as 00832AB0 (near); 10 instr differ in shape; imm 0x3E0->0xF00 x2; imm 0x7C00->0xF000 x2; imm 0x9->0x10
+008535B0	362		clone_family	near		dec/prmb_008535B0.c	game	family		family member: same shape as 0083C5F0 (near); 18 instr differ in shape; imm 0x5->0x4 x3; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x7C00->0xF0; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+0083FFD0	364		clone_family	near		dec/prmb_0083FFD0.c	game	family		family member: same shape as 00840BE0 (near); 112 vs 107 instr: delete 1, replace 8; imm 0x1F->0xFF000000
+00844390	364		clone_family	rough		dec/gxs_008440E0_nm.c	game	family		family lead (3 members): match this first, then copy to 00845A00 00846900
+00838C20	365		clone_family	near		dec/prmb_00838C20.c	game	family		family lead (2 members): match this first, then copy to 0083A930
+0083EFD0	365		clone_family	near		dec/prmb_0083EFD0.c	game	family		family member: same shape as 00840BE0 (near); 113 vs 107 instr: replace 16; imm 0x7C00->0xF; imm 0x3->0x4; imm 0x5->0x4; imm 0x70707->0xF0F0F0F
+00846900	365		clone_family	rough		dec/gxs_008460D0_nm.c	game	family		family member: same shape as 00844390 (rough); 8 instr differ in shape
+0084FC50	365		clone_family	near		dec/prmb_0084FC50.c	game	family		family lead (2 members): match this first, then copy to 00851960
+00838060	366		clone_family	near		dec/prmb_00838060.c	game	family		family lead (2 members): match this first, then copy to 0084F080
+00845A00	366		clone_family	rough		dec/gxs_00845060_nm.c	game	family		family member: same shape as 00844390 (rough); 5 instr differ in shape
+0084F080	366		clone_family	near		dec/prmb_0084F080.c	game	family		family member: same shape as 00838060 (near); 10 instr differ in shape; imm 0x3E0->0xF00 x2; imm 0x7C00->0xF000 x2; imm 0x9->0x10
+00842700	369		clone_family	near		dec/prmb_00842700.c	game	family		family member: same shape as 00840BE0 (near); 113 vs 107 instr: delete 2, insert 1, replace 11; imm 0x7C00->0x7E0; imm 0x70707->0x70007
+00833070	373		clone_family	rough		dec/prmb_00833070.c	game	family		family lead (2 members): match this first, then copy to 00838630
+0084D740	374		clone_family	rough		dec/prmb_0084D740.c	game	family		family lead (2 members): match this first, then copy to 0084B850
+0083A930	375		clone_family	near		dec/prmb_0083A930.c	game	family		family member: same shape as 00838C20 (near); 108 vs 106 instr: insert 2, replace 1; identical up to relocations
+00851960	375		clone_family	near		dec/prmb_00851960.c	game	family		family member: same shape as 0084FC50 (near); 108 vs 106 instr: insert 2, replace 1; identical up to relocations
+00838630	377		clone_family	rough		dec/prmb_00838630.c	game	family		family member: same shape as 00833070 (rough); 14 instr differ in shape; imm 0xFFF->0xFFFF; imm 0x4->0x5; imm 0xF0F0F0F->0x70007
+008419A0	377		clone_family	near		dec/prmb_008419A0.c	game	family		family lead (2 members): match this first, then copy to 00840480
+00839A70	379		clone_family	rough		dec/prmb_00839A70.c	game	family		family lead (2 members): match this first, then copy to 00850AA0
+00844500	379		clone_family	rough		dec/prmb_00844500.c	game	family		family lead (2 members): match this first, then copy to 00845EE0
+00850AA0	379		clone_family	rough		dec/gxs_00850990_nm.c	game	family		family member: same shape as 00839A70 (rough); 15 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x9->0x8; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+0083B750	380		clone_family	rough		dec/prmb_0083B750.c	game	family		family member: same shape as 00852780 (near); 14 instr differ in shape; imm 0x4->0x5 x3; imm 0xF0->0x7C00 x2; imm 0xF0->0x3E0 x2; imm 0xF0F->0x7C1F x2; imm 0x8->0x9; imm 0xFFFFF000->0x8000; imm 0x1C->0x1B; imm 0xFFFFFFF0->0xFFFFFFE0; imm 0x8->0x10; imm 0xFFFFFF0F->0xFFFFFC1F; imm 0xF00->0x7C00; disp 0x808->0x4010; imm 0xF0F0->0xF83E0; imm 0xF000->0x8000
+00852780	380		clone_family	near		dec/prmb_00852780.c	game	family		family lead (2 members): match this first, then copy to 0083B750
+00845EE0	381		clone_family	rough		dec/prmb_00845EE0.c	game	family		family member: same shape as 00844500 (rough); 5 instr differ in shape
+0083D2E0	385		clone_family	rough		dec/prmb_0083D2E0.c	game	family		family member: same shape as 0083C5F0 (near); 111 vs 105 instr: delete 2, insert 8, replace 1; identical up to relocations
+0084B850	385		clone_family	rough		dec/prmb_0084B850.c	game	family		family member: same shape as 0084D740 (rough); 116 vs 111 instr: delete 1, replace 10; imm 0x1F->0xFF000000
+008542A0	385		clone_family	near		dec/prmb_008542A0.c	game	family		family member: same shape as 0083C5F0 (near); 111 vs 105 instr: delete 9, insert 15, replace 1; imm 0x5->0x4 x3; imm 0x3E0->0xF00 x2; imm 0x1F->0xF x2; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x6->0xC; imm 0x3->0x4; imm 0x9->0x8; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+00840480	388		clone_family	near		dec/prmb_00840480.c	game	family		family member: same shape as 008419A0 (near); 117 vs 112 instr: delete 1, replace 9; imm 0x1F->0xFF000000
+00841070	390		clone_family	rough		dec/gxs_008407C0_nm.c	game	family		family lead (2 members): match this first, then copy to 00840140
+00835110	392		clone_family	near		dec/prmb_00835110.c	game	family		family lead (2 members): match this first, then copy to 00833590
+0084BED0	392		clone_family	near		dec/prmb_0084BED0.c	game	family		family lead (2 members): match this first, then copy to 00849F00
+008390D0	401		clone_family	near		dec/prmb_008390D0.c	game	family		family lead (3 members): match this first, then copy to 0083ADF0 0083CA60
+00840140	401		clone_family	rough		dec/prmb_00840140.c	game	family		family member: same shape as 00841070 (rough); 120 vs 115 instr: delete 1, replace 8; imm 0x1F->0xFF000000
+00850100	401		clone_family	near		dec/prmb_00850100.c	game	family		family lead (3 members): match this first, then copy to 00851E20 00853A20
+0083F280	402		clone_family	rough		dec/prmb_0083F280.c	game	family		family lead (2 members): match this first, then copy to 00842AB0
+00833590	403		clone_family	near		dec/prmb_00833590.c	game	family		family member: same shape as 00835110 (near); 120 vs 115 instr: delete 1, replace 8; imm 0x1F->0xFF000000
+00849F00	403		clone_family	near		dec/prmb_00849F00.c	game	family		family member: same shape as 0084BED0 (near); 120 vs 115 instr: delete 1, replace 8; imm 0x1F->0xFF000000
+008317A0	404		clone_family	near		dec/prmb_008317A0.c	game	family		family lead (2 members): match this first, then copy to 00848380
+00848380	404		clone_family	near		dec/prmb_00848380.c	game	family		family member: same shape as 008317A0 (near); 15 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x9->0x8; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+008395F0	405		clone_family	rough		dec/gxs_008395F0_nm.c	game	family		family lead (2 members): match this first, then copy to 0083B2E0
+0083F570	405		clone_family	rough		dec/prmb_0083F570.c	game	family		family lead (2 members): match this first, then copy to 00842F40
+00850620	405		clone_family	rough		dec/gxs_0084FB60_nm.c	game	family		family lead (2 members): match this first, then copy to 00852310
+00841E70	406		clone_family	rough		dec/gxs_00841E70_nm.c	game	family		family lead (2 members): match this first, then copy to 00840610
+00842AB0	406		clone_family	rough		dec/prmb_00842AB0.c	game	family		family member: same shape as 0083F280 (rough); 15 instr differ in shape; imm 0x4->0x5; imm 0xF0F0F0F->0x70007
+00836D70	408		clone_family	near		dec/prmb_00836D70.c	game	family		family lead (2 members): match this first, then copy to 0084DD50
+0084DD50	408		clone_family	near		dec/prmb_0084DD50.c	game	family		family member: same shape as 00836D70 (near); 15 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x9->0x8; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+00842F40	409		clone_family	rough		dec/prmb_00842F40.c	game	family		family member: same shape as 0083F570 (rough); 15 instr differ in shape; imm 0x4->0x5; imm 0xF0F0F0F->0x70007
+0083CA60	411		clone_family	near		dec/prmb_0083CA60.c	game	family		family member: same shape as 008390D0 (near); 119 vs 117 instr: replace 4; identical up to relocations
+00853A20	411		clone_family	near		dec/prmb_00853A20.c	game	family		family member: same shape as 00850100 (near); 119 vs 117 instr: replace 4; identical up to relocations
+007F6770	413		clone_family	near,issued		dec/sub12041112_007F6770_nm.cpp	game	family		family lead (2 members): match this first, then copy to 007F6910
+007F6910	413		clone_family	near,issued		dec/sub12041112_007F6910_nm.cpp	game	family		family member: same shape as 007F6770 (near); disp 0x214->0x3C8 x2; disp 0x210->0x3C4 x2; disp 0x180->0x334 x2; disp 0x184->0x338 x2; disp 0x188->0x33C x2; disp 0x208->0x3BC; disp 0x20C->0x3C0; disp 0x218->0x3CC; disp 0x224->0x3D8; disp 0x21C->0x3D0; disp 0x220->0x3D4; disp 0x194->0x348; disp 0x198->0x34C; disp 0x190->0x344; disp 0x19C->0x350; disp 0x18C->0x340
+0083ADF0	413		clone_family	near		dec/prmb_0083ADF0.c	game	family		family member: same shape as 008390D0 (near); 119 vs 117 instr: insert 2, replace 1; identical up to relocations
+0083CF10	413		clone_family	rough		dec/prmb_0083CF10.c	game	family		family lead (2 members): match this first, then copy to 00853ED0
+00851E20	413		clone_family	near		dec/prmb_00851E20.c	game	family		family member: same shape as 00850100 (near); 119 vs 117 instr: insert 2, replace 1; identical up to relocations
+00853ED0	413		clone_family	rough		dec/prmb_00853ED0.c	game	family		family member: same shape as 0083CF10 (rough); 14 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x9->0x8; imm 0x8000->0xFFFFF000; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+00839F90	417		clone_family	rough		dec/prmb_00839F90.c	game	family		family member: same shape as 0083BC50 (near); 5 instr differ in shape
+0083B2E0	417		clone_family	rough		dec/prmb_0083B2E0.c	game	family		family member: same shape as 008395F0 (rough); 121 vs 119 instr: insert 2, replace 2; identical up to relocations
+00840610	417		clone_family	rough		dec/gxs_0083FE10_nm.c	game	family		family member: same shape as 00841E70 (rough); 125 vs 120 instr: delete 1, replace 9; imm 0x1F->0xFF000000
+00850FC0	417		clone_family	rough		dec/prmb_00850FC0.c	game	family		family member: same shape as 00852C80 (near); 5 instr differ in shape
+00852310	417		clone_family	rough		dec/prmb_00852310.c	game	family		family member: same shape as 00850620 (rough); 121 vs 119 instr: insert 2, replace 2; identical up to relocations
+0083FAE0	418		clone_family	rough		dec/gxs_0083DC90_nm.c	game	family		family lead (2 members): match this first, then copy to 008437A0
+0083BC50	419		clone_family	near		dec/prmb_0083BC50.c	game	family		family lead (2 members): match this first, then copy to 00839F90
+00852C80	419		clone_family	near		dec/prmb_00852C80.c	game	family		family lead (2 members): match this first, then copy to 00850FC0
+008437A0	422		clone_family	rough		dec/prmb_008437A0.c	game	family		family member: same shape as 0083FAE0 (rough); 19 instr differ in shape; imm 0xFFF->0xFFFF
+008423C0	425		clone_family	rough		dec/gxs_00841E70_nm.c	game	family		family lead (2 members): match this first, then copy to 008407C0
+0083D790	427		clone_family	near		dec/prmb_0083D790.c	game	family		family lead (2 members): match this first, then copy to 00854750
+00854750	427		clone_family	near		dec/prmb_00854750.c	game	family		family member: same shape as 0083D790 (near); 18 instr differ in shape; imm 0x5->0x4 x3; imm 0x3E0->0xF00 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; disp 0x4010->0x808; imm 0x7C00->0xF00; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+0067FE80	429		clone_family	draft,issued		dec/gm1719_0067FE80.cpp	game	family		family member: same shape as 00680320 (near); 6 global addr
+00680320	429		clone_family	near,issued		dec/sub12071201_00680320_nm.cpp	game	family		family lead (2 members): match this first, then copy to 0067FE80
+00835ED0	431		clone_family	rough		dec/prmb_00835ED0.c	game	family		family lead (2 members): match this first, then copy to 0084CDB0
+0084CDB0	431		clone_family	rough		dec/prmb_0084CDB0.c	game	family		family member: same shape as 00835ED0 (rough); 14 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x9->0x8; imm 0x8000->0xFFFFF000; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+0083FE10	436		clone_family	rough		dec/prmb_0083FE10.c	game	family		family lead (2 members): match this first, then copy to 00843C90
+008407C0	436		clone_family	rough		dec/gxs_008407C0_nm.c	game	family		family member: same shape as 008423C0 (rough); 132 vs 127 instr: delete 1, replace 10; imm 0x1F->0xFF000000
+0083A510	437		clone_family	rough		dec/prmb_0083A510.c	game	family		family lead (2 members): match this first, then copy to 00851540
+0083DC90	437		clone_family	rough		dec/prmb_0083DC90.c	game	family		family lead (2 members): match this first, then copy to 00854C50
+00851540	437		clone_family	rough		dec/prmb_00851540.c	game	family		family member: same shape as 0083A510 (rough); 14 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x9->0x8; imm 0x8000->0xFFFFF000; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+00854C50	437		clone_family	rough		dec/gxs_00854190_nm.c	game	family		family member: same shape as 0083DC90 (rough); 14 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x9->0x8; imm 0x8000->0xFFFFF000; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+0083C1B0	440		clone_family	rough		dec/prmb_0083C1B0.c	game	family		family lead (2 members): match this first, then copy to 008531E0
+00843C90	440		clone_family	rough		dec/prmb_00843C90.c	game	family		family member: same shape as 0083FE10 (rough); 14 instr differ in shape; imm 0xFFF->0xFFFF; imm 0x4->0x5; imm 0xF0F0F0F->0x70007
+008531E0	440		clone_family	rough		dec/gxs_00852670_nm.c	game	family		family member: same shape as 0083C1B0 (rough); 18 instr differ in shape; imm 0x5->0x4 x3; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x8000->0xFFFFF000; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+008342B0	442		clone_family	rough		dec/prmb_008342B0.c	game	family		family lead (2 members): match this first, then copy to 0084AE70
+0084AE70	442		clone_family	rough		dec/prmb_0084AE70.c	game	family		family member: same shape as 008342B0 (rough); 14 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x9->0x8; imm 0x8000->0xFFFFF000; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+008326B0	444		clone_family	rough		dec/prmb_008326B0.c	game	family		family lead (2 members): match this first, then copy to 00849010
+00849010	444		clone_family	rough		dec/prmb_00849010.c	game	family		family member: same shape as 008326B0 (rough); 15 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x9->0x8; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+00654340	447		clone_family	rough		dec/prmb_00654340.cpp	game	family		family member: same shape as 0061B1D0 (near); disp -0x178->-0x24C x2; disp -0xF0->-0x8C; disp -0x114->-0xB0; disp -0xEC->-0x88; disp -0x110->-0xAC; disp -0x10C->-0xA8; disp -0x108->-0xA4; disp -0xFC->-0x98; disp -0xE8->-0x84; disp -0x117->-0xB3; disp -0x104->-0xA0; disp -0x100->-0x9C; disp -0xF8->-0x94; disp -0xF4->-0x90; disp -0xE4->-0x80
+008355A0	447		clone_family	near		dec/prmb_008355A0.c	game	family		family lead (2 members): match this first, then copy to 00833A30
+00837C80	447		clone_family	rough		dec/prmb_00837C80.c	game	family		family lead (2 members): match this first, then copy to 0084EC80
+0084C3C0	447		clone_family	near		dec/prmb_0084C3C0.c	game	family		family lead (2 members): match this first, then copy to 0084A420
+0084EC80	447		clone_family	rough		dec/prmb_0084EC80.c	game	family		family member: same shape as 00837C80 (rough); 14 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x9->0x8; imm 0x8000->0xFFFFF000; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+0061B1D0	450		clone_family	near,issued		dec/gm1703_t_xgac.cpp	game	family		family lead (2 members): match this first, then copy to 00654340
+006F7380	451		clone_family	near,issued		dec/sub12022117_006F7380_nm.cpp	game	family		family lead (2 members): match this first, then copy to 006F7550
+006F7550	451		clone_family	near,issued		dec/gm1785_006F7550.cpp	game	family		family member: same shape as 006F7380 (near); 171 vs 172 instr: replace 11; disp 0x7C->0x88 x2
+00835AA0	451		clone_family	rough		dec/gxs_00835AA0_nm.c	game	family		family lead (2 members): match this first, then copy to 0084C900
+0084C900	451		clone_family	rough		dec/gxs_0084BDB0_nm.c	game	family		family member: same shape as 00835AA0 (rough); 13 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x3E0->0xF00; imm 0x9->0x8; imm 0x8000->0xFFFFF000; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+006E1830	456		clone_family	draft,issued		dec/sub12040200_006E1830_nm.cpp	game	family		family member: same shape as 006ADBC0 (draft); 152 vs 155 instr: delete 6, insert 1, replace 12; disp 0x104->0x12C; disp 0xEC->0x130; disp 0xF0->0x134; call 00913761->0091372E; imm 0x5->0x41; 3 global addr
+00833A30	458		clone_family	near		dec/prmb_00833A30.c	game	family		family member: same shape as 008355A0 (near); 134 vs 129 instr: delete 1, replace 8; imm 0x1F->0xFF000000
+0084A420	458		clone_family	near		dec/prmb_0084A420.c	game	family		family member: same shape as 0084C3C0 (near); 134 vs 129 instr: delete 1, replace 8; imm 0x1F->0xFF000000
+00831CB0	459		clone_family	near		dec/prmb_00831CB0.c	game	family		family lead (2 members): match this first, then copy to 00848790
+00848790	459		clone_family	near		dec/prmb_00848790.c	game	family		family member: same shape as 00831CB0 (near); 18 instr differ in shape; imm 0x5->0x4 x3; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1F->0xF; imm 0x7C00->0xF0; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x7C00->0xF00; imm 0x8000->0xF000
+00833E80	462		clone_family	rough		dec/prmb_00833E80.c	game	family		family lead (2 members): match this first, then copy to 0084A9A0
+0084A9A0	462		clone_family	rough		dec/prmb_0084A9A0.c	game	family		family member: same shape as 00833E80 (rough); 13 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x3E0->0xF00; imm 0x9->0x8; imm 0x8000->0xFFFFF000; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+00832200	463		clone_family	rough		dec/gxs_00832200_nm.c	game	family		family lead (2 members): match this first, then copy to 00848BE0
+008363C0	463		clone_family	near		dec/prmb_008363C0.c	game	family		family lead (2 members): match this first, then copy to 008347A0
+00837270	463		clone_family	near		dec/prmb_00837270.c	game	family		family lead (2 members): match this first, then copy to 0084E260
+00848BE0	463		clone_family	rough		dec/prmb_00848BE0.c	game	family		family member: same shape as 00832200 (rough); 13 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x3E0->0xF00; imm 0x9->0x8; imm 0x8000->0xFFFFF000; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+0084D300	463		clone_family	near		dec/prmb_0084D300.c	game	family		family lead (2 members): match this first, then copy to 0084B3E0
+0084E260	463		clone_family	near		dec/prmb_0084E260.c	game	family		family member: same shape as 00837270 (near); 18 instr differ in shape; imm 0x5->0x4 x3; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x1F->0xF; imm 0x7C00->0xF0; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x7C00->0xF00; imm 0x8000->0xF000
+008377C0	467		clone_family	rough		dec/prmb_008377C0.c	game	family		family lead (2 members): match this first, then copy to 0084E7B0
+0084E7B0	467		clone_family	rough		dec/prmb_0084E7B0.c	game	family		family member: same shape as 008377C0 (rough); 13 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x3E0->0xF00; imm 0x9->0x8; imm 0x8000->0xFFFFF000; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+006ADBC0	473		clone_family	draft,issued		dec/sub12072141_006ADBC0_nm.cpp	game	family		family lead (2 members): match this first, then copy to 006E1830
+008347A0	474		clone_family	near		dec/prmb_008347A0.c	game	family		family member: same shape as 008363C0 (near); 137 vs 132 instr: delete 1, replace 9; imm 0x1F->0xFF000000
+0084B3E0	474		clone_family	near		dec/prmb_0084B3E0.c	game	family		family member: same shape as 0084D300 (near); 137 vs 132 instr: delete 1, replace 9; imm 0x1F->0xFF000000
+00832C20	477		clone_family	near		dec/prmb_00832C20.c	game	family		family lead (2 members): match this first, then copy to 00849500
+00849500	477		clone_family	near		dec/prmb_00849500.c	game	family		family member: same shape as 00832C20 (near); 16 instr differ in shape; imm 0x5->0x4 x3; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x7C00->0xF0; imm 0x3E0->0xF00; imm 0x1F->0xF; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+004FD420	478		clone_family	draft,issued		dec/sub12042053_004FD420_nm.cpp	game	family		family member: same shape as 00535560 (draft); 133 vs 139 instr: delete 5, insert 1, replace 10; disp 0xC->0x8 x9; disp 0x1C->0x18 x7; disp 0x14->0x10 x6; disp 0x4->0x14; imm 0x5->0x41; 18 global addr
+008381D0	481		clone_family	near		dec/prmb_008381D0.c	game	family		family lead (2 members): match this first, then copy to 0084F1F0
+0084F1F0	481		clone_family	near		dec/prmb_0084F1F0.c	game	family		family member: same shape as 008381D0 (near); 16 instr differ in shape; imm 0x5->0x4 x3; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x7C00->0xF0; imm 0x3E0->0xF00; imm 0x1F->0xF; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+00836900	483		clone_family	rough		dec/gxs_00836900_nm.c	game	family		family lead (2 members): match this first, then copy to 0084D8C0
+0084D8C0	483		clone_family	rough		dec/prmb_0084D8C0.c	game	family		family member: same shape as 00836900 (rough); 14 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x9->0x8; imm 0x8000->0xFFFFF000; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+008331F0	494		clone_family	rough		dec/prmb_008331F0.c	game	family		family lead (2 members): match this first, then copy to 00849A60
+00834CF0	494		clone_family	rough		dec/prmb_00834CF0.c	game	family		family lead (2 members): match this first, then copy to 0084B9E0
+00849A60	494		clone_family	rough		dec/prmb_00849A60.c	game	family		family member: same shape as 008331F0 (rough); 14 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x9->0x8; imm 0x8000->0xFFFFF000; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+0084B9E0	494		clone_family	rough		dec/prmb_0084B9E0.c	game	family		family member: same shape as 00834CF0 (rough); 14 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x9->0x8; imm 0x8000->0xFFFFF000; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+008387B0	498		clone_family	rough		dec/gxs_008387B0_nm.c	game	family		family lead (2 members): match this first, then copy to 0084F7E0
+0084F7E0	498		clone_family	rough		dec/prmb_0084F7E0.c	game	family		family member: same shape as 008387B0 (rough); 14 instr differ in shape; imm 0x5->0x4 x3; imm 0x7C00->0xF0 x2; imm 0x3E0->0xF0 x2; imm 0x7C1F->0xF0F x2; imm 0x9->0x8; imm 0x8000->0xFFFFF000; imm 0x1B->0x1C; imm 0xFFFFFFE0->0xFFFFFFF0; imm 0x10->0x8; imm 0xFFFFFC1F->0xFFFFFF0F; imm 0x7C00->0xF00; disp 0x4010->0x808; imm 0xF83E0->0xF0F0; imm 0x8000->0xF000
+00535560	500		clone_family	draft,issued		dec/sub12072141_00535560_nm.cpp	game	family		family lead (2 members): match this first, then copy to 004FD420
+007541C0	501		clone_family	draft,issued		dec/prmb_007541C0.cpp	game	family		family lead (2 members): match this first, then copy to 007543C0
+007543C0	502		clone_family	draft,issued		dec/gm1497_007543C0.cpp	game	family		family member: same shape as 007541C0 (draft); 161 vs 160 instr: insert 1, replace 4; disp 0x98->0xBC; disp 0x9C->0xC0; 4 global addr
+006185C0	526		clone_family	near,issued		dec/sub12022117_006185C0_nm.cpp	game	family		family member: same shape as 006187D0 (near); call 00616EC0->00616E20 ?Get@Tab_616e@@QAEGG@Z x3; call 00618030->006175C0 ?FUN_006175c0@Clip@@QAEXPAGPAHH@Z; call 00617980->00616F60 ?FUN_00616f60@TS_00616F60@@QAEXPAGPAIH@Z
+006187D0	526		clone_family	near,issued		dec/sub12022227_006187D0_nm.cpp	game	family		family lead (2 members): match this first, then copy to 006185C0
+0079ED90	576		clone_family	draft		dec/sub12072141_0079ED90_nm.cpp	game	family		family member: same shape as 0079F230 (draft); 186 vs 185 instr: delete 2, insert 3, replace 7; 1 global addr
+006ACBB0	581		clone_family	draft,issued		dec/sub12071742_006ACBB0_nm.cpp	game	family		family lead (2 members): match this first, then copy to 006DFD20
+006DFD20	581		clone_family	draft		dec/prmb_006DFD20.cpp	game	family		family member: same shape as 006ACBB0 (draft); imm 0xC0AFDD7->0xCC0B0705; imm 0xCC0AFDDB->0xEC0B0709; imm 0xC0AFF3F->0xAC0B070E
+0079EB40	587		clone_family	near,issued		dec/prmb_0079EB40.cpp	game	family		family lead (2 members): match this first, then copy to 0079EFD0
+0079F230	592		clone_family	draft		dec/gm1538_0079F230.cpp	game	family		family lead (2 members): match this first, then copy to 0079ED90
+0079EFD0	593		clone_family	near,issued		dec/gm1128_0079EFD0.cpp	game	family		family member: same shape as 0079EB40 (near); 189 vs 187 instr: delete 1, insert 3, replace 12; identical up to relocations
+0077A480	612		clone_family	near,issued		dec/sub12022227_0077A480_nm.cpp	game	family		family lead (2 members): match this first, then copy to 0077A6F0
+0077A6F0	612		clone_family	near,issued		dec/sub12130045_0077A6F0_nm.cpp	game	family		family member: same shape as 0077A480 (near); imm 0x140155F0->0x140155D0; imm 0x140155F1->0x140155D1; imm 0x140155F2->0x140155D2; imm 0x140155F3->0x140155D3; imm 0x140155F4->0x140155D4; imm 0x140155F5->0x140155D5; imm 0x140155F6->0x140155D6; imm 0x140155F7->0x140155D7
+00754C60	679		clone_family	draft,issued		dec/prmb_00754C60.cpp	game	family		family member: same shape as 00754F10 (draft); disp 0xBC->0x8C; disp 0xC0->0x90; 3 global addr
+00754F10	679		clone_family	draft,issued		dec/sub12072141_00754F10_nm.cpp	game	family		family lead (2 members): match this first, then copy to 00754C60
+0054C2E0	711		clone_family	draft,issued		dec/sub12040127_0054C2E0_nm.cpp	game	family		family lead (2 members): match this first, then copy to 0054C5B0
+0054C5B0	711		clone_family	draft,issued		dec/sub12040127_0054C5B0_nm.cpp	game	family		family member: same shape as 0054C2E0 (draft); disp 0x2B8->0x2FC x5; disp 0x2BC->0x300 x2; disp 0x304->0x310; disp 0x300->0x30C; disp 0x4->0x8; 1 global addr
+0068C270	727		clone_family	near,issued		dec/gm1542_0068C270.cpp	game	family		family lead (2 members): match this first, then copy to 006B4710
+006B4710	727		clone_family	near,issued		dec/gm1542_006B4710.cpp	game	family		family member: same shape as 0068C270 (near); 2 instr differ in shape
+007545C0	836		clone_family	draft		dec/prmb_007545C0.cpp	game	family		family member: same shape as 00754910 (draft); disp 0xC8->0x98; disp 0xCC->0x9C; 7 global addr
+00754910	836		clone_family	draft		dec/prmb_00754910.cpp	game	family		family lead (2 members): match this first, then copy to 007545C0
+00752E80	906		clone_family	near,issued		dec/sub12030113_00752E80_nm.cpp	game	family		family lead (2 members): match this first, then copy to 00753210
+00753210	906		clone_family	near,issued		dec/sub12030113_00753210_nm.cpp	game	family		family member: same shape as 00752E80 (near); disp 0x90->0xC0 x8; disp 0x8C->0xBC x5; disp 0xB0->0xE0 x3; disp 0xB4->0xE4 x3; disp 0x25C->0x98; disp 0x268->0xA4; disp 0x94->0xC4; disp 0x3BC->0x208; disp 0x3D4->0x220; disp 0x3C4->0x210; imm 0x3CC->0x218; 9 global addr
+007535A0	1061		clone_family	draft		dec/prmb_007535A0.cpp	game	family		family member: same shape as 007539D0 (draft); disp 0xC0->0x90 x4; disp 0xC4->0x94 x4; disp 0xC8->0x98 x4; disp 0xCC->0x9C x4; disp 0xD4->0xA4 x4; disp 0xD8->0xA8 x4; disp 0xBC->0x8C x3; call 00751FF0->00751EE0 ?FUN_00751ee0@@YIXHHHH@Z; disp 0xD0->0xA0; disp 0xDC->0xAC; 9 global addr
+007539D0	1061		clone_family	draft		dec/prmb_007539D0.cpp	game	family		family lead (2 members): match this first, then copy to 007535A0
+00616F60	1626		clone_family	draft		dec/prmb_00616F60.cpp	game	family		family member: same shape as 00617980 (draft); 550 vs 569 instr: delete 19, replace 44; disp 0x14->0x10 x14; disp 0x8->0x4 x7; disp 0xC->0x8 x7; disp 0x10->0xC x7; imm 0x18->0x14 x6; imm 0x2AAAAAAB->0x66666667 x5; imm 0x2->0x3 x5; disp 0xDC->0xC4 x4; call 00614200->00614170 ?G61_Lerp@@YA?AUG61_V5@@ABU1@0M@Z x4; disp 0x50->0x4C x3; call 006145D0->00614490 ?F@P614490@@QAEPAUBox5@@PAU2@EPBM1@Z x3; disp 0x328->0x2D0 x3; call 00615490->00615360 ...
+0043A0B0	1652		clone_family	near,issued		dec/sub12030252_0043A0B0_nm.cpp	game	family		family lead (2 members): match this first, then copy to 00437D10
+00437D10	1663		clone_family	draft,issued		dec/sub12032039_00437D10_nm.cpp	game	family		family member: same shape as 0043A0B0 (near); 510 vs 509 instr: delete 2, replace 38; disp 0x10->0x14; 1 global addr
+00617980	1706		clone_family	draft,issued		dec/prmb_00617980.cpp	game	family		family lead (2 members): match this first, then copy to 00616F60
+007FB6B0	2008		clone_family	draft		dec/gm1032_007FB6B0.cpp	game	family		family member: same shape as 007FC4B0 (draft); 625 vs 617 instr: replace 10; disp 0x39->0x35 x18; disp 0x44->0x40 x16; disp 0x50->0x4C x16; disp 0x5C->0x58 x16; disp 0x40->0x3C x15; disp 0x58->0x54 x15; disp 0x4C->0x48 x15; disp 0x48->0x44 x13; disp 0x54->0x50 x13; disp 0x3C->0x38 x13; disp 0x38->0x34 x8; 1 global addr
+007FC4B0	2008		clone_family	draft		dec/gm1032_007FC4B0.cpp	game	family		family lead (2 members): match this first, then copy to 007FB6B0
+005E6160	2515		clone_family	rough		dec/gm1707_005E6160.cpp	game	family		family member: same shape as 005E6B40 (draft); 536 vs 556 instr: delete 16, replace 44; disp 0x34->0x3C x4; disp 0x40->0x48 x4; disp 0x4C->0x54 x4; disp 0xE0->0x108 x4; disp 0xE8->0x110 x4; disp 0xE4->0x10C x4; disp 0x110->0x100 x3; disp 0x100->0xF0 x3; disp 0xF0->0xE0 x3; disp 0xF4->0xE4 x3; disp 0xF8->0xE8 x3; disp 0xFC->0xEC x3; disp 0x104->0xF4 x3; disp 0x108->0xF8 x3; disp 0x10C->0xFC x3; disp 0x118->0x104 x3; disp 0x6C->0x84 x3; disp ...
+005E6B40	2616		clone_family	draft		dec/prmb_005E6B40.cpp	game	family		family lead (2 members): match this first, then copy to 005E6160
+00866550	32		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 14 instructions
+008664C0	35		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 17 instructions
+0081FEA0	37		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 16 instructions
+0086A930	50		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 16 instructions
+00866A00	62		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 26 instructions
+008667F0	71		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 28 instructions
+008665C0	77		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 31 instructions
+00509F20	85		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 38 instructions
+008664F0	90		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 40 instructions
+00866050	94		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 38 instructions
+00509FB0	98		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 43 instructions
+00866210	98		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 44 instructions
+00866610	100		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 43 instructions
+00866680	112		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 41 instructions
+00677210	123		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 50 instructions
+004C8DB0	127		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 46 instructions
+00656BF0	141		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 43 instructions
+008666F0	143		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 57 instructions
+008053F0	167		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 68 instructions
+00865610	170		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 68 instructions
+00866860	175		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 68 instructions
+00865F90	190		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 65 instructions
+004672E0	193		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 53 instructions
+006D89C0	203		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 57 instructions
+00866910	236		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 103 instructions
+0061D660	292		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 96 instructions
+0086B850	320		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 120 instructions
+005C3CB0	384		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 124 instructions
+00865DF0	402		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 155 instructions
+00866280	416		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 162 instructions
+00707780	459		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 162 instructions
+006CEBA0	576		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 214 instructions
+0057AF10	596		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 199 instructions
+0086BF90	647		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 217 instructions
+0081FBD0	720		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 186 instructions
+00869E00	776		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 226 instructions
+00505E50	821		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 395 instructions
+007C6830	908		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 285 instructions
+00666900	1020		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 304 instructions
+006E5F50	1131		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 411 instructions
+00667320	1165		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 374 instructions
+00808080	1330		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 416 instructions
+00745DE0	1626		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 539 instructions
+007C4910	1766		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 473 instructions
+0071A0C0	1937		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 584 instructions
+00775CC0	2193		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 753 instructions
+006FEAD0	2636		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 853 instructions
+005C3140	2914		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 935 instructions
+00806FA0	4320		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 1430 instructions
+0077C660	4478		clone_fresh	scaffold			game	fresh		never attempted (scaffold); 1386 instructions

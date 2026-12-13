@@ -4,11 +4,13 @@
     ./sc4 setup [--game FOLDER]         everything: Python, the target exe and icons from your SimCity 4
                                         install, Docker, compilers, STLport, scaffold, build tree
     ./sc4 next [--queue Q] [--seed N]   pick a function to work on and prepare its folder
-               [--batch N] [--lane L] [--from FILE] [--full]   several functions at once / full packets
+               [--batch N] [--lane L [--tier T]] [--from FILE] [--full]   several functions at once / full packets
     ./sc4 asm <VA> [--from A] [--to B]  the original assembly of a function (or part of it)
     ./sc4 bytes <ADDR> [N] [--dwords]   raw bytes of the original exe (jump tables, constants)
     ./sc4 queues                        the queues `next` picks from, with sizes
-    ./sc4 packet <VA> [VA ...]          packet + start file for any function (a caller, a sibling)
+    ./sc4 packet <VA> [VA ...] [--notes]  packet + start file for any function (a caller, a sibling);
+                                        --notes prints every recorded note in full
+    ./sc4 status-of <VA ...|FILE|->     status, size, rel, best file, integrated source of many VAs at once
     ./sc4 note <VA> "<text>"            leave what you learned for the next contributor (shown in packets)
     ./sc4 release <VA> [VA ...]         give back a function `next` reserved that you will not work on
                                         (`next` leaves released/noted functions out for 12 h)
@@ -67,9 +69,50 @@ def bash():
 
 
 # ----------------------------------------------------------------- data
+def fndb_text(path=None):
+    """work/fndb.tsv as text, read whole. tools/fndb.py rewrites the file in place (truncate, then write
+    10 MB) under work/fndb.tsv.lock, so an unlocked read during an integration or regrade saw a cut-off file
+    and reported real functions as "not a function start" (I-27). Read under the same lock (waits at most
+    ~20 s; a lock older than 60 s is a dead writer's), and retry while the text looks cut off."""
+    import time
+    path = path or os.path.join(WORK, 'fndb.tsv')
+    lock = path + '.lock'
+    for attempt in range(40):
+        fd = None
+        for _ in range(200):
+            try:
+                fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+                break
+            except FileExistsError:
+                try:
+                    if time.time() - os.path.getmtime(lock) > 60:
+                        os.remove(lock)
+                        continue
+                except OSError:
+                    pass
+                time.sleep(0.1)
+            except OSError:
+                break           # read-only checkout or similar: read without the lock
+        try:
+            n0 = os.path.getsize(path)
+            with open(path, encoding='utf-8', errors='replace', newline='') as f:
+                text = f.read()
+            whole = text.endswith('\n') and os.path.getsize(path) == n0
+        finally:
+            if fd is not None:
+                os.close(fd)
+                try:
+                    os.remove(lock)
+                except OSError:
+                    pass
+        if whole or attempt == 39:
+            return text
+        time.sleep(0.5)
+
+
 def fndb():
-    with open(os.path.join(WORK, 'fndb.tsv'), encoding='utf-8', errors='replace') as f:
-        return {r['va'].upper().zfill(8): r for r in csv.DictReader(f, delimiter='\t')}
+    import io
+    return {r['va'].upper().zfill(8): r for r in csv.DictReader(io.StringIO(fndb_text()), delimiter='\t')}
 
 
 def va_list(path):
@@ -176,14 +219,72 @@ def queue_rows(db, exclude):
     return rows
 
 
+def integrated_map():
+    """VA -> reconstruction/src source that builds it (reconstruction/decompiled.txt rows naming a src/ file,
+    including every VA of a multi-function merged source)."""
+    p = os.path.join(ROOT, 'reconstruction', 'decompiled.txt')
+    m_ = {}
+    if os.path.exists(p):
+        for l in open(p, encoding='utf-8', errors='replace'):
+            if re.match(r'[0-9A-Fa-f]{8}\b', l):
+                m = re.search(r'\s(src/\S+)\s*$', l)
+                if m:
+                    m_.setdefault(l[:8].upper(), m.group(1))
+    return m_
+
+
 def integrated_vas():
     """VAs already built from source (reconstruction/decompiled.txt rows that name a src/ file): the
     ground truth for "done", even when work/fndb.tsv has not been regraded since (merges, renames)."""
-    p = os.path.join(ROOT, 'reconstruction', 'decompiled.txt')
-    if not os.path.exists(p):
-        return set()
-    return {l[:8].upper() for l in open(p, encoding='utf-8', errors='replace')
-            if re.match(r'[0-9A-Fa-f]{8}\b', l) and re.search(r'\ssrc/\S+\s*$', l)}
+    return set(integrated_map())
+
+
+def file_sha(p):
+    with open(p, 'rb') as f:
+        return hashlib.sha256(f.read()).hexdigest()
+
+
+def place_start(va, best):
+    """Make .local/work/<VA>/<VA>.cpp the recorded best draft (`best`, repo-relative). A start file left
+    by an earlier deal is kept only while it is the worker's edit of the same best draft (marker
+    .local/work/<VA>/.start = best path + sha of the copy); when the best draft changed since (or the
+    folder predates the marker and the file differs), the old file is kept as <VA>_old<N>.cpp and the
+    current best is copied in. A C best draft (.c) gives <VA>.c: the extension selects the C compiler.
+    Returns (start path, note or None)."""
+    wd = os.path.join(LOCAL, 'work', va)
+    os.makedirs(wd, exist_ok=True)
+    ext = '.c' if best.lower().endswith('.c') else '.cpp'
+    start, mark = os.path.join(wd, va + ext), os.path.join(wd, '.start')
+    bp = os.path.join(ROOT, best) if best else ''
+    if not bp or not os.path.exists(bp):
+        return os.path.join(wd, va + '.cpp'), None
+    bsha = file_sha(bp)
+    want = '%s\t%s' % (best, bsha)
+    notes = []
+    try:
+        have = open(mark, encoding='utf-8').read().strip()
+    except OSError:
+        have = None
+    for cand in (start, os.path.join(wd, va + ('.cpp' if ext == '.c' else '.c'))):
+        if not os.path.exists(cand):
+            continue
+        if cand == start and (file_sha(cand) == bsha or have == want):
+            if have != want:
+                open(mark, 'w', encoding='utf-8', newline='\n').write(want + '\n')
+            return start, None
+        # stale: from an older best draft (or of the other language): move aside, never delete
+        cext = os.path.splitext(cand)[1]
+        n = 1
+        while os.path.exists(os.path.join(wd, '%s_old%d%s' % (va, n, cext))):
+            n += 1
+        old = os.path.join(wd, '%s_old%d%s' % (va, n, cext))
+        os.replace(cand, old)
+        notes.append(os.path.relpath(old, ROOT).replace(os.sep, '/'))
+    note = ('start file was stale (not the current best draft %s): kept as %s' % (best, ', '.join(notes))
+            if notes else None)
+    shutil.copyfile(bp, start)
+    open(mark, 'w', encoding='utf-8', newline='\n').write(want + '\n')
+    return start, note
 
 
 RELEASE_COOLDOWN = 12 * 3600      # seconds a released or noted function stays out of `next`
@@ -214,8 +315,12 @@ def recently_given_up(now=None):
     return vas
 
 
-def excluded(include_released=False):
-    ex = va_list(os.path.join(WORK, 'gx', 'mmx.txt')) | va_list(os.path.join(WORK, 'gx', 'hold.txt'))
+def excluded(include_released=False, asm_too=True):
+    """VAs `next` does not deal. asm_too=False (--from: an explicit list) keeps the asm-allowed functions
+    (work/gx/mmx.txt, asmok.txt) dealable; held, submitted, issued and integrated ones stay out."""
+    ex = va_list(os.path.join(WORK, 'gx', 'hold.txt'))
+    if asm_too:
+        ex |= va_list(os.path.join(WORK, 'gx', 'mmx.txt'))
     ex |= submitted()
     ex |= va_list(os.path.join(LOCAL, 'issued.txt'))
     ex |= integrated_vas()
@@ -252,26 +357,93 @@ def cmd_note(a):
 
 
 def cmd_packet(a):
-    """Prepare .local/work/<VA>/ for any function (a caller, a sibling) without taking it from the queues."""
+    """Prepare .local/work/<VA>/ for any function (a caller, a sibling) without taking it from the queues.
+    --notes  print every recorded note of the function in full (the packet's "tried before" is cut short)
+             instead of preparing the packet"""
     vas = [x.upper().replace('0X', '').zfill(8) for x in a if not x.startswith('--')]
     if not vas:
-        print('usage: ./sc4 packet <VA> [VA ...]')
+        print('usage: ./sc4 packet <VA> [VA ...] [--full] [--notes]')
         return USAGE
-    db = fndb()
+    db, im = fndb(), integrated_map()
+    if '--notes' in a:
+        import pkt
+        for va in vas:
+            print(pkt.full_notes(db[va]) if va in db else '%s: not a function start in work/fndb.tsv' % va)
+        return OK if all(v in db for v in vas) else USAGE
     for va in vas:
         r = db.get(va)
         if not r:
             print('%s: not a function start in work/fndb.tsv' % va)
             continue
         wd = os.path.join(LOCAL, 'work', va)
-        os.makedirs(wd, exist_ok=True)
-        start = os.path.join(wd, '%s.cpp' % va)
-        best = r.get('best_file') or ''
-        if best and os.path.exists(os.path.join(ROOT, best)) and not os.path.exists(start):
-            shutil.copyfile(os.path.join(ROOT, best), start)
+        start, note = place_start(va, r.get('best_file') or '')
         run([PY, os.path.join(TOOLS, 'pkt.py'), va, '--out', wd] + ([] if '--full' in a else ['--slim']))
+        st = 'INTEGRATED in %s' % im[va] if va in im else r['status']
         print('%s (%s, %s B): packet .local/work/%s/%s.txt%s' % (
-            va, r['status'], r['size'], va, va, ', start file .local/work/%s/%s.cpp' % (va, va) if os.path.exists(start) else ''))
+            va, st, r['size'], va, va, ', start file %s' % os.path.relpath(start, ROOT).replace(os.sep, '/')
+            if os.path.exists(start) else ''))
+        if note:
+            print('  note: ' + note)
+    return OK
+
+
+def cmd_status_of(a):
+    """Status of many functions in one fast call (no packets, no compiling), from work/fndb.tsv and
+    reconstruction/decompiled.txt: status (INTEGRATED when a src/ file builds it, even inside a merged
+    multi-function source), size, rel, best file and integrated source, whether inline asm is allowed
+    (work/gx/asmok.txt) and the clone-lane tier/family (work/burn/lane_clone.tsv). VAs come from the arguments, from
+    a TSV/list file given as an argument (first column; e.g. a wave ledger or batch index), or from stdin
+    (`-`, or when nothing else is given)."""
+    as_json = '--json' in a
+    vas, seen = [], set()
+
+    def add(tok):
+        v = tok.strip().upper().replace('0X', '')
+        if re.fullmatch(r'[0-9A-F]{6,8}', v):
+            v = v.zfill(8)
+            if v not in seen:
+                seen.add(v)
+                vas.append(v)
+
+    def add_lines(lines):
+        for l in lines:
+            if l.strip() and not l.lstrip().startswith('#'):
+                add(re.split(r'[\s,]+', l.strip())[0])
+    args = [x for x in a if x != '--json']
+    for x in args:
+        if x == '-':
+            add_lines(sys.stdin)
+        elif os.path.isfile(x) or os.path.isfile(os.path.join(ROOT, x)):
+            add_lines(open(x if os.path.isfile(x) else os.path.join(ROOT, x), encoding='utf-8', errors='replace'))
+        else:
+            add(x)
+    if not args and not sys.stdin.isatty():
+        add_lines(sys.stdin)
+    if not vas:
+        print('usage: ./sc4 status-of <VA> [VA ...] | <ledger.tsv> | - (VAs on stdin)')
+        return USAGE
+    db, im = fndb(), integrated_map()
+    import pkt
+    aok, fams = asm_ok_vas(), pkt.clone_families()
+    res = []
+    for v in vas:
+        r = db.get(v) or {}
+        cf = fams.get(v) or {}
+        res.append({'va': v, 'status': 'INTEGRATED' if v in im else (r.get('status') or 'unknown'),
+                    'fndb_status': r.get('status') or None, 'size': int(r.get('size') or 0) if r else None,
+                    'rel': r.get('rel') or None, 'best_file': r.get('best_file') or None,
+                    'integrated': im.get(v), 'name': r.get('name') or '', 'asmok': v in aok,
+                    'clone_tier': cf.get('tier'), 'family': cf.get('family'), 'template': cf.get('template')})
+    cnt = {}
+    for x in res:
+        cnt[x['status']] = cnt.get(x['status'], 0) + 1
+    text = '\n'.join('%s  %-10s %6s B  rel %-6s %s%s%s' % (
+        x['va'], x['status'], x['size'] if x['size'] is not None else '-', x['rel'] or '-',
+        x['integrated'] or x['best_file'] or '-', '  asmok' if x['asmok'] else '',
+        '  clone %s%s' % (x['clone_tier'], ' ' + x['family'] if x['family'] else
+                          ' template ' + x['template'] if x['template'] else '') if x['clone_tier'] else '') for x in res)
+    text += '\n%d VAs: %s' % (len(res), ', '.join('%s %d' % kv for kv in sorted(cnt.items())))
+    out({'functions': res, 'counts': cnt, 'next': './sc4 packet <VA> for one you will work on'}, as_json, text)
     return OK
 
 
@@ -289,7 +461,8 @@ def cmd_queues(a):
     return OK
 
 
-LANE_ABOUT = {'vslot': 'vtable slots whose sibling overrides are integrated (templates in the packet; work/gx/ctlane.py)'}
+LANE_ABOUT = {'vslot': 'vtable slots whose sibling overrides are integrated (templates in the packet; work/gx/ctlane.py)',
+              'clone': 'clones of integrated functions (template + offset/callee diff in the packet) and never-attempted scaffold functions; .local/clone/clone_scan.py'}
 
 
 def lane_extra(db, ex, li, lane, allq):
@@ -299,7 +472,7 @@ def lane_extra(db, ex, li, lane, allq):
     for v, info in li.items():
         r = db.get(v)
         if info[0] != lane or v in allq or v in ex or v in PARKED or not r or r.get('kind') != 'code' \
-                or r.get('status') not in ('near', 'draft', 'rough'):
+                or r.get('status') not in (('near', 'draft', 'rough', 'scaffold') if lane == 'clone' else ('near', 'draft', 'rough')):
             continue
         try:
             size, score = int(r['size'] or 0), float(r['score'] or 999)
@@ -341,11 +514,8 @@ def lane_info(first=None):
 def prepare(va, r, slim, packet=True):
     """Make .local/work/<VA>/ with the start file and the packet; record the VA as issued."""
     wd = os.path.join(LOCAL, 'work', va)
-    os.makedirs(wd, exist_ok=True)
-    start = os.path.join(wd, '%s.cpp' % va)
     best = r.get('best_file') or ''
-    if best and os.path.exists(os.path.join(ROOT, best)) and not os.path.exists(start):
-        shutil.copyfile(os.path.join(ROOT, best), start)
+    start, note = place_start(va, best)
     p = run([PY, os.path.join(TOOLS, 'pkt.py'), va, '--out', wd] + (['--slim'] if slim else [])) if packet else None
     with open(os.path.join(LOCAL, 'issued.txt'), 'a') as f:
         f.write(va + '\n')
@@ -353,7 +523,8 @@ def prepare(va, r, slim, packet=True):
     return {'va': va, 'size': int(r['size'] or 0), 'status': r['status'], 'name': r.get('name', ''),
             'packet': rel(os.path.join(wd, va + '.txt')), 'start_file': rel(start) if os.path.exists(start) else None,
             'packet_error': (p.stdout + p.stderr)[-400:] if p and p.returncode else None,
-            'start_missing': best if best and not os.path.exists(os.path.join(ROOT, best)) else None}
+            'start_missing': best if best and not os.path.exists(os.path.join(ROOT, best)) else None,
+            'start_note': note}
 
 
 def share_order(a, db):
@@ -392,8 +563,10 @@ def cmd_next(a):
                  short packet: the diff with context, the start-file line range, and ./sc4 asm for the listing
     --batch N    deal N functions at once; writes an index .local/batch_<time>.txt to work through
     --lane L     only functions of lane L (work/burn/lane_L.tsv: spill, sched, cond, small, stl, mix, regframe,
-                 vslot = vtable-slot siblings of integrated overrides),
+                 vslot = vtable-slot siblings of integrated overrides, clone = clones of integrated functions,
+                 unmatched families and never-attempted `fresh` scaffold functions),
                  easiest first; with --batch the index groups them by diff kind
+    --tier T     with --lane clone: only tier T (exact, shape, near, similar, family, fresh)
     --from FILE  deal from a list of VAs (first column), in order, skipping ones already dealt
     --include-released  also deal functions released (./sc4 release) or noted (./sc4 note) in the last
                  12 hours; by default they stay out so `next` does not hand them straight back
@@ -412,7 +585,9 @@ def cmd_next(a):
     rnd = random.Random(int(opt('--seed')) if opt('--seed') else None)
     li = lane_info(opt('--lane')) if (opt('--lane') or nb > 1) else {}
     if opt('--from'):
-        cand = pref([v for v in va_list_ordered(opt('--from')) if v in db and v not in ex])[:nb]
+        # an explicit list may name asm-allowed (MMX) functions: those are left out of the queues only
+        exf = excluded('--include-released' in a, asm_too=False)
+        cand = pref([v for v in va_list_ordered(opt('--from')) if v in db and v not in exf])[:nb]
         name = 'list ' + opt('--from')
     elif opt('--lane'):
         lane = opt('--lane')
@@ -422,10 +597,17 @@ def cmd_next(a):
         if not pool:
             out({'next': 'lane %s is empty or unknown' % lane}, as_json, 'Lane %s has nothing left.' % lane)
             return NOTHING
-        cand = pref([v for _, _, v in pool])[:max(POOL, nb)]
-        rnd.shuffle(cand)
-        cand = sorted(cand[:nb], key=lambda v: (li[v][1], int(db[v]['size'] or 0)))
-        name = 'lane ' + lane
+        if lane == 'clone':
+            cand = clone_deal(pref, pool, db, nb, rnd, opt('--tier'))
+            if not cand:
+                out({'next': 'lane clone has nothing left in tier %s' % opt('--tier')}, as_json,
+                    'Lane clone has nothing left in tier %s.' % opt('--tier'))
+                return NOTHING
+        else:
+            cand = pref([v for _, _, v in pool])[:max(POOL, nb)]
+            rnd.shuffle(cand)
+            cand = sorted(cand[:nb], key=lambda v: (li[v][1], int(db[v]['size'] or 0)))
+        name = 'lane ' + lane + (' tier ' + opt('--tier') if lane == 'clone' and opt('--tier') else '')
     else:
         if '--queue' in a:
             name = opt('--queue')
@@ -462,7 +644,8 @@ def cmd_next(a):
             'Packet:     %s' % info['packet'],
             'Start file: %s' % (info['start_file'] or (
                 '(the best draft, %s, is not in this checkout: git pull, or write one from the packet)' % info['start_missing']
-                if info.get('start_missing') else '(no draft yet: write one from the packet)')),
+                if info.get('start_missing') else '(no draft yet: write one from the packet)'))] + (
+            ['Note:       ' + info['start_note']] if info.get('start_note') else []) + [
             'Then:       ' + info['next']] + (
             ['Sharing:    dealt as %s among %s (--no-share to turn off)' % (
                 share_info['handle'], ', '.join(share_info['active_handles']))] if share_info else [])))
@@ -477,8 +660,57 @@ def cmd_next(a):
                                                        i.get('diff_lines', '-'), tried, i['packet'], i['start_file']))
     r_ = os.path.relpath(idx, ROOT).replace(os.sep, '/')
     out({'batch': r_, 'functions': infos, 'next': 'work through %s in order' % r_}, as_json,
-        open(idx, encoding='utf-8').read() + 'Index: %s' % r_)
+        open(idx, encoding='utf-8').read() + ''.join('%s: %s\n' % (i['va'], i['start_note'])
+                                                    for i in infos if i.get('start_note')) + 'Index: %s' % r_)
     return OK
+
+
+CLONE_TIERS = ('exact', 'shape', 'near', 'similar', 'family', 'fresh')
+
+
+def clone_deal(pref, pool, db, nb, rnd, tier=None):
+    """Deal order of the clone lane (work/burn/lane_clone.tsv). The batch is split over the tiers in proportion
+    to what each holds (so the `fresh` tier, never-attempted scaffold functions without a score, is dealt too;
+    --tier T deals one tier only). Within a tier: fresh smallest first; the others easiest first by groups,
+    a family (or the rows sharing one integrated template) dealt together, its lead first."""
+    import pkt
+    fams = pkt.clone_families()
+    tiers = {}
+    for sc, _, v in pool:                       # pool: (score, diff_lines, va), easiest first
+        tiers.setdefault(fams.get(v, {}).get('tier') or 'fresh', []).append((sc, v))
+    if tier:
+        tiers = {tier: tiers.get(tier, [])}
+    order = {}
+    for t, xs in tiers.items():
+        if t == 'fresh':
+            vs = [v for _, v in sorted(xs, key=lambda x: (int(db[x[1]]['size'] or 0), x[1]))]
+            order[t] = pref(vs)
+            continue
+        vs, inpool = pref([v for _, v in xs]), {v for _, v in xs}
+        seen, res = set(), []
+        for v in vs:
+            if v in seen:
+                continue
+            f = fams.get(v, {})
+            grp = [m for m in f.get('members') or [v] if m in inpool and m not in seen] or [v]
+            res += grp
+            seen.update(grp)
+        order[t] = res
+    names = [t for t in CLONE_TIERS if order.get(t)] + [t for t in order if order[t] and t not in CLONE_TIERS]
+    if not names:
+        return []
+    total = sum(len(order[t]) for t in names)
+    if nb == 1:
+        t = rnd.choices(names, weights=[len(order[t]) for t in names])[0]
+        return order[t][:1]
+    quota = {t: min(len(order[t]), nb * len(order[t]) // total) for t in names}
+    for t in names:                                              # at least one of each tier while room is left
+        if quota[t] == 0 and sum(quota.values()) < nb:
+            quota[t] = 1
+    for t in sorted(names, key=lambda t: -len(order[t])):       # the rest from the largest tiers
+        while sum(quota.values()) < nb and quota[t] < len(order[t]):
+            quota[t] += 1
+    return [v for t in names for v in order[t][:quota[t]]]
 
 
 def va_list_ordered(path):
@@ -1644,7 +1876,7 @@ def cmd_release(a):
 
 
 COMMANDS = {'asm': cmd_asm, 'bytes': cmd_bytes, 'doctor': cmd_doctor, 'setup': cmd_setup, 'next': cmd_next, 'queues': cmd_queues, 'packet': cmd_packet,
-            'note': cmd_note, 'release': cmd_release,
+            'note': cmd_note, 'release': cmd_release, 'status-of': cmd_status_of,
             'check': cmd_check, 'submit': cmd_submit, 'status': cmd_status, 'readme': cmd_readme,
             'integrate': cmd_integrate}
 

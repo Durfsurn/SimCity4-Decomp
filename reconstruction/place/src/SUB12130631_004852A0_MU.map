@@ -1,0 +1,6 @@
+# COMDATs of src/game/cSC4WinLotConfigurationEditor/SUB12130631_004852A0_MU.cpp placed at their original addresses (tools/check.py)
+S ??_C@_0CA@NKPHHKOP@Error?5saving?5lot?5configuration?4?$AA@ .rdata$00A8E180
+S ??_C@_0BJ@MIOBCDKH@Lot?5configuration?5saved?4?$AA@ .rdata$00A8E1A0
+S _DAT_00b216b8 .bss$00B216B8
+L _DAT_00b216b8
+R ??1cRZString@@QAE@XZ
