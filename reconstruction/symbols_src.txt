@@ -33143,3 +33143,7 @@
 00000000 X ?resize@V6_005E1B90@@QAEXI@Z  # src/game/cSC4LotRetainingWallModel/SUB12131432_005E1B90_MU.cpp
 00000000 X ?M@C5E_005ED840@@QAEXM@Z  # src/game/cSC4View3DWin/SUB12131432_005ED840_MU.cpp
 00000000 X ?GetCurrentPlantConditionPercent@PS6EC_006EC820@@QAE?AUPct_006EC820@@PAUOcc6EC_006EC820@@@Z  # src/game/cSC4PowerSimulator/SUB12131432_006EC820_MU.cpp
+00000000 X ?ReadTunableValues@BgLoader_0048CF10@@QAEXXZ  # src/game/cSC4ModelBackgroundLoader/SUB12131446_0048CF10_MU.cpp
+00000000 X ?FindWaterBuildings@cSC4PlumbingSimulator_006DAB60@@QAEXPAPAUIOccW_006DAB60@@PAUDist_006DAB60@@0PAH@Z  # src/game/cSC4PlumbingSimulator/SUB12131446_006DAB60_MU.cpp
+00000000 X ?ReadTun@Poll684_006E5B10@@QAEXXZ  # src/game/cSC4PollutionSimulator/SUB12131446_006E5B10_MU.cpp
+00000000 X ?ReadSimulatorTunableValues@PowerSim_006ED1C0@@QAEXXZ  # src/game/cSC4PowerSimulator/SUB12131446_006ED1C0_MU.cpp

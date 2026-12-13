@@ -1,3 +1,4 @@
+/INCLUDE:?_M_push_back_aux_v@?$deque@UsInst@@V?$allocator@UsInst@@@_STL@@@_STL@@IAEXABUsInst@@@Z
 /INCLUDE:?_M_push_back_aux_v@?$deque@V?$cRZAutoRefCount@VcIGZPersistSurveyorWriter@@@@V?$allocator@V?$cRZAutoRefCount@VcIGZPersistSurveyorWriter@@@@@_STL@@@_STL@@IAEXABV?$cRZAutoRefCount@VcIGZPersistSurveyorWriter@@@@@Z
 /INCLUDE:?_M_push_front_aux_v@?$deque@PAVcIGZPersistDBSegment@@V?$allocator@PAVcIGZPersistDBSegment@@@_STL@@@_STL@@IAEXABQAVcIGZPersistDBSegment@@@Z
 /INCLUDE:?_M_reallocate_map@?$deque@UG257E_004321B0@@V?$allocator@UG257E_004321B0@@@_STL@@@_STL@@IAEXI_N@Z

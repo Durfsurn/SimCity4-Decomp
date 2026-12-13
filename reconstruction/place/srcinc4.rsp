@@ -1,3 +1,4 @@
+/INCLUDE:?Release@cKeyedTrack@@WBAE@AEIXZ
 /INCLUDE:?Release@cKeyedTrack@@WBE@AEIXZ
 /INCLUDE:?Release@cKeyedTrack@@WBI@AEIXZ
 /INCLUDE:?Release@cKeyedTrack@@WBM@AEIXZ
@@ -580,4 +581,3 @@
 /INCLUDE:?_M_push_back_aux_v@?$deque@UcGZPersistResourceKey@@U?$f155PA@UcGZPersistResourceKey@@@@@_STL@@IAEXABUcGZPersistResourceKey@@@Z
 /INCLUDE:?_M_push_back_aux_v@?$deque@UcResInfo139@@V?$allocator@UcResInfo139@@@_STL@@@_STL@@IAEXABUcResInfo139@@@Z
 /INCLUDE:?_M_push_back_aux_v@?$deque@Us12@@V?$allocator@Us12@@@_STL@@@_STL@@IAEXABUs12@@@Z
-/INCLUDE:?_M_push_back_aux_v@?$deque@UsInst@@V?$allocator@UsInst@@@_STL@@@_STL@@IAEXABUsInst@@@Z

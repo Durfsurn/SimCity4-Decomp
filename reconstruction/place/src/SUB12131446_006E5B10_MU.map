@@ -1,0 +1,4 @@
+# COMDATs of src/game/cSC4PollutionSimulator/SUB12131446_006E5B10_MU.cpp placed at their original addresses (tools/check.py)
+S ?ReadTun@Poll684_006E5B10@@QAEXXZ .text$006E5B10
+K ?ReadTun@Poll684_006E5B10@@QAEXXZ
+R ?_M_insert_overflow@?$vector@UPt684_006E5B10@@V?$allocator@UPt684_006E5B10@@@_STL@@@_STL@@IAEXPAUPt684_006E5B10@@ABU3@ABU__false_type@2@I_N@Z

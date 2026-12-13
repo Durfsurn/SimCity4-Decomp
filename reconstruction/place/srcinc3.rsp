@@ -1811,6 +1811,7 @@
 /INCLUDE:?QueryInterface@f104FileRd@@WCA@AE_NIPAPAX@Z
 /INCLUDE:?QueryInterface@f104FileRd@@WDA@AE_NIPAPAX@Z
 /INCLUDE:?Read@cSC4City@@W3AE_NAAVcIGZIStream@@@Z
+/INCLUDE:?ReadTun@Poll684_006E5B10@@QAEXXZ
 /INCLUDE:?Realize@cDDraw@@UAE_N_N@Z
 /INCLUDE:?Refresh@cPieWinB2@@WBFE@AEXPAVcIGZPieCanvas@@@Z
 /INCLUDE:?Refresh@cPieWinBar@@WBFE@AEXPAVcIGZPieCanvas@@@Z
@@ -1905,4 +1906,3 @@
 /INCLUDE:?Release@cKeyedTrack@@W3AEIXZ
 /INCLUDE:?Release@cKeyedTrack@@W7AEIXZ
 /INCLUDE:?Release@cKeyedTrack@@WBA@AEIXZ
-/INCLUDE:?Release@cKeyedTrack@@WBAE@AEIXZ
