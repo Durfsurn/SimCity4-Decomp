@@ -1,0 +1,4 @@
+# COMDATs of src/o1/cGZDBSegmentPackedFile/SUB12131230_0096FA6B_MU.cpp placed at their original addresses (tools/check.py)
+R ?insert@?$list@PAVcIGZPersistDBRecord_0096FA6B@@V?$allocator@PAVcIGZPersistDBRecord_0096FA6B@@@_STL@@@_STL@@QAE?AU?$_List_iterator@PAVcIGZPersistDBRecord_0096FA6B@@U?$_Nonconst_traits@PAVcIGZPersistDBRecord_0096FA6B@@@_STL@@@2@U32@ABQAVcIGZPersistDBRecord_0096FA6B@@@Z
+R ??0?$_List_base@PAVcIGZPersistDBRecord_0096FA6B@@V?$allocator@PAVcIGZPersistDBRecord_0096FA6B@@@_STL@@@_STL@@QAE@ABV?$allocator@PAVcIGZPersistDBRecord_0096FA6B@@@1@@Z
+R ??1?$_List_base@PAVcIGZPersistDBRecord_0096FA6B@@V?$allocator@PAVcIGZPersistDBRecord_0096FA6B@@@_STL@@@_STL@@QAE@XZ
