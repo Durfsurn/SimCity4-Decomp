@@ -1,3 +1,4 @@
+/INCLUDE:??_C@_0BJ@PBJNGLJH@glClientActiveTextureARB?$AA@
 /INCLUDE:??_C@_0BJ@PLJJMPPN@?$CFs?$DN?$CI?$CFu?0?$CFu?0?$CFu?$CJ?$CI?$CFu?0?$CFu?0?$CFu?$CJ?5?$AA@
 /INCLUDE:??_C@_0BK@A@Portable?5Network?5Graphics?$AA@
 /INCLUDE:??_C@_0BK@BGMMMHDI@defaultselectionextension?$AA@
@@ -274,6 +275,7 @@
 /INCLUDE:??_C@_0EJ@NFNDEFAC@cGZCOMLibrary?3?3Load?3?5Failed?5to?5a@
 /INCLUDE:??_C@_0EM@JFHPBADK@cGZCOMLibrary?3?3Load?3?5GZCOM?5Direc@
 /INCLUDE:??_C@_0EP@NJLNJDK@Error?5cSC4AudioSoundManager?3?3_Re@
+/INCLUDE:??_C@_0FB@FCLFJNOI@Error?5cSC4AudioAmbienceLayer?3?3_R@
 /INCLUDE:??_C@_0FB@KMCHBOAL@Error?5cSC4AudioAEMSEventSystem?3?3@
 /INCLUDE:??_C@_0FD@FDHKJNKC@The?5exemplar?5you?5are?5trying?5to?5d@
 /INCLUDE:??_C@_0FD@HNMICLAM@Couldn?8t?5find?5automata?5controlle@
@@ -282,6 +284,7 @@
 /INCLUDE:??_C@_0FK@HGLJHBFD@Error?3?5cSC4AudioAmbienceLayer?3?3_@
 /INCLUDE:??_C@_0FM@KKDJOJNO@One?5or?5more?5lot?5objects?5don?8t?5fi@
 /INCLUDE:??_C@_0FO@EBKJHDLG@Unable?5to?5find?5game?5data?4?5This?5i@
+/INCLUDE:??_C@_0GC@MCILIHHE@cInternetService?3?3LaunchBrowser?5@
 /INCLUDE:??_C@_0GC@MENLKMOF@?5?5?5?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9@
 /INCLUDE:??_C@_0GF@CBFNPEBH@Kan?5ikke?5finde?5spil?9data?4?5Dette?5@
 /INCLUDE:??_C@_0GF@OFLBDGIK@Error?5?3?5cSC4AudioAmbienceLayer?3?3@
@@ -638,6 +641,7 @@
 /INCLUDE:??_C@_0O@BGJFKKAK@minmaxvisible?$AA@
 /INCLUDE:??_C@_0O@BHLEKGEF@?$GA?$CFs?8?5expected?$AA@
 /INCLUDE:??_C@_0O@BIBIJBLG@success_image?$AA@
+/INCLUDE:??_C@_0O@BILBECHA@Noname_0x?$CF08x?$AA@
 /INCLUDE:??_C@_0O@BJABKNLP@fdpastlastcol?$AA@
 /INCLUDE:??_C@_0O@BOIHNCOE@route?3?5?$CFd?0?5?$CFd?$AA@
 /INCLUDE:??_C@_0O@BOPDKANB@not?5specified?$AA@
@@ -1408,6 +1412,7 @@
 /INCLUDE:?CopyFrom@?$tSndVal2@_N$0MLKJAIOB@@@UAE_NPBVcSndVal2@@@Z
 /INCLUDE:?CreateNode@?$f155MN@V?$_Rb_tree@IUf155PV0@@U?$_Select1st@Uf155PV0@@@_STL@@U?$less@I@3@V?$allocator@Uf155PV0@@@3@@_STL@@@@QAEPAU?$_Rb_tree_node@Uf155PV0@@@_STL@@ABUf155PV0@@@Z
 /INCLUDE:?Distance_00638AE0@@YAHABU?$_Ht_iterator@IU?$_Const_traits@I@_STL@@IU?$hash@I@2@U?$_Identity@I@2@U?$equal_to@I@2@V?$allocator@I@2@@_STL@@0@Z
+/INCLUDE:?DoAutoComplete@Rule@@QAE_NHHPAUTool@@@Z
 /INCLUDE:?Draw@cPieShape@@UAEXPAVcIGZWinPie@@PAVcIGZPieCanvas@@@Z
 /INCLUDE:?DrawAll@cDDraw@@UAE_NXZ
 /INCLUDE:?DrawAll@cDib@@UAE_NXZ
@@ -1899,10 +1904,3 @@
 /INCLUDE:?Release@cGfxDriverBase@@WCM@AEIXZ
 /INCLUDE:?Release@cGfxDriverDD@@W3AEIXZ
 /INCLUDE:?Release@cGfxDriverDD@@WBHA@AEIXZ
-/INCLUDE:?Release@cGfxDriverDD@@WBHE@AEIXZ
-/INCLUDE:?Release@cGfxDriverDD@@WCE@AEIXZ
-/INCLUDE:?Release@cGfxDriverDD@@WCI@AEIXZ
-/INCLUDE:?Release@cGfxDriverDD@@WCM@AEIXZ
-/INCLUDE:?Release@cKeyedTrack@@W3AEIXZ
-/INCLUDE:?Release@cKeyedTrack@@W7AEIXZ
-/INCLUDE:?Release@cKeyedTrack@@WBA@AEIXZ

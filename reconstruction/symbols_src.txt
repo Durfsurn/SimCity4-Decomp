@@ -33147,3 +33147,14 @@
 00000000 X ?FindWaterBuildings@cSC4PlumbingSimulator_006DAB60@@QAEXPAPAUIOccW_006DAB60@@PAUDist_006DAB60@@0PAH@Z  # src/game/cSC4PlumbingSimulator/SUB12131446_006DAB60_MU.cpp
 00000000 X ?ReadTun@Poll684_006E5B10@@QAEXXZ  # src/game/cSC4PollutionSimulator/SUB12131446_006E5B10_MU.cpp
 00000000 X ?ReadSimulatorTunableValues@PowerSim_006ED1C0@@QAEXXZ  # src/game/cSC4PowerSimulator/SUB12131446_006ED1C0_MU.cpp
+00000000 X ?Read@cSC4HistoryWarehouseSer_00476BD0@@UAE_NAAVcIGZIStream_00476BD0@@@Z  # src/game/cSC4HistoryWarehouse/SUB12131536_00476BD0_MU.cpp
+00000000 X ??_C@_0FB@FCLFJNOI@Error?5cSC4AudioAmbienceLayer?3?3_R@  # src/game/cSC4AudioAmbienceLayer/SUB12131536_004E7A90_MU.cpp
+00000000 X ??_C@_0O@BILBECHA@Noname_0x?$CF08x?$AA@  # src/game/cSC4AudioAmbienceLayer/SUB12131536_004E7A90_MU.cpp
+00000000 X ?ReadTuning@Layer_004E7A90@@QAEDI@Z  # src/game/cSC4AudioAmbienceLayer/SUB12131536_004E7A90_MU.cpp
+00000000 X ??_C@_04JHCLOCAN@?$CC?$CF1?$CC?$AA@  # src/game/_unsorted/SUB12131536_005C3CB0_MU.cpp
+00000000 X ??_C@_0GC@MCILIHHE@cInternetService?3?3LaunchBrowser?5@  # src/game/_unsorted/SUB12131536_005C3CB0_MU.cpp
+00000000 X ?LaunchBrowser@cInternetService_005C3CB0@@UAE_NAAVcIGZString@@@Z  # src/game/_unsorted/SUB12131536_005C3CB0_MU.cpp
+00000000 X ?DoAutoComplete@Rule@@QAE_NHHPAUTool@@@Z  # src/game/nSC4Networks/SUB12131536_006097E0_M.cpp
+00000000 X ?Init@T_006DC9E0_006DC9E0@@QAEXXZ  # src/game/cSC4PlumbingSimulator/SUB12131536_006DC9E0_MU.cpp
+00000000 X ?Shutdown@cSC4PowerSimulator_006F0110@@QAE_NXZ  # src/game/cSC4PowerSimulator/SUB12131536_006F0110_MU.cpp
+00000000 X ?Init@cGZWinTextEdit_009BFB9C@@UAE_NXZ  # src/o1/cGZWinTextEdit/SUB12131536_009BFB9C_MU.cpp

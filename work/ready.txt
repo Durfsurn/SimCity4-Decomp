@@ -23892,3 +23892,9 @@ dec/sub12131446_0048CF10_mu.cpp
 dec/sub12131446_006ED1C0_mu.cpp
 dec/sub12131446_006DAB60_mu.cpp
 dec/sub12131446_006E5B10_mu.cpp
+dec/sub12131536_00476BD0_mu.cpp
+dec/sub12131536_004E7A90_mu.cpp
+dec/sub12131536_005C3CB0_mu.cpp
+dec/sub12131536_006DC9E0_mu.cpp
+dec/sub12131536_006F0110_mu.cpp
+dec/sub12131536_009BFB9C_mu.cpp

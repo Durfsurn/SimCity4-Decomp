@@ -6,41 +6,41 @@
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
-struct IObj { V1 V1 virtual void Release(); };
-struct IOcc { V1 V1 virtual void Release(); V1 V1 V1 virtual void SetSim(int); };
-struct IMgr { V1 V1 virtual void Release(); V1 virtual void Shutdown(); };
-struct IMsgTarget { V1 };
-struct IMsgServer { V4 V1 V1 virtual void RemoveNotification(IMsgTarget* t, unsigned id); };
-struct IView { V16 V4 virtual void Remove(IMsgTarget* t); };
-struct IApp { V16 V16 V16 V1 V1 virtual IView* GetView(); };
-extern IMsgServer* g_b43ccc;
-extern IApp* g_b43cec;
-void __cdecl GZDeleteArray(void* p);
-struct Plant { int id; IObj* obj; };
-struct Rec84;
-struct Vec84 { Rec84* b; Rec84* e; Rec84* c; Rec84* erase(Rec84* f, Rec84* l); };
-struct cSC4PowerSimulator
+struct IObj_006F0110 { V1 V1 virtual void Release(); };
+struct IOcc_006F0110 { V1 V1 virtual void Release(); V1 V1 V1 virtual void SetSim(int); };
+struct IMgr_006F0110 { V1 V1 virtual void Release(); V1 virtual void Shutdown(); };
+struct IMsgTarget_006F0110 { V1 };
+struct IMsgServer_006F0110 { V4 V1 V1 virtual void RemoveNotification(IMsgTarget_006F0110* t, unsigned id); };
+struct IView_006F0110 { V16 V4 virtual void Remove(IMsgTarget_006F0110* t); };
+struct IApp_006F0110 { V16 V16 V16 V1 V1 virtual IView_006F0110* GetView(); };
+extern IMsgServer_006F0110* g_b43ccc_006F0110;
+extern IApp_006F0110* g_b43cec_006F0110;
+void __cdecl GZDeleteArray_006F0110(void* p);
+struct Plant_006F0110 { int id; IObj_006F0110* obj; };
+struct Rec84_006F0110;
+struct Vec84_006F0110 { Rec84_006F0110* b; Rec84_006F0110* e; Rec84_006F0110* c; Rec84_006F0110* erase(Rec84_006F0110* f, Rec84_006F0110* l); };
+struct cSC4PowerSimulator_006F0110
 {
     void* vt;
-    IMsgTarget target;
+    IMsgTarget_006F0110 target;
     char p8[4];
     bool mActive;
     bool mInit;
     char pe[0x18 - 0xe];
-    IObj* m18;
-    IObj* m1c;
-    IObj* m20;
+    IObj_006F0110* m18;
+    IObj_006F0110* m1c;
+    IObj_006F0110* m20;
     char p24[4];
-    IObj* m28;
-    IObj* m2c;
-    IObj* m30;
-    IObj* m34;
+    IObj_006F0110* m28;
+    IObj_006F0110* m2c;
+    IObj_006F0110* m30;
+    IObj_006F0110* m34;
     char p38[0x80 - 0x38];
-    IMgr* m80;
-    Vec84 m84;
+    IMgr_006F0110* m80;
+    Vec84_006F0110 m84;
     char p90[0x298 - 0x90];
-    std::list<Plant> m298;
-    std::vector<IOcc*> m29c;
+    std::list<Plant_006F0110> m298;
+    std::vector<IOcc_006F0110*> m29c;
     char p2a8[0x2b8 - 0x2a8];
     int m2b8, m2bc;
     char p2c0[4];
@@ -52,7 +52,7 @@ struct cSC4PowerSimulator
     bool Shutdown();
 };
 #pragma code_seg(".text$006F0110")
-bool cSC4PowerSimulator::Shutdown()
+bool cSC4PowerSimulator_006F0110::Shutdown()
 {
     if (mInit)
     {
@@ -63,7 +63,7 @@ bool cSC4PowerSimulator::Shutdown()
         if (m2c) { m2c->Release(); m2c = 0; }
         if (m20) { m20->Release(); m20 = 0; }
         if (m1c) { m1c->Release(); m1c = 0; }
-        IMsgServer* ms = g_b43ccc;
+        IMsgServer_006F0110* ms = g_b43ccc_006F0110;
         if (ms)
         {
             ms->RemoveNotification(&target, 0x99ef1142);
@@ -77,29 +77,29 @@ bool cSC4PowerSimulator::Shutdown()
             ms->RemoveNotification(&target, 0x6ac284f3);
             ms->RemoveNotification(&target, 0x26d31ec1);
         }
-        IView* v = g_b43cec->GetView();
+        IView_006F0110* v = g_b43cec_006F0110->GetView();
         if (v)
             v->Remove(&target);
     }
     if (mActive)
     {
         mActive = false;
-        for (std::list<Plant>::iterator it = m298.begin(), ie = m298.end(); it != ie; ++it)
+        for (std::list<Plant_006F0110>::iterator it = m298.begin(), ie = m298.end(); it != ie; ++it)
             (*it).obj->Release();
         m298.clear();
-        for (std::vector<IOcc*>::iterator o = m29c.begin(), oe = m29c.end(); o != oe; ++o)
+        for (std::vector<IOcc_006F0110*>::iterator o = m29c.begin(), oe = m29c.end(); o != oe; ++o)
         {
-            IOcc* p = *o;
+            IOcc_006F0110* p = *o;
             p->SetSim(0);
             p->Release();
         }
         m29c.clear();
         m2b8 = 0;
         m2bc = 0;
-        if (m2c8) { GZDeleteArray(m2c8); m2c8 = 0; }
-        if (m2c4) { GZDeleteArray(m2c4); m2c4 = 0; }
-        if (m2d4) { GZDeleteArray(m2d4); m2d4 = 0; }
-        if (m2d0) { GZDeleteArray(m2d0); m2d0 = 0; }
+        if (m2c8) { GZDeleteArray_006F0110(m2c8); m2c8 = 0; }
+        if (m2c4) { GZDeleteArray_006F0110(m2c4); m2c4 = 0; }
+        if (m2d4) { GZDeleteArray_006F0110(m2d4); m2d4 = 0; }
+        if (m2d0) { GZDeleteArray_006F0110(m2d0); m2d0 = 0; }
         if (m80) { m80->Shutdown(); m80->Release(); m80 = 0; }
         if (m30) { m30->Release(); m30 = 0; }
         m84.erase(m84.b, m84.e);
