@@ -1,0 +1,1278 @@
+# Functions where our real name and the class tables disagree (owner review; ours is kept).
+# ours_source: decompiled = an integrated source (reconstruction/decompiled.txt), symbols =
+# reconstruction/symbols.txt, fndb = work/fndb.tsv, winmac = work/gx/winmac.tsv,
+# os4names/os4vt = OpenSC4. archive: several names = a body shared by several slots (ICF folding).
+# ours_kind: known-class = our class name is known to the class tables, the Mac build or OpenSC4;
+# own-class = only our sources use that class name (often invented by an integrator: review first).
+# Regenerate: python work/gx/ctnames.py conflicts
+va	ours_source	ours	archive	archive_field	evidence	size	status	ours_kind
+0040CE50	decompiled	cSC4AdviceSubject::HasLocation	cRZVariant::AsBool;cRZVariant::AsChar;cRZVariant::AsRZChar;cRZVariant::AsSint8;cRZVariant::AsUint8;cSC4MySim::GetSlot	mac	aligned	4	covered	known-class
+0040CE60	decompiled	cSC4AdviceSubject::GetData1	cFileParser::Parser;cGZLua5Thread::GetUserContext;cRZVariant::GetCount;cSC4AutomataController::GetTemplate;cSC4DBSegmentIStream::GetUserData;cSC4Demand::GetId;cSC4DepartmentBudget::GetDepartmentID	mac	aligned	4	covered	known-class
+0040CE70	decompiled	cSC4AdviceSubject::GetData2	cSC4AudioAmbienceManager::GetServiceID;cSC4RegionalTerrainMap::CellCountX;cSC4ViewInputControl::GetCursor	mac	aligned	4	covered	known-class
+0040CE80	decompiled	cSC4AdviceSubject::SetData2	cSC4AudioAmbienceManager::SetServiceID	mac	aligned	10	covered	known-class
+0040CF10	decompiled	cSC4AdviceSubject::GetObject	cSC4RegionalTerrainMap::CellCountZ;cSTETerrain::TerrainType	mac	aligned	4	covered	known-class
+0040F460	symbols	cSC4Advisor::SimulateDayBase	cSC4Advisor::simulate_day	mac	anchor	678	near	known-class
+004187B0	winmac	cSC4AdvisorSystem::~	cSC4AdvisorSystem::startAdvisorWindow	mac	anchor	84	covered	known-class
+00418820	winmac	cSC4AdvisorSystem::GetAdvisorWinProc	cSC4AdvisorSystem::ShowAdvisorWindow	mac	anchor (paired in a round)	13	covered	known-class
+00418830	winmac	cSC4AdvisorSystem::startAdvisorWindow	cSC4AdvisorSystem::HideAdvisorWindow	mac	anchor	13	covered	known-class
+00418840	winmac	cSC4AdvisorSystem::HideAdvisorWindow	cSC4AdvisorSystem::IsAdvisorWindowVisible	mac	anchor	37	covered	known-class
+00420D90	decompiled	cSC4AdviceNeghborDeal::GetNDType	cSC4DisasterInstanceFire::GetPhase	mac	anchor	7	covered	known-class
+00424EE0	winmac	cSC4LegendDialogWinProc::~	cSC4OccupantFilter::QueryInterface	mac	anchor	8	covered	known-class
+00426EC0	winmac	cSC4City::GetPollutionSimulator	cSC4MySim::PlayNightSound	mac	anchor (paired in a round)	36	covered	known-class
+00429CF0	winmac	cSC4LotConfiguration::AddRef	cSC4DisasterManagerEffect::Release;cSC4DisasterManagerToxic::Release;cSC4DisasterManagerVolcano::Release;cSCLua::Release	mac	aligned	8	covered	known-class
+00431D00	winmac	cSC4AutomataController::Shutdown	cSC4MySimDispatch::CanUDriveIt	mac	anchor	162	covered	known-class
+0043F500	winmac	cSC4AdvisorSystem::GetRandom	cSC4TutorialSystem::IsEdgeScrollingAllowed	mac	anchor	33	covered	known-class
+0043F660	winmac	cSC4TutorialSystem::~	cSC4TutorialSystem::IncreaseTutorialNumber	mac	anchor (paired in a round)	4	covered	known-class
+00441A50	decompiled	cNode2::cNode2	cSC4Automaton::FindDrivingAutomaton;cSC4Train::FindDrivingAutomaton	mac	aligned	3	covered	own-class
+004429A0	winmac	cSC4TutorialUIWinProc::~	cSC4QueryDialogWinProc::QueryInterface;cSC4TutorialUIWinProc::QueryInterface	mac	aligned	8	covered	known-class
+00442C60	winmac	cSC4TutorialUIWinProc::GetCurrentTask	cSC4TutorialUIWinProc::~	mac	aligned	30	covered	known-class
+00447E30	decompiled	cThing::Inc	cSC4AnimationTickManager::AddRef;cSC4Simulator::AddRef	mac	aligned	8	covered	own-class
+00449DE0	decompiled	cSC4App::GetAppDirectory	cSC4App::GetDataDirectory	mac	anchor	18	covered	known-class
+00449E00	decompiled	cSC4App::GetCDAppDirectory	cSC4App::GetCDDataDirectory	mac	anchor	21	covered	known-class
+00449E20	decompiled	cSC4App::GetPluginDirectory	cSC4App::GetSkuSpecificDirectory	mac	anchor	21	covered	known-class
+00449E40	decompiled	cSC4App::GetCDPluginDirectory	cSC4App::GetUserDataDirectory	mac	anchor	21	covered	known-class
+0044B520	decompiled	cSC4App::IsRunFirstTimeAfterInstall	cSC4App::GetCDAppDirectory	mac	anchor	7	covered	known-class
+0044BF90	decompiled	cSC4App::GetDataDirectory	cSC4App::GetPluginDirectory	mac	anchor	121	covered	known-class
+0044C010	decompiled	cSC4App::GetCDDataDirectory	cSC4App::GetCDPluginDirectory	mac	anchor	121	covered	known-class
+00458800	os4names	cSC4PropOccupant::Shutdown	cISC4BuildingOccupant::GetBuildingType	method		5	covered	known-class
+00458A50	decompiled	cThing::Get	cSC4Occupant::GetHighlight	mac	anchor	8	covered	own-class
+00458BD0	os4names	cSC4PropOccupant::SetPosition	cISC4BuildingOccupant::GetCompletionPercent	method		86	covered	known-class
+00458C30	os4names	cSC4PropOccupant::GetBoundingBox	cISC4BuildingOccupant::SetCompletionPercent	method		45	covered	known-class
+00473AE0	winmac	cHitMan::AddTypeToGroupAssociation	cSC4GameDataRegistry::IsNodeEntry	mac	anchor	27	covered	known-class
+00473B00	decompiled	cHitMan::ControlGroup	cSC4GameDataRegistry::GetEntryName	mac	anchor	19	covered	known-class
+00473F00	winmac	cHitMan::RemoveDBSegment	cSC4GameDataRegistry::IsValidEntry	mac	anchor	175	covered	known-class
+00477120	winmac	cSC4View3DWin::~	cSC4PropOccupant::GetPropUsage	mac	anchor	4	covered	known-class
+00477810	winmac	cGZWin::GetAreaToDrawTo	cSC4AutomataController::TractRect;cSC4LotConfiguration::GetFamilyIDArray	mac	aligned	4	covered	known-class
+0047A830	winmac	cGZWin::ChildMoveRelative	cSC4WinLotConfigurationEditor::QueryInterface	mac	anchor	64	covered	known-class
+0047AD40	winmac	cGZWinGen::GetGutters	cSC4WinLotConfigurationEditor::GZOnMouseUpL	mac	anchor	211	covered	known-class
+0047BA80	winmac	cGZWin::GetChildWindowFromID	cSC4WinLotConfigurationEditor::DoMessage	mac	anchor	73	covered	known-class
+0047DD60	winmac	cSC4WinLotConfigurationEditor::DoDialogBoxGridSort	cSC4WinLotConfigurationEditor::DoMessage	mac	anchor	136	covered	known-class
+0047E5D0	winmac	cGZWinGen::GetBackgroundBitmap	cSC4WinLotConfigurationEditor::~	mac	anchor	30	covered	known-class
+00485710	winmac	cGZWinGen::GetWinProc	cSC4WinLotConfigurationEditor::GZOnKeyDown	mac	anchor	717	draft	known-class
+00486690	winmac	cGZWinGen::GetUserData	cSC4WinLotConfigurationEditor::GZOnMouseMove	mac	anchor	211	covered	known-class
+00487100	winmac	cGZWinGen::SetUserTarget	cSC4WinLotConfigurationEditor::GZOnMouseDownL	mac	anchor	174	covered	known-class
+004895A0	winmac	cGZWinGen::SetGutters	cSC4WinLotConfigurationEditor::GZOnMouseDownR	mac	anchor	169	covered	known-class
+0048BCF0	fndb	cSC4LotConfigurationManager::CreateGeneric	cSC4LotConfigurationManager::CreateGenericLotConfiguration	mac	anchor	865	near	known-class
+004947F0	os4names	cSC4ModelMaker::FinalRelease	cSC4ModelMaker::Release	mac	aligned	8	covered	known-class
+004A20C0	os4names	cSC4PropManager::AddLotProp	cSC4PropManager::GetLotProps	mac	aligned	93	covered	known-class
+004A38F0	os4names	cSC4PropManager::RemoveCityProps	cSC4PropManager::AddCityProp	mac	aligned	151	covered	known-class
+004A3AF0	os4names	cSC4PropManager::RemoveLotProps	cSC4PropManager::AddLotProp	mac	aligned	156	covered	known-class
+004B3380	fndb	cSC4OccupantManager::AddToCell	cSC4TrafficNetworkMap::HandleInsertNetworkOccupant	mac	anchor	287	rough	known-class
+004B7E70	winmac	cSC4ViewInputControlCityScroll::~	cSC4ViewInputControlCityScroll::EndInput	mac	anchor	69	covered	known-class
+004BBAF0	fndb	cFlora::F	cSC4ViewInputControlFlora::OnMouseDownL	mac	anchor	395	near	own-class
+004BDF00	decompiled	cBase5FB::v01	cSC4AdvisorPopupTracker::AddRef;cSC4AdvisorUIAdvisorWinProc::AddRef;cSC4AdvisorUIImageWinProc::AddRef;cSC4AudioAmbienceLayer::AddRef;cSC4CameraControl::AddRef;cSC4FeatureManager::AddRef;cSC4GraphsViewWinProc::AddRef;cSC4NewsTickerWinProc::AddRef;cSC4OccupantFilter::AddRef;cSC4PathFinder::AddRef;cSC4Region::AddRef;cSC4ViewInputControl::AddRef;cSC4WaterPathFinder::AddRef;cSC4WealthRequester::AddRef;cSCParticleSimulatorBase::AddRef;cSTEChangeTerrainUI::AddRef	mac	aligned	8	covered	own-class
+004C4C50	winmac	cSC4ViewInputControlQuery::ClearTip	cSC4ViewInputControlQuery::OnMouseUpL	mac	anchor	59	covered	known-class
+004E1740	winmac	cSC4AudioAEMSEventSystem::EndEvent	cSC4AudioAEMSEventSystem::EndSound	mac	anchor	75	covered	known-class
+004E1A40	winmac	cSC4AudioAEMSEventSystem::DoMessage	cSC4AudioAEMSEventSystem::QueryInterface	mac	anchor	8	covered	known-class
+004E1A50	winmac	cSC4AudioAEMSEventSystem::LoadSoundBank	cSC4AudioAEMSEventSystem::AddRef	mac	anchor	8	covered	known-class
+004E1A60	winmac	cSC4AudioAEMSEventSystem::UnloadSoundBank	cSC4AudioAEMSEventSystem::Release	mac	anchor	8	covered	known-class
+004E1AA0	winmac	cSC4AudioAEMSEventSystem::DoEvent	cSC4AudioAEMSEventSystem::~	mac	anchor (paired in a round)	8	covered	known-class
+004ED900	winmac	cGZDBSegmentPackedFile::GetRecordCount	cGZLua5::GetErrorReporter;cSC4DisasterInstanceVolcano::GetState;cSC4GameDataRegistry::GetRootNodeEntry;cSC4Nation::GetActiveRegionIndex;cSC4NeighborDeal::GetType;cSC4TutorialSystem::GetTutorialTaskNumber	mac	aligned	4	covered	known-class
+004EF7C0	winmac	cSC4AudioEventHandler::Init	cSC4AudioEventHandler::QueryInterface	mac	anchor	8	covered	known-class
+004EF7D0	winmac	cSC4AudioEventHandler::DoMessage	cSC4AudioEventHandler::Release	mac	anchor	8	covered	known-class
+004EF7E0	winmac	cSC4AudioEventHandler::AddRef	cSC4AudioEventHandler::QueryInterface	mac	anchor	8	covered	known-class
+004EF800	winmac	cSC4AudioEventHandler::DoEvent	cSC4AudioEventHandler::Release	mac	anchor	8	covered	known-class
+004F51E0	winmac	cSC4AudioScapeManager::RemoveInstance	cISC4AudioScapeManager::InsertInstance_2	method		32	covered	known-class
+004F5210	winmac	cSC4AudioScapeManager::AddRef	cSC4AudioScapeManager::QueryInterface	mac	anchor	85	covered	known-class
+004F5270	winmac	cSC4AudioScapeManager::Init	cSC4AudioScapeManager::Release	mac	anchor	23	covered	known-class
+004F5700	winmac	cSC4AudioScapeManager::CreateLayer	cSC4AudioScapeManager::Shutdown	mac	anchor	164	covered	known-class
+004F57B0	winmac	cSC4AudioScapeManager::InsertInstance	cSC4AudioScapeManager::GetGroupPositions	mac	anchor	163	covered	known-class
+004F5A20	winmac	cSC4AudioScapeManager::~	cSC4AudioScapeManager::UnregisterLayerSound	mac	anchor	131	covered	known-class
+004F65C0	winmac	cSC4AudioScapeManager::ClearAllLayers	cSC4AudioScapeManager::ClearLayer	mac	anchor	83	covered	known-class
+004F6620	winmac	cSC4AudioScapeManager::GetDistributedGroupPositionsAvgIntersected	cSC4AudioScapeManager::ClearAllLayers	mac	anchor	410	covered	known-class
+004F6B30	fndb	cSC4AudioScapeManager::UpdateInstance	cSC4AudioScapeManager::RemoveInstance	mac	anchor	325	covered	known-class
+004F7850	winmac	cSC4AudioScapeManager::GetDistributedGroupPositionsAvg	cSC4AudioScapeManager::GetDistributedGroupPositionsAvgIntersected	mac	anchor	661	near	known-class
+004F7AF0	winmac	cSC4AudioScapeManager::GetGroupPositions	cSC4AudioScapeManager::GetDistributedGroupPositionsAvg	mac	anchor	115	covered	known-class
+004F88C0	winmac	cSC4AudioSoundManager::Update	cSC4AudioAmbienceManager::AddRef;cSC4AudioSoundManager::AddRef	mac	aligned	8	covered	known-class
+004F8FF0	winmac	cSC4AudioSoundManager::DoCompletionFunction	cSC4AudioSoundManager::Release	mac	anchor	8	covered	known-class
+004FAD80	decompiled	cThing::Call	cSC4Automaton::GetMarkedForRemove	mac	anchor (paired in a round)	8	covered	own-class
+004FAD90	decompiled	cThing::Foo	cSC4Automaton::GetSelfControlling	mac	anchor (paired in a round)	8	covered	own-class
+004FADA0	decompiled	cIView::Wrapper	cSC4Automaton::GetReachedDestination	mac	anchor (paired in a round)	8	covered	own-class
+004FADB0	decompiled	cThing::g	cSC4Automaton::GetSpecialRouteFlag	mac	anchor (paired in a round)	8	covered	own-class
+004FBC20	decompiled	cThing::GetByte	cSC4AutomataManager::GetMinZoom	mac	anchor (paired in a round)	8	covered	own-class
+004FD290	decompiled	cThing::Get	cSC4Airplane::GetCallNumber	mac	anchor	8	covered	own-class
+00504BE0	os4names	cSC4Ambulance::GetDispatchRadius	cSC4Ambulance::GetEffectiveRadius	mac	anchor (paired in a round)	7	covered	known-class
+00505030	decompiled	cThing::GetField	cSC4EmergencyVehicle::GetCallNumber	mac	anchor	8	covered	own-class
+00505510	decompiled	cThing::Increment	cSC4AutomataManager::AddRef	mac	anchor	8	covered	own-class
+00506CD0	winmac	cSC4AutomataManager::GetClockMultiplier	cSC4AutomataManager::HandleViewChanged	mac	anchor (paired in a round)	127	near	known-class
+00506D50	winmac	cSC4AutomataManager::HandleViewChanged	cSC4AutomataManager::HandleInsertOccupant	mac	anchor (paired in a round)	109	covered	known-class
+005073D0	winmac	cSC4TrafficAutomataManager::HandleRemoveOccupant	cSC4AutomataManager::AddAutomatonInternal	mac	anchor (paired in a round)	82	covered	known-class
+00507430	winmac	cSC4TrafficAutomataManager::HandlePostCityInit	cSC4AutomataManager::RemoveAutomatonInternal	mac	anchor	51	covered	known-class
+00507470	winmac	cSC4VehicleManager::HandleRenderPropertiesChanged	cSC4AutomataManager::UpdateCameraFollow	mac	anchor	1606	draft	known-class
+00507B80	os4names	cSC4AutomataManager::PostAutomataMessage	cSC4AutomataManager::PostNotificationMessage	mac	anchor (paired in a round)	112	covered	known-class
+00508C50	symbols	cSC4Airplane::BaseTick	cSC4Automaton::DoPlayerDriveTick	mac	anchor	162	covered	known-class
+0050A520	winmac	cSC4AutomataManager::HandleInsertOccupant	cSC4AutomataManager::UpdateZoomAndRotation	mac	anchor (paired in a round)	171	covered	known-class
+0050A5D0	winmac	cSC4AutomataManager::FindExemplarFromModelKey	cSC4AutomataManager::HandleViewFilterChanged	mac	anchor (paired in a round)	159	covered	known-class
+0050A740	winmac	cSC4TrafficAutomataManager::IsAutomatonOnscreen	cSC4AutomataManager::AdjustCountForAutomaton	mac	anchor (paired in a round)	110	covered	known-class
+0050C8B0	winmac	cSC4VehicleManager::GetGZCLSID	cSC4AutomataManager::GetClockMultiplier	mac	anchor (paired in a round)	212	covered	known-class
+0050F690	decompiled	cSC4OccMgr::AddOccupant	cSC4AutomataManager::HandleOccupantGroupChanged	mac	anchor (paired in a round)	244	covered	own-class
+00514520	os4names	cSC4AutomataManager::ReloadExemplarData	cSC4AutomataManager::ScanExemplars	mac	anchor (paired in a round)	126	covered	known-class
+00516410	fndb	cSC4ControllerMgr16::FindNear	cSC4AutomataControllerManager::GetController	mac	anchor (paired in a round)	282	covered	own-class
+00518330	decompiled	cThing::Wrapper	cSC4AutomataController::IsTickable	mac	anchor	8	covered	own-class
+005183C0	winmac	cSC4AutomataAttractor::FinalRelease	cSC4AutomataController::Release	mac	anchor	8	covered	known-class
+005192C0	os4names	cSC4AutomataAttractor::Write	cSC4AutomataAttractor::FinalRelease	mac	aligned	26	covered	known-class
+00524750	decompiled	cThing::Inc	cSC4AudioScapeManager::AddRef;cSC4CitySituationManager::AddRef	mac	aligned	8	covered	own-class
+005252D0	winmac	cSC4CitySituationManager::~	cSC4CitySituationManager::InitiatePlayerDriveMode	mac	anchor	86	covered	known-class
+005294C0	winmac	cSC4CitySituationManager::GetGZCLSID	cSC4CitySituationManager::DeactivateSituation	mac	anchor	155	covered	known-class
+0052E750	winmac	cSC4CitySituationManager::Write	cSC4CitySituationManager::InitiateSituation	mac	anchor	442	covered	known-class
+0052F380	winmac	cSC4EmergencyVehicle::~	cSC4EmergencyVehicle::Shutdown	mac	anchor	98	covered	known-class
+005304B0	os4names	cSC4EmergencyVehicle::CanFollow	cSC4EmergencyVehicle::ShouldCollide	mac	anchor (paired in a round)	127	near	known-class
+00532BF0	os4names	cSC4FireTruck::GetDispatchRadius	cSC4FireTruck::GetEffectiveRadius	mac	anchor (paired in a round)	77	covered	known-class
+00532FB0	winmac	cSC4FireTruck::~	cSC4FireTruck::Shutdown	mac	anchor	126	covered	known-class
+0053C840	decompiled	cThing::GetValue	cSC4Helicopter::GetCallNumber	mac	anchor	8	covered	own-class
+00543BC0	os4names	cSC4PatrolCar::GetDispatchRadius	cSC4PatrolCar::GetEffectiveRadius	mac	anchor (paired in a round)	77	covered	known-class
+00543EC0	winmac	cSC4PatrolCar::~	cSC4PatrolCar::Shutdown	mac	anchor	76	covered	known-class
+00543F10	os4names	cSC4PatrolCar::EndHandling	cSC4PatrolCar::HandleCrewFinished	mac	anchor (paired in a round)	79	covered	known-class
+00544440	os4names	cSC4PedestrianManager::GetLayerSpawnCurve	cSC4PedestrianManager::GetEdgeDensityCurve	mac	anchor (paired in a round)	31	covered	known-class
+00544460	os4names	cSC4PedestrianManager::GetLayerSpawnScale	cSC4PedestrianManager::GetMaxAutosPerSecond	mac	anchor (paired in a round)	32	covered	known-class
+00544480	os4names	cSC4PedestrianManager::GetTrafficFactor	cSC4PedestrianManager::GetCommotionMultiplier	mac	anchor (paired in a round)	50	covered	known-class
+0054D260	os4names	cSC4TrafficAutomataManager::CanMoveToNeighbour	cSC4TrafficAutomataManager::IsOffscreenEntryEdge	mac	anchor (paired in a round)	148	covered	known-class
+0054D300	winmac	cSC4VehicleManager::GetEdgeDensityCurve	cSC4TrafficAutomataManager::ChooseNetworkTypeForPathType	mac	anchor (paired in a round)	184	covered	known-class
+0054D3C0	os4names	cSC4TrafficAutomataManager::GetLayerTrafficType	cSC4TrafficAutomataManager::GetPathTypeForLayer	mac	anchor (paired in a round)	88	covered	known-class
+0054D420	winmac	cSC4TrafficAutomataManager::GetDefaultPathType	cSC4TrafficAutomataManager::GetAutomataGroupForLayer	mac	anchor (paired in a round)	128	covered	known-class
+0054D4A0	winmac	cSC4TrafficAutomataManager::IsOffscreenEntryEdge	cSC4TrafficAutomataManager::GetOccupantTripEdgeDensity	mac	anchor (paired in a round)	187	near	known-class
+0054D5C0	os4names	cSC4TrafficAutomataManager::GetLayerSpawnScale	cSC4TrafficAutomataManager::GetMaxAutosPerSecond	mac	anchor (paired in a round)	100	covered	known-class
+0054D630	winmac	cSC4TrafficAutomataManager::RecallAutomatonFromNetwork	cSC4TrafficAutomataManager::GetCommotionMultiplier	mac	anchor (paired in a round)	95	covered	known-class
+0054D6C0	winmac	cSC4AutomataManager::RemoveAutomatonInternal	cSC4TrafficAutomataManager::GetDefaultPathType	mac	anchor (paired in a round)	177	covered	known-class
+0054D780	winmac	cSC4AutomataManager::UpdateZoomAndRotation	cSC4TrafficAutomataManager::ScanExemplars	mac	anchor (paired in a round)	5	covered	known-class
+0054D820	decompiled	cThing::Update	cSC4TrafficAutomaton::HandleNetworkOccupantRemoved	mac	anchor (paired in a round)	8	covered	own-class
+0054DA00	os4names	cSC4TrafficAutomaton::SlowDown	cSC4TrafficAutomaton::SlowDownForStopLight	mac	anchor (paired in a round)	75	covered	known-class
+0054DDB0	winmac	cSC4TrafficAutomataManager::ScanExemplars	cSC4TrafficAutomataManager::GetEdgeDensity	mac	anchor (paired in a round)	388	covered	known-class
+0054DF40	winmac	cSC4TrafficAutomataManager::RecalculateLeaders	cSC4TrafficAutomataManager::GetEdgeDensityMultiplier	mac	anchor (paired in a round)	106	covered	known-class
+0054F7B0	winmac	cSC4AutomataManager::HandleViewFilterChanged	cSC4TrafficAutomataManager::HandlePostCityInit	mac	anchor (paired in a round)	225	covered	known-class
+0054FBC0	winmac	cSC4VehicleManager::DoAnimationTick	cSC4TrafficAutomataManager::RecalculateLeaders	mac	anchor (paired in a round)	103	covered	known-class
+00550B60	fndb	cSC4Vehicle_0B60::Func	cSC4TrafficAutomaton::SnapToPath	mac	anchor (paired in a round)	977	near	own-class
+005516C0	winmac	cSC4AutomataManager::HandleViewZoomChanged	cSC4TrafficAutomataManager::HandleRemoveOccupant	mac	anchor (paired in a round)	111	covered	known-class
+00552450	winmac	cSC4TrafficAutomataManager::UpdateResponseList	cSC4TrafficAutomataManager::GetDispatchDestinationPoint	mac	anchor (paired in a round)	208	draft	known-class
+0055B460	winmac	cSC4TrafficAutomataManager::SpawnAutomaton	cSC4VehicleManager::GetMaxAutosPerSecond	mac	anchor (paired in a round)	32	covered	known-class
+0055C9D0	winmac	cSC4TrafficAutomataManager::HandleRemoveNetworkOccupant	cSC4VehicleManager::HandleRenderPropertiesChanged	mac	anchor (paired in a round)	138	covered	known-class
+00575650	winmac	cSC4DisasterManagerRiot::~	cSC4DisasterManager::QueryInterface	mac	anchor	8	covered	known-class
+00577470	winmac	cSC4DisasterManagerRiot::GetID	cSC4DisasterManager::QueryInterface	mac	anchor	79	covered	known-class
+00578060	winmac	cSC4DisasterManager::GetActiveInstanceCount	cSC4DisasterLayer::GetDisasterManager	mac	anchor	49	covered	known-class
+00578230	winmac	cSC4DisasterManager::GetInstances	cSC4DisasterManager::AddInstanceToList	mac	anchor	128	covered	known-class
+00579100	winmac	cSC4DisasterManagerVolcano::~	cSC4DisasterManagerFire::AsISC4DisasterManager	mac	anchor (paired in a round)	14	covered	known-class
+00579230	winmac	cHitMan::ParseHitFileFromIGZPersistRecordAsIGZFile	cSC4DisasterInstanceFire::SetCause	mac	anchor	29	covered	known-class
+005792A0	winmac	cRZSystemService::OnTick	cSC4DisasterInstanceFire::GetID	mac	anchor	6	covered	known-class
+0057A2F0	winmac	cHitMan::AllocChannel	cSC4DisasterInstanceFire::GetFireCount	mac	anchor	24	covered	known-class
+0057AD50	winmac	cRZSystemService::SetServiceRunning	cSC4DisasterInstanceFire::Release	mac	anchor	8	covered	known-class
+0057AD70	winmac	cRZSystemService::GetServiceID	cSC4DisasterInstanceFire::Release	mac	anchor	8	covered	known-class
+0057AF10	winmac	cHitMan::LoadHitFile	cSC4DisasterInstanceFire::IgniteCellRadius	mac	anchor	596	scaffold	known-class
+0057B350	winmac	cHitMan::GetTrackDataBlockAndOffset	cSC4DisasterInstanceFire::ExtinguishCell	mac	anchor	430	covered	known-class
+0057D1E0	winmac	cSC4DisasterManager::AddInstanceToList	cSC4DisasterManagerRiot::GetID	mac	anchor	6	covered	known-class
+0057DA00	winmac	cSC4DisasterManagerRiot::GetGZCLSID	cSC4DisasterManagerRiot::~	mac	anchor	30	covered	known-class
+0057EA10	winmac	cSC4DisasterManagerRiot::RemoveInstanceFromList	cSC4DisasterManagerRiot::AttemptDisasterStart	mac	anchor	118	covered	known-class
+0057F300	winmac	cSC4DisasterManagerVolcano::CreateVolcanoInstance	cRZUnknown::RefCount;cSC4DisasterInstanceVolcano::GetID	mac	aligned	6	covered	known-class
+0057F580	winmac	cSC4DisasterManagerVolcano::Init	cSC4DisasterManagerVolcano::QueryInterface	mac	anchor	8	covered	known-class
+0057F590	winmac	cSC4DisasterManagerVolcano::AddRef	cSC4DisasterManagerVolcano::QueryInterface	mac	anchor	8	covered	known-class
+0057F5A0	winmac	cSC4DisasterManagerVolcano::AttemptDisasterStart	cSC4DisasterManagerVolcano::Shutdown	mac	aligned	87	covered	known-class
+005C3E50	winmac	cGZToolCommandSystemSupport::DoMessage	cIGZMessageTarget2::Release	method		21	covered	known-class
+005C5380	fndb	cGZToolCommandSystemSupport::DoCommand	cGZToolCommandSystemSupport::DoMessage	mac	anchor	2874	near	known-class
+005D16C0	winmac	cGZDBSegmentPackedFile::DoOpenRecordForWrite	cSC4DBSegment::CloseIStream;cSC4DBSegment::CloseOStream	mac	aligned	12	covered	known-class
+005D16D0	winmac	cGZDBSegmentPackedFile::GetSegmentID	cSC4DBSegment::QueryInterface	mac	anchor	84	covered	known-class
+005D1730	winmac	cGZDBSegmentPackedFile::SetSegmentID	cSC4DBSegment::AddRef	mac	anchor	8	covered	known-class
+005D1740	winmac	cGZDBSegmentPackedFile::DoOpenRecord	cSC4DBSegment::Release	mac	anchor	8	covered	known-class
+005D1750	winmac	cGZDBSegmentPackedFile::Init	cSC4DBSegment::Shutdown	mac	anchor	5	covered	known-class
+005D1770	winmac	cGZDBSegmentPackedFile::DoWriteRecord	cSC4DBSegment::GetPercentageCompletion	mac	anchor	7	covered	known-class
+005D1860	winmac	cHitMan::CreateTrackPlayer	cSC4DBSegmentIStream::ReadResKey	mac	anchor	48	covered	known-class
+005D1960	winmac	cRZSystemService::IsServiceRunning	cSC4DBSegmentIStream::GetUint8	mac	anchor	48	covered	known-class
+005D1A50	winmac	cRZSystemService::OnIdle	cSC4DBSegmentIStream::GetSint64	mac	anchor	48	covered	known-class
+005D1A80	winmac	cIGZSystemService::GetServiceTickPriority	cSC4DBSegmentIStream::GetUint64	mac	anchor	48	covered	known-class
+005D1B40	winmac	cHitMan::IsPaused	cSC4DBSegmentIStream::GetVoid	mac	anchor	53	covered	known-class
+005D2080	winmac	cGZDBSegmentPackedFile::DoCreateNewRecord	cSC4DBSegment::LoadClassObjects	mac	anchor	18	covered	known-class
+005D20A0	winmac	cGZDBSegmentPackedFile::DoReadRecord	cSC4DBSegment::SaveClassObjects	mac	anchor	18	covered	known-class
+005D2680	decompiled	cGZDBSegmentPackedFile::GetPath	cGZDBSegmentPackedFile::SetPath	mac	anchor	8	covered	known-class
+005D2690	decompiled	cGZDBSegmentPackedFile::SetPath	cGZPersistDBSegment::Lock	mac	aligned	8	covered	known-class
+005D27E0	winmac	cGZDBSegmentPackedFile::DoDeleteRecord	cSC4DBSegment::OpenOStream	mac	anchor	159	match	known-class
+005D7B40	decompiled	cThing::Increment	cSC4GlyphTextureManager::AddRef	mac	aligned	8	covered	own-class
+005D8080	os4names	cSC4GlyphTextureInfo::GetString	cSC4GlyphTextureInfo::GetGlyph	mac	anchor (paired in a round)	18	covered	known-class
+005D8150	fndb	cSC4GlyphTextureManager::CreateStringTexture	cSC4GlyphTextureManager::GetCachedStringTexture	mac	anchor	236	covered	known-class
+005DEB40	decompiled	cDDraw::Realize	cSC4AudioAmbienceLayer::CanHandleOccupant;cSC4AudioEventHandlerDisasterFire::DoMessage;cSC4AudioScapeManager::OnIdle;cSC4LotDeveloper::IsAreaDeveloped;cSC4Occupant::GetLotTag;cSC4RegionalTerrainMap::AreSeaVertices;cSC4SurfaceNetworkOccupantFilter::IsOccupantTypeIncluded;cSC4SurfaceNetworkOccupantFilter::IsPropertyHolderIncluded;cSC4TrainCar::DoPlayerDriveTick;cSC4Vehicle::DoBumpedTick;cSCResExemplar::Read;cSCResExemplar::Write;cSCResExemplarCohort::Read;cSCResExemplarCohort::Write	mac	aligned	5	covered	own-class
+005E29E0	winmac	cSCExemplarPropertyHolder::SetDefaultExemplar	cSC4Automaton::AddRef;cSC4FireOccupant::AddRef;cSC4FloraOccupant::AddRef;cSC4FoundationOccupant::AddRef;cSC4LandfillOccupant::AddRef;cSC4LotBaseTextureOccupant::AddRef;cSC4LotRetainingWallOccupant::AddRef;cSC4PowerLineOccupant::AddRef;cSC4ToxicOccupant::AddRef	mac	aligned	8	covered	known-class
+005E29F0	winmac	cSCExemplarPropertyHolder::GetDefaultExemplar	cSC4Automaton::Release;cSC4FireOccupant::Release;cSC4FloraOccupant::Release;cSC4FoundationOccupant::Release;cSC4LandfillOccupant::Release;cSC4LotBaseTextureOccupant::Release;cSC4LotRetainingWallOccupant::Release;cSC4PowerLineOccupant::Release;cSC4ToxicOccupant::Release	mac	aligned	8	covered	known-class
+005ECAE0	winmac	cSC4View3DWin::~	cSC4PropOccupant::SetPropUsage	mac	anchor	10	covered	known-class
+005ECB00	winmac	cSC4View3DWin::Shutdown	cSC4PropOccupantAutomataController::Release;cSC4PropOccupantTerrainDecal::Release;cSC4SignpostOccupant::Release;cSC4TextDecalOccupant::Release	mac	aligned	8	covered	known-class
+005ECB90	winmac	cSC4View3DWin::GZPaint	cSC4PropOccupantTerrainDecal::SetOpacityFade	mac	anchor	126	covered	known-class
+005EDE00	os4names	cS3DBoundingBox::Translate	cSC4PropOccupant::SetPosition	mac	aligned	86	covered	known-class
+005FB1D0	symbols	cBase5FB::v03	cSC4ViewInputControl::Init	mac	anchor	131	covered	own-class
+005FB260	winmac	cSC4ViewInputControl::EndInput	cSC4ViewInputControl::PlayResultSound	mac	anchor	35	covered	known-class
+005FD600	decompiled	cRZVariant::GetCount	cRZVariant::GetType	mac	anchor	5	covered	known-class
+00602F90	winmac	cSLString::SetKey	cSC4AutomataController::SetPosition	mac	aligned	24	covered	known-class
+00611530	fndb	cSC4NetworkManager::Auto	cSC4NetworkManager::AutoconnectLotNodes	mac	anchor	774	near	known-class
+0062C980	decompiled	cSC4ViewInputControl::OnKeyUp	cGZDrawContextRenderToHardware::LockTarget;cS3DFSHTextureFactory::SerialWrite;cS3DResSpriteAnimFactory::SerialWrite;cSC4DisasterInstanceFire::GetLocation;cSC4DisasterInstanceToxic::GetLocation;cSC4DisasterInstanceVolcano::GetLocation;cSC4GlyphTextureInfo::QueryInterface;cSC4NetworkTool::DoNetworkSpecificPlacement;cSC4RegionalTerrainMap::CellHasWater;cSC4RegionalTerrainMap::IsSeaVertex;cSC4RegionalTerrainMap::IsWaterVertex;cSC4View3DWin::GZOnKeyDown;cSC4View3DWin::GZOnKeyUp;cSC4WinRegionScreen::GZOnKeyDown;cSC4WinRegionScreen::GZOnKeyUp;cWinSC4App::GZOnKeyDown;cWinSC4App::GZOnKeyUp	mac	aligned	5	covered	known-class
+006484B0	os4names	cSC4PipeOccupant::GetModelDescriptor	cSC4PipeOccupant::GetCustomGeometryInfo	mac	anchor (paired in a round)	6	covered	known-class
+006488A0	os4names	cSC4PipeOccupant::GetTint	cSC4PipeOccupant::GetDrawColor	mac	anchor (paired in a round)	44	covered	known-class
+00649230	os4names	cSC4PowerPoleOccupant::IsDistressed	cSC4PowerPoleOccupant::GetDistressed	mac	anchor (paired in a round)	14	covered	known-class
+006499B0	os4names	cSC4PowerPoleOccupant::GetConnectedPole	cSC4PowerPoleOccupant::GetConnectionOccupant	mac	anchor (paired in a round)	19	covered	known-class
+00649D80	os4names	cSC4PowerPoleOccupant::GetConnectionCount	cSC4PowerPoleOccupant::GetNumberOfConnections	mac	anchor (paired in a round)	32	covered	known-class
+00649DD0	os4names	cSC4PowerPoleOccupant::GetLineCellsTo	cSC4PowerPoleOccupant::GetWireCells	mac	anchor (paired in a round)	116	covered	known-class
+0064A650	os4names	cSC4PowerPoleOccupant::InsertLines	cSC4PowerPoleOccupant::InsertAllPowerLineOccupants	mac	anchor (paired in a round)	100	covered	known-class
+00652CD0	os4names	cSC4SubwayOccupant::GetModelDescriptor	cSC4SubwayOccupant::GetCustomGeometryInfo	mac	anchor (paired in a round)	6	covered	known-class
+006581F0	winmac	cSC4UIHTMLHook::Shutdown	cSC4UIHTMLHook::Release	mac	anchor	8	covered	known-class
+00659DB0	os4names	cSC4UndergroundOccupant::SetCeilingParameters	cSC4UndergroundOccupant::SetTuningParams	mac	anchor (paired in a round)	32	covered	known-class
+00659DD0	os4names	cSC4UndergroundOccupant::GetOriginalHeights	cSC4UndergroundOccupant::GetTerrainHeights	mac	anchor (paired in a round)	42	covered	known-class
+0065A6F0	os4names	cSC4UndergroundOccupant::GetQuadBools	cSC4UndergroundOccupant::GetHiddenTriangles	mac	anchor (paired in a round)	39	covered	known-class
+0065A810	os4names	cSC4UndergroundOccupant::GetModelKey	cSC4UndergroundOccupant::GetQueryData	mac	anchor (paired in a round)	78	covered	known-class
+0065AA70	os4names	cSC4UndergroundOccupant::GetCeiling	cSC4UndergroundOccupant::GetHookupData	mac	anchor (paired in a round)	217	covered	known-class
+0065CF20	os4names	cSC4UndergroundOccupant::SetTextureZoom	cSC4UndergroundOccupant::ChangeZoomLevel	mac	anchor (paired in a round)	189	covered	known-class
+0068D1B0	winmac	cSC4MySimDispatch::GetState	cGZCanvasW32::LastCursorPositionY;cSC4App::GetMainWindow;cSC4AuraSimulator::GetAuraGrid;cSC4FireOccupant::GetCounter;cSC4NeighborDeal::GetLastAmount;cSC4Simulator::GetSimTime	mac	aligned	4	covered	known-class
+0068D250	winmac	cSC4GrowthDeveloper::DoMessage	cSC43DRender::AddRef;cSC4AudioAmbienceManager::AddRef;cSC4AudioSoundManager::AddRef;cSC4AuraSimulator::AddRef;cSC4BudgetSimulator::AddRef;cSC4CommercialSimulator::AddRef;cSC4DemandSimulator::AddRef;cSC4DispatchManager::AddRef;cSC4FirePlaneDispatchSource::AddRef;cSC4FlammabilitySimulator::AddRef;cSC4FloraSimulator::AddRef;cSC4GrowthDeveloper::AddRef;cSC4IndustrialSimulator::AddRef;cSC4LandValueSimulator::AddRef;cSC4LotConfigurationManager::AddRef;cSC4LotDeveloper::AddRef;cSC4MySimAgentSimulator::AddRef;cSC4Nation::AddRef;cSC4NeighborsSimulator::AddRef;cSC4OrdinanceSimulator::AddRef;cSC4ParkManager::AddRef;cSC4PoliceHelicopterDispatchSource::AddRef;cSC4PortDeveloper::AddRef;cSC4PowerSimulator::AddRef;cSC4PropDeveloper::AddRef;cSC4PropManager::AddRef;cSC4RegionalCity::AddRef;cSC4ResidentialSimulator::AddRef;cSC4TractDeveloper::AddRef;cSC4TrafficSimulator::AddRef;cSC4ZoneManager::AddRef;cSTESurfaceWater::AddRef;cSTETerrain::AddRef	mac	aligned	8	covered	known-class
+00695700	winmac	cSC4BuildingDevelopmentSimulator::GetCostOfOccupantDemolition	cSC4BuildingDevelopmentSimulator::GetAllBuildingTypes	mac	anchor (paired in a round)	57	covered	known-class
+00697E70	winmac	cSC4FloraSimulator::Read	cSC4BuildingDevelopmentSimulator::GetBuildingTypesByFilter	mac	anchor (paired in a round)	114	covered	known-class
+00698D40	winmac	cSC4FloraSimulator::AddStaticFloraData	cSC4BuildingDevelopmentSimulator::QueryInterface	mac	anchor	8	covered	known-class
+00698DD0	winmac	cSC4FloraSimulator::AddRef	cSC4BuildingDevelopmentSimulator::Release	mac	anchor	8	covered	known-class
+00699C50	winmac	cSC4FloraSimulator::GetGZCLSID	cSC4BuildingDevelopmentSimulator::GetBuildingTypesByFamily	mac	anchor (paired in a round)	194	covered	known-class
+006A0050	winmac	cSC4AdvisorSystem::~	cRZNetStreamSocket::GetConnectStatus;cSC4AdvisorSystem::GetAdvisorWinProc;cSC4CrimeSimulator::GetCrimeGrid;cSC4PowerSimulator::GetMonthlyExport	mac	aligned	4	covered	known-class
+006AAF50	winmac	cSC4City::GetOccupantManager	cSC4LineItem::QueryInterface	mac	anchor	8	covered	known-class
+006AAF70	winmac	cSC4City::GetZoneManager	cSC4LineItem::Release	mac	anchor	8	covered	known-class
+006ACA00	decompiled	cBits::Next	cSC4FirePlaneDispatchSource::DispatchFromStation	mac	anchor (paired in a round)	182	covered	own-class
+006ACAC0	winmac	cSC4PoliceHelicopterDispatchSource::GetGZCLSID	cSC4FirePlaneDispatchSource::DoDispatchActivated	mac	anchor (paired in a round)	33	covered	known-class
+006ACB60	winmac	cSC4PoliceHelicopterDispatchSource::Write	cSC4FirePlaneDispatchSource::DoOccupantRemoved	mac	anchor (paired in a round)	76	covered	known-class
+006ACFA0	decompiled	cSC4FireProtectionSimulator::GetDispatchAutomataProperties	cSC4FireProtectionSimulator::CanHandleDispatchType	mac	anchor	15	covered	known-class
+006ACFB0	winmac	cSC4FireProtectionSimulator::ProtectionGetStationFunding	cSC4FireProtectionSimulator::GetDispatchesAtStation	mac	anchor	172	covered	known-class
+006ADAE0	winmac	cSC4FireProtectionSimulator::ProtectionProcessCell	cSC4FireProtectionSimulator::QueryInterface	mac	anchor	8	covered	known-class
+006ADB10	winmac	cSC4FireProtectionSimulator::GetTotalDispatchCount	cSC4FireProtectionSimulator::QueryInterface	mac	anchor	8	covered	known-class
+006B8A30	winmac	cSC4GrowthDeveloper::~	cSC4IndustrialSimulator::QueryInterface	mac	anchor	8	covered	known-class
+006B8A70	winmac	cSC4GrowthDeveloper::GetGZCLSID	cSC4AutomataScriptSystem::Read;cSC4IndustrialSimulator::Read;cSC4Nation::Read;cSC4StringSpecificationOccupantFilter::Read	mac	aligned	47	covered	known-class
+006B8AC0	winmac	cSC4GrowthDeveloper::Write	cSC4IndustrialSimulator::Release;cSC4ParkManager::Release	mac	aligned	8	covered	known-class
+006C2040	winmac	cSC4OrdinanceSimple::GetMiscProperties	cSC4ConstructionOccupant::AsOccupant;cSC4DBSegment::AsIGZPersistDBSegment;cSC4DisasterInstancePipeBurst::AsISC4DisasterInstance;cSC4DisasterInstanceToxic::AsISC4DisasterInstance;cSC4Lot::AsPropertyHolder;cSC4NeighborConnection::AsISCPropertyHolder;cSC4Occupant::AsPropertyHolder;cSC4PowerPoleOccupant::AsOccupant;cSC4PropOccupant::AsOccupant;cSC4PylonOccupant::AsOccupant;cSCResKeyTableEntryView::AsIGZWin	mac	aligned	11	covered	known-class
+006C2270	winmac	cSC4LightingManager::~	cRZNetCommandGenerator::AddRef;cSC4BusinessUnit::AddRef;cSC4CityDetailManager::AddRef;cSC4CivicBuildingSimulator::AddRef;cSC4Demand::AddRef;cSC4Demolition::AddRef;cSC4DepartmentBudget::AddRef;cSC4DisasterInstanceVolcano::AddRef;cSC4Lot::AddRef;cSC4ModelMaker::AddRef;cSC4NetworkManager::AddRef	mac	aligned	8	covered	known-class
+006C4EF0	fndb	cLotPlacer::Place	cSC4LotDeveloper::GetPositionForLotConfigurationObject	mac	anchor	796	draft	own-class
+006CE100	winmac	cSC4TutorialSystem::~	cSC4NeighborDeal::SetType;cSC4TutorialSystem::ResetTutorialIndex	mac	aligned	10	covered	known-class
+006D91B0	fndb	cSC4PathFinder::ApplyTraffic	cSC4PathFinder::FindPath	mac	anchor	3752	draft	known-class
+006DFA00	fndb	cBits::Next	cSC4PoliceHelicopterDispatchSource::DispatchFromStation	mac	anchor (paired in a round)	182	covered	own-class
+006E0210	decompiled	cSC4PoliceSimulator::GetDispatchAutomataProperties	cSC4PoliceSimulator::CanHandleDispatchType	mac	anchor	14	covered	known-class
+006E0220	winmac	cSC4PoliceSimulator::DoOccupantRemoved	cSC4PoliceSimulator::GetDispatchesAtStation	mac	anchor	172	covered	known-class
+006E17E0	winmac	cSC4PoliceSimulator::GetPoliceStationCrimeCount	cSC4PoliceSimulator::QueryInterface	mac	anchor	8	covered	known-class
+006EACD0	os4names	cSC4PowerSimulator::CellToStandardCityCell/StandardCityCellToCell	cSC4PowerSimulator::CellToStandardCityCell;cSC4PowerSimulator::StandardCityCellToCell	mac	aligned	23	covered	known-class
+006F1040	winmac	cSC4WealthRequester::cSC4WealthRequester	cSC4WealthRequester::Release	mac	anchor	38	covered	known-class
+006F56E0	winmac	cSC4PoliceSimulator::ProtectionGetStationFunding	cSC4ProtectionSimulator::RevokeDispatchFromStation	mac	anchor	8	covered	known-class
+006F6A50	winmac	cSC4PoliceSimulator::DoOccupantInserted	cSC4ProtectionSimulator::GetStations	mac	anchor	28	covered	known-class
+006F6F30	winmac	cSC4ResidentialSimulator::IsBuildingOnStrike	cSC4FireProtectionSimulator::IsStationOnStrike;cSC4PoliceSimulator::IsStationOnStrike	mac	aligned	60	covered	known-class
+006F7380	fndb	cSC4ResidentialSimulator::FindDesirabilityExtremes	cSC4ResidentialSimulator::GetEQMinAndMaxCellCoords	mac	anchor	451	near	known-class
+00739490	os4names	cSTEOverlayManager::Draw	cSTEOverlayManager::Update	mac	anchor	18	covered	known-class
+00741740	os4names	cGZGraphicSystem::IsPageFlippingEnabled	cSTETerrain::GetWaterSurfaceDisplayState	mac	aligned	7	covered	known-class
+00744620	fndb	cHeightMap::GetMax	cSTETerrain::GetMaxSurfaceLevel	mac	anchor	310	covered	own-class
+0074C0F0	fndb	cSTETerrain831::F	cSTETerrain::CreateShoreCliffs	mac	anchor	645	draft	own-class
+0074C6E0	winmac	cSC4WinRegionView::GetSelectedCity	cSC4PoliceSimulator::GetJailCount;cSTETerrain::NumberOfWaterVertices	mac	aligned	7	covered	known-class
+007624E0	winmac	cSC4CameraControl::GetCustomMagnification	cGZWinKnob::GetMinValue	mac	aligned	7	covered	known-class
+00762500	winmac	cSC4WinCalloutBox::GetIcon	cGZWinKnob::GetValue	mac	anchor (paired in a round)	7	covered	known-class
+00762510	winmac	cSC4WinCalloutBox::GetPointOfInterest	cGZWinKnob::SetKnobFlag	mac	anchor (paired in a round)	52	covered	known-class
+00762700	winmac	cSC4WinCalloutBox::GetBackgroundImage	cGZWinKnob::GetKnobImage;cSC4PoliceSimulator::GetCriminalCount	mac	anchor	7	covered	known-class
+00762980	winmac	cSC4WinTrendBar::~	cGZWinKnob::Release;cSC4WinCalloutBox::Release;cSC4WinCatalogView::Release;cSC4WinRCI::Release;cSC4WinTertiaryMenuFrame::Release;cSC4WinTrendBar::Release;cSCResourceCatalogView::Release	mac	anchor	8	covered	known-class
+00763790	winmac	cSC4PickSimWinProc::~	cSC4BudgetUIExpenseWinProc::QueryInterface;cSC4BudgetUIIncomeWinProc::QueryInterface;cSC4BudgetUIWinProc::QueryInterface;cSC4PickSimWinProc::QueryInterface	mac	aligned	8	covered	known-class
+007637A0	winmac	cRZUnknown::RemoveRef	cGZLua5Thread::AddRef;cSC4Advisor::AddRef;cSC4BudgetUIExpenseWinProc::AddRef;cSC4BudgetUIIncomeWinProc::AddRef;cSC4BudgetUIWinProc::AddRef;cSC4DBSegmentIStream::AddRef;cSC4DisasterInstanceFire::AddRef;cSC4DisasterInstanceToxic::AddRef;cSC4DisasterLayer::AddRef;cSC4DisasterManager::AddRef;cSC4MySimDispatch::AddRef;cSC4PickSimWinProc::AddRef;cSC4QueryDialogWinProc::AddRef;cSC4TutorialUIWinProc::AddRef;cSC4UIHTMLHook::AddRef	mac	aligned	8	covered	known-class
+007750D0	winmac	cSC4PickSimWinProc::~	cSC4PickSimWinProc::DoMessage	mac	anchor	42	covered	known-class
+0078CFC0	winmac	cSC4UIHTMLHook::TestURL	cSC4UIHTMLHook::Init	mac	anchor	97	covered	known-class
+00793FC0	winmac	cSC4WinAdviceList::SetbgImage	cSC4WinAlertBorder::QueryInterface	mac	anchor	11	covered	known-class
+00793FD0	winmac	cSC4WinAdviceList::ClearList	cSC4WinAlertBorder::AddRef	mac	anchor (paired in a round)	11	covered	known-class
+00793FE0	winmac	cSC4WinAdviceList::ScrollToAnchor	cSC4WinAlertBorder::Release	mac	anchor (paired in a round)	11	covered	known-class
+00798030	winmac	cSC4WinCalloutBox::GetText	cISC4NetworkOccupant::GetEdgeStore	method		7	covered	known-class
+0079A380	winmac	cSC4WinCalloutBox::~	cSC4WinCatalogView::SetCalloutBox	mac	anchor (paired in a round)	107	covered	known-class
+0079A510	winmac	cSC4WinCalloutBox::~	cSC4WinCatalogView::FlashItemByID	mac	anchor (paired in a round)	196	near	known-class
+0079AE90	fndb	cSC4WinTertiaryMenuFrame::OnMouseMove	cSC4WinTertiaryMenuFrame::GZOnMouseMove	mac	anchor	174	near	known-class
+0079BBE0	fndb	cGZWinPanel::GetRect	cGZWinGenDlg::GetBorderWidths	mac	anchor	36	covered	own-class
+0079BC10	fndb	cGZWinPanel::SetCallback	cGZWinGenDlg::SetCommandCallback	mac	anchor	17	match	own-class
+007A92F0	winmac	cGZWin::create_private_buffer	cSC4WinRCI::QueryInterface	mac	anchor	11	covered	known-class
+007AA300	os4names	cSC4RegionalTerrainMap::GetCellSize	cSC4Demand::QueryNewDemand;cSC4RegionalTerrainMap::CellWidth	mac	aligned	4	covered	known-class
+007AA310	os4names	cSC4RegionalTerrainMap::CellToVertexIndex	cSC4RegionalTerrainMap::GetVertIndex	mac	anchor (paired in a round)	15	covered	known-class
+007AA320	os4names	cSC4RegionalTerrainMap::VertexIndexToCell	cSC4RegionalTerrainMap::GetVertex	mac	anchor (paired in a round)	33	covered	known-class
+007AA4B0	os4names	cSC4RegionalTerrainMap::GetHeightAt	cSC4RegionalTerrainMap::GetAltitude;cSC4RegionalTerrainMap::GetAltitudeAtNearestGrid;cSC4RegionalTerrainMap::GetAltitudeAtVertex;cSC4RegionalTerrainMap::GetMaxSurfaceLevel	mac	aligned	6	covered	known-class
+007AA4D0	os4names	cSC4RegionalTerrainMap::GetBaseHeight	cSC4RegionalTerrainMap::MaxHeight;cSC4RegionalTerrainMap::MinHeight	mac	aligned	4	covered	known-class
+007AADF0	os4names	cSC4RegionalTerrainMap::GetNormal	cSC4RegionalTerrainMap::GetFaceNormal;cSC4RegionalTerrainMap::GetLerpedNormal;cSC4RegionalTerrainMap::GetVertexNormal	mac	aligned	27	covered	known-class
+007B2440	winmac	cSC4WinRegionView::~	cSC4WinRegionView::is_point_transparent	mac	anchor	51	covered	known-class
+007BE550	winmac	cSCStandardTypeEntryView::AsIGZWin	cSC4WinAdviceList::AddRef;cSC4WinMiniMap::AddRef;cSC4WinSplashScreen::AddRef	mac	aligned	11	covered	known-class
+007BE560	winmac	cSCStandardTypeEntryView::SetPropertyID	cSC4WinAdviceList::Release;cSC4WinMiniMap::Release;cSC4WinSplashScreen::Release	mac	aligned	11	covered	known-class
+007BF5B0	winmac	cSC4WinTrendBar::AddRef	cSC4WinTrendBar::QueryInterface	mac	anchor	11	covered	known-class
+007BF5C0	winmac	cSC4WinMiniMap::DoMessage	cSC4WinTrendBar::AddRef	mac	aligned	11	covered	known-class
+007BF5D0	winmac	cSC4WinMiniMap::AsIGZWin	cSC4WinTrendBar::Release	mac	aligned	11	covered	known-class
+007C2740	os4names	cSC43DRender::EnableTransparentBackground	cSC4PropOccupant::SetRandomChance	mac	anchor (paired in a round)	10	covered	known-class
+007C9FD0	winmac	cSC4OrdinanceSimple::GetAdvisorID	cSC43DRender::GetCameraControl;cSC4Advice::GetGUID	mac	aligned	7	covered	known-class
+007D0DA0	winmac	cSC4ConfigRuleManager::~	cSC4ConfigRuleManager::QueryInterface	mac	anchor	8	covered	known-class
+007D2A10	winmac	cSC4OrdinanceSimple::IsIncomeOrdinance	cSC4Automaton::GetPriority	mac	aligned	7	covered	known-class
+007D6670	winmac	cSC4LightingManager::GetTimeOfDay	cSC4Demand::QueryNewSupply	mac	aligned	4	covered	known-class
+007D6680	winmac	cSC4LightingManager::IsNight	cSC4RegionalTerrainMap::IsInitialized	mac	aligned	4	covered	known-class
+007F58E0	os4names	cSC4View3DWin::FilterWinMessage	cSC4View3DWin::DoMessage	mac	anchor	1028	draft	known-class
+007F6200	fndb	cSC4View3DWinTimer::DoTimer	cSC4View3DWin::GZPaint	mac	anchor	518	covered	own-class
+007FF0E0	os4names	cS3DCamera::LocalXform	cSC4TrafficNetworkMap::GetIntersectionMap	mac	aligned	4	covered	known-class
+00800C30	winmac	cHitMan::RemoveFromActiveTrackList	cGZDrawSystem::AddRef;cS3DMaterialManager::AddRef;cSC4GameDataRegistry::AddRef	mac	aligned	8	covered	known-class
+00808620	decompiled	cDDraw::v9	cS3DResSpriteAnimTable::Data	mac	aligned	4	covered	own-class
+00809250	winmac	cSC4OrdinanceSimple::GetYearFirstAvailable	cS3DTextureBindingFactory::GetFreePoolMax;cSC4LineItem::GetType	mac	aligned	4	covered	known-class
+0080BC00	winmac	cSC4OrdinanceSimple::GetID	cSC4App::GetAppState;cSC4CatalogItem::GetItemID;cSC4GrowthDeveloper::GetPurpose;cSC4NeighborDeal::GetIncAmount;cSC4TrafficSimulator::GetCommercialTrafficMap	mac	aligned	4	covered	known-class
+008113E0	fndb	cAnim::F	cIGZWin::GZPaint	method		392	near	own-class
+00820450	winmac	cRZNetSocket::~	cRZNetSocket::CloseSocket	mac	anchor (paired in a round)	65	scaffold	known-class
+0082C210	decompiled	cDDraw::IsOpen	cGZDrawContext::IsTargetAttached	mac	anchor	11	covered	own-class
+0082C830	fndb	cS3DTexLayer::SetTexture	cGZDrawContext::SetTarget	mac	aligned	363	draft	own-class
+0087B10B	decompiled	cGZApp::Framework	cGZApp::FrameWork	mac	anchor	5	covered	known-class
+0087B1FC	decompiled	cGZCOMDirector::InitializeFramework	cRZCOMDllDirector::PreFrameWorkInit	mac	anchor	22	covered	known-class
+00880230	winmac	cSC4LotConfiguration::GetLotConfigurationObjectArray	cSCLua::TypeName	mac	anchor	5	covered	known-class
+00880A40	decompiled	cSCLuaSub::AsBase8	cGZLua5::AsIGZLua5Thread	mac	anchor	14	covered	own-class
+00880F30	decompiled	cSCLua::Destroy	cSCLua::~	mac	aligned	30	covered	known-class
+0088B3E0	decompiled	cNullDevice7::Ok1	cGDriver::Punt;cSC4DisasterManagerEffect::AttemptDisasterStart	mac	aligned	5	covered	own-class
+0088B410	decompiled	cNullDevice7::Ok2	cSC4PollutionSimulator::SelectProp	mac	anchor	5	covered	own-class
+00890D3A	fndb	cGZFileSystem::SplitAppPath	cRZSystemService::GetServiceTickPriority	mac	aligned	350	near	known-class
+00891D96	decompiled	cCursorObj::GetFlag8	cRZDiskRadioStation::IsOnTheAir	mac	anchor	4	covered	own-class
+00891E70	decompiled	cRZCursorManager::SetCursorId	cRZCursorManager::PushAutoCursor	mac	anchor	47	covered	known-class
+00892149	decompiled	cRZCursorManager::RemoveCursor	cRZCursorManager::GetCursor	mac	anchor (paired in a round)	54	covered	known-class
+0089217F	decompiled	cRZCursorManager::GetCursor	cRZCursorManager::SetCursor	mac	anchor (paired in a round)	31	covered	known-class
+00892205	decompiled	cRZCursorManager::PopAutoCursor	cRZCursorManager::AddCursor	mac	anchor (paired in a round)	56	covered	known-class
+0089288B	decompiled	cRZCursorManager::AddCursor	cRZCursorManager::RemoveCursor	mac	anchor	106	covered	known-class
+00892970	decompiled	cRZCursorManager::AddCursorName	cRZCursorManager::AddCursor	mac	anchor (paired in a round)	46	covered	known-class
+0089299E	decompiled	cRZCursorManager::PushAutoCursor	cRZCursorManager::PopAutoCursor	mac	anchor	66	covered	known-class
+00893D87	decompiled	cObjA::Set14	cGZSndMgr::SetSystemSndVol	mac	anchor	10	covered	own-class
+00893DD7	decompiled	cObjA::ReleaseRef	cGZFontSys::Release	mac	anchor (paired in a round)	21	covered	own-class
+00893F22	decompiled	cAccelReg::RemoveItem	cGZFontSys::FontAcquire	mac	aligned	122	covered	own-class
+00894F6D	decompiled	cRZLangUtilityX::SetCountry	cRZSystemService::SetServiceID	mac	anchor (paired in a round)	10	covered	own-class
+0089595D	decompiled	cNamedStore::AddString	cGZFontSys::AddSubstitution	mac	anchor	191	covered	own-class
+008962A9	decompiled	cFont::SetFlags	cGZFont::SetStyle	mac	anchor	27	covered	own-class
+008962C4	decompiled	cModeBuf::Pick	cGZFont::GetAppropriateCachedBitmapData	mac	anchor	19	covered	own-class
+0089632D	winmac	cGZFont::CopyGlyphToSourceData	cGZFont::ReallocateSourceData	mac	anchor	156	covered	known-class
+00896654	decompiled	cFont::SetMode	cGZFont::SetAntialiasing	mac	anchor	14	covered	own-class
+00896662	decompiled	cFont::GetF54	cGZFont::GetAntialiasingGammaCorrection	mac	anchor	4	covered	own-class
+00896666	decompiled	cFont::GetF58	cGZFont::GetAntialiasingSharpness	mac	anchor	4	covered	own-class
+0089666A	decompiled	cFont::GetM7c	cGZFont::GetCodePage	mac	anchor	14	covered	own-class
+00896678	decompiled	cFont::SetM7c	cGZFont::SetCodePage	mac	anchor	12	covered	own-class
+00896684	decompiled	cFont::IsTwo	cGZFont::IsCharEncodingAvailable	mac	anchor	14	covered	own-class
+00896692	decompiled	cFont::GetF68	cGZFont::GetScaling	mac	anchor	21	covered	own-class
+008966A7	decompiled	cFont::GetF70	cGZFont::GetAdvanceScaling	mac	anchor	20	covered	own-class
+008966BB	decompiled	cFont::GetM74	cGZFont::GetSpacingAdjustment	mac	anchor	21	covered	own-class
+008966D0	decompiled	cFont::SetM74	cGZFont::SetSpacingAdjustment	mac	anchor	27	covered	own-class
+008966EB	decompiled	cFont::Sum7c	cGZFont::GetLineHeight	mac	anchor	7	covered	own-class
+008966F2	decompiled	cFont::Get3c	cGZFont::CharHeight	mac	anchor	6	covered	own-class
+008966F8	decompiled	cFont::Sum84	cGZFont::GetSizeAboveBaseline	mac	anchor	10	covered	own-class
+00896702	decompiled	cFontLike::Descent	cGZFont::GetSizeBelowBaseline	mac	anchor	29	covered	own-class
+00896808	decompiled	cTextFont::FitText	cGZFont::CalculateCharsToFitInWidth	mac	anchor	126	covered	own-class
+00896886	decompiled	cTextFont::CountChars	cGZFont::CalculateNumberOfLines	mac	anchor	101	covered	own-class
+008968EB	decompiled	cTextFont::FindFitting	cGZFont::CalculateWidthOfLines	mac	anchor	108	covered	own-class
+00896957	decompiled	cTextFont::Measure	cGZFont::CalculateTextArea	mac	anchor	155	covered	own-class
+008969F2	decompiled	cTextFont::MeasureLine	cGZFont::TextArea	mac	anchor	59	covered	own-class
+00896B45	decompiled	cTextFont::SetListener	cGZFont::SetRenderer	mac	anchor	73	covered	own-class
+00896B8E	decompiled	cTextFont::Push	cGZFont::LockSurfaceForFontUse	mac	anchor	52	covered	own-class
+00896BC2	decompiled	cTextFont::Pop	cGZFont::UnlockSurfaceForFontUse	mac	anchor	52	covered	own-class
+008972BD	decompiled	cTextFont::GlyphWidth	cGZFont::CharWidth	mac	anchor	71	covered	own-class
+00897304	decompiled	cTextFont::GlyphBearing	cGZFont::GetXOffset	mac	anchor	68	covered	own-class
+00897348	decompiled	cTextFont::GlyphAdvance	cGZFont::GetAdvanceWidth	mac	anchor	71	covered	own-class
+008982E1	decompiled	cFontX::Close	cGZFont::Shutdown	mac	anchor	107	covered	own-class
+0089834C	decompiled	cHtmlView::GetCached	cGZFont::GetCharData	mac	anchor	64	covered	own-class
+0089854E	fndb	cFontX::SetScale	cGZFont::SetScaling	mac	anchor	273	covered	own-class
+0089865F	decompiled	cScaledFont::SetScale	cGZFont::SetAdvanceScaling	mac	anchor	96	covered	own-class
+008989E5	decompiled	cHtmlView::GetName20	cGZFont::GetName	mac	anchor	27	covered	own-class
+00898A00	decompiled	cHtmlView::HasFlags	cGZFont::GetStyle	mac	anchor (paired in a round)	19	covered	own-class
+00898A13	decompiled	cHtmlView::SetPair	cGZFont::SetFontColor	mac	anchor	17	covered	own-class
+00898A24	decompiled	cHtmlView::GetName0c	cGZFont::GetFilePath	mac	anchor	27	covered	own-class
+00898A3F	decompiled	cHtmlView::SetName0c	cGZFont::SetFilePath	mac	anchor	27	covered	own-class
+00899987	decompiled	cLayout1AA4::SetScale	cGZFont::SetAntialiasingGammaCorrection	mac	anchor	71	covered	own-class
+008999CE	decompiled	cLayout1AA4::SetShift	cGZFont::SetAntialiasingSharpness	mac	anchor	71	covered	own-class
+00899CA7	decompiled	cFontX::CanDraw	cGZFont::IsCharAvailable	mac	anchor	131	covered	own-class
+00899D2A	decompiled	cFontX::DrawText	cGZFont::PreloadChars	mac	anchor	87	covered	own-class
+00899F71	fndb	cFontX::TextWidth	cGZFont::GetStringWidth	mac	anchor	131	near	own-class
+00899FF4	fndb	cFontX::Layout2	cGZFont::GetStringVisibleWidth	mac	anchor	165	draft	own-class
+008AE830	os4names	cGZLuaScriptServer::~	cGZLuaScriptServer::FinalRelease	mac	anchor (paired in a round)	21	covered	known-class
+008AE960	winmac	cGZWin::EnumChildren	cGZWinLuaScriptConsole::AddRef;cGZWinLuaScriptView::AddRef;cGZWinLuaScriptViewGeneral::AddRef;cSC4CheatCodeEntryDialog::AddRef;cSC4WinLotConfigurationChooser::AddRef;cSC4WinLotConfigurationEditor::AddRef;cSC4WinNetworkLotChooser::AddRef	mac	aligned	5	covered	known-class
+008AE970	winmac	cGZWin::SortChildren	cGZWinLuaScriptConsole::Release;cGZWinLuaScriptView::Release;cGZWinLuaScriptViewGeneral::Release;cSC4CheatCodeEntryDialog::Release;cSC4WinLotConfigurationChooser::Release;cSC4WinLotConfigurationEditor::Release;cSC4WinNetworkLotChooser::Release	mac	aligned	5	covered	known-class
+008B2B80	winmac	cSC4WinLotConfigurationEditor::QueryInterface	cGZWinLuaScriptConsole::AddRef;cGZWinLuaScriptView::AddRef;cGZWinLuaScriptViewGeneral::AddRef;cSC4WinLotConfigurationChooser::AddRef;cSC4WinLotConfigurationEditor::AddRef;cSC4WinNetworkLotChooser::AddRef	mac	aligned	11	covered	known-class
+008B2B90	winmac	cSC4WinLotConfigurationEditor::AddRef	cGZWinLuaScriptConsole::Release;cGZWinLuaScriptView::Release;cGZWinLuaScriptViewGeneral::Release;cSC4WinLotConfigurationChooser::Release;cSC4WinLotConfigurationEditor::Release;cSC4WinNetworkLotChooser::Release	mac	aligned	11	covered	known-class
+008B5600	fndb	cDbgWinD3::DoMessageD3	cGZWinLuaScriptView::DoMessage	mac	anchor (paired in a round)	635	covered	own-class
+008B6C30	decompiled	cSCLua::Yield	cGZLua5Thread::Pause	mac	anchor	67	covered	known-class
+008B6DE0	decompiled	cSCLua::SetAux	cGZLua5Thread::SetUserContext	mac	aligned	10	covered	known-class
+008B7010	decompiled	cSCLua::XMove	cGZLua5Thread::Move	mac	anchor	72	covered	known-class
+008B7060	decompiled	cSCLua::CheckStack	cGZLua5Thread::GrowStack	mac	anchor	80	covered	known-class
+008B7AF0	decompiled	cSCLua::NewUserData	cGZLua5Thread::PushNewUserData	mac	aligned	71	covered	known-class
+008B7C30	decompiled	cSCLua::NewTable	cGZLua5Thread::PushNewTable	mac	aligned	60	covered	known-class
+008B7C70	decompiled	cSCLua::GetFenv	cGZLua5Thread::GetFunctionEnvironment	mac	anchor	67	covered	known-class
+008B7CC0	decompiled	cSCLua::GetMetatable	cGZLua5Thread::GetMetaTable	mac	anchor	71	covered	known-class
+008B7D10	decompiled	cSCLua::PushRegistry	cGZLua5Thread::GetRegistryTable	mac	anchor	65	covered	known-class
+008B7D60	decompiled	cSCLua::PushGlobals	cGZLua5Thread::GetGlobalTable	mac	aligned	65	covered	known-class
+008B7EA0	decompiled	cSCLua::SetFenv	cGZLua5Thread::SetFunctionEnvironment	mac	anchor	67	covered	known-class
+008B7EF0	decompiled	cSCLua::SetMetatable	cGZLua5Thread::SetMetaTable	mac	anchor	67	covered	known-class
+008B8240	decompiled	cSCLua::UpvalueIndex	cGZLua5Thread::GetUpValueIndex	mac	anchor	61	covered	known-class
+008B8890	decompiled	cLuaHostImpl::OpenLibs	cGZLua5::Open	mac	anchor	287	covered	own-class
+008B89B0	decompiled	cLuaMain::CloseLibs	cGZLua5::Close	mac	anchor	76	covered	own-class
+008B8A80	decompiled	cLuaIface::GetThreadHost	cGZLua5::GetThread	mac	anchor	93	covered	own-class
+008B8AE0	decompiled	cLuaIface::KillThread	cGZLua5::DestroyThread	mac	anchor	75	covered	own-class
+008B8E20	decompiled	cSCLua::Attach	cGZLua5Thread::OnCreate	mac	anchor	163	covered	known-class
+008B8ED0	decompiled	cSCLua::Detach	cGZLua5Thread::OnDestroy	mac	anchor	83	covered	known-class
+008B90F0	decompiled	cSCLua::LoadString	cGZLua5Thread::LoadStringA	mac	anchor	166	covered	known-class
+008B96D0	decompiled	cLuaAux::SetCallback	cGZLua5::SetErrorReporter	mac	anchor	29	covered	own-class
+008D3048	decompiled	cRZRadio::GetStation	cRZRadio::SetStation	mac	anchor	30	covered	known-class
+008D319B	fndb	cRZRadio::DoMessage	cRZRadio::DoEvent	mac	anchor	408	near	known-class
+008D3651	decompiled	cRZRadio::SetField64	cRZSystemService::GetServiceTickPriority	mac	aligned	10	covered	known-class
+008D366C	decompiled	cRZRadio::GetByte89	cRZRadio::IsFading	mac	aligned	7	covered	known-class
+008D3E7E	decompiled	cRZDiskRadioStation::ReadCallSignFromDisk	cRZDiskRadioStation::PlayWelcome	mac	anchor	98	covered	known-class
+008D490B	fndb	cRZRadio::SetStation	cRZRadio::GetStation	mac	anchor (paired in a round)	237	draft	known-class
+008D5827	winmac	cRZDiskRadioStation::PlayWelcome	cRZDiskRadioStation::ExpandPlayLists	mac	anchor	598	draft	known-class
+008F7A50	fndb	cCookieSvc::StoreCookie	cGZWWWSystem::AddHTTPJobToCache	mac	anchor (paired in a round)	1062	draft	own-class
+008F815F	decompiled	cBackend::OnReply	cGZWWWSystem::DoFTPJobResultMessage	mac	anchor (paired in a round)	478	covered	own-class
+008F833D	fndb	cEIf4Q::Request	cGZWWWSystem::LoadDocument	mac	anchor (paired in a round)	429	near	own-class
+008F84EA	decompiled	cBackend2::Request	cGZWWWSystem::LoadFileDocument	mac	anchor	483	covered	own-class
+008F8A3A	winmac	cGZWWWSystem::QueryInterface	cGZWWWSystem::AddRef	mac	anchor	8	covered	known-class
+008F8C5A	fndb	cBackendN::OnNotify	cGZWWWSystem::DoHTTPJobResultMessage	mac	anchor (paired in a round)	932	draft	own-class
+008F8FFE	fndb	cBackendQ::Request	cGZWWWSystem::LoadHTTPDocument	mac	anchor (paired in a round)	988	rough	own-class
+008F94F9	fndb	cBd18::Parse	cRZCookieManager::ParseCookieText	mac	anchor	1233	near	own-class
+008FB3F5	fndb	cHWTop5::Draw	cGZWinHTML::GZPaint	mac	anchor	496	covered	own-class
+008FB7FE	fndb	cScrollView::OnKey	cGZWinHTML::GZOnKeyDown	mac	anchor	955	rough	own-class
+008FBFE5	fndb	cHWTop2::OnMsg	cGZWinHTML::DoMessage	mac	anchor	224	draft	own-class
+008FC405	decompiled	cNetCache::GetA18	NetworkFileCache::GetCachedDataSize	mac	anchor	33	covered	own-class
+008FC426	decompiled	cNetCache::GetA24	NetworkFileCache::GetTimeCreated	mac	anchor	33	covered	own-class
+008FC5B3	decompiled	cNetCache::GetEntryPtr	NetworkFileCache::GetCachedFileInfo	mac	anchor (paired in a round)	49	covered	own-class
+008FCC18	decompiled	cNetCache::GetCacheDir	NetworkFileCache::GetCacheDirectory	mac	anchor	18	covered	own-class
+008FCC2A	decompiled	cNetCache::SetCacheDir	NetworkFileCache::SetCacheDirectory	mac	anchor	93	covered	own-class
+008FCC87	decompiled	cNetCache::GetCacheName	NetworkFileCache::GetCacheIniFileName	mac	anchor	18	covered	own-class
+008FCC99	decompiled	cNetCache::SetCacheName	NetworkFileCache::SetCacheIniFileName	mac	anchor	113	covered	own-class
+008FCD49	decompiled	cNetCache::MakeName	NetworkFileCache::GetNewCacheFileName	mac	anchor	418	covered	own-class
+008FCEEB	decompiled	cNetCache::MakePath	NetworkFileCache::GetNewCacheFilePath	mac	anchor	407	covered	own-class
+008FD0DC	decompiled	cNetCache::IsFresh	NetworkFileCache::IsCachedDataPresent	mac	anchor	105	covered	own-class
+008FD145	decompiled	cNetCache::HasData	NetworkFileCache::IsCachedDataPresentAsRAMData	mac	anchor	111	covered	own-class
+008FD1B4	decompiled	cNetCache::HasName	NetworkFileCache::IsCachedDataPresentAsFileData	mac	anchor	115	covered	own-class
+008FD227	decompiled	cNetCache::Lookup	NetworkFileCache::GetCachedFileInfo	mac	anchor (paired in a round)	49	covered	own-class
+008FD3F6	decompiled	cNetCache::V15x	NetworkFileCache::GetCachedDataAsData	mac	anchor	442	covered	own-class
+008FD69C	decompiled	cNetCache::Drop	NetworkFileCache::RemoveCachedData	mac	anchor	105	covered	own-class
+008FD76C	fndb	cNetCache2::AddFile	NetworkFileCache::AddNewCachedData	mac	anchor	556	rough	own-class
+008FD998	fndb	cNetCache::AddEntry	NetworkFileCache::AddNewCachedData	mac	anchor	373	draft	own-class
+008FDDE8	decompiled	cNetCache::Init2	NetworkFileCache::Init	mac	anchor	87	covered	own-class
+009006B4	decompiled	cHtmlThing::GetAt180	cHTMLDocument::GetDocument	mac	anchor (paired in a round)	7	covered	own-class
+009006BB	decompiled	cHtmlThing::Forward8	cHTMLDocument::SetDocument	mac	anchor (paired in a round)	5	covered	own-class
+00905985	decompiled	cHtmlParserView::Reload	cHTMLDocument::ParseTextDocument	mac	anchor	119	covered	own-class
+00908122	decompiled	cHtmlParserView::Load	cHTMLDocument::ParseSGMLElements	mac	anchor	108	covered	own-class
+0090818E	decompiled	cHtmlParserView::LoadDoc	cHTMLDocument::ParseHTMLDocument	mac	anchor	45	covered	own-class
+00908F85	decompiled	cHtmlContainer::DrawIfSet	cHTMLBR::Draw	mac	anchor (paired in a round)	14	covered	own-class
+009099C1	decompiled	cHtmlContainer::DrawEnsured	cHTMLTABLE::Draw	mac	anchor	33	covered	own-class
+0090C56F	winmac	cFreshCellPlayer::GetCell	cGZGimexFactory::LoadFromFile	mac	anchor (paired in a round)	92	covered	known-class
+0090C69A	winmac	cFreshCellPlayer::~	cGZGimexReader::SetInput	mac	anchor (paired in a round)	103	covered	known-class
+0090C8C4	winmac	cFreshCellPlayer::Get3DPosZ	cGZGimexReader::SetInput;cGZGimexWriter::SetOutput	mac	anchor	91	covered	known-class
+0090CA2D	winmac	cFreshCellPlayer::~	cGZGimexReader::BeginRead	mac	anchor (paired in a round)	78	covered	known-class
+0090CE94	decompiled	cZeroStubs::Zero8	cHitMan::Callback	mac	anchor	5	covered	own-class
+0090CE99	decompiled	cZeroStubs::Zero16	cGZWWWSystem::LoadNNTPDocument	mac	anchor (paired in a round)	5	covered	own-class
+0090CE9E	decompiled	cZeroStubs::Zero4	cHitControlGroup::SetDataSource	mac	anchor (paired in a round)	5	covered	own-class
+0090E242	decompiled	cRZString::IsEqual	cRZCOMDllDirector::Release	mac	anchor	5	covered	known-class
+009129C5	winmac	cGZPersistBinaryReader::~	cGZDate::operator>	mac	anchor	34	covered	known-class
+00912A4E	os4names	cGZDate::operator-	cGZDate::operator+	mac	anchor (paired in a round)	23	covered	known-class
+00912A82	os4names	cGZDate::operator+	cGZDate::operator-	mac	anchor (paired in a round)	10	covered	known-class
+00913322	symbols	cSndMessage129::SetData1C	cIGZMessage2Standard::SetData1;cIGZMessage2Standard::SetVoid1	method		14	covered	own-class
+00913330	symbols	cSndMessage129::SetData2C	cIGZMessage2Standard::SetData2;cIGZMessage2Standard::SetVoid2	method		14	covered	own-class
+0091333E	symbols	cSndMessage129::SetData3C	cIGZMessage2Standard::SetData3;cIGZMessage2Standard::SetVoid3	method		14	covered	own-class
+0091334C	symbols	cSndMessage129::SetData4C	cIGZMessage2Standard::SetData4;cIGZMessage2Standard::SetVoid4	method		14	covered	own-class
+0091337A	winmac	cRZMessage2Standard::operator==	cIGZMessage2Standard::op_	method		26	covered	known-class
+00913E3B	winmac	cRZCmdLine::~	cRZCmdLine::operator[]	mac	anchor (paired in a round)	39	covered	known-class
+00913F1A	fndb	cRZCmdLine::GB	cIGZCmdLine::GetIndexOfSwitch_2	method		231	near	known-class
+00914240	decompiled	cRZCmdLine::IsSwitchPresent	cIGZCmdLine::IsSwitchPresent_3	method		395	covered	known-class
+0091880E	decompiled	cRZFile::GetPath	cGZWinTextEdit::GetTextLength	mac	anchor	26	covered	known-class
+00919474	decompiled	cRZFile::SetPath	cIGZFile::SetPath_2	method		44	covered	known-class
+00919B00	decompiled	cRZFile::OpenFile	cIGZFile::Open	method		472	covered	known-class
+00919CD8	decompiled	cRZFile::RemoveFile	cIGZFile::Remove	method		176	covered	known-class
+0091ABB2	decompiled	cRZFile::Copy	cIGZFile::Copy_2	method		44	covered	known-class
+0091C699	decompiled	cRZIniFile::SetFlag18	cRZIniFile::SetLeaveFileOpenBetweenOperations	mac	anchor	26	covered	known-class
+0091C6B3	decompiled	cRZIniFile::SetInt	cRZIniFile::WriteNumber	mac	anchor	111	covered	known-class
+0091C722	decompiled	cRZIniFile::SetBinary	cRZIniFile::WriteBinaryEntry	mac	anchor	147	covered	known-class
+0091C7B5	decompiled	cRZIniFile::GetBinary	cRZIniFile::ReadBinaryEntry	mac	anchor	154	covered	known-class
+0091C84F	decompiled	cRZIniFile::GetBinary	cRZIniFile::ReadBinaryEntry	mac	anchor	131	covered	known-class
+0091C8D2	decompiled	cRZIniFile::GetInt	cRZIniFile::ReadNumber	mac	anchor	117	covered	known-class
+0091C95A	decompiled	cRZIniFile::HasSection	cRZIniFile::SectionExists	mac	anchor	108	covered	known-class
+0091CBB3	symbols	cRZIniFile::GetString	cRZIniFile::ReadEntry	mac	anchor	535	near	known-class
+0091D168	symbols	cRZIniFile::SetString	cRZIniFile::WriteEntry	mac	anchor	1972	draft	known-class
+0091DB73	fndb	cIniD18::Scan	cRZIniFile::LoadSectionNames	mac	anchor	480	rough	own-class
+00921621	fndb	cIniKeyD18::Resolve	cGZCheatCodeManager::DoDefaultCheatCodeProcessing	mac	anchor	423	rough	own-class
+009229F3	decompiled	cMgr78::IsDataTypeAvailable	cGZClipboardManager::IsClipboardDataTypeAvailable	mac	anchor	115	covered	own-class
+00922A66	fndb	cMgr78::GetAvailableTypes	cGZClipboardManager::GetAvailableClipboardDataTypes	mac	anchor	148	covered	own-class
+00922AFA	decompiled	cMgr78::GetClipboardWithType	cGZClipboardManager::GetClipboardWithDataTypeAvailable	mac	anchor	81	covered	own-class
+00922B4B	decompiled	cMgr78::GetData	cGZClipboardManager::GetClipboardData	mac	anchor	127	covered	own-class
+00922BCA	decompiled	cMgr78::SetData	cGZClipboardManager::SetClipboardData	mac	anchor	113	covered	own-class
+00922C3B	decompiled	cMgr78::Clear	cGZClipboardManager::ClearClipboard	mac	anchor	107	covered	own-class
+00922CA6	decompiled	cMgr78::m18	cIGZClipboardManager::GetClipboardText_2	method		115	covered	own-class
+00922D19	decompiled	cMgr78::m20	cGZClipboardManager::SetClipboardText	mac	anchor	113	covered	own-class
+00922D8A	decompiled	cMgr78::m17	cIGZClipboardManager::GetClipboardText	method		127	covered	own-class
+00922E09	decompiled	cMgr78::m19	cIGZClipboardManager::SetClipboardText	method		122	covered	own-class
+00923080	winmac	cGZClipboardManagerClipboard::~	cGZClipboardManager::QueryInterface	mac	anchor	8	covered	known-class
+0092314F	fndb	cMgr78::RemoveClipboardID	cGZClipboardManager::RemoveClipboard	mac	anchor (paired in a round)	155	near	own-class
+00924BA7	decompiled	cRZLanguageManager::ConvertMoneyFromLocaleToLocale	cRZLanguageManager::ConvertMoneyFromBaseToLocale	mac	aligned	22	covered	known-class
+00927E28	fndb	cIdOwnerD5::GetAllIds	cRZLanguageManager::GetAllAvailableLanguagesIntoStringList	mac	anchor	86	draft	own-class
+00928699	fndb	cKeyD18::Build	cRZLanguageUtility::MakeDateString	mac	anchor	1125	rough	own-class
+00928B7C	decompiled	cRZLanguageManager::Init	cIGZSystemService::Shutdown	method		8	covered	known-class
+00928C55	fndb	cFmtD18::Subst	cRZLanguageUtility::MakeFormattedMoneyString	mac	anchor	904	rough	own-class
+00929609	decompiled	cNamesF83::Collect	cRZLanguageManager::ConvertMoneyFromLocaleToLocale	mac	aligned	109	covered	own-class
+009296A5	decompiled	cSetF83::SetIt	cGZCommandParameterSet::SetStatusParameterValue	mac	anchor	48	covered	own-class
+009296D5	decompiled	cChkF83::Check	cGZCommandParameterSet::ValidateParameter	mac	anchor	32	covered	own-class
+00929844	decompiled	cLoopF83::RegisterAll	cGZCommandServer::RegisterCommands	mac	anchor	61	covered	own-class
+00929881	decompiled	cLoopF83::UnregisterAll	cGZCommandServer::UnregisterCommands	mac	anchor	45	covered	own-class
+009298AE	winmac	cRZStd::VSprintf	cGZCommandServer::ExecuteCommandFormatted	mac	anchor	70	covered	known-class
+00929979	decompiled	cRefsF83::Clear	cGZStringCommandGenerator::Shutdown	mac	anchor	27	covered	own-class
+00929994	decompiled	cOutF83::Forward	cGZStringCommandGenerator::ExecuteCommand	mac	anchor	97	covered	own-class
+00929A90	decompiled	cRefsF83::Clear2	cGZMessage2CommandDispatcher::Shutdown	mac	anchor	69	covered	own-class
+00929B92	decompiled	cFwd2F83::SetRef	cGZCommandServer::SetCommandDispatcher	mac	anchor	22	covered	own-class
+00929BA8	decompiled	cFwd2F83::Fw30	cGZCommandServer::ExecuteCommand	mac	anchor (paired in a round)	18	covered	own-class
+00929BBA	decompiled	cFwd2F83::Fw38	cGZCommandServer::ExecuteCommand	mac	anchor (paired in a round)	18	covered	own-class
+00929BCC	decompiled	cFwd2F83::Fw38b	cGZCommandServer::ConvertStringToCommand	mac	anchor	17	covered	own-class
+00929BDD	decompiled	cFwd2F83::Fw38c	cGZCommandServer::ConvertCommandToString	mac	anchor	17	covered	own-class
+00929BEE	decompiled	cFwd2F83::Fw38d	cGZCommandServer::ConvertCommandOutputToString	mac	anchor	17	covered	own-class
+00929C91	decompiled	cSixF83::Del	cGZMessage2CommandDispatcher::~	mac	aligned	28	covered	own-class
+00929E19	decompiled	cSetCF83::Grow	cGZCommandParameterSet::AppendParameter	mac	anchor	39	covered	own-class
+00929E40	decompiled	cMapF83::FirstKey	cGZCommandParameterSet::GetFirstParameterID	mac	anchor	20	covered	own-class
+00929EE0	decompiled	cFindF83::FindIt	cGZCommandServer::GetCommandID	mac	anchor	53	covered	own-class
+0092A112	fndb	cMapB158::Resize	cGZCommandParameterSet::SetParameterCount	mac	anchor	80	covered	own-class
+0092A162	decompiled	cMapAF83::Get	cGZCommandParameterSet::operator[]	mac	anchor	36	covered	own-class
+0092A186	decompiled	cMapAF83::Lookup	cGZCommandParameterSet::GetParameter	mac	anchor	31	covered	own-class
+0092A1A5	decompiled	cMapAF83::Remove	cGZCommandParameterSet::RemoveParameter	mac	anchor	36	covered	own-class
+0092A1C9	decompiled	cMapAF83::NextKey	cGZCommandParameterSet::GetNextParameterID	mac	anchor	45	covered	own-class
+0092A1F6	decompiled	cMapBF83::GetStrs	cGZCommandServer::GetCommandInfo	mac	anchor	64	covered	own-class
+0092A236	decompiled	cNotifyF83::RemoveObserver	cGZCommandServer::UnregisterCommandGenerator	mac	anchor	66	covered	own-class
+0092A5ED	decompiled	cHolderD5::MatchText	cGZCommandParameterSet::CompareParameterString	mac	anchor	215	covered	own-class
+0092A704	decompiled	cHolderF83::Del	cGZStringCommandGenerator::~	mac	aligned	28	covered	own-class
+0092A720	decompiled	cJoinF83::Build	cGZStringCommandGenerator::ConvertCommandToString	mac	anchor	240	covered	own-class
+0092A810	decompiled	cJoinF83::Join	cGZStringCommandGenerator::ConvertCommandOutputToString	mac	anchor	160	covered	own-class
+0092A8B0	decompiled	cLazyF83::Create	cGZMessage2CommandDispatcher::Init	mac	anchor	210	covered	own-class
+0092A982	decompiled	cLazy2F83::Create	cGZCommandServer::Init	mac	anchor	118	covered	own-class
+0092AA4A	decompiled	cTokF83::Parse	cGZCommandServer::GetCommandIDFromCommandString	mac	anchor	142	covered	own-class
+0092AAD8	decompiled	cKeysF83::CollectKeys	cGZCommandServer::EnumerateCommands	mac	anchor	51	covered	own-class
+0092AB0B	decompiled	cNotifyF83::AddObserver	cGZCommandServer::RegisterCommandGenerator	mac	anchor	94	covered	own-class
+0092ABEB	decompiled	cOwner::Func	cGZCommandParameterSet::SetParameter	mac	anchor	27	covered	own-class
+0092AD10	decompiled	cRegF83::SetLocalName	cGZCommandServer::RegisterCommandParameterInfo	mac	anchor	120	covered	own-class
+0092AD88	decompiled	cRegF83::Unregister	cGZCommandServer::UnregisterCommand	mac	anchor	65	covered	own-class
+0092B075	decompiled	cRegF83::Register	cGZCommandServer::RegisterCommand	mac	anchor	196	covered	own-class
+0092B139	fndb	cSpecLoader191::Load	cGZStringCommandGenerator::ConvertStringToCommand	mac	anchor	290	draft	own-class
+0092B33A	decompiled	cFlagF83::Ret1	cGZUIScriptService::ScriptLiteral;cGZWinDlg::GZOnKeyUp;cHitChannel::CopyAllRegisters;cHitControlGroup::SetEffectsLevel;cHitControlGroup::SetEffectsType;cPropertySetUint32XmlReader::HandleInternalEntityReference;cRZNullOStream::SetVoid	mac	aligned	5	covered	own-class
+0092BC5E	decompiled	cRZNullOStream::SDel	cRZNullOStream::~	mac	anchor	34	covered	known-class
+0092BC97	decompiled	cRZNullIStream::SDel	cRZNullIStream::~	mac	anchor (paired in a round)	34	covered	known-class
+0092D6CC	decompiled	cGZMessageQueue2::RemoveLastFound	cGZMessageQueue2::RemoveFirstFound	mac	anchor (paired in a round)	94	covered	known-class
+0092D7E6	decompiled	cGZMessageQueue2::RemoveLastFound	cGZMessageQueue2::RemoveAllFound	mac	anchor (paired in a round)	92	covered	known-class
+0092D842	decompiled	cGZMessageQueue2::RemoveAllFound	cGZMessageQueue2::RemoveLastFound	mac	anchor (paired in a round)	95	covered	known-class
+0092EC14	decompiled	cGZMessageQueue::GetAnywhereType	cGZWinCombo::GetLineInput	mac	anchor	5	covered	known-class
+0093057F	decompiled	cRZPoolAllocator::Alloc	cGZDefaultAllocator::Allocate	mac	anchor	10	covered	own-class
+00930589	decompiled	cRZPoolAllocator::Free	cGZDefaultAllocator::Deallocate	mac	anchor	10	covered	own-class
+00930593	decompiled	cRZPoolAllocator::Realloc	cGZDefaultAllocator::Reallocate	mac	anchor	10	covered	own-class
+0093294A	decompiled	cRZCallbackTimer::SetPeriod	cRZCallbackTimer::SetResolution	mac	anchor (paired in a round)	86	covered	known-class
+009329A0	decompiled	cRZCallbackTimer::GetPeriod	cGZWinScrollbar2::GetVisibleRange;cRZCallbackTimer::GetResolution	mac	aligned	14	covered	known-class
+009329AE	decompiled	cRZCallbackTimer::SetInterval	cRZCallbackTimer::SetPeriod	mac	anchor	86	covered	known-class
+00932A04	decompiled	cRZCallbackTimer::GetInterval	cGZWinScrollbar2::GetPageOverlapRange;cRZCallbackTimer::GetPeriod	mac	aligned	14	covered	known-class
+00932B83	decompiled	cRZCallbackTimer::IsRunning	cRZSystemService::IsServiceRunning	mac	anchor	4	covered	known-class
+00932CB8	decompiled	cRZCallbackTimer::Start	cRZCallbackTimer::StartPeriodic	mac	anchor (paired in a round)	105	covered	known-class
+00933E24	decompiled	cF99LogIfX::ClearBackends	cService::RemoveAllOutputBackEnds	mac	anchor	39	covered	own-class
+00933FAA	decompiled	cF99LogIfX::Dump	cService::DumpOutputLevels	mac	anchor	304	covered	own-class
+0093422F	decompiled	cF99LogIfX::FindBackend	cService::GetOutputBackEnd	mac	anchor	154	covered	own-class
+00934E3B	decompiled	cF99LogIfZ::RemoveBackend	cService::RemoveOutputBackEnd	mac	anchor	202	covered	own-class
+00934F05	decompiled	cF99LogPrim::Flush	cService::OnTick	mac	anchor	131	covered	own-class
+00935042	decompiled	cF99LogIfY::SetLevel	cService::SetOutputLevel	mac	anchor	262	covered	own-class
+00935148	decompiled	cF99LogIfZ::LogG	cService::Output	mac	anchor	112	covered	own-class
+009351B8	decompiled	cF99LogIfZ::LogL	cService::OutputLevel	mac	anchor	112	covered	own-class
+00936249	decompiled	cSndConfig::GetString	cHitIniFile::ReadEntry	mac	anchor	5	covered	own-class
+00936386	decompiled	cSndConfig::GetString	cHitIniFile::ReadEntry	mac	anchor	8	covered	own-class
+009364A1	decompiled	cSndConfig::SetPath	cHitIniFile::SetFilename	mac	anchor	61	covered	own-class
+0093756A	fndb	cSndConfigD5::Load	cHitIniFile::EnumDefaultEntries	mac	anchor	581	draft	own-class
+009377AF	decompiled	cAdRel7::CopyRec	cHitPropertySetTrackResource::SetKey	mac	anchor	26	covered	own-class
+009377F8	decompiled	cSndNotifier::SetNotify	cHitMan::SetTrackFlowErrorHandler	mac	anchor	13	covered	own-class
+00937805	decompiled	cSndNotifier::CallNotify	cHitMan::HandleTrackFlowError	mac	anchor	19	covered	own-class
+00937875	decompiled	cCallA8::Call	cHitMan::Pause	mac	anchor	11	covered	own-class
+009378BC	decompiled	cStubs::False3	cGZDBSegmentDirectoryFiles::DoWriteRecord;cGZDBSegmentPackedFile::ReallocateSpace;cGZWinMgrBase::GetGZMsgBoxCMDID;cGZWinMgrBase::SetGZMsgBoxCMDID;cHitControlGroup::Play;cHitControlGroup::RegisterVal;cHitControlGroup::SetRegisterVal;cHitControlGroup::SetSoundFile;cHitControlGroup::SetVelocity;cHitTrackPlayer::SetSoundFile	mac	aligned	5	covered	own-class
+009378C1	decompiled	cSndRefObject::SetFlag10	cGZPersistResource::SetGroup;cHitControlGroup::SetVolume	mac	aligned	12	covered	own-class
+0093793F	decompiled	cS937::Enum	cHitMan::UpdateView	mac	anchor	26	covered	own-class
+00937959	decompiled	cSndHolder::ForwardSlot3	cHitMan::GetSourceDataField	mac	anchor	8	covered	own-class
+00937961	decompiled	cSndHolder::SetObject	cHitMan::RegisterSourceDataRequestHandler	mac	anchor	17	covered	own-class
+00937972	decompiled	cSndHolder::SetInfo	cHitMan::AddToControlGroup	mac	anchor	50	covered	own-class
+009379A4	decompiled	cS937::ResBase	cHitMan::TrackDataEntryPoint	mac	anchor	75	covered	own-class
+00937BA5	decompiled	cS937::GetProp	cHitMan::GetRegisterVal	mac	anchor	45	covered	own-class
+00937BD2	decompiled	cS937::SetProp	cHitMan::SetRegisterVal	mac	anchor	46	covered	own-class
+00937C00	decompiled	cS937::FindObj	cHitMan::GetTrackDataBlockAndOffset	mac	anchor	84	covered	own-class
+00937D6C	decompiled	cS937::RemoveItem	cHitMan::FreeChannel	mac	anchor	59	covered	own-class
+00937DA7	decompiled	cS937::MaxValue	cHitMan::DuckMapMaxPri	mac	anchor	37	covered	own-class
+00937DCC	decompiled	cS937::RemoveRef	cHitMan::RemoveTrackDataBlock	mac	anchor	54	covered	own-class
+00937E02	decompiled	cS937::NthValue	cHitMan::GetSemAt	mac	anchor	32	covered	own-class
+009380E3	decompiled	cS937::Lookup	cHitMan::GetSequenceGroupSnd	mac	anchor	53	covered	own-class
+00938118	decompiled	cS937::Post7B	cHitMan::GetHitList	mac	anchor	140	covered	own-class
+009381A4	decompiled	cF99Disp::DispatchB	cHitMan::FindDBSegment	mac	anchor	48	covered	own-class
+009381D4	decompiled	cF99Disp::DispatchA	cHitMan::GetSem	mac	anchor	45	covered	own-class
+00938492	decompiled	cS937::ClearSet	cHitMan::DuckMapRemoveAll	mac	anchor	47	covered	own-class
+009384C1	fndb	cS937::AddListener	cHitMan::RegisterTrackDataBlock	mac	anchor	102	covered	own-class
+00938527	decompiled	cF99Strm::Insert	cHitControlGroup::AddTrack	mac	anchor	25	covered	own-class
+00938540	decompiled	cF99Disp::EraseB	cHitMan::RemoveDBSegment	mac	anchor	39	covered	own-class
+00938567	decompiled	cF99Disp::EraseA	cHitMan::RemoveSem	mac	anchor	42	covered	own-class
+00938783	decompiled	cStubs::ReturnOne	cHitControlGroup::GetPosition	mac	anchor (paired in a round)	6	covered	own-class
+00938789	decompiled	cStubs::False4	cGZWinGrid::DeleteCell;cHitControlGroup::FadeVolume;cHitControlGroup::Update;cHitTrackPlayer::FadeVolume;cHitTrackPlayer::UpdateArgs	mac	aligned	5	covered	own-class
+0093878E	decompiled	cStubs::False1	cGZDBSDFRecord::SetSize;cGZPersistDBSegmentMultiPackedFiles::DoDeleteRecord;cGZSndSegmentWavDataSource::GetPath;cGZSndSegmentWavDataSource::SetPath;cGZSndSys::OnTick;cGZWinOptGrp::LayoutH;cGZWinOptGrp::LayoutW;cHitControlGroup::SetCompletionNotification;cHitControlGroup::SetFrequency;cHitControlGroup::SetMaximumDistance;cHitControlGroup::SetMinimumDistance;cHitControlGroup::SetPitch;cHitList::Add;cHitPropertySetTrackResource::DebugClassTag;cHitPropertySetTrackResource::DebugInstanceTag;cHitPropertySetTrackResource::DebugTypeTag;cRZWinKeyAcceleratorRes::SerialWrite	mac	aligned	5	covered	own-class
+00938793	decompiled	cStubs::False6	cHitControlGroup::SetAll	mac	anchor (paired in a round)	5	covered	own-class
+00938798	decompiled	cF99Strm2::CopyName	cHitControlGroup::SetName	mac	anchor	17	covered	own-class
+009387A9	decompiled	cF99Strm2::ExportName	cHitControlGroup::GetName	mac	anchor (paired in a round)	20	covered	own-class
+009387CD	decompiled	cF99Strm::Del	cHitControlGroup::~	mac	anchor (paired in a round)	28	covered	own-class
+0093880A	fndb	cSndMgr2D5::FindOrLoadTrack	cHitMan::LoadHitFile	mac	anchor	405	draft	own-class
+00938A26	decompiled	cS937::SetAd	cHitMan::SetSequenceGroupSnd	mac	anchor	27	covered	own-class
+00938A41	decompiled	cS937::SetPers	cHitMan::DuckMapSetSndobPri	mac	anchor	133	covered	own-class
+00938AC6	decompiled	cS937::GetPers	cHitMan::DuckMapSndobPri	mac	anchor	42	covered	own-class
+00938AF0	decompiled	cS937::GetItem	cHitMan::ControlGroup	mac	anchor	96	covered	own-class
+00938B50	decompiled	cS937::SetSeg	cHitMan::AddDBSegment	mac	anchor	30	covered	own-class
+00938B6E	fndb	cS937::AddToList	cHitMan::AddTypeToGroupAssociation	mac	anchor	131	near	own-class
+00938BF1	decompiled	cS937::AddAd	cHitMan::RegisterSem	mac	anchor	54	covered	own-class
+00938CC5	decompiled	cTypeTable::GetName	cHitTrackDataBlock::GetFilename	mac	anchor	18	covered	own-class
+00938CD7	decompiled	cTypeTable::SetInfo	cHitTrackDataBlock::SetDataBlock	mac	anchor	19	covered	own-class
+00938D26	decompiled	cTypeTable::Lookup	cHitTrackDataBlock::GetEntryPointOffset	mac	anchor	35	covered	own-class
+00938D49	decompiled	cTypeTable::Store	cHitTrackDataBlock::AddEntryPoint	mac	anchor	24	covered	own-class
+0093906D	fndb	cFilterOwner::RemoveByName	cHitMan::UnloadHitFile	mac	anchor	435	draft	own-class
+00939792	decompiled	cStubs::GetBefore14	cHitPropertySetTrackResource::GetRefCount	mac	anchor	4	covered	own-class
+0093998F	decompiled	cStubs::GetByte5	cHitMan::IsPaused	mac	anchor	4	covered	own-class
+00939993	decompiled	cS937::RandRange	cHitMan::Random	mac	anchor	24	covered	own-class
+00939D62	decompiled	cSubD5::CloneB	cHitPropertySetTrackResource::CreatePrivateCopy	mac	anchor	63	covered	own-class
+0093A8BA	decompiled	cSndTrack::Play3	cHitTrackPlayer::Play	mac	anchor	17	covered	own-class
+0093AA6F	decompiled	cSndTrack::SetFlagC4	cHitTrackPlayer::SetErrorCondition	mac	anchor	8	covered	own-class
+0093AA77	decompiled	cSndTrack::GetFlagC4	cHitTrackPlayer::GetErrorCondition	mac	anchor	7	covered	own-class
+0093AC5D	decompiled	cSndTrack::ClearPlayer	cHitTrackPlayer::Shutdown	mac	anchor	42	covered	own-class
+0093AC87	decompiled	cSndTrack::ForwardQI1	cHitTrackPlayer::GetTrackDef	mac	anchor	22	covered	own-class
+0093AC9D	decompiled	cSndTrack::SetPersistA	cHitTrackPlayer::SetHitList	mac	anchor	20	covered	own-class
+0093ACB1	decompiled	cSndTrack::ForwardQI2	cHitTrackPlayer::GetHitList	mac	anchor	37	covered	own-class
+0093ACD6	decompiled	cSndTrack::GetRatio	cHitTrackPlayer::CompletionTime	mac	anchor	212	covered	own-class
+0093AF0D	decompiled	cSndTrack::SetPan	cHitTrackPlayer::SetFrequency	mac	anchor	52	covered	own-class
+0093AF5D	decompiled	cSndTrack::PausePlayer	cHitTrackPlayer::Unload	mac	anchor	22	covered	own-class
+0093AFEE	decompiled	cSndTrack::Forward43	cHitTrackPlayer::IsPlaying	mac	anchor	48	covered	own-class
+0093B01E	decompiled	cSndTrack::SetLooping	cHitTrackPlayer::Pause	mac	anchor	109	covered	own-class
+0093B08B	decompiled	cSndTrack::ClearLooping	cHitTrackPlayer::Unpause	mac	anchor	125	covered	own-class
+0093B108	decompiled	cSndTrack::Forward41	cHitTrackPlayer::Stop	mac	anchor	248	covered	own-class
+0093B36F	decompiled	cSndTrack::SetFloatProperty	cHitTrackPlayer::SetRegisterFloat	mac	anchor	274	covered	own-class
+0093BBF0	decompiled	cSndTrack::Forward42	cHitTrackPlayer::Kill	mac	anchor	278	covered	own-class
+0093DF4C	decompiled	cSndTrack::Update	cHitTrackPlayer::HandleTimerCallback	mac	anchor	403	covered	own-class
+0093E449	decompiled	cSndTrack::SetPlayerState	cHitTrackPlayer::SetID	mac	anchor	10	covered	own-class
+0093E471	decompiled	cSndTrack::GetPlayerPosition	cHitTrackPlayer::GetOriginalFrequency	mac	anchor	11	covered	own-class
+0093E47C	decompiled	cStubs::Nop3	cGZPersistSurveyorWriter::WriteBoolArray;cGZPersistSurveyorWriter::WriteFloat32Array;cGZPersistSurveyorWriter::WriteFloat64;cGZPersistSurveyorWriter::WriteFloat64Array;cGZPersistSurveyorWriter::WriteSint16Array;cGZPersistSurveyorWriter::WriteSint32Array;cGZPersistSurveyorWriter::WriteSint8Array;cGZPersistSurveyorWriter::WriteUint16Array;cGZPersistSurveyorWriter::WriteUint32Array;cGZPersistSurveyorWriter::WriteUint8Array;cHitControlGroup::GetVelocity;cHitControlGroup::SetPosition	mac	aligned	3	covered	own-class
+0093E47F	decompiled	cStubs::Nop6	cHitControlGroup::GetAll	mac	anchor (paired in a round)	3	covered	own-class
+0093E482	decompiled	cSndTrack::IsPlayerPaused	cHitTrackPlayer::IsLoaded	mac	anchor	9	covered	own-class
+0093E48B	decompiled	cSndTrack::IsLooping	cHitTrackPlayer::IsPaused	mac	anchor	9	covered	own-class
+0093E4B2	decompiled	cSndTrack::SetProperty17	cHitTrackPlayer::HasRegisterVal	mac	anchor	19	covered	own-class
+0093E4C5	decompiled	cSndTrack::GetPitch	cHitTrackPlayer::GetPan	mac	anchor	11	covered	own-class
+0093E4D0	decompiled	cSndTrack::SetPitch	cHitTrackPlayer::SetPan	mac	anchor	19	covered	own-class
+0093E4E3	decompiled	cSndTrack::SetProperty19	cHitTrackPlayer::ClearRegisterVal	mac	anchor	19	covered	own-class
+0093E4F6	decompiled	cSndTrack::SetProperty1A	cHitTrackPlayer::GetRegisterVal	mac	anchor	19	covered	own-class
+0093E51A	decompiled	cSndTrack::GetPan	cHitTrackPlayer::GetFrequency	mac	anchor	11	covered	own-class
+0093FF1B	decompiled	cAdSnd40d::Del	cHitResourceFactory::~	mac	anchor	29	covered	own-class
+0093FF38	decompiled	cAdRef::DecSlot7	cHitResourceFactory::Release	mac	anchor	18	covered	own-class
+009404C2	os4names	cHitList::SetWindow	cHitList::SetCriterion	mac	anchor (paired in a round)	16	covered	known-class
+00940512	decompiled	cPropTriple::GetTriple	cHitPropertySetTrackResource::GetKey	mac	anchor	24	covered	own-class
+0094052A	decompiled	cPropTriple::SetA	cHitPropertySetTrackResource::SetType	mac	anchor	12	covered	own-class
+00940536	decompiled	cPropC::SetC	cGZPersistResource::SetType;cHitPropertySetTrackResource::SetInstance	mac	anchor	12	covered	own-class
+00940649	decompiled	cSndStringValue::Compare	AnyString::CompareTo	mac	aligned	21	covered	own-class
+0094067A	winmac	cRZMessage2Standard::GetData1	cHitList::NumItems	mac	anchor (paired in a round)	27	covered	known-class
+00940DFF	decompiled	cMapEmb::Method	cHitPropertySetTrackResource::Read	mac	anchor	93	covered	own-class
+00940E5C	decompiled	cSndPropsF113::Dump	cHitPropertySetTrackResource::Write_OldFormat	mac	anchor	2010	covered	own-class
+00941930	fndb	cSndPropLoaderD21::Load	cHitPropertySetTrackResource::ReadLegacyFormat	mac	anchor	3186	near	own-class
+009425A2	fndb	cPropAdderD5::AddProperty	cPropertySetUint32XmlReader::HandleEndElement	mac	anchor	713	rough	own-class
+0094397E	os4names	cHitList::Clear	cHitList::RemoveAll	mac	anchor (paired in a round)	23	covered	known-class
+00943A9B	os4names	cHitList::GetAt	cHitList::SetValueByIndex	mac	anchor (paired in a round)	108	covered	known-class
+00943B07	winmac	cRZMessage2Standard::GetData2	cHitList::SetValueByIndex	mac	anchor (paired in a round)	106	covered	known-class
+00943B71	os4names	cHitList::EraseAt	cHitList::RemoveByIndex	mac	anchor (paired in a round)	116	covered	known-class
+00943CF2	winmac	cGZSndEventStd::GetVoid3	cHitList::WriteResource	mac	anchor	202	covered	known-class
+00945E47	winmac	cFreshCell::SetSndId	cGZWinOptGrp::SetBtnCLSID;cHitPropertySetTrackResource::SetGroup	mac	aligned	12	covered	known-class
+00945E70	winmac	cFreshCell::SetVolume	cFreshCellPlayer::SetCell	mac	anchor	12	covered	known-class
+00945ED0	winmac	cFreshCell::SetLoopLength	NetworkFileCache::SetFileCacheSize	mac	anchor	12	covered	known-class
+00945EDC	winmac	cFreshCell::SetQuantize	NetworkFileCache::SetRAMCacheSize	mac	anchor	12	covered	known-class
+0094C30E	decompiled	cHost::GetNameService	cGZLegacyControl::GetControlVocabulary	mac	anchor	6	covered	own-class
+0094C314	decompiled	cHost::SetFlag	cGZLegacyControl::SetOwnControl	mac	anchor	10	covered	own-class
+0094C31E	decompiled	cHost::SetProvider	cGZLegacyControl::SetParent	mac	anchor	87	covered	own-class
+0094C375	decompiled	cHost::SetR10	cGZLegacyControl::UseWinProc	mac	anchor	44	covered	own-class
+0094C3A1	decompiled	cHost::SetR8	cGZLegacyControl::ForceControl	mac	anchor	44	covered	own-class
+0094C3CD	decompiled	cForward::Fwd63	cGZLegacyControl::GetID	mac	anchor	20	covered	own-class
+0094C3E1	decompiled	cForward::Fwd64	cGZLegacyControl::SetID	mac	anchor	20	covered	own-class
+0094C761	decompiled	cHostF72::Deleting	cGZLegacyControl::~	mac	anchor	28	covered	own-class
+00957A9B	decompiled	cHostF72::Create	cGZLegacyControl::SetParameters	mac	anchor	493	covered	own-class
+0096638D	fndb	cDumpHost::CreateDump	cGZLegacyControl::GetScriptFragment	mac	anchor	82	match	own-class
+009667B3	decompiled	cSndSystem::SetName	cGZSndSys::SetDataDirectory	mac	anchor	23	covered	own-class
+00966919	decompiled	cSndSystem::GetVolume	cGZSndSys::GetMasterVolume	mac	anchor	7	covered	own-class
+00966920	decompiled	cSndSystem::EnableForward	cGZSndSys::EnableUpdates	mac	anchor	7	covered	own-class
+00966927	decompiled	cSndSystem::DisableForward	cGZSndSys::DisableUpdates	mac	anchor	7	covered	own-class
+0096693E	decompiled	cSndSystem::GetFaderState	cGZSndSys::GetSoundSystemThreadId	mac	anchor	24	covered	own-class
+009669BE	decompiled	cSndSystem::QuerySound	cGZSndSys::FindPlayingGZSnd	mac	anchor	53	covered	own-class
+009669F3	decompiled	cSndSystem::HasSound	cGZSndSys::IsSndPlaying	mac	anchor	40	covered	own-class
+00966A95	decompiled	cSndSystem::SubmitSound	cGZSndSys::PostEvent	mac	anchor	29	covered	own-class
+00966AB2	decompiled	cSndSystem::Svc11	cGZSndSys::DoEvent	mac	aligned	163	covered	own-class
+00966B55	decompiled	cSndSystem::Svc10	cGZSndSys::DoEvent	mac	anchor (paired in a round)	192	covered	own-class
+00966C15	decompiled	cSndSystem::Svc09	cGZSndSys::DoEvent	mac	aligned	109	covered	own-class
+00966E8C	decompiled	cSndSystem::CreateSound2	cGZSndSys::EventCreate	mac	anchor	81	covered	own-class
+00966F31	decompiled	cSndSystem::GetObjectD8Ref	cGZSndSys::GetSndPropertyCache	mac	anchor (paired in a round)	50	covered	own-class
+00966F63	decompiled	cSndSystem::GetObjectDCRef	cGZSndSys::GetSndInstanceCache	mac	anchor (paired in a round)	50	covered	own-class
+00966F95	decompiled	cSndSystem::HasChild	cGZSndSys::IsRegisteredRenderer	mac	anchor	68	covered	own-class
+00966FD9	decompiled	cSndSystem::NotifyChildren	cGZSndSys::CommitDeferredSettings	mac	anchor	125	covered	own-class
+009675DF	decompiled	cSndSystem::ApplyVolume	cGZSndSys::SetMasterVolume	mac	anchor	98	covered	own-class
+00967641	decompiled	cSndSystem::ForEachTarget	cGZSndSys::EnumerateTargets	mac	anchor	145	covered	own-class
+009676D2	decompiled	cSndSystem::GetUnknownC0	cGZDBSegmentPackedFile::GetFileStartingOffset;cGZSndSys::GetNumExtensionDefaultDataSourceClassIdMappings	mac	anchor	7	covered	own-class
+00967819	decompiled	cSndSystem::RemoveChild	cGZSndSys::UnregisterRenderer	mac	anchor	108	covered	own-class
+009679AD	decompiled	cSndSystem::Dispatch	cGZSndSys::DoEvent	mac	anchor	286	covered	own-class
+00967ACB	decompiled	cSndSystem::GetSection	cGZSndSys::GetExtensionDefaultDataSourceClassIdMappingClassId	mac	anchor	57	covered	own-class
+00967B1A	decompiled	cSndSystem::GetChildCount	cGZSndSys::NumRenderers	mac	anchor	20	covered	own-class
+00967BA1	decompiled	cSndSystem::StopAll	cGZSndSys::Panic	mac	anchor	333	covered	own-class
+00967CEE	decompiled	cSndSystem::AddChild	cGZSndSys::RegisterRenderer	mac	anchor	115	covered	own-class
+00967D61	decompiled	cSndSystem::AddSink	cGZSndSys::AddToMainlineReleaseList	mac	anchor	115	covered	own-class
+00967DD4	fndb	cSndSystem::AddTarget	cGZSndSys::RegisterTarget	mac	anchor	123	near	own-class
+00967E4F	decompiled	cSndSystem::RemoveTarget	cGZSndSys::UnregisterTarget	mac	anchor	171	covered	own-class
+00967EFA	decompiled	cSndSystem::AddHandler	cGZSndSys::RegisterEventHandler	mac	anchor	108	covered	own-class
+00967F66	decompiled	cSndSystem::RemoveHandler	cGZSndSys::UnregisterEventHandler	mac	anchor	126	covered	own-class
+0096818B	decompiled	cSndSystem::NextConfigName	cGZSndSys::GetExtensionDefaultDataSourceClassIdMappingExtension	mac	anchor	111	covered	own-class
+00968303	decompiled	cSndSystem::GetListenerInterface	cGZSndSys::AsIGZSnd3DListener;cHitTrackPlayer::AsIGZSnd	mac	aligned	12	covered	own-class
+0096830F	decompiled	cSndSystem::GetEnvironmentInterface	cGZSndSys::AsIGZSnd3DListenerEx	mac	anchor	12	covered	own-class
+0096831B	decompiled	cSndSystem::GetFlag3D	cFreshCellPlayer::GetHeadRelative;cGZSndSys::GetInitFlag	mac	aligned	4	covered	own-class
+00968329	decompiled	cSndSystem::GetFlag3C	cGZSndSys::GetEnabledFlag	mac	anchor	4	covered	own-class
+0096832D	decompiled	cSndSystem::SetFlag3C	cGZSndSys::SetEnabledFlag	mac	anchor	10	covered	own-class
+00968337	decompiled	cSndSystem::GetLock	cGZSndSys::GetCriticalSection	mac	anchor	4	covered	own-class
+00968345	decompiled	cSndSystem::SetFlag121	cGZSndSys::SetTestMode	mac	anchor	13	covered	own-class
+00968352	decompiled	cSndSystem::GetFlag121	cGZSndSys::GetTestMode	mac	anchor	7	covered	own-class
+009683A1	decompiled	cSndSystem::GetEnvironmentInterface	cGZSndSys::AsIGZSnd3DListenerEx	mac	anchor	8	covered	own-class
+009683D9	decompiled	cSndSystem::GetObjectD8	cGZSndSys::GetSndPropertyCache	mac	anchor (paired in a round)	7	covered	own-class
+009683E0	decompiled	cSndSystem::GetObjectDC	cGZSndSys::GetSndInstanceCache;cGZWinGrid::GetFlags;cGZWinOutline::GetFlags	mac	aligned	7	covered	own-class
+009686B6	decompiled	cSndSystem::GetConfig	cGZSndSys::GetExtensionDefaultDataSourceClassId	mac	anchor	181	covered	own-class
+009689E9	decompiled	cSndSystem::SetConfig	cGZSndSys::SetExtensionDefaultDataSourceClassId	mac	anchor	180	covered	own-class
+00968B2C	os4names	cGZSndMgr::SystemSndAutoPlay	cGZSndMgr::SndAutoPlay	mac	aligned	15	covered	known-class
+0096A972	decompiled	cMsgHandlerR::Handle	cGZSndDefaultEventHandler::DoEvent	mac	anchor	676	covered	own-class
+0096BBA1	decompiled	cStmBuf::Release44	cGZSndSegmentWavDataSource::Shutdown	mac	anchor (paired in a round)	35	covered	own-class
+0096BBC4	decompiled	cStmBuf::Acquire	cGZSndSegmentWavDataSource::Lock	mac	anchor (paired in a round)	49	covered	own-class
+0096BBF5	decompiled	cStmBuf::Unacquire	cGZSndSegmentWavDataSource::Unlock	mac	anchor (paired in a round)	25	covered	own-class
+0096BC0E	decompiled	cStmBuf::SetValue28	cGZSndSegmentWavDataSource::SetPosition	mac	anchor (paired in a round)	12	covered	own-class
+0096BC1A	decompiled	cStmX::IsReady	cGZSndSegmentWavDataSource::DataIsValid	mac	anchor (paired in a round)	50	covered	own-class
+0096BC4C	decompiled	cStmX::SetReady	cGZSndSegmentWavDataSource::SetDataIsValid	mac	anchor (paired in a round)	16	covered	own-class
+0096BC7F	decompiled	cStmX::GetTriple	cGZSndSegmentWavDataSource::GetKey	mac	anchor (paired in a round)	26	covered	own-class
+0096BC99	decompiled	cStmX::IsOpened	cGZSndSegmentWavDataSource::IsOpen	mac	anchor (paired in a round)	4	covered	own-class
+0096BC9D	decompiled	cStmX::BlobPtr	cGZSndSegmentWavDataSource::GetWaveFormat	mac	anchor (paired in a round)	4	covered	own-class
+0096BCA1	decompiled	cStmX::Rewind	cGZSndSegmentWavDataSource::ReadReset	mac	anchor (paired in a round)	20	covered	own-class
+0096BCB5	decompiled	cStmX::Read	cGZSndSegmentWavDataSource::ReadPart	mac	anchor (paired in a round)	89	covered	own-class
+0096BE03	decompiled	cStmX::v7	cGZSndSegmentWavDataSource::Open	mac	anchor	220	covered	own-class
+0096C061	decompiled	cSndSystem::GetSoundPath	cGZSndSys::DataDirectory	mac	anchor	4	covered	own-class
+0096C3CB	decompiled	cStmC::SetValue50	NetworkFileCache::SetDefaultExpirationTime	mac	anchor	12	covered	own-class
+0096E960	decompiled	cPieShape::Draw	cGZPersistSurveyorWriter::WriteBool;cGZPersistSurveyorWriter::WriteFloat32;cGZPersistSurveyorWriter::WriteSint16;cGZPersistSurveyorWriter::WriteSint32;cGZPersistSurveyorWriter::WriteSint8;cGZPersistSurveyorWriter::WriteString;cGZPersistSurveyorWriter::WriteUint16;cGZPersistSurveyorWriter::WriteUint32;cGZPersistSurveyorWriter::WriteUint8;cGZWinMgrBase::SetCursorPosition;cRZDate::NameOfDayString;cRZDate::NameOfMonthString	mac	aligned	3	covered	own-class
+0096E980	decompiled	cGZDBSegmentPackedFile::GetPath	cGZDBSegmentPackedFile::SetPath	mac	anchor	26	covered	known-class
+0096EB78	decompiled	cGZDBWriteRecordPackedFile::WriteRecordToParent	cGZPersistDBSerialRecord::SetFieldVoid	mac	anchor	260	covered	known-class
+0096F3ED	decompiled	cGZDBSegmentPackedFile::DoCloseRecord	cGZDBSegmentPackedFile::DoAbortRecord	mac	anchor	167	covered	known-class
+0096F70F	decompiled	cGZDBWriteRecordPackedFile::DoPostClose	cGZPersistDBSerialRecord::SetVoid	mac	aligned	106	covered	known-class
+0096FFE3	decompiled	cGZDBSegmentPackedFile::GetCompressedRecordSize	cGZDBSegmentPackedFile::GetCompressedRecordLength	mac	anchor	77	covered	known-class
+0097017B	decompiled	cDirFiles::Init	cGZDBSegmentDirectoryFiles::Shutdown;cGZDBSegmentPackedFile::Shutdown	mac	aligned	8	covered	own-class
+00970183	decompiled	cGZDBSegmentPackedFile::Shutdown	cGZDBSegmentPackedFile::Open	mac	aligned	8	covered	known-class
+00970193	decompiled	cGZDBSegmentPackedFile::Flush	cGZDBSegmentPackedFile::GetPath	mac	anchor	106	covered	known-class
+0097060C	decompiled	cGZDBSegmentPackedFile::DoReadRecordFile	cGZDBSegmentPackedFile::DoReadRecord	mac	anchor	387	covered	known-class
+009710F2	decompiled	cGZDBSegmentPackedFile::Close	cGZDBSegmentPackedFile::Flush	mac	aligned	134	covered	known-class
+00971CC7	fndb	cGZDBSegmentPackedFile::DoWriteRecordFile	cGZDBSegmentPackedFile::DoWriteRecord	mac	anchor	795	draft	known-class
+00972A17	decompiled	cGZDBSegmentPackedFile::Open	cGZDBSegmentPackedFile::IsOpen	mac	anchor (paired in a round)	314	covered	known-class
+0097553B	winmac	cGZPersistResourceFactory::CreateInstance	cIGZPersistResourceFactory::CreateInstance_2	method	added	20	covered	known-class
+0097573A	os4names	cGZPersistDBSegment::GetRecordSize	cIGZPersistDBSegment::TestForRecord	method		52	covered	known-class
+009757A0	os4names	cGZPersistDBSegment::CreateNewRecord	cIGZPersistDBSegment::OpenRecord	method		58	covered	known-class
+009757DA	os4names	cGZPersistDBSegment::CloseRecord	cIGZPersistDBSegment::CreateNewRecord	method		55	covered	known-class
+00975811	os4names	cGZPersistDBSegment::AbortRecord	cIGZPersistDBSegment::CloseRecord_2	method		52	covered	known-class
+00975867	os4names	cGZPersistDBSegment::DeleteRecord	cIGZPersistDBSegment::AbortRecord_2	method		52	covered	known-class
+009758BD	os4names	cGZPersistDBSegment::ReadRecord	cIGZPersistDBSegment::DeleteRecord	method		52	covered	known-class
+009758F1	os4names	cGZPersistDBSegment::WriteRecord	cIGZPersistDBSegment::ReadRecord	method		56	covered	known-class
+00975929	os4names	cGZDBSegmentDirectoryFiles::Init	cIGZPersistDBSegment::WriteRecord	method		58	covered	known-class
+00975977	os4names	cGZPersistDBSegment::Unlock	cIGZPersistDBSegment::Lock	method		11	covered	known-class
+00975982	os4names	cGZDBSegmentDirectoryFiles::GetSegmentID	cIGZPersistDBSegment::Unlock	method		11	covered	known-class
+00979312	decompiled	cDirFiles::SetSegmentID	cGZDBSegmentDirectoryFiles::GetRecordCount	mac	anchor	25	covered	own-class
+00979912	decompiled	cDirFiles::GetPath	cGZDBSegmentDirectoryFiles::SetPath	mac	anchor	26	covered	own-class
+00979A82	decompiled	cDirFiles::GetResourceKeyList	cGZPersistDBSegment::TestForRecord	mac	anchor	80	covered	own-class
+00979B8B	decompiled	cExtMap::GetTypeFromExtension	cGZRESIDtoExtensionMap::ExtensionToRESID	mac	anchor	150	covered	own-class
+00979C21	decompiled	cExtMap::GetExtension	cGZRESIDtoExtensionMap::RESIDToExtension	mac	anchor	57	covered	own-class
+00979C5A	decompiled	cExtMap::Assign	cGZRESIDtoExtensionMap::Copy	mac	anchor	55	covered	own-class
+0097B283	decompiled	cDirFiles::Close	cGZDBSegmentDirectoryFiles::Flush	mac	anchor	68	covered	own-class
+0097B2C7	decompiled	cExtMap::Clear	cGZRESIDtoExtensionMap::EraseAll	mac	anchor	8	covered	own-class
+0097B4C5	decompiled	cDirFiles::GetPath	cGZDBSegmentDirectoryFiles::SetPath	mac	anchor	8	covered	own-class
+0097B4CD	decompiled	cDirFiles::SetPath	cGZPersistDBSegment::Lock	mac	anchor	8	covered	own-class
+0097D675	decompiled	cGZImageConv2::Save	cGZBufferResource::SaveToSerialRecord	mac	anchor	100	covered	own-class
+0097D6D9	decompiled	cGZImageConv2::Load	cGZBufferResource::LoadFromSerialRecord	mac	anchor	346	covered	own-class
+0097EE9C	decompiled	cGZPropertyTextIO::ReadKey	cSLTokenSerialRecordIO_Text::Read	mac	anchor (paired in a round)	79	covered	own-class
+0097EEEB	decompiled	cGZPropertyTextIO::WriteKey	cSLTokenSerialRecordIO_Text::Write	mac	anchor (paired in a round)	74	covered	own-class
+0097EFC3	decompiled	cGZPropertyFile::GetRecordKey	cSLTokenRecord::GetKey	mac	anchor	60	covered	own-class
+0097EFFF	decompiled	cGZPropertyFile::GetOpenFormat	cSLTokenRecord::GetCookie	mac	anchor	13	covered	own-class
+0097F00C	decompiled	cGZPropertyFile::OpenNewText	cSLTokenRecord::InitWriteText	mac	anchor	50	covered	own-class
+0097F03E	decompiled	cGZPropertyFile::OpenNewBinary	cSLTokenRecord::InitWriteBinary	mac	anchor	50	covered	own-class
+0097F070	decompiled	cGZPropertyFile::IsText	cSLTokenRecord::IsRecordFormatText	mac	anchor	4	covered	own-class
+0097F218	decompiled	cGZPropertyFile::Has	cSLTokenRecord::IsTokenAvailable	mac	anchor	64	covered	own-class
+0097F258	decompiled	cGZPropertyFile::GetU8	cSLTokenRecord::GetFieldSint8;cSLTokenRecord::GetFieldUint8	mac	aligned	46	covered	own-class
+0097F286	decompiled	cGZPropertyFile::GetU16	cSLTokenRecord::GetFieldSint16;cSLTokenRecord::GetFieldUint16	mac	aligned	46	covered	own-class
+0097F2B4	decompiled	cGZPropertyFile::GetU32	cSLTokenRecord::GetFieldUint32	mac	anchor	46	covered	own-class
+0097F2E2	decompiled	cGZPropertyFile::GetS32	cSLTokenRecord::GetFieldSint32	mac	anchor	46	covered	own-class
+0097F310	decompiled	cGZPropertyFile::GetS64	cSLTokenRecord::GetFieldSint64;cSLTokenRecord::GetFieldUint64	mac	aligned	46	covered	own-class
+0097F33E	decompiled	cGZPropertyFile::GetF32	cSLTokenRecord::GetFieldFloat32	mac	anchor	46	covered	own-class
+0097F36C	decompiled	cGZPropertyFile::GetF64	cSLTokenRecord::GetFieldFloat64	mac	anchor	46	covered	own-class
+0097F39A	decompiled	cGZPropertyFile::GetStr	cSLTokenRecord::GetFieldString	mac	anchor	46	covered	own-class
+0097F3C8	decompiled	cGZPropertyFile::GetKey	cSLTokenRecord::GetFieldResKey	mac	anchor	46	covered	own-class
+0097F54D	decompiled	cGZPropertyTextIO::WriteGuid	cSLTokenSerialRecordIO_Text::WriteTokenDef	mac	anchor	106	covered	own-class
+0097F5E4	decompiled	cGZPropertyTextIO::WriteUint8	cSLTokenSerialRecordIO_Text::Write	mac	anchor (paired in a round)	85	covered	own-class
+0097F639	decompiled	cGZPropertyTextIO::WriteSint8	cSLTokenSerialRecordIO_Text::Write	mac	anchor (paired in a round)	85	covered	own-class
+0097F68E	decompiled	cGZPropertyTextIO::WriteUint16	cSLTokenSerialRecordIO_Text::Write	mac	anchor (paired in a round)	85	covered	own-class
+0097F6E3	decompiled	cGZPropertyTextIO::WriteSint16	cSLTokenSerialRecordIO_Text::Write	mac	anchor (paired in a round)	85	covered	own-class
+0097F738	decompiled	cGZPropertyTextIO::WriteUint32	cSLTokenSerialRecordIO_Text::Write	mac	anchor (paired in a round)	83	covered	own-class
+0097F78B	decompiled	cGZPropertyTextIO::WriteSint32	cSLTokenSerialRecordIO_Text::Write	mac	anchor (paired in a round)	83	covered	own-class
+0097F7DE	decompiled	cGZPropertyTextIO::WriteUint64	cSLTokenSerialRecordIO_Text::Write	mac	anchor (paired in a round)	86	covered	own-class
+0097F834	decompiled	cGZPropertyTextIO::WriteSint64	cSLTokenSerialRecordIO_Text::Write	mac	anchor (paired in a round)	86	covered	own-class
+0097F88A	decompiled	cGZPropertyTextIO::WriteFloat32	cSLTokenSerialRecordIO_Text::Write	mac	anchor (paired in a round)	88	covered	own-class
+0097F8E2	decompiled	cGZPropertyTextIO::WriteFloat64	cSLTokenSerialRecordIO_Text::Write	mac	anchor (paired in a round)	88	covered	own-class
+0097F93A	decompiled	cGZPropertyTextIO::WriteString	cSLTokenSerialRecordIO_Text::Write	mac	anchor (paired in a round)	87	covered	own-class
+00980801	decompiled	cGZPropertyFile::SetU8	cSLTokenRecord::SetFieldSint8;cSLTokenRecord::SetFieldUint8	mac	aligned	64	covered	own-class
+00980841	decompiled	cGZPropertyFile::SetU16	cSLTokenRecord::SetFieldSint16;cSLTokenRecord::SetFieldUint16	mac	aligned	64	covered	own-class
+00980881	decompiled	cGZPropertyFile::SetU32	cSLTokenRecord::SetFieldUint32	mac	anchor	64	covered	own-class
+009808C1	decompiled	cGZPropertyFile::SetS32	cSLTokenRecord::SetFieldSint32	mac	anchor	64	covered	own-class
+00980901	decompiled	cGZPropertyFile::SetS64	cSLTokenRecord::SetFieldSint64;cSLTokenRecord::SetFieldUint64	mac	aligned	64	covered	own-class
+00980941	decompiled	cGZPropertyFile::SetF32	cSLTokenRecord::SetFieldFloat32	mac	anchor	64	covered	own-class
+00980981	decompiled	cGZPropertyFile::SetF64	cSLTokenRecord::SetFieldFloat64	mac	anchor	64	covered	own-class
+009809C1	decompiled	cGZPropertyFile::SetStr	cSLTokenRecord::SetFieldString	mac	anchor	64	covered	own-class
+00980A01	decompiled	cGZPropertyFile::SetKey	cSLTokenRecord::SetFieldResKey	mac	anchor	64	covered	own-class
+00980B80	decompiled	cGZPropertyTextIO::ReadSint64	cSLTokenSerialRecordIO_Text::Read	mac	anchor (paired in a round)	106	covered	own-class
+00980BEA	decompiled	cGZPropertyTextIO::ReadFloat32	cSLTokenSerialRecordIO_Text::Read	mac	anchor (paired in a round)	111	covered	own-class
+00980C59	decompiled	cGZPropertyTextIO::ReadFloat64	cSLTokenSerialRecordIO_Text::Read	mac	anchor (paired in a round)	103	covered	own-class
+00980CC0	decompiled	cGZPropertyTextIO::ReadString	cSLTokenSerialRecordIO_Text::Read	mac	anchor (paired in a round)	14	covered	own-class
+00980CCE	decompiled	cGZPropertyTextIO::ReadGuid	cSLTokenSerialRecordIO_Text::ReadTokenDef	mac	anchor	179	covered	own-class
+00980D81	decompiled	cGZPropertyTextIO::ReadUint8	cSLTokenSerialRecordIO_Text::Read	mac	aligned	27	covered	own-class
+00980D9C	decompiled	cGZPropertyTextIO::ReadUint16	cSLTokenSerialRecordIO_Text::Read	mac	aligned	29	covered	own-class
+00980DB9	decompiled	cGZPropertyTextIO::ReadUint32	cSLTokenSerialRecordIO_Text::Read	mac	anchor (paired in a round)	14	covered	own-class
+00980DC7	decompiled	cGZPropertyTextIO::ReadSint32	cSLTokenSerialRecordIO_Text::Read	mac	anchor (paired in a round)	14	covered	own-class
+00980F3A	decompiled	cGZPropertyFile::SetName	cSLTokenRecord::SetTokenString	mac	anchor	77	covered	own-class
+00981052	fndb	cGZPropertyFile::OpenAs	cSLTokenRecord::InitRead	mac	anchor	123	near	own-class
+009810CD	decompiled	cGZPropertyFile::Open	cSLTokenRecord::InitRead	mac	anchor	132	covered	own-class
+00981205	decompiled	cGZPersistSurveyorWriter::NumDependentResources	cGZPersistSurveyorWriter::NumObjectRefs	mac	anchor	10	covered	known-class
+0098120F	decompiled	cGZPersistSurveyorWriter::NumObjectRefs	cGZPersistSurveyorWriter::NumDependentResources	mac	anchor	10	covered	known-class
+0098131E	decompiled	cGZPersistSurveyorWriter::DependentResource	cGZPersistSurveyorWriter::ObjectRef	mac	anchor	13	covered	known-class
+0098132B	decompiled	cGZPersistSurveyorWriter::ObjectRef	cGZPersistSurveyorWriter::DependentResource	mac	anchor	13	covered	known-class
+0098178F	decompiled	cGZPersistSurveyorWriter::Reset	cGZPersistSurveyorWriter::Clear	mac	anchor	56	covered	known-class
+009842EE	decompiled	cGZPersistIndexTable::ForEach	cRZWinKeyAcceleratorRes::RegisterResources	mac	anchor (paired in a round)	55	covered	own-class
+00984587	fndb	cGZPersistIndexTable::ReadText	cRZWinKeyAcceleratorRes::SerialRead	mac	anchor	2579	draft	own-class
+00989960	decompiled	cCanvasMessage::Initialize	cSC4ViewInputControl::SetID;cSC4WinAdviceList::SetbgImage	mac	aligned	10	covered	own-class
+0098AD30	os4names	cGZGraphicSystem::EnablePageFlipping	cSCResourceCatalogView::SetStandalone	mac	aligned	13	covered	known-class
+0098BA30	decompiled	cGZCanvasW32Stub::ShowAndFocus	cGZCanvasW32::ShowWindow	mac	anchor (paired in a round)	27	covered	own-class
+0098BA50	decompiled	cGZCanvasW32Stub::Show	cGZCanvasW32::HideWindow	mac	anchor (paired in a round)	13	covered	own-class
+0098BCC0	decompiled	cGZCanvasW32Stub::InitSize	cGZCanvasW32::Init	mac	anchor (paired in a round)	50	covered	own-class
+00990010	os4names	cGZGraphicSystem::SetDefaultDriverClassID	cSC4LineItem::SetType	mac	aligned	10	covered	known-class
+00990FF0	fndb	cGfxSys::UploadTextures	cGZBufferSimGLCache::Refresh	mac	anchor	960	rough	own-class
+00991440	fndb	cGfxSys::CreateTextures	cGZBufferSimGLCache::InitCache	mac	anchor	380	draft	own-class
+00993660	winmac	cFreshCell::GetSampleLooped	cGZWinIMEProxy::GetCompositionWinEnabled	mac	anchor (paired in a round)	4	covered	known-class
+00994EE4	winmac	cGZWin::GetT	cGZWinTextEdit::GetMaxUndoLevelCount	mac	aligned	7	covered	known-class
+00995BFC	winmac	cHitMan::GetSemAt	cGZCheatCodeManager::AddRef;cGZCommandServer::AddRef;cGZWinIMEServer::AddRef;cHitDebugInfo::AddRef	mac	aligned	8	covered	known-class
+00995D93	winmac	cRZMessage2Standard::GetData3	cGZKeyMessage::RepeatCount;cGZPersistDBSegmentMultiPackedFiles::SetSegmentID	mac	aligned	4	covered	known-class
+00998FB0	winmac	cGZWin::SetFillColor	cGZWinGen::SetCaption	mac	anchor	39	covered	known-class
+00998FD7	winmac	cGZWin::GetDrawContext	cGZWinGen::IsPointInWindowScreenCoordinates	mac	anchor	45	covered	known-class
+00999055	winmac	cSC4WinLotConfigurationEditor::Init	cGZWinCombo::IsFlagSet;cGZWinGen::GetWinGenFlag;cGZWinOptGrp::GetOptGrpFlag;cGZWinSpinner::GetSpinnerFlag	mac	aligned	16	covered	known-class
+00999065	winmac	cGZWin::SetKeyboard	cGZWinGen::GetUserArea	mac	anchor	20	covered	known-class
+00999079	winmac	cGZWin::GetMainWindow	cGZWinGen::SetUserArea	mac	anchor	20	covered	known-class
+0099908D	winmac	cSC4WinLotConfigurationEditor::DoMessage	cGZWinGen::GetCLSID	mac	anchor	6	covered	known-class
+00999093	winmac	cGZWin::GetKeyboard	cGZWinGen::GetWinProcAs	mac	anchor	18	covered	known-class
+009990B0	winmac	cGZWin::SetParentWin	cGZWinGen::GetBackgroundBitmap	mac	anchor (paired in a round)	60	covered	known-class
+009990EC	winmac	cGZWin::GetParentWin	cGZWinGen::SetBackgroundBitmap	mac	anchor (paired in a round)	46	covered	known-class
+0099911A	winmac	cGZWin::ChildAdd	cGZWinGen::GetBackgroundBitmap	mac	anchor (paired in a round)	23	covered	known-class
+00999131	winmac	cGZWin::GetChildCount	cGZWinGen::SetBackgroundBitmap	mac	anchor (paired in a round)	26	covered	known-class
+0099914B	winmac	cGZWin::ChildDelete	cGZWinGen::GetBackgroundBlitType	mac	anchor	14	covered	known-class
+00999159	winmac	cGZWin::ChildRemove	cGZWinGen::SetBackgroundBlitType	mac	anchor	12	covered	known-class
+00999165	winmac	cGZWin::IsWinInParentChain	cGZDBSegmentDirectoryFiles::SetSegmentID;cGZFont::GetSize;cGZWWWSystem::GetDefaultCustomData	mac	aligned	4	covered	known-class
+00999180	winmac	cGZWin::IsWinInChildChain	cGZWinGen::GetUserData	mac	anchor	27	covered	known-class
+0099919B	winmac	cGZWin::ChildToFront	cGZWinGen::GetGutters	mac	anchor (paired in a round)	19	covered	known-class
+009991AE	winmac	cGZWin::ChildToBack	cGZWinGen::GetGutters	mac	anchor (paired in a round)	25	covered	known-class
+009991C7	winmac	cGZWin::SendToBack	cGZWinGen::SetGutters	mac	anchor (paired in a round)	16	covered	known-class
+009991D7	winmac	cGZWin::ChildToFront	cGZWinGen::SetGutters	mac	anchor (paired in a round)	45	covered	known-class
+00999204	winmac	cGZWin::MoveRelativeTo	cGZWinGen::RemoveColorBar	mac	anchor	43	covered	known-class
+009995E7	winmac	cGZWin::CenterWindowInRect	cGZWinGen::GZPaint	mac	anchor	587	draft	known-class
+009999BA	winmac	cGZWin::ChildStepFront	cGZWinGen::AddColorBar	mac	anchor	324	covered	known-class
+00999AFE	winmac	cGZWin::ChildStepBack	cGZWinGen::AddDividerH	mac	anchor	88	covered	known-class
+00999B56	winmac	cGZWin::AddMessageFilter	cGZWinGen::SetCursor	mac	anchor	46	covered	known-class
+0099A0AF	winmac	cGZWin::SetNotificationTarget	cGZWinGen::SetArea	mac	anchor	455	draft	known-class
+0099A643	winmac	cGZWin::PullToFront	cGZWinGen::RemoveUserData	mac	anchor	36	covered	known-class
+0099B5BF	winmac	cSC4WinLotConfigurationEditor::Shutdown	cGZWinGen::SetWinGenFlag	mac	anchor	230	covered	known-class
+0099B7EE	decompiled	cGZWin::GetParentWin	cFreshCellPlayer::Get3DPosZ;cGZFont::GetFontBackgroundColor;cGZWWWSystem::GetNetworkFileCache	mac	aligned	4	covered	known-class
+0099B83B	decompiled	cGZWin::ChildToFrontByID	cIGZWin::ChildToFront	method	added	27	covered	known-class
+0099B951	decompiled	cGZWin::GetKeyboardAccelerator	cGZWinCtrlMgr::GetDoubleClickTimeMilliseconds	mac	aligned	4	covered	known-class
+0099BADC	decompiled	cGZWin::MakeColor	cIGZWin::MakeFillColor	method	added	44	covered	known-class
+0099BB08	decompiled	cGZWin::MakeColorFromPacked	cIGZWin::ConvertPackedRGBToNative	method	added	82	covered	known-class
+0099BB5A	decompiled	cGZWin::GetPackedColor	cIGZWin::ConvertNativeToPackedRGB	method	added	100	covered	known-class
+0099BC53	decompiled	cGZWin::GetL	cGZWinHTML::GetFlags	mac	aligned	7	covered	known-class
+0099BCE1	decompiled	cGZWin::GetAreaPtr	cIGZWin::GetArea_2	method	added	7	covered	known-class
+0099BCE8	decompiled	cGZWin::GetAreaAbsolutePtr	cIGZWin::GetAreaAbsolute_2	method	added	4	covered	known-class
+0099BE4C	decompiled	cGZWin::GetNotificationTarget	cGZFont::GetAntialiasing;cGZWWWSystem::GetHTTPClient	mac	aligned	4	covered	known-class
+0099BE66	winmac	cGZWin::GetID	cGZKeyMessage::Key;cGZPersistResource::GetGroup;cHitControlGroup::GetVolume;cRZSystemService::GetServicePriority	mac	aligned	4	covered	known-class
+0099BEF9	decompiled	cGZWin::GetMember6C	cIGZWin::GetDrawContext	method	added	4	covered	known-class
+0099BEFD	decompiled	cGZWin::GetMember68	cIGZWin::GetBufferToDrawTo	method	added	4	covered	known-class
+0099BF1F	decompiled	cGZWin::SetFillColorNative	cIGZWin::SetFillColor_2	method		63	covered	known-class
+0099BF6D	decompiled	cGZWin::SetFillColorPacked	cIGZWin::SetFillColorRGB	method	added	13	covered	known-class
+0099BF7A	decompiled	cGZWin::GetFillColorNative	cIGZWin::GetFillColor_2	method	added	43	covered	known-class
+0099BFA5	decompiled	cGZWin::GetFillColorPacked	cIGZWin::GetFillColorRGB	method	added	7	covered	known-class
+0099BFAC	decompiled	cGZWin::SetFillColorRGB	cIGZWin::SetFillColor_3	method	added	29	covered	known-class
+0099BFC9	decompiled	cGZWin::GetFillColorRGB	cIGZWin::GetFillColor_3	method	added	35	covered	known-class
+0099BFEC	decompiled	cGZWin::SendMsg	cIGZWin::SendMsg_2	method	added	37	covered	known-class
+0099C011	decompiled	cGZWin::PostMsg	cIGZWin::PostMsg_2	method	added	21	covered	known-class
+0099C303	decompiled	cGZWin::CenterWindowInRectPtr	cIGZWin::CenterWindowInRect_2	method	added	112	covered	known-class
+0099C837	decompiled	cGZWin::SetArea	cIGZWin::SetArea_2	method		142	covered	known-class
+0099C960	decompiled	cGZWin::IsPointInArea	cIGZWin::IsPointInWindowParentCoordinates	method	added	28	covered	known-class
+0099CA2F	decompiled	cGZWin::SendMsgData	cIGZWin::SendMsg	method	added	49	covered	known-class
+0099CA60	decompiled	cGZWin::PostMsgData	cIGZWin::PostMsg	method	added	49	covered	known-class
+0099D57E	decompiled	cGZWin::Slot095Recursive	cIGZWin::SetBufferToDrawToRecursive	method	added	57	covered	known-class
+0099D5B7	decompiled	cGZWin::Slot097Recursive	cIGZWin::SetAreaToDrawToRecursive	method	added	57	covered	known-class
+0099D5F0	decompiled	cGZWin::GetChildWithKeyEquivalent	cIGZWin::IsChildKeyEquivalent	method	added	85	covered	known-class
+0099DDD5	decompiled	cGZWin::ChildExists	cIGZWin::ChildExists_2	method	added	85	covered	known-class
+0099DE2A	decompiled	cGZWin::ChildExistsByID	cIGZWin::ChildExists	method	added	74	covered	known-class
+0099E3A8	decompiled	cGZWin::ChildToFront	cIGZWin::ChildToFront_2	method	added	175	covered	known-class
+009A0089	decompiled	cGZWinFileBrowser::SetArea	cIGZWin::SetArea_2	method		45	covered	known-class
+009A619F	decompiled	cGZWinGrid::SetGridArea	cGZWinGrid::SetArea	mac	anchor	133	covered	known-class
+009A6284	decompiled	cGZWinGrid::SetFlagBits	cGZWinGrid::SetFlag	mac	anchor (paired in a round)	27	covered	known-class
+009A629F	decompiled	cGZWinGrid::ClearFlagBits	cGZWinGrid::ClearFlag	mac	anchor (paired in a round)	29	covered	known-class
+009A62CF	decompiled	cGZWinGrid::SetFillColorNative	cIGZWin::SetFillColor_2	method		33	covered	known-class
+009A64EE	decompiled	cGZWinGrid::SetScrollX	cGZWinGrid::ScrollToColumn	mac	anchor (paired in a round)	117	covered	known-class
+009A6563	decompiled	cGZWinGrid::SetScrollY	cGZWinGrid::ScrollToRow	mac	anchor (paired in a round)	117	covered	known-class
+009A69F9	decompiled	cGZWinGrid::SetDefaultCellFormat	cGZWinGrid::SetHeadingFormat	mac	anchor (paired in a round)	64	covered	known-class
+009A6E90	decompiled	cGZWinGrid::SetBuffer168	cGZWinGrid::SetOwnerDrawNotification	mac	anchor (paired in a round)	45	covered	known-class
+009A81BE	decompiled	cGZWinGrid::SetFlagsAll	cGZWinGrid::SetFlags	mac	anchor	144	covered	known-class
+009AB87B	decompiled	cGZWinGrid::ClearHeadingsB	cGZWinGrid::ClearAllRowHeadings	mac	anchor (paired in a round)	14	covered	known-class
+009AB889	decompiled	cGZWinGrid::ClearHeadingsA	cGZWinGrid::ClearAllColumnHeadings	mac	anchor (paired in a round)	14	covered	known-class
+009AD817	fndb	cGZWinGrid::ScrollHorizontallyBy	cGZWinGrid::ScrollCellsHorizontally	mac	anchor	282	rough	known-class
+009AD931	decompiled	cGZWinGrid::GetHeadingB	cGZWinGrid::GetRowHeading	mac	anchor (paired in a round)	45	covered	known-class
+009AD95E	decompiled	cGZWinGrid::SetHeadingB	cGZWinGrid::SetRowHeading	mac	anchor (paired in a round)	40	covered	known-class
+009AD986	decompiled	cGZWinGrid::GetHeadingA	cGZWinGrid::GetColumnHeading	mac	anchor (paired in a round)	45	covered	known-class
+009AD9B3	decompiled	cGZWinGrid::SetHeadingA	cGZWinGrid::SetColumnHeading	mac	anchor (paired in a round)	40	covered	known-class
+009AE35C	decompiled	cGZWinGrid::GetColumnsExtent	cGZWinGrid::GetColumnWidth	mac	anchor	43	covered	known-class
+009AE48F	fndb	cGZWinGrid::ScrollVerticallyBy	cGZWinGrid::ScrollCellsVertically	mac	anchor	285	rough	known-class
+009AF0F6	decompiled	cGZWinGrid::GetRowsExtent	cGZWinGrid::GetRowHeight	mac	anchor	43	covered	known-class
+009AF121	decompiled	cGZWinGrid::Initialize	cGZWinGrid::Init	mac	anchor	71	covered	known-class
+009B0075	decompiled	cGZWinBtn::SetGutters2	cGZWinBtn::GetGutters	mac	anchor (paired in a round)	24	covered	known-class
+009B008D	decompiled	cGZWinBtn::GetGutters2	cGZWinBtn::GetGutters	mac	anchor (paired in a round)	31	covered	known-class
+009B0116	decompiled	cGZWinBtn::GetGutters4	cGZWinBtn::SetGutters	mac	anchor (paired in a round)	57	covered	known-class
+009B014F	decompiled	cGZWinBtn::SetFontColorNative	cGZWinBtn::GetFontColor	mac	anchor (paired in a round)	37	covered	known-class
+009B0174	decompiled	cGZWinBtn::SetFontColorPacked	cGZWinBtn::SetFontColor	mac	anchor (paired in a round)	55	covered	known-class
+009B01AB	decompiled	cGZWinBtn::GetFontColorNative	cGZWinBtn::GetFontColor	mac	anchor (paired in a round)	33	covered	known-class
+009B0F9E	decompiled	cGZWinBtn::SetGutters4	cGZWinBtn::SetGutters	mac	anchor (paired in a round)	83	covered	known-class
+009B0FF1	decompiled	cGZWinBtn::GetFontColorPacked	cGZWinBtn::SetFontColor	mac	anchor (paired in a round)	45	covered	known-class
+009B1EF7	decompiled	cGZWinPie::SetArea	cIGZWin::SetArea_2	method		38	covered	own-class
+009B1F1D	decompiled	cGZWinPie::SetRect08	cGZGraph::SetGraphArea	mac	anchor	18	covered	own-class
+009B1F2F	decompiled	cGZWinPie::GetRect08	cGZGraph::GetGraphArea	mac	anchor	18	covered	own-class
+009B1F41	decompiled	cGZWinPie::SetByte55	cGZGraph::SetBackgroundOutline	mac	anchor	10	covered	own-class
+009B1F4B	decompiled	cGZWinPie::SetByte54	cGZGraph::SetBackgroundFill;cRZRadio::SetOnDemandState	mac	anchor (paired in a round)	10	covered	own-class
+009B1F55	decompiled	cGZWinPie::SetInt50	cGZGraph::SetBackgroundFillColor	mac	anchor	10	covered	own-class
+009B1F5F	decompiled	cGZWinPie::SetInt58	cGZGraph::SetBackgroundOutlineColor	mac	anchor	10	covered	own-class
+009B1F69	decompiled	cGZWinPie::SetBytes64_5C	cGZGraph::SetGraphAreaOutlineAndFill	mac	anchor	17	covered	own-class
+009B1F7A	decompiled	cGZWinPie::SetInt68	cGZGraph::SetGraphAreaOutlineColor;cRZRadio::SetSoundSystem	mac	aligned	10	covered	own-class
+009B1F84	decompiled	cGZWinPie::SetInt60	cGZGraph::SetGraphAreaFillColor	mac	anchor	10	covered	own-class
+009B1F8E	decompiled	cGZWinPie::SetObject6C	cGZGraph::SetBackgroundPattern	mac	anchor	39	covered	own-class
+009B1FB5	decompiled	cGZWinPie::SetObject70	cGZGraph::SetGraphBackgroundPattern	mac	anchor	39	covered	own-class
+009B1FDC	decompiled	cGZWinPie::SetFloat84	cGZGraph::SetAxisMinValue	mac	anchor	18	covered	own-class
+009B1FEE	decompiled	cGZWinPie::SetFloat8C	cGZGraph::SetAxisMaxValue	mac	anchor	18	covered	own-class
+009B2000	decompiled	cGZWinPie::SetInt0C4	cGZGraph::SetAxisZeroPosition	mac	anchor	18	covered	own-class
+009B2012	decompiled	cGZWinPie::SetRectF4	cGZGraph::SetAxisLabelPosition	mac	anchor	29	covered	own-class
+009B202F	decompiled	cGZWinPie::SetObject11C	cGZGraph::SetAxisLabelFont	mac	anchor	76	covered	own-class
+009B207B	decompiled	cGZWinPie::SetInt13C	cGZGraph::SetAxisLabelRotation	mac	anchor	18	covered	own-class
+009B208D	decompiled	cGZWinPie::SetFlag75	cGZGraph::SetMajorTickUsage	mac	anchor	19	covered	own-class
+009B20A0	decompiled	cGZWinPie::SetFloat94	cGZGraph::SetMajorTickSpacing	mac	anchor	18	covered	own-class
+009B211A	decompiled	cGZWinPie::SetFlag79	cGZGraph::SetMajorTickGridUsage	mac	anchor	19	covered	own-class
+009B212D	decompiled	cGZWinPie::SetByteA4	cGZGraph::SetMajorTickDecimalPlaces	mac	anchor	34	covered	own-class
+009B214F	decompiled	cGZWinPie::SetIntA8	cGZGraph::SetMajorTickLength	mac	anchor	18	covered	own-class
+009B2161	decompiled	cGZWinPie::SetFlag7D	cGZGraph::SetAxisTickTextDrawing	mac	anchor	19	covered	own-class
+009B2174	decompiled	cGZWinPie::SetObject12C	cGZGraph::SetAxisTickFont	mac	anchor	76	covered	own-class
+009B21C0	decompiled	cGZWinPie::SetFlag77	cGZGraph::SetMinorTickUsage	mac	anchor	19	covered	own-class
+009B21D3	decompiled	cGZWinPie::SetFloat9C	cGZGraph::SetMinorTickSpacing	mac	anchor	18	covered	own-class
+009B2283	decompiled	cGZWinPie::SetFlag7B	cGZGraph::SetMinorTickGridUsage	mac	anchor	19	covered	own-class
+009B2296	decompiled	cGZWinPie::SetIntB0	cGZGraph::SetMinorTickLength	mac	anchor	18	covered	own-class
+009B22A8	decompiled	cGZWinPie::SetIntB8	cGZGraph::SetTickColor	mac	anchor	13	covered	own-class
+009B22B5	decompiled	cGZWinPie::SetRect30	cGZGraph::SetTitlePosition	mac	anchor	18	covered	own-class
+009B22C7	decompiled	cGZWinPie::SetObject40	cGZGraph::SetTitleFont	mac	anchor	58	covered	own-class
+009B2431	decompiled	cGZWinPie::Refresh	cGZGraph::CompleteRedraw	mac	anchor	176	covered	own-class
+009B2713	decompiled	cPieIfaceX::SetObject40Late	MiscGraphTextInfo::SetFont	mac	anchor	60	covered	own-class
+009B28FB	decompiled	cPieIfaceX::SetObject2C	cGZLineGraph::SetSymbolFont;cGZPieGraph::SetPercentageTextFont	mac	anchor	58	covered	own-class
+009B297A	decompiled	cPieIfaceB::SetFloat38	cGZBarGraph::SetBarWidthPercentage	mac	anchor (paired in a round)	50	covered	own-class
+009B29AC	decompiled	cPieIfaceB::Scale30	cGZBarGraph::GetRightOfBar	mac	anchor (paired in a round)	36	covered	own-class
+009B29D0	decompiled	cPieIfaceB::Scale30Half	cGZBarGraph::GetCenterOfBar	mac	anchor (paired in a round)	44	covered	own-class
+009B2A0A	decompiled	cPieWinIface::RefreshD1	cGZBarGraph::CompleteRedraw	mac	anchor	46	covered	own-class
+009B2A65	decompiled	cPieIfaceX::SetObject20	cGZScatterGraph::SetSymbolFont	mac	anchor (paired in a round)	58	covered	own-class
+009B2C1C	decompiled	cPieIfaceX::SetInt04	cGZBarGraph::SetBarGraphType;cGZLineGraph::SetGraphOrientation;cGZPieGraph::SetViewType;cHitControlGroup::SetID	mac	aligned	10	covered	own-class
+009B2C26	decompiled	cPieIfaceX::SetLimited18	cGZPieGraph::SetPercentageTextDecimalPlaces	mac	anchor	18	covered	own-class
+009B2C38	decompiled	cPieIfaceX::SetUnitFloat28	cGZPieGraph::SetMinPercentageToDisplay	mac	anchor	63	covered	own-class
+009B2C77	decompiled	cPieIfaceR::SetSources	cGZPieGraph::Set3DViewMaskBuffers	mac	anchor	372	covered	own-class
+009B2DEB	fndb	cPieIfaceR::PointOnArc	cGZPieGraph::GetLineFromCenterOfDiskToEdge	mac	anchor	295	draft	own-class
+009B2F92	decompiled	cPieIfaceR::SetRect08	cGZPieGraph::SetGraphArea	mac	anchor	78	covered	own-class
+009B4040	decompiled	cPieShapeText::Draw	MiscGraphTextInfo::DrawSelf	mac	anchor	171	covered	own-class
+009B41F1	decompiled	cPieDataA::ResetAll	cGZLineGraph::RemoveAllSeries	mac	anchor (paired in a round)	37	covered	own-class
+009B4216	decompiled	cPieDataA::SetBools	cGZLineGraph::SetSymbolUse	mac	anchor (paired in a round)	156	covered	own-class
+009B42B2	decompiled	cPieDataA::SetByte1	cGZLineGraph::SetSymbolCharacter	mac	anchor (paired in a round)	92	covered	own-class
+009B430E	decompiled	cPieDataA::SetInt4	cGZLineGraph::SetSymbolSize	mac	anchor (paired in a round)	92	covered	own-class
+009B436A	decompiled	cPieDataA::SetIntC	cGZLineGraph::SetSeriesColor	mac	anchor (paired in a round)	92	covered	own-class
+009B4919	decompiled	cPieDataB::SetIntC	cGZBarGraph::SetBarFillColor	mac	anchor (paired in a round)	92	covered	own-class
+009B4975	decompiled	cPieDataB::SetBools	cGZBarGraph::SetBarColorUse	mac	anchor (paired in a round)	156	covered	own-class
+009B4A11	decompiled	cPieDataB::SetInt4	cGZBarGraph::SetBarOutlineColor	mac	anchor (paired in a round)	92	covered	own-class
+009B4A6D	decompiled	cPieDataB::SetObject10	cGZBarGraph::SetBarPattern	mac	anchor (paired in a round)	75	covered	own-class
+009B4AB8	fndb	cPieWinBar::C24	cGZBarGraph::GetLeftOfBar	mac	anchor (paired in a round)	326	near	own-class
+009B4BFE	fndb	cPieIfaceRows2::BarRect	cGZBarGraph::GetRectOfBar	mac	anchor (paired in a round)	416	draft	own-class
+009B4D9E	decompiled	cPieIfaceRows3::ColumnBounds	cGZBarGraph::GetRectOfBarsInCategory	mac	anchor (paired in a round)	134	covered	own-class
+009B4E24	decompiled	cPieWinHit::HitTest	cGZBarGraph::DoHitTest	mac	anchor	168	covered	own-class
+009B528E	decompiled	cPieWinBar::C37	cGZBarGraph::CalculateMaximumBarWidth	mac	anchor (paired in a round)	139	covered	own-class
+009B5319	decompiled	cPieWinBar::C36	cGZBarGraph::CalculateBarWidthAndSpacing	mac	anchor (paired in a round)	428	covered	own-class
+009B54C5	decompiled	cPieDataD::DrawElem	cGZBarGraph::DrawBar	mac	anchor (paired in a round)	226	covered	own-class
+009B55A7	decompiled	cPieDataC::SetByte0	cGZScatterGraph::SetSymbolCharacter	mac	anchor (paired in a round)	90	covered	own-class
+009B5601	decompiled	cPieDataC::SetInt4	cGZScatterGraph::SetSymbolSize	mac	anchor (paired in a round)	92	covered	own-class
+009B565D	decompiled	cPieDataC::SetInt8	cGZScatterGraph::SetSeriesColor	mac	anchor (paired in a round)	92	covered	own-class
+009B56B9	decompiled	cPieDataC::SetByte20	cGZScatterGraph::SetSeriesLineDrawing	mac	anchor (paired in a round)	92	covered	own-class
+009B581D	decompiled	cPieDataC::ResetAll	cGZPieGraph::RemoveAllSeries	mac	anchor	32	covered	own-class
+009B583D	decompiled	cPieDataC::SetPair	cGZPieGraph::SetSeriesColor	mac	anchor	110	covered	own-class
+009B58AB	decompiled	cPieDataC::SetFloat	cGZPieGraph::SetData	mac	anchor	51	covered	own-class
+009B5B16	winmac	cGZGraph::SetGraphAreaOutlineColor	cGZGraph::DrawTitles	mac	anchor (paired in a round)	885	rough	known-class
+009B5E8B	decompiled	cPieWinS1::ShutdownS1	cGZLineGraph::Shutdown	mac	anchor (paired in a round)	33	covered	own-class
+009B5EAC	decompiled	cPieWinRows::GetMax	cGZLineGraph::GetHighestAxisValue	mac	anchor (paired in a round)	93	covered	own-class
+009B5F09	decompiled	cPieWinRows::GetMin	cGZLineGraph::GetLowestAxisValue	mac	anchor (paired in a round)	93	covered	own-class
+009B5F66	decompiled	cRowsFloat8::RemoveAt	cGZLineGraph::RemoveData	mac	anchor (paired in a round)	75	covered	own-class
+009B621D	decompiled	cF173PieBase::ShutdownF	cGZBarGraph::Shutdown	mac	anchor (paired in a round)	5	covered	own-class
+009B6222	decompiled	cRowsFloatC::RemoveAt	cGZBarGraph::RemoveData	mac	anchor (paired in a round)	61	covered	own-class
+009B625F	decompiled	cPieWinS2::ShutdownS2	cGZScatterGraph::Shutdown	mac	anchor (paired in a round)	33	covered	own-class
+009B6280	decompiled	cPieWinPoints::GetMax	cGZScatterGraph::GetHighestAxisValue	mac	anchor (paired in a round)	188	covered	own-class
+009B633C	decompiled	cPieWinPoints::GetMin	cGZScatterGraph::GetLowestAxisValue	mac	anchor (paired in a round)	188	covered	own-class
+009B6557	decompiled	cPieWinS3::ShutdownS3	cGZPieGraph::Shutdown	mac	anchor	73	covered	own-class
+009B65A0	decompiled	cValuesC::RemoveAt	cGZPieGraph::RemoveData	mac	anchor	54	covered	own-class
+009B66CB	decompiled	cPieStrsA::ClearStr	cGZLineGraph::RemoveCategoryName	mac	anchor (paired in a round)	66	covered	own-class
+009B670D	decompiled	cPieStrsB::ClearStr	cGZBarGraph::RemoveCategoryName	mac	anchor (paired in a round)	66	covered	own-class
+009B674F	decompiled	cRowsSpan::RemoveAt	cGZScatterGraph::RemoveData	mac	anchor (paired in a round)	75	covered	own-class
+009B696F	decompiled	cRowsSpan::SetRow	cGZScatterGraph::SetData	mac	anchor (paired in a round)	55	covered	own-class
+009B69A6	decompiled	cDataC3F::C9	cGZPieGraph::GetPositionForPercentageText	mac	anchor	105	covered	own-class
+009B6A77	decompiled	cRowsFloat8::SetRow	cGZLineGraph::SetData	mac	anchor (paired in a round)	55	covered	own-class
+009B6AAE	decompiled	cRowsFloatC::SetRow	cGZBarGraph::SetData	mac	anchor (paired in a round)	55	covered	own-class
+009B8169	decompiled	cPieShapeText::Prepare	MiscGraphTextInfo::Init	mac	anchor	167	covered	own-class
+009B82CE	decompiled	cRowsFloat8::SetValue	cGZLineGraph::SetData	mac	anchor (paired in a round)	64	covered	own-class
+009B830E	decompiled	cRowsFloat8::InsertValue	cGZLineGraph::InsertData	mac	anchor (paired in a round)	97	covered	own-class
+009B836F	decompiled	cRowsFloat8::AppendValues	cGZLineGraph::AppendData	mac	anchor (paired in a round)	94	covered	own-class
+009B8775	decompiled	cRowsFloatC::InsertValue	cGZBarGraph::InsertData	mac	anchor (paired in a round)	83	covered	own-class
+009B87C8	decompiled	cRowsFloatC::SetValue	cGZBarGraph::SetData	mac	anchor (paired in a round)	76	covered	own-class
+009B8814	decompiled	cRowsFloatC::AppendValues	cGZBarGraph::AppendData	mac	anchor (paired in a round)	94	covered	own-class
+009B932A	decompiled	cRowsSpan::InsertSpan	cGZScatterGraph::InsertData	mac	anchor (paired in a round)	91	covered	own-class
+009B9385	decompiled	cRowsSpan::InsertSpan2	cGZScatterGraph::InsertData	mac	anchor (paired in a round)	36	covered	own-class
+009B93A9	decompiled	cRowsSpan::SetSpan	cGZScatterGraph::SetData	mac	anchor (paired in a round)	72	covered	own-class
+009B93F1	decompiled	cRowsSpan::SetSpan2	cGZScatterGraph::SetData	mac	anchor (paired in a round)	36	covered	own-class
+009B9415	decompiled	cRowsSpan::AppendSpans	cGZScatterGraph::AppendData	mac	anchor (paired in a round)	90	covered	own-class
+009B952D	winmac	cGZGraph::SetTitleFont	cGZPieGraph::MakeNormalizedDataArray	mac	anchor	133	covered	known-class
+009B96D4	decompiled	cDataC3F::C26	cGZPieGraph::InsertData	mac	anchor	122	covered	own-class
+009B9EDE	decompiled	cPieWinBar::Refresh	cGZBarGraph::CompleteRedraw	mac	anchor	11	covered	own-class
+009B9FA0	decompiled	cPieDataText::SetText	cGZBarGraph::SetSeriesName	mac	anchor (paired in a round)	104	covered	own-class
+009BA008	decompiled	cPieDataText::SetElem	cGZBarGraph::SetSeriesInfo	mac	anchor (paired in a round)	43	covered	own-class
+009BA0D0	decompiled	cPieWinB2::Refresh	cGZPieGraph::CompleteRedraw	mac	aligned	11	covered	own-class
+009BA183	decompiled	cPieDataText36::SetText	cGZScatterGraph::SetSeriesName	mac	anchor (paired in a round)	104	covered	own-class
+009BA1EB	decompiled	cPieDataText36::SetElem	cGZScatterGraph::SetSeriesInfo	mac	anchor (paired in a round)	43	covered	own-class
+009BA2F4	decompiled	cPieWinBar::GetWinPie	cGZBarGraph::AsIGZGraph;cGZPieGraph::AsIGZGraph	mac	aligned	19	covered	own-class
+009BA328	decompiled	cPieWinC3::SetRect08	cGZPieGraph::SetGraphArea	mac	anchor	11	covered	own-class
+009BA3B2	decompiled	cPieDataText28::SetText	cGZPieGraph::SetSeriesName	mac	anchor	104	covered	own-class
+009BA41A	decompiled	cPieDataText28::SetElem	cGZPieGraph::SetSeriesInfo	mac	anchor	42	covered	own-class
+009BA932	decompiled	cGZWinPie::SetStringCC	cGZGraph::SetAxisLabel	mac	anchor	53	covered	own-class
+009BA967	decompiled	cGZWinPie::SetString1C	cGZGraph::SetTitle	mac	anchor	33	covered	own-class
+009BAABC	decompiled	cPieDataText40::SetText	cGZLineGraph::SetSeriesName	mac	anchor (paired in a round)	104	covered	own-class
+009BAB24	decompiled	cPieDataText40::SetElem	cGZLineGraph::SetSeriesInfo	mac	anchor (paired in a round)	43	covered	own-class
+009BB4DF	decompiled	cPieDataRowsB::InsertRow	cGZBarGraph::InsertSeries	mac	anchor (paired in a round)	156	covered	own-class
+009BB57B	decompiled	cPieDataRowsB::RemoveRow	cGZBarGraph::RemoveSeries	mac	anchor (paired in a round)	99	covered	own-class
+009BB5DE	decompiled	cPieDataRowsB::InsertElem	cGZBarGraph::InsertSeriesInfo	mac	anchor (paired in a round)	66	covered	own-class
+009BB620	decompiled	cPieDataRowsB::RemoveElem	cGZBarGraph::RemoveSeriesInfo	mac	anchor (paired in a round)	64	covered	own-class
+009BB660	decompiled	cPieDataRowsC::InsertRow	cGZScatterGraph::InsertSeries	mac	anchor (paired in a round)	156	covered	own-class
+009BB6FC	decompiled	cPieDataRowsC::RemoveRow	cGZScatterGraph::RemoveSeries	mac	anchor (paired in a round)	99	covered	own-class
+009BB75F	decompiled	cPieDataRowsC::InsertElem	cGZScatterGraph::InsertSeriesInfo	mac	anchor (paired in a round)	66	covered	own-class
+009BB7A1	decompiled	cPieDataRowsC::RemoveElem	cGZScatterGraph::RemoveSeriesInfo	mac	anchor (paired in a round)	64	covered	own-class
+009BB7E1	decompiled	cPieDataRowsD::InsertRow	cGZPieGraph::InsertSeries	mac	anchor	137	covered	own-class
+009BB86A	decompiled	cPieDataRowsD::RemoveRow	cGZPieGraph::RemoveSeries	mac	anchor	78	covered	own-class
+009BB8B8	decompiled	cPieDataRowsD::InsertElem	cGZPieGraph::InsertSeriesInfo	mac	anchor	63	covered	own-class
+009BB8F7	decompiled	cPieDataRowsD::RemoveElem	cGZPieGraph::RemoveSeriesInfo	mac	anchor	61	covered	own-class
+009BBB36	decompiled	cPieDataRows::InsertRow	cGZLineGraph::InsertSeries	mac	anchor (paired in a round)	156	covered	own-class
+009BBBD2	decompiled	cPieDataRows::RemoveRow	cGZLineGraph::RemoveSeries	mac	anchor (paired in a round)	99	covered	own-class
+009BBC35	decompiled	cPieDataRows::InsertElem	cGZLineGraph::InsertSeriesInfo	mac	anchor (paired in a round)	66	covered	own-class
+009BBC77	decompiled	cPieDataRows::RemoveElem	cGZLineGraph::RemoveSeriesInfo	mac	anchor (paired in a round)	64	covered	own-class
+009BBCB7	decompiled	cDataD4F::ClearStrings	cGZLineGraph::RemoveCategoryNames	mac	anchor	14	covered	own-class
+009BBE63	decompiled	cDataD4::SetString	cGZLineGraph::InsertCategoryName	mac	anchor (paired in a round)	76	covered	own-class
+009BBEAF	decompiled	cDataBar::SetCount	cGZBarGraph::SetSeriesCount	mac	anchor (paired in a round)	80	covered	own-class
+009BBEFF	decompiled	cDataBar::SetString	cGZBarGraph::InsertCategoryName	mac	anchor (paired in a round)	76	covered	own-class
+009BBF4B	decompiled	cDataB2::SetCount	cGZScatterGraph::SetSeriesCount	mac	anchor (paired in a round)	80	covered	own-class
+009BBF9B	decompiled	cDataC3::SetCount	cGZPieGraph::SetSeriesCount	mac	anchor	86	covered	own-class
+009BC01A	decompiled	cDataD4::SetCount	cGZLineGraph::SetSeriesCount	mac	anchor (paired in a round)	80	covered	own-class
+009BC0B8	decompiled	cGZWinBMP::SetArea	cIGZWin::SetArea_2	method		5	covered	known-class
+009BC81C	decompiled	cGZWinTextEdit::AddEditFlag	cGZWinTextEdit::SetFlag	mac	anchor	27	covered	known-class
+009BC837	decompiled	cGZWinTextEdit::RemoveEditFlag	cGZWinTextEdit::ClearFlag	mac	anchor	29	covered	known-class
+009BC854	decompiled	cGZWinTextEdit::HasEditFlag	cGZWinTextEdit::IsFlagSet	mac	anchor	16	covered	known-class
+009BC864	decompiled	cGZWinTextEdit::GetImageA	cGZWinTextEdit::GetScrollBarImageVertical	mac	anchor	42	covered	known-class
+009BC88E	decompiled	cGZWinTextEdit::GetImageB	cGZWinTextEdit::GetScrollBarImageHorizontal	mac	anchor	42	covered	known-class
+009BC8B8	decompiled	cGZWinTextEdit::SetFillColorNative	cGZWinTextEdit::SetFillColor	mac	anchor (paired in a round)	35	covered	known-class
+009BC904	decompiled	cGZWinTextEdit::SetFontID	cGZWinTextEdit::SetFontStyle	mac	anchor	74	covered	known-class
+009BC94E	decompiled	cGZWinTextEdit::GetFontID	cGZWinTextEdit::GetFontStyle	mac	anchor	25	covered	known-class
+009BC967	decompiled	cGZWinTextEdit::SetColorX	cGZWinTextEdit::SetColor	mac	anchor	20	covered	known-class
+009BC97B	decompiled	cGZWinTextEdit::GetColorX	cGZWinTextEdit::GetColor	mac	anchor	22	covered	known-class
+009BC991	decompiled	cGZWinTextEdit::GetOutline	cGZWinTextEdit::GetBackgroundImage	mac	anchor	27	covered	known-class
+009BC9AC	decompiled	cGZWinTextEdit::SetBackground	cGZWinTextEdit::SetBackgroundImage	mac	anchor	93	covered	known-class
+009BCA09	decompiled	cGZWinTextEdit::SetGutter	cGZWinTextEdit::SetTextGutterY	mac	anchor	48	covered	known-class
+009BCAFE	decompiled	cGZWinTextEdit::SetFlagX	cGZWinTextEdit::SetInsertMode	mac	anchor	22	covered	known-class
+009BCB14	decompiled	cGZWinTextEdit::GetFlagX	cGZWinTextEdit::GetInsertMode	mac	anchor	12	covered	known-class
+009BCB20	decompiled	cGZWinTextEdit::GetValA	cGZWinLineInput::GetOutlineType;cGZWinTextEdit::GetInsertionIndex	mac	aligned	14	covered	known-class
+009BCB2E	decompiled	cGZWinTextEdit::GetValB	cGZWinTextEdit::GetInsertionLineAndColumn	mac	anchor	23	covered	known-class
+009BCB45	decompiled	cGZWinTextEdit::SetBlinkPeriod	cGZWinTextEdit::SetCaretPeriod	mac	anchor	88	covered	known-class
+009BCB9D	decompiled	cGZWinTextEdit::GetBlinkPeriod	cGZWinTextEdit::GetCaretPeriod	mac	anchor	17	covered	known-class
+009BCBAE	decompiled	cGZWinTextEdit::GetValC	cGZWinTextEdit::GetSelection	mac	anchor	23	covered	known-class
+009BCC57	decompiled	cGZWinTextEdit::SetValD	cGZWinTextEdit::SetSoundID	mac	anchor	29	covered	known-class
+009BD399	decompiled	cGZWinTextEdit::GetCaretColorX	cGZWinTextEdit::GetCaretColor	mac	anchor	32	covered	known-class
+009BD3C0	decompiled	cGZWinTextEdit::SetFontColorAll	cGZWinTextEdit::SetFontColor	mac	anchor	33	covered	known-class
+009BD406	decompiled	cGZWinTextEdit::GetFontColorIdx	cGZWinTextEdit::GetFontColor	mac	anchor	65	covered	known-class
+009BD47F	decompiled	cGZWinTextEdit::GetHighlightColorX	cGZWinTextEdit::GetHighlightFillColor	mac	anchor	22	covered	known-class
+009BD495	decompiled	cGZWinTextEdit::SetHighlightColor	cGZWinTextEdit::SetHighlightFillColor	mac	anchor	31	covered	known-class
+009BD4E4	decompiled	cGZWinTextEdit::GetOutlineUseX	cGZWinTextEdit::GetOutlineUse	mac	anchor	44	covered	known-class
+009BD510	decompiled	cTEI2::GetIndexAt	cGZWinTextEdit::GetIndexFromPosition	mac	anchor	68	covered	own-class
+009BD554	decompiled	cTEI2::LineLen	cGZWinTextEdit::GetCharacterCountOfLine	mac	anchor	63	covered	own-class
+009BD593	decompiled	cTEI2::GetLineCol	cGZWinTextEdit::GetLineAndColumnFromIndex	mac	anchor	125	covered	own-class
+009BD610	fndb	cTEI2::OffsetIndex	cGZWinTextEdit::GetIndexFromLineAndColumn	mac	anchor	94	draft	own-class
+009BD66E	decompiled	cTEI2::SetSelEnd	cGZWinTextEdit::SetInsertionIndex	mac	anchor	70	covered	own-class
+009BD6B4	decompiled	cTEI2::SetCaretLC	cGZWinTextEdit::SetInsertionLineAndColumn	mac	anchor	102	covered	own-class
+009BD71A	decompiled	cTEOuter::MoveCaretOuter	cGZWinTextEdit::IncrementInsertionPositionByComposedCharacter	mac	anchor	224	covered	own-class
+009BD7FA	decompiled	cTEI3::MoveCaretI	cGZWinTextEdit::IncrementInsertionPosition	mac	anchor	163	covered	own-class
+009BD89D	fndb	cTEI2::MoveWords	cGZWinTextEdit::IncrementInsertionPositionByWord	mac	anchor	250	match	own-class
+009BDE57	decompiled	cTEI2::ScrollUpI	cGZWinTextEdit::ScrollLineUp	mac	anchor	48	covered	own-class
+009BDE87	decompiled	cTEI2::ScrollDownI	cGZWinTextEdit::ScrollLineDown	mac	anchor	66	covered	own-class
+009BDEC9	decompiled	cTEOuter::ColLeft	cGZWinTextEdit::ScrollLeft	mac	anchor	112	covered	own-class
+009BDF39	decompiled	cTEOuter::ColRight	cGZWinTextEdit::ScrollRight	mac	anchor	142	covered	own-class
+009BE009	decompiled	cTEI2::ScrollEnd	cGZWinTextEdit::ScrollToEnd	mac	anchor	90	covered	own-class
+009BE063	decompiled	cTEI2::PageUp	cGZWinTextEdit::ScrollPageUp	mac	anchor	70	covered	own-class
+009BE0A9	decompiled	cTEI2::PageDown	cGZWinTextEdit::ScrollPageDown	mac	anchor	104	covered	own-class
+009BE111	fndb	cTEI2::FitHeight	cGZWinTextEdit::ResizeWindowForExactLineHeights	mac	anchor	104	near	own-class
+009BE179	decompiled	cTEI2::ColumnAtX	cGZWinTextEdit::GetColumnFromPosition	mac	anchor	192	covered	own-class
+009BE239	decompiled	cTEI2::PointAt	cGZWinTextEdit::GetPositionFromLineAndColumn	mac	anchor	162	covered	own-class
+009BF162	fndb	cTEI2::PointToIndex	cGZWinTextEdit::GetLineAndColumnFromPosition	mac	anchor	387	draft	own-class
+009BF5B7	fndb	cTEI2::InsertAt	cGZWinTextEdit::InsertText	mac	anchor	447	draft	own-class
+009BF776	decompiled	cTEI2::DeleteChar	cGZWinTextEdit::RemoveChar	mac	anchor	306	covered	own-class
+009BF8A8	decompiled	cTEI2::DeleteText	cGZWinTextEdit::RemoveText	mac	anchor	227	covered	own-class
+009BFCEF	decompiled	cGZWinTextEdit::if77	cGZWinTextEdit::SetFlags	mac	anchor	215	covered	known-class
+009BFDC6	decompiled	cGZWinTextEdit::if09	cGZWinTextEdit::SetFont	mac	anchor	61	covered	known-class
+009BFE03	decompiled	cGZWinTextEdit::if40	cGZWinTextEdit::SetTextGutterX	mac	anchor	72	covered	known-class
+009C16A9	decompiled	cGZWinText::SetFillColorNative	cIGZWin::SetFillColor_2	method	added	26	covered	known-class
+009C16C3	decompiled	cGZWinText::SetTextColor0	cGZWinText::ClearTextColor	mac	anchor (paired in a round)	14	covered	known-class
+009C16D1	decompiled	cGZWinText::GetTextColor0	cGZWinText::SetTextColor	mac	anchor (paired in a round)	14	covered	known-class
+009C1864	decompiled	cGZWinText::SetTextColorRef	cGZWinText::GetTextColor	mac	anchor (paired in a round)	37	covered	known-class
+009C1889	decompiled	cGZWinText::SetTextColorIdx	cGZWinText::SetTextColor	mac	anchor (paired in a round)	168	covered	known-class
+009C1931	decompiled	cGZWinText::GetTextColorRef	cGZWinText::GetTextColor	mac	anchor (paired in a round)	54	covered	known-class
+009C1967	decompiled	cGZWinText::GetTextColorIdx	cGZWinText::SetTextColor	mac	anchor (paired in a round)	39	covered	known-class
+009C198E	decompiled	cGZWinText::ClearTextColorIdx	cGZWinText::GetTextColor	mac	anchor (paired in a round)	58	covered	known-class
+009C23FD	decompiled	cGZWinPanel::SetBackBMP	cGZWinGenDlg::SetBackground	mac	anchor	37	covered	own-class
+009C2422	decompiled	cGZWinPanel::AddEdit	cGZWinGenDlg::AddListBox	mac	anchor	136	covered	own-class
+009C251E	fndb	cGZWinPanel::AddButton	cGZWinGenDlg::AddBtn	mac	anchor	118	covered	own-class
+009C2594	decompiled	cGZWinPanel::AddWindow59B	cGZWinGenDlg::AddCombo	mac	anchor	138	covered	own-class
+009C2732	decompiled	cGZWinPanel::AddScrollbar	cGZWinGenDlg::Scrollbar	mac	anchor	125	covered	own-class
+009C2815	decompiled	cGZWinPanel::AddLabel	cGZWinGenDlg::AddText	mac	anchor	235	covered	own-class
+009C2900	fndb	cGZWinPanel::AddCaptioned	cGZWinGenDlg::AddTextEdit	mac	anchor	192	near	own-class
+009C29C0	decompiled	cGZWinPanel::AddButtonStyle4	cGZWinGenDlg::AddCheck	mac	anchor	109	covered	own-class
+009C2A2D	decompiled	cGZWinPanel::AddOptGrp	cGZWinGenDlg::AddOptionGroup	mac	anchor	106	covered	own-class
+009C2A97	decompiled	cGZWinPanel::AddA	cGZWinGenDlg::AddLineGraph	mac	anchor	76	covered	own-class
+009C2AE3	decompiled	cGZWinPanel::AddB	cGZWinGenDlg::AddBarGraph	mac	anchor	76	covered	own-class
+009C2B2F	decompiled	cGZWinPanel::AddC	cGZWinGenDlg::AddScatterGraph	mac	anchor	76	covered	own-class
+009C2F78	decompiled	cGZWinSlider::CalculateAllMetrics	cGZWinSlider::SetValue	mac	anchor	129	covered	known-class
+009C2FF9	decompiled	cGZWinSlider::CalculateThumbPosition	cGZWinSlider::GetValue	mac	anchor	308	covered	known-class
+009C31E7	decompiled	cGZWinSlider::SetPercentage	cGZWinSlider::SetMaximumValue	mac	anchor	159	covered	known-class
+009C32AC	decompiled	cGZWinSlider::GetMinimumValue	cGZApp::ModuleName;cGZKeyMessage::GetType;cHitPropertySetTrackResource::GetGroup;cHitTrackDataBlock::DataStartAddress;cRZCOMDllDirector::RefCount	mac	aligned	4	covered	known-class
+009C363B	decompiled	cGZWinSlider::ConvertCursorPositionToPercentage	cGZWinSlider::AsIGZWin	mac	anchor	172	covered	known-class
+009C37DA	decompiled	cGZWinSlider::GetThumbWidth	cGZWinSlider::SetMinimumValue	mac	anchor	47	covered	known-class
+009C3809	decompiled	cGZWinSlider::GetThumbHeight	cGZWinSlider::GetMinimumValue	mac	anchor	45	covered	known-class
+009C3A92	decompiled	cGZWinScrollbar::MoveLinePrevious	cGZWinSlider::GetMaximumValue	mac	anchor	56	covered	known-class
+009C3ACA	decompiled	cGZWinScrollbar::MoveLineNext	cGZWinSlider::SetDirection	mac	anchor	56	covered	known-class
+009C3B02	decompiled	cGZWinScrollbar::MovePagePrevious	cGZWinSlider::GetDirection	mac	anchor	57	covered	known-class
+009C3B3B	decompiled	cGZWinScrollbar::MovePageNext	cGZWinScrollbar::SetImage	mac	anchor	57	covered	known-class
+009C3BBF	fndb	cGZWinScrollbar::GetCurrentLine	cGZWinScrollbar::CalculateAllMetrics	mac	anchor	97	near	known-class
+009C3C20	decompiled	cGZWinScrollbar::GetValueOfGivenLine	cGZWinSlider::GetThumbWidth	mac	anchor	93	covered	known-class
+009C3C7D	fndb	cGZWinScrollbar::GetCurrentPage	cGZWinSlider::GetThumbHeight	mac	anchor	97	near	known-class
+009C3CDE	decompiled	cGZWinScrollbar::GetValueOfGivenPage	cGZWinSlider::SetPercentage	mac	anchor	93	covered	known-class
+009C3D3B	fndb	cGZWinScrollbar::DoCursorPositionHitTest	cGZWinSlider::GetImage	mac	anchor	219	near	known-class
+009C3E16	decompiled	cGZWinScrollbar::CalculateAllMetrics	cGZWinScrollbar::SetValue	mac	anchor	135	covered	known-class
+009C3E9D	decompiled	cGZWinScrollbar::GetPrevNextButtonWidth	cGZWinSlider::ConvertCursorPositionToPercentage	mac	anchor	8	covered	known-class
+009C3EA5	decompiled	cGZWinScrollbar::GetPrevNextButtonHeight	cGZWinSlider::CalculateThumbPosition	mac	anchor	8	covered	known-class
+009C495E	decompiled	cGZWinSpinner::SetFontColorRef	cGZWinSpinner::GetFontColor	mac	anchor (paired in a round)	55	covered	known-class
+009C4995	decompiled	cGZWinSpinner::GetFontColorRef	cGZWinSpinner::GetFontColor	mac	anchor (paired in a round)	45	covered	known-class
+009C49C2	decompiled	cGZWinSpinner::GetFontColorRaw	cGZWinSpinner::SetFontColor	mac	anchor (paired in a round)	30	covered	known-class
+009C4ADF	decompiled	cGZWinSpinner::SetOutlineColorIdx	cGZWinSpinner::SetOutlineColor	mac	anchor	36	covered	known-class
+009C4B03	decompiled	cGZWinSpinner::GetOutlineColorIdx	cGZWinSpinner::GetOutlineColor	mac	anchor	22	covered	known-class
+009C594E	decompiled	cGZWinSpinner::SetFontColorRaw	cGZWinSpinner::SetFontColor	mac	anchor (paired in a round)	37	covered	known-class
+009C5C01	decompiled	cGZWinLineInput::SetFontColorAll	cGZWinLineInput::SetFontColor	mac	anchor	16	covered	known-class
+009C5C7C	decompiled	cGZWinLineInput::SetFlag138	cGZWinLineInput::SetFilled	mac	anchor	26	covered	known-class
+009C5C96	decompiled	cGZWinLineInput::GetFlag138	cGZWinLineInput::IsFilled	mac	anchor	4	covered	known-class
+009C5C9A	decompiled	cGZWinLineInput::SetBackgroundFlag	cGZWinLineInput::SetOutlineColor	mac	anchor (paired in a round)	21	covered	known-class
+009C5CAF	decompiled	cGZWinLineInput::SetColorAll	cGZWinLineInput::SetOutlineColor	mac	anchor (paired in a round)	14	covered	known-class
+009C5CBD	decompiled	cGZWinLineInput::SetBackgroundType	cGZWinLineInput::SetOutlineType	mac	anchor	12	covered	known-class
+009C5CC9	decompiled	cGZWinLineInput::SetColor	cGZWinLineInput::GetOutlineColor	mac	anchor	69	covered	known-class
+009C5D0E	decompiled	cGZWinLineInput::GetColor	cGZWinLineInput::SetOutline	mac	anchor	46	covered	known-class
+009C5D3C	decompiled	cGZWinLineInput::SetCaretColor	cGZWinLineInput::SetHighlightFillColor	mac	anchor	44	covered	known-class
+009C5D68	decompiled	cGZWinLineInput::GetCaretColor	cGZWinLineInput::GetHighlightFillColor	mac	anchor	30	covered	known-class
+009C5D86	decompiled	cGZWinLineInput::SetAlpha	cGZWinLineInput::SetHighlightFillAlpha	mac	anchor	65	covered	known-class
+009C5DC7	decompiled	cGZWinLineInput::GetAlpha	cGZWinLineInput::GetHighlightFillAlpha	mac	anchor	14	covered	known-class
+009C5DFC	decompiled	cGZWinLineInput::SetTextString2	cGZWinLineInput::SetText	mac	anchor (paired in a round)	5	covered	known-class
+009C5E01	decompiled	cGZWinLineInput::GetFlag139	cGZWinIMEServer::GetCompositionActive;cGZWinLineInput::IsEditable	mac	aligned	4	covered	known-class
+009C5E05	decompiled	cGZWinLineInput::SetFlag139	cGZWinLineInput::SetEditable	mac	anchor	75	covered	known-class
+009C5E50	decompiled	cGZWinLineInput::SetLimit	cGZWinLineInput::SetCharacterLimit	mac	anchor	12	covered	known-class
+009C5E5C	decompiled	cGZWinLineInput::GetLimit	cGZWinLineInput::GetCharacterLimit	mac	anchor	14	covered	known-class
+009C5EDC	decompiled	cGZWinLineInput::GetInsets	cGZWinLineInput::GetMinMaxInfo	mac	anchor	88	covered	known-class
+009C5F34	decompiled	cGZWinLineInput::SetImage	cGZWinLineInput::SetSoundID	mac	anchor	26	covered	known-class
+009C62C9	decompiled	cGZWinLineInput::SetCaretPos	cGZWinLineInput::SetCursorLoc	mac	anchor	34	covered	known-class
+009C6A7E	decompiled	cGZWinLineInput::SetTextChars	cGZWinLineInput::SetText	mac	anchor (paired in a round)	64	covered	known-class
+009C701E	decompiled	cGZWinLineInput::SetTextString	cGZWinLineInput::SetText	mac	anchor (paired in a round)	118	covered	known-class
+009C7328	decompiled	cGZWinOptGrp::SetSizes	cGZWinOptGrp::SetAutoFillType	mac	anchor	24	covered	known-class
+009C7340	decompiled	cGZWinOptGrp::GetSizes	cGZWinOptGrp::GetAutoFillType	mac	anchor	23	covered	known-class
+009C7357	decompiled	cGZWinOptGrp::SetObjectA	cGZWinOptGrp::SetBackBMP	mac	anchor	41	covered	known-class
+009C7415	decompiled	cGZWinOptGrp::SetColors	cGZWinOptGrp::SetOutlineColors	mac	anchor	99	covered	known-class
+009C7478	decompiled	cGZWinOptGrp::GetColors	cGZWinOptGrp::GetOutlineColors	mac	anchor	101	covered	known-class
+009C74DD	decompiled	cGZWinOptGrp::GetStateColor	cGZWinOptGrp::GetFontColor	mac	anchor	33	covered	known-class
+009C7960	decompiled	cGZWinOptGrp::SetObjectB	cGZWinOptGrp::SetLabelFont	mac	anchor	137	covered	known-class
+009C79E9	decompiled	cGZWinOptGrp::SetObjectC	cGZWinOptGrp::SetBtnFont	mac	anchor	82	covered	known-class
+009C7A3B	decompiled	cGZWinOptGrp::SetStateColor	cGZWinOptGrp::SetFontColor	mac	anchor	79	covered	known-class
+009C8F69	decompiled	cGZWinListBox::GetCount	cGZFont::GetRenderer	mac	anchor	7	covered	known-class
+009CBD01	decompiled	cGZWinB::SetStyle	cGZWinOutline::SetFlags	mac	anchor (paired in a round)	13	covered	own-class
+009CCB9F	decompiled	cGZWinDnDMgr::FilterMessage	cGZWinDragAndDropManager::DoMessage	mac	anchor	267	covered	own-class
+009CD300	decompiled	cGZWinFlatRect::SetEdgeFlags	cGZWinFlatRect::SetOutlineFlags	mac	anchor	266	covered	known-class
+009CD6EC	decompiled	cGZWinFlatRect::GetAnchor	cGZWinFlatRect::GetSizeMode	mac	anchor (paired in a round)	5	covered	known-class
+009CDC23	decompiled	cGZWinMsgBox::GetTitleText	cGZSndSegmentWavDataSource::GetPosition;cRZCOMDllDirector::FrameWork;cService::OutputBackEndList	mac	aligned	4	covered	known-class
+009CE781	decompiled	cGZWinE::GetChild	cGZWinCombo::GetTextEdit	mac	aligned	50	covered	own-class
+009CE973	decompiled	cGZWinE::AddFlag	cGZWinCombo::SetFlag	mac	anchor (paired in a round)	24	covered	own-class
+009CEA4B	decompiled	cGZWinCombo::SetFillColorNative	cGZWinCombo::SetFillColor	mac	anchor	47	covered	known-class
+009CEA7A	decompiled	cGZWinE::SetValue58	cGZWinCombo::SetComboDownColor	mac	anchor	26	covered	own-class
+009CEA94	decompiled	cGZWinE::GetValue58	cGZWinCombo::GetComboDownColor	mac	anchor	14	covered	own-class
+009CEAA2	decompiled	cGZWinE::SetColor	cGZWinCombo::SetFontColor	mac	anchor	105	covered	own-class
+009CEB0B	decompiled	cGZWinE::GetColorRaw	cGZWinCombo::GetFontColor	mac	anchor	11	covered	own-class
+009CEB34	decompiled	cGZWinE::ClearColor	cGZWinCombo::ClearFontColor	mac	anchor	17	covered	own-class
+009CEB45	decompiled	cGZWinE::SetByte5C	cGZWinCombo::SetBtnGutter	mac	anchor	52	covered	own-class
+009CEB79	decompiled	cGZWinE::GetByte5C	cGZWinCombo::GetBtnGutter	mac	anchor	14	covered	own-class
+009CEBF4	decompiled	cGZWinE::GetBytes5D	cGZWinCombo::GetTextGutters	mac	anchor	23	covered	own-class
+009CEC4A	decompiled	cGZWinE::GetBool	cGZWinCombo::GetEditable	mac	anchor	4	covered	own-class
+009CEC4E	decompiled	cGZWinE::SetBool	cGZWinCombo::SetEditable	mac	anchor	60	covered	own-class
+009CEC8A	decompiled	cGZWinE::SetValue28	cGZWinCombo::SetHighlightColor	mac	anchor	46	covered	own-class
+009CECB8	decompiled	cGZWinE::GetValue28	cGZWinCombo::GetHighlightColor	mac	anchor	25	covered	own-class
+009CECD1	decompiled	cGZWinE::SetFloat	cGZWinCombo::SetHighlightFillAlpha	mac	anchor	51	covered	own-class
+009CED04	decompiled	cGZWinE::GetFloat	cGZWinCombo::GetHighlightFillAlpha	mac	anchor	14	covered	own-class
+009CED12	decompiled	cGZWinE::SetValue30	cGZWinCombo::SetDropDownOutlineColor	mac	anchor	12	covered	own-class
+009CED1E	decompiled	cGZWinE::GetValue30	cGZWinCombo::GetDropDownOutlineColor	mac	anchor	14	covered	own-class
+009CEDE5	decompiled	cGZWinCombo::GetSelectionText	cGZWinCombo::GetSelection	mac	anchor	26	covered	known-class
+009CEE2C	decompiled	cGZWinCombo::RemoveStringByText	cGZWinCombo::RemoveString	mac	anchor (paired in a round)	50	covered	known-class
+009CEE5E	decompiled	cGZWinCombo::GetTextEdit	cGZWinCombo::get_text_edit	mac	anchor	51	covered	known-class
+009CEE91	decompiled	cGZWinCombo::CreateTextEdit	cGZWinCombo::create_text_edit	mac	anchor	357	covered	known-class
+009CEFF6	decompiled	cGZWinCombo::Layout	cGZWinCombo::layout	mac	anchor (paired in a round)	123	covered	known-class
+009CF071	decompiled	cGZWinE::PostSelectionChanged	cGZWinCombo::send_combo_changed_msg	mac	anchor	38	covered	own-class
+009CF38C	decompiled	cGZWinCombo::GetStringNode	cGZWinCombo::get_string_address_from_index	mac	aligned	60	covered	known-class
+009CF3C8	fndb	cGZWinCombo::Open	cGZWinCombo::do_drop_down	mac	anchor	804	covered	known-class
+009CF975	fndb	cGZWinCombo::AddString	cGZWinCombo::InsertString	mac	anchor	168	draft	known-class
+009CFBBA	decompiled	cGZWinF::GetInt130	cGZWinTextTicker::GetFrequency	mac	anchor (paired in a round)	7	covered	own-class
+009D3A7A	fndb	cGZWinF2::AddItemRaw	cGZWinTreeView::InsertNode	mac	anchor	576	draft	own-class
+009D415E	decompiled	cGZWinItems::SetI158	cGZGraph::SetAxisLineColor	mac	anchor	13	covered	own-class
+009D41A1	decompiled	cGZCOM::Framework	cGZCOM::FrameWork;cGZWWWSystem::GetFTPClient;cGZWinTextEdit::GetFlags;cRZRadio::GetRadioSound	mac	aligned	4	covered	known-class
+009D41A9	decompiled	cStmWavC::v24	cGZWinIMEProxy::GetCompositionFont;cHitMan::NumSems	mac	anchor	4	covered	own-class
+009D41AD	winmac	cFreshCell::GetGroupId	cGZUIScriptService::GetResourceFactory	mac	anchor	4	covered	known-class
+009D4714	decompiled	cRZMessage2Standard::GetData2	cGZDBSegmentPackedFile::SetSegmentID;cGZKeyMessage::KeyFlags;cGZPersistResource::GetInstance;cGZSndMgr::GetSystemSndVol;cIGZSystemService::GetServiceTickPriority	mac	aligned	4	covered	known-class
+009D4720	fndb	cGZWinItems::DrawFrame	cGZWinPieMenu::DrawLabelFrame	mac	anchor	377	draft	own-class
+009D4899	decompiled	cGZWinItems::DrawItem	cGZWinPieMenu::DrawFramedLabel	mac	anchor	239	covered	own-class
+009D5D44	decompiled	cGZWinKeyAcceleratorF31::TestMsg	cRZWinKeyAccelerator::TestForAccelerator	mac	anchor (paired in a round)	47	covered	own-class
+009D5DE4	decompiled	cGZWinKeyAcceleratorF31::TestMsgID	cRZWinKeyAccelerator::TestForAccelerator	mac	anchor (paired in a round)	54	covered	own-class
+009D5E1A	decompiled	cGZWinKeyAcceleratorF31::TestKeyID	cRZWinKeyAccelerator::TestForAccelerator	mac	anchor (paired in a round)	60	covered	own-class
+009D5F6B	decompiled	cGZWinKeyAcceleratorF31::TestKey	cRZWinKeyAccelerator::TestForAccelerator	mac	anchor (paired in a round)	103	covered	own-class
+009D600F	decompiled	cGZWinKeyAcceleratorF31::RegisterAcceleratorMsg	cRZWinKeyAccelerator::RegisterAccelerator	mac	anchor (paired in a round)	44	covered	own-class
+009D60A0	decompiled	cGZWinH::SetObj	cGZWinTextTicker::SetFont	mac	anchor (paired in a round)	45	covered	own-class
+009D6314	decompiled	cGZTicker::Clear	cGZWinTextTicker::ClearQueue	mac	anchor (paired in a round)	160	covered	own-class
+009D63B4	decompiled	cGZTicker::Promote	cGZWinTextTicker::GetNextMessage	mac	anchor (paired in a round)	49	covered	own-class
+009D63E5	decompiled	cGZTicker::Remove	cGZWinTextTicker::RemoveMessage	mac	anchor (paired in a round)	68	covered	own-class
+009D65E6	decompiled	cGZWinH::SetInt12C	cGZWinTextTicker::SetSpeed	mac	anchor (paired in a round)	13	covered	own-class
+009D65F3	decompiled	cGZWinH::SetInt130	cGZWinTextTicker::SetFrequency	mac	anchor (paired in a round)	13	covered	own-class
+009D6A57	decompiled	cGZTicker::AddB	cGZWinTextTicker::AddMessage	mac	anchor (paired in a round)	113	covered	own-class
+009D6AC8	decompiled	cGZTicker::AddA	cGZWinTextTicker::AddMessage	mac	anchor (paired in a round)	111	covered	own-class
+009D6B37	decompiled	cGZTicker::Enqueue	cGZWinTextTicker::AddMessageInternal	mac	anchor (paired in a round)	168	covered	own-class
+009D6BDF	decompiled	cTabsP::QIP	cGZWinFolderRow::QueryInterface	mac	anchor	34	covered	own-class
+009D6DD1	decompiled	cTabsB::SetObjE4	cGZWinFolders::SetFont	mac	anchor (paired in a round)	71	covered	own-class
+009D6E18	decompiled	cTabsB::SetSizedE8	cGZWinFolders::SetOutlineBmp	mac	anchor (paired in a round)	123	covered	own-class
+009D6E93	decompiled	cTabsW::InitP	cGZWinFolderRow::Init	mac	anchor	145	covered	own-class
+009D6F24	decompiled	cTabsW::MouseDownP	cGZWinFolderRow::GZOnMouseDownL	mac	anchor	102	covered	own-class
+009D7278	decompiled	cListsF31::CallFirst	cGZWinFolders::GetSelectedFolderID	mac	anchor (paired in a round)	27	covered	own-class
+009D7293	decompiled	cListsF31::GetTextAt	cGZWinFolders::GetFolderByIndex	mac	anchor (paired in a round)	47	covered	own-class
+009D72DD	decompiled	cTabsW::PlotP	cGZWinFolderRow::GZPaint	mac	anchor	144	covered	own-class
+009D7E63	decompiled	cRZString::ToChar	cGZPersistResource::GetRefCount;cGZWinCombo::GetFlags;cGZWinScrollbar2::GetValue;cHitControlGroup::GetID;cHitList::GetRefCount;cHitPropertySetTrackResource::GetType;cRZRefCount::RefCount	mac	aligned	4	covered	known-class
+009D7E75	decompiled	cTickerH5::Set7E75	cGZWinScrollbar2::SetMinimumValue	mac	anchor	49	covered	own-class
+009D7EA6	decompiled	cTickerH5::Set7EA6	cGZWinScrollbar2::SetMaximumValue	mac	anchor	49	covered	own-class
+009D7EF3	decompiled	cTickerH5::Clear7EF3	cGZWinScrollbar2::GZOnMouseExit	mac	anchor	42	covered	own-class
+009D848E	decompiled	cTickerH5::Set848E	cGZWinScrollbar2::SetVisibleRange	mac	anchor	70	covered	own-class
+009D8512	decompiled	cTickerH5::Set1C	cGZWinScrollbar2::SetArrowsImage	mac	anchor	39	covered	own-class
+009D8539	winmac	cGZSndSysMac::SetServiceID	cGZWinScrollbar2::GetArrowsImage	mac	anchor	4	covered	known-class
+009D853D	decompiled	cTickerH5::Set20	cGZWinScrollbar2::SetContainerImage	mac	anchor	39	covered	own-class
+009D8564	decompiled	cRZSchedulerService::GetScheduler	cGZScriptTerp::GetContext;cGZWinOptGrp::GetValue;cGZWinScrollbar2::GetContainerImage;cHitTrackDataBlock::DataSize;cRZRadio::GetVolume	mac	aligned	4	covered	own-class
+009D8568	decompiled	cTickerH5::Set24	cGZWinScrollbar2::SetThumbImage	mac	anchor	39	covered	own-class
+009D8593	decompiled	cTickerH5::GetPair3C	cGZWinScrollbar2::GetMinimumSize	mac	anchor	41	covered	own-class
+009D980E	decompiled	cGZWinLabel::ColorOut	cGZWinToolTip::SetFont	mac	anchor	37	covered	own-class
+009DA848	decompiled	cWinMgrH5::Get1D4	cGZWinMgrW32::GetCanvas	mac	anchor (paired in a round)	7	covered	own-class
+009DA84F	fndb	cWinMgr120::Pump	cGZWinMgrW32::ModalMessageLoop	mac	anchor (paired in a round)	191	covered	own-class
+009DAF7E	decompiled	cGZWinMgrBase::SendMessageToTargetMsg	cGZWinMgrBase::SendMessageToTarget	mac	anchor (paired in a round)	38	covered	known-class
+009DC225	decompiled	cGZWinMgrBase::AddWindowToValidList	cGZWinMgrBase::AppendToPlotStrategy	mac	anchor (paired in a round)	41	covered	known-class
+009DC24E	decompiled	cGZWinMgrBase::PostMessageToTargetMsg	cGZWinMgrBase::PostMessageToTarget	mac	anchor (paired in a round)	56	covered	known-class
+00A643C0	decompiled	cAudio::Open	cGZDrawContextRenderToHardware::Init	mac	anchor (paired in a round)	108	covered	own-class
+00A64440	decompiled	cMpegBase::SetFormat	cGZDrawContextRenderToHardware::SetClipRect	mac	anchor (paired in a round)	80	covered	own-class
+00A666C0	decompiled	cMpegBase::Command	cGZDrawContextRenderToHardware::Draw	mac	anchor	130	covered	own-class
+00A6CAB0	decompiled	cDDraw::v14	cGZLuaScriptServer::GetLua;cSC4CatalogItem::GetItemType;cSC4GrowthDeveloper::GetSourceDemand;cSC4Lot::GetLotConfiguration;cSC4NeighborDeal::GetAmount;cSC4Region::GetBaseTerrainType	mac	aligned	4	covered	own-class

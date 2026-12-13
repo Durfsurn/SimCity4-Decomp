@@ -1,0 +1,342 @@
+# Classes named from the Mac class hierarchy (DeSCAi4). See classes/README.md, section DeSCAi4.
+class	name	confidence	evidence	model_name	model_confidence	model_source	tables	mac_subobjects
+00A80710	cISC4Advice	medium	base of cSC4Advice in the Mac class hierarchy	Class_00A80710			1	1
+00A80784	cIGZSerializable	medium	base of cSC4Advice in the Mac class hierarchy	Class_00A80784			1	1
+00A808B8	cSC4Advice	high	GetGZCLSID returns 8A09F5F4	Class_00A808B8			3	3
+00A81058	cISC4AdviceSubject	medium	base of cSC4AdviceSubject in the Mac class hierarchy	Class_00A81058			1	1
+00A810E0	cSC4AdviceSubject	high	GetGZCLSID returns 6A26D049	Class_00A810E0			3	3
+00A81120	cISC4Advisor	medium	base of cSC4Advisor in the Mac class hierarchy	Class_00A81120			1	1
+00A81204	cSC4Advisor	high	GetGZCLSID returns EAC937B4 (also inherited by 1 subclasses)	Class_00A81204			4	4
+00A812CC	cSC4AdvisorBase	medium	base of cSC4AdvisorCityPlanning in the Mac class hierarchy	Class_00A812CC			4	4
+00A81514	cSC4AdvisorCityPlanning	high	GetGZCLSID returns 2A5F877D; QueryInterface answers 2A5F877D, which only cSC4AdvisorCityPlanning's compares; QueryInterface answers its class ID	cSC4AdvisorCityPlanning	low	QueryInterface answers its class id	4	4
+00A81C9C	cSC4AdvisorCitySituations	high	GetGZCLSID returns 4BE372CD	Class_00A81C9C			4	4
+00A81D4C	cSC4AdvisorFinance	high	GetGZCLSID returns AA5292D7	Class_00A81D4C			4	4
+00A81FDC	cSC4AdvisorHQ	high	GetGZCLSID returns 6A5F8755	Class_00A81FDC			4	4
+00A8237C	cSC4AdvisorSafety	high	GetGZCLSID returns EA19E825	Class_00A8237C			4	4
+00A82A20	cRZCmdLine	low	only Mac class whose layout fits the 1 interface IDs it answers	Class_00A82A20			1	1
+00A82AC8	cSC4AdvisorSystem	high	GetGZCLSID returns 4A0DD616; QueryInterface answers 4A0DD617, which only cSC4AdvisorSystem's compares	Class_00A82AC8			6	5
+00A82FEC	cSC4AdvisorTraffic	high	GetGZCLSID returns 4A3AD3E1	Class_00A82FEC			4	4
+00A845B8	cSC4CitySituationAdvice	high	GetGZCLSID returns 8BE3753B; QueryInterface answers 6BEB1E8A, which only cSC4CitySituationAdvice's compares	Class_00A845B8			4	4
+00A84C10	cISC4MySim	medium	base of cSC4MySim in the Mac class hierarchy	Class_00A84C10			1	1
+00A85218	cSC4MySim	high	GetGZCLSID returns 4A1DBBBF (also inherited by 1 subclasses); QueryInterface answers 8BC01FFE, which only cSC4MySim's compares (also inherited by 1 subclasses)	Class_00A85218			5	5
+00A85544	cSC4MySimAgentSimulator	high	GetGZCLSID returns 29E37DEC	Class_00A85544			3	3
+00A855A4	cISC4MySimBalloonAdvice	medium	base of cSC4MySimBalloonAdvice in the Mac class hierarchy	Class_00A855A4			1	1
+00A85650	cSC4MySimBalloonAdvice	high	GetGZCLSID returns 6B70EFAD	Class_00A85650			4	4
+00A857CC	cSC4MySimDispatch	high	GetGZCLSID returns CBC14674; QueryInterface answers EB8B6F9A, which only cSC4MySimDispatch's compares	Class_00A857CC			3	3
+00A85D08	cISC4MyStreetSim	medium	base of cSC4MyStreetSim in the Mac class hierarchy	Class_00A85D08			1	1
+00A85ED0	cSC4MyStreetSim	high	GetGZCLSID returns 0BF606A5	Class_00A85ED0			6	6
+00A861B8	cSC4TutorialSystem	high	GetGZCLSID returns AA3836FB; QueryInterface answers AA3836F6, which only cSC4TutorialSystem's compares	Class_00A861B8			6	5
+00A86490	cISC424HourClock	medium	base of cSC424HourClock in the Mac class hierarchy	Class_00A86490			1	1
+00A86588	cSC424HourClock	high	GetGZCLSID returns A7E7F929	Class_00A86588			5	5
+00A866A8	cISC4AnimationTickManager	medium	base of cSC4AnimationTickManager in the Mac class hierarchy	Class_00A866A8			1	1
+00A86864	cIGZWinMessageFilter	medium	base of cSC4App in the Mac class hierarchy	Class_00A86864			1	1
+00A86878	cISC4App	medium	base of cSC4App in the Mac class hierarchy	Class_00A86878			1	1
+00A872C0	cSC4BuildingOccupant	high	GetGZCLSID returns A9BD882D; QueryInterface answers 87DDA3A9, which only cSC4BuildingOccupant's compares	Class_00A872C0			5	5
+00A87320	cISC4BuildingOccupant	medium	base of cSC4BuildingOccupant in the Mac class hierarchy	Class_00A87320			1	1
+00A873C0	cISC4City	medium	base of cSC4City in the Mac class hierarchy	Class_00A873C0			1	1
+00A87888	cSC4CityDetailManager	high	GetGZCLSID returns EAD4BA36	Class_00A87888			2	2
+00A88004	cSC4Demolition	high	GetGZCLSID returns 0990C38A	Class_00A88004			3	3
+00A88108	cSC4DispatchManager	high	GetGZCLSID returns 4990BD93	Class_00A88108			3	3
+00A881C0	cISC4ViewObject3D	medium	base of cSTEOverlayManager in the Mac class hierarchy	Class_00A881C0			1	1
+00A881D4	cSC4ViewObject3D	medium	base of cSTEOverlayManager in the Mac class hierarchy	Class_00A881D4			1	2
+00A88308	cISC4FireOccupant	medium	base of cSC4FireOccupant in the Mac class hierarchy	Class_00A88308			1	1
+00A88460	cSC4FireOccupant	high	GetGZCLSID returns 29D25F1D; QueryInterface answers 69D25C60, which only cSC4FireOccupant's compares	Class_00A88460			5	5
+00A884AC	cISC4FloraOccupant	medium	base of cSC4FloraOccupant in the Mac class hierarchy	Class_00A884AC			1	1
+00A88608	cSC4FloraOccupant	high	GetGZCLSID returns A9C05C85; QueryInterface answers A9C05C85, which only cSC4FloraOccupant's compares; QueryInterface answers its class ID	cSC4FloraOccupant	low	QueryInterface answers its class id	5	5
+00A8CBF8	cSC4GameDataRegistry	medium	QueryInterface answers E898ED03, which only cSC4GameDataRegistry's compares	cSC4GameDataRegistry	low	only class implementing cISC4GameDataRegistry	3	3
+00A8CCB4	cSC4HistoryWarehouse	high	GetGZCLSID returns 89EFA536	Class_00A8CCB4			3	3
+00A8CE28	cSC4LandfillOccupant	high	GetGZCLSID returns 8A22BEBE	Class_00A8CE28			5	5
+00A8CE60	cISC4LandfillOccupant	medium	base of cSC4LandfillOccupant in the Mac class hierarchy	Class_00A8CE60			1	1
+00A8EC58	cSC4LotConfigurationManager	high	GetGZCLSID returns 299062C0	Class_00A8EC58			3	3
+00A8EDBC	cSC4OccupantTypesFilter	high	GetGZCLSID returns E9C75EE8	Class_00A8EDBC			2	2
+00A8EDF8	cSC4ModelMaker	high	GetGZCLSID returns A9C741B3; QueryInterface answers its class ID	cSC4ModelMaker	low	QueryInterface answers its class id	2	2
+00A8EE38	cSC4OccupantTypesFilterHashed	high	GetGZCLSID returns AA25CB90	Class_00A8EE38			2	2
+00A8EF00	cSC4Nation	high	GetGZCLSID returns C9DC0477	Class_00A8EF00			3	3
+00A8F79C	cSC4OccupantTypeFilter	high	GetGZCLSID returns E9C75ED1	Class_00A8F79C			2	2
+00A8F7F0	cSC4OccupantManager	high	GetGZCLSID returns 098F964D	Class_00A8F7F0			3	3
+00A8F928	cSC4PropManager	high	GetGZCLSID returns A990BD10	Class_00A8F928			3	3
+00A8FAD4	cSC4ViewLevelOccupantFilter	high	GetGZCLSID returns AAC3C01D	LayerOccupantFilter	low	addresses (low): mbworth/sc4-region-sync@cc89c9a18fb5	2	2
+00A8FC6C	cISC4ToxicOccupant	medium	base of cSC4ToxicOccupant in the Mac class hierarchy	Class_00A8FC6C			1	1
+00A8FDA8	cSC4ToxicOccupant	high	GetGZCLSID returns ABF98CB5; QueryInterface answers ABF98CB3, which only cSC4ToxicOccupant's compares	Class_00A8FDA8			5	5
+00A8FED8	cSC4TrafficNetworkMap	high	GetGZCLSID returns 6A0F82B2	Class_00A8FED8			4	4
+00A92E00	cSC4ZoneManager	high	GetGZCLSID returns 298F9B2D	cSC4ZoneManager	low	addresses (low): UlisseWolf/SC4-System-Integration-Module@b356c1436dcf	3	3
+00A931C4	cIGZSndEventHandler	medium	base of cSC4AudioEventHandlerDisasterFire in the Mac class hierarchy	Class_00A931C4			1	1
+00A931D4	cISC4AEMSEvents	medium	base of cSC4AudioAEMSEventSystem in the Mac class hierarchy	Class_00A931D4			1	1
+00A93284	cSC4AudioAEMSEventSystem	low	only Mac descendant of its named base whose layout fits	Class_00A93284			5	5
+00A934A8	cSC4AudioAmbienceLayer	medium	QueryInterface answers 4A2835FE, which only cSC4AudioAmbienceLayer's compares	cSC4AudioAmbienceLayer	low	QueryInterface answers its class id	1	1
+00A93658	cRZSystemService	medium	base of cSC424HourClock in the Mac class hierarchy	Class_00A93658			1	2
+00A94018	cIGZInitShutdown	medium	base of cSC4AudioEventHandlerDisasterFire in the Mac class hierarchy	Class_00A94018			1	1
+00A94340	cSC4AudioScapeManager	medium	QueryInterface answers 29E39DB4, which only cSC4AudioScapeManager's compares	Class_00A94340			3	3
+00A943C0	cIGZSndUpdateTarget	medium	base of cSC4AudioSoundManager in the Mac class hierarchy	Class_00A943C0			1	1
+00A943D0	cIGZSndCompletionFunctionObject	medium	base of cSC4AudioSoundManager in the Mac class hierarchy	Class_00A943D0			1	1
+00A94428	cSC4AudioSoundManager	medium	QueryInterface answers 4A47DC0D, which only cSC4AudioSoundManager's compares	cSC4AudioSoundManager	low	QueryInterface answers its class id	4	4
+00A94608	cSC4Aircraft	high	GetGZCLSID returns C96E75DC (also inherited by 3 subclasses); QueryInterface answers C96E75DC, which only cSC4Aircraft's compares (also inherited by 3 subclasses); QueryInterface answers its class ID (also inherited by 3 subclasses)	Class_00A94608			6	6
+00A94B38	cSC4Airplane	high	GetGZCLSID returns CBEB4F62	Class_00A94B38			6	6
+00A94FB0	cSC4Ambulance	high	GetGZCLSID returns 6C1ACDE1	Class_00A94FB0			6	6
+00A953A8	cISC4Automaton	medium	base of cSC4Aircraft in the Mac class hierarchy	Class_00A953A8			1	1
+00A95880	cSC4AutomataManager	high	GetGZCLSID returns 498F9CB5 (also inherited by 1 subclasses)	Class_00A95880			4	4
+00A95AC0	cSC4Automaton	medium	base of cSC4Aircraft in the Mac class hierarchy	Class_00A95AC0			6	6
+00A95D90	cSC4AutomataController	high	GetGZCLSID returns 4A18672B	Class_00A95D90			2	2
+00A95E48	cSC4AutomataAttractor	high	GetGZCLSID returns 6A1628BA	Class_00A95E48			2	2
+00A95F00	cSC4AutomataGenerator	high	GetGZCLSID returns 4A1628C5	Class_00A95F00			2	2
+00A96058	cSC4AutomataControllerManager	high	GetGZCLSID returns CA14CA03	Class_00A96058			4	4
+00A96BA8	cSC4AutomataScriptSystem	high	GetGZCLSID returns 4A1B664E	Class_00A96BA8			4	4
+00A97E58	cSC4CitySituationManager	high	GetGZCLSID returns 0BB14381	Class_00A97E58			5	5
+00A981E0	cSC4EmergencyVehicle	medium	base of cSC4Ambulance in the Mac class hierarchy	Class_00A981E0			6	6
+00A991E0	cSC4Helicopter	high	GetGZCLSID returns 8BA98EDA	Class_00A991E0			6	6
+00A9A0C0	cSC4PatrolCar	high	GetGZCLSID returns 4A222B98	Class_00A9A0C0			6	6
+00A9BD88	cSC4TrafficAutomataManager	medium	base of cSC4PedestrianManager in the Mac class hierarchy	Class_00A9BD88			4	4
+00A9C068	cSC4TrafficAutomaton	medium	base of cSC4Ambulance in the Mac class hierarchy	Class_00A9C068			6	6
+00A9D9B0	cSC4ViewInputControlPlayerDrive	low	only Mac descendant of its named base whose layout fits	Class_00A9D9B0			3	3
+00A9DBB8	cSC4Watercraft	high	GetGZCLSID returns 096E75F5; QueryInterface answers 096E75F5, which only cSC4Watercraft's compares; QueryInterface answers its class ID	cSC4Watercraft	low	QueryInterface answers its class id	6	6
+00A9E0E4	cISC4DisasterInstance	medium	base of cSC4DisasterInstanceRiot in the Mac class hierarchy	Class_00A9E0E4			1	1
+00A9E838	cSC4DisasterInstanceRiot	high	GetGZCLSID returns 4A38206D	Class_00A9E838			4	4
+00A9EFB4	cISC4EffectMaps	medium	base of cSC4EffectMaps in the Mac class hierarchy	Class_00A9EFB4			1	1
+00A9F008	cSC4EffectMaps	low	only Mac class whose layout fits the 1 interface IDs it answers	Class_00A9F008			2	2
+00AA2250	cSC4ConstructionOccupant	high	GetGZCLSID returns A97F909E; QueryInterface answers 496E7636, which only cSC4ConstructionOccupant's compares	Class_00AA2250			8	7
+00AA239C	cISC4DBSegment	medium	base of cSC4DBSegment in the Mac class hierarchy	Class_00AA239C			1	1
+00AA2654	cSC4DBSegment	low	only Mac class whose layout fits the 1 interface IDs it answers	Class_00AA2654			3	3
+00AA2758	cSC4Demand	high	GetGZCLSID returns 8990C12D	Class_00AA2758			2	2
+00AA29A0	cSC4FoundationOccupant	high	GetGZCLSID returns 49C05C8F; QueryInterface answers C8FCE101, which only cSC4FoundationOccupant's compares	Class_00AA29A0			5	5
+00AA29D4	cISC4FoundationOccupant	medium	base of cSC4FoundationOccupant in the Mac class hierarchy	Class_00AA29D4			1	1
+00AA2C18	cISC4CellTextureModel	medium	base of cSC4CellTextureModel in the Mac class hierarchy	Class_00AA2C18			1	1
+00AA2C80	cSC4CellTextureModel	medium	QueryInterface answers A9E2831D, which only cSC4CellTextureModel's compares	Class_00AA2C80			2	2
+00AA2CA4	cISC4LotBaseTextureOccupant	medium	base of cSC4LotBaseTextureOccupant in the Mac class hierarchy	Class_00AA2CA4			1	1
+00AA2E18	cSC4LotBaseTextureOccupant	high	GetGZCLSID returns C97F987C; QueryInterface answers 097F6D98, which only cSC4LotBaseTextureOccupant's compares	Class_00AA2E18			5	5
+00AA2E84	cISC4LotRetainingWallModel	medium	base of cSC4LotRetainingWallModel in the Mac class hierarchy	Class_00AA2E84			1	1
+00AA2EF8	cSC4LotRetainingWallModel	medium	QueryInterface answers A9E2831E, which only cSC4LotRetainingWallModel's compares	Class_00AA2EF8			2	2
+00AA2F30	cISC4LotRetainingWallOccupant	medium	base of cSC4LotRetainingWallOccupant in the Mac class hierarchy	Class_00AA2F30			1	1
+00AA3080	cSC4LotRetainingWallOccupant	high	GetGZCLSID returns 49C05C9F; QueryInterface answers 295D1162, which only cSC4LotRetainingWallOccupant's compares	Class_00AA3080			5	5
+00AA40B8	cISC4Occupant	medium	base of cSC4BuildingOccupant in the Mac class hierarchy	Class_00AA40B8			1	1
+00AA42C8	cSC4OccupantFilter	medium	base of cSC4OccupantTypesFilter in the Mac class hierarchy	Class_00AA42C8			2	2
+00AA42FC	cSC4NetworkOccupantFilter	high	GetGZCLSID returns EAC3A3D2	Class_00AA42FC			2	2
+00AA442C	cSC4StringSpecificationOccupantFilter	high	GetGZCLSID returns 0BCEB6C2	Class_00AA442C			2	2
+00AA45E4	cISC4PropOccupantTerrainDecal	medium	base of cSC4PropOccupantTerrainDecal in the Mac class hierarchy	Class_00AA45E4			1	1
+00AA4790	cSC4PropOccupantTerrainDecal	high	GetGZCLSID returns 2977AA48	Class_00AA4790			7	7
+00AA47AC	cISC4PropOccupantVisualEffect	medium	base of cSC4PropOccupantVisualEffect in the Mac class hierarchy	Class_00AA47AC			1	1
+00AA4900	cSC4PropOccupant	high	GetGZCLSID returns 2977AA47	cSC4PropOccupant	low	QueryInterface answers its class id	6	6
+00AA4B30	cSC4PropOccupantBurntBuilding	high	GetGZCLSID returns C9EFB016	Class_00AA4B30			7	7
+00AA4D28	cSC4PropOccupantAutomataController	high	GetGZCLSID returns 2A4017A0; QueryInterface answers 8A401788, which only cSC4PropOccupantAutomataController's compares	cSC4PropOccupantAutomataController	low	QueryInterface answers its class id	7	7
+00AA4ED8	cSC4PropOccupantVisualEffect	high	GetGZCLSID returns 2977AA49; QueryInterface answers 09820792, which only cSC4PropOccupantVisualEffect's compares	Class_00AA4ED8			7	7
+00AA4F78	cISC4PylonOccupant	medium	base of cSC4PylonOccupant in the Mac class hierarchy	Class_00AA4F78			1	1
+00AA5150	cSC4PylonOccupant	high	GetGZCLSID returns 49B6D69B; QueryInterface answers C9B6D7D6, which only cSC4PylonOccupant's compares	Class_00AA5150			7	7
+00AA5268	cISC4SignpostOccupant	medium	base of cSC4SignpostOccupant in the Mac class hierarchy	Class_00AA5268			1	1
+00AA5478	cSC4SignpostOccupant	high	GetGZCLSID returns AB72FBB3; QueryInterface answers 4B44FBE2, which only cSC4SignpostOccupant's compares	Class_00AA5478			8	8
+00AA54B4	cISC4TextDecalOccupant	medium	base of cSC4TextDecalOccupant in the Mac class hierarchy	Class_00AA54B4			1	1
+00AA5680	cSC4TextDecalOccupant	high	GetGZCLSID returns 8B79C707; QueryInterface answers 2B3B7D86, which only cSC4TextDecalOccupant's compares	Class_00AA5680			7	7
+00AA5B80	cSC4WinGridPopupStringListMenu	low	only Mac descendant of its named base whose layout fits	Class_00AA5B80			2	2
+00AA6658	cSC4ViewInputControl	medium	base of cSC4ViewInputControlDemolish in the Mac class hierarchy	Class_00AA6658			1	1
+00AA6CA0	cISCExemplarPropertyHolder	medium	base of cSC4BuildingOccupant in the Mac class hierarchy	Class_00AA6CA0			1	1
+00AA6CD8	cSCPropertyHolder	medium	base of cSC4City in the Mac class hierarchy	Class_00AA6CD8			2	1
+00AA6D50	cSCExemplarPropertyHolder	medium	base of cSC4BuildingOccupant in the Mac class hierarchy	Class_00AA6D50			1	2
+00AA7038	cSC4NetworkOccupantWithPreBuiltModel	high	GetGZCLSID returns 49C1A034; QueryInterface answers 49C1A034, which only cSC4NetworkOccupantWithPreBuiltModel's compares; QueryInterface answers its class ID	cSC4NetworkOccupantWithPreBuiltModel	low	QueryInterface answers its class id	6	6
+00AA7300	cSC4NetworkBridgeOccupant	high	GetGZCLSID returns 49CC1BCD; QueryInterface answers its class ID	cSC4NetworkBridgeOccupant	low	QueryInterface answers its class id	6	6
+00AA7958	cSC4NetworkLotManager	high	GetGZCLSID returns E9A6CD3B	Class_00AA7958			3	3
+00AA7AD0	cSC4NetworkManager	high	GetGZCLSID returns C990BD46	Class_00AA7AD0			3	3
+00AA7DB8	cISC4NetworkOccupant	medium	base of cSC4NetworkOccupantWithPreBuiltModel in the Mac class hierarchy	Class_00AA7DB8			1	1
+00AA8080	cSC4NetworkOccupant	high	GetGZCLSID returns C9C05C6E	Class_00AA8080			6	6
+00AA9308	cSC4NetworkTunnelOccupant	high	GetGZCLSID returns 8A4BD52B; QueryInterface answers its class ID	cSC4NetworkTunnelOccupant	low	QueryInterface answers its class id	6	6
+00AA9578	cSC4PipeConnectionOccupant	high	GetGZCLSID returns EA0A5ACF; QueryInterface answers EA0A5ACF, which only cSC4PipeConnectionOccupant's compares; QueryInterface answers its class ID	cSC4PipeConnectionOccupant	low	QueryInterface answers its class id	6	6
+00AA97B8	cSC4PipeOccupant	high	GetGZCLSID returns 49C05B9F; QueryInterface answers its class ID	cSC4PipeOccupant	low	QueryInterface answers its class id	6	6
+00AA9B40	cISC4PowerLineOccupant	medium	base of cSC4PowerLineOccupant in the Mac class hierarchy	Class_00AA9B40			1	1
+00AA9CB8	cISC4PowerPoleOccupant	medium	base of cSC4PowerPoleOccupant in the Mac class hierarchy	Class_00AA9CB8			1	1
+00AAA188	cSC4SubwayConnectionOccupant	high	GetGZCLSID returns CA15ED6B; QueryInterface answers its class ID	cSC4SubwayConnectionOccupant	low	QueryInterface answers its class id	6	6
+00AAA3C8	cSC4SubwayOccupant	high	GetGZCLSID returns CA16374F; QueryInterface answers its class ID	cSC4SubwayOccupant	low	QueryInterface answers its class id	6	6
+00AAA5C0	cSC4SubwayTool	low	only Mac descendant of its named base whose layout fits	Class_00AAA5C0			2	2
+00AAA840	cSC4UndergroundConnectionOccupant	high	GetGZCLSID returns 8A139184; QueryInterface answers 8A139184, which only cSC4UndergroundConnectionOccupant's compares; QueryInterface answers its class ID	cSC4UndergroundConnectionOccupant	low	QueryInterface answers its class id	6	6
+00AAA950	cSC4UndergroundNetworkTool	medium	base of cSC4PipeTool in the Mac class hierarchy	Class_00AAA950			2	2
+00AAAD40	cSC4UndergroundOccupant	medium	QueryInterface answers 4A10AFC2, which only cSC4UndergroundOccupant's compares	cSC4UndergroundOccupant	low	QueryInterface answers its class id	6	6
+00AADA64	cGZPersistResourceKeyList	medium	QueryInterface answers 656B8F12, which only cGZPersistResourceKeyList's compares	cGZPersistResourceKeyList	low	only class implementing cIGZPersistResourceKeyList	1	1
+00AAEFF8	cSCResExemplarCohort	medium	QueryInterface answers 452160FB, which only cSCResExemplarCohort's compares	Class_00AAEFF8			3	3
+00AAF0D0	cSCResExemplar	medium	QueryInterface answers A52160F5, which only cSCResExemplar's compares; QueryInterface answers its class ID	Class_00AAF0D0			3	3
+00AAF7D4	cISCResKeyEnumerator	medium	base of cSCResKeyEnumerator in the Mac class hierarchy	Class_00AAF7D4			1	1
+00AAF7F0	cISCResKeyTable	medium	base of cSCResKeyTable in the Mac class hierarchy	Class_00AAF7F0			1	1
+00AAF8AC	cSCResKeyEnumerator	medium	QueryInterface answers A787D86B, which only cSCResKeyEnumerator's compares	Class_00AAF8AC			2	2
+00AAFBFC	cISCResourceCatalogView	medium	base of cSCResourceCatalogView in the Mac class hierarchy	Class_00AAFBFC			1	1
+00AAFE7C	cSCResourceCatalogView	medium	QueryInterface answers 7A368EE3, which only cSCResourceCatalogView's compares	Class_00AAFE7C			2	2
+00AB0714	cSC4AirportDeveloper	high	GetGZCLSID returns AA2049A1; QueryInterface answers EA20548D, which only cSC4AirportDeveloper's compares	Class_00AB0714			4	4
+00AB0750	cISC4AirportDeveloper	medium	base of cSC4AirportDeveloper in the Mac class hierarchy	Class_00AB0750			1	1
+00AB07C8	cSC4AuraSimulator	high	GetGZCLSID returns 0990BDD8	Class_00AB07C8			3	3
+00AB0908	cSC4BudgetSimulator	high	GetGZCLSID returns E990BE01	cSC4BudgetSimulator	low	addresses (low): UlisseWolf/SC4-System-Integration-Module@b356c1436dcf	3	3
+00AB0AF8	cSC4BuildingDevelopmentSimulator	high	GetGZCLSID returns 8990BE7A	Class_00AB0AF8			4	4
+00AB0C7C	cSC4CivicBuildingSimulator	high	GetGZCLSID returns 0A413481	Class_00AB0C7C			3	3
+00AB0CCC	cSC4CommercialSimulator	high	GetGZCLSID returns 8990C080	Class_00AB0CCC			3	3
+00AB0DC8	cSC4CrimeSimulator	high	GetGZCLSID returns 8990C09A	Class_00AB0DC8			4	4
+00AB0EB0	cSC4DepartmentBudget	high	GetGZCLSID returns E990BFFC	cSC4DepartmentBudget	low	QueryInterface answers its class id	2	2
+00AB0F58	cSC4LineItem	high	GetGZCLSID returns AA313C9F	cSC4LineItem	low	QueryInterface answers its class id	2	2
+00AB0FB0	cISC4DispatchSource	medium	base of cSC4FireProtectionSimulator in the Mac class hierarchy	Class_00AB0FB0			1	1
+00AB1008	cSC4FirePlaneDispatchSource	high	GetGZCLSID returns 4C0AE114	Class_00AB1008			3	3
+00AB1068	cISC4FireProtectionSimulator	medium	base of cSC4FireProtectionSimulator in the Mac class hierarchy	Class_00AB1068			1	1
+00AB1160	cSC4FireProtectionSimulator	high	GetGZCLSID returns 2990C05A	Class_00AB1160			4	4
+00AB128C	cSC4FlammabilitySimulator	high	GetGZCLSID returns E990C045	Class_00AB128C			3	3
+00AB13C0	cSC4FloraSimulator	high	GetGZCLSID returns C990C034	Class_00AB13C0			3	3
+00AB1488	cSC4GrowthDeveloper	high	GetGZCLSID returns 0990C138	cSC4GrowthDeveloper	low	addresses (low): UlisseWolf/SC4-System-Integration-Module@b356c1436dcf	3	3
+00AB1530	cSC4IndustrialSimulator	high	GetGZCLSID returns A990C022	Class_00AB1530			3	3
+00AB1554	cSC4LandfillDeveloper	high	GetGZCLSID returns EA09D4AE	Class_00AB1554			1	3
+00AB1670	cSC4LandValueSimulator	high	GetGZCLSID returns E990C18E	Class_00AB1670			3	3
+00AB16E8	cISC4Lot	medium	base of cSC4Lot in the Mac class hierarchy	Class_00AB16E8			1	1
+00AB1800	cISC4TrafficSource	medium	base of cSC4Lot in the Mac class hierarchy	Class_00AB1800			1	1
+00AB18DC	cSC4BusinessUnit	high	GetGZCLSID returns 4A232DA8	Class_00AB18DC			3	3
+00AB19B0	cSC4Lot	high	GetGZCLSID returns C9BD5D4A	cSC4Lot	low	addresses (low): UlisseWolf/SC4-System-Integration-Module@b356c1436dcf	4	4
+00AB1B98	cSC4LotDeveloper	high	GetGZCLSID returns A990BFE0	cSC4LotDeveloper	low	addresses (low): UlisseWolf/SC4-System-Integration-Module@b356c1436dcf	3	3
+00AB1CB0	cISC4NeighborDeal	medium	base of cSC4NeighborDeal in the Mac class hierarchy	Class_00AB1CB0			1	1
+00AB1E7C	cISC4NeighborConnection	medium	base of cSC4NeighborConnection in the Mac class hierarchy	Class_00AB1E7C			1	1
+00AB20AC	cSC4ParkManager	high	GetGZCLSID returns AA3FE6BC	cSC4ParkManager	low	QueryInterface answers its class id	3	3
+00AB22D0	cSC4PoliceHelicopterDispatchSource	high	GetGZCLSID returns 0C0B06E8	Class_00AB22D0			3	3
+00AB2348	cISC4PoliceSimulator	medium	base of cSC4PoliceSimulator in the Mac class hierarchy	Class_00AB2348			1	1
+00AB2490	cSC4PoliceSimulator	high	GetGZCLSID returns 6990C04F	Class_00AB2490			4	4
+00AB2630	cSC4PollutionSimulator	high	GetGZCLSID returns 8990C065	Class_00AB2630			4	4
+00AB2790	cSC4PortDeveloper	high	GetGZCLSID returns 0A2C4EEE	cSC4PortDeveloper	low	addresses (low): UlisseWolf/SC4-System-Integration-Module@b356c1436dcf	3	3
+00AB28B8	cSC4PowerSimulator	high	GetGZCLSID returns 0990C005	Class_00AB28B8			3	3
+00AB29B0	cSC4WealthRequester	high	GetGZCLSID returns 89C49986	Class_00AB29B0			2	2
+00AB29F8	cSC4PropDeveloper	high	GetGZCLSID returns 89C48F47	Class_00AB29F8			3	3
+00AB2B10	cSC4ProtectionSimulator	medium	base of cSC4FireProtectionSimulator in the Mac class hierarchy	Class_00AB2B10			3	3
+00AB2C10	cSC4ResidentialSimulator	high	GetGZCLSID returns 4990C013	Class_00AB2C10			3	3
+00AB2D50	cISC4SeaportDeveloper	medium	base of cSC4SeaportDeveloper in the Mac class hierarchy	Class_00AB2D50			1	1
+00AB2E10	cSC4SeaportDeveloper	high	GetGZCLSID returns EA230A28; QueryInterface answers CA22FE3E, which only cSC4SeaportDeveloper's compares	Class_00AB2E10			4	4
+00AB2E68	cISC4Simulator	medium	base of cSC4Simulator in the Mac class hierarchy	Class_00AB2E68			1	1
+00AB2FB8	cSC4Simulator	high	GetGZCLSID returns 2990C1E5	Class_00AB2FB8			5	5
+00AB3118	cSC4TractDeveloper	high	GetGZCLSID returns 2990C142	cSC4TractDeveloper	low	addresses (low): UlisseWolf/SC4-System-Integration-Module@b356c1436dcf	3	3
+00AB33D0	cSC4TrafficSimulator	high	GetGZCLSID returns 6990C1AA	Class_00AB33D0			3	3
+00AB3610	cSC4WeatherSimulator	high	GetGZCLSID returns 2990C1BC	Class_00AB3610			4	4
+00AB3930	cISTEOverlayManager	medium	base of cSTEOverlayManager in the Mac class hierarchy	Class_00AB3930			1	1
+00AB3B00	cSTESurfaceWater	high	GetGZCLSID returns 0B8DA7DB	Class_00AB3B00			3	3
+00AB4380	cISTETerrainView	medium	base of cSTETerrainView3D in the Mac class hierarchy	Class_00AB4380			1	1
+00AB4480	cSTETerrainView3D	high	GetGZCLSID returns C9B84E10	cSTETerrainView3D	low	QueryInterface answers its class id	5	5
+00AB4658	cIGZWinKnob	medium	base of cGZWinKnob in the Mac class hierarchy	Class_00AB4658			1	1
+00AB4900	cGZWinKnob	medium	QueryInterface answers 0BCBF1DF, which only cGZWinKnob's compares	Class_00AB4900			2	2
+00AB6718	cISC4WinCalloutBox	medium	base of cSC4WinCalloutBox in the Mac class hierarchy	Class_00AB6718			1	1
+00AB69D0	cSC4WinCalloutBox	medium	QueryInterface answers C9B432CF, which only cSC4WinCalloutBox's compares	Class_00AB69D0			2	2
+00AB6A28	cISC4WinCatalogView	medium	base of cSC4WinCatalogView in the Mac class hierarchy	Class_00AB6A28			1	1
+00AB6A84	cISC4WinTertiaryMenuFrame	medium	base of cSC4WinTertiaryMenuFrame in the Mac class hierarchy	Class_00AB6A84			1	1
+00AB6D04	cSC4WinTertiaryMenuFrame	medium	QueryInterface answers 8A25CE2C, which only cSC4WinTertiaryMenuFrame's compares	Class_00AB6D04			2	2
+00AB6D28	cSC4WinCatalogView	medium	QueryInterface answers 49D98264, which only cSC4WinCatalogView's compares	Class_00AB6D28			2	2
+00AB6FE4	cSC4CatalogItem	low	only Mac class whose layout fits the 1 interface IDs it answers	Class_00AB6FE4			1	1
+00AB78A0	cSC4WinIMECandidateList	low	only Mac descendant of its named base whose layout fits	Class_00AB78A0			3	3
+00AB7E14	cISC4ViewManager	medium	base of cSC4WinMapView in the Mac class hierarchy	Class_00AB7E14			1	1
+00AB889C	cISC4WinRCI	medium	base of cSC4WinRCI in the Mac class hierarchy	Class_00AB889C			1	1
+00AB95E0	cISC4TiledScrollingCanvasSource	medium	base of cSC4WinRegionView in the Mac class hierarchy	Class_00AB95E0			1	1
+00AB9EB8	cSC4WinSplashScreen	medium	QueryInterface answers AA38326E, which only cSC4WinSplashScreen's compares	cSC4WinSplashScreen	low	QueryInterface answers its class id	2	2
+00ABA3F8	cISC4WinTrendBar	medium	base of cSC4WinTrendBar in the Mac class hierarchy	Class_00ABA3F8			1	1
+00ABAB60	cSC43DRender	high	GetGZCLSID returns E9C622D8	cSC43DRender	low	QueryInterface answers its class id	3	3
+00ABAD18	cSC4CameraControl	high	GetGZCLSID returns C9C628EC	cSC4CameraControl	low	QueryInterface answers its class id	1	1
+00ABC9C0	cISC4View3DWin	medium	base of cSC4View3DWin in the Mac class hierarchy	Class_00ABC9C0			1	1
+00ABD3F4	cS3DMaterialManager	medium	QueryInterface answers FAC0E21A, which only cS3DMaterialManager's compares	Class_00ABD3F4			3	3
+00ABD4B4	cS3DModelInstanceBasic	medium	base of cSC4CellTextureModel in the Mac class hierarchy	Class_00ABD4B4			1	1
+00ABD6B4	cS3DResSpriteAnim	low	only Mac class whose layout fits the 1 interface IDs it answers	Class_00ABD6B4			2	2
+00ABD6FC	cS3DResSpriteAnimTable	low	only Mac class whose layout fits the 1 interface IDs it answers	Class_00ABD6FC			2	2
+00ABD744	cIS3DResSpriteAnim	medium	base of cS3DResSpriteAnim in the Mac class hierarchy	Class_00ABD744			1	1
+00ABD758	cIS3DResSpriteAnimTable	medium	base of cS3DResSpriteAnimTable in the Mac class hierarchy	Class_00ABD758			1	1
+00ABEA10	cSC4OrdinanceSimple	high	GetGZCLSID returns 8BD4FC74; QueryInterface answers AA5E2247, which only cSC4OrdinanceSimple's compares	cSC4OrdinanceSimple	low	QueryInterface answers its class id	4	4
+00ABEAC0	cSC4OrdinanceSimulator	high	GetGZCLSID returns A990C08E	Class_00ABEAC0			3	3
+00ABFED0	cRZFile	medium	QueryInterface answers E0203645, which only cRZFile's compares (also inherited by 1 subclasses)	cRZFile	low	slots (2 of 2 named)	1	1
+00AC1668	cGZDrawSystem	medium	QueryInterface answers 4B2EA3B3, which only cGZDrawSystem's compares	Class_00AC1668			3	3
+00AC2B18	cIGZSnd	medium	base of cHitControlGroup in the Mac class hierarchy	Class_00AC2B18			1	1
+00AC2BDC	cIGZSndDataSourceHolder	medium	base of cHitChannel in the Mac class hierarchy	Class_00AC2BDC			1	1
+00AC2D78	cIGZSnd3D	medium	base of cHitChannel in the Mac class hierarchy	Class_00AC2D78			1	1
+00AC3154	cIGZApp	medium	base of cSC4App in the Mac class hierarchy	Class_00AC3154			1	1
+00AC31E4	cGZApp	medium	base of cSC4App in the Mac class hierarchy	Class_00AC31E4			3	3
+00AC32E4	cIGZCOM	medium	base of cGZCOM in the Mac class hierarchy	Class_00AC32E4			1	1
+00AC3368	cGZCOM	medium	QueryInterface answers 4241330D, which only cGZCOM's compares	cGZCOM	low	only class implementing cIGZCOM	3	4
+00AC33A0	cGZCOMLibrary	low	only Mac class whose layout fits the 1 interface IDs it answers	cGZCOMLibrary	low	only class implementing cIGZCOMLibrary	1	1
+00AC534C	cRZExceptionNotification	low	only Mac class whose layout fits the 1 interface IDs it answers	Class_00AC534C			1	1
+00AC55D8	cGZFont	medium	QueryInterface answers 10673960, which only cGZFont's compares	Class_00AC55D8			1	1
+00AC7880	cGZWinLuaScriptConsole	medium	QueryInterface answers its class ID	cGZWinLuaScriptConsole	low	QueryInterface answers its class id	3	3
+00AC88A0	cGZWinLuaScriptView	low	only Mac descendant of its named base whose layout fits	cGZWinLuaScriptView	low	QueryInterface answers its class id	3	3
+00ACC290	cRZDiskRadioStation	medium	QueryInterface answers 4056574B, which only cRZDiskRadioStation's compares	Class_00ACC290			1	1
+00ACE624	cRZRefCount	medium	base of cSCResKeyTable in the Mac class hierarchy	Class_00ACE624			1	1
+00ACE638	cRZUnknown	medium	base of cSC4Advice in the Mac class hierarchy	Class_00ACE638			1	1
+00ACEC00	cRZMessage2Standard	medium	base of cGZMessage2CommandDispatcherMessage in the Mac class hierarchy	Class_00ACEC00			1	1
+00ACFE40	cGZClipboardManagerClipboard	low	only Mac class whose layout fits the 1 interface IDs it answers	Class_00ACFE40			1	1
+00ACFEE0	cGZClipboardManager	medium	QueryInterface answers 07EC0010, which only cGZClipboardManager's compares	Class_00ACFEE0			3	3
+00AD1250	cRZLanguageUtility	low	only Mac class whose layout fits the 1 interface IDs it answers	Class_00AD1250			1	1
+00AD14A0	cRZLanguageManager	medium	QueryInterface answers 0054B7D5, which only cRZLanguageManager's compares	Class_00AD14A0			3	3
+00AD1590	cIGZCommandDispatcherObject	medium	base of cGZMessage2CommandDispatcherMessage in the Mac class hierarchy	Class_00AD1590			1	1
+00AD1638	cGZMessage2CommandDispatcherMessage	medium	QueryInterface answers 4B99446A, which only cGZMessage2CommandDispatcherMessage's compares	Class_00AD1638			2	2
+00AD1644	cGZMessage2CommandDispatcher	medium	QueryInterface answers 0B903CC3, which only cGZMessage2CommandDispatcher's compares; QueryInterface answers 0B903CC4, which only cGZMessage2CommandDispatcher's compares	Class_00AD1644			1	1
+00AD16C8	cGZCommandParameterSet	medium	QueryInterface answers 4B8C39E5, which only cGZCommandParameterSet's compares	Class_00AD16C8			1	1
+00AD1708	cGZStringCommandGenerator	medium	QueryInterface answers 0B90251E, which only cGZStringCommandGenerator's compares; QueryInterface answers 0B90251F, which only cGZStringCommandGenerator's compares	Class_00AD1708			1	1
+00AD17A0	cGZCommandServer	medium	QueryInterface answers CB90253A, which only cGZCommandServer's compares; QueryInterface answers CB90253B, which only cGZCommandServer's compares	cGZCommandServer	low	only class implementing cIGZCommandServer	3	3
+00AD1818	cRZOStream	medium	base of cGZDBSDFRecord in the Mac class hierarchy	Class_00AD1818			1	1
+00AD1878	cRZIStream	medium	base of cGZDBSDFRecord in the Mac class hierarchy	Class_00AD1878			1	1
+00AD1A70	cIGZMessageQueueManager2	medium	base of cGZMessageQueueManager2 in the Mac class hierarchy	Class_00AD1A70			1	1
+00AD1AD0	cGZMessageQueue2	medium	QueryInterface answers A52294CD, which only cGZMessageQueue2's compares	cGZMessageQueue2	low	only class implementing cIGZMessageQueue2	1	1
+00AD1B80	cGZMessageQueueManager2	medium	QueryInterface answers 652294BC, which only cGZMessageQueueManager2's compares	Class_00AD1B80			3	4
+00AD1BF4	cGZMessageServer2	medium	QueryInterface answers 652294C7, which only cGZMessageServer2's compares (also inherited by 1 subclasses)	Class_00AD1BF4			3	3
+00AD1DC0	cGZDefaultAllocator	low	only Mac class whose layout fits the 1 interface IDs it answers	Class_00AD1DC0			1	1
+00AD1E58	cRZTextFile	low	only Mac descendant of its named base whose layout fits	Class_00AD1E58			1	1
+00AD2620	cIHitResource	medium	base of cHitResource<cHitList> in the Mac class hierarchy	Class_00AD2620			1	1
+00AD2718	cHitControlGroup	low	only Mac class whose layout fits the 1 interface IDs it answers	Class_00AD2718			2	2
+00AD2790	cHitTrackDataBlock	medium	QueryInterface answers 9B82EAE7, which only cHitTrackDataBlock's compares	Class_00AD2790			1	1
+00AD2BC8	cIGZSndRegisterSet	medium	base of cHitChannel in the Mac class hierarchy	Class_00AD2BC8			1	1
+00AD2BEC	cIGZSndViewUpdateTarget	medium	base of cHitChannel in the Mac class hierarchy	Class_00AD2BEC			1	1
+00AD3FC0	cHitChannel	low	only Mac class whose layout fits the 1 interface IDs it answers	Class_00AD3FC0			6	6
+00AD4378	cHitResource<cHitList>	low	only Mac descendant of its named base whose layout fits	Class_00AD4378			2	2
+00AD4648	cHitList	medium	QueryInterface answers DB1ACFB2, which only cHitList's compares (also inherited by 1 subclasses)	Class_00AD4648			1	1
+00AD4830	cIFreshCellPlayer	medium	base of cFreshCellPlayer in the Mac class hierarchy	Class_00AD4830			1	1
+00AD48A0	cFreshCellPlayer	medium	QueryInterface answers 5DD9D787, which only cFreshCellPlayer's compares	Class_00AD48A0			2	2
+00AD4908	cFreshCell	medium	QueryInterface answers 1DD9C9DE, which only cFreshCell's compares	Class_00AD4908			1	1
+00AD4B48	cFreshDimensionPlayer	medium	QueryInterface answers DC1CF595, which only cFreshDimensionPlayer's compares	SoundObject	low	addresses (low): mbworth/sc4-region-sync@cc89c9a18fb5	2	3
+00AD51F0	cIGZScriptableControlSet	medium	base of cGZScriptableControlSet in the Mac class hierarchy	Class_00AD51F0			1	1
+00AD5220	cIGZRenderControlSet	medium	base of cGZScriptableControlSet in the Mac class hierarchy	Class_00AD5220			1	1
+00AD5248	cGZScriptableControlSet	medium	QueryInterface answers 1A35608A, which only cGZScriptableControlSet's compares	Class_00AD5248			2	3
+00AD5360	cGZLegacyControl	low	only Mac class whose layout fits the 1 interface IDs it answers	Class_00AD5360			3	3
+00AD6CFC	cIGZWinCustom	medium	base of cGZWinCustom in the Mac class hierarchy	Class_00AD6CFC			1	1
+00AD73D4	cGZSndSegmentDataSourceCreator	medium	QueryInterface answers 9B75709E, which only cGZSndSegmentDataSourceCreator's compares	Class_00AD73D4			1	1
+00AD73F8	cGZSndPropertyCache	medium	QueryInterface answers 5D4C6B90, which only cGZSndPropertyCache's compares	Class_00AD73F8			1	1
+00AD747C	cGZSndDefaultEventHandler	low	only Mac class whose layout fits the 1 interface IDs it answers	Class_00AD747C			1	1
+00AD7520	cGZSndSegmentSourceBase	medium	QueryInterface answers 3AFD825F, which only cGZSndSegmentSourceBase's compares	Class_00AD7520			1	1
+00AD75A0	cGZSndEventStd	low	only Mac descendant of its named base whose layout fits	Class_00AD75A0			2	2
+00AD7638	cIGZSndEventStd	medium	base of cGZSndEventStd in the Mac class hierarchy	Class_00AD7638			1	1
+00AD7CF0	cGZPersistDBSerialRecord	medium	base of cGZDBSDFRecord in the Mac class hierarchy	Class_00AD7CF0			4	4
+00AD88C0	cIGZPersistResourceManager	medium	base of cGZPersistResourceManager in the Mac class hierarchy	Class_00AD88C0			1	1
+00AD89D0	cGZPersistResourceManager	medium	QueryInterface answers 656B8EFC, which only cGZPersistResourceManager's compares	cGZPersistResourceManager	low	only class implementing cIGZPersistResourceManager	3	3
+00AD8BEC	cGZPersistResource	medium	base of cSCResExemplarCohort in the Mac class hierarchy	Class_00AD8BEC			1	1
+00AD8CA0	cGZPersistDBSegment	medium	base of cGZDBSegmentPackedFile in the Mac class hierarchy	Class_00AD8CA0			1	1
+00AD8D48	cGZPersistDBRecord	medium	base of cGZDBSDFRecord in the Mac class hierarchy	Class_00AD8D48			1	1
+00AD8D88	cIGZPersistDBSerialRecord	medium	base of cGZDBSDFRecord in the Mac class hierarchy	Class_00AD8D88			1	1
+00AD8FA4	cGZFileNameToResKeyConverterDefault	medium	base of cFreshCellPlayer in the Mac class hierarchy	Class_00AD8FA4			1	1
+00AD8FC8	cIGZPersistDBSegmentDirectoryFiles	medium	base of cGZDBSegmentDirectoryFiles in the Mac class hierarchy	Class_00AD8FC8			1	1
+00AD9030	cIGZPersistDBSDFRecord	medium	base of cGZDBSDFRecord in the Mac class hierarchy	Class_00AD9030			1	1
+00AD9270	cGZDBSDFRecord	medium	QueryInterface answers 856C8D04, which only cGZDBSDFRecord's compares	Class_00AD9270			5	5
+00AD92CC	cGZRESIDtoExtensionMap	medium	QueryInterface answers A56C8CFD, which only cGZRESIDtoExtensionMap's compares	Class_00AD92CC			1	1
+00AD93A0	cGZDBSegmentDirectoryFiles	medium	QueryInterface answers 856C8CF7, which only cGZDBSegmentDirectoryFiles's compares	Class_00AD93A0			2	2
+00AD94A8	cGZBufferResource	low	only Mac class whose layout fits the 1 interface IDs it answers	Class_00AD94A8			2	2
+00AD96EC	cIGZBufferResource	medium	base of cGZBufferResource in the Mac class hierarchy	Class_00AD96EC			1	1
+00AD9868	cIGZDBSegmentMultiPackedFiles	medium	base of cGZPersistDBSegmentMultiPackedFiles in the Mac class hierarchy	Class_00AD9868			1	1
+00AD98C0	cGZPersistDBSegmentMultiPackedFiles	low	only Mac descendant of its named base whose layout fits	Class_00AD98C0			2	2
+00AD9A88	cSLTokenRecord	medium	QueryInterface answers A2ACE662, which only cSLTokenRecord's compares	Class_00AD9A88			1	1
+00AD9FF0	cGZPersistSurveyorWriter	medium	only Mac class whose layout fits the 2 interface IDs it answers	Class_00AD9FF0			1	1
+00ADA340	cGZPersistBinaryReader	low	only Mac class whose layout fits the 1 interface IDs it answers	Class_00ADA340			1	1
+00ADA5B0	cIGZWinKeyAcceleratorRes	medium	base of cRZWinKeyAcceleratorRes in the Mac class hierarchy	Class_00ADA5B0			1	1
+00ADA5F4	cRZWinKeyAcceleratorRes	low	only Mac class whose layout fits the 1 interface IDs it answers	Class_00ADA5F4			2	2
+00ADAE18	cGZGraphicSystem	medium	base of cGZGraphicSystemW32 in the Mac class hierarchy	Class_00ADAE18			1	7
+00ADB17C	cGZGraphicSystemW32	low	only Mac descendant of its named base whose layout fits	Class_00ADB17C			8	9
+00ADB6A8	cIGZWinIMEComposition	medium	base of cGZWinIMEComposition in the Mac class hierarchy	Class_00ADB6A8			1	1
+00ADB720	cIGZWinIMECandidateList	medium	base of cGZWinIMECandidateList in the Mac class hierarchy	Class_00ADB720			1	1
+00ADBA40	cGZWinIMECandidateList	medium	QueryInterface answers 2AC44A93, which only cGZWinIMECandidateList's compares (also inherited by 1 subclasses)	Class_00ADBA40			3	3
+00ADBBF0	cGZWinIMEComposition	medium	QueryInterface answers 2AC44A90, which only cGZWinIMEComposition's compares	Class_00ADBBF0			3	3
+00ADBF80	cGZKeyMessage	medium	only Mac class whose layout fits the 2 interface IDs it answers	cGZKeyMessage	low	only class implementing cIGZKeyMessage	1	1
+00ADC2B0	cIGZWinGen	medium	base of cSC4WinLotConfigurationChooser in the Mac class hierarchy	Class_00ADC2B0			1	1
+00ADC8D8	cGZWin	medium	base of cSC4WinLotConfigurationChooser in the Mac class hierarchy	Class_00ADC8D8			1	1
+00ADCDC8	cIGZWinFileBrowser	medium	base of cGZWinFileBrowser in the Mac class hierarchy	Class_00ADCDC8			1	1
+00ADD348	cIGZWinGrid	medium	base of cGZWinGrid in the Mac class hierarchy	Class_00ADD348			1	1
+00ADDA20	cIGZWinBtn	medium	base of cGZWinBtn in the Mac class hierarchy	Class_00ADDA20			1	1
+00ADF900	cIGZWinTextEdit	medium	base of cGZWinIMEComposition in the Mac class hierarchy	Class_00ADF900			1	1
+00AE04D8	cGZWinSlider	medium	base of cGZWinScrollbar in the Mac class hierarchy	Class_00AE04D8			2	2
+00AE074C	cIGZWinSlider	medium	base of cGZWinScrollbar in the Mac class hierarchy	Class_00AE074C			1	1
+00AE0AB0	cIGZWinScrollbar	medium	base of cGZWinScrollbar in the Mac class hierarchy	Class_00AE0AB0			1	1
+00AE0B00	cIGZWinSpinner	medium	base of cGZWinSpinner in the Mac class hierarchy	Class_00AE0B00			1	1
+00AE0E80	cIGZWinLineInput	medium	base of cGZWinLineInput in the Mac class hierarchy	Class_00AE0E80			1	1
+00AE1210	cIGZWinOptGrp	medium	base of cGZWinOptGrp in the Mac class hierarchy	Class_00AE1210			1	1
+00AE1A28	cIGZWinOutline	medium	base of cGZWinOutline in the Mac class hierarchy	Class_00AE1A28			1	1
+00AE1A78	cGZWinOutline	medium	QueryInterface answers E303E5AE, which only cGZWinOutline's compares	Class_00AE1A78			2	2
+00AE1D24	cIGZWinDragAndDropManager	medium	base of cGZWinDragAndDropManager in the Mac class hierarchy	Class_00AE1D24			1	1
+00AE2018	cGZWinDragAndDropManager	medium	QueryInterface answers 4C0874D7, which only cGZWinDragAndDropManager's compares	Class_00AE2018			5	5
+00AE2EF0	cIGZWinTreeView	medium	base of cGZWinTreeView in the Mac class hierarchy	Class_00AE2EF0			1	1
+00AE3240	cGZWinTreeView	medium	QueryInterface answers 3AE8BAD2, which only cGZWinTreeView's compares	Class_00AE3240			2	2
+00AE3770	cRZWinKeyAccelerator	low	only Mac class whose layout fits the 1 interface IDs it answers	Class_00AE3770			1	1
+00AE37B4	cIGZWinTextTicker	medium	base of cGZWinTextTicker in the Mac class hierarchy	Class_00AE37B4			1	1
+00AE3A44	cGZWinTextTicker	medium	only Mac class whose layout fits the 3 interface IDs it answers	Class_00AE3A44			2	2
+00AE3AB8	cIGZWinFolders	medium	base of cGZWinFolders in the Mac class hierarchy	Class_00AE3AB8			1	1
+00AE3FE4	cGZWinFolders	medium	QueryInterface answers A13351B8, which only cGZWinFolders's compares	Class_00AE3FE4			2	2

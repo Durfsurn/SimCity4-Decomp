@@ -1,0 +1,627 @@
+# Windows class -> PPC class from vtable slots (classes/tools/match_ppc.py). See classes/README.md.
+class	model_name	model_confidence	ppc_class	score	margin	shared	ppc_only	windows_only	verdict	confidence
+00A808B8	cSC4Advice	high	cSC4Advice	5.307	2.5	5.514	0	0.207	agrees	
+00A810E0	cSC4AdviceSubject	high	cSC4AdviceSubject	4.752	10.0	5.006	0	0.253	agrees	
+00A81204	cSC4Advisor	high	cSC4Advisor	7.032	14.059	7.035	0	0.003	agrees	
+00A812CC	cSC4AdvisorBase	medium	cSC4AdvisorBase	6.157	12.309	6.16	0	0.003	agrees	
+00A81514	cSC4AdvisorCityPlanning	high	cSC4AdvisorCityPlanning	10.282	20.559	10.285	0	0.003	agrees	
+00A81C9C	cSC4AdvisorCitySituations	high	cSC4AdvisorCitySituations	6.557	13.109	6.56	0	0.003	agrees	
+00A81D4C	cSC4AdvisorFinance	high	cSC4AdvisorFinance	4.657	10.2	5.66	0	1.003	agrees	
+00A81FDC	cSC4AdvisorHQ	high	cSC4AdvisorHQ	7.657	15.309	7.66	0	0.003	agrees	
+00A8237C	cSC4AdvisorSafety	high	cSC4AdvisorSafety	7.657	15.309	7.66	0	0.003	agrees	
+00A827D8			cRZDate	0.5	43.0	0.5	0	0	new	low
+00A82A20	cRZCmdLine	low	cRZCmdLine	7.993	17.009	9.0	1.0	0.007	agrees	
+00A82AC8	cSC4AdvisorSystem	high	cSC4AdvisorSystem	26.799	53.994	27.006	0	0.207	agrees	
+00A82FEC	cSC4AdvisorTraffic	high	cSC4AdvisorTraffic	7.657	15.309	7.66	0	0.003	agrees	
+00A83548			cSC4AdvisorUIAdvisorWinProc	2.35	5.667	3.36	1.0	0.01	new	medium
+00A83AC0			cSC4AdvisorUIImageWinProc	6.016	9.0	6.36	0	0.343	new	medium
+00A83B8C	cSC4AdviceNeghborDeal	medium	cSC4AdvisorUtility	6.532	15.059	7.535	0	1.003	conflict	
+00A83BE8			cSC4AdviceNeghborDeal	5.224	9.084	7.43	1.0	1.207	conflict	
+00A845B8	cSC4CitySituationAdvice	high	cSC4CitySituationAdvice	51.897	101.287	52.607	0	0.71	agrees	
+00A84B44			cSC4MySimAdvice	4.943	1.25	5.764	0	0.821	new	medium
+00A85218	cSC4MySim	high	cSC4MySim	34.087	43.0	34.424	0	0.337	agrees	
+00A85544	cSC4MySimAgentSimulator	high	cSC4MySimAgentSimulator	13.833	32.866	14.0	0	0.167	agrees	
+00A85650	cSC4MySimBalloonAdvice	high	cSC4MySimBalloonAdvice	11.105	18.123	11.39	0	0.285	agrees	
+00A8576C			cSC4MySimBalloonWinProc	4.131	9.011	4.532	0	0.401	new	medium
+00A857CC	cSC4MySimDispatch	high	cSC4MySimDispatch	9.002	18.0	9.006	0	0.003	agrees	
+00A858D0			cSC4MySimInputControlChangeJob	4.571	8.5	4.596	0	0.025	new	medium
+00A85998			cSC4MySimInputControlDispatch	5.169	10.991	6.234	1.0	0.066	new	medium
+00A85B14			cSC4MySimPool	2.077	5.0	3.088	1.0	0.01	new	medium
+00A85ED0	cSC4MyStreetSim	high	cSC4MyStreetSim	38.087	47.0	38.424	0	0.337	agrees	
+00A85F40			cSC4MyStreetSimInputControl	5.071	10.0	5.346	0	0.275	new	medium
+00A861B8	cSC4TutorialSystem	high	cSC4TutorialSystem	20.966	41.994	21.006	0	0.04	agrees	
+00A8638C			cSC4TutorialUIWinProc	5.029	11.012	6.032	1.0	0.003	new	medium
+00A86588	cSC424HourClock	high	cSC424HourClock	30.39	63.786	32.398	1.0	1.009	agrees	
+00A86690			cSC4AnimationCoordinator	1.167	2.584	1.333	0	0.167	new	low
+00A86760	cSC4AnimationTickManager	medium	cSC4AnimationTickManager	16.406	35.218	18.115	1.0	0.709	agrees	
+00A86C2C	cSC4App	medium	cSC4App	75.773	155.0	78.065	1.0	1.292	agrees	
+00A86C68			cSCStringDetokenizerDefault	7.5	5.0	7.5	0	0	new	medium
+00A87620	cSC4City	medium	cSC4City	78.197	165.405	81.719	1.0	2.522	agrees	
+00A87888	cSC4CityDetailManager	high	cSC4CityDetailManager	3.96	3.96	4.0	0	0.04	agrees	
+00A87C20	cSC4SimGridFloat32	high	cSC4SimGrid<float>	9.569	47.051	9.7	0	0.131	agrees	
+00A87E70			cSC4COMDirector	0.344	1.0	1.344	1.0	0	not applied (score < 0.5)	
+00A87EE8			cSC4GDriversCOMDirector	0.344	1.0	1.344	1.0	0	not applied (score < 0.5)	
+00A87F58			cSC4ScriptedWindowCOMDirector	0.344	1.0	1.344	1.0	0	not applied (score < 0.5)	
+00A88004	cSC4Demolition	high	cSC4Demolition	10.783	26.867	11.0	0	0.217	agrees	
+00A88050			cSC4OccupantImmovabilityFilter	0.057	2.0	1.086	1.0	0.028	not applied (score < 0.5)	
+00A88084	cSC4DefaultViewFilter	medium	cSC4RealisticOccupantFilter	1.824	4.0	2.852	1.0	0.028	conflict	
+00A880B8			cSC4DemolitionOccupantFilter	2.824	5.0	3.852	1.0	0.028	new	medium
+00A88108	cSC4DispatchManager	high	cSC4DispatchManager	22.0	22.0	22.0	0	0	agrees	
+00A88248			cSC4DispatchVehicleView	3.926	7.994	4.006	0	0.08	new	medium
+00A88274			cSC4FeatureManager	7.99	22.206	8.0	0	0.01	new	medium
+00A88460	cSC4FireOccupant	high	cSC4FireOccupant	10.191	25.543	12.547	1.0	1.357	agrees	
+00A88608	cSC4FloraOccupant	high	cSC4FloraOccupant	6.123	15.633	8.057	1.0	0.934	agrees	
+00A8CAFC			cSC4MessageServer2	7.263	6.0	8.565	1.0	0.302	new	medium
+00A8CBF8	cSC4GameDataRegistry	medium	cSC4GameDataRegistry	26.454	55.119	28.065	1.0	0.611	agrees	
+00A8CCB4	cSC4HistoryWarehouse	high	cSC4HistoryWarehouse	17.0	17.0	17.0	0	0	agrees	
+00A8CE28	cSC4LandfillOccupant	high	cSC4LandfillOccupant	3.788	13.615	7.547	2.0	1.76	agrees	
+00A8CEB8	cSC4LotConfiguration	low	cSC4LotConfiguration	19.833	49.013	23.0	2.0	1.167	agrees	
+00A8D4E0	cSC4WinLotConfigurationChooser	high	cSC4WinLotConfigurationChooser	4.366	7.75	6.376	2.0	0.01	agrees	
+00A8D888	cSC4WinLotConfigurationEditor	high	cSC4WinLotConfigurationEditor	13.922	23.0	15.991	2.0	0.069	agrees	
+00A8EC58	cSC4LotConfigurationManager	high	cSC4LotConfigurationManager	30.0	30.0	31.0	1.0	0	agrees	
+00A8ED08			cSC4MissingPluginPackOccupantFilter	0.057	2.0	1.086	1.0	0.028	not applied (score < 0.5)	
+00A8ED34			cSC4MissingPluginDataReporter	3.002	6.0	3.006	0	0.003	new	medium
+00A8EDBC	cSC4OccupantTypesFilter	high	cSC4OccupantTypesFilter	3.424	8.734	4.452	1.0	0.028	agrees	
+00A8EDF8	cSC4ModelMaker	high	cSC4ModelMaker	2.96	2.96	5.0	1.0	1.04	agrees	
+00A8EE38	cSC4OccupantTypesFilterHashed	high	cSC4OccupantTypesFilterHashed	4.09	10.067	5.119	1.0	0.028	agrees	
+00A8EEA0			cSC4ZoomRotationModelChangeOccupantFilter	0.057	2.0	1.086	1.0	0.028	not applied (score < 0.5)	
+00A8EF00	cSC4Nation	high	cSC4Nation	17.833	40.866	18.0	0	0.167	agrees	
+00A8F028	cSC4WinNetworkLotEditor	high	cSC4WinNetworkLotEditor	14.922	25.0	15.991	1.0	0.069	agrees	
+00A8F328	cSC4WinNetworkLotChooser	high	cSC4WinNetworkLotChooser	4.366	7.75	6.376	2.0	0.01	agrees	
+00A8F6D8			cSC4ObliterateCity	3.234	8.157	4.234	0	1.0	new	medium
+00A8F79C	cSC4OccupantTypeFilter	high	cSC4OccupantTypeFilter	3.09	8.067	4.119	1.0	0.028	agrees	
+00A8F7F0	cSC4OccupantManager	high	cSC4OccupantManager	8.3	23.767	10.0	1.0	0.7	agrees	
+00A8F928	cSC4PropManager	high	cSC4PropManager	41.0	41.0	41.0	0	0	agrees	
+00A8FA40	cSC4Region	low	cSC4Region	22.49	51.206	22.5	0	0.01	agrees	
+00A8FAD4	cSC4ViewLevelOccupantFilter	high	cSC4ViewLevelOccupantFilter	2.99	8.0	4.019	1.0	0.028	agrees	
+00A8FB20	cSC4RegionalCity	medium	cSC4RegionalCity	65.576	143.339	67.0	0	1.424	agrees	
+00A8FDA8	cSC4ToxicOccupant	high	cSC4ToxicOccupant	7.064	18.643	9.597	2.0	0.534	agrees	
+00A8FED8	cSC4TrafficNetworkMap	high	cSC4TrafficNetworkMap	39.5	99.0	42.0	1.0	1.5	agrees	
+00A90040			cSC4ViewInputControlCityScroll	5.31	10.073	5.32	0	0.01	new	medium
+00A900D8			cSC4ViewInputControlCitySituations	6.234	13.157	7.234	1.0	0	new	medium
+00A901A0	cSC4ViewInputControlDemolish	medium	cSC4ViewInputControlDemolish	9.279	18.042	9.304	0	0.025	agrees	
+00A90268			cSC4ViewInputControlDispatch	7.169	13.991	7.234	0	0.066	new	medium
+00A902E0			cSC4ViewInputControlEffect	6.821	13.0	6.846	0	0.025	new	medium
+00A903B8	cSC4ViewInputControlFlora	medium	cSC4ViewInputControlFlora	5.351	10.03	5.361	0	0.01	agrees	
+00A90458			cSC4ViewInputControlGameOfLife	7.234	14.157	7.234	0	0	new	medium
+00A90528			cSC4ViewInputControlLabelTool	6.734	15.157	8.234	1.0	0.5	new	medium
+00A905C0			cSC4ViewInputControlLevelTerrain	5.351	10.03	5.361	0	0.01	new	medium
+00A906C0			cSC4LotConfigurationFilterMonopoly	1.75	2.667	1.75	0	0	new	low
+00A90738	PlaceLotControl	medium	cSC4ViewInputControlPlaceLot	8.138	15.96	8.219	0	0.081	conflict	
+00A90980			cSC4LegendDialogWinProc	2.026	4.0	2.026	0	0	new	medium
+00A909B0			cSC4HoverQueriableOccupantFilter	0.057	2.0	1.086	1.0	0.028	not applied (score < 0.5)	
+00A90A88			cSC4ViewInputControlQuery	8.138	15.96	8.219	0	0.081	new	medium
+00A90B18			cSC4QueriableOccupantFilter	0.057	2.0	1.086	1.0	0.028	not applied (score < 0.5)	
+00A90B6C			cSC4QueryDialogWinProc	2.029	4.012	2.032	0	0.003	new	medium
+00A92880			cSC4SignOrLabelFilter	0.057	2.0	1.086	1.0	0.028	not applied (score < 0.5)	
+00A928A0			cSC4ViewInputControlSignLabelDemolish	4.351	8.03	4.361	0	0.01	new	medium
+00A92968			cSC4ViewInputControlSignTool	10.234	20.157	10.234	0	0	new	medium
+00A92A10			cSC4ViewInputControlTerrainScrubber	8.204	17.127	9.219	1.0	0.015	new	medium
+00A92AC0			cSC4ViewInputControlTollBooth	3.351	6.03	3.361	0	0.01	new	medium
+00A92CA8	cSC4ZoneTool	medium	cSC4ViewInputControlZone	11.162	22.169	11.177	0	0.015	conflict	
+00A92E00	cSC4ZoneManager	high	cSC4ZoneManager	22.938	89.124	23.0	0	0.062	agrees	
+00A92F28			cWinSC4App	5.982	12.125	7.051	1.0	0.069	new	medium
+00A93284	cSC4AudioAEMSEventSystem	low	cSC4AudioAEMSEventSystem	12.954	27.119	14.065	1.0	0.111	agrees	
+00A934A8	cSC4AudioAmbienceLayer	medium	cSC4AudioAmbienceLayer	25.99	58.206	26.0	0	0.01	agrees	
+00A9378C			cSC4AudioAmbienceManager	8.333	16.666	8.833	0	0.5	new	medium
+00A93E18			cSC4AudioCOMDirector	2.304	6.0	4.344	2.0	0.04	new	medium
+00A9403C	cSC4AudioSemManager	low	cSC4AudioSemManager	1.0	1.0	2.0	1.0	0	agrees	
+00A94164			cSC4AudioEventHandler	7.0	7.0	7.0	0	0	new	medium
+00A941E8	cSC4AudioEventHandlerDisasterFire	high	cSC4AudioEventHandlerDisasterFire	6.067	13.018	6.067	0	0	agrees	
+00A9421C	cSC4AudioListener	low	cSC4AudioListener	3.0	3.0	3.0	0	0	agrees	
+00A94264			cSC4AudioPreferencesWinProc	5.026	10.0	5.026	0	0	new	medium
+00A94340	cSC4AudioScapeManager	medium	cSC4AudioScapeManager	20.5	42.0	21.5	0	1.0	agrees	
+00A94428	cSC4AudioSoundManager	medium	cSC4AudioSoundManager	5.0	5.0	5.0	0	0	agrees	
+00A944BC			cSC4BuildingPropFilter	0.057	2.0	1.086	1.0	0.028	not applied (score < 0.5)	
+00A94608	cSC4Aircraft	high	cSC4Aircraft	10.281	5.0	11.719	1.0	0.438	agrees	
+00A94850	cSC4AircraftManager	high	cSC4AircraftManager	20.304	27.75	20.367	0	0.062	agrees	
+00A949B8			cSC4ActiveFireOccupantFilter	0.057	2.0	1.086	1.0	0.028	not applied (score < 0.5)	
+00A94B38	cSC4Airplane	high	cSC4Airplane	21.795	38.985	23.733	1.0	0.938	agrees	
+00A94FB0	cSC4Ambulance	high	cSC4Ambulance	22.04	10.5	23.577	1.0	0.538	agrees	
+00A95880	cSC4AutomataManager	high	cSC4AutomataManager	18.054	25.5	18.117	0	0.062	agrees	
+00A95AC0	cSC4Automaton	medium	cSC4Automaton	12.364	19.417	13.802	1.0	0.438	agrees	
+00A95CF8			cSC4AutomataCOMDirector	0.344	1.0	1.344	1.0	0	not applied (score < 0.5)	
+00A95D90	cSC4AutomataController	high	cSC4AutomataController	15.333	19.666	15.667	0	0.333	agrees	
+00A95E48	cSC4AutomataAttractor	high	cSC4AutomataAttractor	15.667	19.334	16.333	0	0.667	agrees	
+00A95F00	cSC4AutomataGenerator	high	cSC4AutomataGenerator	19.0	32.667	20.0	0	1.0	agrees	
+00A96058	cSC4AutomataControllerManager	high	cSC4AutomataControllerManager	24.5	24.5	24.5	0	0	agrees	
+00A96BA8	cSC4AutomataScriptSystem	high	cSC4AutomataScriptSystem	17.133	39.266	17.5	0	0.367	agrees	
+00A96C0C			cSC4OccupantGroupTemplate	0.057	2.0	1.086	1.0	0.028	not applied (score < 0.5)	
+00A97188			cSC4Blimp	12.281	7.0	13.719	1.0	0.438	new	medium
+00A97E58	cSC4CitySituationManager	high	cSC4CitySituationManager	44.526	89.0	44.526	0	0	agrees	
+00A981E0	cSC4EmergencyVehicle	medium	cSC4EmergencyVehicle	20.54	9.0	22.077	1.0	0.538	agrees	
+00A986F8	cSC4FireTruck	high	cSC4FireTruck	27.314	29.143	28.935	1.0	0.621	agrees	
+00A991E0	cSC4Helicopter	high	cSC4Helicopter	26.006	47.274	27.444	1.0	0.438	agrees	
+00A99D34			cSC4PathInfoFactory	2.294	6.0	3.357	1.0	0.062	new	medium
+00A99E70			cSC4PathInfo	38.395	76.834	38.534	0	0.14	new	medium
+00A99F48			SC4PathInfoView	1.956	4.0	2.089	0	0.133	new	low
+00A9A0C0	cSC4PatrolCar	high	cSC4PatrolCar	29.04	33.5	30.577	1.0	0.538	agrees	
+00A9A470	cSC4PedestrianManager	high	cSC4PedestrianManager	30.221	32.5	30.283	0	0.062	agrees	
+00A9A718	cSC4Pedestrian	high	cSC4Pedestrian	17.792	16.0	19.326	1.0	0.534	agrees	
+00A9AB50	cSC4PedestrianOneShot	high	cSC4PedestrianOneShot	18.792	17.0	20.326	1.0	0.534	agrees	
+00A9AFC8	cSC4RiotPolice	high	cSC4RiotPolice	19.283	22.558	20.767	1.0	0.484	agrees	
+00A9B488	cSC4SimFireCrew	high	cSC4SimFireCrew	21.228	26.614	22.712	1.0	0.484	agrees	
+00A9B768			cSC4SituationUIImageWinProc	6.016	9.0	6.36	0	0.343	new	medium
+00A9BD88	cSC4TrafficAutomataManager	medium	cSC4TrafficAutomataManager	24.721	25.5	25.783	1.0	0.062	agrees	
+00A9C068	cSC4TrafficAutomaton	medium	cSC4TrafficAutomaton	18.983	31.006	20.579	1.0	0.596	agrees	
+00A9C490	cSC4TrailerVehicle	high	cSC4TrailerVehicle	29.949	38.893	31.487	1.0	0.538	agrees	
+00A9C938	cSC4TrainCar	high	cSC4TrainCar	16.88	16.178	20.417	1.0	2.538	agrees	
+00A9CD68	cSC4Train	high	cSC4Train	32.223	19.154	33.745	1.0	0.522	agrees	
+00A9D1E0	cSC4VehicleManager	high	cSC4VehicleManager	28.971	30.75	29.033	0	0.062	agrees	
+00A9D488	cSC4Vehicle	high	cSC4Vehicle	19.237	9.105	20.775	1.0	0.538	agrees	
+00A9D894			cAutomataOccupantFilter	0.057	2.0	1.086	1.0	0.028	not applied (score < 0.5)	
+00A9D974			SC4TrainJunctionView	1.956	4.0	2.089	0	0.133	new	low
+00A9D9B0	cSC4ViewInputControlPlayerDrive	low	cSC4ViewInputControlPlayerDrive	13.219	26.252	13.219	0	0	agrees	
+00A9DBB8	cSC4Watercraft	high	cSC4Watercraft	20.601	37.68	22.039	1.0	0.438	agrees	
+00A9DF38	cSC4WatercraftManager	high	cSC4WatercraftManager	23.354	36.7	23.417	0	0.062	agrees	
+00A9E1E8			cSC4DisasterManagerEffect	4.979	11.417	6.982	2.0	0.003	new	medium
+00A9E27C			cSC4DisasterInstanceEarthquake	1.252	3.666	2.339	1.0	0.087	new	low
+00A9E364			cSC4DisasterManager	3.645	6.0	3.649	0	0.003	new	medium
+00A9E3DC			cSC4DisasterLayer	16.502	34.0	17.506	1.0	0.003	new	medium
+00A9E54C			cSC4DisasterManagerFire	10.479	23.917	12.232	0	1.753	new	medium
+00A9E5F4			cSC4DisasterInstanceFire	18.669	40.0	20.506	1.0	0.837	new	medium
+00A9E69C			cSC4DisasterManagerPipeBurst	5.145	11.0	6.149	0	1.003	new	medium
+00A9E750			cSC4DisasterInstancePipeBurst	1.086	4.0	2.006	0	0.92	new	low
+00A9E7C8			cSC4DisasterManagerRiot	6.002	11.142	6.006	0	0.003	new	medium
+00A9E838	cSC4DisasterInstanceRiot	high	cSC4DisasterInstanceRiot	4.502	11.0	6.006	1.0	0.503	agrees	
+00A9E8CC			cSC4DisasterManagerToxic	6.562	13.25	6.899	0	0.337	new	medium
+00A9E940	cSC4DisasterInstanceToxic	low	cSC4DisasterInstanceToxic	2.919	7.0	3.506	0	0.587	agrees	
+00A9E9C4			cSC4DisasterManagerVolcano	3.279	10.25	5.399	0	2.12	new	medium
+00A9EA60			cSC4DisasterInstanceVolcano	13.96	13.96	14.0	0	0.04	new	medium
+00A9EAA0			cSC4ViewInputControlEffectDisaster	6.821	13.0	6.846	0	0.025	new	medium
+00A9EB40			cSC4ViewInputControlTorch	8.704	17.127	8.719	0	0.015	new	medium
+00A9EDD0			cSC4BrushEffect	1.761	3.939	2.0	0	0.239	new	low
+00A9EE48			cSC4CameraEffect	5.961	11.939	6.0	0	0.039	new	medium
+00A9EE78			cSC4DecalEffect	7.49	7.49	7.5	0	0.01	new	medium
+00A9EEF0			cSC4DynamicParticleEffect	9.95	19.939	10.0	0	0.05	new	medium
+00A9EF80			cSC4DynamicParticleSystem	2.926	5.994	3.006	0	0.08	new	medium
+00A9F040			cSC4EffectsCollection	5.167	8.118	6.167	1.0	0	new	medium
+00A9F264			cSC4EffectsManager	19.752	30.678	20.756	1.0	0.003	new	medium
+00AA0A14			cSC4EffectsResourceFactory	3.294	8.0	4.357	1.0	0.062	new	medium
+00AA0AC0			cSC4EffectsResource	12.228	16.235	14.284	1.0	1.056	new	medium
+00AA0B88			cSC4GeometrySourcedParticlesEffect	15.706	28.5	16.726	0	1.02	new	medium
+00AA0C58			cSC4ModelBasedParticlesEffect	15.206	29.0	16.726	1.0	0.52	new	medium
+00AA0EA0			cSC4ParticlesEffect	14.706	26.5	15.226	0	0.52	new	medium
+00AA0F48			cSCParticleSimulatorBase	6.236	23.52	6.236	0	0	new	medium
+00AA1648			cGZCommandSystemSupport	0.45	3.0	0.45	0	0	not applied (score < 0.5)	
+00AA1660			cGZWinCommandSystemSupport	2.45	5.0	3.45	1.0	0	new	medium
+00AA1AFC			cGZToolCommandSystemSupport	3.45	6.0	3.45	0	0	new	medium
+00AA1CE4			cGZMiscCommandSystemSupport	2.45	5.0	3.45	1.0	0	new	medium
+00AA2250	cSC4ConstructionOccupant	high	cSC4ConstructionOccupant	2.022	15.293	11.547	9.25	0.275	agrees	
+00AA22F4			cSC4DBSegmentIStream	23.002	46.0	23.006	0	0.003	new	medium
+00AA2654	cSC4DBSegment	low	cSC4DBSegment	38.767	30.0	41.3	2.0	0.533	agrees	
+00AA26B4			cSC4COMSerializer	0.002	1.0	1.006	1.0	0.003	not applied (score < 0.5)	
+00AA2758	cSC4Demand	high	cSC4Demand	20.479	48.315	23.0	1.0	1.521	agrees	
+00AA2808			cS3DModelInstanceBasic	3.25	1.5	10.25	7.0	0	conflict	
+00AA29A0	cSC4FoundationOccupant	high	cSC4FoundationOccupant	5.491	13.233	6.857	1.0	0.366	agrees	
+00AA2A3C			cSC4GlyphTextureInfo	2.485	50.266	4.0	1.0	0.515	new	medium
+00AA2AD4			cSC4GlyphTextureManager	8.056	18.118	10.065	2.0	0.009	new	medium
+00AA2E18	cSC4LotBaseTextureOccupant	high	cSC4LotBaseTextureOccupant	15.24	33.817	16.649	1.0	0.409	agrees	
+00AA3080	cSC4LotRetainingWallOccupant	high	cSC4LotRetainingWallOccupant	3.48	14.543	7.547	2.0	2.067	agrees	
+00AA4060			cSC4ModelRegEffects	1.0	1.0	1.0	0	0	new	low
+00AA41D8	cSC4Occupant	medium	cSC4Occupant	4.215	6.0	5.24	1.0	0.025	agrees	
+00AA42FC	cSC4NetworkOccupantFilter	high	cSC4NetworkOccupantFilter	2.49	7.167	4.019	1.0	0.528	agrees	
+00AA442C	cSC4StringSpecificationOccupantFilter	high	cSC4StringSpecificationOccupantFilter	1.824	6.0	3.019	1.0	0.195	agrees	
+00AA4468			cSC43DPlaceableObject	16.0	16.0	16.0	0	0	new	medium
+00AA45B0			cSC4PropPlacementProperties	1.561	3.0	1.701	0	0.14	new	low
+00AA4790	cSC4PropOccupantTerrainDecal	high	cSC4PropOccupantTerrainDecal	14.176	33.272	17.376	3.0	0.2	agrees	
+00AA4900	cSC4PropOccupant	high	cSC4PropOccupant	3.817	15.149	9.35	5.0	0.534	agrees	
+00AA4D28	cSC4PropOccupantAutomataController	high	cSC4PropOccupantAutomataController	10.25	25.682	13.617	3.0	0.367	agrees	
+00AA4ED8	cSC4PropOccupantVisualEffect	high	cSC4PropOccupantVisualEffect	11.06	27.039	14.26	3.0	0.2	agrees	
+00AA5150	cSC4PylonOccupant	high	cSC4PylonOccupant	4.501	29.564	22.526	17.0	1.025	agrees	
+00AA51D8			cSC4ScriptServiceResourceFactory	6.0	6.0	6.0	0	0	new	medium
+00AA5478	cSC4SignpostOccupant	high	cSC4SignpostOccupant	6.176	25.272	17.376	11.0	0.2	agrees	
+00AA5680	cSC4TextDecalOccupant	high	cSC4TextDecalOccupant	17.176	39.272	20.376	3.0	0.2	agrees	
+00AA56C0			cSC4WinGameDelay	3.202	6.0	4.212	1.0	0.01	new	medium
+00AA5B80	cSC4WinGridPopupStringListMenu	low	cSC4WinGridPopupStringListMenu	73.642	9.0	75.246	1.0	0.604	agrees	
+00AA6658	cSC4ViewInputControl	medium	cSC4ViewInputControl	3.351	6.03	3.361	0	0.01	agrees	
+00AA6988			cRZVariant	27.299	10.0	27.333	0	0.034	conflict	
+00AA6C10			cSCResProperty	28.228	11.235	28.451	0	0.223	new	medium
+00AA6CD8	cSCPropertyHolder	medium	cSCPropertyHolder	2.876	9.643	4.376	1.0	0.5	agrees	
+00AA6D50	cSCExemplarPropertyHolder	medium	cSCExemplarPropertyHolder	3.644	10.077	3.644	0	0	agrees	
+00AA6DFC			cSCStringDetokenizer	6.5	4.0	6.5	0	0	new	medium
+00AA6E74			cSLWinLocationSaver	9.0	9.0	10.0	1.0	0	new	medium
+00AA7038	cSC4NetworkOccupantWithPreBuiltModel	high	cSC4NetworkOccupantWithPreBuiltModel	2.76	15.0	20.162	17.0	0.402	agrees	
+00AA7300	cSC4NetworkBridgeOccupant	high	cSC4NetworkBridgeOccupant	2.775	15.0	20.162	17.0	0.386	agrees	
+00AA74AC			cSC4NetworkConstructionCrew	6.0	6.0	6.0	0	0	new	medium
+00AA75DC			cSC4NetworkLayoutCustomView	2.961	5.939	3.0	0	0.039	new	medium
+00AA760C			cSC4NetworkLayoutView	1.956	4.0	2.089	0	0.133	new	low
+00AA78E0			cSC4NetworkLot	5.0	5.0	5.0	0	0	new	medium
+00AA7958	cSC4NetworkLotManager	high	cSC4NetworkLotManager	19.0	19.0	19.0	0	0	agrees	
+00AA7A54			cSC4WaterOccupantFilter	2.057	6.0	3.086	1.0	0.028	new	medium
+00AA7A88			cSC4SubwayOccupantFilter	2.057	6.0	3.086	1.0	0.028	new	medium
+00AA7AD0	cSC4NetworkManager	high	cSC4NetworkManager	24.96	24.96	25.0	0	0.04	agrees	
+00AA825C			cSC4DemolishByNetworksOccupantFilter	0.057	2.0	1.086	1.0	0.028	not applied (score < 0.5)	
+00AA8314			cSC4NetworkPreview	1.956	4.0	2.089	0	0.133	new	low
+00AA8700			cSC4NetworkTileNeighborhood	2.0	2.0	2.0	0	0	new	medium
+00AA8748	cSC4NetworkTool	medium	cSC4NetworkTool	20.658	19.5	20.85	0	0.192	agrees	
+00AA9140	cSC4NetworkToolUI	low	cSC4NetworkToolUI	18.32	36.658	18.36	0	0.039	agrees	
+00AA9308	cSC4NetworkTunnelOccupant	high	cSC4NetworkTunnelOccupant	5.76	24.0	23.162	17.0	0.402	agrees	
+00AA97B8	cSC4PipeOccupant	high	cSC4PipeOccupant	10.736	26.033	27.28	16.0	0.545	agrees	
+00AA9C80	cSC4PowerLineOccupant	medium	cSC4PowerLineOccupant	13.056	28.71	14.131	1.0	0.075	agrees	
+00AA9EB0	cSC4PowerPoleOccupant	medium	cSC4PowerPoleOccupant	9.247	39.568	28.522	19.0	0.275	agrees	
+00AA9F30	cSC4PowerLineTool	medium	cSC4PowerLineTool	25.908	24.75	26.1	0	0.192	agrees	
+00AAA3C8	cSC4SubwayOccupant	high	cSC4SubwayOccupant	12.236	29.533	28.78	16.0	0.545	agrees	
+00AAA950	cSC4UndergroundNetworkTool	medium	cSC4UndergroundNetworkTool	14.824	2.0	15.017	0	0.192	agrees	
+00AAAD40	cSC4UndergroundOccupant	medium	cSC4UndergroundOccupant	7.769	23.066	24.314	16.0	0.545	agrees	
+00AAAF20			cSC4ViewInputControlNetworkIntxTool	8.321	16.0	8.346	0	0.025	new	medium
+00AAB008	cSC4ViewInputControlNetworkTool	low	cSC4ViewInputControlNetworkTool	9.204	18.127	9.219	0	0.015	agrees	
+00AAB098			cSC24BitRGBColorCustomizer	1.791	3.989	2.0	0	0.209	new	low
+00AAB0F8			cSCEditValueDlg	3.702	7.0	4.712	1.0	0.01	new	medium
+00AAB7D8			cSCStringEntryView	3.143	6.217	4.164	1.0	0.021	new	medium
+00AABA58			cSCSint64TextEntryView	3.143	6.217	4.164	1.0	0.021	new	medium
+00AABCD8			cSCUint32TextEntryView	3.143	6.217	4.164	1.0	0.021	new	medium
+00AABF58			cSCSint32TextEntryView	3.143	6.217	4.164	1.0	0.021	new	medium
+00AAC1D8			cSCBoolTextEntryView	3.143	6.217	4.164	1.0	0.021	new	medium
+00AAC458			cSCSint8TextEntryView	3.143	6.217	4.164	1.0	0.021	new	medium
+00AAC6D8			cSCUint8TextEntryView	3.143	6.217	4.164	1.0	0.021	new	medium
+00AAC958			cSCFloat32TextEntryView	3.143	6.217	4.164	1.0	0.021	new	medium
+00AACBD8			cSCUint32SpinnerEntryView	3.143	6.217	4.164	1.0	0.021	new	medium
+00AAD0D8			cSCResCatalogPickerView	9.28	12.5	11.551	2.0	0.271	new	medium
+00AAD130			cSCHappinessCurveEntryView	8.585	18.1	10.105	1.0	0.521	new	medium
+00AAD3C8			cSC4ResourceLibCOMDirector	3.344	6.0	3.344	0	0	new	medium
+00AAD410			cGZWinColorPicker2	5.302	10.0	6.312	1.0	0.01	new	medium
+00AAD6A8			cSCColorSequenceEntryView	1.136	3.234	3.147	2.0	0.01	new	low
+00AADA20			cSCExemplarCache	6.026	13.069	7.065	1.0	0.039	new	medium
+00AADA64	cGZPersistResourceKeyList	medium	cGZPersistResourceKeyList	11.0	11.0	11.0	0	0	agrees	
+00AADAB8			cSCExemplarResourceView	11.041	23.125	12.551	1.0	0.51	new	medium
+00AADEE8			cSCGeneralResponseCurveEntryView	5.085	11.1	7.105	2.0	0.021	new	low
+00AAE270			cSCPropertyView	4.041	8.125	5.051	1.0	0.01	new	medium
+00AAE630			cSCResCatBaseView	3.058	6.107	4.068	1.0	0.01	new	medium
+00AAE904			nSCRes::cEndBlockCommand	1.011	2.0	1.011	0	0	new	low
+00AAE924			nSCRes::cListCommandsCommand	1.011	2.0	1.011	0	0	new	low
+00AAE954			nSCRes::cSetCommand	1.011	2.0	1.011	0	0	new	low
+00AAE964			nSCRes::cEvalCommand	1.011	2.0	1.011	0	0	new	low
+00AAE974			nSCRes::cDefineCommand	1.011	2.0	1.011	0	0	new	low
+00AAE984			nSCRes::cEndDefCommand	1.011	2.0	1.011	0	0	new	low
+00AAE994			nSCRes::cCreateCommand	1.011	2.0	1.011	0	0	new	low
+00AAE9A4			nSCRes::cArrayCreateCommand	1.011	2.0	1.011	0	0	new	low
+00AAEA44			nSCRes::cNamespaceCommand	2.243	4.118	2.243	0	0	new	medium
+00AAEEF8			cSCResExemplarFactory	3.294	8.0	4.357	1.0	0.062	new	medium
+00AAEF2C			cSCResExemplarCohortFactory	3.294	8.0	4.357	1.0	0.062	new	medium
+00AAEFF8	cSCResExemplarCohort	medium	cSCResExemplarCohort	7.021	14.283	7.259	0	0.238	agrees	
+00AAF0D0	cSCResExemplar	medium	cSCResExemplar	8.021	16.283	8.259	0	0.238	agrees	
+00AAF474			nSCRes::cFileParser	10.299	20.66	10.339	0	0.04	new	medium
+00AAF510			cSCResKeyInputView	6.041	12.125	7.051	1.0	0.01	new	medium
+00AAF850	cSCResKeyTable	high	cSCResKeyTable	14.961	29.939	15.0	0	0.039	agrees	
+00AAF8AC	cSCResKeyEnumerator	medium	cSCResKeyEnumerator	0.961	1.939	1.0	0	0.039	agrees	
+00AAFB58			cSCResKeyTableEntryView	12.197	25.125	13.551	1.0	0.354	new	medium
+00AAFE7C	cSCResourceCatalogView	medium	cSCResourceCatalogView	7.76	11.5	9.801	2.0	0.041	agrees	
+00AAFF28			cSC16ColumnGridEntryView	3.143	6.217	4.164	1.0	0.021	new	medium
+00AB01A8			cSCUint32ComboBoxEntryView	0.154	1.218	2.164	2.0	0.01	not applied (score < 0.5)	
+00AB0714	cSC4AirportDeveloper	high	cSC4AirportDeveloper	7.656	25.333	9.0	0	1.344	agrees	
+00AB07C8	cSC4AuraSimulator	high	cSC4AuraSimulator	16.4	67.633	16.5	0	0.1	agrees	
+00AB0908	cSC4BudgetSimulator	high	cSC4BudgetSimulator	55.833	55.833	56.833	1.0	0	agrees	
+00AB0AF8	cSC4BuildingDevelopmentSimulator	high	cSC4BuildingDevelopmentSimulator	39.188	98.5	42.0	1.0	1.812	agrees	
+00AB0C7C	cSC4CivicBuildingSimulator	high	cSC4CivicBuildingSimulator	12.96	12.96	13.0	0	0.04	agrees	
+00AB0CCC	cSC4CommercialSimulator	high	cSC4CommercialSimulator	10.0	10.0	10.0	0	0	agrees	
+00AB0D18			tCrimePropOccupantFilter	0.057	2.0	1.086	1.0	0.028	not applied (score < 0.5)	
+00AB0DC8	cSC4CrimeSimulator	high	cSC4CrimeSimulator	20.167	20.167	20.167	0	0	agrees	
+00AB0E48	cSC4DemandSimulator	medium	cSC4DemandSimulator	12.5	38.0	14.0	1.0	0.5	agrees	
+00AB0EB0	cSC4DepartmentBudget	high	cSC4DepartmentBudget	24.536	75.849	26.924	1.0	1.388	agrees	
+00AB0F58	cSC4LineItem	high	cSC4LineItem	14.667	87.334	16.0	0	1.333	agrees	
+00AB1008	cSC4FirePlaneDispatchSource	high	cSC4FirePlaneDispatchSource	9.49	9.49	10.0	0	0.51	agrees	
+00AB1160	cSC4FireProtectionSimulator	high	cSC4FireProtectionSimulator	29.917	60.0	31.0	0	1.083	agrees	
+00AB128C	cSC4FlammabilitySimulator	high	cSC4FlammabilitySimulator	11.0	11.0	12.0	1.0	0	agrees	
+00AB13C0	cSC4FloraSimulator	high	cSC4FloraSimulator	27.5	27.5	27.5	0	0	agrees	
+00AB1488	cSC4GrowthDeveloper	high	cSC4GrowthDeveloper	22.284	82.224	23.833	0	1.549	agrees	
+00AB1530	cSC4IndustrialSimulator	high	cSC4IndustrialSimulator	5.367	5.367	5.367	0	0	agrees	
+00AB157C			cSC4LandfillDeveloper	8.667	8.667	9.667	1.0	0	conflict	
+00AB1670	cSC4LandValueSimulator	high	cSC4LandValueSimulator	10.485	65.266	11.5	1.0	0.015	agrees	
+00AB18DC	cSC4BusinessUnit	high	cSC4BusinessUnit	7.003	18.72	8.376	1.0	0.373	agrees	
+00AB19B0	cSC4Lot	high	cSC4Lot	63.669	132.719	65.376	1.0	0.707	agrees	
+00AB1B28			cSC4BlockingLotOccupantFilter	0.157	2.0	1.186	1.0	0.028	not applied (score < 0.5)	
+00AB1B98	cSC4LotDeveloper	high	cSC4LotDeveloper	61.5	61.5	62.5	1.0	0	agrees	
+00AB1DD8	cSC4NeighborDeal	medium	cSC4NeighborDeal	26.762	60.72	29.376	1.0	1.614	agrees	
+00AB1EE0	cSC4NeighborsSimulator	medium	cSC4NeighborsSimulator	40.0	40.0	40.0	0	0	agrees	
+00AB2034	cSC4NeighborConnection	medium	cSC4NeighborConnection	13.876	32.72	15.376	1.0	0.5	agrees	
+00AB20AC	cSC4ParkManager	high	cSC4ParkManager	6.0	6.0	7.0	1.0	0	agrees	
+00AB2150			cSC4PathFinder	28.24	63.706	29.25	1.0	0.01	new	medium
+00AB2228	cSC4WaterSimulator	medium	cSC4PlumbingSimulator	23.333	128.885	23.833	0	0.5	conflict	
+00AB22D0	cSC4PoliceHelicopterDispatchSource	high	cSC4PoliceHelicopterDispatchSource	6.49	23.0	8.0	0	1.51	agrees	
+00AB2490	cSC4PoliceSimulator	high	cSC4PoliceSimulator	44.0	96.167	46.833	0	2.833	agrees	
+00AB2630	cSC4PollutionSimulator	high	cSC4PollutionSimulator	72.596	148.538	72.611	0	0.015	agrees	
+00AB2790	cSC4PortDeveloper	high	cSC4PortDeveloper	11.333	11.333	11.333	0	0	agrees	
+00AB28B8	cSC4PowerSimulator	high	cSC4PowerSimulator	37.568	80.315	39.0	1.0	0.432	agrees	
+00AB29B0	cSC4WealthRequester	high	cSC4WealthRequester	4.99	16.206	5.0	0	0.01	agrees	
+00AB29F8	cSC4PropDeveloper	high	cSC4PropDeveloper	15.0	15.0	15.0	0	0	agrees	
+00AB2B10	cSC4ProtectionSimulator	medium	cSC4ProtectionSimulator	8.5	37.5	8.5	0	0	agrees	
+00AB2C10	cSC4ResidentialSimulator	high	cSC4ResidentialSimulator	51.5	51.5	53.5	2.0	0	agrees	
+00AB2E10	cSC4SeaportDeveloper	high	cSC4SeaportDeveloper	6.667	26.334	10.0	1.0	2.333	agrees	
+00AB2FB8	cSC4Simulator	high	cSC4Simulator	32.924	66.854	33.933	1.0	0.009	agrees	
+00AB3118	cSC4TractDeveloper	high	cSC4TractDeveloper	15.0	15.0	16.0	1.0	0	agrees	
+00AB33D0	cSC4TrafficSimulator	high	cSC4TrafficSimulator	41.311	41.311	42.311	1.0	0	agrees	
+00AB34FC			cSC4WaterPathFinder	1.847	9.777	2.0	0	0.153	new	low
+00AB3610	cSC4WeatherSimulator	high	cSC4WeatherSimulator	20.985	87.266	22.0	0	1.015	agrees	
+00AB3830	cSC4LotManager	medium	cSC4ZoneDeveloper	12.0	12.0	13.0	1.0	0	conflict	
+00AB3868			cSTEChangeTerrainUI	2.19	10.606	2.2	0	0.01	new	medium
+00AB3894			cSTEEdgeReconcileInformNoMismatch	1.8	5.6	2.0	0	0.2	new	low
+00AB39E8	cSTEOverlayManager	medium	cSTEOverlayManager	2.966	7.994	5.006	2.0	0.04	agrees	
+00AB3B00	cSTESurfaceWater	high	cSTESurfaceWater	14.833	47.0	16.0	1.0	0.167	agrees	
+00AB3D18	cSTETerrain	medium	cSTETerrain	90.729	90.729	92.062	1.0	0.333	agrees	
+00AB42F8			cSTESelectedTerrainArea	1.956	4.0	2.089	0	0.133	new	low
+00AB4480	cSTETerrainView3D	high	cSTETerrainView3D	26.926	53.994	27.006	0	0.08	agrees	
+00AB45A8			cSTEVolcanoLava	2.926	5.994	3.006	0	0.08	new	medium
+00AB4624			cSTEWaterRipple	2.926	5.994	3.006	0	0.08	new	medium
+00AB4900	cGZWinKnob	medium	cGZWinKnob	11.944	28.016	15.068	1.0	2.124	agrees	
+00AB4968			cSC4AdvisorPopupTracker	6.016	12.0	6.026	0	0.01	new	medium
+00AB49B0			cSC4BudgetUIExpenseWinProc	2.029	4.012	2.032	0	0.003	new	medium
+00AB49F4			cSC4BudgetUIIncomeWinProc	2.029	4.012	2.032	0	0.003	new	medium
+00AB4A40			cSC4BudgetUIWinProc	7.029	14.012	7.032	0	0.003	new	medium
+00AB4A78			cSC4BuildingSelectWinProc	3.026	6.0	3.026	0	0	new	medium
+00AB4AFC			cSC4CreditsWinProc	2.026	4.0	2.026	0	0	new	medium
+00AB4B34			cSC4EstablishCityWinProc	2.026	4.0	2.026	0	0	new	medium
+00AB4B64			cSC4GamePreferencesWinProc	2.986	6.0	3.026	0	0.04	new	medium
+00AB4D08			cSC4LineGraph	25.409	5.0	27.096	1.0	0.686	new	medium
+00AB4FF4			cSC4GraphsViewWinProc	1.016	3.0	2.026	1.0	0.01	new	low
+00AB5114			cSC4MySimWinProc	3.992	8.011	4.032	0	0.04	new	medium
+00AB5164			cSC4NewsTickerWinProc	10.016	20.0	10.026	0	0.01	new	medium
+00AB51E4			cSC4PanelUIWinProc	2.026	4.0	2.026	0	0	new	medium
+00AB5284			cSC4PickSimWinProc	1.029	3.012	2.032	1.0	0.003	new	low
+00AB52D4			cSC4ProgressScreen	1.961	3.939	2.0	0	0.039	new	low
+00AB5340			cSC4NewRegionDialog	4.654	9.325	4.693	0	0.039	new	medium
+00AB5454			cSC4ImportCityDialog	3.804	6.5	3.843	0	0.039	new	medium
+00AB54D8			cSC4TimeDisplayMiniWindowWinProc	3.026	6.0	3.026	0	0	new	medium
+00AB5500			cSC4TipOfTheDayWinProc	1.026	2.0	1.026	0	0	new	low
+00AB55A0			cSC4UIHTMLHook	6.191	12.389	6.2	0	0.009	new	medium
+00AB55F8			cSC4VideoPreferencesWinProc	3.986	8.0	4.026	0	0.04	new	medium
+00AB58B0			cSC4WinAdviceList	11.024	22.141	12.034	1.0	0.01	new	medium
+00AB5B48			cSC4WinAlertBorder	2.189	5.0	4.205	2.0	0.016	new	medium
+00AB5DA8			cSC4WinResizableOutline	7.165	14.0	8.175	1.0	0.01	new	medium
+00AB6010			cSC4WinAnimationRecorder	7.148	15.017	9.158	2.0	0.01	new	medium
+00AB69D0	cSC4WinCalloutBox	medium	cSC4WinCalloutBox	4.153	10.017	6.068	1.0	0.916	agrees	
+00AB6D04	cSC4WinTertiaryMenuFrame	medium	cSC4WinTertiaryMenuFrame	11.756	24.039	14.046	0	2.291	agrees	
+00AB6D28	cSC4WinCatalogView	medium	cSC4WinCatalogView	25.251	51.043	26.542	1.0	0.291	agrees	
+00AB6FE4	cSC4CatalogItem	low	cSC4CatalogItem	5.394	53.994	5.5	0	0.106	agrees	
+00AB7078			cSC4CheatCodeEntryDialog	18.526	18.018	19.551	1.0	0.025	new	medium
+00AB7358			cSC4WinGenTransparent	6.294	5.071	7.304	1.0	0.01	new	medium
+00AB78A0	cSC4WinIMECandidateList	low	cSC4WinIMECandidateList	10.532	6.0	11.876	1.0	0.344	agrees	
+00AB78F0			cSC4WinIntroVideoScreen	8.041	16.125	9.051	1.0	0.01	new	medium
+00AB7B58			cSC4WinLoadHeightField	6.148	12.017	7.158	1.0	0.01	new	medium
+00AB8150	cSC4WinMapView	high	cSC4WinMapView	14.338	26.778	15.348	1.0	0.01	agrees	
+00AB8340			cSC4SurfaceNetworkOccupantFilter	1.961	3.939	2.0	0	0.039	new	low
+00AB83B8			cSC4WinMiniMap	17.041	33.123	17.052	0	0.01	new	medium
+00AB8884	cSC4WinRCI	high	cSC4WinRCI	4.778	10.017	6.068	1.0	0.291	agrees	
+00AB88C0			cSC4WinRegionClouds	4.165	8.0	5.175	1.0	0.01	new	medium
+00AB8C00			cSC4RegionalTerrainMap	13.702	27.939	14.0	0	0.298	new	medium
+00AB8CB8			cSC4RegionalTerrainView	1.956	4.0	2.089	0	0.133	new	low
+00AB8CD0			cSC4WinRegionScroll	7.165	14.0	8.175	1.0	0.01	new	medium
+00AB9260	cSC4WinRegionScreen	medium	cSC4WinRegionScreen	13.041	25.125	13.051	0	0.01	agrees	
+00AB95F0			cSC4RegionSignpostAnimatorWinProc	0.987	1.992	1.026	0	0.039	new	low
+00AB9630			cSC4TiledScrollingCanvas	2.926	5.994	3.006	0	0.08	new	medium
+00AB9658	cSC4WinRegionView	medium	cSC4WinRegionView	6.032	12.133	7.043	1.0	0.01	agrees	
+00AB9980			cWinBMPViewGVExtra	11.052	10.0	12.264	1.0	0.212	new	medium
+00AB9BF8			cSC4WinSnapshotTaker	9.148	18.017	10.158	1.0	0.01	new	medium
+00AB9EB8	cSC4WinSplashScreen	medium	cSC4WinSplashScreen	6.058	13.107	8.068	2.0	0.01	agrees	
+00ABA68C	cSC4WinTrendBar	high	cSC4WinTrendBar	8.778	18.017	10.068	1.0	0.291	agrees	
+00ABA770			cWinBMPView	12.052	11.0	13.264	1.0	0.212	new	medium
+00ABAB60	cSC43DRender	high	cSC43DRender	62.925	140.075	63.05	0	0.125	agrees	
+00ABAD18	cSC4CameraControl	high	cSC4CameraControl	5.008	16.242	5.018	0	0.01	agrees	
+00ABB34C			cSC4ConfigRuleManager	6.926	13.994	7.006	0	0.08	new	medium
+00ABB614			SC4MarkedCellView	0.988	2.0	1.083	0.006	0.089	new	low
+00ABB648			cSC4PathView	1.956	4.0	2.089	0	0.133	new	low
+00ABCB60			cSC4ToolTipManager	3.0	3.0	4.0	0	1.0	new	medium
+00ABCE40	cSC4View3DWin	medium	cSC4View3DWin	72.491	144.043	72.542	0	0.051	agrees	
+00ABD2C4			cS3DCamera	3.0	3.0	3.0	0	0	new	medium
+00ABD324			cS3DFSHTextureFactory	4.294	6.0	4.357	0	0.062	new	medium
+00ABD3F4	cS3DMaterialManager	medium	cS3DMaterialManager	2.954	7.119	4.065	1.0	0.111	agrees	
+00ABD608			cS3DResModel	5.895	12.0	6.118	0	0.223	new	medium
+00ABD6B4	cS3DResSpriteAnim	low	cS3DResSpriteAnim	2.561	6.0	3.118	0	0.556	agrees	
+00ABD6FC	cS3DResSpriteAnimTable	low	cS3DResSpriteAnimTable	1.895	4.0	2.118	0	0.223	agrees	
+00ABD714			cS3DResSpriteAnimFactory	2.294	6.0	3.357	1.0	0.062	new	medium
+00ABD8C8			cS3DTextureBindingFactory	18.61	39.119	20.065	1.0	0.455	new	medium
+00ABEAC0	cSC4OrdinanceSimulator	high	cSC4OrdinanceSimulator	29.5	29.5	29.5	0	0	agrees	
+00ABF210			cSC4MadCowPlayerWin	5.058	10.107	6.068	1.0	0.01	conflict	
+00AC0130			cRZNetCommandGenerator	6.96	6.96	7.0	0	0.04	new	medium
+00AC0F80			cRZNetSocket	23.357	19.0	24.5	0	1.143	new	medium
+00AC1068			cRZNetStreamSocket	37.19	32.0	37.5	0	0.31	new	medium
+00AC12F0			cGZDrawCOMDirector	1.344	3.0	2.344	1.0	0	new	low
+00AC1668	cGZDrawSystem	medium	cGZDrawSystem	10.954	23.119	12.065	1.0	0.111	agrees	
+00AC16C8			cGZDrawContext	41.5	41.5	42.5	1.0	0	new	medium
+00AC17D0			cGZDrawContextRenderToBuffer	17.323	17.323	17.333	0	0.01	new	medium
+00AC182C			nGZDrawSoftRender::cSpanRender1555	5.0	5.0	5.0	0	0	new	medium
+00AC1844			nGZDrawSoftRender::cSpanRender565	5.0	5.0	5.0	0	0	new	medium
+00AC185C			nGZDrawSoftRender::cSpanRender4444	5.0	5.0	5.0	0	0	new	medium
+00AC1874			nGZDrawSoftRender::cSpanRender8888	5.0	5.0	5.0	0	0	new	medium
+00AC188C			nGZDrawSoftRender::cSpanRender8	5.0	5.0	5.0	0	0	new	medium
+00AC2848			GZSndSysMacCOMDirector	0.767	3.0	2.344	1.0	0.577	new	low
+00AC2C88			cGZSnd	0.116	4.121	1.0	0	0.884	not applied (score < 0.5)	
+00AC2E28			cGZSnd3D	0.109	4.121	1.0	0	0.891	not applied (score < 0.5)	
+00AC31E4	cGZApp	medium	cGZApp	2.223	6.119	3.565	1.0	0.342	agrees	
+00AC3248			cGZCOMDirector	2.421	2.154	2.421	0	0	new	medium
+00AC3368	cGZCOM	medium	cGZCOM	11.874	25.077	13.045	1.0	0.17	agrees	
+00AC33A0	cGZCOMLibrary	low	cGZCOMLibrary	4.977	10.275	5.0	0	0.023	agrees	
+00AC3F90			cSCLuaCOMDirector	1.344	3.0	2.344	1.0	0	new	low
+00AC4444			cSCLua	80.752	163.0	82.006	1.0	0.253	new	medium
+00AC47EC	cGDriver	medium	nSGLDX7::cGDriver	68.627	143.272	74.667	6.0	0.039	agrees	
+00AC5190			cGZFileSystem	21.056	43.118	22.065	1.0	0.009	new	medium
+00AC5290			cRZCursorManager	13.0	13.0	14.0	1.0	0	new	medium
+00AC534C	cRZExceptionNotification	low	cRZExceptionNotification	3.493	7.009	3.5	0	0.007	agrees	
+00AC5488			cGZFontSys	8.11	18.508	9.0	0.5	0.39	new	medium
+00AC5548			cFontCOMDirector	1.267	3.0	2.344	1.0	0.077	new	low
+00AC55D8	cGZFont	medium	cGZFont	54.5	54.5	55.5	1.0	0	agrees	
+00AC7880	cGZWinLuaScriptConsole	medium	cGZWinLuaScriptConsole	7.366	12.75	8.376	1.0	0.01	agrees	
+00AC7B68			cGZWinLuaScriptViewGeneral	3.116	5.0	5.126	2.0	0.01	new	medium
+00AC7E60			cGZWinLuaScriptViewCallStack	8.116	12.0	9.126	1.0	0.01	new	medium
+00AC8158			cGZWinLuaScriptViewVariables	8.116	12.0	9.126	1.0	0.01	new	medium
+00AC8450			cGZWinLuaScriptViewBreakpoints	7.116	10.0	8.126	1.0	0.01	new	medium
+00AC8710			cGZLuaScriptServer	24.041	49.118	25.065	1.0	0.024	new	medium
+00AC88A0	cGZWinLuaScriptView	low	cGZWinLuaScriptView	6.366	11.75	8.376	2.0	0.01	agrees	
+00AC8BE0			cGZLua5CommandGenerator	1.987	5.0	3.006	1.0	0.019	new	low
+00AC8F54			cGZLua5	42.752	15.0	45.006	1.0	1.253	new	low
+00AC9144			cGZLua5Thread	35.752	9.0	37.506	1.0	0.753	new	low
+00ACC290	cRZDiskRadioStation	medium	cRZDiskRadioStation	20.243	40.509	20.25	0	0.007	agrees	
+00ACC3C0			cRZRadio	32.056	71.404	38.208	5.0	1.152	new	medium
+00ACCC58			cGZWWWCOMDirector	0.267	1.0	1.344	1.0	0.077	not applied (score < 0.5)	
+00ACCEC8			cGZWWWSystem	38.087	77.285	39.148	1.0	0.061	new	medium
+00ACCF68			cRZCookieManager	20.0	20.0	20.0	0	0	new	medium
+00ACD0D8			cGZWinHTML	40.013	80.132	41.033	1.009	0.01	new	medium
+00ACD378			cGZWWWWin32COMDirector	0.267	1.0	1.344	1.0	0.077	not applied (score < 0.5)	
+00ACD418			NetworkFileCache	25.5	25.5	25.5	0	0	new	medium
+00ACD530			cHTMLBR	2.143	4.0	2.143	0	0	new	medium
+00ACD55C			cHTMLHR	2.143	4.0	2.143	0	0	new	medium
+00ACD7A0			cHTMLListItemHangingIndent	1.176	2.0	1.176	0	0	new	low
+00ACD938			cHTMLDocument	10.917	36.899	12.25	1.0	0.333	new	medium
+00ACE188			cHTMLIMG	0.143	2.0	2.143	2.0	0	not applied (score < 0.5)	
+00ACE238			cHTMLTABLE	2.287	4.222	2.287	0	0	new	medium
+00ACE264			cHTMLTD	2.13	4.045	2.13	0	0	new	medium
+00ACE2C0			cHTMLBODY	0.267	1.0	1.267	1.0	0	not applied (score < 0.5)	
+00ACE460			cGXCOMDirector	1.344	3.0	2.344	1.0	0	new	low
+00ACE530			cGZGimexFactory	7.562	17.231	8.625	1.0	0.062	new	medium
+00ACE57C			cGZGimexReader	11.5	11.5	11.5	0	0	new	medium
+00ACE5B0			cGZGimexWriter	8.5	28.0	9.0	0	0.5	new	medium
+00ACE624	cRZRefCount	medium	cRZRefCount	1.022	2.0	1.031	0	0.009	agrees	
+00ACE638	cRZUnknown	medium	cRZUnknown	1.077	2.0	1.088	0	0.01	agrees	
+00ACEAF0			cGZDate	27.493	71.0	38.5	5.0	6.007	new	medium
+00ACECD0			cSCProperty	28.333	11.0	28.333	0	0	new	medium
+00ACF150			cRZIniFile	8.75	11.0	9.75	1.0	0	new	medium
+00ACF1CC			cRZSystemService	1.122	3.317	2.168	1.0	0.045	conflict	
+00ACFCD0			cGZCheatCodeManager	24.056	50.118	26.065	2.0	0.009	new	medium
+00ACFE40	cGZClipboardManagerClipboard	low	cGZClipboardManagerClipboard	0.5	49.765	2.0	1.0	0.5	agrees	
+00ACFEE0	cGZClipboardManager	medium	cGZClipboardManager	20.056	41.118	21.065	1.0	0.009	agrees	
+00AD1250	cRZLanguageUtility	low	cRZLanguageUtility	29.224	58.509	29.25	0	0.026	agrees	
+00AD14A0	cRZLanguageManager	medium	cRZLanguageManager	38.096	77.785	39.398	1.0	0.302	agrees	
+00AD1638	cGZMessage2CommandDispatcherMessage	medium	cGZMessage2CommandDispatcherMessage	5.931	5.833	6.35	0	0.419	agrees	
+00AD1644	cGZMessage2CommandDispatcher	medium	cGZMessage2CommandDispatcher	3.326	7.675	4.333	1.0	0.007	agrees	
+00AD16C8	cGZCommandParameterSet	medium	cGZCommandParameterSet	10.993	23.009	12.0	1.0	0.007	agrees	
+00AD1708	cGZStringCommandGenerator	medium	cGZStringCommandGenerator	6.993	15.009	8.0	1.0	0.007	agrees	
+00AD17A0	cGZCommandServer	medium	cGZCommandServer	22.056	45.118	23.065	1.0	0.009	agrees	
+00AD1818	cRZOStream	medium	cRZOStream	2.799	3.0	2.807	0	0.007	agrees	
+00AD1878	cRZIStream	medium	cRZIStream	3.027	6.0	3.278	0	0.251	agrees	
+00AD18D8			cRZNullOStream	2.799	3.0	2.807	0	0.007	new	medium
+00AD1938			cRZNullIStream	6.027	9.0	6.278	0	0.251	new	medium
+00AD1998			cRZTextOStream	13.077	26.178	13.084	0	0.007	new	medium
+00AD19F8			cRZOFStream	15.077	31.178	16.084	1.0	0.007	new	medium
+00AD1AD0	cGZMessageQueue2	medium	cGZMessageQueue2	21.833	21.833	22.833	1.0	0	agrees	
+00AD1BF4	cGZMessageServer2	medium	cGZMessageServer2	7.263	6.0	8.565	1.0	0.302	agrees	
+00AD1DC0	cGZDefaultAllocator	low	cGZDefaultAllocator	4.659	10.008	5.0	0	0.341	agrees	
+00AD1E58	cRZTextFile	low	cRZTextFile	13.083	6.0	15.0	1.0	0.917	agrees	
+00AD1EF4			cRZCriticalSection	7.25	7.25	7.25	0	0	new	medium
+00AD1F14			cRZCallbackTimer	4.98	13.005	6.0	0	1.02	new	medium
+00AD2130			nGZLog::cService	17.033	35.118	18.065	1.0	0.032	new	medium
+00AD226C			cHitSegmentTrackCreator	0.97	4.058	1.0	0	0.03	new	low
+00AD22A0			cHitSegmentDataSourceChannelCreator	0.97	4.058	1.0	0	0.03	new	low
+00AD22C4			cPropertySetUint32XmlReader	4.0	4.0	5.0	1.0	0	new	medium
+00AD2328			cHitManCOMDirector	3.267	7.0	4.344	1.0	0.077	new	medium
+00AD23B8			cHitIniFile	13.743	16.0	14.75	1.0	0.007	new	medium
+00AD2718	cHitControlGroup	low	cHitControlGroup	7.47	18.347	8.667	1.0	0.197	agrees	
+00AD2790	cHitTrackDataBlock	medium	cHitTrackDataBlock	7.993	16.009	8.0	0	0.007	agrees	
+00AD2920			cHitPropertySetTrackResource	11.613	18.595	11.631	0	0.018	new	medium
+00AD2A40			cHitMan	46.262	93.519	47.265	1.0	0.003	new	medium
+00AD2B04			cHitDebugInfo	10.562	22.119	11.565	1.0	0.003	new	medium
+00AD2BA4			AnyFloat32	1.8	1.8	2.0	0	0.2	new	low
+00AD3E48			cHitTrackPlayer	24.542	9.0	25.725	0	1.183	new	medium
+00AD3FC0	cHitChannel	low	cHitChannel	22.55	49.121	24.0	1.0	0.45	agrees	
+00AD40D0			cHitResourceFactory	4.916	10.009	5.0	0	0.084	new	medium
+00AD4268			cHitResource<cHitTrackPlayer>	23.741	9.0	25.725	0	1.984	new	medium
+00AD4378	cHitResource<cHitList>	low	cHitResource<cHitList>	8.692	11.0	9.5	0	0.808	agrees	
+00AD43D8			AnyString	4.8	4.8	5.0	0	0.2	new	medium
+00AD4444			AnyBoolean	3.8	3.8	4.0	0	0.2	new	medium
+00AD4468			AnySint32	1.8	1.8	2.0	0	0.2	new	low
+00AD4648	cHitList	medium	cHitList	8.482	10.0	8.5	0	0.018	agrees	
+00AD46C8			cGZScriptCOMDirector	0.267	1.0	1.344	1.0	0.077	not applied (score < 0.5)	
+00AD4718			cGZScriptTerp	12.993	26.009	13.0	0	0.007	new	medium
+00AD47C0			cFreshnessCOMDirector	1.344	3.0	2.344	1.0	0	new	low
+00AD4818			cFreshScore	2.94	5.93	3.0	0	0.06	new	medium
+00AD48A0	cFreshCellPlayer	medium	cFreshCellPlayer	17.977	34.0	18.0	0	0.023	agrees	
+00AD4B48	cFreshDimensionPlayer	medium	cFreshPlayer	51.67	105.458	51.7	0	0.03	conflict	
+00AD4CF4			cFreshDimensionPlayer	31.518	89.633	32.667	1.0	0.149	conflict	
+00AD4FE0			cGZUIScriptCOMDirector	2.344	5.0	3.344	1.0	0	new	medium
+00AD5158			cGZUIScriptService	19.287	39.785	20.398	1.0	0.111	new	medium
+00AD5360	cGZLegacyControl	low	cGZLegacyControl	11.97	26.058	12.0	0	0.03	agrees	
+00AD538C			cRZUnknownAutoPtr<cRZSparseMatrix<WinGridCellData> >	0.947	1.929	1.0	0	0.053	new	low
+00AD6AA0	cGZWinCustom	high	cGZWinCustom	2.178	5.018	4.188	2.0	0.01	agrees	
+00AD7070			cGZSoundCOMDirector	2.767	6.0	3.844	1.0	0.077	new	medium
+00AD7180			cGZSndSys	51.826	51.826	53.333	1.5	0.007	new	medium
+00AD725C			cCompletionObj	1.993	4.009	2.0	0	0.007	new	low
+00AD7398			cGZSndMgr	30.39	61.786	31.398	1.0	0.009	new	medium
+00AD73F8	cGZSndPropertyCache	medium	cGZSndPropertyCache	1.993	5.009	3.0	1.0	0.007	agrees	
+00AD747C	cGZSndDefaultEventHandler	low	cGZSndDefaultEventHandler	1.993	5.009	3.0	1.0	0.007	agrees	
+00AD75A0	cGZSndEventStd	low	cGZSndEventStd	4.135	5.333	4.6	0	0.465	agrees	
+00AD7670			cGZSndSegmentWavDataSource	13.996	28.075	14.033	0	0.037	new	medium
+00AD8468	cIGZDBSerialRecordAsIGZFile	high	cGZDBSerialRecordAsIGZFile	18.851	63.3	19.0	0	0.149	conflict	
+00AD8628			cGZDBWriteRecordPackedFile	13.954	16.0	14.263	0	0.31	new	medium
+00AD87D0	cGZDBSegmentPackedFile	high	cGZDBSegmentPackedFile	23.32	15.0	29.8	3.0	3.48	agrees	
+00AD89D0	cGZPersistResourceManager	medium	cGZPersistResourceManager	2.763	7.119	4.065	1.0	0.302	agrees	
+00AD8AC8			cGZResourceCOMDirectorW32	0.267	1.0	1.344	1.0	0.077	not applied (score < 0.5)	
+00AD8B44			cGZWinKeyAcceleratorResFactory	0.094	2.0	1.357	1.0	0.263	not applied (score < 0.5)	
+00AD8BA0			cGZResManCOMDirector	1.267	3.0	2.344	1.0	0.077	new	low
+00AD8BEC	cGZPersistResource	medium	cGZPersistResource	1.561	3.0	1.701	0	0.14	agrees	
+00AD8D48	cGZPersistDBRecord	medium	cGZPersistDBRecord	1.768	9.299	2.768	1.0	0	agrees	
+00AD8EE0			cGZPersistBufferResourceFactory	5.888	14.757	7.388	1.0	0.5	new	medium
+00AD8F28			cGZPersistBufferResource	1.311	4.0	2.118	0	0.806	new	low
+00AD8FA4	cGZFileNameToResKeyConverterDefault	medium	cGZFileNameToResKeyConverterDefault	1.0	17.0	1.0	0	0	agrees	
+00AD9270	cGZDBSDFRecord	medium	cGZDBSDFRecord	25.393	43.595	26.811	1.0	0.418	agrees	
+00AD92CC	cGZRESIDtoExtensionMap	medium	cGZRESIDtoExtensionMap	7.493	15.009	7.5	0	0.007	agrees	
+00AD93A0	cGZDBSegmentDirectoryFiles	medium	cGZDBSegmentDirectoryFiles	35.892	69.067	36.633	0	0.742	agrees	
+00AD94A8	cGZBufferResource	low	cGZBufferResource	4.304	10.0	5.618	1.0	0.313	agrees	
+00AD9774			cGZBufferResourceFactory	14.062	30.231	15.125	1.0	0.062	new	medium
+00AD9838			cRZCursorResourceFactory	0.863	6.232	3.125	1.0	1.262	new	low
+00AD98C0	cGZPersistDBSegmentMultiPackedFiles	low	cGZPersistDBSegmentMultiPackedFiles	14.026	33.5	18.1	3.0	1.074	agrees	
+00AD99E8			cSLTokenSerialRecordIO_Text	22.0	43.0	22.0	0	0	new	medium
+00AD9A88	cSLTokenRecord	medium	cSLTokenRecord	21.993	45.009	23.0	1.0	0.007	agrees	
+00AD9FF0	cGZPersistSurveyorWriter	medium	cGZPersistSurveyorWriter	11.993	25.009	13.0	1.0	0.007	agrees	
+00ADA210			cGZPersistBinaryWriter	18.493	39.009	20.0	1.0	0.507	new	medium
+00ADA288			cGZPersistASCIIWriter	23.493	48.009	24.5	1.0	0.007	new	medium
+00ADA340	cGZPersistBinaryReader	low	cGZPersistBinaryReader	23.993	49.009	25.0	1.0	0.007	agrees	
+00ADA4F0			cRZStringResource	5.072	7.485	7.321	2.0	0.248	new	medium
+00ADA5F4	cRZWinKeyAcceleratorRes	low	cRZWinKeyAcceleratorRes	5.888	12.0	6.118	0	0.23	agrees	
+00ADA788			cGZAlphaBlt	28.056	58.118	30.065	2.0	0.009	new	medium
+00ADA7E8			cGZGraphicCOMDirector	1.344	3.0	2.344	1.0	0	new	low
+00ADA858			cGZMouseMessage	5.5	5.5	5.5	0	0	new	medium
+00ADA8F8			cGZGraphicWin32COMDirector	0.344	1.0	1.344	1.0	0	not applied (score < 0.5)	
+00ADAB84	cGZGraphicSystem_vftable_secondary	medium	cGZGraphicSystemW32	40.164	26.667	41.398	0.5	0.734	conflict	
+00ADAD88			cGZCanvasW32	22.617	49.119	25.065	1.0	1.448	new	medium
+00ADB17C	cGZGraphicSystemW32	low	cGZGraphicSystem	29.414	15.334	31.065	0.5	1.151	conflict	
+00ADB2E0			cGZBufferSimGLCache	6.961	16.939	9.0	1.0	1.039	new	medium
+00ADB418			cGZScreenBuffer	0.339	5.316	1.0	0	0.661	not applied (score < 0.5)	
+00ADB500			cGZDrawContextRenderToSimGL	15.656	22.0	16.0	0	0.344	new	medium
+00ADB668			cGZWinIMEProxy	10.347	22.618	11.815	1.0	0.468	new	medium
+00ADBA40	cGZWinIMECandidateList	medium	cGZWinIMECandidateList	10.532	6.0	11.876	1.0	0.344	agrees	
+00ADBBF0	cGZWinIMEComposition	medium	cGZWinIMEComposition	73.854	87.0	74.874	1.0	0.02	agrees	
+00ADBF38			cGZWinIMEServer	11.89	25.786	13.398	1.0	0.509	new	medium
+00ADBF80	cGZKeyMessage	medium	cGZKeyMessage	5.737	12.009	6.0	0	0.263	agrees	
+00ADC1EC			cGZWinCtrlMgr	32.056	65.118	33.065	1.0	0.009	new	medium
+00ADC250			cGZWinCOMDirector	2.267	4.0	2.344	0	0.077	new	medium
+00ADC398			cGZWinGenTitleBar	7.8	16.81	9.829	2.009	0.02	new	medium
+00ADC678	cGZWinGen	high	cGZWinGen	3.366	1.143	5.376	2.0	0.01	agrees	
+00ADCB38			cGZFadeTmpWin	1.293	2.009	2.303	1.0	0.01	new	low
+00ADD578	cGZWinGrid	high	cGZWinGrid	73.642	9.0	75.246	1.0	0.604	agrees	
+00ADDD50	cGZWinBtn	high	cGZWinBtn	64.174	128.033	64.48	0	0.306	agrees	
+00ADE188			cGZGraph	15.693	23.0	17.846	2.0	0.153	new	medium
+00ADE540			MiscGraphTextInfo	2.0	2.0	3.0	1.0	0	new	medium
+00ADE648			cGZBarGraph	44.909	75.0	47.846	2.0	0.936	new	medium
+00ADEA90			cGZScatterGraph	37.559	61.6	40.246	2.0	0.686	new	medium
+00ADEEC0			cGZPieGraph	36.359	53.933	38.512	2.0	0.153	new	medium
+00ADF2E8			cGZLineGraph	24.409	4.0	26.096	1.0	0.686	new	medium
+00ADF6A0			cGZWinBMP	6.93	16.986	10.94	4.0	0.01	new	medium
+00ADFBD0	cGZWinTextEdit	high	cGZWinTextEdit	58.104	70.25	60.124	2.0	0.02	agrees	
+00ADFEB8			cGZWinText	28.744	2.0	31.014	2.0	0.27	new	medium
+00AE0240			cGZWinGenDlg	13.543	12.035	15.568	2.0	0.025	new	medium
+00AE04D8	cGZWinSlider	medium	cGZWinSlider	0.023	10.105	11.043	11.0	0.019	agrees	
+00AE0810	cGZWinScrollbar	high	cGZWinScrollbar	17.023	19.0	21.043	3.0	1.019	agrees	
+00AE0B90	cGZWinSpinner	high	cGZWinSpinner	36.041	73.123	38.052	2.0	0.01	agrees	
+00AE0FB0	cGZWinLineInput	high	cGZWinLineInput	43.022	87.144	45.032	2.0	0.01	agrees	
+00AE1300	cGZWinOptGrp	high	cGZWinOptGrp	28.02	57.145	30.03	2.0	0.01	agrees	
+00AE1780	cGZWinListBox	high	cGZWinListBox	26.808	57.133	30.041	2.0	1.233	agrees	
+00AE1A78	cGZWinOutline	medium	cGZWinOutline	5.537	12.015	7.162	1.0	0.625	agrees	
+00AE2018	cGZWinDragAndDropManager	medium	cGZWinDragAndDropManager	21.011	43.247	23.124	2.0	0.113	agrees	
+00AE20A0			cGZWinFlatRect	3.964	8.674	5.993	2.009	0.02	new	medium
+00AE2398			cGZWinDlg	1.195	3.0	3.205	2.0	0.01	new	low
+00AE2648			cGZWinMsgBox	7.835	17.107	10.068	2.0	0.233	new	medium
+00AE2970	cGZWinCombo	high	cGZWinCombo	46.495	94.132	48.515	2.0	0.02	agrees	
+00AE2C90			cGZWinTreeViewDrag	5.165	10.0	6.175	1.0	0.01	new	medium
+00AE3240	cGZWinTreeView	medium	cGZWinTreeView	15.973	34.15	18.025	1.0	1.052	agrees	
+00AE3508			cGZWinPieMenu	9.096	23.123	13.052	2.0	1.955	new	medium
+00AE3770	cRZWinKeyAccelerator	low	cRZWinKeyAccelerator	14.993	30.009	15.0	0	0.007	agrees	
+00AE3A44	cGZWinTextTicker	medium	cGZWinTextTicker	15.274	31.027	16.557	1.0	0.282	agrees	
+00AE3AF4			cGZWinFolderRow	5.894	12.416	7.268	1.0	0.374	new	medium
+00AE3FE4	cGZWinFolders	medium	cGZWinFolders	16.786	34.016	18.068	1.0	0.282	agrees	
+00AE40F0			cGZWinScrollbar2	26.067	52.29	27.109	1.0	0.042	new	medium
+00AE434C			cGZWinToolTipMgr	5.993	12.009	6.0	0	0.007	new	medium
+00AE4398			cGZWinToolTip	5.01	12.156	8.02	3.0	0.01	new	medium
+00AE4628			cGZWin32COMDirector	0.267	1.0	1.344	1.0	0.077	not applied (score < 0.5)	
+00AE46E8			cGZWinMgrW32	30.061	24.0	31.756	1.0	0.695	new	medium
+00AE4910			cGZWinMgrBase	24.311	18.0	25.756	1.0	0.445	new	medium
+00AEFDE0			cGZDrawContextRenderToHardware	7.656	14.0	8.0	0	0.344	new	medium
+00B00A5C			cRZFastCompression3	8.993	18.009	9.0	0	0.007	new	medium

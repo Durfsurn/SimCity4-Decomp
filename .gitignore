@@ -87,6 +87,8 @@ __pycache__/
 !/work/pl1/
 !/work/bt/
 /work/gx/*/
+# third-party class tables (provenance and licence: work/gx/classtables/README.md, docs/class-tables.md)
+!/work/gx/classtables/
 /work/gx/*.np
 /work/prm/*/
 /work/prm/*.json

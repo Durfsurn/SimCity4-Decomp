@@ -1,0 +1,8 @@
+# COMDATs of src/eh/_unsorted/I03_00A7F8E0.cpp placed at their original addresses (tools/check.py)
+S ?Term_00A7F8E0@@YAXXZ .text$00A7F8E0
+K ?Term_00A7F8E0@@YAXXZ
+R ??1?$basic_ios@GV?$char_traits@G@_STL@@@_STL@@UAE@XZ
+R ??_7?$basic_ios@GV?$char_traits@G@_STL@@@_STL@@6B@
+R ??_G?$basic_ios@GV?$char_traits@G@_STL@@@_STL@@UAEPAXI@Z
+R ??_7?$basic_ostream@GV?$char_traits@G@_STL@@@_STL@@6B@
+R ??_G?$basic_ostream@GV?$char_traits@G@_STL@@@_STL@@UAEPAXI@Z

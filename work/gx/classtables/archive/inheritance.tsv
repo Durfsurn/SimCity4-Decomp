@@ -1,0 +1,1732 @@
+vftable	class	base_vftable	base_class	call_evidence	inline_evidence	inline_kind
+00A80884	cSC4Advice	00A80784	cIGZSerializable	0	1	ctor-order
+00A8089C	cSC4Advice	00ACE638	cRZUnknown	2	0	
+00A808B8	cSC4Advice	00A80710	cISC4Advice	0	1	length
+00A81090	cSC4AdviceSubject	00A81058	cISC4AdviceSubject	0	1	ctor-order
+00A810C8	cSC4AdviceSubject	00A80784	cIGZSerializable	0	1	ctor-order
+00A810E0	cSC4AdviceSubject	00ACE638	cRZUnknown	2	0	
+00A81184	cSC4Advisor	00A81174	Class_00ABF210	0	1	ctor-order
+00A81194	cSC4Advisor	00A80784	cIGZSerializable	0	1	ctor-order
+00A811B0	cSC4Advisor	00A81120	cISC4Advisor	0	1	ctor-order
+00A81204	cSC4Advisor	00ACE638	cRZUnknown	2	0	
+00A81250	cSC4AdvisorBase	00A81184	cSC4Advisor	3	0	
+00A81260	cSC4AdvisorBase	00A81194	cSC4Advisor	3	0	
+00A81278	cSC4AdvisorBase	00A811B0	cSC4Advisor	3	0	
+00A812CC	cSC4AdvisorBase	00A81204	cSC4Advisor	3	0	
+00A812F8	Class_00A812F8	00A85478	Class_00A85478	4	0	
+00A81498	cSC4AdvisorCityPlanning	00A81250	cSC4AdvisorBase	2	0	
+00A814A8	cSC4AdvisorCityPlanning	00A81260	cSC4AdvisorBase	2	0	
+00A814C0	cSC4AdvisorCityPlanning	00A81278	cSC4AdvisorBase	2	0	
+00A81514	cSC4AdvisorCityPlanning	00A812CC	cSC4AdvisorBase	2	0	
+00A81C20	cSC4AdvisorCitySituations	00A81250	cSC4AdvisorBase	1	0	
+00A81C30	cSC4AdvisorCitySituations	00A81260	cSC4AdvisorBase	1	0	
+00A81C48	cSC4AdvisorCitySituations	00A81278	cSC4AdvisorBase	1	0	
+00A81C9C	cSC4AdvisorCitySituations	00A812CC	cSC4AdvisorBase	1	0	
+00A81CD0	cSC4AdvisorFinance	00A81250	cSC4AdvisorBase	1	0	
+00A81CE0	cSC4AdvisorFinance	00A81260	cSC4AdvisorBase	1	0	
+00A81CF8	cSC4AdvisorFinance	00A81278	cSC4AdvisorBase	1	0	
+00A81D4C	cSC4AdvisorFinance	00A812CC	cSC4AdvisorBase	1	0	
+00A81F60	cSC4AdvisorHQ	00A81250	cSC4AdvisorBase	1	0	
+00A81F70	cSC4AdvisorHQ	00A81260	cSC4AdvisorBase	1	0	
+00A81F88	cSC4AdvisorHQ	00A81278	cSC4AdvisorBase	1	0	
+00A81FDC	cSC4AdvisorHQ	00A812CC	cSC4AdvisorBase	1	0	
+00A82300	cSC4AdvisorSafety	00A81250	cSC4AdvisorBase	1	0	
+00A82310	cSC4AdvisorSafety	00A81260	cSC4AdvisorBase	1	0	
+00A82328	cSC4AdvisorSafety	00A81278	cSC4AdvisorBase	1	0	
+00A8237C	cSC4AdvisorSafety	00A812CC	cSC4AdvisorBase	1	0	
+00A829AC	Class_00A829AC	00A82AA0	cSC4AdvisorSystem	0	1	ctor-order
+00A82A70	cSC4AdvisorSystem	00ACE638	cRZUnknown	2	0	
+00A82A88	cSC4AdvisorSystem	00A80784	cIGZSerializable	0	1	ctor-order
+00A82AA0	cSC4AdvisorSystem	00A829AC	Class_00A829AC	0	1	ctor-order
+00A82AA4	cSC4AdvisorSystem	00A8298C	cIGZMessageTarget	0	1	ctor-order
+00A82AB4	cSC4AdvisorSystem	00A81174	Class_00ABF210	0	1	ctor-order
+00A82AC8	cSC4AdvisorSystem	00A82930	Class_00A82930	0	1	length
+00A82F6C	cSC4AdvisorTraffic	00A81250	cSC4AdvisorBase	2	0	
+00A82F7C	cSC4AdvisorTraffic	00A81260	cSC4AdvisorBase	2	0	
+00A82F98	cSC4AdvisorTraffic	00A81278	cSC4AdvisorBase	2	0	
+00A82FEC	cSC4AdvisorTraffic	00A812CC	cSC4AdvisorBase	2	0	
+00A83538	cSC4AdvisorUIAdvisorWinProc	00A81174	Class_00ABF210	0	1	ctor-order
+00A83AB0	cSC4AdvisorUIImageWinProc	00A81174	Class_00ABF210	0	1	ctor-order
+00A83B10	cSC4AdviceNeghborDeal	00A81250	cSC4AdvisorBase	1	0	
+00A83B20	cSC4AdviceNeghborDeal	00A81260	cSC4AdvisorBase	1	0	
+00A83B38	cSC4AdviceNeghborDeal	00A81278	cSC4AdvisorBase	1	0	
+00A83B8C	cSC4AdviceNeghborDeal	00A812CC	cSC4AdvisorBase	1	0	
+00A83BB4	Class_00A83BE8	00A80884	cSC4Advice	1	0	
+00A83BCC	Class_00A83BE8	00A8089C	cSC4Advice	1	0	
+00A83BE8	Class_00A83BE8	00A808B8	cSC4Advice	1	0	
+00A84508	cSC4CitySituationAdvice	00A80884	cSC4Advice	2	0	
+00A84520	cSC4CitySituationAdvice	00A8089C	cSC4Advice	2	0	
+00A84538	cSC4CitySituationAdvice	00A808B8	cSC4Advice	2	0	
+00A845B8	cSC4CitySituationAdvice	00A843C8	cISC4CitySituationAdvice	0	1	ctor-order
+00A84B2C	cSC4MySimAdvice	00AA42B0	cSC4OccupantFilter	3	0	
+00A84B44	cSC4MySimAdvice	00AA42C8	cSC4OccupantFilter	3	0	
+00A85080	cSC4MySim	00A84C10	cISC4MySim	0	1	ctor-order
+00A85194	cSC4MySim	00A81184	cSC4Advisor	2	0	
+00A851A4	cSC4MySim	00A81194	cSC4Advisor	2	0	
+00A851C0	cSC4MySim	00A811B0	cSC4Advisor	2	0	
+00A85218	cSC4MySim	00A81204	cSC4Advisor	2	0	
+00A855E0	cSC4MySimBalloonAdvice	00A855A4	cISC4MySimBalloonAdvice	0	1	ctor-order
+00A8561C	cSC4MySimBalloonAdvice	00A80884	cSC4Advice	2	0	
+00A85634	cSC4MySimBalloonAdvice	00A8089C	cSC4Advice	2	0	
+00A85650	cSC4MySimBalloonAdvice	00A808B8	cSC4Advice	2	0	
+00A85744	cSC4MySimBalloonWinProc	00ACE638	cRZUnknown	2	0	
+00A8575C	cSC4MySimBalloonWinProc	00A81174	Class_00ABF210	0	1	ctor-order
+00A8576C	cSC4MySimBalloonWinProc	00A83524	cIGZWinProc	0	1	length
+00A857A4	cSC4MySimDispatch	00A80784	cIGZSerializable	0	1	ctor-order
+00A857BC	cSC4MySimDispatch	00A81174	Class_00ABF210	0	1	ctor-order
+00A857CC	cSC4MySimDispatch	00ACE638	cRZUnknown	2	0	
+00A85800	Class_00A85800	00AA6658	cSC4ViewInputControl	2	0	
+00A858D0	cSC4MySimInputControlChangeJob	00AA6658	cSC4ViewInputControl	2	0	
+00A85954	Class_00A8596C	00AA42B0	cSC4OccupantFilter	1	0	
+00A8596C	Class_00A8596C	00AA42C8	cSC4OccupantFilter	1	0	
+00A85988	cSC4MySimInputControlDispatch	00A81174	Class_00ABF210	0	1	ctor-order
+00A85998	cSC4MySimInputControlDispatch	00AA6658	cSC4ViewInputControl	2	0	
+00A85A20	Class_00A85A20	00AA6658	cSC4ViewInputControl	2	0	
+00A85B14	cSC4MySimPool	00ACE638	cRZUnknown	2	0	
+00A85D20	cSC4MyStreetSim	00A85D08	cISC4MyStreetSim	0	1	ctor-order
+00A85D38	cSC4MyStreetSim	00A85080	cSC4MySim	2	0	
+00A85E4C	cSC4MyStreetSim	00A85194	cSC4MySim	2	0	
+00A85E5C	cSC4MyStreetSim	00A851A4	cSC4MySim	2	0	
+00A85E78	cSC4MyStreetSim	00A851C0	cSC4MySim	2	0	
+00A85ED0	cSC4MyStreetSim	00A85218	cSC4MySim	2	0	
+00A85F40	cSC4MyStreetSimInputControl	00AA6658	cSC4ViewInputControl	2	0	
+00A8615C	Class_00A8615C	00A86190	cSC4TutorialSystem	0	1	ctor-order
+00A86160	cSC4TutorialSystem	00ACE638	cRZUnknown	2	0	
+00A86178	cSC4TutorialSystem	00A80784	cIGZSerializable	0	1	ctor-order
+00A86190	cSC4TutorialSystem	00A8615C	Class_00A8615C	0	1	ctor-order
+00A86194	cSC4TutorialSystem	00A8298C	cIGZMessageTarget	0	1	ctor-order
+00A861A4	cSC4TutorialSystem	00A81174	Class_00ABF210	0	1	ctor-order
+00A861B8	cSC4TutorialSystem	00A86110	Class_00A86110	0	1	length
+00A86258	Class_00A862D8	00A85478	Class_00A85478	3	0	
+00A862D8	Class_00A862D8	00A8623C	Class_00A8623C	0	1	length
+00A86344	Class_00A862D8	00ACE638	cRZUnknown	2	0	
+00A86368	cSC4TutorialUIWinProc	00A81174	Class_00ABF210	0	1	ctor-order
+00A86378	cSC4TutorialUIWinProc	00A83524	cIGZWinProc	0	1	ctor-order
+00A8638C	cSC4TutorialUIWinProc	00ACE638	cRZUnknown	2	0	
+00A86514	cSC424HourClock	00ACF1B4	Class_00ACF1CC	2	0	
+00A8652C	cSC424HourClock	00A93658	cRZSystemService	1	0	
+00A86560	cSC424HourClock	00A80784	cIGZSerializable	0	1	ctor-order
+00A86578	cSC424HourClock	00A81174	Class_00ABF210	0	1	ctor-order
+00A86588	cSC424HourClock	00A86490	cISC424HourClock	0	1	ctor-order
+00A86628	Class_00A86640	00AA42B0	cSC4OccupantFilter	1	0	
+00A86640	Class_00A86640	00AA42C8	cSC4OccupantFilter	1	0	
+00A8665C	Class_00A86674	00AA42B0	cSC4OccupantFilter	1	0	
+00A86674	Class_00A86674	00AA42C8	cSC4OccupantFilter	1	0	
+00A866EC	cSC4AnimationTickManager	00ACF1B4	Class_00ACF1CC	2	0	
+00A86704	cSC4AnimationTickManager	00A93658	cRZSystemService	1	0	
+00A86738	cSC4AnimationTickManager	00A80784	cIGZSerializable	0	1	ctor-order
+00A86750	cSC4AnimationTickManager	00A81174	Class_00ABF210	0	1	ctor-order
+00A86760	cSC4AnimationTickManager	00A866A8	cISC4AnimationTickManager	0	1	ctor-order
+00A86A68	cSC4App	00AC3190	cGZApp	2	0	
+00A86AA4	cSC4App	00AC31CC	cGZApp	2	0	
+00A86ABC	cSC4App	00AC31E4	cGZApp	2	0	
+00A86AF0	cSC4App	00A86878	cISC4App	0	1	ctor-order
+00A86C0C	cSC4App	00A86864	cIGZWinMessageFilter	0	1	ctor-order
+00A86C1C	cSC4App	00A81174	Class_00ABF210	0	1	ctor-order
+00A86C2C	cSC4App	00A8298C	cIGZMessageTarget	0	1	length
+00A86C68	cSCStringDetokenizerDefault	00AA6DFC	cSCStringDetokenizer	1	0	
+00A871A0	cSC4BuildingOccupant	00AA4140	cSC4Occupant	2	0	
+00A871B8	cSC4BuildingOccupant	00AA4158	cSC4Occupant	2	0	
+00A8721C	cSC4BuildingOccupant	00AA41BC	cSC4Occupant	2	0	
+00A87238	cSC4BuildingOccupant	00AA41D8	cSC4Occupant	2	0	
+00A872C0	cSC4BuildingOccupant	00A87320	cISC4BuildingOccupant	0	1	length
+00A87590	cSC4City	00AA6CD8	cSCPropertyHolder	2	0	
+00A875F4	cSC4City	00A80784	cIGZSerializable	0	1	ctor-order
+00A8760C	cSC4City	00A81174	Class_00ABF210	0	1	ctor-order
+00A87620	cSC4City	00A873C0	cISC4City	0	1	ctor-order
+00A878A4	Class_00A878C0	00A80784	cIGZSerializable	0	28	ctor-order
+00A87934	cSC4SimGridSint8	00A80784	cIGZSerializable	0	7	ctor-order
+00A879C4	cSC4SimGridSint16	00A80784	cIGZSerializable	0	10	ctor-order
+00A87A54	cSC4SimGridSint32	00A80784	cIGZSerializable	0	1	ctor-order
+00A87AE4	cSC4SimGridUint64	00A80784	cIGZSerializable	0	1	ctor-order
+00A87B74	cSC4SimGridSint64	00A80784	cIGZSerializable	0	1	ctor-order
+00A87C04	cSC4SimGridFloat32	00A80784	cIGZSerializable	0	12	ctor-order
+00A87C94	cSC4SimGridFloat64	00A80784	cIGZSerializable	0	1	ctor-order
+00A87D24	cSC4SimGridUint16	00A80784	cIGZSerializable	0	3	ctor-order
+00A87DB4	cSC4SimGridUint32	00A80784	cIGZSerializable	0	2	ctor-order
+00A87E44	Class_00A87E70	00ACE6C8	Class_00ACE6F8	1	0	
+00A87E70	Class_00A87E70	00ACE6F8	Class_00ACE6F8	1	0	
+00A87EB8	Class_00A87EE8	00ACE6C8	Class_00ACE6F8	1	0	
+00A87EE8	Class_00A87EE8	00ACE6F8	Class_00ACE6F8	1	0	
+00A87F2C	Class_00A87F58	00ACE6C8	Class_00ACE6F8	1	0	
+00A87F58	Class_00A87F58	00ACE6F8	Class_00ACE6F8	1	0	
+00A87FA8	Class_00AB1830	00AA42B0	cSC4OccupantFilter	2	0	
+00A87FC0	cSC4ViewFilter	00AA42C8	cSC4OccupantFilter	2	0	
+00A88038	Class_00A88050	00AA42B0	cSC4OccupantFilter	1	0	
+00A88050	Class_00A88050	00AA42C8	cSC4OccupantFilter	1	0	
+00A8806C	cSC4DefaultViewFilter	00AA42B0	cSC4OccupantFilter	4	0	
+00A88084	cSC4DefaultViewFilter	00AA42C8	cSC4OccupantFilter	4	0	
+00A880A0	cSC4DemolitionOccupantFilter	00AA42B0	cSC4OccupantFilter	1	0	
+00A880B8	cSC4DemolitionOccupantFilter	00AA42C8	cSC4OccupantFilter	1	0	
+00A881D4	cSC4ViewObject3D	00A881C0	cISC4ViewObject3D	0	1	ctor-order
+00A881E8	Class_00A881E8	00ACE638	cRZUnknown	1	0	
+00A88220	cSC4DispatchVehicleView	00A81174	Class_00ABF210	0	1	ctor-order
+00A88230	cSC4DispatchVehicleView	00ACE638	cRZUnknown	2	0	
+00A88248	cSC4DispatchVehicleView	00A881C0	cISC4ViewObject3D	0	1	ctor-order
+00A88344	cSC4FireOccupant	00AA4140	cSC4Occupant	2	0	
+00A88358	cSC4FireOccupant	00AA4158	cSC4Occupant	2	0	
+00A883BC	cSC4FireOccupant	00AA41BC	cSC4Occupant	2	0	
+00A883D8	cSC4FireOccupant	00AA41D8	cSC4Occupant	2	0	
+00A88460	cSC4FireOccupant	00A88308	cISC4FireOccupant	0	1	ctor-order
+00A884E8	cSC4FloraOccupant	00AA4140	cSC4Occupant	2	0	
+00A88500	cSC4FloraOccupant	00AA4158	cSC4Occupant	2	0	
+00A88564	cSC4FloraOccupant	00AA41BC	cSC4Occupant	2	0	
+00A88580	cSC4FloraOccupant	00AA41D8	cSC4Occupant	2	0	
+00A88608	cSC4FloraOccupant	00A884AC	cISC4FloraOccupant	0	1	ctor-order
+00A8C954	Class_00A8C970	00AC3070	Class_00AC3090	2	0	
+00A8C970	Class_00A8C970	00AC3090	Class_00AC3090	2	0	
+00A8CA34	Class_00A8CA7C	00AD1CD8	Class_00AD1D20	1	0	
+00A8CA64	Class_00A8CA7C	00AD1D08	Class_00AD1D20	1	0	
+00A8CA7C	Class_00A8CA7C	00AD1D20	Class_00AD1D20	1	0	
+00A8CAB0	cSC4MessageServer2	00AD1BA8	cGZMessageServer2	1	0	
+00A8CAC8	cSC4MessageServer2	00AD1BC0	cGZMessageServer2	1	0	
+00A8CAFC	cSC4MessageServer2	00AD1BF4	cGZMessageServer2	1	0	
+00A8CBAC	cSC4GameDataRegistry	00ACF1B4	Class_00ACF1CC	2	0	
+00A8CBC4	cSC4GameDataRegistry	00A93658	cRZSystemService	1	0	
+00A8CBF8	cSC4GameDataRegistry	00A8CB38	cISC4GameDataRegistry	0	1	ctor-order
+00A8CC8C	cSC4HistoryWarehouse	00A80784	cIGZSerializable	0	1	ctor-order
+00A8CCA4	cSC4HistoryWarehouse	00A81174	Class_00ABF210	0	1	ctor-order
+00A8CD08	cSC4LandfillOccupant	00AA4140	cSC4Occupant	3	0	
+00A8CD20	cSC4LandfillOccupant	00AA4158	cSC4Occupant	3	0	
+00A8CD84	cSC4LandfillOccupant	00AA41BC	cSC4Occupant	3	0	
+00A8CDA0	cSC4LandfillOccupant	00AA41D8	cSC4Occupant	3	0	
+00A8CE28	cSC4LandfillOccupant	00A8CE60	cISC4LandfillOccupant	0	2	length
+00A8D000	Class_00A8D260	00ADCF30	cGZWinFileBrowser	1	0	
+00A8D260	Class_00A8D260	00ADD190	cGZWinFileBrowser	1	0	
+00A8D40C	Class_00A8D424	00AA42B0	cSC4OccupantFilter	2	0	
+00A8D424	Class_00A8D424	00AA42C8	cSC4OccupantFilter	2	0	
+00A8D460	cSC4WinLotConfigurationChooser	00ADC5F8	cGZWinGen	2	0	
+00A8D4E0	cSC4WinLotConfigurationChooser	00ADC678	cGZWinGen	2	0	
+00A8D7F4	cSC4WinLotConfigurationEditor	00A86864	cIGZWinMessageFilter	0	1	ctor-order
+00A8D808	cSC4WinLotConfigurationEditor	00ADC5F8	cGZWinGen	2	0	
+00A8D888	cSC4WinLotConfigurationEditor	00ADC678	cGZWinGen	2	0	
+00A8ECF0	Class_00A8ED08	00AA42B0	cSC4OccupantFilter	1	0	
+00A8ED08	Class_00A8ED08	00AA42C8	cSC4OccupantFilter	1	0	
+00A8ED24	cSC4MissingPluginDataReporter	00A81174	Class_00ABF210	0	1	ctor-order
+00A8ED34	cSC4MissingPluginDataReporter	00ACE638	cRZUnknown	2	0	
+00A8EDA4	cSC4OccupantTypesFilter	00AA42B0	cSC4OccupantFilter	4	0	
+00A8EDBC	cSC4OccupantTypesFilter	00AA42C8	cSC4OccupantFilter	4	0	
+00A8EDE0	cSC4ModelMaker	00A80784	cIGZSerializable	0	1	ctor-order
+00A8EE20	cSC4OccupantTypesFilterHashed	00AA42B0	cSC4OccupantFilter	2	0	
+00A8EE38	cSC4OccupantTypesFilterHashed	00AA42C8	cSC4OccupantFilter	2	0	
+00A8EE88	Class_00A8EEA0	00AA42B0	cSC4OccupantFilter	1	0	
+00A8EEA0	Class_00A8EEA0	00AA42C8	cSC4OccupantFilter	1	0	
+00A8EED4	cSC4Nation	00A80784	cIGZSerializable	0	1	ctor-order
+00A8EEEC	cSC4Nation	00A81174	Class_00ABF210	0	1	ctor-order
+00A8EF98	cSC4WinNetworkLotEditor	00A8D7F4	cSC4WinLotConfigurationEditor	1	0	
+00A8EFA8	cSC4WinNetworkLotEditor	00A8D808	cSC4WinLotConfigurationEditor	1	0	
+00A8F028	cSC4WinNetworkLotEditor	00A8D888	cSC4WinLotConfigurationEditor	1	0	
+00A8F2A8	cSC4WinNetworkLotChooser	00ADC5F8	cGZWinGen	2	0	
+00A8F328	cSC4WinNetworkLotChooser	00ADC678	cGZWinGen	2	0	
+00A8F67C	Class_00A8F694	00AA42B0	cSC4OccupantFilter	1	0	
+00A8F694	Class_00A8F694	00AA42C8	cSC4OccupantFilter	1	0	
+00A8F6C4	cSC4ObliterateCity	00A81174	Class_00ABF210	0	1	ctor-order
+00A8F6D8	cSC4ObliterateCity	00AA6658	cSC4ViewInputControl	2	0	
+00A8F784	cSC4OccupantTypeFilter	00AA42B0	cSC4OccupantFilter	2	0	
+00A8F79C	cSC4OccupantTypeFilter	00AA42C8	cSC4OccupantFilter	2	0	
+00A8F7C4	cSC4OccupantManager	00A81174	Class_00ABF210	0	1	ctor-order
+00A8F7D4	cSC4OccupantManager	00A80784	cIGZSerializable	0	1	ctor-order
+00A8F8CC	Class_00A8F8E4	00AA42B0	cSC4OccupantFilter	1	0	
+00A8F8E4	Class_00A8F8E4	00AA42C8	cSC4OccupantFilter	1	0	
+00A8FABC	cSC4ViewLevelOccupantFilter	00AA42B0	cSC4OccupantFilter	1	0	
+00A8FAD4	cSC4ViewLevelOccupantFilter	00AA42C8	cSC4OccupantFilter	1	0	
+00A8FAF8	cSC4RegionalCity	00A80784	cIGZSerializable	0	1	ctor-order
+00A8FB10	cSC4RegionalCity	00A81174	Class_00ABF210	0	1	ctor-order
+00A8FC88	cSC4ToxicOccupant	00AA4140	cSC4Occupant	2	0	
+00A8FCA0	cSC4ToxicOccupant	00AA4158	cSC4Occupant	2	0	
+00A8FD04	cSC4ToxicOccupant	00AA41BC	cSC4Occupant	2	0	
+00A8FD20	cSC4ToxicOccupant	00AA41D8	cSC4Occupant	2	0	
+00A8FDA8	cSC4ToxicOccupant	00A8FC6C	cISC4ToxicOccupant	0	1	ctor-order
+00A8FDFC	Class_00A8FE14	00AA42B0	cSC4OccupantFilter	2	0	
+00A8FE14	Class_00A8FE14	00AA42C8	cSC4OccupantFilter	2	0	
+00A8FE30	Class_00A8FE48	00AA42B0	cSC4OccupantFilter	1	0	
+00A8FE48	Class_00A8FE48	00AA42C8	cSC4OccupantFilter	1	0	
+00A90040	cSC4ViewInputControlCityScroll	00AA6658	cSC4ViewInputControl	1	0	
+00A900C4	cSC4ViewInputControlCitySituations	00A81174	Class_00ABF210	0	1	ctor-order
+00A900D8	cSC4ViewInputControlCitySituations	00AA6658	cSC4ViewInputControl	1	0	
+00A90168	Class_00A90180	00AA42B0	cSC4OccupantFilter	1	0	
+00A90180	Class_00A90180	00AA42C8	cSC4OccupantFilter	1	0	
+00A901A0	cSC4ViewInputControlDemolish	00AA6658	cSC4ViewInputControl	1	0	
+00A90224	Class_00A9023C	00AA42B0	cSC4OccupantFilter	1	0	
+00A9023C	Class_00A9023C	00AA42C8	cSC4OccupantFilter	1	0	
+00A90258	cSC4ViewInputControlDispatch	00A81174	Class_00ABF210	0	1	ctor-order
+00A90268	cSC4ViewInputControlDispatch	00AA6658	cSC4ViewInputControl	1	0	
+00A902E0	cSC4ViewInputControlEffect	00AA6658	cSC4ViewInputControl	2	0	
+00A903B8	cSC4ViewInputControlFlora	00AA6658	cSC4ViewInputControl	1	0	
+00A90448	cSC4ViewInputControlGameOfLife	00A81174	Class_00ABF210	0	1	ctor-order
+00A90458	cSC4ViewInputControlGameOfLife	00AA6658	cSC4ViewInputControl	1	0	
+00A904E4	Class_00A904FC	00AA42B0	cSC4OccupantFilter	1	0	
+00A904FC	Class_00A904FC	00AA42C8	cSC4OccupantFilter	1	0	
+00A90518	cSC4ViewInputControlLabelTool	00A86864	cIGZWinMessageFilter	0	1	ctor-order
+00A90528	cSC4ViewInputControlLabelTool	00AA6658	cSC4ViewInputControl	1	0	
+00A905C0	cSC4ViewInputControlLevelTerrain	00AA6658	cSC4ViewInputControl	1	0	
+00A9068C	Class_00A906A4	00AA42B0	cSC4OccupantFilter	1	0	
+00A906A4	Class_00A906A4	00AA42C8	cSC4OccupantFilter	1	0	
+00A906C0	cSC4LotConfigurationFilterMonopoly	00A8EC1C	Class_00A8EC1C	1	0	
+00A906D4	Class_00A906D4	00A8EC1C	Class_00A8EC1C	1	0	
+00A90728	PlaceLotControl	00A81174	Class_00ABF210	0	1	ctor-order
+00A90738	PlaceLotControl	00AA6658	cSC4ViewInputControl	2	0	
+00A90998	Class_00A909B0	00AA42B0	cSC4OccupantFilter	1	0	
+00A909B0	Class_00A909B0	00AA42C8	cSC4OccupantFilter	1	0	
+00A909CC	Class_00A909E4	00AA42B0	cSC4OccupantFilter	1	0	
+00A909E4	Class_00A909E4	00AA42C8	cSC4OccupantFilter	1	0	
+00A90A00	Class_00A90A18	00AA42B0	cSC4OccupantFilter	1	0	
+00A90A18	Class_00A90A18	00AA42C8	cSC4OccupantFilter	1	0	
+00A90A34	Class_00A90A4C	00AA42B0	cSC4OccupantFilter	1	0	
+00A90A4C	Class_00A90A4C	00AA42C8	cSC4OccupantFilter	1	0	
+00A90A78	cSC4ViewInputControlQuery	00A81174	Class_00ABF210	0	1	ctor-order
+00A90A88	cSC4ViewInputControlQuery	00AA6658	cSC4ViewInputControl	1	0	
+00A90B00	Class_00A90B18	00AA42B0	cSC4OccupantFilter	1	0	
+00A90B18	Class_00A90B18	00AA42C8	cSC4OccupantFilter	1	0	
+00A90B48	cSC4QueryDialogWinProc	00A81174	Class_00ABF210	0	1	ctor-order
+00A90B58	cSC4QueryDialogWinProc	00A83524	cIGZWinProc	0	1	ctor-order
+00A90B6C	cSC4QueryDialogWinProc	00ACE638	cRZUnknown	2	0	
+00A92868	Class_00A92880	00AA42B0	cSC4OccupantFilter	1	0	
+00A92880	Class_00A92880	00AA42C8	cSC4OccupantFilter	1	0	
+00A928A0	cSC4ViewInputControlSignLabelDemolish	00AA6658	cSC4ViewInputControl	1	0	
+00A92924	Class_00A9293C	00AA42B0	cSC4OccupantFilter	2	0	
+00A9293C	Class_00A9293C	00AA42C8	cSC4OccupantFilter	2	0	
+00A92958	cSC4ViewInputControlSignTool	00A8298C	cIGZMessageTarget	0	1	ctor-order
+00A92968	cSC4ViewInputControlSignTool	00AA6658	cSC4ViewInputControl	1	0	
+00A92A00	cSC4ViewInputControlTerrainScrubber	00A81174	Class_00ABF210	0	1	ctor-order
+00A92A10	cSC4ViewInputControlTerrainScrubber	00AA6658	cSC4ViewInputControl	2	0	
+00A92AC0	cSC4ViewInputControlTollBooth	00AA6658	cSC4ViewInputControl	1	0	
+00A92C94	cSC4ZoneTool	00A81174	Class_00ABF210	0	1	ctor-order
+00A92CA8	cSC4ZoneTool	00AA6658	cSC4ViewInputControl	1	0	
+00A92D40	Class_00A92D40	00ACEC00	cRZMessage2Standard	2	0	
+00A92EB8	Class_00A92EC0	00A92E94	Class_00A92E94	0	1	ctor-order
+00A92F18	cWinSC4App	00A81174	Class_00ABF210	0	1	ctor-order
+00A92F28	cWinSC4App	00ADC8D8	cGZWin	2	0	
+00A93200	cSC4AudioAEMSEventSystem	00ACF1B4	Class_00ACF1CC	2	0	
+00A93218	cSC4AudioAEMSEventSystem	00A93658	cRZSystemService	1	0	
+00A9324C	cSC4AudioAEMSEventSystem	00A81174	Class_00ABF210	0	1	ctor-order
+00A9325C	cSC4AudioAEMSEventSystem	00A931D4	cISC4AEMSEvents	0	1	ctor-order
+00A93284	cSC4AudioAEMSEventSystem	00A931C4	cIGZSndEventHandler	0	1	ctor-order
+00A93658	cRZSystemService	00A94308	cSC4AudioScapeManager	0	1	length
+00A93DE8	cSC4AudioCOMDirector	00ACE6C8	Class_00ACE6F8	2	0	
+00A93E18	cSC4AudioCOMDirector	00ACE6F8	Class_00ACE6F8	2	0	
+00A94054	Class_00A94068	00A94018	cIGZInitShutdown	0	1	ctor-order
+00A94090	Class_00A940A4	00A94018	cIGZInitShutdown	0	1	ctor-order
+00A940D0	Class_00A940E4	00A94018	cIGZInitShutdown	0	1	ctor-order
+00A94130	cSC4AudioEventHandler	00A94018	cIGZInitShutdown	0	1	ctor-order
+00A94144	cSC4AudioEventHandler	00A81174	Class_00ABF210	0	1	ctor-order
+00A94154	cSC4AudioEventHandler	00A8298C	cIGZMessageTarget	0	1	ctor-order
+00A94190	cSC4AudioEventHandlerDisasterFire	00A931C4	cIGZSndEventHandler	0	1	ctor-order
+00A941A0	cSC4AudioEventHandlerDisasterFire	00AA42B0	cSC4OccupantFilter	2	0	
+00A941B8	cSC4AudioEventHandlerDisasterFire	00AA42C8	cSC4OccupantFilter	2	0	
+00A941D4	cSC4AudioEventHandlerDisasterFire	00A94018	cIGZInitShutdown	0	1	ctor-order
+00A941E8	cSC4AudioEventHandlerDisasterFire	00A81174	Class_00ABF210	0	1	ctor-order
+00A942F8	cSC4AudioScapeManager	00A81174	Class_00ABF210	0	1	ctor-order
+00A943F8	cSC4AudioSoundManager	00A81174	Class_00ABF210	0	1	ctor-order
+00A94408	cSC4AudioSoundManager	00A943D0	cIGZSndCompletionFunctionObject	0	1	ctor-order
+00A94418	cSC4AudioSoundManager	00A943C0	cIGZSndUpdateTarget	0	1	ctor-order
+00A944A4	Class_00A944BC	00AA42B0	cSC4OccupantFilter	1	0	
+00A944BC	Class_00A944BC	00AA42C8	cSC4OccupantFilter	1	0	
+00A944DC	cSC4Aircraft	00A95990	cSC4Automaton	1	0	
+00A944EC	cSC4Aircraft	00A959A0	cSC4Automaton	1	0	
+00A94500	cSC4Aircraft	00A959B8	cSC4Automaton	1	0	
+00A94564	cSC4Aircraft	00A95A1C	cSC4Automaton	1	0	
+00A94580	cSC4Aircraft	00A95A38	cSC4Automaton	1	0	
+00A94608	cSC4Aircraft	00A95AC0	cSC4Automaton	1	0	
+00A94818	cSC4AircraftManager	00A95848	cSC4AutomataManager	1	0	
+00A94828	cSC4AircraftManager	00A95858	cSC4AutomataManager	1	0	
+00A94840	cSC4AircraftManager	00A95870	cSC4AutomataManager	1	0	
+00A94850	cSC4AircraftManager	00A95880	cSC4AutomataManager	1	0	
+00A949A0	Class_00A949B8	00AA42B0	cSC4OccupantFilter	3	0	
+00A949B8	Class_00A949B8	00AA42C8	cSC4OccupantFilter	3	0	
+00A94A0C	cSC4Airplane	00A944DC	cSC4Aircraft	1	0	
+00A94A1C	cSC4Airplane	00A944EC	cSC4Aircraft	1	0	
+00A94A30	cSC4Airplane	00A94500	cSC4Aircraft	1	0	
+00A94A94	cSC4Airplane	00A94564	cSC4Aircraft	1	0	
+00A94AB0	cSC4Airplane	00A94580	cSC4Aircraft	1	0	
+00A94B38	cSC4Airplane	00A94608	cSC4Aircraft	1	0	
+00A94E80	cSC4Ambulance	00A980B4	cSC4EmergencyVehicle	1	0	
+00A94E90	cSC4Ambulance	00A980C4	cSC4EmergencyVehicle	1	0	
+00A94EA8	cSC4Ambulance	00A980D8	cSC4EmergencyVehicle	1	0	
+00A94F0C	cSC4Ambulance	00A9813C	cSC4EmergencyVehicle	1	0	
+00A94F28	cSC4Ambulance	00A98158	cSC4EmergencyVehicle	1	0	
+00A94FB0	cSC4Ambulance	00A981E0	cSC4EmergencyVehicle	1	0	
+00A95848	cSC4AutomataManager	00A81174	Class_00ABF210	0	1	ctor-order
+00A95858	cSC4AutomataManager	00A80784	cIGZSerializable	0	1	ctor-order
+00A95870	cSC4AutomataManager	00A8298C	cIGZMessageTarget	0	1	ctor-order
+00A95990	cSC4Automaton	00A81174	Class_00ABF210	0	1	ctor-order
+00A959A0	cSC4Automaton	00AA4140	cSC4Occupant	2	0	
+00A959B8	cSC4Automaton	00AA4158	cSC4Occupant	2	0	
+00A95A1C	cSC4Automaton	00AA41BC	cSC4Occupant	2	0	
+00A95A38	cSC4Automaton	00AA41D8	cSC4Occupant	2	0	
+00A95AC0	cSC4Automaton	00A953A8	cISC4Automaton	0	1	length
+00A95CC8	Class_00A95CF8	00ACE6C8	Class_00ACE6F8	1	0	
+00A95CF8	Class_00A95CF8	00ACE6F8	Class_00ACE6F8	1	0	
+00A95D74	cSC4AutomataController	00A80784	cIGZSerializable	0	1	ctor-order
+00A95E30	cSC4AutomataAttractor	00A95D74	cSC4AutomataController	1	0	
+00A95E48	cSC4AutomataAttractor	00A95D90	cSC4AutomataController	1	0	
+00A95EE8	cSC4AutomataGenerator	00A95D74	cSC4AutomataController	1	0	
+00A95F00	cSC4AutomataGenerator	00A95D90	cSC4AutomataController	1	0	
+00A96134	Class_00A96134	00A960BC	Class_00A960BC	1	0	
+00A96138	Class_00A96138	00A960BC	Class_00A960BC	1	0	
+00A96B70	cSC4AutomataScriptSystem	00A80784	cIGZSerializable	0	1	ctor-order
+00A96B88	cSC4AutomataScriptSystem	00A8298C	cIGZMessageTarget	0	1	ctor-order
+00A96B98	cSC4AutomataScriptSystem	00A81174	Class_00ABF210	0	1	ctor-order
+00A96BF4	Class_00A96C0C	00AA42B0	cSC4OccupantFilter	2	0	
+00A96C0C	Class_00A96C0C	00AA42C8	cSC4OccupantFilter	2	0	
+00A9705C	cSC4Blimp	00A944DC	cSC4Aircraft	1	0	
+00A9706C	cSC4Blimp	00A944EC	cSC4Aircraft	1	0	
+00A97080	cSC4Blimp	00A94500	cSC4Aircraft	1	0	
+00A970E4	cSC4Blimp	00A94564	cSC4Aircraft	1	0	
+00A97100	cSC4Blimp	00A94580	cSC4Aircraft	1	0	
+00A97188	cSC4Blimp	00A94608	cSC4Aircraft	1	0	
+00A97D7C	Class_00A97D94	00AA42B0	cSC4OccupantFilter	1	0	
+00A97D94	Class_00A97D94	00AA42C8	cSC4OccupantFilter	1	0	
+00A97DCC	Class_00A97DE4	00AA4318	Class_00AA4330	1	0	
+00A97DE4	Class_00A97DE4	00AA4330	Class_00AA4330	1	0	
+00A97E08	cSC4CitySituationManager	00A83524	cIGZWinProc	0	1	ctor-order
+00A97E1C	cSC4CitySituationManager	00A80784	cIGZSerializable	0	1	ctor-order
+00A97E34	cSC4CitySituationManager	00A8298C	cIGZMessageTarget	0	1	ctor-order
+00A97E44	cSC4CitySituationManager	00A81174	Class_00ABF210	0	1	ctor-order
+00A980B4	cSC4EmergencyVehicle	00A9D358	cSC4Vehicle	1	0	
+00A980C4	cSC4EmergencyVehicle	00A9D368	cSC4Vehicle	1	0	
+00A980D8	cSC4EmergencyVehicle	00A9D380	cSC4Vehicle	1	0	
+00A9813C	cSC4EmergencyVehicle	00A9D3E4	cSC4Vehicle	1	0	
+00A98158	cSC4EmergencyVehicle	00A9D400	cSC4Vehicle	1	0	
+00A981E0	cSC4EmergencyVehicle	00A9D488	cSC4Vehicle	1	0	
+00A98598	Class_00A985B0	00AA42B0	cSC4OccupantFilter	2	0	
+00A985B0	Class_00A985B0	00AA42C8	cSC4OccupantFilter	2	0	
+00A985CC	cSC4FireTruck	00A980B4	cSC4EmergencyVehicle	1	0	
+00A985DC	cSC4FireTruck	00A980C4	cSC4EmergencyVehicle	1	0	
+00A985F0	cSC4FireTruck	00A980D8	cSC4EmergencyVehicle	1	0	
+00A98654	cSC4FireTruck	00A9813C	cSC4EmergencyVehicle	1	0	
+00A98670	cSC4FireTruck	00A98158	cSC4EmergencyVehicle	1	0	
+00A986F8	cSC4FireTruck	00A981E0	cSC4EmergencyVehicle	1	0	
+00A990B0	cSC4Helicopter	00A944DC	cSC4Aircraft	1	0	
+00A990C0	cSC4Helicopter	00A944EC	cSC4Aircraft	1	0	
+00A990D8	cSC4Helicopter	00A94500	cSC4Aircraft	1	0	
+00A9913C	cSC4Helicopter	00A94564	cSC4Aircraft	1	0	
+00A99158	cSC4Helicopter	00A94580	cSC4Aircraft	1	0	
+00A991E0	cSC4Helicopter	00A94608	cSC4Aircraft	1	0	
+00A99D34	cSC4PathInfoFactory	00AD8C20	Class_00AD8C20	1	0	
+00A99E38	cSC4PathInfo	00AD8BEC	cGZPersistResource	3	0	
+00A99E70	cSC4PathInfo	00A99D78	Class_00A99D78	0	2	ctor-order
+00A99F30	SC4PathInfoView	00ACE638	cRZUnknown	1	0	
+00A99F48	SC4PathInfoView	00A881C0	cISC4ViewObject3D	0	1	ctor-order
+00A99F90	cSC4PatrolCar	00A980B4	cSC4EmergencyVehicle	1	0	
+00A99FA0	cSC4PatrolCar	00A980C4	cSC4EmergencyVehicle	1	0	
+00A99FB8	cSC4PatrolCar	00A980D8	cSC4EmergencyVehicle	1	0	
+00A9A01C	cSC4PatrolCar	00A9813C	cSC4EmergencyVehicle	1	0	
+00A9A038	cSC4PatrolCar	00A98158	cSC4EmergencyVehicle	1	0	
+00A9A0C0	cSC4PatrolCar	00A981E0	cSC4EmergencyVehicle	1	0	
+00A9A438	cSC4PedestrianManager	00A9BD50	cSC4TrafficAutomataManager	1	0	
+00A9A448	cSC4PedestrianManager	00A9BD60	cSC4TrafficAutomataManager	1	0	
+00A9A460	cSC4PedestrianManager	00A9BD78	cSC4TrafficAutomataManager	1	0	
+00A9A470	cSC4PedestrianManager	00A9BD88	cSC4TrafficAutomataManager	1	0	
+00A9A5E8	cSC4Pedestrian	00A9BF3C	cSC4TrafficAutomaton	1	0	
+00A9A5F8	cSC4Pedestrian	00A9BF4C	cSC4TrafficAutomaton	1	0	
+00A9A610	cSC4Pedestrian	00A9BF60	cSC4TrafficAutomaton	1	0	
+00A9A674	cSC4Pedestrian	00A9BFC4	cSC4TrafficAutomaton	1	0	
+00A9A690	cSC4Pedestrian	00A9BFE0	cSC4TrafficAutomaton	1	0	
+00A9A718	cSC4Pedestrian	00A9C068	cSC4TrafficAutomaton	1	0	
+00A9AA20	cSC4PedestrianOneShot	00A9A5E8	cSC4Pedestrian	1	0	
+00A9AA30	cSC4PedestrianOneShot	00A9A5F8	cSC4Pedestrian	1	0	
+00A9AA48	cSC4PedestrianOneShot	00A9A610	cSC4Pedestrian	1	0	
+00A9AAAC	cSC4PedestrianOneShot	00A9A674	cSC4Pedestrian	1	0	
+00A9AAC8	cSC4PedestrianOneShot	00A9A690	cSC4Pedestrian	1	0	
+00A9AB50	cSC4PedestrianOneShot	00A9A718	cSC4Pedestrian	1	0	
+00A9AE98	cSC4RiotPolice	00A9A5E8	cSC4Pedestrian	1	0	
+00A9AEA8	cSC4RiotPolice	00A9A5F8	cSC4Pedestrian	1	0	
+00A9AEC0	cSC4RiotPolice	00A9A610	cSC4Pedestrian	1	0	
+00A9AF24	cSC4RiotPolice	00A9A674	cSC4Pedestrian	1	0	
+00A9AF40	cSC4RiotPolice	00A9A690	cSC4Pedestrian	1	0	
+00A9AFC8	cSC4RiotPolice	00A9A718	cSC4Pedestrian	1	0	
+00A9B358	cSC4SimFireCrew	00A9A5E8	cSC4Pedestrian	1	0	
+00A9B368	cSC4SimFireCrew	00A9A5F8	cSC4Pedestrian	1	0	
+00A9B380	cSC4SimFireCrew	00A9A610	cSC4Pedestrian	1	0	
+00A9B3E4	cSC4SimFireCrew	00A9A674	cSC4Pedestrian	1	0	
+00A9B400	cSC4SimFireCrew	00A9A690	cSC4Pedestrian	1	0	
+00A9B488	cSC4SimFireCrew	00A9A718	cSC4Pedestrian	1	0	
+00A9B758	cSC4SituationUIImageWinProc	00A83AB0	cSC4AdvisorUIImageWinProc	2	0	
+00A9B768	cSC4SituationUIImageWinProc	00A83AC0	cSC4AdvisorUIImageWinProc	2	0	
+00A9BD50	cSC4TrafficAutomataManager	00A95848	cSC4AutomataManager	2	0	
+00A9BD60	cSC4TrafficAutomataManager	00A95858	cSC4AutomataManager	2	0	
+00A9BD78	cSC4TrafficAutomataManager	00A95870	cSC4AutomataManager	2	0	
+00A9BD88	cSC4TrafficAutomataManager	00A95880	cSC4AutomataManager	2	0	
+00A9BF3C	cSC4TrafficAutomaton	00A95990	cSC4Automaton	1	0	
+00A9BF4C	cSC4TrafficAutomaton	00A959A0	cSC4Automaton	1	0	
+00A9BF60	cSC4TrafficAutomaton	00A959B8	cSC4Automaton	1	0	
+00A9BFC4	cSC4TrafficAutomaton	00A95A1C	cSC4Automaton	1	0	
+00A9BFE0	cSC4TrafficAutomaton	00A95A38	cSC4Automaton	1	0	
+00A9C068	cSC4TrafficAutomaton	00A95AC0	cSC4Automaton	1	0	
+00A9C364	cSC4TrailerVehicle	00A9D358	cSC4Vehicle	1	0	
+00A9C374	cSC4TrailerVehicle	00A9D368	cSC4Vehicle	1	0	
+00A9C388	cSC4TrailerVehicle	00A9D380	cSC4Vehicle	1	0	
+00A9C3EC	cSC4TrailerVehicle	00A9D3E4	cSC4Vehicle	1	0	
+00A9C408	cSC4TrailerVehicle	00A9D400	cSC4Vehicle	1	0	
+00A9C490	cSC4TrailerVehicle	00A9D488	cSC4Vehicle	1	0	
+00A9C808	cSC4TrainCar	00A9D358	cSC4Vehicle	1	0	
+00A9C818	cSC4TrainCar	00A9D368	cSC4Vehicle	1	0	
+00A9C830	cSC4TrainCar	00A9D380	cSC4Vehicle	1	0	
+00A9C894	cSC4TrainCar	00A9D3E4	cSC4Vehicle	1	0	
+00A9C8B0	cSC4TrainCar	00A9D400	cSC4Vehicle	1	0	
+00A9C938	cSC4TrainCar	00A9D488	cSC4Vehicle	1	0	
+00A9CC3C	cSC4Train	00A9C808	cSC4TrainCar	1	0	
+00A9CC4C	cSC4Train	00A9C818	cSC4TrainCar	1	0	
+00A9CC60	cSC4Train	00A9C830	cSC4TrainCar	1	0	
+00A9CCC4	cSC4Train	00A9C894	cSC4TrainCar	1	0	
+00A9CCE0	cSC4Train	00A9C8B0	cSC4TrainCar	1	0	
+00A9CD68	cSC4Train	00A9C938	cSC4TrainCar	1	0	
+00A9D1A4	cSC4VehicleManager	00A9BD50	cSC4TrafficAutomataManager	1	0	
+00A9D1B4	cSC4VehicleManager	00A9BD60	cSC4TrafficAutomataManager	1	0	
+00A9D1CC	cSC4VehicleManager	00A9BD78	cSC4TrafficAutomataManager	1	0	
+00A9D1E0	cSC4VehicleManager	00A9BD88	cSC4TrafficAutomataManager	1	0	
+00A9D358	cSC4Vehicle	00A9BF3C	cSC4TrafficAutomaton	1	0	
+00A9D368	cSC4Vehicle	00A9BF4C	cSC4TrafficAutomaton	1	0	
+00A9D380	cSC4Vehicle	00A9BF60	cSC4TrafficAutomaton	1	0	
+00A9D3E4	cSC4Vehicle	00A9BFC4	cSC4TrafficAutomaton	1	0	
+00A9D400	cSC4Vehicle	00A9BFE0	cSC4TrafficAutomaton	1	0	
+00A9D488	cSC4Vehicle	00A9C068	cSC4TrafficAutomaton	1	0	
+00A9D87C	Class_00A9D894	00AA42B0	cSC4OccupantFilter	1	0	
+00A9D894	Class_00A9D894	00AA42C8	cSC4OccupantFilter	1	0	
+00A9D95C	SC4TrainJunctionView	00ACE638	cRZUnknown	1	0	
+00A9D974	SC4TrainJunctionView	00A881C0	cISC4ViewObject3D	0	1	ctor-order
+00A9D98C	cSC4ViewInputControlPlayerDrive	00A83524	cIGZWinProc	0	1	ctor-order
+00A9D9A0	cSC4ViewInputControlPlayerDrive	00A81174	Class_00ABF210	0	1	ctor-order
+00A9D9B0	cSC4ViewInputControlPlayerDrive	00AA6658	cSC4ViewInputControl	1	0	
+00A9DA8C	cSC4Watercraft	00A95990	cSC4Automaton	1	0	
+00A9DA9C	cSC4Watercraft	00A959A0	cSC4Automaton	1	0	
+00A9DAB0	cSC4Watercraft	00A959B8	cSC4Automaton	1	0	
+00A9DB14	cSC4Watercraft	00A95A1C	cSC4Automaton	1	0	
+00A9DB30	cSC4Watercraft	00A95A38	cSC4Automaton	1	0	
+00A9DBB8	cSC4Watercraft	00A95AC0	cSC4Automaton	1	0	
+00A9DF00	cSC4WatercraftManager	00A95848	cSC4AutomataManager	1	0	
+00A9DF10	cSC4WatercraftManager	00A95858	cSC4AutomataManager	1	0	
+00A9DF28	cSC4WatercraftManager	00A95870	cSC4AutomataManager	1	0	
+00A9DF38	cSC4WatercraftManager	00A95880	cSC4AutomataManager	1	0	
+00A9E080	Class_00A9E0C0	00A9E324	cSC4DisasterManager	1	0	
+00A9E090	Class_00A9E0C0	00A9E334	cSC4DisasterManager	1	0	
+00A9E0C0	Class_00A9E0C0	00A9E364	cSC4DisasterManager	1	0	
+00A9E130	Class_00A9E160	00A81174	Class_00ABF210	0	1	ctor-order
+00A9E140	Class_00A9E160	00A9E0E4	cISC4DisasterInstance	0	1	ctor-order
+00A9E160	Class_00A9E160	00ACE638	cRZUnknown	2	0	
+00A9E1A8	cSC4DisasterManagerEffect	00A9E324	cSC4DisasterManager	1	0	
+00A9E1B8	cSC4DisasterManagerEffect	00A9E334	cSC4DisasterManager	1	0	
+00A9E1E8	cSC4DisasterManagerEffect	00A9E364	cSC4DisasterManager	1	0	
+00A9E248	cSC4DisasterInstanceEarthquake	00A81174	Class_00ABF210	0	1	ctor-order
+00A9E258	cSC4DisasterInstanceEarthquake	00A9E224	Class_00A9E224	0	1	ctor-order
+00A9E27C	cSC4DisasterInstanceEarthquake	00ACE638	cRZUnknown	2	0	
+00A9E324	cSC4DisasterManager	00A81174	Class_00ABF210	0	1	ctor-order
+00A9E334	cSC4DisasterManager	00A9E2F4	Class_00A9E2F4	0	1	ctor-order
+00A9E364	cSC4DisasterManager	00ACE638	cRZUnknown	3	0	
+00A9E380	cSC4DisasterLayer	00A81174	Class_00ABF210	0	1	ctor-order
+00A9E390	cSC4DisasterLayer	00A9E2A8	Class_00A9E2A8	0	1	ctor-order
+00A9E3DC	cSC4DisasterLayer	00ACE638	cRZUnknown	2	0	
+00A9E460	Class_00A9E460	00A9E5B0	cSC4DisasterInstanceFire	0	1	length
+00A9E4D8	Class_00A9E4D8	00A9E4D4	Class_00A9E4D4	0	1	dtor
+00A9E50C	cSC4DisasterManagerFire	00A9E324	cSC4DisasterManager	1	0	
+00A9E51C	cSC4DisasterManagerFire	00A9E334	cSC4DisasterManager	1	0	
+00A9E54C	cSC4DisasterManagerFire	00A9E364	cSC4DisasterManager	1	0	
+00A9E580	cSC4DisasterInstanceFire	00A81174	Class_00ABF210	0	1	ctor-order
+00A9E590	cSC4DisasterInstanceFire	00A9E0E4	cISC4DisasterInstance	0	1	ctor-order
+00A9E5F4	cSC4DisasterInstanceFire	00ACE638	cRZUnknown	2	0	
+00A9E628	Class_00A9E640	00AA42B0	cSC4OccupantFilter	3	0	
+00A9E640	Class_00A9E640	00AA42C8	cSC4OccupantFilter	3	0	
+00A9E65C	cSC4DisasterManagerPipeBurst	00A9E324	cSC4DisasterManager	1	0	
+00A9E66C	cSC4DisasterManagerPipeBurst	00A9E334	cSC4DisasterManager	1	0	
+00A9E69C	cSC4DisasterManagerPipeBurst	00A9E364	cSC4DisasterManager	1	0	
+00A9E720	cSC4DisasterInstancePipeBurst	00A81174	Class_00ABF210	0	1	ctor-order
+00A9E730	cSC4DisasterInstancePipeBurst	00A9E0E4	cISC4DisasterInstance	0	1	ctor-order
+00A9E750	cSC4DisasterInstancePipeBurst	00ACE638	cRZUnknown	2	0	
+00A9E788	cSC4DisasterManagerRiot	00A9E324	cSC4DisasterManager	2	0	
+00A9E798	cSC4DisasterManagerRiot	00A9E334	cSC4DisasterManager	2	0	
+00A9E7C8	cSC4DisasterManagerRiot	00A9E364	cSC4DisasterManager	2	0	
+00A9E7F0	cSC4DisasterInstanceRiot	00A81174	Class_00ABF210	0	1	ctor-order
+00A9E800	cSC4DisasterInstanceRiot	00A80784	cIGZSerializable	0	1	ctor-order
+00A9E818	cSC4DisasterInstanceRiot	00A9E0E4	cISC4DisasterInstance	0	1	ctor-order
+00A9E838	cSC4DisasterInstanceRiot	00ACE638	cRZUnknown	2	0	
+00A9E88C	cSC4DisasterManagerToxic	00A9E324	cSC4DisasterManager	1	0	
+00A9E89C	cSC4DisasterManagerToxic	00A9E334	cSC4DisasterManager	1	0	
+00A9E8CC	cSC4DisasterManagerToxic	00A9E364	cSC4DisasterManager	1	0	
+00A9E910	cSC4DisasterInstanceToxic	00A81174	Class_00ABF210	0	1	ctor-order
+00A9E920	cSC4DisasterInstanceToxic	00A9E0E4	cISC4DisasterInstance	0	1	ctor-order
+00A9E940	cSC4DisasterInstanceToxic	00ACE638	cRZUnknown	2	0	
+00A9E984	cSC4DisasterManagerVolcano	00A9E324	cSC4DisasterManager	1	0	
+00A9E994	cSC4DisasterManagerVolcano	00A9E334	cSC4DisasterManager	1	0	
+00A9E9C4	cSC4DisasterManagerVolcano	00A9E364	cSC4DisasterManager	1	0	
+00A9EA2C	cSC4DisasterInstanceVolcano	00A81174	Class_00ABF210	0	1	ctor-order
+00A9EA3C	cSC4DisasterInstanceVolcano	00A9EA08	Class_00A9EA08	0	1	ctor-order
+00A9EAA0	cSC4ViewInputControlEffectDisaster	00A902E0	cSC4ViewInputControlEffect	2	0	
+00A9EB30	cSC4ViewInputControlTorch	00A81174	Class_00ABF210	0	1	ctor-order
+00A9EB40	cSC4ViewInputControlTorch	00AA6658	cSC4ViewInputControl	1	0	
+00A9EC08	Class_00A9EC1C	00ACE624	cRZRefCount	2	0	
+00A9EC1C	Class_00A9EC1C	00A9EBE4	Class_00A9EBE4	0	1	ctor-order
+00A9EC40	Class_00A9ECD8	00AA4140	cSC4Occupant	1	0	
+00A9EC58	Class_00A9ECD8	00AA4158	cSC4Occupant	1	0	
+00A9ECBC	Class_00A9ECD8	00AA41BC	cSC4Occupant	1	0	
+00A9ECD8	Class_00A9ECD8	00AA41D8	cSC4Occupant	1	0	
+00A9ED60	Class_00A9ED74	00ACE624	cRZRefCount	2	0	
+00A9ED74	Class_00A9ED74	00A9EBCC	Class_00A9EBCC	0	1	ctor-order
+00A9ED90	Class_00A9EDA4	00ACE624	cRZRefCount	2	0	
+00A9EDA4	Class_00A9EDA4	00A9EBCC	Class_00A9EBCC	0	1	ctor-order
+00A9EDBC	cSC4BrushEffect	00ACE624	cRZRefCount	2	0	
+00A9EDD0	cSC4BrushEffect	00A9EBE4	Class_00A9EBE4	0	1	ctor-order
+00A9EDF8	Class_00A9EE0C	00ACE624	cRZRefCount	2	0	
+00A9EE0C	Class_00A9EE0C	00A9EBCC	Class_00A9EBCC	0	1	ctor-order
+00A9EE24	cSC4CameraEffect	00ACE624	cRZRefCount	2	0	
+00A9EE38	cSC4CameraEffect	00A81174	Class_00ABF210	0	1	ctor-order
+00A9EE48	cSC4CameraEffect	00A9EBE4	Class_00A9EBE4	0	1	ctor-order
+00A9EEA4	Class_00A9EEA4	00ACE624	cRZRefCount	1	0	
+00A9EED8	cSC4DynamicParticleEffect	00ACE624	cRZRefCount	2	0	
+00A9EEF0	cSC4DynamicParticleEffect	00A9EBE4	Class_00A9EBE4	0	1	length
+00A9EF58	cSC4DynamicParticleSystem	00A81174	Class_00ABF210	0	1	ctor-order
+00A9EF68	cSC4DynamicParticleSystem	00ACE638	cRZUnknown	2	0	
+00A9EF80	cSC4DynamicParticleSystem	00A881C0	cISC4ViewObject3D	0	1	ctor-order
+00A9EFF0	cSC4EffectMaps	00ACE638	cRZUnknown	3	0	
+00A9F008	cSC4EffectMaps	00A9EFB4	cISC4EffectMaps	0	1	length
+00A9F198	cSC4EffectsManager	00A9F040	cSC4EffectsCollection	1	0	
+00A9F1F8	cSC4EffectsManager	00A9EFF0	cSC4EffectMaps	1	0	
+00A9F210	cSC4EffectsManager	00A9F008	cSC4EffectMaps	1	0	
+00A9F7B4	Class_00A9F7B4	00AAE9E4	Class_00AAE9E4	1	0	
+00A9F8BC	Class_00A9F8BC	00AAE9E4	Class_00AAE9E4	1	0	
+00A9F918	Class_00A9F918	00AAE9E4	Class_00AAE9E4	1	0	
+00A9F944	Class_00A9F944	00AAE9E4	Class_00AAE9E4	1	0	
+00A9F960	Class_00A9F960	00AAE9E4	Class_00AAE9E4	1	0	
+00A9F97C	Class_00A9F97C	00AAE9E4	Class_00AAE9E4	1	0	
+00A9F998	Class_00A9F998	00AAE9E4	Class_00AAE9E4	1	0	
+00A9F9B4	Class_00A9F9B4	00AAE9E4	Class_00AAE9E4	1	0	
+00A9F9D0	Class_00A9F9D0	00AAE9E4	Class_00AAE9E4	1	0	
+00A9F9EC	Class_00A9F9EC	00AAE9E4	Class_00AAE9E4	1	0	
+00A9FDC0	Class_00A9FDC0	00A9F7B4	Class_00A9F7B4	1	0	
+00A9FED4	Class_00A9FED4	00AAE9E4	Class_00AAE9E4	1	0	
+00AA04E0	EffectsParser	00AAEB0C	Class_00AAEB0C	2	0	
+00AA0A14	cSC4EffectsResourceFactory	00AD8C20	Class_00AD8C20	1	0	
+00AA0A60	cSC4EffectsResource	00A9F040	cSC4EffectsCollection	2	0	
+00AA0AC0	cSC4EffectsResource	00AA0A44	Class_00AA0A44	0	1	length
+00AA0AE4	cSC4EffectsResource	00AD8BEC	cGZPersistResource	2	0	
+00AA0B40	cSC4GeometrySourcedParticlesEffect	00AA0E58	cSC4ParticlesEffect	1	0	
+00AA0B88	cSC4GeometrySourcedParticlesEffect	00AA0EA0	cSC4ParticlesEffect	1	0	
+00AA0C10	cSC4ModelBasedParticlesEffect	00AA0E58	cSC4ParticlesEffect	1	0	
+00AA0C58	cSC4ModelBasedParticlesEffect	00AA0EA0	cSC4ParticlesEffect	1	0	
+00AA0D08	Class_00AA0DA0	00AA4140	cSC4Occupant	1	0	
+00AA0D20	Class_00AA0DA0	00AA4158	cSC4Occupant	1	0	
+00AA0D84	Class_00AA0DA0	00AA41BC	cSC4Occupant	1	0	
+00AA0DA0	Class_00AA0DA0	00AA41D8	cSC4Occupant	1	0	
+00AA0E28	Class_00AA0E28	00A93628	Class_00A93628	0	1	ctor-order
+00AA0E40	Class_00AA0E28	00ACE638	cRZUnknown	1	0	
+00AA0E58	cSC4ParticlesEffect	00AA0F48	cSCParticleSimulatorBase	1	0	
+00AA0EA0	cSC4ParticlesEffect	00A9EBE4	Class_00A9EBE4	0	1	length
+00AA0FCC	Class_00AA0FE0	00ACE624	cRZRefCount	2	0	
+00AA0FE0	Class_00AA0FE0	00A9EBCC	Class_00A9EBCC	0	1	ctor-order
+00AA0FF8	Class_00AA0FF8	00A9EBE4	Class_00A9EBE4	0	1	ctor-order
+00AA101C	Class_00AA0FF8	00ACE624	cRZRefCount	2	0	
+00AA1030	Class_00AA1048	00ACE638	cRZUnknown	1	0	
+00AA1048	Class_00AA1048	00A93628	Class_00A93628	0	1	ctor-order
+00AA1064	Class_00AA1078	00ACE624	cRZRefCount	2	0	
+00AA1078	Class_00AA1078	00A9EBE4	Class_00A9EBE4	0	1	ctor-order
+00AA109C	Class_00AA10B0	00ACE624	cRZRefCount	2	0	
+00AA10B0	Class_00AA10B0	00A9EBCC	Class_00A9EBCC	0	1	ctor-order
+00AA10D8	Class_00AA10EC	00ACE624	cRZRefCount	2	0	
+00AA10EC	Class_00AA10EC	00A9EBCC	Class_00A9EBCC	0	1	ctor-order
+00AA1104	Class_00AA1118	00ACE624	cRZRefCount	2	0	
+00AA1118	Class_00AA1118	00A9EBE4	Class_00A9EBE4	0	1	ctor-order
+00AA1148	Class_00AA1170	00A9EBE4	Class_00A9EBE4	0	1	ctor-order
+00AA13BC	Class_00AA1408	00AA1388	Class_00AA1388	0	1	ctor-order
+00AA13F0	Class_00AA1408	00ACF1B4	Class_00ACF1CC	2	0	
+00AA1408	Class_00AA1408	00A93658	cRZSystemService	1	0	
+00AA1660	cGZWinCommandSystemSupport	00AA1648	Class_00AA1648	0	2	dtor
+00AA1AFC	cGZToolCommandSystemSupport	00AA1648	Class_00AA1648	0	1	length
+00AA1CE4	cGZMiscCommandSystemSupport	00AA1648	Class_00AA1648	0	2	dtor
+00AA1F84	Class_00AA1F84	00AA2250	cSC4ConstructionOccupant	0	1	length
+00AA211C	cSC4ConstructionOccupant	00ABD4B4	cS3DModelInstanceBasic	1	0	
+00AA2120	cSC4ConstructionOccupant	00AA4140	cSC4Occupant	1	0	
+00AA2138	cSC4ConstructionOccupant	00AA4158	cSC4Occupant	1	0	
+00AA219C	cSC4ConstructionOccupant	00AA41BC	cSC4Occupant	1	0	
+00AA21B8	cSC4ConstructionOccupant	00AA41D8	cSC4Occupant	1	0	
+00AA2240	cSC4ConstructionOccupant	00A81174	Class_00ABF210	0	1	ctor-order
+00AA2280	cSC4DBSegmentIStream	00AA2400	Class_00AA2400	0	1	ctor-order
+00AA22F4	cSC4DBSegmentIStream	00ACE638	cRZUnknown	2	0	
+00AA2310	Class_00AA2384	00AA2478	Class_00AA2478	0	1	ctor-order
+00AA2384	Class_00AA2384	00ACE638	cRZUnknown	2	0	
+00AA24F0	cSC4DBSegment	00AD8728	cGZDBSegmentPackedFile	2	0	
+00AA2598	cSC4DBSegment	00AD87D0	cGZDBSegmentPackedFile	2	0	
+00AA2654	cSC4DBSegment	00AA239C	cISC4DBSegment	0	1	ctor-order
+00AA268C	Class_00AA26B4	00AA23D4	Class_00AA23D4	0	1	ctor-order
+00AA26B4	Class_00AA26B4	00ACE638	cRZUnknown	2	0	
+00AA273C	cSC4Demand	00A80784	cIGZSerializable	0	1	ctor-order
+00AA2854	Class_00AA2854	00ABD4B4	cS3DModelInstanceBasic	2	0	
+00AA2880	cSC4FoundationOccupant	00AA4140	cSC4Occupant	2	0	
+00AA2898	cSC4FoundationOccupant	00AA4158	cSC4Occupant	2	0	
+00AA28FC	cSC4FoundationOccupant	00AA41BC	cSC4Occupant	2	0	
+00AA2918	cSC4FoundationOccupant	00AA41D8	cSC4Occupant	2	0	
+00AA29A0	cSC4FoundationOccupant	00AA29D4	cISC4FoundationOccupant	0	1	ctor-order
+00AA2A78	cSC4GlyphTextureManager	00A81174	Class_00ABF210	0	1	ctor-order
+00AA2A88	cSC4GlyphTextureManager	00ACF1B4	Class_00ACF1CC	2	0	
+00AA2AA0	cSC4GlyphTextureManager	00A93658	cRZSystemService	1	0	
+00AA2AD4	cSC4GlyphTextureManager	00AA2A24	Class_00AA2A24	0	1	ctor-order
+00AA2C7C	cSC4CellTextureModel	00ABD4B4	cS3DModelInstanceBasic	2	0	
+00AA2C80	cSC4CellTextureModel	00AA2C18	cISC4CellTextureModel	0	1	length
+00AA2CFC	cSC4LotBaseTextureOccupant	00AA4140	cSC4Occupant	2	0	
+00AA2D10	cSC4LotBaseTextureOccupant	00AA4158	cSC4Occupant	2	0	
+00AA2D74	cSC4LotBaseTextureOccupant	00AA41BC	cSC4Occupant	2	0	
+00AA2D90	cSC4LotBaseTextureOccupant	00AA41D8	cSC4Occupant	2	0	
+00AA2E18	cSC4LotBaseTextureOccupant	00AA2CA4	cISC4LotBaseTextureOccupant	0	1	ctor-order
+00AA2EF4	cSC4LotRetainingWallModel	00ABD4B4	cS3DModelInstanceBasic	2	0	
+00AA2EF8	cSC4LotRetainingWallModel	00AA2E84	cISC4LotRetainingWallModel	0	1	ctor-order
+00AA2F64	cSC4LotRetainingWallOccupant	00AA4140	cSC4Occupant	2	0	
+00AA2F78	cSC4LotRetainingWallOccupant	00AA4158	cSC4Occupant	2	0	
+00AA2FDC	cSC4LotRetainingWallOccupant	00AA41BC	cSC4Occupant	2	0	
+00AA2FF8	cSC4LotRetainingWallOccupant	00AA41D8	cSC4Occupant	2	0	
+00AA3080	cSC4LotRetainingWallOccupant	00AA2F30	cISC4LotRetainingWallOccupant	0	1	ctor-order
+00AA4140	cSC4Occupant	00AA6D3C	cSCPropertyHolder	3	0	
+00AA4158	cSC4Occupant	00AA6D50	cSCExemplarPropertyHolder	3	0	
+00AA41BC	cSC4Occupant	00A80784	cIGZSerializable	0	1	ctor-order
+00AA41D8	cSC4Occupant	00AA40B8	cISC4Occupant	0	1	ctor-order
+00AA42B0	cSC4OccupantFilter	00A80784	cIGZSerializable	0	1	ctor-order
+00AA42E4	cSC4NetworkOccupantFilter	00AA42B0	cSC4OccupantFilter	2	0	
+00AA42FC	cSC4NetworkOccupantFilter	00AA42C8	cSC4OccupantFilter	2	0	
+00AA4318	Class_00AA4330	00A80784	cIGZSerializable	0	2	ctor-order
+00AA4414	cSC4StringSpecificationOccupantFilter	00A80784	cIGZSerializable	0	2	ctor-order
+00AA44F4	Class_00AA44F4	00AA4D28	cSC4PropOccupantAutomataController	0	1	length
+00AA45B0	cSC4PropPlacementProperties	00AD8BEC	cGZPersistResource	1	0	
+00AA4600	cSC4PropOccupantTerrainDecal	00AA47D0	cSC4PropOccupant	1	0	
+00AA4618	cSC4PropOccupantTerrainDecal	00AA47E8	cSC4PropOccupant	1	0	
+00AA467C	cSC4PropOccupantTerrainDecal	00AA484C	cSC4PropOccupant	1	0	
+00AA4698	cSC4PropOccupantTerrainDecal	00AA4868	cSC4PropOccupant	1	0	
+00AA4720	cSC4PropOccupantTerrainDecal	00AA48F0	cSC4PropOccupant	1	0	
+00AA4730	cSC4PropOccupantTerrainDecal	00AA4900	cSC4PropOccupant	1	0	
+00AA4790	cSC4PropOccupantTerrainDecal	00AA45E4	cISC4PropOccupantTerrainDecal	0	1	ctor-order
+00AA47D0	cSC4PropOccupant	00AA4140	cSC4Occupant	1	0	
+00AA47E8	cSC4PropOccupant	00AA4158	cSC4Occupant	1	0	
+00AA484C	cSC4PropOccupant	00AA41BC	cSC4Occupant	1	0	
+00AA4868	cSC4PropOccupant	00AA41D8	cSC4Occupant	1	0	
+00AA48F0	cSC4PropOccupant	00A81174	Class_00ABF210	0	1	ctor-order
+00AA4900	cSC4PropOccupant	00AA4550	cISC4PropOccupant	0	1	ctor-order
+00AA49FC	cSC4PropOccupantBurntBuilding	00ABD4B4	cS3DModelInstanceBasic	2	0	
+00AA4A00	cSC4PropOccupantBurntBuilding	00AA47D0	cSC4PropOccupant	1	0	
+00AA4A18	cSC4PropOccupantBurntBuilding	00AA47E8	cSC4PropOccupant	1	0	
+00AA4A7C	cSC4PropOccupantBurntBuilding	00AA484C	cSC4PropOccupant	1	0	
+00AA4A98	cSC4PropOccupantBurntBuilding	00AA4868	cSC4PropOccupant	1	0	
+00AA4B20	cSC4PropOccupantBurntBuilding	00AA48F0	cSC4PropOccupant	1	0	
+00AA4B30	cSC4PropOccupantBurntBuilding	00AA4900	cSC4PropOccupant	1	0	
+00AA4B98	cSC4PropOccupantAutomataController	00AA47D0	cSC4PropOccupant	1	0	
+00AA4BB0	cSC4PropOccupantAutomataController	00AA47E8	cSC4PropOccupant	1	0	
+00AA4C14	cSC4PropOccupantAutomataController	00AA484C	cSC4PropOccupant	1	0	
+00AA4C30	cSC4PropOccupantAutomataController	00AA4868	cSC4PropOccupant	1	0	
+00AA4CB8	cSC4PropOccupantAutomataController	00AA48F0	cSC4PropOccupant	1	0	
+00AA4CC8	cSC4PropOccupantAutomataController	00AA4900	cSC4PropOccupant	1	0	
+00AA4D4C	cSC4PropOccupantVisualEffect	00AA47D0	cSC4PropOccupant	1	0	
+00AA4D60	cSC4PropOccupantVisualEffect	00AA47E8	cSC4PropOccupant	1	0	
+00AA4DC4	cSC4PropOccupantVisualEffect	00AA484C	cSC4PropOccupant	1	0	
+00AA4DE0	cSC4PropOccupantVisualEffect	00AA4868	cSC4PropOccupant	1	0	
+00AA4E68	cSC4PropOccupantVisualEffect	00AA48F0	cSC4PropOccupant	1	0	
+00AA4E78	cSC4PropOccupantVisualEffect	00AA4900	cSC4PropOccupant	1	0	
+00AA4ED8	cSC4PropOccupantVisualEffect	00AA47AC	cISC4PropOccupantVisualEffect	0	1	ctor-order
+00AA501C	cSC4PylonOccupant	00ABD4B4	cS3DModelInstanceBasic	2	0	
+00AA5020	cSC4PylonOccupant	00AA4140	cSC4Occupant	2	0	
+00AA5038	cSC4PylonOccupant	00AA4158	cSC4Occupant	2	0	
+00AA509C	cSC4PylonOccupant	00AA41BC	cSC4Occupant	2	0	
+00AA50B8	cSC4PylonOccupant	00AA41D8	cSC4Occupant	2	0	
+00AA5140	cSC4PylonOccupant	00A81174	Class_00ABF210	0	1	ctor-order
+00AA5150	cSC4PylonOccupant	00AA4F78	cISC4PylonOccupant	0	1	ctor-order
+00AA52E4	cSC4SignpostOccupant	00ABD4B4	cS3DModelInstanceBasic	1	0	
+00AA52E8	cSC4SignpostOccupant	00AA47D0	cSC4PropOccupant	1	0	
+00AA5300	cSC4SignpostOccupant	00AA47E8	cSC4PropOccupant	1	0	
+00AA5364	cSC4SignpostOccupant	00AA484C	cSC4PropOccupant	1	0	
+00AA5380	cSC4SignpostOccupant	00AA4868	cSC4PropOccupant	1	0	
+00AA5408	cSC4SignpostOccupant	00AA48F0	cSC4PropOccupant	1	0	
+00AA5418	cSC4SignpostOccupant	00AA4900	cSC4PropOccupant	1	0	
+00AA5478	cSC4SignpostOccupant	00AA5268	cISC4SignpostOccupant	0	1	ctor-order
+00AA54F0	cSC4TextDecalOccupant	00AA47D0	cSC4PropOccupant	1	0	
+00AA5508	cSC4TextDecalOccupant	00AA47E8	cSC4PropOccupant	1	0	
+00AA556C	cSC4TextDecalOccupant	00AA484C	cSC4PropOccupant	1	0	
+00AA5588	cSC4TextDecalOccupant	00AA4868	cSC4PropOccupant	1	0	
+00AA5610	cSC4TextDecalOccupant	00AA48F0	cSC4PropOccupant	1	0	
+00AA5620	cSC4TextDecalOccupant	00AA4900	cSC4PropOccupant	1	0	
+00AA5680	cSC4TextDecalOccupant	00AA54B4	cISC4TextDecalOccupant	0	1	ctor-order
+00AA56C0	cSC4WinGameDelay	00ADC8D8	cGZWin	1	0	
+00AA5920	cSC4WinGridPopupStringListMenu	00ADD7B0	cGZWinGrid	1	0	
+00AA5B80	cSC4WinGridPopupStringListMenu	00ADD578	cGZWinGrid	1	0	
+00AA6788	Class_00AA6988	00ACECD0	cSCProperty	23	0	
+00AA6988	Class_00AA6988	00AA6BE8	cSCResProperty	0	1	ctor-order
+00AA69B0	cSCResProperty	00AD8BEC	cGZPersistResource	2	0	
+00AA69E8	cSCResProperty	00AA6788	Class_00AA6988	0	2	ctor-order
+00AA6BE8	cSCResProperty	00AA6988	Class_00AA6988	0	1	ctor-order
+00AA6C10	cSCResProperty	00AA6C7C	Class_00AA6C7C	0	1	length
+00AA6CD8	cSCPropertyHolder	00AA6D50	cSCExemplarPropertyHolder	0	1	ctor-order
+00AA6D3C	cSCPropertyHolder	00AA6CA0	cISCExemplarPropertyHolder	0	1	ctor-order
+00AA6D50	cSCExemplarPropertyHolder	00AA6CD8	cSCPropertyHolder	0	1	dtor
+00AA6F14	cSC4NetworkOccupantWithPreBuiltModel	00AA7F5C	cSC4NetworkOccupant	2	0	
+00AA6F18	cSC4NetworkOccupantWithPreBuiltModel	00AA7F60	cSC4NetworkOccupant	2	0	
+00AA6F30	cSC4NetworkOccupantWithPreBuiltModel	00AA7F78	cSC4NetworkOccupant	2	0	
+00AA6F94	cSC4NetworkOccupantWithPreBuiltModel	00AA7FDC	cSC4NetworkOccupant	2	0	
+00AA6FB0	cSC4NetworkOccupantWithPreBuiltModel	00AA7FF8	cSC4NetworkOccupant	2	0	
+00AA7038	cSC4NetworkOccupantWithPreBuiltModel	00AA8080	cSC4NetworkOccupant	2	0	
+00AA71DC	cSC4NetworkBridgeOccupant	00AA6F14	cSC4NetworkOccupantWithPreBuiltModel	1	0	
+00AA71E0	cSC4NetworkBridgeOccupant	00AA6F18	cSC4NetworkOccupantWithPreBuiltModel	1	0	
+00AA71F8	cSC4NetworkBridgeOccupant	00AA6F30	cSC4NetworkOccupantWithPreBuiltModel	1	0	
+00AA725C	cSC4NetworkBridgeOccupant	00AA6F94	cSC4NetworkOccupantWithPreBuiltModel	1	0	
+00AA7278	cSC4NetworkBridgeOccupant	00AA6FB0	cSC4NetworkOccupantWithPreBuiltModel	1	0	
+00AA7300	cSC4NetworkBridgeOccupant	00AA7038	cSC4NetworkOccupantWithPreBuiltModel	1	0	
+00AA75C8	cSC4NetworkLayoutCustomView	00ACE624	cRZRefCount	1	0	
+00AA75F4	cSC4NetworkLayoutView	00ACE638	cRZUnknown	2	0	
+00AA760C	cSC4NetworkLayoutView	00A881C0	cISC4ViewObject3D	0	1	ctor-order
+00AA7930	cSC4NetworkLotManager	00A80784	cIGZSerializable	0	1	ctor-order
+00AA7948	cSC4NetworkLotManager	00A81174	Class_00ABF210	0	1	ctor-order
+00AA7A3C	cSC4WaterOccupantFilter	00AA42B0	cSC4OccupantFilter	2	0	
+00AA7A54	cSC4WaterOccupantFilter	00AA42C8	cSC4OccupantFilter	2	0	
+00AA7A70	cSC4SubwayOccupantFilter	00AA42B0	cSC4OccupantFilter	2	0	
+00AA7A88	cSC4SubwayOccupantFilter	00AA42C8	cSC4OccupantFilter	2	0	
+00AA7CBC	Class_00AA7CBC	00ABD554	Class_00ABD554	2	0	
+00AA7F5C	cSC4NetworkOccupant	00ABD4B4	cS3DModelInstanceBasic	2	0	
+00AA7F60	cSC4NetworkOccupant	00AA4140	cSC4Occupant	2	0	
+00AA7F78	cSC4NetworkOccupant	00AA4158	cSC4Occupant	2	0	
+00AA7FDC	cSC4NetworkOccupant	00AA41BC	cSC4Occupant	2	0	
+00AA7FF8	cSC4NetworkOccupant	00AA41D8	cSC4Occupant	2	0	
+00AA8080	cSC4NetworkOccupant	00AA7DB8	cISC4NetworkOccupant	0	1	length
+00AA8244	Class_00AA825C	00AA42B0	cSC4OccupantFilter	2	0	
+00AA825C	Class_00AA825C	00AA42C8	cSC4OccupantFilter	2	0	
+00AA8278	Class_00AA8290	00AA42B0	cSC4OccupantFilter	2	0	
+00AA8290	Class_00AA8290	00AA42C8	cSC4OccupantFilter	2	0	
+00AA82FC	cSC4NetworkPreview	00ACE638	cRZUnknown	2	0	
+00AA8314	cSC4NetworkPreview	00A881C0	cISC4ViewObject3D	0	1	ctor-order
+00AA8738	cSC4NetworkTool	00A81174	Class_00ABF210	0	1	ctor-order
+00AA8BA4	Class_00AA8BBC	00AA42B0	cSC4OccupantFilter	3	0	
+00AA8BBC	Class_00AA8BBC	00AA42C8	cSC4OccupantFilter	3	0	
+00AA8C5C	Class_00AA8C5C	00AA8C58	Class_00AA8C58	0	1	ctor-order
+00AA8EB4	Class_00AA8EB4	00AA8C58	Class_00AA8C58	0	1	ctor-order
+00AA9104	cSC4NetworkToolUI	00ACE624	cRZRefCount	2	0	
+00AA9118	cSC4NetworkToolUI	00A81174	Class_00ABF210	0	1	ctor-order
+00AA9128	cSC4NetworkToolUI	00A83524	cIGZWinProc	0	1	ctor-order
+00AA9140	cSC4NetworkToolUI	00AA90C0	Class_00AA90C0	0	1	ctor-order
+00AA91E4	cSC4NetworkTunnelOccupant	00AA6F14	cSC4NetworkOccupantWithPreBuiltModel	1	0	
+00AA91E8	cSC4NetworkTunnelOccupant	00AA6F18	cSC4NetworkOccupantWithPreBuiltModel	1	0	
+00AA9200	cSC4NetworkTunnelOccupant	00AA6F30	cSC4NetworkOccupantWithPreBuiltModel	1	0	
+00AA9264	cSC4NetworkTunnelOccupant	00AA6F94	cSC4NetworkOccupantWithPreBuiltModel	1	0	
+00AA9280	cSC4NetworkTunnelOccupant	00AA6FB0	cSC4NetworkOccupantWithPreBuiltModel	1	0	
+00AA9308	cSC4NetworkTunnelOccupant	00AA7038	cSC4NetworkOccupantWithPreBuiltModel	1	0	
+00AA94CC	cSC4PipeConnectionOccupant	00AAA794	cSC4UndergroundConnectionOccupant	2	0	
+00AA94D0	cSC4PipeConnectionOccupant	00AAA798	cSC4UndergroundConnectionOccupant	2	0	
+00AA94E0	cSC4PipeConnectionOccupant	00AAA7A8	cSC4UndergroundConnectionOccupant	2	0	
+00AA94F8	cSC4PipeConnectionOccupant	00AAA7C0	cSC4UndergroundConnectionOccupant	2	0	
+00AA955C	cSC4PipeConnectionOccupant	00AAA824	cSC4UndergroundConnectionOccupant	2	0	
+00AA9578	cSC4PipeConnectionOccupant	00AAA840	cSC4UndergroundConnectionOccupant	2	0	
+00AA9694	cSC4PipeOccupant	00AAAC1C	cSC4UndergroundOccupant	2	0	
+00AA9698	cSC4PipeOccupant	00AAAC20	cSC4UndergroundOccupant	2	0	
+00AA96B0	cSC4PipeOccupant	00AAAC38	cSC4UndergroundOccupant	2	0	
+00AA9714	cSC4PipeOccupant	00AAAC9C	cSC4UndergroundOccupant	2	0	
+00AA9730	cSC4PipeOccupant	00AAACB8	cSC4UndergroundOccupant	2	0	
+00AA97B8	cSC4PipeOccupant	00AAAD40	cSC4UndergroundOccupant	2	0	
+00AA9994	cSC4PipeTool	00AAA93C	cSC4UndergroundNetworkTool	1	0	
+00AA99A8	cSC4PipeTool	00AAA950	cSC4UndergroundNetworkTool	1	0	
+00AA9B60	cSC4PowerLineOccupant	00AA4140	cSC4Occupant	2	0	
+00AA9B78	cSC4PowerLineOccupant	00AA4158	cSC4Occupant	2	0	
+00AA9BDC	cSC4PowerLineOccupant	00AA41BC	cSC4Occupant	2	0	
+00AA9BF8	cSC4PowerLineOccupant	00AA41D8	cSC4Occupant	2	0	
+00AA9C80	cSC4PowerLineOccupant	00AA9B40	cISC4PowerLineOccupant	0	1	ctor-order
+00AA9D7C	cSC4PowerPoleOccupant	00ABD4B4	cS3DModelInstanceBasic	1	0	
+00AA9D80	cSC4PowerPoleOccupant	00AA4140	cSC4Occupant	2	0	
+00AA9D98	cSC4PowerPoleOccupant	00AA4158	cSC4Occupant	2	0	
+00AA9DFC	cSC4PowerPoleOccupant	00AA41BC	cSC4Occupant	2	0	
+00AA9E18	cSC4PowerPoleOccupant	00AA41D8	cSC4Occupant	2	0	
+00AA9EA0	cSC4PowerPoleOccupant	00A81174	Class_00ABF210	0	1	ctor-order
+00AA9EB0	cSC4PowerPoleOccupant	00AA9CB8	cISC4PowerPoleOccupant	0	1	length
+00AA9F20	cSC4PowerLineTool	00AA8738	cSC4NetworkTool	1	0	
+00AA9F30	cSC4PowerLineTool	00AA8748	cSC4NetworkTool	1	0	
+00AAA0DC	cSC4SubwayConnectionOccupant	00AAA794	cSC4UndergroundConnectionOccupant	2	0	
+00AAA0E0	cSC4SubwayConnectionOccupant	00AAA798	cSC4UndergroundConnectionOccupant	2	0	
+00AAA0F0	cSC4SubwayConnectionOccupant	00AAA7A8	cSC4UndergroundConnectionOccupant	2	0	
+00AAA108	cSC4SubwayConnectionOccupant	00AAA7C0	cSC4UndergroundConnectionOccupant	2	0	
+00AAA16C	cSC4SubwayConnectionOccupant	00AAA824	cSC4UndergroundConnectionOccupant	2	0	
+00AAA188	cSC4SubwayConnectionOccupant	00AAA840	cSC4UndergroundConnectionOccupant	2	0	
+00AAA2A4	cSC4SubwayOccupant	00AAAC1C	cSC4UndergroundOccupant	2	0	
+00AAA2A8	cSC4SubwayOccupant	00AAAC20	cSC4UndergroundOccupant	2	0	
+00AAA2C0	cSC4SubwayOccupant	00AAAC38	cSC4UndergroundOccupant	2	0	
+00AAA324	cSC4SubwayOccupant	00AAAC9C	cSC4UndergroundOccupant	2	0	
+00AAA340	cSC4SubwayOccupant	00AAACB8	cSC4UndergroundOccupant	2	0	
+00AAA3C8	cSC4SubwayOccupant	00AAAD40	cSC4UndergroundOccupant	2	0	
+00AAA5AC	cSC4SubwayTool	00AAA93C	cSC4UndergroundNetworkTool	1	0	
+00AAA5C0	cSC4SubwayTool	00AAA950	cSC4UndergroundNetworkTool	1	0	
+00AAA794	cSC4UndergroundConnectionOccupant	00ABD4B4	cS3DModelInstanceBasic	2	0	
+00AAA798	cSC4UndergroundConnectionOccupant	00A81174	Class_00ABF210	0	1	ctor-order
+00AAA7A8	cSC4UndergroundConnectionOccupant	00AA4140	cSC4Occupant	2	0	
+00AAA7C0	cSC4UndergroundConnectionOccupant	00AA4158	cSC4Occupant	2	0	
+00AAA824	cSC4UndergroundConnectionOccupant	00AA41BC	cSC4Occupant	2	0	
+00AAA840	cSC4UndergroundConnectionOccupant	00AA41D8	cSC4Occupant	2	0	
+00AAA93C	cSC4UndergroundNetworkTool	00AA8738	cSC4NetworkTool	1	0	
+00AAA950	cSC4UndergroundNetworkTool	00AA8748	cSC4NetworkTool	1	0	
+00AAAA9C	Class_00AAAAC4	00A81174	Class_00ABF210	0	2	ctor-order
+00AAAAAC	Class_00AAAAC4	00AA75B0	Class_00AA75B0	0	2	ctor-order
+00AAAAC4	Class_00AAAAC4	00ACE624	cRZRefCount	4	0	
+00AAAAD8	Class_00AAAB00	00AAAA9C	Class_00AAAAC4	0	1	ctor-order
+00AAAAE8	Class_00AAAB00	00AAAAAC	Class_00AAAAC4	0	1	ctor-order
+00AAAB00	Class_00AAAB00	00AAAAC4	Class_00AAAAC4	0	1	ctor-order
+00AAAB14	Class_00AAAB3C	00AAAA9C	Class_00AAAAC4	0	1	ctor-order
+00AAAB24	Class_00AAAB3C	00AAAAAC	Class_00AAAAC4	0	1	ctor-order
+00AAAB3C	Class_00AAAB3C	00AAAAC4	Class_00AAAAC4	0	1	ctor-order
+00AAAC1C	cSC4UndergroundOccupant	00AA7F5C	cSC4NetworkOccupant	2	0	
+00AAAC20	cSC4UndergroundOccupant	00AA7F60	cSC4NetworkOccupant	2	0	
+00AAAC38	cSC4UndergroundOccupant	00AA7F78	cSC4NetworkOccupant	2	0	
+00AAAC9C	cSC4UndergroundOccupant	00AA7FDC	cSC4NetworkOccupant	2	0	
+00AAACB8	cSC4UndergroundOccupant	00AA7FF8	cSC4NetworkOccupant	2	0	
+00AAAD40	cSC4UndergroundOccupant	00AA8080	cSC4NetworkOccupant	2	0	
+00AAAF20	cSC4ViewInputControlNetworkIntxTool	00AA6658	cSC4ViewInputControl	1	0	
+00AAAFF8	cSC4ViewInputControlNetworkTool	00A81174	Class_00ABF210	0	1	ctor-order
+00AAB008	cSC4ViewInputControlNetworkTool	00AA6658	cSC4ViewInputControl	2	0	
+00AAB098	cSC24BitRGBColorCustomizer	00AADEB0	cSCGeneralResponseCurveEntryView	0	1	length
+00AAB0F8	cSCEditValueDlg	00ADC8D8	cGZWin	2	0	
+00AAB530	Class_00AAB558	00AB0184	Class_00AB0184	0	1	ctor-order
+00AAB558	Class_00AAB558	00ADC8D8	cGZWin	7	0	
+00AAB7B4	cSCStringEntryView	00AAB530	Class_00AAB558	2	0	
+00AAB7D8	cSCStringEntryView	00AAB558	Class_00AAB558	2	0	
+00AABA34	cSCSint64TextEntryView	00AAB530	Class_00AAB558	2	0	
+00AABA58	cSCSint64TextEntryView	00AAB558	Class_00AAB558	2	0	
+00AABCB4	cSCUint32TextEntryView	00AAB530	Class_00AAB558	2	0	
+00AABCD8	cSCUint32TextEntryView	00AAB558	Class_00AAB558	2	0	
+00AABF34	cSCSint32TextEntryView	00AAB530	Class_00AAB558	2	0	
+00AABF58	cSCSint32TextEntryView	00AAB558	Class_00AAB558	2	0	
+00AAC1B4	cSCBoolTextEntryView	00AAB530	Class_00AAB558	2	0	
+00AAC1D8	cSCBoolTextEntryView	00AAB558	Class_00AAB558	2	0	
+00AAC434	cSCSint8TextEntryView	00AAB530	Class_00AAB558	2	0	
+00AAC458	cSCSint8TextEntryView	00AAB558	Class_00AAB558	2	0	
+00AAC6B4	cSCUint8TextEntryView	00AAB530	Class_00AAB558	2	0	
+00AAC6D8	cSCUint8TextEntryView	00AAB558	Class_00AAB558	2	0	
+00AAC934	cSCFloat32TextEntryView	00AAB530	Class_00AAB558	2	0	
+00AAC958	cSCFloat32TextEntryView	00AAB558	Class_00AAB558	2	0	
+00AACBB4	cSCUint32SpinnerEntryView	00AAB530	Class_00AAB558	2	0	
+00AACBD8	cSCUint32SpinnerEntryView	00AAB558	Class_00AAB558	2	0	
+00AACE58	cSCResCatalogPickerView	00AAFC20	cSCResourceCatalogView	3	0	
+00AAD0B4	cSCResCatalogPickerView	00AAFE7C	cSCResourceCatalogView	3	0	
+00AAD0D8	cSCResCatalogPickerView	00AACE34	Class_00AACE34	0	2	ctor-order
+00AAD10C	cSCHappinessCurveEntryView	00AAB530	Class_00AAB558	2	0	
+00AAD130	cSCHappinessCurveEntryView	00AAB558	Class_00AAB558	2	0	
+00AAD39C	cSC4ResourceLibCOMDirector	00ACE6C8	Class_00ACE6F8	1	0	
+00AAD3C8	cSC4ResourceLibCOMDirector	00ACE6F8	Class_00ACE6F8	1	0	
+00AAD410	cGZWinColorPicker2	00ADC8D8	cGZWin	2	0	
+00AAD6A8	cSCColorSequenceEntryView	00AAB558	Class_00AAB558	0	1	dtor
+00AAD9B4	cSCExemplarCache	00A81174	Class_00ABF210	0	1	ctor-order
+00AAD9C4	cSCExemplarCache	00ACE624	cRZRefCount	2	0	
+00AAD9D8	cSCExemplarCache	00AAD984	Class_00AAD984	0	1	ctor-order
+00AADA08	cSCExemplarCache	00ACF1B4	Class_00ACF1CC	2	0	
+00AADA20	cSCExemplarCache	00A93658	cRZSystemService	1	0	
+00AADA9C	cSCExemplarResourceView	00AADD28	Class_00AADD28	0	1	ctor-order
+00AADAB8	cSCExemplarResourceView	00AAE630	cSCResCatBaseView	2	0	
+00AADEC0	cSCGeneralResponseCurveEntryView	00AAB530	Class_00AAB558	1	0	
+00AADEE8	cSCGeneralResponseCurveEntryView	00AAB558	Class_00AAB558	1	1	dtor
+00AAE270	cSCPropertyView	00ADC8D8	cGZWin	2	0	
+00AAE630	cSCResCatBaseView	00ADC8D8	cGZWin	3	0	
+00AAE9E4	Class_00AAE9E4	00A9F7A8	Class_00A9F7A8	0	1	dtor
+00AAEA44	nSCRes::cNamespaceCommand	00AAE9E4	Class_00AAE9E4	0	1	length
+00AAEEF8	cSCResExemplarFactory	00AD8C20	Class_00AD8C20	2	0	
+00AAEF2C	cSCResExemplarCohortFactory	00AD8C20	Class_00AD8C20	2	0	
+00AAEF60	cSCResExemplarCohort	00AA6CD8	cSCPropertyHolder	2	0	
+00AAEFC4	cSCResExemplarCohort	00AD8BEC	cGZPersistResource	2	0	
+00AAEFF8	cSCResExemplarCohort	00AAEEC0	cISCResExemplarCohort	0	1	length
+00AAF038	cSCResExemplar	00AA6CD8	cSCPropertyHolder	2	0	
+00AAF09C	cSCResExemplar	00AD8BEC	cGZPersistResource	2	0	
+00AAF0D0	cSCResExemplar	00AAEE5C	cISCResExemplar	0	1	length
+00AAF4B0	nSCRes::cFileParser	00ACE638	cRZUnknown	1	0	
+00AAF4E0	Class_00AAF4F0	00A873B0	Class_00A873B0	0	1	ctor-order
+00AAF4F0	Class_00AAF4F0	00ACE638	cRZUnknown	3	0	
+00AAF510	cSCResKeyInputView	00ADC8D8	cGZWin	2	0	
+00AAF838	cSCResKeyTable	00ACE624	cRZRefCount	2	0	
+00AAF850	cSCResKeyTable	00AAF7F0	cISCResKeyTable	0	1	ctor-order
+00AAF898	cSCResKeyEnumerator	00ACE624	cRZRefCount	3	0	
+00AAF8AC	cSCResKeyEnumerator	00AAF7D4	cISCResKeyEnumerator	0	2	ctor-order
+00AAF8E8	cSCResKeyTableEntryView	00AAE630	cSCResCatBaseView	2	0	
+00AAFB44	cSCResKeyTableEntryView	00AAF8D0	Class_00AAF8D0	0	1	ctor-order
+00AAFB58	cSCResKeyTableEntryView	00AACE34	Class_00AACE34	0	1	length
+00AAFC20	cSCResourceCatalogView	00ADC8D8	cGZWin	2	0	
+00AAFE7C	cSCResourceCatalogView	00AAFBFC	cISCResourceCatalogView	0	1	ctor-order
+00AAFF00	cSC16ColumnGridEntryView	00AAB530	Class_00AAB558	1	0	
+00AAFF28	cSC16ColumnGridEntryView	00AAB558	Class_00AAB558	1	0	
+00AB01A8	Class_00AB01A8	00AAB558	Class_00AAB558	0	1	dtor
+00AB0428	Class_00AB0428	00AAB558	Class_00AAB558	0	1	dtor
+00AB069C	cSC4AirportDeveloper	00AB2768	cSC4PortDeveloper	2	0	
+00AB06B4	cSC4AirportDeveloper	00AB2780	cSC4PortDeveloper	2	0	
+00AB06C8	cSC4AirportDeveloper	00AB2790	cSC4PortDeveloper	2	0	
+00AB0714	cSC4AirportDeveloper	00AB0750	cISC4AirportDeveloper	0	1	ctor-order
+00AB07A0	cSC4AuraSimulator	00A80784	cIGZSerializable	0	1	ctor-order
+00AB07B8	cSC4AuraSimulator	00A81174	Class_00ABF210	0	1	ctor-order
+00AB08E0	cSC4BudgetSimulator	00A80784	cIGZSerializable	0	1	ctor-order
+00AB08F8	cSC4BudgetSimulator	00A81174	Class_00ABF210	0	1	ctor-order
+00AB0C54	cSC4CivicBuildingSimulator	00A80784	cIGZSerializable	0	1	ctor-order
+00AB0C6C	cSC4CivicBuildingSimulator	00A81174	Class_00ABF210	0	1	ctor-order
+00AB0CA4	cSC4CommercialSimulator	00A80784	cIGZSerializable	0	1	ctor-order
+00AB0CBC	cSC4CommercialSimulator	00A81174	Class_00ABF210	0	1	ctor-order
+00AB0D00	Class_00AB0D18	00AA42B0	cSC4OccupantFilter	1	0	
+00AB0D18	Class_00AB0D18	00AA42C8	cSC4OccupantFilter	1	0	
+00AB0D34	Class_00AB0D4C	00AA42B0	cSC4OccupantFilter	1	0	
+00AB0D4C	Class_00AB0D4C	00AA42C8	cSC4OccupantFilter	1	0	
+00AB0E94	cSC4DepartmentBudget	00A80784	cIGZSerializable	0	1	ctor-order
+00AB0F3C	cSC4LineItem	00A80784	cIGZSerializable	0	1	ctor-order
+00AB0FE0	cSC4FirePlaneDispatchSource	00A80784	cIGZSerializable	0	1	ctor-order
+00AB0FF8	cSC4FirePlaneDispatchSource	00A81174	Class_00ABF210	0	1	ctor-order
+00AB10D0	cSC4FireProtectionSimulator	00AB2AC4	cSC4ProtectionSimulator	2	0	
+00AB10E8	cSC4FireProtectionSimulator	00AB2ADC	cSC4ProtectionSimulator	2	0	
+00AB1118	cSC4FireProtectionSimulator	00AB2B10	cSC4ProtectionSimulator	2	0	
+00AB1160	cSC4FireProtectionSimulator	00AB1068	cISC4FireProtectionSimulator	0	1	ctor-order
+00AB1264	cSC4FlammabilitySimulator	00A80784	cIGZSerializable	0	1	ctor-order
+00AB127C	cSC4FlammabilitySimulator	00A81174	Class_00ABF210	0	1	ctor-order
+00AB135C	Class_00AB1374	00AA42B0	cSC4OccupantFilter	1	0	
+00AB1374	Class_00AB1374	00AA42C8	cSC4OccupantFilter	1	0	
+00AB145C	cSC4GrowthDeveloper	00A80784	cIGZSerializable	0	1	ctor-order
+00AB1474	cSC4GrowthDeveloper	00A81174	Class_00ABF210	0	1	ctor-order
+00AB16BC	Class_00AB16BC	00AB18DC	cSC4BusinessUnit	0	1	length
+00AB1818	Class_00AB1830	00AA42B0	cSC4OccupantFilter	1	0	
+00AB1830	Class_00AB1830	00AA42C8	cSC4OccupantFilter	1	0	
+00AB1860	cSC4BusinessUnit	00AA6CD8	cSCPropertyHolder	2	0	
+00AB18C4	cSC4BusinessUnit	00A80784	cIGZSerializable	0	1	ctor-order
+00AB1914	cSC4Lot	00AB1800	cISC4TrafficSource	0	3	ctor-order
+00AB1930	cSC4Lot	00AA6CD8	cSCPropertyHolder	4	0	
+00AB1994	cSC4Lot	00A80784	cIGZSerializable	0	3	ctor-order
+00AB19B0	cSC4Lot	00AB16E8	cISC4Lot	0	3	ctor-order
+00AB1B10	Class_00AB1B28	00AA42B0	cSC4OccupantFilter	1	0	
+00AB1B28	Class_00AB1B28	00AA42C8	cSC4OccupantFilter	1	0	
+00AB1D58	cSC4NeighborDeal	00AA6CD8	cSCPropertyHolder	2	0	
+00AB1DBC	cSC4NeighborDeal	00A80784	cIGZSerializable	0	1	ctor-order
+00AB1DD8	cSC4NeighborDeal	00AB1CB0	cISC4NeighborDeal	0	1	ctor-order
+00AB1EB8	cSC4NeighborsSimulator	00A80784	cIGZSerializable	0	1	ctor-order
+00AB1ED0	cSC4NeighborsSimulator	00A81174	Class_00ABF210	0	1	ctor-order
+00AB1FA0	cSC4NeighborConnection	00AB1800	cISC4TrafficSource	0	1	ctor-order
+00AB1FB8	cSC4NeighborConnection	00AA6CD8	cSCPropertyHolder	2	0	
+00AB201C	cSC4NeighborConnection	00A80784	cIGZSerializable	0	1	ctor-order
+00AB2034	cSC4NeighborConnection	00AB1E7C	cISC4NeighborConnection	0	1	ctor-order
+00AB2084	cSC4ParkManager	00A80784	cIGZSerializable	0	1	ctor-order
+00AB209C	cSC4ParkManager	00A81174	Class_00ABF210	0	1	ctor-order
+00AB22A4	cSC4PoliceHelicopterDispatchSource	00A80784	cIGZSerializable	0	1	ctor-order
+00AB22BC	cSC4PoliceHelicopterDispatchSource	00A81174	Class_00ABF210	0	1	ctor-order
+00AB23FC	cSC4PoliceSimulator	00AB2AC4	cSC4ProtectionSimulator	2	0	
+00AB2414	cSC4PoliceSimulator	00AB2ADC	cSC4ProtectionSimulator	2	0	
+00AB2448	cSC4PoliceSimulator	00AB2B10	cSC4ProtectionSimulator	2	0	
+00AB2490	cSC4PoliceSimulator	00AB2348	cISC4PoliceSimulator	0	1	ctor-order
+00AB2768	cSC4PortDeveloper	00A80784	cIGZSerializable	0	1	ctor-order
+00AB2780	cSC4PortDeveloper	00A81174	Class_00ABF210	0	1	ctor-order
+00AB2998	cSC4WealthRequester	00A80784	cIGZSerializable	0	1	ctor-order
+00AB2AC4	cSC4ProtectionSimulator	00A80784	cIGZSerializable	0	1	ctor-order
+00AB2ADC	cSC4ProtectionSimulator	00AB0FB0	cISC4DispatchSource	0	1	ctor-order
+00AB2BE4	cSC4ResidentialSimulator	00A80784	cIGZSerializable	0	1	ctor-order
+00AB2BFC	cSC4ResidentialSimulator	00A81174	Class_00ABF210	0	1	ctor-order
+00AB2D1C	Class_00AB2D34	00AA42B0	cSC4OccupantFilter	1	0	
+00AB2D34	Class_00AB2D34	00AA42C8	cSC4OccupantFilter	1	0	
+00AB2D94	cSC4SeaportDeveloper	00AB2768	cSC4PortDeveloper	2	0	
+00AB2DAC	cSC4SeaportDeveloper	00AB2780	cSC4PortDeveloper	2	0	
+00AB2DC0	cSC4SeaportDeveloper	00AB2790	cSC4PortDeveloper	2	0	
+00AB2E10	cSC4SeaportDeveloper	00AB2D50	cISC4SeaportDeveloper	0	1	ctor-order
+00AB2F44	cSC4Simulator	00A81174	Class_00ABF210	0	1	ctor-order
+00AB2F54	cSC4Simulator	00ACF1B4	Class_00ACF1CC	2	0	
+00AB2F6C	cSC4Simulator	00A93658	cRZSystemService	1	0	
+00AB2FA0	cSC4Simulator	00A80784	cIGZSerializable	0	1	ctor-order
+00AB2FB8	cSC4Simulator	00AB2E68	cISC4Simulator	0	1	ctor-order
+00AB33A4	cSC4TrafficSimulator	00A80784	cIGZSerializable	0	1	ctor-order
+00AB33BC	cSC4TrafficSimulator	00A81174	Class_00ABF210	0	1	ctor-order
+00AB3794	cSC4LotManager	00A80784	cIGZSerializable	0	1	ctor-order
+00AB37AC	cSC4LotManager	00A81174	Class_00ABF210	0	1	ctor-order
+00AB37C0	cSC4LotManager	00AB3710	Class_00AB3710	0	1	ctor-order
+00AB39A8	cSTEOverlayManager	00A81174	Class_00ABF210	0	1	ctor-order
+00AB39B8	cSTEOverlayManager	00A881E8	Class_00A881E8	0	1	ctor-order
+00AB39D0	cSTEOverlayManager	00A881D4	cSC4ViewObject3D	0	1	ctor-order
+00AB39E8	cSTEOverlayManager	00AB3930	cISTEOverlayManager	0	1	ctor-order
+00AB3CF0	cSTETerrain	00A80784	cIGZSerializable	0	1	ctor-order
+00AB3D08	cSTETerrain	00A81174	Class_00ABF210	0	1	ctor-order
+00AB42F8	cSTESelectedTerrainArea	00A881C0	cISC4ViewObject3D	0	1	ctor-order
+00AB430C	cSTESelectedTerrainArea	00ACE638	cRZUnknown	1	0	
+00AB43E8	cSTETerrainView3D	00A80784	cIGZSerializable	0	1	ctor-order
+00AB4400	cSTETerrainView3D	00A81174	Class_00ABF210	0	1	ctor-order
+00AB4410	cSTETerrainView3D	00AB4380	cISTETerrainView	0	1	ctor-order
+00AB4468	cSTETerrainView3D	00ACE638	cRZUnknown	2	0	
+00AB4480	cSTETerrainView3D	00A881C0	cISC4ViewObject3D	0	1	ctor-order
+00AB4580	cSTEVolcanoLava	00A81174	Class_00ABF210	0	1	ctor-order
+00AB4590	cSTEVolcanoLava	00ACE638	cRZUnknown	1	0	
+00AB45A8	cSTEVolcanoLava	00A881C0	cISC4ViewObject3D	0	1	ctor-order
+00AB45FC	cSTEWaterRipple	00A81174	Class_00ABF210	0	1	ctor-order
+00AB460C	cSTEWaterRipple	00ACE638	cRZUnknown	1	0	
+00AB4624	cSTEWaterRipple	00A881C0	cISC4ViewObject3D	0	1	ctor-order
+00AB46A0	cGZWinKnob	00ADC8D8	cGZWin	2	0	
+00AB4900	cGZWinKnob	00AB4658	cIGZWinKnob	0	1	ctor-order
+00AB4954	cSC4AdvisorPopupTracker	00A83524	cIGZWinProc	0	1	ctor-order
+00AB498C	cSC4BudgetUIExpenseWinProc	00A81174	Class_00ABF210	0	1	ctor-order
+00AB499C	cSC4BudgetUIExpenseWinProc	00A83524	cIGZWinProc	0	1	ctor-order
+00AB49B0	cSC4BudgetUIExpenseWinProc	00ACE638	cRZUnknown	2	0	
+00AB49D0	cSC4BudgetUIIncomeWinProc	00A81174	Class_00ABF210	0	1	ctor-order
+00AB49E0	cSC4BudgetUIIncomeWinProc	00A83524	cIGZWinProc	0	1	ctor-order
+00AB49F4	cSC4BudgetUIIncomeWinProc	00ACE638	cRZUnknown	2	0	
+00AB4A1C	cSC4BudgetUIWinProc	00A81174	Class_00ABF210	0	1	ctor-order
+00AB4A2C	cSC4BudgetUIWinProc	00A83524	cIGZWinProc	0	1	ctor-order
+00AB4A40	cSC4BudgetUIWinProc	00ACE638	cRZUnknown	2	0	
+00AB4A90	Class_00AB4AB4	00A81174	Class_00ABF210	0	1	ctor-order
+00AB4AA0	Class_00AB4AB4	00ACE624	cRZRefCount	2	0	
+00AB4AB4	Class_00AB4AB4	00A83524	cIGZWinProc	0	1	ctor-order
+00AB4B98	cSC4LineGraph	00ADF5B0	cGZLineGraph	1	0	
+00AB4C28	cSC4LineGraph	00ADF208	cGZLineGraph	1	0	
+00AB4D08	cSC4LineGraph	00ADF2E8	cGZLineGraph	1	0	
+00AB4FE0	cSC4GraphsViewWinProc	00A83524	cIGZWinProc	0	1	ctor-order
+00AB50EC	cSC4MySimWinProc	00ACE638	cRZUnknown	1	0	
+00AB5104	cSC4MySimWinProc	00A81174	Class_00ABF210	0	1	ctor-order
+00AB5114	cSC4MySimWinProc	00A83524	cIGZWinProc	0	1	ctor-order
+00AB5150	cSC4NewsTickerWinProc	00A83524	cIGZWinProc	0	1	ctor-order
+00AB5260	cSC4PickSimWinProc	00A81174	Class_00ABF210	0	1	ctor-order
+00AB5270	cSC4PickSimWinProc	00A83524	cIGZWinProc	0	1	ctor-order
+00AB5284	cSC4PickSimWinProc	00ACE638	cRZUnknown	2	0	
+00AB52D4	cSC4ProgressScreen	00A81174	Class_00ABF210	0	1	ctor-order
+00AB52E4	cSC4ProgressScreen	00ACE624	cRZRefCount	2	0	
+00AB5300	Class_00AB5314	00ACE624	cRZRefCount	2	0	
+00AB5340	cSC4NewRegionDialog	00A83524	cIGZWinProc	0	1	length
+00AB536C	cSC4NewRegionDialog	00ACE624	cRZRefCount	1	0	
+00AB5380	Class_00AB5380	00A83524	cIGZWinProc	0	1	length
+00AB53AC	Class_00AB5380	00ACE624	cRZRefCount	1	0	
+00AB53C0	Class_00AB53C0	00A83524	cIGZWinProc	0	1	length
+00AB53EC	Class_00AB53C0	00ACE624	cRZRefCount	1	0	
+00AB5400	Class_00AB5400	00A83524	cIGZWinProc	0	1	length
+00AB542C	Class_00AB5400	00ACE624	cRZRefCount	1	0	
+00AB5440	cSC4ImportCityDialog	00ACE624	cRZRefCount	1	0	
+00AB5454	cSC4ImportCityDialog	00A83524	cIGZWinProc	0	1	length
+00AB5584	cSC4UIHTMLHook	00AB5568	Class_00AB5568	0	1	ctor-order
+00AB55A0	cSC4UIHTMLHook	00ACE624	cRZRefCount	2	0	
+00AB5880	cSC4WinAdviceList	00AB5620	Class_00AB5620	0	1	ctor-order
+00AB58B0	cSC4WinAdviceList	00ADC8D8	cGZWin	2	0	
+00AB5B20	cSC4WinAlertBorder	00AB5B0C	Class_00AB5B0C	0	1	ctor-order
+00AB5B34	cSC4WinAlertBorder	00ACE624	cRZRefCount	2	0	
+00AB5B48	cSC4WinAlertBorder	00ADC8D8	cGZWin	2	0	
+00AB5DA8	cSC4WinResizableOutline	00ADC8D8	cGZWin	2	0	
+00AB6010	cSC4WinAnimationRecorder	00ADC8D8	cGZWin	2	0	
+00AB6488	Class_00AB64B8	00AB6470	Class_00AB6470	0	1	ctor-order
+00AB64A0	Class_00AB64B8	00ACE624	cRZRefCount	2	0	
+00AB64B8	Class_00AB64B8	00ADC8D8	cGZWin	2	0	
+00AB6770	cSC4WinCalloutBox	00ADC8D8	cGZWin	2	0	
+00AB69D0	cSC4WinCalloutBox	00AB6718	cISC4WinCalloutBox	0	1	ctor-order
+00AB6AA8	cSC4WinTertiaryMenuFrame	00ADC8D8	cGZWin	2	0	
+00AB6D04	cSC4WinTertiaryMenuFrame	00AB6A84	cISC4WinTertiaryMenuFrame	0	1	ctor-order
+00AB6D28	cSC4WinCatalogView	00AB6A28	cISC4WinCatalogView	0	1	ctor-order
+00AB6D88	cSC4WinCatalogView	00ADC8D8	cGZWin	2	0	
+00AB7010	cSC4CheatCodeEntryDialog	00A86864	cIGZWinMessageFilter	0	1	ctor-order
+00AB7020	cSC4CheatCodeEntryDialog	00AE01E8	cGZWinGenDlg	2	0	
+00AB7078	cSC4CheatCodeEntryDialog	00AE0240	cGZWinGenDlg	2	0	
+00AB72D8	cSC4WinGenTransparent	00ADC5F8	cGZWinGen	2	0	
+00AB7358	cSC4WinGenTransparent	00ADC678	cGZWinGen	2	0	
+00AB75C0	cSC4WinIMECandidateList	00ADB760	cGZWinIMECandidateList	2	0	
+00AB7640	cSC4WinIMECandidateList	00ADB7E0	cGZWinIMECandidateList	2	0	
+00AB78A0	cSC4WinIMECandidateList	00ADBA40	cGZWinIMECandidateList	2	0	
+00AB78F0	cSC4WinIntroVideoScreen	00ADC8D8	cGZWin	2	0	
+00AB7B58	cSC4WinLoadHeightField	00ADC8D8	cGZWin	2	0	
+00AB7E2C	cSC4DataViewOccupantFilter	00AA42B0	cSC4OccupantFilter	1	0	
+00AB7E44	cSC4DataViewOccupantFilter	00AA42C8	cSC4OccupantFilter	1	0	
+00AB7E60	cSC4WinMapView	00ADC5F8	cGZWinGen	2	0	
+00AB7EE0	cSC4WinMapView	00ADC678	cGZWinGen	2	0	
+00AB8140	cSC4WinMapView	00A81174	Class_00ABF210	0	1	ctor-order
+00AB8150	cSC4WinMapView	00AB7E14	cISC4ViewManager	0	1	ctor-order
+00AB8340	cSC4SurfaceNetworkOccupantFilter	00A93628	Class_00A93628	0	1	ctor-order
+00AB8358	cSC4SurfaceNetworkOccupantFilter	00ACE624	cRZRefCount	1	0	
+00AB837C	cSC4WinMiniMap	00A81174	Class_00ABF210	0	1	ctor-order
+00AB838C	cSC4WinMiniMap	00AB8318	Class_00AB8318	0	1	ctor-order
+00AB83B8	cSC4WinMiniMap	00ADC8D8	cGZWin	2	0	
+00AB8614	cSC4WinRCI	00A81174	Class_00ABF210	0	1	ctor-order
+00AB8628	cSC4WinRCI	00ADC8D8	cGZWin	2	0	
+00AB8884	cSC4WinRCI	00AB889C	cISC4WinRCI	0	1	ctor-order
+00AB88C0	cSC4WinRegionClouds	00ADC8D8	cGZWin	2	0	
+00AB8BE8	cSC4RegionalTerrainMap	00ACE624	cRZRefCount	2	0	
+00AB8C00	cSC4RegionalTerrainMap	00AB3BE8	Class_00AB3BE8	0	1	ctor-order
+00AB8CA0	cSC4RegionalTerrainView	00ACE638	cRZUnknown	2	0	
+00AB8CB8	cSC4RegionalTerrainView	00A881C0	cISC4ViewObject3D	0	1	ctor-order
+00AB8CD0	cSC4WinRegionScroll	00ADC8D8	cGZWin	2	0	
+00AB8F50	Class_00AB8F50	00ADC8D8	cGZWin	2	0	
+00AB923C	cSC4WinRegionScreen	00A81174	Class_00ABF210	0	1	ctor-order
+00AB924C	cSC4WinRegionScreen	00A86864	cIGZWinMessageFilter	0	1	ctor-order
+00AB9260	cSC4WinRegionScreen	00ADC8D8	cGZWin	2	0	
+00AB95F0	cSC4RegionSignpostAnimatorWinProc	00A83524	cIGZWinProc	0	1	ctor-order
+00AB9604	cSC4RegionSignpostAnimatorWinProc	00ACE624	cRZRefCount	1	0	
+00AB9618	cSC4TiledScrollingCanvas	00ACE638	cRZUnknown	2	0	
+00AB9630	cSC4TiledScrollingCanvas	00A881C0	cISC4ViewObject3D	0	1	ctor-order
+00AB9644	cSC4WinRegionView	00AB95E0	cISC4TiledScrollingCanvasSource	0	1	ctor-order
+00AB9658	cSC4WinRegionView	00ADC8D8	cGZWin	2	0	
+00AB9910	cWinBMPViewGVExtra	00ABA700	cWinBMPView	2	0	
+00AB9950	cWinBMPViewGVExtra	00ABA740	cWinBMPView	2	0	
+00AB9980	cWinBMPViewGVExtra	00ABA770	cWinBMPView	2	0	
+00AB9BF8	cSC4WinSnapshotTaker	00ADC8D8	cGZWin	2	0	
+00AB9EA4	cSC4WinSplashScreen	00A81174	Class_00ABF210	0	1	ctor-order
+00AB9EB8	cSC4WinSplashScreen	00ADC8D8	cGZWin	2	0	
+00ABA420	cSC4WinTrendBar	00A81174	Class_00ABF210	0	1	ctor-order
+00ABA430	cSC4WinTrendBar	00ADC8D8	cGZWin	2	0	
+00ABA68C	cSC4WinTrendBar	00ABA3F8	cISC4WinTrendBar	0	1	ctor-order
+00ABA700	cWinBMPView	00ABA6C0	Class_00ABA6C0	0	1	ctor-order
+00ABA740	cWinBMPView	00ADF66C	cGZWinBMP	3	0	
+00ABA770	cWinBMPView	00ADF6A0	cGZWinBMP	3	0	
+00ABAB38	cSC43DRender	00A80784	cIGZSerializable	0	1	ctor-order
+00ABAB50	cSC43DRender	00A81174	Class_00ABF210	0	1	ctor-order
+00ABB34C	cSC4ConfigRuleManager	00ABB004	Class_00ABB004	0	1	ctor-order
+00ABB36C	cSC4ConfigRuleManager	00ACE638	cRZUnknown	2	0	
+00ABB51C	Class_00ABB51C	00A81174	Class_00ABF210	0	1	ctor-order
+00ABB5FC	SC4MarkedCellView	00ACE638	cRZUnknown	2	0	
+00ABB614	SC4MarkedCellView	00A881C0	cISC4ViewObject3D	0	1	ctor-order
+00ABB630	cSC4PathView	00ACE638	cRZUnknown	2	0	
+00ABB648	cSC4PathView	00A881C0	cISC4ViewObject3D	0	1	ctor-order
+00ABB6A8	Class_00ABB6C0	00ACE638	cRZUnknown	2	0	
+00ABB6C0	Class_00ABB6C0	00ABB660	Class_00ABB660	0	1	ctor-order
+00ABBEA0	Class_00ABBEA0	00AAE9E4	Class_00AAE9E4	2	0	
+00ABBEBC	Class_00ABBEBC	00AAE9E4	Class_00AAE9E4	1	0	
+00ABBEF8	Class_00ABBEF8	00AAE9E4	Class_00AAE9E4	1	0	
+00ABBFEC	Class_00ABBFEC	00AAEB0C	Class_00AAEB0C	2	0	
+00ABCAB8	Class_00ABCAB8	00ACEC00	cRZMessage2Standard	1	0	
+00ABCBC0	cSC4View3DWin	00ADC8D8	cGZWin	2	0	
+00ABCE1C	cSC4View3DWin	00A86864	cIGZWinMessageFilter	0	1	ctor-order
+00ABCE2C	cSC4View3DWin	00A81174	Class_00ABF210	0	1	ctor-order
+00ABCE40	cSC4View3DWin	00ABC9C0	cISC4View3DWin	0	1	ctor-order
+00ABD064	Class_00ABD088	00ABD554	Class_00ABD554	2	0	
+00ABD088	Class_00ABD088	00ABD168	Class_00ABD168	0	1	ctor-order
+00ABD21C	Class_00ABD220	00ABD4B4	cS3DModelInstanceBasic	1	0	
+00ABD220	Class_00ABD220	00ABD168	Class_00ABD168	0	1	length
+00ABD324	cS3DFSHTextureFactory	00AD8C20	Class_00AD8C20	1	0	
+00ABD354	Class_00ABD388	00AD8BEC	cGZPersistResource	2	0	
+00ABD388	Class_00ABD388	00ABD398	Class_00ABD398	0	1	ctor-order
+00ABD3A8	cS3DMaterialManager	00ACF1B4	Class_00ACF1CC	1	0	
+00ABD3C0	cS3DMaterialManager	00ACF1CC	Class_00ACF1CC	1	0	
+00ABD554	Class_00ABD554	00ABD4E0	Class_00ABD4E0	0	1	dtor
+00ABD594	Class_00ABD594	00AD8C20	Class_00AD8C20	1	0	
+00ABD608	cS3DResModel	00ABD5D4	Class_00ABD5D4	0	1	ctor-order
+00ABD62C	cS3DResModel	00AD8BEC	cGZPersistResource	1	0	
+00ABD680	cS3DResSpriteAnim	00AD8BEC	cGZPersistResource	2	0	
+00ABD6B4	cS3DResSpriteAnim	00ABD744	cIS3DResSpriteAnim	0	1	ctor-order
+00ABD6C8	cS3DResSpriteAnimTable	00AD8BEC	cGZPersistResource	2	0	
+00ABD6FC	cS3DResSpriteAnimTable	00ABD758	cIS3DResSpriteAnimTable	0	1	ctor-order
+00ABD714	cS3DResSpriteAnimFactory	00AD8C20	Class_00AD8C20	2	0	
+00ABD85C	cS3DTextureBindingFactory	00A81174	Class_00ABF210	0	1	ctor-order
+00ABD86C	cS3DTextureBindingFactory	00ACF1B4	Class_00ACF1CC	2	0	
+00ABD884	cS3DTextureBindingFactory	00A93658	cRZSystemService	1	0	
+00ABD8B8	cS3DTextureBindingFactory	00ABD84C	Class_00ABD84C	0	1	ctor-order
+00ABD8C8	cS3DTextureBindingFactory	00ABD800	Class_00ABD800	0	1	ctor-order
+00ABE978	cSC4OrdinanceSimple	00AA6D3C	cSCPropertyHolder	2	0	
+00ABE990	cSC4OrdinanceSimple	00AA6D50	cSCExemplarPropertyHolder	2	0	
+00ABE9F4	cSC4OrdinanceSimple	00A80784	cIGZSerializable	0	1	ctor-order
+00ABEA10	cSC4OrdinanceSimple	00ABE900	cISC4Ordinance	0	1	length
+00ABEA98	cSC4OrdinanceSimulator	00A80784	cIGZSerializable	0	1	ctor-order
+00ABEAB0	cSC4OrdinanceSimulator	00A81174	Class_00ABF210	0	1	ctor-order
+00ABF210	Class_00ABF210	00ADC8D8	cGZWin	2	0	
+00AC0120	cRZNetCommandGenerator	00A81174	Class_00ABF210	0	1	ctor-order
+00AC0348	Class_00AC0360	00ACF1B4	Class_00ACF1CC	2	0	
+00AC0360	Class_00AC0360	00A93658	cRZSystemService	1	0	
+00AC1068	cRZNetStreamSocket	00AC0F80	cRZNetSocket	1	0	
+00AC12C0	cGZDrawCOMDirector	00ACE6C8	Class_00ACE6F8	1	0	
+00AC12F0	cGZDrawCOMDirector	00ACE6F8	Class_00ACE6F8	1	0	
+00AC13EC	Class_00AC1400	00AC13D8	Class_00AC13D8	0	1	ctor-order
+00AC1510	Class_00AC1550	00AC14E8	Class_00AC14E8	0	1	ctor-order
+00AC1538	Class_00AC1550	00ACE624	cRZRefCount	2	0	
+00AC1550	Class_00AC1550	00AC1338	Class_00AC1338	0	1	ctor-order
+00AC162C	Class_00AC162C	00AC161C	Class_00AC161C	0	1	ctor-order
+00AC163C	Class_00AC162C	00ACE624	cRZRefCount	1	0	
+00AC1650	cGZDrawSystem	00ACF1B4	Class_00ACF1CC	2	0	
+00AC1668	cGZDrawSystem	00AC15F0	cIGZDrawSystem	0	1	ctor-order
+00AC1694	cGZDrawSystem	00A93658	cRZSystemService	1	0	
+00AC281C	GZSndSysMacCOMDirector	00ACE6C8	Class_00ACE6F8	1	0	
+00AC2848	GZSndSysMacCOMDirector	00ACE6F8	Class_00ACE6F8	1	0	
+00AC28C8	Class_00AC2920	00AC28A0	Class_00AC28A0	0	1	ctor-order
+00AC29B4	Class_00AC2A68	00AC2AD8	Class_00AC2AD8	0	1	ctor-order
+00AC29E8	Class_00AC2A68	00AC2AAC	Class_00AC2AAC	0	1	ctor-order
+00AC2A14	Class_00AC2A68	00AC28A0	Class_00AC28A0	0	1	ctor-order
+00AC2C18	Class_00AC2C88	00AC2BF0	Class_00AC2BF0	0	2	ctor-order
+00AC2C30	Class_00AC2C88	00AC2BDC	cIGZSndDataSourceHolder	0	2	ctor-order
+00AC2C44	Class_00AC2C88	00A943C0	cIGZSndUpdateTarget	0	2	ctor-order
+00AC2C54	Class_00AC2C88	00AC2BC0	Class_00AC2BC0	0	2	ctor-order
+00AC2C70	Class_00AC2C88	00AC2BAC	Class_00AC2BAC	0	2	ctor-order
+00AC2DBC	Class_00AC2E28	00AC2C18	Class_00AC2C88	3	0	
+00AC2DD4	Class_00AC2E28	00AC2C30	Class_00AC2C88	3	0	
+00AC2DE8	Class_00AC2E28	00AC2C44	Class_00AC2C88	3	0	
+00AC2DF8	Class_00AC2E28	00AC2C54	Class_00AC2C88	3	0	
+00AC2E14	Class_00AC2E28	00AC2C70	Class_00AC2C88	3	0	
+00AC2E28	Class_00AC2E28	00AC2C88	Class_00AC2C88	3	0	
+00AC2EF8	Class_00AC2E28	00AC2D78	cIGZSnd3D	0	2	ctor-order
+00AC2F3C	Class_00AC2F70	00AC2AD8	Class_00AC2AD8	0	1	ctor-order
+00AC3070	Class_00AC3090	00AC3004	Class_00AC3004	0	1	ctor-order
+00AC3190	cGZApp	00AC3154	cIGZApp	0	1	ctor-order
+00AC31CC	cGZApp	00ACF1B4	Class_00ACF1CC	2	0	
+00AC31E4	cGZApp	00A93658	cRZSystemService	1	0	
+00AC3218	cGZCOMDirector	00ACE6C8	Class_00ACE6F8	1	0	
+00AC3248	cGZCOMDirector	00ACE6F8	Class_00ACE6F8	1	0	
+00AC331C	cGZCOM	00ACF1B4	Class_00ACF1CC	2	0	
+00AC3334	cGZCOM	00A93658	cRZSystemService	1	0	
+00AC3368	cGZCOM	00AC32E4	cIGZCOM	0	1	ctor-order
+00AC36B0	Class_00AC385C	00AC3684	Class_00AC3684	0	1	ctor-order
+00AC36D0	Class_00AC385C	00AC3538	Class_00AC3538	0	1	ctor-order
+00AC381C	Class_00AC385C	00AC3508	Class_00AC3508	0	1	ctor-order
+00AC384C	Class_00AC385C	00AC34F8	Class_00AC34F8	0	1	ctor-order
+00AC385C	Class_00AC385C	00AC34CC	Class_00AC34CC	0	1	length
+00AC388C	Class_00AC385C	00ACE624	cRZRefCount	2	0	
+00AC3F64	cSCLuaCOMDirector	00ACE6C8	Class_00ACE6F8	2	0	
+00AC3F90	cSCLuaCOMDirector	00ACE6F8	Class_00ACE6F8	2	0	
+00AC4138	cSCLua	00AC4120	Class_00AC4120	0	1	ctor-order
+00AC4148	cSCLua	00AC3FE8	Class_00AC3FE8	0	1	ctor-order
+00AC4280	cSCLua	00AC8F80	cGZLua5	2	0	
+00AC42C0	cSCLua	00AC8DD0	cGZLua5	1	0	
+00AC4444	cSCLua	00AC9144	cGZLua5Thread	2	0	
+00AC4660	cGDriver	00AC3538	Class_00AC3538	0	1	ctor-order
+00AC47AC	cGDriver	00AC3508	Class_00AC3508	0	1	ctor-order
+00AC47DC	cGDriver	00AC34F8	Class_00AC34F8	0	1	ctor-order
+00AC47EC	cGDriver	00AC34CC	Class_00AC34CC	0	1	length
+00AC4820	cGDriver	00ACE624	cRZRefCount	2	0	
+00AC4EFC	Class_00AC4F10	00ACE624	cRZRefCount	2	0	
+00AC4F10	Class_00AC4F10	00AC4EBC	Class_00AC4EBC	0	1	ctor-order
+00AC4F44	Class_00AC4F44	00ACE624	cRZRefCount	2	0	
+00AC5060	Class_00AC5060	00AC5030	Class_00AC5030	0	1	ctor-order
+00AC5090	Class_00AC5060	00ACE624	cRZRefCount	2	0	
+00AC5120	cGZFileSystem	00AC50C8	Class_00AC50C8	0	1	ctor-order
+00AC5178	cGZFileSystem	00ACF1B4	Class_00ACF1CC	2	0	
+00AC5190	cGZFileSystem	00A93658	cRZSystemService	1	0	
+00AC5310	Class_00AC5310	00AC52D4	Class_00AC52D4	2	0	
+00AC5518	cFontCOMDirector	00ACE6C8	Class_00ACE6F8	1	0	
+00AC5548	cFontCOMDirector	00ACE6F8	Class_00ACE6F8	1	0	
+00AC73D0	Class_00AC7630	00ADCF30	cGZWinFileBrowser	1	0	
+00AC7630	Class_00AC7630	00ADD190	cGZWinFileBrowser	1	0	
+00AC7800	cGZWinLuaScriptConsole	00ADC5F8	cGZWinGen	1	0	
+00AC7880	cGZWinLuaScriptConsole	00ADC678	cGZWinGen	1	0	
+00AC7AE8	cGZWinLuaScriptViewGeneral	00ADC5F8	cGZWinGen	1	0	
+00AC7B68	cGZWinLuaScriptViewGeneral	00ADC678	cGZWinGen	1	0	
+00AC7DE0	cGZWinLuaScriptViewCallStack	00AC7AE8	cGZWinLuaScriptViewGeneral	1	0	
+00AC7E60	cGZWinLuaScriptViewCallStack	00AC7B68	cGZWinLuaScriptViewGeneral	1	0	
+00AC80D8	cGZWinLuaScriptViewVariables	00AC7AE8	cGZWinLuaScriptViewGeneral	1	0	
+00AC8158	cGZWinLuaScriptViewVariables	00AC7B68	cGZWinLuaScriptViewGeneral	1	0	
+00AC83D0	cGZWinLuaScriptViewBreakpoints	00AC7AE8	cGZWinLuaScriptViewGeneral	1	0	
+00AC8450	cGZWinLuaScriptViewBreakpoints	00AC7B68	cGZWinLuaScriptViewGeneral	1	0	
+00AC86C4	cGZLuaScriptServer	00ACF1B4	Class_00ACF1CC	2	0	
+00AC86DC	cGZLuaScriptServer	00A93658	cRZSystemService	1	0	
+00AC8710	cGZLuaScriptServer	00AC7368	Class_00AC7368	0	1	length
+00AC8810	cGZWinLuaScriptView	00A81174	Class_00ABF210	0	1	ctor-order
+00AC8820	cGZWinLuaScriptView	00ADC5F8	cGZWinGen	2	0	
+00AC88A0	cGZWinLuaScriptView	00ADC678	cGZWinGen	2	0	
+00AC8BB0	cGZLua5CommandGenerator	00AC8B9C	Class_00AC8B9C	0	1	ctor-order
+00AC8BC4	cGZLua5CommandGenerator	00AC8B80	Class_00AC8B80	0	1	ctor-order
+00AC8BE0	cGZLua5CommandGenerator	00ACE638	cRZUnknown	2	0	
+00AC8DD0	cGZLua5	00AC8FC0	cGZLua5Thread	0	1	ctor-order
+00AC8F54	cGZLua5	00ACE638	cRZUnknown	3	0	
+00AC8F80	cGZLua5	00AC8D7C	Class_00AC8D7C	0	1	ctor-order
+00AC8FC0	cGZLua5Thread	00AC8BF8	Class_00AC8BF8	0	1	ctor-order
+00AC9144	cGZLua5Thread	00AC8F54	cGZLua5	0	1	dtor
+00ACC2FC	cRZRadio	00A931C4	cIGZSndEventHandler	0	1	ctor-order
+00ACC310	cRZRadio	00ACC1F8	Class_00ACC1F8	0	1	ctor-order
+00ACC3A4	cRZRadio	00ACF1B4	Class_00ACF1CC	2	0	
+00ACC3C0	cRZRadio	00A93658	cRZSystemService	1	0	
+00ACC4C0	Class_00ACC634	00ACE624	cRZRefCount	2	0	
+00ACC4D8	Class_00ACC634	00AC3538	Class_00AC3538	0	1	ctor-order
+00ACC624	Class_00ACC634	00AC34F8	Class_00AC34F8	0	1	ctor-order
+00ACC634	Class_00ACC634	00AC34CC	Class_00AC34CC	0	1	length
+00ACCA2C	Class_00ACCA40	00ACE624	cRZRefCount	2	0	
+00ACCA40	Class_00ACCA40	00ACC9D0	Class_00ACC9D0	0	1	ctor-order
+00ACCA9C	Class_00ACCAB0	00ACE624	cRZRefCount	2	0	
+00ACCAB0	Class_00ACCAB0	00ACC9D0	Class_00ACC9D0	0	1	ctor-order
+00ACCC28	Class_00ACCC58	00ACE6C8	Class_00ACE6F8	1	0	
+00ACCC58	Class_00ACCC58	00ACE6F8	Class_00ACE6F8	1	0	
+00ACCDF8	cGZWWWSystem	00ACF1B4	Class_00ACF1CC	2	0	
+00ACCE10	cGZWWWSystem	00A93658	cRZSystemService	1	0	
+00ACCE48	cGZWWWSystem	00ACCCC0	Class_00ACCCC0	0	1	ctor-order
+00ACCEC8	cGZWWWSystem	00A81174	Class_00ABF210	0	1	length
+00ACD040	cGZWinHTML	00A81174	Class_00ABF210	0	1	ctor-order
+00ACD050	cGZWinHTML	00ACCFB8	Class_00ACCFB8	0	1	ctor-order
+00ACD0D8	cGZWinHTML	00ADC8D8	cGZWin	2	0	
+00ACD34C	Class_00ACD378	00ACE6C8	Class_00ACE6F8	1	0	
+00ACD378	Class_00ACD378	00ACE6F8	Class_00ACE6F8	1	0	
+00ACD530	cHTMLBR	00ACD504	Class_00ACD504	1	0	
+00ACD55C	cHTMLHR	00ACD504	Class_00ACD504	1	0	
+00ACD588	Class_00ACD588	00ACD504	Class_00ACD504	1	0	
+00ACD5E8	Class_00ACD5E8	00ACD504	Class_00ACD504	1	1	dtor
+00ACD614	Class_00ACD614	00ACD5E8	Class_00ACD5E8	1	0	
+00ACD640	Class_00ACD640	00ACD5E8	Class_00ACD5E8	1	0	
+00ACD66C	Class_00ACD66C	00ACD5E8	Class_00ACD5E8	1	0	
+00ACD698	Class_00ACD698	00ACD5E8	Class_00ACD5E8	1	0	
+00ACD6C4	Class_00ACD6C4	00ACD5E8	Class_00ACD5E8	1	0	
+00ACD6F0	Class_00ACD6F0	00ACD5E8	Class_00ACD5E8	1	0	
+00ACD71C	Class_00ACD71C	00ACD5E8	Class_00ACD5E8	1	0	
+00ACD748	Class_00ACD748	00ACD5E8	Class_00ACD5E8	1	0	
+00ACD774	Class_00ACD774	00ACD5E8	Class_00ACD5E8	1	0	
+00ACD7A0	cHTMLListItemHangingIndent	00ACD5E8	Class_00ACD5E8	1	0	
+00ACD7CC	Class_00ACD7CC	00ACD5E8	Class_00ACD5E8	1	0	
+00ACD7F8	Class_00ACD7F8	00ACD5E8	Class_00ACD5E8	1	0	
+00ACD824	Class_00ACD824	00ACD5E8	Class_00ACD5E8	1	0	
+00ACD850	Class_00ACD850	00ACD5E8	Class_00ACD5E8	1	0	
+00ACD87C	Class_00ACD87C	00ACD5E8	Class_00ACD5E8	1	0	
+00ACD8A8	Class_00ACD8A8	00ACD5E8	Class_00ACD5E8	1	0	
+00ACD8D4	Class_00ACD8D4	00ACD5E8	Class_00ACD5E8	1	0	
+00ACD928	cHTMLDocument	00A81174	Class_00ABF210	0	1	ctor-order
+00ACE188	Class_00ACE188	00ACD504	Class_00ACD504	0	1	dtor
+00ACE1B4	Class_00ACE1B4	00ACD504	Class_00ACD504	0	1	dtor
+00ACE1E0	Class_00ACE1E0	00ACD504	Class_00ACD504	0	1	dtor
+00ACE20C	Class_00ACE20C	00ACD5E8	Class_00ACD5E8	1	0	
+00ACE238	cHTMLTABLE	00ACD5E8	Class_00ACD5E8	1	0	
+00ACE264	cHTMLTD	00ACD5E8	Class_00ACD5E8	1	0	
+00ACE290	Class_00ACE290	00ACD5E8	Class_00ACD5E8	2	0	
+00ACE2BC	Class_00ACE2C0	00ACE158	Class_00ACE158	0	1	ctor-order
+00ACE2C0	Class_00ACE2C0	00ACD5E8	Class_00ACD5E8	2	0	
+00ACE2EC	Class_00ACD504	00ACE15C	Class_00ACE15C	0	1	ctor-order
+00ACE300	Class_00ACE300	00ACD504	Class_00ACD504	1	1	dtor
+00ACE430	cGXCOMDirector	00ACE6C8	Class_00ACE6F8	2	0	
+00ACE460	cGXCOMDirector	00ACE6F8	Class_00ACE6F8	2	0	
+00ACE4FC	cGZGimexFactory	00AD8C20	Class_00AD8C20	2	0	
+00ACE530	cGZGimexFactory	00ACE4B0	Class_00ACE4B0	0	1	ctor-order
+00ACE614	Class_00ACE614	00ACE604	Class_00ACE604	1	0	
+00ACE61C	Class_00ACE61C	00ACE60C	Class_00ACE60C	1	0	
+00ACE6C8	Class_00ACE6F8	00ACE69C	Class_00ACE69C	0	1	ctor-order
+00ACEA38	cGZDate	00ACEB48	Class_00ACEB48	0	6	ctor-order
+00ACEAF0	cGZDate	00A827D8	cRZDate	4	1	length
+00ACF1B4	Class_00ACF1CC	00ACE638	cRZUnknown	3	0	
+00ACFC80	cGZCheatCodeManager	00ACF1B4	Class_00ACF1CC	2	0	
+00ACFC98	cGZCheatCodeManager	00A93658	cRZSystemService	1	0	
+00ACFCD0	cGZCheatCodeManager	00ACFC10	Class_00ACFC10	0	1	ctor-order
+00ACFD60	Class_00ACFDAC	00A93658	cRZSystemService	1	0	
+00ACFD94	Class_00ACFDAC	00ACF1B4	Class_00ACF1CC	2	0	
+00ACFDAC	Class_00ACFDAC	00ACFD40	Class_00ACFD40	0	1	ctor-order
+00ACFE94	cGZClipboardManager	00ACF1B4	Class_00ACF1CC	2	0	
+00ACFEAC	cGZClipboardManager	00A93658	cRZSystemService	1	0	
+00ACFEE0	cGZClipboardManager	00ACFDE8	cIGZClipboardManager	0	1	ctor-order
+00AD1450	cRZLanguageManager	00ACF1B4	Class_00ACF1CC	2	0	
+00AD1468	cRZLanguageManager	00A93658	cRZSystemService	1	0	
+00AD14A0	cRZLanguageManager	00AD1198	cIGZLanguageManager	0	1	length
+00AD15A0	cGZMessage2CommandDispatcherMessage	00ACEC00	cRZMessage2Standard	2	0	
+00AD1638	cGZMessage2CommandDispatcherMessage	00AD1590	cIGZCommandDispatcherObject	0	1	ctor-order
+00AD1754	cGZCommandServer	00ACF1B4	Class_00ACF1CC	2	0	
+00AD176C	cGZCommandServer	00A93658	cRZSystemService	1	0	
+00AD17A0	cGZCommandServer	00AD1660	cIGZCommandServer	0	1	ctor-order
+00AD18D8	cRZNullOStream	00AD1818	cRZOStream	1	0	
+00AD1938	cRZNullIStream	00AD1878	cRZIStream	1	0	
+00AD1998	cRZTextOStream	00AD1818	cRZOStream	2	0	
+00AD19F8	cRZOFStream	00AD1998	cRZTextOStream	0	1	dtor
+00AD1B34	cGZMessageQueueManager2	00ACF1B4	Class_00ACF1CC	2	0	
+00AD1B4C	cGZMessageQueueManager2	00A93658	cRZSystemService	1	0	
+00AD1B80	cGZMessageQueueManager2	00AD1A70	cIGZMessageQueueManager2	0	1	ctor-order
+00AD1BA8	cGZMessageServer2	00ACF1B4	Class_00ACF1CC	1	0	
+00AD1BC0	cGZMessageServer2	00A93658	cRZSystemService	1	0	
+00AD1BF4	cGZMessageServer2	00AD1A98	cIGZMessageServer2	0	1	ctor-order
+00AD1CD8	Class_00AD1D20	00AD1C2C	Class_00AD1C2C	0	1	ctor-order
+00AD1D08	Class_00AD1D20	00ACF1B4	Class_00ACF1CC	1	0	
+00AD1D20	Class_00AD1D20	00A93658	cRZSystemService	1	0	
+00AD1D54	Class_00AD1DA0	00ACF1B4	Class_00ACF1CC	2	0	
+00AD1D6C	Class_00AD1DA0	00A93658	cRZSystemService	1	0	
+00AD1DA0	Class_00AD1DA0	00AD1DB0	Class_00AD1DB0	0	1	ctor-order
+00AD1DF4	cGZAllocatorService	00A93658	cRZSystemService	1	0	
+00AD1E28	cGZAllocatorService	00ACF1B4	Class_00ACF1CC	2	0	
+00AD1E40	cGZAllocatorService	00AD1DDC	Class_00AD1DDC	0	1	ctor-order
+00AD1E58	cRZTextFile	00ABFED0	cRZFile	3	0	
+00AD1F68	Class_00AD1F6C	00A92E94	Class_00A92E94	0	1	ctor-order
+00AD20D0	nGZLog::cService	00AD2000	Class_00AD2000	0	1	ctor-order
+00AD2118	nGZLog::cService	00ACF1B4	Class_00ACF1CC	2	0	
+00AD2130	nGZLog::cService	00A93658	cRZSystemService	1	0	
+00AD2164	Class_00AD2164	00AD21B8	Class_00AD21B8	3	0	
+00AD224C	cHitSegmentTrackCreator	00AD223C	Class_00AD223C	0	1	ctor-order
+00AD225C	cHitSegmentTrackCreator	00AD222C	Class_00AD222C	0	1	ctor-order
+00AD2280	cHitSegmentDataSourceChannelCreator	00AD223C	Class_00AD223C	0	1	ctor-order
+00AD2290	cHitSegmentDataSourceChannelCreator	00AD222C	Class_00AD222C	0	1	ctor-order
+00AD22B4	cPropertySetUint32XmlReader	00AD221C	Class_00AD221C	0	1	ctor-order
+00AD22F8	cHitManCOMDirector	00ACE6C8	Class_00ACE6F8	1	0	
+00AD2328	cHitManCOMDirector	00ACE6F8	Class_00ACE6F8	1	0	
+00AD2394	cHitIniFile	00AD2374	Class_00AD2374	0	2	ctor-order
+00AD23B8	cHitIniFile	00ACF150	cRZIniFile	3	0	
+00AD2680	cHitControlGroup	00AC2B18	cIGZSnd	0	1	ctor-order
+00AD2804	Class_00AD2804	00AD265C	Class_00AD265C	1	0	
+00AD2830	Class_00AD2830	00AD265C	Class_00AD265C	1	0	
+00AD285C	Class_00AD2898	00AD2620	cIHitResource	0	1	ctor-order
+00AD2898	Class_00AD2898	00AD27D4	Class_00AD27D4	2	0	
+00AD28E4	cHitPropertySetTrackResource	00AD2620	cIHitResource	0	1	ctor-order
+00AD2920	cHitPropertySetTrackResource	00AD27D4	Class_00AD27D4	2	0	
+00AD2968	cHitMan	00AD2540	Class_00AD2540	0	1	ctor-order
+00AD2A24	cHitMan	00ACF1B4	Class_00ACF1CC	2	0	
+00AD2A40	cHitMan	00A93658	cRZSystemService	1	0	
+00AD2AB8	cHitDebugInfo	00ACF1B4	Class_00ACF1CC	2	0	
+00AD2AD0	cHitDebugInfo	00A93658	cRZSystemService	1	0	
+00AD2B04	cHitDebugInfo	00AD2A8C	Class_00AD2A8C	0	1	length
+00AD3CF0	cHitTrackPlayer	00AC2BF0	Class_00AC2BF0	0	1	ctor-order
+00AD3D08	cHitTrackPlayer	00AD2BFC	Class_00AD2BFC	0	1	ctor-order
+00AD3D28	cHitTrackPlayer	00A943C0	cIGZSndUpdateTarget	0	1	ctor-order
+00AD3D38	cHitTrackPlayer	00AD2BEC	cIGZSndViewUpdateTarget	0	1	ctor-order
+00AD3D48	cHitTrackPlayer	00AC2B18	cIGZSnd	0	1	ctor-order
+00AD3DE0	cHitTrackPlayer	00AC2D78	cIGZSnd3D	0	1	ctor-order
+00AD3E24	cHitTrackPlayer	00AD2BC8	cIGZSndRegisterSet	0	1	ctor-order
+00AD3F1C	cHitChannel	00AC2BDC	cIGZSndDataSourceHolder	0	1	ctor-order
+00AD3F30	cHitChannel	00AD2BEC	cIGZSndViewUpdateTarget	0	1	ctor-order
+00AD3F40	cHitChannel	00AD2BC8	cIGZSndRegisterSet	0	1	ctor-order
+00AD3F64	cHitChannel	00A943C0	cIGZSndUpdateTarget	0	1	ctor-order
+00AD3F78	cHitChannel	00AC2D78	cIGZSnd3D	0	1	ctor-order
+00AD4110	cHitResource<cHitTrackPlayer>	00AD3CF0	cHitTrackPlayer	2	0	
+00AD4128	cHitResource<cHitTrackPlayer>	00AD3D08	cHitTrackPlayer	2	0	
+00AD4148	cHitResource<cHitTrackPlayer>	00AD3D28	cHitTrackPlayer	2	0	
+00AD4158	cHitResource<cHitTrackPlayer>	00AD3D38	cHitTrackPlayer	2	0	
+00AD4168	cHitResource<cHitTrackPlayer>	00AD3D48	cHitTrackPlayer	2	0	
+00AD4200	cHitResource<cHitTrackPlayer>	00AD3DE0	cHitTrackPlayer	2	0	
+00AD4244	cHitResource<cHitTrackPlayer>	00AD3E24	cHitTrackPlayer	2	0	
+00AD4268	cHitResource<cHitTrackPlayer>	00AD3E48	cHitTrackPlayer	2	0	
+00AD42FC	cHitResource<cHitTrackPlayer>	00AD2620	cIHitResource	0	1	ctor-order
+00AD4338	cHitResource<cHitList>	00AD2620	cIHitResource	0	1	ctor-order
+00AD4378	cHitResource<cHitList>	00AD4648	cHitList	2	0	
+00AD43FC	Class_00AD442C	00AD21EC	Class_00AD21EC	0	1	ctor-order
+00AD469C	Class_00AD46C8	00ACE6C8	Class_00ACE6F8	1	0	
+00AD46C8	Class_00AD46C8	00ACE6F8	Class_00ACE6F8	1	0	
+00AD4790	cFreshnessCOMDirector	00ACE6C8	Class_00ACE6F8	2	0	
+00AD47C0	cFreshnessCOMDirector	00ACE6F8	Class_00ACE6F8	2	0	
+00AD487C	cFreshCellPlayer	00AD8FA4	cGZFileNameToResKeyConverterDefault	2	0	
+00AD48A0	cFreshCellPlayer	00AD4830	cIFreshCellPlayer	0	2	length
+00AD4B34	cFreshDimensionPlayer	00A943C0	cIGZSndUpdateTarget	0	1	ctor-order
+00AD4C4C	Class_00AD4CF4	00A943C0	cIGZSndUpdateTarget	0	1	ctor-order
+00AD4C60	Class_00AD4CF4	00AD4AA0	Class_00AD4AA0	0	1	ctor-order
+00AD4FB4	cGZUIScriptCOMDirector	00ACE6C8	Class_00ACE6F8	2	0	
+00AD4FE0	cGZUIScriptCOMDirector	00ACE6F8	Class_00ACE6F8	2	0	
+00AD50B8	cGZUIScriptService	00ACF1B4	Class_00ACF1CC	1	0	
+00AD50D0	cGZUIScriptService	00ACF1CC	Class_00ACF1CC	1	0	
+00AD5234	cGZScriptableControlSet	00AD5220	cIGZRenderControlSet	0	1	ctor-order
+00AD5248	cGZScriptableControlSet	00AD51F0	cIGZScriptableControlSet	0	1	length
+00AD6A8C	cGZWinCustom	00AD6CFC	cIGZWinCustom	0	1	ctor-order
+00AD6AA0	cGZWinCustom	00ADC8D8	cGZWin	2	0	
+00AD7040	cGZSoundCOMDirector	00ACE6C8	Class_00ACE6F8	1	0	
+00AD7070	cGZSoundCOMDirector	00ACE6F8	Class_00ACE6F8	1	0	
+00AD70C8	cGZSndSys	00AD70B4	Class_00AD70B4	0	1	ctor-order
+00AD70DC	cGZSndSys	00AC2AD8	Class_00AC2AD8	0	1	ctor-order
+00AD7110	cGZSndSys	00AC2AAC	Class_00AC2AAC	0	1	ctor-order
+00AD713C	cGZSndSys	00A81174	Class_00ABF210	0	1	ctor-order
+00AD72F0	cGZSndMgr	00A943C0	cIGZSndUpdateTarget	0	1	ctor-order
+00AD7300	cGZSndMgr	00AD7270	Class_00AD7270	0	1	ctor-order
+00AD7380	cGZSndMgr	00ACF1B4	Class_00ACF1CC	2	0	
+00AD7398	cGZSndMgr	00A93658	cRZSystemService	1	0	
+00AD7580	cGZSndEventStd	00AD7638	cIGZSndEventStd	0	2	ctor-order
+00AD75A0	cGZSndEventStd	00ACEC00	cRZMessage2Standard	3	0	
+00AD7BF0	cGZPersistDBSerialRecord	00AD1878	cRZIStream	3	0	
+00AD7C50	cGZPersistDBSerialRecord	00AD1818	cRZOStream	3	0	
+00AD7CB0	cGZPersistDBSerialRecord	00AD8D48	cGZPersistDBRecord	3	0	
+00AD7CF0	cGZPersistDBSerialRecord	00AD8D88	cIGZPersistDBSerialRecord	0	2	length
+00AD7DE8	Class_00AD7EE8	00AD7BF0	cGZPersistDBSerialRecord	1	0	
+00AD7E48	Class_00AD7EE8	00AD7C50	cGZPersistDBSerialRecord	1	0	
+00AD7EA8	Class_00AD7EE8	00AD7CB0	cGZPersistDBSerialRecord	1	0	
+00AD7EE8	Class_00AD7EE8	00AD7CF0	cGZPersistDBSerialRecord	1	0	
+00AD7FE8	Class_00AD80E8	00AD7DE8	Class_00AD7EE8	1	0	
+00AD8048	Class_00AD80E8	00AD7E48	Class_00AD7EE8	1	0	
+00AD80A8	Class_00AD80E8	00AD7EA8	Class_00AD7EE8	1	0	
+00AD80E8	Class_00AD80E8	00AD7EE8	Class_00AD7EE8	1	0	
+00AD81E8	Class_00AD82E8	00AD7DE8	Class_00AD7EE8	2	0	
+00AD8248	Class_00AD82E8	00AD7E48	Class_00AD7EE8	2	0	
+00AD82A8	Class_00AD82E8	00AD7EA8	Class_00AD7EE8	2	0	
+00AD82E8	Class_00AD82E8	00AD7EE8	Class_00AD7EE8	2	0	
+00AD83E8	cIGZDBSerialRecordAsIGZFile	00ABFE50	Class_00ABFE50	0	1	ctor-order
+00AD8528	cGZDBWriteRecordPackedFile	00AD7DE8	Class_00AD7EE8	2	0	
+00AD8588	cGZDBWriteRecordPackedFile	00AD7E48	Class_00AD7EE8	2	0	
+00AD85E8	cGZDBWriteRecordPackedFile	00AD7EA8	Class_00AD7EE8	2	0	
+00AD8628	cGZDBWriteRecordPackedFile	00AD7EE8	Class_00AD7EE8	2	0	
+00AD8728	cGZDBSegmentPackedFile	00AD8CA0	cGZPersistDBSegment	2	0	
+00AD87D0	cGZDBSegmentPackedFile	00AD8488	cIGZDBSegmentPackedFile	0	1	length
+00AD8984	cGZPersistResourceManager	00ACF1B4	Class_00ACF1CC	2	0	
+00AD899C	cGZPersistResourceManager	00A93658	cRZSystemService	1	0	
+00AD89D0	cGZPersistResourceManager	00AD88C0	cIGZPersistResourceManager	0	1	length
+00AD8A98	Class_00AD8AC8	00ACE6C8	Class_00ACE6F8	1	0	
+00AD8AC8	Class_00AD8AC8	00ACE6F8	Class_00ACE6F8	1	0	
+00AD8B14	Class_00AD8B14	00AD8C20	Class_00AD8C20	1	0	
+00AD8B44	Class_00AD8B44	00AD8C20	Class_00AD8C20	1	0	
+00AD8B74	cGZResManCOMDirector	00ACE6C8	Class_00ACE6F8	1	0	
+00AD8BA0	cGZResManCOMDirector	00ACE6F8	Class_00ACE6F8	1	0	
+00AD8EBC	cGZPersistBufferResourceFactory	00AD8E80	Class_00AD8E80	0	1	ctor-order
+00AD8EE0	cGZPersistBufferResourceFactory	00AD8C20	Class_00AD8C20	1	0	
+00AD8F10	cGZPersistBufferResource	00AD8EA4	Class_00AD8EA4	0	1	ctor-order
+00AD8F28	cGZPersistBufferResource	00AD8BEC	cGZPersistResource	2	0	
+00AD9078	cGZDBSDFRecord	00AD7BF0	cGZPersistDBSerialRecord	2	0	
+00AD90D8	cGZDBSDFRecord	00AD7C50	cGZPersistDBSerialRecord	2	0	
+00AD9138	cGZDBSDFRecord	00AD7CB0	cGZPersistDBSerialRecord	2	0	
+00AD9178	cGZDBSDFRecord	00AD7CF0	cGZPersistDBSerialRecord	2	0	
+00AD9270	cGZDBSDFRecord	00AD9030	cIGZPersistDBSDFRecord	0	1	ctor-order
+00AD92F8	cGZDBSegmentDirectoryFiles	00AD8CA0	cGZPersistDBSegment	2	0	
+00AD93A0	cGZDBSegmentDirectoryFiles	00AD8FC8	cIGZPersistDBSegmentDirectoryFiles	0	1	length
+00AD9484	cGZBufferResource	00AD96EC	cIGZBufferResource	0	1	ctor-order
+00AD94A8	cGZBufferResource	00AD8BEC	cGZPersistResource	2	0	
+00AD94E8	Class_00AD95E8	00AD7BF0	cGZPersistDBSerialRecord	2	0	
+00AD9548	Class_00AD95E8	00AD7C50	cGZPersistDBSerialRecord	2	0	
+00AD95A8	Class_00AD95E8	00AD7CB0	cGZPersistDBSerialRecord	2	0	
+00AD95E8	Class_00AD95E8	00AD7CF0	cGZPersistDBSerialRecord	2	0	
+00AD9740	cGZBufferResourceFactory	00AD970C	Class_00AD970C	0	1	ctor-order
+00AD9774	cGZBufferResourceFactory	00AD8C20	Class_00AD8C20	1	0	
+00AD97AC	Class_00AD97C8	00AD97FC	Class_00AD97FC	0	1	ctor-order
+00AD97C8	Class_00AD97C8	00AD8BEC	cGZPersistResource	2	0	
+00AD9828	cRZCursorResourceFactory	00AD9818	Class_00AD9818	0	1	ctor-order
+00AD9838	cRZCursorResourceFactory	00AD8C20	Class_00AD8C20	1	0	
+00AD9894	cGZPersistDBSegmentMultiPackedFiles	00AD9868	cIGZDBSegmentMultiPackedFiles	0	1	ctor-order
+00AD98C0	cGZPersistDBSegmentMultiPackedFiles	00AD8CA0	cGZPersistDBSegment	2	0	
+00AD99E8	cSLTokenSerialRecordIO_Text	00AD9978	Class_00AD9978	1	0	
+00AD9A54	Class_00AD9A54	00AD8C20	Class_00AD8C20	2	0	
+00AD9BC8	Class_00AD9BC8	00AD9B70	Class_00AD9B70	1	1	dtor
+00AD9C20	Class_00AD9C20	00AD9B70	Class_00AD9B70	1	1	dtor
+00AD9C78	Class_00AD9C78	00AD9B70	Class_00AD9B70	1	1	dtor
+00AD9CD0	Class_00AD9CD0	00AD9B70	Class_00AD9B70	1	1	dtor
+00AD9D28	Class_00AD9D28	00AD9B70	Class_00AD9B70	1	1	dtor
+00AD9D80	Class_00AD9D80	00AD9B70	Class_00AD9B70	1	1	dtor
+00AD9DD8	Class_00AD9DD8	00AD9B70	Class_00AD9B70	1	1	dtor
+00AD9E30	Class_00AD9E30	00AD9B70	Class_00AD9B70	1	1	dtor
+00AD9E88	Class_00AD9E88	00AD9B70	Class_00AD9B70	1	1	dtor
+00AD9EE0	Class_00AD9EE0	00AD9B70	Class_00AD9B70	1	1	dtor
+00AD9F38	Class_00AD9F38	00AD9B70	Class_00AD9B70	1	1	dtor
+00AD9F90	Class_00AD9F90	00AD9B70	Class_00AD9B70	1	1	dtor
+00ADA45C	Class_00ADA45C	00AD8C20	Class_00AD8C20	2	0	
+00ADA4A4	Class_00ADA4BC	00ADA48C	Class_00ADA48C	0	1	ctor-order
+00ADA4BC	Class_00ADA4BC	00AD8BEC	cGZPersistResource	2	0	
+00ADA4F0	cRZStringResource	00A80810	cRZString	1	0	
+00ADA564	cRZStringResource	00AD8BEC	cGZPersistResource	1	0	
+00ADA5C0	cRZWinKeyAcceleratorRes	00AD8BEC	cGZPersistResource	2	0	
+00ADA5F4	cRZWinKeyAcceleratorRes	00ADA5B0	cIGZWinKeyAcceleratorRes	0	1	length
+00ADA770	cGZAlphaBlt	00ACF1B4	Class_00ACF1CC	1	0	
+00ADA788	cGZAlphaBlt	00ACF1CC	Class_00ACF1CC	1	0	
+00ADA93C	cGZGraphicSystem_vftable_secondary	00ADAC50	Class_00ADAC50	0	1	ctor-order
+00ADA958	cGZGraphicSystem_vftable_secondary	00ADAC00	Class_00ADAC00	0	1	ctor-order
+00ADA9A8	cGZGraphicSystem_vftable_secondary	00ADAFA0	cGZGraphicSystemW32	2	0	
+00ADA9B8	cGZGraphicSystem_vftable_secondary	00ADAFB0	cGZGraphicSystemW32	2	0	
+00ADA9C8	cGZGraphicSystem_vftable_secondary	00ADAFC0	cGZGraphicSystemW32	2	0	
+00ADA9F8	cGZGraphicSystem_vftable_secondary	00ADAFF0	cGZGraphicSystemW32	2	0	
+00ADAA58	cGZGraphicSystem_vftable_secondary	00ADB050	cGZGraphicSystemW32	2	0	
+00ADAB6C	cGZGraphicSystem_vftable_secondary	00ADB164	cGZGraphicSystemW32	2	0	
+00ADAB84	cGZGraphicSystem_vftable_secondary	00ADB17C	cGZGraphicSystemW32	2	0	
+00ADACF0	cGZCanvasW32	00ACF1B4	Class_00ACF1CC	2	0	
+00ADAD08	cGZCanvasW32	00A93658	cRZSystemService	1	0	
+00ADAD3C	cGZCanvasW32	00A81174	Class_00ABF210	0	1	ctor-order
+00ADAD4C	cGZCanvasW32	00A8298C	cIGZMessageTarget	0	1	ctor-order
+00ADAD5C	cGZCanvasW32	00ADACE0	Class_00ADACE0	0	1	ctor-order
+00ADAD6C	cGZCanvasW32	00ADACC4	Class_00ADACC4	0	1	ctor-order
+00ADAD88	cGZCanvasW32	00ADAC70	Class_00ADAC70	0	1	length
+00ADAFA0	cGZGraphicSystemW32	00A81174	Class_00ABF210	0	1	ctor-order
+00ADAFB0	cGZGraphicSystemW32	00A8298C	cIGZMessageTarget	0	1	ctor-order
+00ADAFC0	cGZGraphicSystemW32	00ACE69C	Class_00ACE69C	0	1	ctor-order
+00ADAFF0	cGZGraphicSystemW32	00ADAF30	Class_00ADAF30	0	1	ctor-order
+00ADB050	cGZGraphicSystemW32	00ADAE18	cGZGraphicSystem	0	1	ctor-order
+00ADB164	cGZGraphicSystemW32	00ACF1B4	Class_00ACF1CC	2	0	
+00ADB17C	cGZGraphicSystemW32	00A93658	cRZSystemService	1	0	
+00ADB2B4	cGZBufferSimGLCache	00ACE624	cRZRefCount	2	0	
+00ADB2C8	cGZBufferSimGLCache	00ADB29C	Class_00ADB29C	0	1	ctor-order
+00ADB2E0	cGZBufferSimGLCache	00ADB26C	Class_00ADB26C	0	1	ctor-order
+00ADB388	Class_00ADB418	00ADB310	Class_00ADB310	0	1	ctor-order
+00ADB400	Class_00ADB418	00AC13EC	Class_00AC1400	2	0	
+00ADB418	Class_00ADB418	00AC1400	Class_00AC1400	2	0	
+00ADB4DC	Class_00ADB4DC	00AC161C	Class_00AC161C	0	1	ctor-order
+00ADB4EC	Class_00ADB4DC	00ACE624	cRZRefCount	1	0	
+00ADB500	cGZDrawContextRenderToSimGL	00AEFDE0	cGZDrawContextRenderToHardware	2	0	
+00ADB60C	cGZWinIMEProxy	00ACF1B4	Class_00ACF1CC	2	0	
+00ADB624	cGZWinIMEProxy	00A93658	cRZSystemService	1	0	
+00ADB658	cGZWinIMEProxy	00A8298C	cIGZMessageTarget	0	1	ctor-order
+00ADB668	cGZWinIMEProxy	00ADB5D0	Class_00ADB5D0	0	1	ctor-order
+00ADB760	cGZWinIMECandidateList	00ADC5F8	cGZWinGen	2	0	
+00ADB7E0	cGZWinIMECandidateList	00ADC678	cGZWinGen	2	0	
+00ADBA40	cGZWinIMECandidateList	00ADB720	cIGZWinIMECandidateList	0	1	length
+00ADBA88	cGZWinIMEComposition	00ADFA68	cGZWinTextEdit	2	0	
+00ADBBF0	cGZWinIMEComposition	00ADB6A8	cIGZWinIMEComposition	0	1	length
+00ADBC78	cGZWinIMEComposition	00ADFBD0	cGZWinTextEdit	2	0	
+00ADBEE8	cGZWinIMEServer	00ACF1B4	Class_00ACF1CC	2	0	
+00ADBF00	cGZWinIMEServer	00A93658	cRZSystemService	1	0	
+00ADBF38	cGZWinIMEServer	00ADB588	Class_00ADB588	0	1	ctor-order
+00ADBFB8	Class_00ADC018	00ADC060	Class_00ADC060	0	1	ctor-order
+00ADBFC8	Class_00ADC018	00ADBEE8	cGZWinIMEServer	2	0	
+00ADBFE0	Class_00ADC018	00ADBF00	cGZWinIMEServer	2	0	
+00ADC018	Class_00ADC018	00ADBF38	cGZWinIMEServer	2	0	
+00ADC128	cGZWinCtrlMgr	00ADC078	Class_00ADC078	0	1	ctor-order
+00ADC1D4	cGZWinCtrlMgr	00ACF1B4	Class_00ACF1CC	2	0	
+00ADC1EC	cGZWinCtrlMgr	00A93658	cRZSystemService	1	0	
+00ADC220	cGZWinCOMDirector	00ACE6C8	Class_00ACE6F8	1	0	
+00ADC250	cGZWinCOMDirector	00ACE6F8	Class_00ACE6F8	1	0	
+00ADC330	cGZWinGenTitleBar	00ADC294	Class_00ADC294	0	1	ctor-order
+00ADC348	cGZWinGenTitleBar	00AE2050	cGZWinFlatRect	2	0	
+00ADC398	cGZWinGenTitleBar	00AE20A0	cGZWinFlatRect	2	0	
+00ADC5F8	cGZWinGen	00ADC2B0	cIGZWinGen	0	1	ctor-order
+00ADC678	cGZWinGen	00ADC8D8	cGZWin	2	0	
+00ADCB38	cGZFadeTmpWin	00ADC8D8	cGZWin	1	0	
+00ADCF30	cGZWinFileBrowser	00ADC8D8	cGZWin	2	0	
+00ADD190	cGZWinFileBrowser	00ADCDC8	cIGZWinFileBrowser	0	1	length
+00ADD578	cGZWinGrid	00ADD348	cIGZWinGrid	0	1	length
+00ADD7B0	cGZWinGrid	00ADC8D8	cGZWin	2	0	
+00ADDAF0	cGZWinBtn	00ADC8D8	cGZWin	2	0	
+00ADDD50	cGZWinBtn	00ADDA20	cIGZWinBtn	0	1	length
+00ADDE3C	Class_00ADDE3C	00ADDE30	Class_00ADDE30	0	1	dtor
+00ADE188	cGZGraph	00ADC8D8	cGZWin	2	0	
+00ADE450	cGZGraph	00ADDFF8	Class_00ADDFF8	0	1	ctor-order
+00ADE540	MiscGraphTextInfo	00ADDE30	Class_00ADDE30	0	1	dtor
+00ADE568	cGZBarGraph	00ADE450	cGZGraph	2	0	
+00ADE648	cGZBarGraph	00ADE188	cGZGraph	2	0	
+00ADE910	cGZBarGraph	00ADDE50	Class_00ADDE50	0	1	ctor-order
+00ADE9B0	cGZScatterGraph	00ADE450	cGZGraph	2	0	
+00ADEA90	cGZScatterGraph	00ADE188	cGZGraph	2	0	
+00ADED58	cGZScatterGraph	00ADDEF0	Class_00ADDEF0	0	1	ctor-order
+00ADEDE0	cGZPieGraph	00ADE450	cGZGraph	2	0	
+00ADEEC0	cGZPieGraph	00ADE188	cGZGraph	2	0	
+00ADF188	cGZPieGraph	00ADDF78	Class_00ADDF78	0	1	ctor-order
+00ADF208	cGZLineGraph	00ADE450	cGZGraph	2	0	
+00ADF2E8	cGZLineGraph	00ADE188	cGZGraph	2	0	
+00ADF5B0	cGZLineGraph	00ADE0F0	Class_00ADE0F0	0	1	ctor-order
+00ADF66C	cGZWinBMP	00ADF63C	Class_00ADF63C	0	1	ctor-order
+00ADF6A0	cGZWinBMP	00ADC8D8	cGZWin	2	0	
+00ADFA68	cGZWinTextEdit	00ADF900	cIGZWinTextEdit	0	1	ctor-order
+00ADFBD0	cGZWinTextEdit	00ADC8D8	cGZWin	2	0	
+00ADFEB8	cGZWinText	00ADC8D8	cGZWin	2	0	
+00AE0118	cGZWinText	00ADFE40	Class_00ADFE40	0	1	ctor-order
+00AE01E8	cGZWinGenDlg	00AE0190	Class_00AE0190	0	1	ctor-order
+00AE0240	cGZWinGenDlg	00ADC8D8	cGZWin	2	0	
+00AE049C	cGZWinSlider	00AE074C	cIGZWinSlider	0	1	ctor-order
+00AE04D8	cGZWinSlider	00ADC8D8	cGZWin	2	0	
+00AE0788	cGZWinScrollbar	00AE0AB0	cIGZWinScrollbar	0	1	ctor-order
+00AE07D8	cGZWinScrollbar	00AE049C	cGZWinSlider	2	0	
+00AE0810	cGZWinScrollbar	00AE04D8	cGZWinSlider	2	0	
+00AE0B90	cGZWinSpinner	00ADC8D8	cGZWin	2	0	
+00AE0DF0	cGZWinSpinner	00AE0B00	cIGZWinSpinner	0	1	ctor-order
+00AE0F18	cGZWinLineInput	00AE0E80	cIGZWinLineInput	0	1	ctor-order
+00AE0FB0	cGZWinLineInput	00ADC8D8	cGZWin	2	0	
+00AE1288	cGZWinOptGrp	00AE1210	cIGZWinOptGrp	0	1	ctor-order
+00AE1300	cGZWinOptGrp	00ADC8D8	cGZWin	2	0	
+00AE1678	cGZWinListBox	00AE1560	Class_00AE1560	0	1	ctor-order
+00AE1780	cGZWinListBox	00ADC8D8	cGZWin	2	0	
+00AE1A78	cGZWinOutline	00AE1A28	cIGZWinOutline	0	1	ctor-order
+00AE1AC8	cGZWinOutline	00ADC8D8	cGZWin	2	0	
+00AE1D60	cGZWinDragAndDropManager	00ADC8D8	cGZWin	2	0	
+00AE1FBC	cGZWinDragAndDropManager	00ACF1B4	Class_00ACF1CC	2	0	
+00AE1FD4	cGZWinDragAndDropManager	00A93658	cRZSystemService	1	0	
+00AE2008	cGZWinDragAndDropManager	00A86864	cIGZWinMessageFilter	0	1	ctor-order
+00AE2018	cGZWinDragAndDropManager	00AE1D24	cIGZWinDragAndDropManager	0	1	ctor-order
+00AE2050	cGZWinFlatRect	00AE2300	Class_00AE2300	0	1	ctor-order
+00AE20A0	cGZWinFlatRect	00ADC8D8	cGZWin	2	0	
+00AE2398	cGZWinDlg	00ADC8D8	cGZWin	2	0	
+00AE25F4	cGZWinDlg	00AE2350	Class_00AE2350	0	1	ctor-order
+00AE2604	cGZWinMsgBox	00AE2360	Class_00AE2360	0	1	ctor-order
+00AE2638	cGZWinMsgBox	00AE25F4	cGZWinDlg	2	0	
+00AE2648	cGZWinMsgBox	00AE2398	cGZWinDlg	2	0	
+00AE2970	cGZWinCombo	00ADC8D8	cGZWin	2	0	
+00AE2BE8	cGZWinCombo	00AE28C8	Class_00AE28C8	0	1	ctor-order
+00AE2C90	cGZWinTreeViewDrag	00ADC8D8	cGZWin	1	0	
+00AE2FE0	cGZWinTreeView	00ADC8D8	cGZWin	2	0	
+00AE3240	cGZWinTreeView	00AE2EF0	cIGZWinTreeView	0	1	ctor-order
+00AE3420	cGZWinPieMenu	00AE3338	Class_00AE3338	0	1	ctor-order
+00AE3508	cGZWinPieMenu	00ADC8D8	cGZWin	2	0	
+00AE37E8	cGZWinTextTicker	00ADC8D8	cGZWin	2	0	
+00AE3A44	cGZWinTextTicker	00AE37B4	cIGZWinTextTicker	0	1	length
+00AE3AF4	cGZWinFolderRow	00AE3A84	Class_00AE3A84	0	1	ctor-order
+00AE3B28	cGZWinFolderRow	00ADC8D8	cGZWin	1	0	
+00AE3D88	cGZWinFolders	00ADC8D8	cGZWin	1	0	
+00AE3FE4	cGZWinFolders	00AE3AB8	cIGZWinFolders	0	1	ctor-order
+00AE4088	cGZWinScrollbar2	00AE4020	Class_00AE4020	0	1	ctor-order
+00AE40F0	cGZWinScrollbar2	00ADC8D8	cGZWin	2	0	
+00AE4380	cGZWinToolTip	00AE4368	Class_00AE4368	0	1	ctor-order
+00AE4398	cGZWinToolTip	00ADC8D8	cGZWin	2	0	
+00AE45FC	Class_00AE4628	00ACE6C8	Class_00ACE6F8	1	0	
+00AE4628	Class_00AE4628	00ACE6F8	Class_00ACE6F8	1	0	
+00AE469C	cGZWinMgrW32	00AE48C0	cGZWinMgrBase	2	0	
+00AE46B4	cGZWinMgrW32	00AE48D8	cGZWinMgrBase	2	0	
+00AE46E8	cGZWinMgrW32	00AE4910	cGZWinMgrBase	2	0	
+00AE48C0	cGZWinMgrBase	00ACF1B4	Class_00ACF1CC	2	0	
+00AE48D8	cGZWinMgrBase	00A93658	cRZSystemService	1	0	
+00AE4910	cGZWinMgrBase	00AE47E8	Class_00AE47E8	0	1	length
+00AE4A14	_STL::__Named_exception	00AE67C0	exception	7	0	
+00AE4A20	_STL::logic_error	00AE4A14	_STL::__Named_exception	1	3	ctor-order
+00AE4A2C	_STL::length_error	00AE4A20	_STL::logic_error	1	1	ctor-order
+00AE4A38	_STL::out_of_range	00AE4A20	_STL::logic_error	1	1	ctor-order
+00AE4A58	?$numpunct@G@_STL	00AE4A44	_STL::locale::facet	1	0	
+00AE4B6C	?$codecvt@DDH@_STL	00AE4A44	_STL::locale::facet	1	0	
+00AE4B90	?$codecvt@GDH@_STL	00AE4A44	_STL::locale::facet	1	0	
+00AE4BB4	?$collate@D@_STL	00AE4A44	_STL::locale::facet	1	0	
+00AE4BC8	?$collate@G@_STL	00AE4A44	_STL::locale::facet	1	0	
+00AE4BDC	?$ctype@G@_STL	00AE4A44	_STL::locale::facet	1	0	
+00AE4C14	?$numpunct@D@_STL	00AE4A44	_STL::locale::facet	1	0	
+00AE4C40	?$time_get@DV?$istreambuf_iterator@DV?$char_traits@D@_STL@@@_STL@@@_STL	00AE4A44	_STL::locale::facet	0	1	dtor
+00AE4C60	?$time_put@DV?$ostreambuf_iterator@DV?$char_traits@D@_STL@@@_STL@@@_STL	00AE4A44	_STL::locale::facet	0	1	dtor
+00AE4C6C	?$time_get@GV?$istreambuf_iterator@GV?$char_traits@G@_STL@@@_STL@@@_STL	00AE4A44	_STL::locale::facet	0	1	dtor
+00AE4C8C	?$time_put@GV?$ostreambuf_iterator@GV?$char_traits@G@_STL@@@_STL@@@_STL	00AE4A44	_STL::locale::facet	0	1	dtor
+00AE4CA4	_STL::ios_base::failure	00AE4A14	_STL::__Named_exception	1	1	ctor-order
+00AE4CC4	?$basic_ios@DV?$char_traits@D@_STL@@@_STL	00AE4CBC	_STL::ios_base	6	0	
+00AE4CCC	?$basic_ios@GV?$char_traits@G@_STL@@@_STL	00AE4CBC	_STL::ios_base	3	0	
+00AE4D6C	?$basic_filebuf@DV?$char_traits@D@_STL@@@_STL	00AE4CE4	?$basic_streambuf@DV?$char_traits@D@_STL@@@_STL	2	0	
+00AE4DA8	?$basic_filebuf@GV?$char_traits@G@_STL@@@_STL	00AE4D28	?$basic_streambuf@GV?$char_traits@G@_STL@@@_STL	0	2	ctor-order
+00AE5404	?$ctype@D@_STL	00AE4A44	_STL::locale::facet	1	0	
+00AE542C	_SgI::stdio_istreambuf	00AE5CF8	_SgI::stdio_streambuf_base	1	0	
+00AE5468	_SgI::stdio_ostreambuf	00AE5CF8	_SgI::stdio_streambuf_base	3	0	
+00AE5BF4	?$moneypunct@D$00@_STL	00AE4A44	_STL::locale::facet	1	0	
+00AE5C20	?$moneypunct@D$0A@@_STL	00AE4A44	_STL::locale::facet	1	0	
+00AE5C4C	?$moneypunct@G$00@_STL	00AE4A44	_STL::locale::facet	1	0	
+00AE5C78	?$moneypunct@G$0A@@_STL	00AE4A44	_STL::locale::facet	1	0	
+00AE5CA8	?$messages@D@_STL	00AE4A44	_STL::locale::facet	1	0	
+00AE5CD4	?$messages@G@_STL	00AE4A44	_STL::locale::facet	1	0	
+00AE5CF8	_SgI::stdio_streambuf_base	00AE4CE4	?$basic_streambuf@DV?$char_traits@D@_STL@@@_STL	2	0	
+00AE67E0	bad_cast	00AE67C0	exception	3	0	

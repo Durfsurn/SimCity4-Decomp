@@ -276,19 +276,61 @@ def cmd_packet(a):
 
 
 def cmd_queues(a):
-    rows = queue_rows(fndb(), excluded())
+    db, ex = fndb(), excluded()
+    rows = queue_rows(db, ex)
     as_json = '--json' in a
     data = [{'queue': n, 'functions': len(rows[n]), 'bytes': sum(s for _, s, _ in rows[n]), 'about': d}
             for n, _, _, _, d in QUEUES]
-    out({'queues': data}, as_json, '\n'.join('%-12s %5d functions %8d B  %s' % (
-        d['queue'], d['functions'], d['bytes'], d['about']) for d in data))
+    lanes = lane_counts(db, ex, rows)
+    out({'queues': data, 'lanes': lanes}, as_json, '\n'.join('%-12s %5d functions %8d B  %s' % (
+        d['queue'], d['functions'], d['bytes'], d['about']) for d in data) + ''.join(
+        '\nlane %-8s%5d functions %8d B  ./sc4 next --lane %s%s' % (
+            l['lane'], l['functions'], l['bytes'], l['lane'], ': ' + l['about'] if l['about'] else '') for l in lanes))
     return OK
 
 
-def lane_info():
-    """VA -> (lane, primary diff kind, diff lines) from the lane tables in work/burn/lane_*.tsv."""
+LANE_ABOUT = {'vslot': 'vtable slots whose sibling overrides are integrated (templates in the packet; work/gx/ctlane.py)'}
+
+
+def lane_extra(db, ex, li, lane, allq):
+    """Members of a lane outside the queues' size windows or regions (the vslot lane lists large rough and
+    framework functions): VA -> (score, size) for near/draft/rough functions that are not excluded."""
+    extra = {}
+    for v, info in li.items():
+        r = db.get(v)
+        if info[0] != lane or v in allq or v in ex or v in PARKED or not r or r.get('kind') != 'code' \
+                or r.get('status') not in ('near', 'draft', 'rough'):
+            continue
+        try:
+            size, score = int(r['size'] or 0), float(r['score'] or 999)
+        except ValueError:
+            continue
+        if not is_fragment(v, size):
+            extra[v] = (score, size)
+    return extra
+
+
+def lane_counts(db, ex, rows):
+    """Functions and bytes `./sc4 next --lane L` can deal now, per lane table work/burn/lane_L.tsv."""
+    import glob
+    allq = {va: (sc, sz) for n in rows for sc, sz, va in rows[n]}
+    out_ = []
+    for p in sorted(glob.glob(os.path.join(WORK, 'burn', 'lane_*.tsv'))):
+        lane = os.path.basename(p)[5:-4]
+        li = lane_info(lane)
+        pool = {v: allq[v] for v in allq if li.get(v, ('',))[0] == lane}
+        pool.update(lane_extra(db, ex, li, lane, allq))
+        out_.append({'lane': lane, 'functions': len(pool), 'bytes': sum(sz for _, sz in pool.values()),
+                     'about': LANE_ABOUT.get(lane, '')})
+    return out_
+
+
+def lane_info(first=None):
+    """VA -> (lane, primary diff kind, diff lines) from the lane tables in work/burn/lane_*.tsv
+    (a VA in several lanes gets the lane named `first`, else the alphabetically first)."""
     info = {}
-    for p in sorted(__import__('glob').glob(os.path.join(WORK, 'burn', 'lane_*.tsv'))):
+    for p in sorted(__import__('glob').glob(os.path.join(WORK, 'burn', 'lane_*.tsv')),
+                    key=lambda p: (os.path.basename(p) != 'lane_%s.tsv' % first, p)):
         lane = os.path.basename(p)[5:-4]
         with open(p, encoding='utf-8', errors='replace') as f:
             for r in csv.DictReader(f, delimiter='\t'):
@@ -314,35 +356,73 @@ def prepare(va, r, slim, packet=True):
             'start_missing': best if best and not os.path.exists(os.path.join(ROOT, best)) else None}
 
 
+def share_order(a, db):
+    """Advisory work sharing between contributors (tools/share.py): a function whose home (rendezvous
+    hash over the handles active in this clone's git history) is another contributor goes to the back of
+    the queue, so two contributors dealing at the same time rarely get the same function. Nothing is
+    withheld: when your share of a queue runs out you get the others'. Returns (reorder function or None,
+    info dict). Off with --no-share or SC4_SHARE=0; handle from --handle, $SC4_HANDLE or git user.name."""
+    if '--no-share' in a or os.environ.get('SC4_SHARE') == '0':
+        return None, {}
+    import share
+    explicit = a[a.index('--handle') + 1] if '--handle' in a and a.index('--handle') + 1 < len(a) else None
+    me = share.my_handle(ROOT, explicit)
+    hs = share.handles_for(ROOT, me) if me else []
+    if not me or len(hs) < 2:
+        return None, {}
+    mf = share.multi_files(db)
+    return (lambda vas: share.prefer(vas, db, me, hs, mf)[0]), {'handle': me, 'active_handles': hs}
+
+
+def stale_hint():
+    """Hint (stderr, never blocks) when this clone has not fetched for a while: functions others
+    finished since then are dealt again (local file times only; no network)."""
+    import time
+    fh = os.path.join(ROOT, '.git', 'FETCH_HEAD')
+    if os.path.isdir(os.path.join(ROOT, '.git')):
+        age = time.time() - os.path.getmtime(fh) if os.path.exists(fh) else None
+        if age is None or age > 2 * 3600:
+            print('hint: no git pull for %s: run `git pull` so `next` skips functions others have finished'
+                  % ('a long time' if age is None else '%d hours' % (age // 3600)), file=sys.stderr)
+
+
 def cmd_next(a):
     """Pick a function (or, with --batch N, N functions) and prepare .local/work/<VA>/.
     --full       full packets (whole original assembly, source block, Ghidra); by default near misses get a
                  short packet: the diff with context, the start-file line range, and ./sc4 asm for the listing
     --batch N    deal N functions at once; writes an index .local/batch_<time>.txt to work through
-    --lane L     only functions of lane L (work/burn/lane_L.tsv: spill, sched, cond, small, stl, mix, regframe),
+    --lane L     only functions of lane L (work/burn/lane_L.tsv: spill, sched, cond, small, stl, mix, regframe,
+                 vslot = vtable-slot siblings of integrated overrides),
                  easiest first; with --batch the index groups them by diff kind
     --from FILE  deal from a list of VAs (first column), in order, skipping ones already dealt
     --include-released  also deal functions released (./sc4 release) or noted (./sc4 note) in the last
-                 12 hours; by default they stay out so `next` does not hand them straight back"""
+                 12 hours; by default they stay out so `next` does not hand them straight back
+    --handle H   your handle for work sharing (default $SC4_HANDLE or git user.name; use your GitHub login):
+                 functions whose home is another recently active contributor are dealt last
+    --no-share   deal without work sharing (also SC4_SHARE=0)"""
     as_json = '--json' in a
     opt = lambda k, d=None: a[a.index(k) + 1] if k in a and a.index(k) + 1 < len(a) else d
     slim, nb = '--full' not in a, int(opt('--batch', 1))
+    stale_hint()
     db = fndb()
     ex = excluded('--include-released' in a)
     rows = queue_rows(db, ex)
+    pref, share_info = share_order(a, db)
+    pref = pref or (lambda vas: vas)
     rnd = random.Random(int(opt('--seed')) if opt('--seed') else None)
-    li = lane_info() if (opt('--lane') or nb > 1) else {}
+    li = lane_info(opt('--lane')) if (opt('--lane') or nb > 1) else {}
     if opt('--from'):
-        cand = [v for v in va_list_ordered(opt('--from')) if v in db and v not in ex][:nb]
+        cand = pref([v for v in va_list_ordered(opt('--from')) if v in db and v not in ex])[:nb]
         name = 'list ' + opt('--from')
     elif opt('--lane'):
         lane = opt('--lane')
         allq = {va: (sc, sz) for n in rows for sc, sz, va in rows[n]}
+        allq.update(lane_extra(db, ex, li, lane, allq))
         pool = sorted((allq[v][0], int(li[v][2] or 99), v) for v in allq if li.get(v, ('',))[0] == lane)
         if not pool:
             out({'next': 'lane %s is empty or unknown' % lane}, as_json, 'Lane %s has nothing left.' % lane)
             return NOTHING
-        cand = [v for _, _, v in pool[:max(POOL, nb)]]
+        cand = pref([v for _, _, v in pool])[:max(POOL, nb)]
         rnd.shuffle(cand)
         cand = sorted(cand[:nb], key=lambda v: (li[v][1], int(db[v]['size'] or 0)))
         name = 'lane ' + lane
@@ -358,7 +438,7 @@ def cmd_next(a):
                 out({'next': 'nothing left to deal'}, as_json, 'Nothing left in any queue.')
                 return NOTHING
             name = rnd.choices(names, weights=[len(rows[n]) for n in names])[0]
-        pool = [va for _, _, va in rows[name][:max(POOL, nb)]]
+        pool = pref([va for _, _, va in rows[name]])[:max(POOL, nb)]
         cand = rnd.sample(pool, min(nb, len(pool)))
     if not cand:
         out({'queue': name, 'next': 'nothing left to deal here, try another queue'}, as_json, '%s is empty.' % name)
@@ -369,6 +449,8 @@ def cmd_next(a):
             + (['--slim'] if slim else []))
     for i in infos:
         i['queue'] = name
+        if share_info:
+            i['share'] = share_info
         if i['va'] in li:
             i['lane'], i['kind'], i['diff_lines'] = li[i['va']]
     chk = lambda i: './sc4 check %s, edit until every function you keep is MATCH, then ./sc4 submit %s %s' % (
@@ -381,7 +463,9 @@ def cmd_next(a):
             'Start file: %s' % (info['start_file'] or (
                 '(the best draft, %s, is not in this checkout: git pull, or write one from the packet)' % info['start_missing']
                 if info.get('start_missing') else '(no draft yet: write one from the packet)')),
-            'Then:       ' + info['next']]))
+            'Then:       ' + info['next']] + (
+            ['Sharing:    dealt as %s among %s (--no-share to turn off)' % (
+                share_info['handle'], ', '.join(share_info['active_handles']))] if share_info else [])))
         return OK
     idx = os.path.join(LOCAL, 'batch_%s_%d.txt' % (__import__('time').strftime('%m%d%H%M%S'), os.getpid()))
     with open(idx, 'w', encoding='utf-8', newline='\n') as f:
@@ -609,6 +693,8 @@ def cmd_check(a):
             d['verdict'] = 'INTEGRATED'
     integ = [d['va'] for d in res if d['verdict'] == 'INTEGRATED']
     matched = [d['va'] for d in res if d['verdict'] == 'MATCH']
+    # (the checker's TAKEN line of an integrated function is context, not a build error)
+    errors = [e for e in errors if not (e.startswith('TAKEN') and any(v in e for v in integ))]
     code = OK if res and len(matched) + len(integ) == len(res) and not errors else (
         BUILD_ERR if errors or not res else FAILED)
     if matched:
@@ -617,6 +703,11 @@ def cmd_check(a):
             hint += '  (try it without --merge first; --merge if submit says it needs the integrated code in this file)'
     else:
         hint = 'keep editing; read docs/agent-guide.md for the matching levers'
+        dirty_integ = [v for v in integ if integrated_source_of(v) and source_is_dirty(integrated_source_of(v))]
+        if dirty_integ and len(integ) == len(res):
+            hint = ('./sc4 submit %s %s  (replaces the volatile/__asm source if this file MATCHes in its place; '
+                    'the TAKEN verdict only says the VA is integrated, submit runs the real check)' % (
+                        files[0], ' '.join(dirty_integ)))
     if any(d['verdict'] == 'UNPLACED' for d in res):
         # same code bytes, but a referenced COMDAT (string literal, float constant, vtable) differs
         # from the original's: tools/check.py names it
@@ -658,8 +749,16 @@ def cmd_check(a):
                 lines.append('   rel 0 but the bytes differ (jump targets or constants):')
                 lines += ['   ' + x for x in d['byte_diffs']]
         elif d['verdict'] == 'INTEGRATED':
-            lines.append('%s %5d B already integrated (context in this file; do not list it in submit)' % (
-                d['va'], d['size']))
+            own = integrated_source_of(d['va'])
+            if own and source_is_dirty(own) and not matched:
+                d['integrated_from'] = own
+                lines.append('%s %5d B already integrated, from a source that uses volatile/__asm/_emit (%s): '
+                             'if this file is clean, `./sc4 submit %s %s` files it as a replacement (submit '
+                             'checks that it MATCHes in place of that source)' % (d['va'], d['size'], own,
+                                                                                 files[0], d['va']))
+            else:
+                lines.append('%s %5d B already integrated (context in this file; do not list it in submit)' % (
+                    d['va'], d['size']))
         else:
             lines.append('%s %5d B %s (was %s)' % (d['va'], d['size'], d['verdict'], d['was']))
     if not res:
@@ -722,6 +821,15 @@ def submit_merge(src, vas, meta, as_json):
 BANNED_RE = r'\b(volatile|__asm|_emit)\b'
 
 
+def source_is_dirty(owner):
+    """True when the integrated source reconstruction/<owner> uses volatile, __asm or _emit (outside
+    comments): a clean match of its functions may replace it."""
+    p = os.path.join(ROOT, 'reconstruction', owner)
+    if not os.path.exists(p):
+        return False
+    return bool(re.search(BANNED_RE, strip_comments(open(p, encoding='utf-8', errors='replace').read())))
+
+
 def submit_replace(src, vas, opts, as_json):
     """--replaces-volatile: a clean match for functions whose integrated source uses volatile, __asm or
     _emit. Accepted only when that source really does, and when this file matches every function
@@ -729,15 +837,18 @@ def submit_replace(src, vas, opts, as_json):
     `// replaces: src/...` line; ./sc4 integrate queues it as "dec/x.cpp:!Old.cpp" (intq2 replace)."""
     owners = {v: integrated_source_of(v) for v in vas}
     if not all(owners.values()) or len(set(owners.values())) != 1:
-        out({'error': 'not one integrated source', 'owners': owners}, as_json,
-            '--replaces-volatile: every listed VA must be integrated, from one source file; found %s'
-            % ', '.join('%s: %s' % kv for kv in sorted(owners.items())))
+        hint = 'list only VAs that are integrated (decompiled.txt names their src/ file), one source per file'
+        out({'error': 'not one integrated source', 'owners': owners, 'next': hint}, as_json,
+            '--replaces-volatile: every listed VA must be integrated, from one source file; found %s\nnext: %s'
+            % (', '.join('%s: %s' % kv for kv in sorted(owners.items())), hint))
         return FAILED
     owner = owners[vas[0]]
     old = open(os.path.join(ROOT, 'reconstruction', owner), encoding='utf-8', errors='replace').read()
     if not re.search(BANNED_RE, strip_comments(old)):
-        out({'error': 'integrated source is clean', 'source': owner}, as_json,
-            'Not accepted: reconstruction/%s uses no volatile/__asm/_emit; nothing to replace.' % owner)
+        hint = 'nothing to do for these VAs: git pull, then ./sc4 next --json for another function'
+        out({'error': 'integrated source is clean', 'source': owner, 'next': hint}, as_json,
+            'Not accepted: reconstruction/%s uses no volatile/__asm/_emit; nothing to replace.\nnext: %s'
+            % (owner, hint))
         return FAILED
     body = open(os.path.join(ROOT, src) if not os.path.isabs(src) else src, encoding='utf-8', errors='replace').read()
     if re.search(BANNED_RE, strip_comments(body)):
@@ -754,7 +865,8 @@ def submit_replace(src, vas, opts, as_json):
         return FAILED
     dst = 'submissions/match/%s.cpp' % vas[0]
     if os.path.exists(os.path.join(ROOT, dst)):
-        print('%s exists already' % dst)
+        hint = 'a submission for %s is already waiting (%s): git pull, or remove yours if it is stale' % (vas[0], dst)
+        out({'error': 'exists', 'file': dst, 'next': hint}, as_json, '%s exists already\nnext: %s' % (dst, hint))
         return FAILED
     os.makedirs(os.path.join(SUBM, 'match'), exist_ok=True)
     shutil.copyfile(os.path.join(ROOT, src) if not os.path.isabs(src) else src, os.path.join(ROOT, dst))
@@ -772,13 +884,18 @@ def submit_replace(src, vas, opts, as_json):
     if why or opts.get('--dry-run'):
         os.remove(os.path.join(ROOT, dst))
     if why:
-        out({'error': 'would not integrate', 'detail': why}, as_json, 'Would not replace %s: %s' % (owner, why))
+        hint = ('check it as a replacement: sh tools/dec.sh %s --src %s (every function must MATCH there, '
+                'without TAKEN/DIFF/UNPLACED); see work/intq_%s.log' % (
+                    src, owner, os.path.splitext(os.path.basename(dst))[0]))
+        out({'error': 'would not integrate', 'detail': why, 'next': hint}, as_json,
+            'Would not replace %s: %s\nnext: %s' % (owner, why, hint))
         return FAILED
     meta = '// submitted: %s%s\n// replaces: %s\n// replaces-volatile: %s\n' % (
         opts.get('--author', 'anonymous'), ('; model ' + opts['--model']) if '--model' in opts else '',
         owner, opts['--replaces-volatile'].replace('\n', ' '))
     if opts.get('--dry-run'):
-        out({'dry_run': True, 'kind': 'replace', 'replaces': owner, 'vas': vas}, as_json,
+        out({'dry_run': True, 'kind': 'replace', 'replaces': owner, 'vas': vas,
+             'next': 'run the same submit without --dry-run'}, as_json,
             'dry run: would file %s replacing %s (%s)' % (dst, owner, ' '.join(vas)))
         return OK
     with open(os.path.join(ROOT, dst), 'a', newline='\n') as f:
@@ -806,7 +923,9 @@ def cmd_submit(a):
                                 and the integrator merges it into that source
       --replaces-volatile "<why>"  the listed VAs are integrated, but from a source that uses
                                 volatile/__asm/_emit: a clean match of every function of that
-                                source replaces it (submissions/match/, `// replaces:` line)
+                                source replaces it (submissions/match/, `// replaces:` line);
+                                chosen automatically when every listed VA is integrated from
+                                one such source
       --with-caller <VA>     the listed VAs are file-static helpers (register arguments) that
                                 MATCH while their caller <VA> in the same file does not yet: the
                                 file is filed as an improvement recording the helpers' matches
@@ -844,11 +963,38 @@ def cmd_submit(a):
     done = integrated_vas()
     dropped = [v for v in vas if db.get(v, {}).get('status') == 'covered' or v in done]
     vas = [v for v in vas if v not in dropped]
-    if dropped:
+    # integrated from a source that relies on volatile/__asm/_emit: a clean match of it is a
+    # replacement, not a duplicate (the same route as --replaces-volatile)
+    owners = {v: integrated_source_of(v) for v in dropped}
+    dirty = {o for o in set(owners.values()) if o and source_is_dirty(o)}
+    if dropped and not vas and len(set(owners.values())) == 1 and dirty and not opts.get('--merge'):
+        owner = owners[dropped[0]]
+        if not as_json:
+            print('%s: integrated from reconstruction/%s, which uses volatile/__asm/_emit; a clean match '
+                  'replaces it' % (' '.join(dropped), owner))
+        opts['--replaces-volatile'] = 'clean match of a source that uses volatile/__asm/_emit (%s)' % owner
+        return submit_replace(src, dropped, opts, as_json)
+    if dropped and not as_json:
         print('left out (already integrated): %s' % ' '.join(dropped))
+    if dropped and dirty and not as_json:
+        print('note: %s %s integrated from a source that uses volatile/__asm/_emit (%s). A clean match of '
+              'it is welcome as a replacement: put it (with every other function of that source) in a file '
+              'of its own and submit that file with only those VAs.' % (
+                  ' '.join(v for v in dropped if owners[v] in dirty),
+                  'is' if sum(owners[v] in dirty for v in dropped) == 1 else 'are', ', '.join(sorted(dirty))))
     if not vas:
-        out({'error': 'every listed function is already integrated'}, as_json,
-            'Every listed function is already integrated: nothing to submit.')
+        clean = sorted({o for o in owners.values() if o} - dirty)
+        hint = ('git pull (your checkout may be stale), then ./sc4 next --json for another function; '
+                './sc4 check marks integrated functions as INTEGRATED, list only the others in submit')
+        if len(set(owners.values())) > 1 and dirty:
+            hint = ('the listed VAs come from several integrated sources (%s): submit one file per source '
+                    'that uses volatile, listing every function of that source' % ', '.join(sorted(
+                        {o for o in owners.values() if o})))
+        out({'error': 'every listed function is already integrated', 'integrated_from': owners,
+             'clean_sources': clean, 'next': hint}, as_json,
+            'Every listed function is already integrated%s: nothing to submit.\nnext: %s' % (
+                (' from clean source (%s); a byte-identical rewrite does not replace it' % ', '.join(clean))
+                if clean and not dirty else '', hint))
         return FAILED
     body = open(os.path.join(ROOT, src) if not os.path.isabs(src) else src, encoding='utf-8', errors='replace').read()
     code = strip_comments(body)
@@ -1423,9 +1569,14 @@ def cmd_integrate(a):
     for f in merges:
         text = open(os.path.join(mg, f), encoding='utf-8', errors='replace').read()
         into = re.findall(r'^// merge-into: (\S+)', text, re.M)
+        # only the listed functions come in (a merge file often carries near-miss callers too)
+        mvas = (re.findall(r'^// merge-vas: (.*)$', text, re.M) or [''])[0].split()
         out_file = 'dec/mg%s_%s_m.cpp' % (stamp, os.path.splitext(f)[0])
         r = run([PY, os.path.join(TOOLS, 'tumerge.py'), os.path.basename(into[0]) if into else '?',
-                 'submissions/merge/' + f, '--out', out_file]) if into else None
+                 'submissions/merge/' + f + ('@' + ','.join(mvas) if mvas else ''),
+                 '--out', out_file]) if into else None
+        if (r is None or not re.search(r'^READY', r.stdout, re.M)) and os.path.exists(os.path.join(ROOT, out_file)):
+            os.remove(os.path.join(ROOT, out_file))     # (a failed merge leaves no dec/mg* file behind)
         if r is not None and re.search(r'^READY', r.stdout, re.M):
             merge_lines.append('%s:!%s' % (out_file, os.path.basename(into[0])))
             os.makedirs(os.path.join(ROOT, 'dec'), exist_ok=True)

@@ -35,6 +35,11 @@ during a long one. Functions get integrated all the time; with a stale checkout
   reserves the function it hands out (`./sc4 release <VA>` gives one
   back); run it again only when you want another one; `./sc4 queues` lists the queues and
   `./sc4 next --queue near-small` picks from one.
+- `next` deals from your own share of the functions first (a stable split by contributor
+  handle, computed from the git history, so two contributors rarely get the same function; nothing is
+  withheld, the rest follow). Set `--handle <github login>` or `SC4_HANDLE` if your git `user.name` is not
+  your GitHub login; `--no-share` or `SC4_SHARE=0` turns it off. It also reminds you to `git pull` when
+  your checkout is old.
 - To work several functions in one session, deal them at once:
   `./sc4 next --batch 16 --lane spill --json` (lanes: spill, sched, cond,
   small, stl, mix, regframe; without `--lane` from a queue). It takes about

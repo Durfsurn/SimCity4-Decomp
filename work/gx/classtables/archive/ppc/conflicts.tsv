@@ -1,0 +1,19 @@
+# The PPC match disagrees with a name the model already had; the model's name is kept.
+class	model_name	model_confidence	model_source	ppc_class	score	margin
+00A83B8C	cSC4AdviceNeghborDeal	medium	addresses (medium): mbworth/sc4-region-sync@cc89c9a18fb5	cSC4AdvisorUtility	6.532	15.059
+00A83BE8	Class_00A83BE8			cSC4AdviceNeghborDeal	5.224	9.084
+00A88084	cSC4DefaultViewFilter	medium	addresses (medium): Spamoidutout/SC4DataViewHelper@7e8db5ea51c7	cSC4RealisticOccupantFilter	1.824	4.0
+00A90738	PlaceLotControl	medium	addresses (high): caspervg/sc4-adaptive-lots-dll@09b9c0ff257e	cSC4ViewInputControlPlaceLot	8.138	15.96
+00A92CA8	cSC4ZoneTool	medium	constructor or destructor name	cSC4ViewInputControlZone	11.162	22.169
+00AA2808	Class_00AA2808			cS3DModelInstanceBasic	3.25	1.5
+00AA6988	Class_00AA6988		dropped: PPC RTTI contradicts its inheritance edges	cRZVariant	27.299	10.0
+00AB157C	Class_00AB157C			cSC4LandfillDeveloper	8.667	8.667
+00AB2228	cSC4WaterSimulator	medium	addresses (medium): mbworth/sc4-region-sync@cc89c9a18fb5	cSC4PlumbingSimulator	23.333	128.885
+00AB3830	cSC4LotManager	medium	addresses (medium): Spamoidutout/SC4DataViewHelper@7e8db5ea51c7	cSC4ZoneDeveloper	12.0	12.0
+00ABF210	Class_00ABF210		dropped: PPC RTTI contradicts its inheritance edges	cSC4MadCowPlayerWin	5.058	10.107
+00ACF1CC	Class_00ACF1CC			cRZSystemService	1.122	3.317
+00AD4B48	cFreshDimensionPlayer	medium	DeSCAi4 (Mac RTTI): QueryInterface answers DC1CF595, which only cFreshDimensionPlayer's compares	cFreshPlayer	51.67	105.458
+00AD4CF4	Class_00AD4CF4			cFreshDimensionPlayer	31.518	89.633
+00AD8468	cIGZDBSerialRecordAsIGZFile	high	GZCOM factory registration	cGZDBSerialRecordAsIGZFile	18.851	63.3
+00ADAB84	cGZGraphicSystem_vftable_secondary	medium	addresses (medium): caspervg/sc4-render-services@b4e5493cdd85	cGZGraphicSystemW32	40.164	26.667
+00ADB17C	cGZGraphicSystemW32	low	DeSCAi4 (Mac RTTI): only Mac descendant of its named base whose layout fits	cGZGraphicSystem	29.414	15.334

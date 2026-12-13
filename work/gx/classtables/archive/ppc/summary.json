@@ -1,0 +1,60 @@
+{
+  "agreeing_names": 267,
+  "anchors": 12489,
+  "anchors_after_rounds": 14323,
+  "anchors_index": 11920,
+  "class_picks": 625,
+  "conflicts": 17,
+  "edges": {
+    "agrees": 526,
+    "inverted": 2,
+    "unrelated": 1
+  },
+  "held_out_names": {
+    "high 0.5<=score<2": {
+      "agree": 1,
+      "tested": 1
+    },
+    "high score>=2": {
+      "agree": 144,
+      "tested": 145
+    },
+    "low 0.5<=score<2": {
+      "agree": 4,
+      "tested": 4
+    },
+    "low score>=2": {
+      "agree": 30,
+      "tested": 31
+    },
+    "medium 0.5<=score<2": {
+      "agree": 7,
+      "tested": 8
+    },
+    "medium score<0.5": {
+      "agree": 1,
+      "tested": 1
+    },
+    "medium score>=2": {
+      "agree": 80,
+      "tested": 87
+    }
+  },
+  "held_out_slots": {
+    "aligned right": 4126,
+    "aligned tested": 4262,
+    "anchor right": 2,
+    "anchor tested": 5
+  },
+  "new_names": {
+    "low": 57,
+    "medium": 252
+  },
+  "rounds": 4,
+  "slot_names": 39490,
+  "slot_names_by_evidence": {
+    "aligned": 7421,
+    "anchor": 28299,
+    "pure": 3770
+  }
+}

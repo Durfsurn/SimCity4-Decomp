@@ -16,6 +16,12 @@ rules the project owner has set.
   `near` (rel <= 0.15), `draft` (shape <= 0.10), `rough`, `scaffold`.
 - Remaining game code: about 2,100 near functions (1.27 MB), 1,350 drafts
   (1.12 MB) and 1,060 rough functions (0.40 MB).
+- Class tables (12 Dec 2026): all 2,921 vtables with exact slot counts, base
+  tables, MI subobject offsets and class/method names are in
+  `work/gx/classtables/` (third-party derived, partly GPL-3.0 names; the
+  owner confirmed the licence; attribution in `docs/class-tables.md`).
+  Packets show them; `./sc4 next --lane vslot` deals vtable-slot siblings of
+  integrated overrides.
 
 ## What moves it forward
 

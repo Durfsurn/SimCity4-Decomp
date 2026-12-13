@@ -15010,7 +15010,6 @@
 009DC5E8 12B text  # ?Ctor9DC5E8@SvcBase@@QAEPAU1@XZ  src/o1/cGZWinMgrBase/D37_SvcBase.cpp
 009DAE9F 69 text  # ?Ctor9DAE9F@StrmX@@QAEPAU1@XZ  src/o1/cGZWinMgrBase/D37_SvcBase.cpp
 00921970 E3 text  # ?Ctor@cCheatMgr@@QAEPAV1@XZ  src/o1/cGZCheatCodeManager/D37_CheatMgr.cpp
-0087517F CC text  # ?Ctor@V0@@QAEPAU1@XZ  src/o1/cGZSndSysMac/D37_V0Ctor.cpp
 00995CC2 5F text  # ??0WinC134@@QAE@XZ  src/o1/cGZWinIMEServer/D37_WinCIme.cpp
 008FC6E0 F7 text  # ?ScanDir@cNetCache@@QAE_NXZ  src/o1/NetworkFileCache/D37_NetScan.cpp
 0094C113 31 text  # ?erase@cChildVector@@QAEPAPAVcIGZUnknown@@PAPAV2@0@Z  src/o1/cChildVector/D37_CVec.cpp
@@ -34443,3 +34442,7 @@
 00685AE0 20C text  # ?UpdateKeyList@cSCResourceCatalogView_00685AE0@@QAEXPAUcGZPersistResourceKey@@@Z  src/game/cSCExemplarResourceView/SUB12030113_006695A0_MU.cpp
 00AAB358 11 rdata  # ??_C@_0BB@DAGEBHIN@?$CI0x?$CF08X?0?50x?$CF08X?$CJ?$AA@  src/game/cSCExemplarResourceView/SUB12030113_006695A0_MU.cpp
 00AAB36C 7 rdata  # ??_C@_06IMJBDBNO@0x?$CF08X?$AA@  src/game/cSCExemplarResourceView/SUB12030113_006695A0_MU.cpp
+0087517F CC text  # ??0cSndDriver@@QAE@XZ  src/o1/cGZSndSysMac/D37_V0Ctor.cpp
+00A7F8C0 1C text  # ?Term_00A7F8C0@@YAXXZ  src/eh/_unsorted/I03_00A7F8C0.cpp
+00A7F8E0 1C text  # ?Term_00A7F8E0@@YAXXZ  src/eh/_unsorted/I03_00A7F8E0.cpp
+00A7F960 1C text  # ?Term_00A7F960@@YAXXZ  src/eh/_unsorted/I03_00A7F960.cpp

@@ -1,0 +1,53 @@
+locator	vftable	type_name	offset	bases
+00B00B54	00AE4A14	_STL::__Named_exception	0	exception@0
+00B00BA0	00AE4A20	_STL::logic_error	0	_STL::__Named_exception@0;exception@0
+00B00BF0	00AE4A2C	_STL::length_error	0	_STL::logic_error@0;_STL::__Named_exception@0;exception@0
+00B00C40	00AE4A38	_STL::out_of_range	0	_STL::logic_error@0;_STL::__Named_exception@0;exception@0
+00B00CA0	00AE4A44	_STL::locale::facet	0	_STL::_Refcount_Base@4
+00B00CEC	00AE4A58	?$numpunct@G@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4
+00B00D38	00AE4A74	?$money_get@DV?$istreambuf_iterator@DV?$char_traits@D@_STL@@@_STL@@@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4
+00B00D84	00AE4A84	?$money_put@DV?$ostreambuf_iterator@DV?$char_traits@D@_STL@@@_STL@@@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4
+00B00DD0	00AE4A94	?$num_get@DV?$istreambuf_iterator@DV?$char_traits@D@_STL@@@_STL@@@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4
+00B00E1C	00AE4AC8	?$num_put@DV?$ostreambuf_iterator@DV?$char_traits@D@_STL@@@_STL@@@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4
+00B00E68	00AE4AF0	?$money_get@GV?$istreambuf_iterator@GV?$char_traits@G@_STL@@@_STL@@@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4
+00B00EB4	00AE4B00	?$money_put@GV?$ostreambuf_iterator@GV?$char_traits@G@_STL@@@_STL@@@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4
+00B00F00	00AE4B10	?$num_get@GV?$istreambuf_iterator@GV?$char_traits@G@_STL@@@_STL@@@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4
+00B00F4C	00AE4B44	?$num_put@GV?$ostreambuf_iterator@GV?$char_traits@G@_STL@@@_STL@@@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4
+00B00FB4	00AE4B6C	?$codecvt@DDH@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4;_STL::codecvt_base@12
+00B01004	00AE4B90	?$codecvt@GDH@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4;_STL::codecvt_base@12
+00B01050	00AE4BB4	?$collate@D@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4
+00B0109C	00AE4BC8	?$collate@G@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4
+00B01104	00AE4BDC	?$ctype@G@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4;_STL::ctype_base@12
+00B01150	00AE4C14	?$numpunct@D@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4
+00B01194	00AE4C30	_STL::_Locale_impl	0	
+00B011FC	00AE4C40	?$time_get@DV?$istreambuf_iterator@DV?$char_traits@D@_STL@@@_STL@@@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4;_STL::time_base@12
+00B0124C	00AE4C60	?$time_put@DV?$ostreambuf_iterator@DV?$char_traits@D@_STL@@@_STL@@@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4;_STL::time_base@12
+00B0129C	00AE4C6C	?$time_get@GV?$istreambuf_iterator@GV?$char_traits@G@_STL@@@_STL@@@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4;_STL::time_base@12
+00B012EC	00AE4C8C	?$time_put@GV?$ostreambuf_iterator@GV?$char_traits@G@_STL@@@_STL@@@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4;_STL::time_base@12
+00B01338	00AE4CA4	_STL::ios_base::failure	0	_STL::__Named_exception@0;exception@0
+00B0137C	00AE4CBC	_STL::ios_base	0	
+00B013C4	00AE4CC4	?$basic_ios@DV?$char_traits@D@_STL@@@_STL	0	_STL::ios_base@0
+00B0140C	00AE4CCC	?$basic_ios@GV?$char_traits@G@_STL@@@_STL	0	_STL::ios_base@0
+00B01488	00AE4CD4	?$basic_istream@DV?$char_traits@D@_STL@@@_STL	8	?$basic_ios@DV?$char_traits@D@_STL@@@_STL@0;_STL::ios_base@0
+00B014EC	00AE4CDC	?$basic_istream@GV?$char_traits@G@_STL@@@_STL	8	?$basic_ios@GV?$char_traits@G@_STL@@@_STL@0;_STL::ios_base@0
+00B01530	00AE4CE4	?$basic_streambuf@DV?$char_traits@D@_STL@@@_STL	0	
+00B0157C	00AE4D20	?$basic_ostream@DV?$char_traits@D@_STL@@@_STL	4	?$basic_ios@DV?$char_traits@D@_STL@@@_STL@0;_STL::ios_base@0
+00B015C0	00AE4D28	?$basic_streambuf@GV?$char_traits@G@_STL@@@_STL	0	
+00B0160C	00AE4D64	?$basic_ostream@GV?$char_traits@G@_STL@@@_STL	4	?$basic_ios@GV?$char_traits@G@_STL@@@_STL@0;_STL::ios_base@0
+00B01654	00AE4D6C	?$basic_filebuf@DV?$char_traits@D@_STL@@@_STL	0	?$basic_streambuf@DV?$char_traits@D@_STL@@@_STL@0
+00B0169C	00AE4DA8	?$basic_filebuf@GV?$char_traits@G@_STL@@@_STL	0	?$basic_streambuf@GV?$char_traits@G@_STL@@@_STL@0
+00B016EC	00AE4DE4	?$basic_ofstream@DV?$char_traits@D@_STL@@@_STL	184	?$basic_ostream@DV?$char_traits@D@_STL@@@_STL@0;?$basic_ios@DV?$char_traits@D@_STL@@@_STL@0;_STL::ios_base@0
+00B0173C	00AE5404	?$ctype@D@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4;_STL::ctype_base@12
+00B017A0	00AE542C	_SgI::stdio_istreambuf	0	_SgI::stdio_streambuf_base@0;?$basic_streambuf@DV?$char_traits@D@_STL@@@_STL@0
+00B017EC	00AE5468	_SgI::stdio_ostreambuf	0	_SgI::stdio_streambuf_base@0;?$basic_streambuf@DV?$char_traits@D@_STL@@@_STL@0
+00B01854	00AE5BF4	?$moneypunct@D$00@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4;_STL::money_base@12
+00B018A4	00AE5C20	?$moneypunct@D$0A@@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4;_STL::money_base@12
+00B018F4	00AE5C4C	?$moneypunct@G$00@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4;_STL::money_base@12
+00B01944	00AE5C78	?$moneypunct@G$0A@@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4;_STL::money_base@12
+00B019AC	00AE5CA8	?$messages@D@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4;_STL::messages_base@12
+00B019F0	00AE5CBC	_STL::_Messages	0	
+00B01A40	00AE5CD4	?$messages@G@_STL	0	_STL::locale::facet@0;_STL::_Refcount_Base@4;_STL::messages_base@12
+00B01A70	00AE5CF8	_SgI::stdio_streambuf_base	0	?$basic_streambuf@DV?$char_traits@D@_STL@@@_STL@0
+00B01AB4	00AE6370	type_info	0	
+00B01AE0	00AE67C0	exception	0	
+00B01B28	00AE67E0	bad_cast	0	exception@0

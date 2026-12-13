@@ -1,0 +1,1621 @@
+# Classes of the Mac 1.2.1 build and their direct bases in declaration order, from its Itanium RTTI as recorded by DeSCAi4 06656b1c (notes/class_bases.json). Names are facts of the original program.
+class	bases	clsid	qi_ids
+(anonymous namespace)::ReadIntersectionEntries(cRZString const&, cRZString const&, void*)::CheckTypeParser	(anonymous namespace)::cParser		
+(anonymous namespace)::cAtLeastCommand	nSCRes::cSimpleCommandT<cSC4RuleParser>		
+(anonymous namespace)::cAtMostCommand	nSCRes::cSimpleCommandT<cSC4RuleParser>		
+(anonymous namespace)::cBridgeSpecializationParser	(anonymous namespace)::cParser		
+(anonymous namespace)::cBrushIDCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cCameraParamsCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cCardCommand	nSCRes::cSimpleCommandT<cSC4RuleParser>		
+(anonymous namespace)::cDecalAlphaCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cDecalAspectCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cDecalColorCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cDecalEffectCommand	nSCRes::cBlockCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cDecalLifeCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cDecalRotateCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cDecalSizeCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cDecalTextureCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cDestroyBuildingFilter	cISC4OccupantFilter;cRZUnknown		
+(anonymous namespace)::cDynamicParticleEffectBaseCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cDynamicParticleEffectCommand	nSCRes::cBlockCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cDynamicParticleFrictionCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cDynamicParticleMassCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cDynamicParticleModelCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cEffectGroupIDCommand	nSCRes::cBlockCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cEffectGroupIDInstanceCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cEffectIDCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cEffectRemapCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cEffectsResourceCommand	nSCRes::cBlockCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cGroupAttractorCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cGroupBrushCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cGroupCameraCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cGroupChainCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cGroupDecalCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cGroupDynamicParticleCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cGroupEffectCommand	nSCRes::cBlockCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cGroupFlashCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cGroupGroupCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cGroupParticlesCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cGroupScrubberCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cGroupSelectCommand	nSCRes::cBlockCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cGroupSequenceCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cGroupShakeCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cGroupSoundCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cGroupSystemSequenceCommand	nSCRes::cBlockCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cGroupTintCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cHasCommand	nSCRes::cSimpleCommandT<cSC4RuleParser>		
+(anonymous namespace)::cHasNoCommand	nSCRes::cSimpleCommandT<cSC4RuleParser>		
+(anonymous namespace)::cLightColorCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cLightEffectCommand	nSCRes::cBlockCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cLightLengthCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cLightStrengthCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cLoadResourceCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cMessageTriggerCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cModelIDCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cOptionCommand	nSCRes::cSimpleCommandT<cSC4RuleParser>		
+(anonymous namespace)::cOptionGroupCommand	nSCRes::cBlockCommandT<cSC4RuleParser>		
+(anonymous namespace)::cOptionGroupOptionCommand	nSCRes::cSimpleCommandT<cSC4RuleParser>		
+(anonymous namespace)::cOptionGroupPropertyCommand	nSCRes::cSimpleCommandT<cSC4RuleParser>		
+(anonymous namespace)::cParser			
+(anonymous namespace)::cParticleAlignmentCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleAlphaCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleAspectCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleCollisionCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleColorCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleEffectBaseCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleEffectCommand	nSCRes::cBlockCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleEmitCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleForceCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleInjectCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleLifeCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleMaintainCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleModelCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleRandomWalkCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleRateCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleRotateCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleSizeCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleSourceCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleStretchCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleTerrainRepelCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleTextureCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleTimedEffectCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleWarpCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cParticleZoomCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cPropertyCommand	nSCRes::cSimpleCommandT<cSC4RuleParser>		
+(anonymous namespace)::cRenderPropCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cRuleCommand	nSCRes::cBlockCommandT<cSC4RuleParser>		
+(anonymous namespace)::cScrubberFilter	cISC4OccupantFilter;cRZUnknown		
+(anonymous namespace)::cSequenceEffectCommand	nSCRes::cBlockCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cSequencePlayCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cSequenceWaitCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cShakeAmplitudeCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cShakeAspectCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cShakeBaseTableCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cShakeEffectCommand	nSCRes::cBlockCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cShakeFrequencyCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cShakeLengthCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cSoundIDCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cStringMatchCommand	nSCRes::cSimpleCommandT<cSC4RuleParser>		
+(anonymous namespace)::cStringNotMatchCommand	nSCRes::cSimpleCommandT<cSC4RuleParser>		
+(anonymous namespace)::cTestEffectCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cTextureIDCommand	nSCRes::cSimpleCommandT<cSC4EffectsParser>		
+(anonymous namespace)::cVendorCommand	nSCRes::cBlockCommandT<cSC4RuleParser>		
+AnyBoolean	cGZAny<AnyBoolean>		
+AnyFloat32	cGZAny<AnyFloat32>		
+AnySint32	cGZAny<AnySint32>		
+AnyString	cGZAny<AnyString>		
+AnyUint32	cGZAny<AnyUint32>		
+CClientArray			
+CColorArray	CClientArray		
+CDirect3D7	IDirect3D7		
+CDirect3DDevice7	IDirect3DDevice7		
+CDirect3DVertexBuffer7	IDirect3DVertexBuffer7		
+CDirectDraw7	IDirectDraw7		
+CDirectDrawSurface7	IDirectDrawSurface7		
+CTextureCoordArray	CClientArray		
+CVertexArray	CClientArray		
+DynamicGraphObject			
+GZSndSysMacCOMDirector	cRZCOMDllDirector		
+IDirect3D7	IUnknown		
+IDirect3DDevice7	IUnknown		
+IDirect3DVertexBuffer7	IUnknown		
+IDirectDraw7	IUnknown		
+IDirectDrawSurface7	IUnknown		
+IDirectSound	IUnknown		
+IDirectSound3DBuffer	IUnknown		
+IDirectSound3DBuffer_Mac	IDirectSound3DBuffer		
+IDirectSound3DListener	IUnknown		
+IDirectSound3DListener_Mac	IDirectSound3DListener		
+IDirectSoundBuffer	IUnknown		
+IDirectSoundBuffer8	IDirectSoundBuffer		
+IDirectSoundBuffer_Mac	IDirectSoundBuffer8;IUnknown_Mac		
+IDirectSound_Mac	IDirectSound;IUnknown_Mac		
+IUnknown			
+IUnknown_Mac	IUnknown		
+MiscGraphArrow	DynamicGraphObject		
+MiscGraphLine	DynamicGraphObject		
+MiscGraphPicture	DynamicGraphObject		
+MiscGraphRect	DynamicGraphObject		
+MiscGraphTextInfo	DynamicGraphObject		
+SC43DGridElement	SC4GridElement		
+SC4GridElement			
+SC4MarkedCellView	cSC4ViewObject3D		
+SC4PathInfoView	cSC4ViewObject3D		
+SC4TrainJunctionView	cSC4ViewObject3D		
+cADVString	cSLString		
+cAmbienceCellFilter			4A40074C;CA400757
+cAmbienceCellFilterIsAbandoned	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsAgriculture	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsAirport	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsBuilding	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsCommercial	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsContruction	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsDistressed	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsEmpty	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsHighCrime	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsHighDesirability	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsHighGrowthStage	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsHighWealth	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsHighway	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsIndustrial	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsIndustrialClean	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsIndustrialDirty	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsLandfill	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsLowCrime	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsLowDesirability	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsLowGrowthStage	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsLowWealth	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsMediumCrime	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsMediumDesirability	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsMediumGrowthStage	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsMediumWealth	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsPipe	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsRail	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsResidential	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsRoad	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsSeaport	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsSpaceport	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsStreet	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsSubway	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsUnzoned	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsWater	cISC4AmbienceCellFilter		
+cAmbienceCellFilterIsZoo	cISC4AmbienceCellFilter		
+cAmbienceFilterIsAlways	cISC4AmbienceHandleFilter		
+cAmbienceFilterIsDay	cISC4AmbienceHandleFilter		
+cAmbienceFilterIsDrivingMode	cISC4AmbienceHandleFilter		
+cAmbienceFilterIsNight	cISC4AmbienceHandleFilter		
+cAmbienceFilterIsPipeView	cISC4AmbienceHandleFilter		
+cAmbienceFilterIsSimSpeedFast	cISC4AmbienceHandleFilter		
+cAmbienceFilterIsSimSpeedMedium	cISC4AmbienceHandleFilter		
+cAmbienceFilterIsSimSpeedPaused	cISC4AmbienceHandleFilter		
+cAmbienceFilterIsSimSpeedSlow	cISC4AmbienceHandleFilter		
+cAmbienceFilterIsSubwayView	cISC4AmbienceHandleFilter		
+cAmbienceFilterIsSurfaceView	cISC4AmbienceHandleFilter		
+cAmbienceFilterIsZoom1	cISC4AmbienceHandleFilter		
+cAmbienceFilterIsZoom2	cISC4AmbienceHandleFilter		
+cAmbienceFilterIsZoom3	cISC4AmbienceHandleFilter		
+cAmbienceFilterIsZoom4	cISC4AmbienceHandleFilter		
+cAmbienceFilterIsZoom5	cISC4AmbienceHandleFilter		
+cAmbienceOccupantFilter			4A40074C;CA400753
+cAmbienceOccupantFilterIsAbandoned	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsAgriculture	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsBuilding	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsBus	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsCheapVehicle	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsCivillianVehicle	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsCommercial	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsConstructionVehicle	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsDistressed	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsEmergencyVehicle	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsFarmVehicle	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsGarbageTruck	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsHighWealth	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsIndustrialClean	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsIndustrialDirty	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsLandfill	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsLowWealth	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsMediumWealth	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsMovingVan	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsMySim	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsNature	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsOnFire	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsPowered	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsResidential	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsRichVehicle	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsSoccerMom	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsTaxi	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsTraffic	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsTrain	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsTvReporter	cISC4AmbienceOccupantFilter		
+cAmbienceOccupantFilterIsVehicle	cISC4AmbienceOccupantFilter		
+cAutomataOccupantFilter	cSC4OccupantFilter		
+cCompletionObj	cIGZSndCompletionFunctionObject		
+cFontCOMDirector	cRZCOMDllDirector		
+cFreshCell	cIFreshCell		1DD9C9DE
+cFreshCellPlayer	cIFreshCellPlayer;cGZFileNameToResKeyConverterDefault		5DD9D787
+cFreshDimensionPlayer	cIFreshDimensionPlayer;cIFreshPlayer;cIGZSndUpdateTarget		DC1CF595;DDDA72F1
+cFreshPlayer	cIFreshPlayer;cIGZSndUpdateTarget		
+cFreshScore	cIFreshScore		
+cFreshnessCOMDirector	cRZCOMDllDirector		
+cGDriver		BADB6906	09CD86F9;669565FE;87E2B87D;A4554849;E69BFE2A
+cGDriverBase		00000000	
+cGXCOMDirector	cRZCOMDllDirector		
+cGZAllocatorService	cIGZAllocatorService;cRZSystemService		
+cGZAlphaBlt	cRZSystemService;cIGZAlphaBlt		287FB697;E3260321
+cGZAny<AnyBoolean>	cIGZAny		
+cGZAny<AnyFloat32>	cIGZAny		
+cGZAny<AnySint32>	cIGZAny		
+cGZAny<AnyString>	cIGZAny		
+cGZAny<AnyUint32>	cIGZAny		
+cGZApp	cRZSystemService;cIGZApp		00000066;287FB697
+cGZArray<cIGZScriptableControl*>			
+cGZBarGraph	cGZGraph;cIGZBarGraph		02CF2351;22CF2351
+cGZBuffer	cIGZBuffer;cIGZBufferShader		20732180;86D72B57
+cGZBufferFontRenderer	cIGZFontRenderer		A8BC2A75
+cGZBufferResource	cGZPersistResource;cIGZBufferResource		
+cGZBufferResourceFactory	cGZPersistResourceFactory;cIGZBufferResourceFactory		A2C72982
+cGZBufferSimGLCache	cIGZBufferHardwareCache;cIGZBufferSimGLCache;cRZRefCount		EB4D101F;FA59F7B9
+cGZCOM	cIGZCOM;cRZThreadSafeObject;cRZSystemService		4241330D
+cGZCOMDirector	cRZCOMDllDirector		
+cGZCOMLibrary	cIGZCOMLibrary		
+cGZCanvasMessage	cIGZCanvasMessage		
+cGZCanvasW32	cIGZCanvas;cIGZCanvasW32;cIGZCanvasMessaging;cIGZMessageTarget;cIGZMessageTarget2;cRZSystemService		66B217A1
+cGZCheatCodeManager	cIGZCheatCodeManager;cRZSystemService		
+cGZClipboardManager	cIGZClipboardManager;cRZSystemService		07EC0010
+cGZClipboardManagerClipboard	cIGZClipboard		
+cGZClipboardManagerClipboardData	cIGZClipboardData		
+cGZCommandParameterSet	cIGZCommandParameterSet		4B8C39E5
+cGZCommandServer	cIGZCommandServer;cRZSystemService		CB90253A;CB90253B
+cGZCommandSystemSupport	cIGZMessageTarget2		
+cGZDBReadRecordPackedFile	cGZDBRecordPackedFile		
+cGZDBReadRecordRAM	cGZDBRecordPackedFile		
+cGZDBRecordBitmapRes	cGZPersistDBSerialRecord		
+cGZDBRecordPackedFile	cGZPersistDBSerialRecord		
+cGZDBSDFRecord	cIGZPersistDBSDFRecord;cGZPersistDBSerialRecord		856C8D04
+cGZDBSegmentDirectoryFiles	cIGZPersistDBSegmentDirectoryFiles;cGZPersistDBSegment		856C8CF7
+cGZDBSegmentPackedFile	cIGZDBSegmentPackedFile;cGZPersistDBSegment		286D4A6A
+cGZDBSerialRecordAsIGZFile	cIGZDBSerialRecordAsIGZFile;cIGZFile		
+cGZDBWriteRecordPackedFile	cGZDBRecordPackedFile		
+cGZDate	cRZDate;cIGZDate		43378255
+cGZDefaultAllocator	cIGZAllocator		
+cGZDrawCOMDirector	cRZCOMDllDirector		
+cGZDrawContext	cIGZDrawContext		
+cGZDrawContextAsBuffer	cIGZBuffer;cRZRefCount;cIGZDrawContextAsBuffer		20732180;AB300B2B
+cGZDrawContextRenderToBuffer	cIGZDrawContextEngine		2AE78A07
+cGZDrawContextRenderToBufferFactory	cIGZDrawContextEngineFactory;cRZRefCount		
+cGZDrawContextRenderToHardware	cIGZDrawContextEngine		2AE78A07
+cGZDrawContextRenderToSimGL	cGZDrawContextRenderToHardware		
+cGZDrawContextRenderToSimGLFactory	cIGZDrawContextEngineFactory;cRZRefCount		
+cGZDrawFontRenderer	cIGZFontRenderer		A8BC2A75
+cGZDrawSystem	cIGZDrawSystem;cRZSystemService		4B2EA3B3
+cGZDummyWinProc	cIGZWinProc		
+cGZFadeTmpWin	cGZWin		
+cGZFileNameToResKeyConverterDefault	cIGZFileNameToResKeyConverter		
+cGZFileSystem	cRZSystemService;cIGZFileSystem		287FB697;E0203660
+cGZFont	cIGZFont		10673960
+cGZFontSys	cIGZFontSys;cIGZSystemService		00673960;287FB697
+cGZFramework	cIGZFrameWork;cIGZFrameWorkW32		00000065;23EA70A1
+cGZGimexFactory	cIGZGimexFactory;cGZPersistResourceFactory		02FFBB60
+cGZGimexReader	cIGZGimexReader		
+cGZGimexWriter	cIGZGimexWriter		
+cGZGraph	cGZWin;cIGZGraph		02CF2351;22BA0121;E98B2F57
+cGZGraphicCOMDirector	cRZCOMDllDirector		
+cGZGraphicSystem	cRZSystemService;cIGZGraphicSystem;cIGZGraphicSystem2;cIGZFrameWorkHooks;cIGZMessageTarget;cIGZMessageTarget2		
+cGZGraphicSystem::cCanvasMessageTarget	cIGZMessageTarget2		
+cGZGraphicSystemW32	cGZGraphicSystem;cIGZGraphicSystemW32;cIGZGraphicSystemModeSwitch		0073283C;03FA40BF;5AD24C36;C47B747C;E98B2F57
+cGZGraphicWin32COMDirector	cRZCOMDllDirector		
+cGZKeyMessage	cIGZKeyMessage		
+cGZLegacyControl	cIGZScriptableControl;cIGZRenderControl;cIGZLegacyControl		
+cGZLineGraph	cGZGraph;cIGZLineGraph		02CF2351;12CF2351
+cGZLua5	cGZLua5Thread;cIGZLua5		
+cGZLua5CommandGenerator	cRZUnknown;cIGZCommandGenerator;cIGZLua5CommandGenerator		
+cGZLua5Thread	cRZUnknown;cIGZLua5Thread		
+cGZLuaScriptServer	cIGZLuaScriptServer;cRZSystemService		4BD10129
+cGZMessage2CommandDispatcher	cIGZCommandDispatcher		0B903CC3;0B903CC4
+cGZMessage2CommandDispatcherMessage	cIGZCommandDispatcherObject;cRZMessage2Standard		0B903CC5;4B99446A
+cGZMessageQueue	cIGZMessageQueue		298B2F5E
+cGZMessageQueue2	cIGZMessageQueue2		A52294CD
+cGZMessageQueueManager2	cIGZMessageQueueManager2;cRZSystemService;cRZThreadSafeObject		652294BC
+cGZMessageServer	cRZSystemService;cIGZMessageServer		287FB697;C1085722
+cGZMessageServer2	cIGZMessageServer2;cRZSystemService		652294C7
+cGZMiscCommandSystemSupport	cGZCommandSystemSupport		
+cGZMouseMessage	cIGZMouseMessage		
+cGZPersistASCIIWriter	cIGZPersistWriter		
+cGZPersistBinaryReader	cIGZPersistReader		
+cGZPersistBinaryResource	cGZPersistResource;cIGZPersistBinaryResource		CA63D8E9
+cGZPersistBinaryResourceFactory	cGZPersistResourceFactory		
+cGZPersistBinaryWriter	cIGZPersistWriter		
+cGZPersistBufferResource	cGZPersistResource;cIGZPersistBufferResource		06F1568E
+cGZPersistBufferResourceFactory	cGZPersistResourceFactory;cIGZPersistBufferResourceFactory		656DDC26
+cGZPersistCacheStrategyBasic	cIGZPersistCacheStrategy		6BB923E4
+cGZPersistDBRecord	cIGZPersistDBRecord		
+cGZPersistDBSegment	cIGZPersistDBSegment		656B8F0C
+cGZPersistDBSegmentMultiPackedFiles	cGZPersistDBSegment;cIGZDBSegmentMultiPackedFiles		E90F85F3
+cGZPersistDBSerialRecord	cIGZPersistDBSerialRecord;cGZPersistDBRecord;cRZOStream;cRZIStream		051B11BD;C51B11CB;C56B8F08;E56B8F03
+cGZPersistResource	cIGZPersistResource		456B8F1D
+cGZPersistResourceFactory	cIGZPersistResourceFactory		A56B8F17
+cGZPersistResourceKeyFilter	cIGZPersistResourceKeyFilter		8865CD89
+cGZPersistResourceKeyFilterByGroup	cGZPersistResourceKeyFilter		
+cGZPersistResourceKeyFilterByType	cGZPersistResourceKeyFilter		
+cGZPersistResourceKeyFilterByTypeAndGroup	cGZPersistResourceKeyFilter		
+cGZPersistResourceKeyList	cIGZPersistResourceKeyList		656B8F12
+cGZPersistResourceManager	cIGZPersistResourceManager;cRZSystemService		656B8EFC
+cGZPersistSurveyorWriter	cIGZPersistSurveyorWriter		
+cGZPersistTokenDef			
+cGZPieGraph	cGZGraph;cIGZPieGraph		02CF2351;42CF2351
+cGZPropertySetSerializerBinaryT<cKeyStandardTraitsT<unsigned int, 3954248925ul, 1806839612ul>>	cIGZPropertySetSerializerT<cKeyStandardTraitsT<unsigned int, 3954248925ul, 1806839612ul>>		
+cGZPropertySetSerializerT<cKeyStandardTraitsT<unsigned int, 3954248925ul, 1806839612ul>>	cIGZPropertySetSerializerT<cKeyStandardTraitsT<unsigned int, 3954248925ul, 1806839612ul>>		
+cGZPropertySetSerializerXmlT<cKeyStandardTraitsT<unsigned int, 3954248925ul, 1806839612ul>>	cIGZPropertySetSerializerT<cKeyStandardTraitsT<unsigned int, 3954248925ul, 1806839612ul>>;cIGZExpatContentHandler		
+cGZPropertySetT<cKeyStandardTraitsT<unsigned int, 3954248925ul, 1806839612ul>>	cIGZPropertySetT<cKeyStandardTraitsT<unsigned int, 3954248925ul, 1806839612ul>>		
+cGZRESIDtoExtensionMap	cIGZPersistRESIDtoExtensionMap		A56C8CFD
+cGZRTDEntry			
+cGZRTDValueEntry	cGZRTDEntry		
+cGZRealtimeDebugDisplay	cRZSystemService;cIGZRealtimeDebugDisplay		
+cGZRegistry	cIGZRegistry;cRZSystemService		
+cGZResManCOMDirector	cRZCOMDllDirector		
+cGZResourceCOMDirectorW32	cRZCOMDllDirector		
+cGZScatterGraph	cGZGraph;cIGZScatterGraph		02CF2351;32CF2351
+cGZScreenBuffer	cGZBuffer;cIGZScreenBuffer		20732180;86D72B57;E3094DC8
+cGZScriptCOMDirector	cRZCOMDllDirector		
+cGZScriptTerp	cIGZScriptTerp		
+cGZScriptVocab	cIGZScriptVocab		
+cGZScriptableControlSet	cIGZScriptableControlSet;cIGZRenderControlSet;cGZArray<cIGZScriptableControl*>		1A35608A;FA35615F
+cGZSnd	cIGZSnd;cIGZSndDataSourceHolder;cIGZSndCompletionNotification		09D002D2;206077D2;E9D00A9A
+cGZSnd3D	cGZSnd;cIGZSnd3D		306077D2
+cGZSnd3DListener	cIGZSnd3DListener;cIGZSnd3DListenerEx		406077D2;5B30E7B3
+cGZSndDefaultEventHandler	cIGZSndEventHandler		BB523BB2
+cGZSndEventStd	cRZMessage2Standard;cIGZSndEventStd		5B523BA4
+cGZSndInstanceCache	cIGZSndInstanceCache		3DF613A1
+cGZSndMgr	cRZSystemService;cIGZSndMgr;cIGZSndUpdateTarget		3AF85BB7
+cGZSndPropertyCache	cIGZSndPropertyCache		5D4C6B90
+cGZSndSegmentDataSourceCreator	cIGZSndDataSourceCreator		9B75709E
+cGZSndSegmentDataSourceUTalk	cIGZSndDataSource		
+cGZSndSegmentDataSourceXA	cIGZSndDataSource		
+cGZSndSegmentSourceBase			3AFD825F
+cGZSndSegmentWavDataSource	cIGZSndDataSource		
+cGZSndSys	cIGZSndSys;cIGZSystemService;cIGZMessageTarget2;cIGZSnd3DListener;cIGZSnd3DListenerEx;cIGZSndEaRendererEffects		106077D2;287FB697;406077D2;452294AA;5B30E7B3;AB79E31C
+cGZSndSysMac	cIGZSystemService;cIGZSndRenderer		287FB697;406077D2;5B30E7B3;C9D25F29
+cGZSoundCOMDirector	cRZCOMDllDirector		
+cGZStringCommandGenerator	cIGZCommandGenerator		0B90251E;0B90251F
+cGZToolCommandSystemSupport	cGZCommandSystemSupport		
+cGZToolsCOMDirector	cRZCOMDllDirector		
+cGZUIScriptCOMDirector	cRZCOMDllDirector		
+cGZUIScriptService	cIGZUIScriptService;cIGZUILegacyScriptService;cIGZScriptTarget;cIGZScriptInterpretingTarget;cIGZScriptCompilingTarget;cRZSystemService		1A2BDEB8;1A2BDEB9;1A2BDEBA;7A4A48ED;FA3562FA
+cGZWWWCOMDirector	cRZCOMDllDirector		
+cGZWWWSystem	cIGZMessageTarget2;cIGZWWWSystem;cRZSystemService		
+cGZWWWWin32COMDirector	cRZCOMDllDirector		
+cGZWin	cIGZWin		22BA0121;E98B2F57
+cGZWin32COMDirector	cRZCOMDllDirector		
+cGZWinBMP	cGZWin;cIGZWinBMP		22BA0121;C12CEA13;E98B2F57
+cGZWinBtn	cIGZWinBtn;cGZWin		00008810
+cGZWinCOMDirector	cRZCOMDllDirector		
+cGZWinColorPicker2	cGZWin		
+cGZWinCombo	cGZWin;cIGZWinCombo		412CE496
+cGZWinCommandSystemSupport	cGZCommandSystemSupport		
+cGZWinCtrlMgr	cRZSystemService;cIGZWinCtrlMgr		22C2EB1F;287FB697
+cGZWinCustom	cGZWin;cIGZWinCustom		22BA0121;678D1E84;E98B2F57
+cGZWinDebugDisplay	cGZWin		
+cGZWinDlg	cGZWin;cIGZWinDlg		22BA0121;C12E57E2;E98B2F57
+cGZWinDragAndDropManager	cIGZWinDragAndDropManager;cIGZWinMessageFilter;cRZSystemService;cGZWin		22BA0121;287FB697;4C0874D7;C6AE7085
+cGZWinFileBrowser	cIGZWinFileBrowser;cGZWin		3AA52E64
+cGZWinFlatRect	cGZWin;cIGZWinFlatRect		22BA0121;C2AFA76F;E98B2F57
+cGZWinFolderRow	cIGZWinFolderRow;cGZWin		
+cGZWinFolders	cIGZWinFolders;cGZWin		A13351B8
+cGZWinGen	cGZWin;cIGZWinGen		5386D516
+cGZWinGenDlg	cGZWin;cIGZWinGenDlg		
+cGZWinGenTitleBar	cGZWinFlatRect;cIGZWinGenTitleBar		37C86704
+cGZWinGrid	cIGZWinGrid;cGZWin		DAA6B9BE
+cGZWinHTML	cGZWin;cIGZWinHTML;cIGZMessageTarget2		22BA0121;452294AA;4A11FD4A
+cGZWinIMECandidateList	cIGZWinIMECandidateList;cGZWinGen		2AC44A93
+cGZWinIMEComposition	cIGZWinIMEComposition;cGZWinTextEdit		2AC44A90
+cGZWinIMEProxy	cIGZWinIMEProxy;cIGZMessageTarget;cRZSystemService		2AC44AE9;E98B2F57
+cGZWinIMEServer	cIGZWinIMEServer;cRZSystemService		2AC44AE7
+cGZWinKeyAcceleratorResFactory	cGZPersistResourceFactory		
+cGZWinKnob	cIGZWinKnob;cGZWin		0BCBF1DF
+cGZWinLineInput	cGZWin;cIGZWinLineInput		21335C59
+cGZWinListBox	cGZWin;cIGZWinListBox		22BA0121;4132242B;E98B2F57
+cGZWinLuaScriptBrowser	cGZWinFileBrowser		
+cGZWinLuaScriptConsole	cGZWinGen;cIGZMessageTarget2		
+cGZWinLuaScriptView	cGZWinGen;cIGZMessageTarget2		
+cGZWinLuaScriptViewBreakpoints	cGZWinLuaScriptViewGeneral		
+cGZWinLuaScriptViewCallStack	cGZWinLuaScriptViewGeneral		
+cGZWinLuaScriptViewGeneral	cGZWinGen		
+cGZWinLuaScriptViewVariables	cGZWinLuaScriptViewGeneral		
+cGZWinMgrBase	cIGZWinMgr;cRZSystemService		000005A4
+cGZWinMgrW32	cGZWinMgrBase		
+cGZWinMgrW32::cCanvasMessageTarget	cIGZMessageTarget2		
+cGZWinMgrW32::cKeyMessageTarget	cIGZMessageTarget2		
+cGZWinMgrW32::cMouseMessageTarget	cIGZMessageTarget2		
+cGZWinMsgBox	cGZWinDlg;cIGZWinMsgBox		0000057C;22BA0121;C12E57E2;E98B2F57
+cGZWinOptGrp	cGZWin;cIGZWinOptGrp		22BA0121;A1336CC0;E98B2F57
+cGZWinOutline	cIGZWinOutline;cGZWin		E303E5AE
+cGZWinPieMenu	cGZWin;cIGZWinPieMenu		1AAD4A4A
+cGZWinProcShowProperties	cIGZWinProc;cRZRefCount		
+cGZWinProcSpy	cIGZWinProc;cRZRefCount;cIGZWinProcSpy		
+cGZWinProcSpyMessages	cIGZWinProc;cRZRefCount;cIGZWinSpyTarget		
+cGZWinRTDEntry	cGZWin		
+cGZWinRTDGraphEntry	cGZWinRTDEntry		
+cGZWinScrollbar	cGZWinSlider;cIGZWinScrollbar		21325207;22BA0121;61325A2D;E98B2F57
+cGZWinScrollbar2	cGZWin;cIGZWinScrollbar2		22BA0121;4B42DA53;E98B2F57
+cGZWinSlider	cGZWin;cIGZWinSlider		21325207;22BA0121;E98B2F57
+cGZWinSpinner	cGZWin;cIGZWinSpinner		22BA0121;612CE0C3;E98B2F57
+cGZWinSpyFinder	cGZWin		
+cGZWinSpyHotKeyFilter	cIGZWinMessageFilter;cRZRefCount		
+cGZWinSpyMessageFilter	cRZRefCount;cIGZWinMessageFilter		C6AE7085
+cGZWinSpyMessageFilterBreak	cRZRefCount;cIGZWinMessageFilter		
+cGZWinTestService	cGZWin		
+cGZWinText	cGZWin;cIGZWinText		212CDC1F
+cGZWinTextEdit	cGZWin;cIGZWinTextEdit		231A1C57
+cGZWinTextTicker	cIGZWinTextTicker;cGZWin		
+cGZWinToolTip	cGZWin;cIGZWinToolTip		
+cGZWinToolTipMgr	cIGZWinToolTipMgr		
+cGZWinTreeView	cIGZWinTreeView;cGZWin		3AE8BAD2
+cGZWinTreeViewDrag	cGZWin		
+cGroupLayer	cIGZUnknown		
+cHTMLAREA	cHTMLContainerElement		
+cHTMLAnchor	cHTMLContainerElement		
+cHTMLBLINK	cHTMLContainerElement		
+cHTMLBODY	cHTMLContainerElement;cHTMLImageRequester		
+cHTMLBR	cHTMLElement		
+cHTMLBlockQuote	cHTMLContainerElement		
+cHTMLContainerElement	cHTMLElement		
+cHTMLDD	cHTMLContainerElement		
+cHTMLDIV	cHTMLContainerElement		
+cHTMLDT	cHTMLContainerElement		
+cHTMLDocument	cIHTMLDocument;cIGZMessageTarget2		
+cHTMLElement			
+cHTMLFORM	cHTMLContainerElement		
+cHTMLHR	cHTMLElement		
+cHTMLHeading	cHTMLContainerElement		
+cHTMLIMG	cHTMLElement;cHTMLInlineElement;cHTMLImageRequester		
+cHTMLINPUT	cHTMLElement		
+cHTMLImageRequester			
+cHTMLInlineElement			
+cHTMLLink	cHTMLElement		
+cHTMLList	cHTMLContainerElement		
+cHTMLListItem	cHTMLContainerElement		
+cHTMLListItemHangingIndent	cHTMLContainerElement		
+cHTMLMAP	cHTMLContainerElement		
+cHTMLMETA	cHTMLElement		
+cHTMLOPTION	cHTMLContainerElement		
+cHTMLP	cHTMLContainerElement		
+cHTMLSELECT	cHTMLContainerElement		
+cHTMLSPAN	cHTMLContainerElement		
+cHTMLTABLE	cHTMLContainerElement		
+cHTMLTD	cHTMLContainerElement		
+cHTMLTH	cHTMLContainerElement		
+cHTMLTR	cHTMLContainerElement		
+cHTMLTextSegment	cHTMLElement;cHTMLInlineElement		
+cHitChannel	cIGZSnd;cIGZSnd3D;cIGZSndUpdateTarget;cIGZSndRegisterSet;cIGZSndViewUpdateTarget;cIGZSndDataSourceHolder		09D002D2;206077D2;306077D2;5B34F0AF;AA11A64F;FD584467
+cHitControlGroup	cIHitControlGroup;cIGZSnd		
+cHitDebugInfo	cIHitDebugInfo;cRZSystemService		287FB697;7BBA0CBD
+cHitIniFile	cRZIniFile;cIHitIniFile		
+cHitList	cIHitList		DB1ACFB2
+cHitMan	cRZSystemService;cIHitMan		
+cHitManCOMDirector	cRZCOMDllDirector		
+cHitPropertySetResource	cGZPropertySetT<cKeyStandardTraitsT<unsigned int, 3954248925ul, 1806839612ul>>;cIHitResource		
+cHitPropertySetTrackResource	cGZPropertySetT<cKeyStandardTraitsT<unsigned int, 3954248925ul, 1806839612ul>>;cIHitResource		
+cHitResource<cHitList>	cHitList;cIHitResource		
+cHitResource<cHitTrackPlayer>	cHitTrackPlayer;cIHitResource		
+cHitResourceFactory	cIGZPersistResourceFactory		
+cHitSegmentDataSourceChannelCreator	cIGZSoundCreator;cIGZSoundCreatorSoundDefRegistrar;cIGZSndDefParserRegistrar		
+cHitSegmentTrackCreator	cIGZSoundCreator;cIGZSoundCreatorSoundDefRegistrar;cIGZSndDefParserRegistrar		
+cHitSem	cIHitSem		DDCF3BD7
+cHitSem2dDefault	cHitSem		
+cHitSem3dDefault	cHitSem		
+cHitTrackDataBlock	cIHitTrackDataBlock		9B82EAE7
+cHitTrackPlayer			206077D2;306077D2;5B34F0AF;AA11A64F;BB1BE367;DD583E2D;E9D00A9A;FD584467
+cIFreshCell	cIGZUnknown		
+cIFreshCellPlayer	cIGZUnknown		
+cIFreshDimensionPlayer	cIGZUnknown		
+cIFreshPlayer	cIGZUnknown		
+cIFreshScore	cIGZUnknown		
+cIGZAllocator	cIGZUnknown		
+cIGZAllocatorService	cIGZUnknown		
+cIGZAlphaBlt	cIGZUnknown		
+cIGZAny			
+cIGZApp	cIGZUnknown		
+cIGZBarGraph	cIGZUnknown		
+cIGZBuffer	cIGZUnknown		
+cIGZBufferHardwareCache	cIGZUnknown		
+cIGZBufferResource	cIGZUnknown		
+cIGZBufferResourceFactory	cIGZUnknown		
+cIGZBufferShader	cIGZUnknown		
+cIGZBufferSimGLCache	cIGZUnknown		
+cIGZCOM	cIGZUnknown		
+cIGZCOMDirector	cIGZUnknown		
+cIGZCOMLibrary	cIGZUnknown		
+cIGZCanvas	cIGZUnknown		
+cIGZCanvasMessage	cIGZMessage2		
+cIGZCanvasMessaging	cIGZUnknown		
+cIGZCanvasW32	cIGZUnknown		
+cIGZCheatCodeManager	cIGZUnknown		
+cIGZClipboard	cIGZUnknown		
+cIGZClipboardData	cIGZUnknown		
+cIGZClipboardManager	cIGZUnknown		
+cIGZCmdLine	cIGZUnknown		
+cIGZCommandDispatcher	cIGZUnknown		
+cIGZCommandDispatcherObject	cIGZUnknown		
+cIGZCommandGenerator	cIGZUnknown		
+cIGZCommandParameterSet	cIGZUnknown		
+cIGZCommandServer	cIGZUnknown		
+cIGZCompressor	cIGZUnknown		
+cIGZCriticalSection			
+cIGZCursor	cIGZUnknown		
+cIGZCursorManager	cIGZUnknown		
+cIGZCursorResource	cIGZUnknown		
+cIGZCursorResourceFactory	cIGZUnknown		
+cIGZDBSegmentMultiPackedFiles	cIGZUnknown		
+cIGZDBSegmentPackedFile	cIGZUnknown		
+cIGZDBSerialRecordAsIGZFile	cIGZUnknown		
+cIGZDate	cIGZUnknown		
+cIGZDrawContext	cIGZUnknown		
+cIGZDrawContextAsBuffer	cIGZUnknown		
+cIGZDrawContextEngine	cIGZUnknown		
+cIGZDrawContextEngineFactory	cIGZUnknown		
+cIGZDrawSystem	cIGZUnknown		
+cIGZExceptionBase			
+cIGZExceptionNotification	cIGZUnknown		
+cIGZExpatContentHandler	cIGZUnknown		
+cIGZFastFixedAllocator2			
+cIGZFile	cIGZUnknown		
+cIGZFileNameToResKeyConverter	cIGZUnknown		
+cIGZFileSystem	cIGZUnknown		
+cIGZFont	cIGZUnknown		
+cIGZFontRenderer	cIGZUnknown		
+cIGZFontSys	cIGZUnknown		
+cIGZFrameWork	cIGZUnknown		
+cIGZFrameWorkHooks	cIGZUnknown		
+cIGZFrameWorkW32	cIGZUnknown		
+cIGZGBufferRegionExtension	cIGZUnknown		
+cIGZGDriver	cIGZUnknown		
+cIGZGDriverLightingExtension	cIGZUnknown		
+cIGZGDriverVertexBufferExtension	cIGZUnknown		
+cIGZGSnapshotExtension	cIGZUnknown		
+cIGZGimexFactory	cIGZUnknown		
+cIGZGimexReader	cIGZUnknown		
+cIGZGimexWriter	cIGZUnknown		
+cIGZGraph	cIGZUnknown		
+cIGZGraphicSystem	cIGZUnknown		
+cIGZGraphicSystem2	cIGZUnknown		
+cIGZGraphicSystemModeSwitch	cIGZUnknown		
+cIGZGraphicSystemW32	cIGZUnknown		
+cIGZIStream	cIGZUnknown		
+cIGZInitShutdown	cIGZUnknown		
+cIGZKeyMessage	cIGZMessage2		
+cIGZKeyboard			
+cIGZLanguageManager	cIGZUnknown		
+cIGZLanguageUtility	cIGZUnknown		
+cIGZLegacyControl	cIGZUnknown		
+cIGZLineGraph	cIGZUnknown		
+cIGZLua5	cIGZUnknown		
+cIGZLua5CommandGenerator	cIGZUnknown		
+cIGZLua5Thread	cIGZUnknown		
+cIGZLuaScriptServer	cIGZUnknown		
+cIGZMessage2	cIGZUnknown		
+cIGZMessage2Standard	cIGZMessage2		
+cIGZMessageQueue	cIGZUnknown		
+cIGZMessageQueue2	cIGZUnknown		
+cIGZMessageQueueManager2	cIGZUnknown		
+cIGZMessageServer	cIGZUnknown		
+cIGZMessageServer2	cIGZUnknown		
+cIGZMessageTarget	cIGZUnknown		
+cIGZMessageTarget2	cIGZUnknown		
+cIGZMouseMessage	cIGZMessage2		
+cIGZMutex			
+cIGZNetCommandGenerator	cIGZUnknown		
+cIGZOStream	cIGZUnknown		
+cIGZPersistBinaryResource	cIGZUnknown		
+cIGZPersistBufferResource	cIGZUnknown		
+cIGZPersistBufferResourceFactory	cIGZUnknown		
+cIGZPersistCacheStrategy	cIGZUnknown		
+cIGZPersistDBRecord	cIGZUnknown		
+cIGZPersistDBSDFRecord	cIGZUnknown		
+cIGZPersistDBSegment	cIGZUnknown		
+cIGZPersistDBSegmentDirectoryFiles	cIGZUnknown		
+cIGZPersistDBSerialRecord	cIGZUnknown		
+cIGZPersistRESIDtoExtensionMap	cIGZUnknown		
+cIGZPersistReader	cIGZUnknown		
+cIGZPersistResource	cIGZUnknown		
+cIGZPersistResourceFactory	cIGZUnknown		
+cIGZPersistResourceKeyFilter	cIGZUnknown		
+cIGZPersistResourceKeyList	cIGZUnknown		
+cIGZPersistResourceManager	cIGZUnknown		
+cIGZPersistSurveyorWriter	cIGZPersistWriter		
+cIGZPersistTokenRecord	cIGZUnknown		
+cIGZPersistWriter	cIGZUnknown		
+cIGZPieGraph	cIGZUnknown		
+cIGZPropertySetSerializerT<cKeyStandardTraitsT<unsigned int, 3954248925ul, 1806839612ul>>	cIGZUnknown		
+cIGZPropertySetT<cKeyStandardTraitsT<unsigned int, 3954248925ul, 1806839612ul>>	cIGZUnknown		
+cIGZPropertySetUint32XmlReader	cIGZUnknown		
+cIGZRadio	cIGZUnknown		
+cIGZRadioStation	cIGZUnknown		
+cIGZRealtimeDebugDisplay	cIGZUnknown		
+cIGZRegistry	cIGZUnknown		
+cIGZRenderControl	cIGZUnknown		
+cIGZRenderControlSet	cIGZUnknown		
+cIGZScatterGraph	cIGZUnknown		
+cIGZScreenBuffer	cIGZUnknown		
+cIGZScriptCompilingTarget	cIGZUnknown		
+cIGZScriptInterpretingTarget	cIGZUnknown		
+cIGZScriptTarget	cIGZUnknown		
+cIGZScriptTerp	cIGZUnknown		
+cIGZScriptVocab	cIGZUnknown		
+cIGZScriptableControl	cIGZUnknown		
+cIGZScriptableControlSet	cIGZUnknown		
+cIGZSerializable	cIGZUnknown		
+cIGZSnd	cIGZUnknown		
+cIGZSnd3D	cIGZUnknown		
+cIGZSnd3DListener	cIGZUnknown		
+cIGZSnd3DListenerEx	cIGZUnknown		
+cIGZSndCompletionFunctionObject	cIGZUnknown		
+cIGZSndCompletionNotification	cIGZUnknown		
+cIGZSndDataSource	cIGZUnknown		
+cIGZSndDataSourceCreator	cIGZUnknown		
+cIGZSndDataSourceHolder	cIGZUnknown		
+cIGZSndDefParserRegistrar	cIGZUnknown		
+cIGZSndEaRendererEffects	cIGZUnknown		
+cIGZSndEventHandler	cIGZUnknown		
+cIGZSndEventStd	cIGZUnknown		
+cIGZSndInstanceCache	cIGZUnknown		
+cIGZSndMgr	cIGZUnknown		
+cIGZSndMultipleSources	cIGZUnknown		
+cIGZSndPropertyCache	cIGZUnknown		
+cIGZSndRegisterSet	cIGZUnknown		
+cIGZSndRenderer	cIGZUnknown		
+cIGZSndSys	cIGZUnknown		
+cIGZSndUpdateTarget	cIGZUnknown		
+cIGZSndViewUpdateTarget	cIGZUnknown		
+cIGZSoundCreator	cIGZUnknown		
+cIGZSoundCreatorSoundDefRegistrar	cIGZUnknown		
+cIGZString	cIGZUnknown		
+cIGZSystemService	cIGZUnknown		
+cIGZThreadSignal			
+cIGZUILegacyScriptService	cIGZUnknown		
+cIGZUIScriptService	cIGZUnknown		
+cIGZUIScriptServiceResourceFactory	cIGZUnknown		
+cIGZUnknown			
+cIGZUnknownList	cIGZUnknown		
+cIGZVariant	cIGZUnknown		
+cIGZWWWSystem	cIGZUnknown		
+cIGZWWWSystemURLHandler	cIGZUnknown		
+cIGZWin	cIGZMessageTarget		
+cIGZWinBMP	cIGZUnknown		
+cIGZWinBtn	cIGZUnknown		
+cIGZWinCombo	cIGZUnknown		
+cIGZWinCtrlMgr	cIGZUnknown		
+cIGZWinCustom	cIGZUnknown		
+cIGZWinDlg	cIGZUnknown		
+cIGZWinDragAndDropManager	cIGZUnknown		
+cIGZWinFileBrowser	cIGZUnknown		
+cIGZWinFlatRect	cIGZUnknown		
+cIGZWinFolderRow	cIGZUnknown		
+cIGZWinFolders	cIGZUnknown		
+cIGZWinGen	cIGZUnknown		
+cIGZWinGenDlg	cIGZUnknown		
+cIGZWinGenTitleBar	cIGZUnknown		
+cIGZWinGrid	cIGZUnknown		
+cIGZWinHTML	cIGZUnknown		
+cIGZWinIMECandidateList	cIGZUnknown		
+cIGZWinIMEComposition	cIGZUnknown		
+cIGZWinIMEProxy	cIGZUnknown		
+cIGZWinIMEServer	cIGZUnknown		
+cIGZWinKeyAccelerator	cIGZUnknown		
+cIGZWinKeyAcceleratorRes	cIGZUnknown		
+cIGZWinKnob	cIGZUnknown		
+cIGZWinLineInput	cIGZUnknown		
+cIGZWinListBox	cIGZUnknown		
+cIGZWinMessageFilter	cIGZUnknown		
+cIGZWinMgr	cIGZUnknown		
+cIGZWinMsgBox	cIGZUnknown		
+cIGZWinOptGrp	cIGZUnknown		
+cIGZWinOutline	cIGZUnknown		
+cIGZWinPieMenu	cIGZUnknown		
+cIGZWinProc	cIGZUnknown		
+cIGZWinProcSpy	cIGZUnknown		
+cIGZWinScrollbar	cIGZUnknown		
+cIGZWinScrollbar2	cIGZUnknown		
+cIGZWinSlider	cIGZUnknown		
+cIGZWinSpinner	cIGZUnknown		
+cIGZWinSpyTarget			
+cIGZWinText	cIGZUnknown		
+cIGZWinTextEdit	cIGZUnknown		
+cIGZWinTextTicker	cIGZUnknown		
+cIGZWinToolTip	cIGZUnknown		
+cIGZWinToolTipMgr	cIGZMessageTarget		
+cIGZWinTreeView	cIGZUnknown		
+cIHTMLDocument	cIGZUnknown		
+cIHitControlGroup	cIGZUnknown		
+cIHitDebugInfo	cIGZUnknown		
+cIHitIniFile	cIGZUnknown		
+cIHitList	cIGZUnknown		
+cIHitMan	cIGZUnknown		
+cIHitResource	cIGZPersistResource		
+cIHitSem	cIGZUnknown		
+cIHitTrackDataBlock	cIGZUnknown		
+cIHitTrackPlayer	cIGZUnknown		
+cIS3DMaterialManager	cIGZUnknown		
+cIS3DMeshAndMaterial	cIGZUnknown		
+cIS3DModelInstance	cIGZUnknown		
+cIS3DModelInstanceAnimated	cIS3DModelInstance		
+cIS3DResModel	cIGZUnknown		
+cIS3DResSpriteAnim	cIGZUnknown		
+cIS3DResSpriteAnimTable	cIGZUnknown		
+cIS3DResTexture	cIGZUnknown		
+cIS3DTextureBindingFactory	cIGZUnknown		
+cIS3DTextureFactoryDebugDisplay	cIGZUnknown		
+cISC424HourClock	cIGZUnknown		
+cISC43DPlaceableObject	cIGZUnknown		
+cISC43DRender	cIGZUnknown		
+cISC4AEMSEvents	cIGZUnknown		
+cISC4Advice	cIGZUnknown		
+cISC4AdviceSubject	cIGZUnknown		
+cISC4Advisor	cIGZUnknown		
+cISC4AdvisorSystem	cIGZUnknown		
+cISC4AirportDeveloper	cISC4PortDeveloper		
+cISC4AmbienceCellFilter	cISC4AmbienceFilter		
+cISC4AmbienceFilter	cIGZUnknown		
+cISC4AmbienceHandleFilter	cISC4AmbienceFilter		
+cISC4AmbienceOccupantFilter	cISC4AmbienceFilter		
+cISC4AnimationTickManager	cIGZUnknown		
+cISC4App	cIGZUnknown		
+cISC4AudioAmbienceManager	cIGZUnknown		
+cISC4AudioScapeManager	cIGZUnknown		
+cISC4AuraSimulator	cIGZUnknown		
+cISC4AutomataController	cIGZUnknown		
+cISC4AutomataControllerManager	cIGZUnknown		
+cISC4AutomataManager	cIGZUnknown		
+cISC4AutomataScriptSystem	cIGZUnknown		
+cISC4Automaton	cIGZUnknown		
+cISC4BudgetSimulator	cIGZUnknown		
+cISC4BuildingDevelopmentSimulator	cIGZUnknown		
+cISC4BuildingOccupant	cIGZUnknown		
+cISC4BusinessUnit	cIGZUnknown		
+cISC4COMSerializer	cIGZUnknown		
+cISC4CachedStringTexture	cIGZUnknown		
+cISC4CatalogItem	cIGZUnknown		
+cISC4CellTextureModel	cIGZUnknown		
+cISC4City	cIGZUnknown		
+cISC4CityDetailManager	cIGZUnknown		
+cISC4CitySituationAdvice	cIGZUnknown		
+cISC4CitySituationManager	cIGZUnknown		
+cISC4CivicBuildingSimulator	cIGZUnknown		
+cISC4CommercialSimulator	cIGZUnknown		
+cISC4ComponentDescription			
+cISC4ComponentEffect			
+cISC4ConfigRuleManager	cIGZUnknown		
+cISC4ConstructionOccupant	cIGZUnknown		
+cISC4CrimeSimulator	cIGZUnknown		
+cISC4CustomView	cIGZUnknown		
+cISC4DBSegment	cIGZUnknown		
+cISC4DBSegmentIStream	cIGZIStream		
+cISC4DBSegmentOStream	cIGZOStream		
+cISC4Demand	cIGZUnknown		
+cISC4DemandSimulator	cIGZUnknown		
+cISC4Demolition	cIGZUnknown		
+cISC4DepartmentBudget	cIGZUnknown		
+cISC4DisasterInstance	cIGZUnknown		
+cISC4DisasterInstanceEffect	cISC4DisasterInstance		
+cISC4DisasterInstanceFire	cIGZUnknown		
+cISC4DisasterInstanceVolcano	cIGZUnknown		
+cISC4DisasterLayer	cIGZUnknown		
+cISC4DisasterManager	cIGZUnknown		
+cISC4DisasterManagerEffect	cIGZUnknown		
+cISC4DisasterManagerFire	cIGZUnknown		
+cISC4DisasterManagerToxic	cIGZUnknown		
+cISC4DisasterManagerVolcano	cIGZUnknown		
+cISC4DispatchManager	cIGZUnknown		
+cISC4DispatchSource	cIGZUnknown		
+cISC4EffectMaps	cIGZUnknown		
+cISC4EffectsCollection	cIGZUnknown		
+cISC4EffectsManager	cIGZUnknown		
+cISC4EffectsParser	nSCRes::cICommandParser		
+cISC4EffectsResource	cIGZUnknown		
+cISC4FeatureManager	cIGZUnknown		
+cISC4FireOccupant	cIGZUnknown		
+cISC4FireProtectionSimulator	cIGZUnknown		
+cISC4FlammabilitySimulator	cIGZUnknown		
+cISC4FloraOccupant	cIGZUnknown		
+cISC4FloraSimulator	cIGZUnknown		
+cISC4FoundationOccupant	cIGZUnknown		
+cISC4GameDataRegistry	cIGZUnknown		
+cISC4GameDataRegistryNotificationTarget	cIGZUnknown		
+cISC4GlyphTextureInfo	cIGZUnknown		
+cISC4GlyphTextureManager	cIGZUnknown		
+cISC4GrowthDeveloper	cIGZUnknown		
+cISC4HistoryWarehouse	cIGZUnknown		
+cISC4IndustrialSimulator	cIGZUnknown		
+cISC4LandValueSimulator	cIGZUnknown		
+cISC4LandfillDeveloper	cIGZUnknown		
+cISC4LandfillOccupant	cIGZUnknown		
+cISC4LightingManager	cIGZUnknown		
+cISC4LineItem	cIGZUnknown		
+cISC4Lot	cIGZUnknown		
+cISC4LotBaseTextureOccupant	cIGZUnknown		
+cISC4LotConfiguration	cIGZUnknown		
+cISC4LotConfigurationFilter	cIGZUnknown		
+cISC4LotConfigurationManager	cIGZUnknown		
+cISC4LotDeveloper	cIGZUnknown		
+cISC4LotManager	cIGZUnknown		
+cISC4LotRetainingWallModel	cIGZUnknown		
+cISC4LotRetainingWallOccupant	cIGZUnknown		
+cISC4MySim	cIGZUnknown		
+cISC4MySimAgentSimulator	cIGZUnknown		
+cISC4MySimBalloonAdvice	cIGZUnknown		
+cISC4MySimPool	cRZUnknown		
+cISC4MyStreetSim	cIGZUnknown		
+cISC4Nation	cIGZUnknown		
+cISC4NeighborConnection	cIGZUnknown		
+cISC4NeighborDeal	cIGZUnknown		
+cISC4NeighborsSimulator	cIGZUnknown		
+cISC4NetworkLot	cIGZUnknown		
+cISC4NetworkLotConfiguration	cIGZUnknown		
+cISC4NetworkLotManager	cIGZUnknown		
+cISC4NetworkManager	cIGZUnknown		
+cISC4NetworkOccupant	cIGZUnknown		
+cISC4NetworkTool	cIGZUnknown		
+cISC4NetworkToolUI	cIGZUnknown		
+cISC4Occupant	cIGZUnknown		
+cISC4OccupantFilter	cIGZUnknown		
+cISC4OccupantManager	cIGZUnknown		
+cISC4Ordinance	cIGZUnknown		
+cISC4OrdinanceSimulator	cIGZUnknown		
+cISC4ParkManager	cIGZUnknown		
+cISC4PathFinder	cIGZUnknown		
+cISC4PathInfo	cIGZUnknown		
+cISC4PlumbingSimulator	cIGZUnknown		
+cISC4PoliceSimulator	cIGZUnknown		
+cISC4PollutionSimulator	cIGZUnknown		
+cISC4PortDeveloper	cIGZUnknown		
+cISC4PowerLineOccupant	cIGZUnknown		
+cISC4PowerPoleOccupant	cIGZUnknown		
+cISC4PowerSimulator	cIGZUnknown		
+cISC4PropDeveloper	cIGZUnknown		
+cISC4PropManager	cIGZUnknown		
+cISC4PropOccupant	cIGZUnknown		
+cISC4PropOccupantAutomataController	cIGZUnknown		
+cISC4PropOccupantTerrainDecal	cIGZUnknown		
+cISC4PropOccupantVisualEffect	cIGZUnknown		
+cISC4PropRequester	cIGZUnknown		
+cISC4PylonOccupant	cIGZUnknown		
+cISC4Region	cIGZUnknown		
+cISC4RegionalCity	cIGZUnknown		
+cISC4RenderProperties	cIGZUnknown		
+cISC4ResidentialSimulator	cIGZUnknown		
+cISC4SeaportDeveloper	cISC4PortDeveloper		
+cISC4SignpostOccupant	cIGZUnknown		
+cISC4SimGrid<double>	cIGZUnknown		
+cISC4SimGrid<float>	cIGZUnknown		
+cISC4SimGrid<int>	cIGZUnknown		
+cISC4SimGrid<long long>	cIGZUnknown		
+cISC4SimGrid<short>	cIGZUnknown		
+cISC4SimGrid<signed char>	cIGZUnknown		
+cISC4SimGrid<unsigned char>	cIGZUnknown		
+cISC4SimGrid<unsigned int>	cIGZUnknown		
+cISC4SimGrid<unsigned long long>	cIGZUnknown		
+cISC4SimGrid<unsigned short>	cIGZUnknown		
+cISC4Simulator	cIGZUnknown		
+cISC4TextDecalOccupant	cIGZUnknown		
+cISC4TiledScrollingCanvasSource	cIGZUnknown		
+cISC4ToxicOccupant	cIGZUnknown		
+cISC4TractDeveloper	cIGZUnknown		
+cISC4TrafficNetworkMap	cIGZUnknown		
+cISC4TrafficSimulator	cIGZUnknown		
+cISC4TrafficSource	cIGZUnknown		
+cISC4TutorialSystem	cIGZUnknown		
+cISC4TutorialTask	cIGZUnknown		
+cISC4View3DWin	cIGZUnknown		
+cISC4ViewInputControl	cIGZUnknown		
+cISC4ViewManager	cIGZUnknown		
+cISC4ViewObject3D	cIGZUnknown		
+cISC4VisualEffect	cIGZUnknown		
+cISC4WeatherSimulator	cIGZUnknown		
+cISC4WinAdviceList	cIGZUnknown		
+cISC4WinAlertBorder	cIGZUnknown		
+cISC4WinAuraBar	cIGZUnknown		
+cISC4WinCalloutBox	cIGZUnknown		
+cISC4WinCatalogView	cIGZUnknown		
+cISC4WinMiniMap	cIGZUnknown		
+cISC4WinRCI	cIGZUnknown		
+cISC4WinTertiaryMenuFrame	cIGZUnknown		
+cISC4WinTrendBar	cIGZUnknown		
+cISC4ZoneDeveloper	cIGZUnknown		
+cISC4ZoneManager	cIGZUnknown		
+cISCExemplarCache	cIGZUnknown		
+cISCExemplarPropertyHolder	cIGZUnknown		
+cISCLua	cIGZUnknown		
+cISCProperty	cIGZUnknown		
+cISCPropertyHolder	cIGZUnknown		
+cISCResExemplar	cIGZSerializable		
+cISCResExemplarCohort	cIGZSerializable		
+cISCResKeyEnumerator	cIGZUnknown		
+cISCResKeyTable	cIGZSerializable		
+cISCResProperty	cIGZUnknown		
+cISCResourceCatalogView	cIGZUnknown		
+cISCResourceView	cIGZUnknown		
+cISCStringDetokenizer	cIGZUnknown		
+cISCValueChecker	cIGZUnknown		
+cISCValueEditResKeyTableView	cIGZUnknown		
+cISCValueEditView	cIGZUnknown		
+cISCValueFormatter	cIGZUnknown		
+cISGLDX7D3DX	cIGZUnknown		
+cISLWinLocationSaver	cIGZUnknown		
+cISTEOverlayManager	cIGZUnknown		
+cISTESurfaceWater	cIGZUnknown		
+cISTETerrain	cISTETerrainMap		
+cISTETerrainMap	cIGZUnknown		
+cISTETerrainView	cIGZUnknown		
+cIWinBMPView			
+cLCEBlockingLotOccupantFilter	cSC4OccupantFilter		
+cLotConfigurationEditorWinFileBrowser	cGZWinFileBrowser		
+cLotSizesFilter	cISC4LotConfigurationFilter		
+cMySimBuildingFilter	cSC4OccupantFilter		
+cMySimPylonFilter	cSC4OccupantFilter		
+cPropertySetUint32XmlReader	cIGZExpatContentHandler;cIGZPropertySetUint32XmlReader		
+cPylonFilter	cSC4OccupantFilter		
+cRZCOMDllDirector	cIGZCOMDirector;cIGZFrameWorkHooks		A21EE941
+cRZCmdLine	cIGZCmdLine		
+cRZCriticalSection	cIGZCriticalSection		
+cRZCursor	cIGZCursor		
+cRZCursorManager	cIGZCursorManager		
+cRZCursorResource	cGZPersistResource;cIGZCursorResource		
+cRZCursorResourceFactory	cGZPersistResourceFactory;cIGZCursorResourceFactory		08696779;A56B8F17
+cRZDate			
+cRZDiskRadioStation	cIGZRadioStation		4056574B
+cRZExceptionNotification	cIGZExceptionNotification		
+cRZFastCompression3	cIGZCompressor		8359908E
+cRZFastFixedAllocator2<64ul>	cIGZFastFixedAllocator2		
+cRZFile	cIGZFile		E0203645
+cRZIStream	cIGZIStream		051B11BD
+cRZIniFile			
+cRZKeyboard	cIGZKeyboard		
+cRZLanguageManager	cIGZLanguageManager;cRZSystemService		0054B7D5;287FB697
+cRZLanguageUtility	cIGZLanguageUtility		
+cRZMessage2ChangeInputControl	cRZMessage2Standard		
+cRZMessage2Standard	cIGZMessage2Standard		65297976;A52294B4
+cRZMessage2ZoneChange	cRZMessage2Standard		
+cRZMutex	cIGZMutex		
+cRZNetCommandGenerator	cIGZNetCommandGenerator;cIGZMessageTarget2		
+cRZNetSocket			
+cRZNetStreamSocket	cRZNetSocket		
+cRZNullIStream	cRZIStream		
+cRZNullOStream	cRZOStream		
+cRZOFStream	cRZTextOStream		
+cRZOStream	cIGZOStream		C51B11CB
+cRZRadio	cRZSystemService;cIGZRadio;cIGZSndEventHandler		287FB697;E0510260
+cRZRefCount			
+cRZSlabAllocator<14, 16>			
+cRZSlabAllocator<9, 14>			
+cRZSlabAllocatorLarge	cRZSlabAllocator<14, 16>		
+cRZSlabAllocatorSmall	cRZSlabAllocator<9, 14>		
+cRZString	std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>;cIGZString		089B7DC8
+cRZStringResource	cRZString;cGZPersistResource		
+cRZStringResourceFactory	cGZPersistResourceFactory		
+cRZSystemCursorW95	cRZCursor		
+cRZSystemService	cIGZSystemService;cRZUnknown		
+cRZTextFile	cRZFile		
+cRZTextOStream	cRZOStream		
+cRZThreadSafeObject			
+cRZThreadSignal	cIGZThreadSignal		
+cRZUnknown	cIGZUnknown		
+cRZUnknownAutoObject<ivector<cISC4Occupant*>>	cIGZUnknown		
+cRZUnknownAutoObject<std::__1::vector<cRZString, std::__1::allocator<cRZString>>>	cIGZUnknown		
+cRZUnknownAutoPtr<cRZSparseMatrix<WinGridCellData>>	cIGZUnknown		
+cRZUnknownAutoPtr<cRZSparseMatrix<WinGridColData>>	cIGZUnknown		
+cRZUnknownAutoPtr<cRZSparseMatrix<WinGridRowData>>	cIGZUnknown		
+cRZUnknownList	cIGZUnknownList		0000012E
+cRZVariant	cIGZVariant;tagRZVariant		60FD4D2B
+cRZWinKeyAccelerator	cIGZWinKeyAccelerator		
+cRZWinKeyAcceleratorRes	cIGZWinKeyAcceleratorRes;cGZPersistResource		
+cS3DCamera	cIGZUnknown		
+cS3DFSHTexture	cIS3DResTexture;cGZPersistResource		1AB50C3F;456B8F1D
+cS3DFSHTextureFactory	cGZPersistResourceFactory		
+cS3DMaterialManager	cIS3DMaterialManager;cRZSystemService		FAC0E21A
+cS3DMeshAndMaterial	cIS3DMeshAndMaterial		
+cS3DModelInstance	cIS3DModelInstance;cS3DMeshAndMaterial		26A68448;26A68449
+cS3DModelInstanceAnimated	cIS3DModelInstanceAnimated;cS3DModelInstance		
+cS3DModelInstanceAnimatedSprite	cIS3DModelInstanceAnimated;cS3DModelInstanceBasic		A818EDD8
+cS3DModelInstanceBasic	cIS3DModelInstance		
+cS3DResModel	cIS3DResModel;cGZPersistResource		
+cS3DResModelFactory	cGZPersistResourceFactory		
+cS3DResSpriteAnim	cIS3DResSpriteAnim;cGZPersistResource		
+cS3DResSpriteAnimFactory	cGZPersistResourceFactory		
+cS3DResSpriteAnimTable	cIS3DResSpriteAnimTable;cGZPersistResource		
+cS3DTextureBindingFactory	cIS3DTextureBindingFactory;cIS3DTextureFactoryDebugDisplay;cRZSystemService;cIGZMessageTarget2		
+cSC16ColumnGridEntryView	cSCStandardTypeEntryView		
+cSC24BitRGBColorCustomizer	cRZRefCount;cISCValueFormatter;cISCValueChecker		873B785A
+cSC424HourClock	cISC424HourClock;cIGZMessageTarget2;cIGZSerializable;cRZSystemService	A7E7F929	
+cSC43DPlaceableObject	cISC43DPlaceableObject		C6BB5EFA
+cSC43DRender	cISC43DRender;cIGZMessageTarget2;cIGZSerializable	E9C622D8	452294AA;681BD529;E4FDA3D4;E9C622D8
+cSC4ActiveFireOccupantFilter	cSC4OccupantFilter		
+cSC4ActiveToxicOccupantFilter	cSC4OccupantFilter		
+cSC4Advice	cISC4Advice;cRZUnknown;cIGZSerializable	8A09F5F4	8A09F5F5;E4FDA3D4
+cSC4AdviceNeghborDeal	cSC4Advice	6A3848DB	EA3848BA
+cSC4AdviceSubject	cRZUnknown;cIGZSerializable;cISC4AdviceSubject	6A26D049	6A26D050;E4FDA3D4
+cSC4Advisor	cRZUnknown;cISC4Advisor;cIGZSerializable;cIGZMessageTarget2	EAC937B4	452294AA;CA09F544;E4FDA3D4
+cSC4AdvisorBase	cSC4Advisor		
+cSC4AdvisorCityPlanning	cSC4AdvisorBase	2A5F877D	2A5F877D
+cSC4AdvisorCitySituations	cSC4AdvisorBase	4BE372CD	
+cSC4AdvisorFinance	cSC4AdvisorBase	AA5292D7	
+cSC4AdvisorHQ	cSC4AdvisorBase	6A5F8755	
+cSC4AdvisorPopupTracker	cIGZMessageTarget2;cIGZWinProc		
+cSC4AdvisorSafety	cSC4AdvisorBase	EA19E825	
+cSC4AdvisorSystem	cISC4AdvisorSystem;cIGZMessageTarget2;cIGZMessageTarget;cIGZSerializable;cRZUnknown	4A0DD616	452294AA;4A0DD617;E4FDA3D4;E98B2F57
+cSC4AdvisorTraffic	cSC4AdvisorBase	4A3AD3E1	
+cSC4AdvisorUIAdvisorWinProc	cIGZWinProc;cIGZMessageTarget2		
+cSC4AdvisorUIImageWinProc	cIGZWinProc;cIGZMessageTarget2		
+cSC4AdvisorUtility	cSC4AdvisorBase	CA2C2A2F	
+cSC4Aircraft	cSC4Automaton	C96E75DC	C96E75DC
+cSC4AircraftManager	cSC4AutomataManager	C98F9D4A	C98F9D4A
+cSC4Airplane	cSC4Aircraft	CBEB4F62	
+cSC4AirportDeveloper	cISC4AirportDeveloper;cSC4PortDeveloper	AA2049A1	EA20548D
+cSC4Ambulance	cSC4EmergencyVehicle	6C1ACDE1	
+cSC4AnimatableOccupantFilter	cSC4OccupantFilter		
+cSC4AnimationCoordinator	cIGZMessageTarget2		
+cSC4AnimationTickManager	cISC4AnimationTickManager;cIGZMessageTarget2;cIGZSerializable;cRZSystemService	A9C73857	452294AA;86AD10ED;E4FDA3D4
+cSC4App	cIGZMessageTarget;cIGZMessageTarget2;cIGZWinMessageFilter;cISC4App;cGZApp		26CE01C0;452294AA;C6AE7085;CA263481;E98B2F57
+cSC4AttractorDescription	cISC4ComponentDescription;cRZRefCount		
+cSC4AttractorEffect	cISC4ComponentEffect;cRZRefCount		
+cSC4AudioAEMSEventSystem	cIGZSndEventHandler;cISC4AEMSEvents;cIGZMessageTarget2;cRZSystemService		452294AA;8C1FAEB7;BB523BB2
+cSC4AudioAEMSSoundBank	cIGZUnknown		
+cSC4AudioAmbienceLayer	cIGZMessageTarget2		4A2835FE
+cSC4AudioAmbienceManager	cIGZSystemService;cIGZMessageTarget2;cISC4AudioAmbienceManager;cIGZSndEventHandler		287FB697;6A12F51C
+cSC4AudioAmbienceManagerOccupantFilter	cISC4OccupantFilter		
+cSC4AudioCOMDirector	cRZCOMDllDirector		
+cSC4AudioEmanationModel2D	cIHitSem;cIGZInitShutdown		
+cSC4AudioEmanationModel3D	cIHitSem;cIGZInitShutdown		
+cSC4AudioEmanationModel3DEffects	cIHitSem;cIGZInitShutdown		
+cSC4AudioEmanationModelBase			89E51472;DDCF3BD7
+cSC4AudioEventHandler	cIGZSndEventHandler;cIGZMessageTarget;cIGZMessageTarget2;cIGZInitShutdown		452294AA;89E51472;BB523BB2
+cSC4AudioEventHandlerDisasterFire	cIGZMessageTarget2;cIGZInitShutdown;cSC4OccupantFilter;cIGZSndEventHandler		452294AA;89E51472;BB523BB2
+cSC4AudioListener	cIGZMessageTarget2		452294AA;CA4A66B9
+cSC4AudioPreferencesWinProc	cIGZWinProc		
+cSC4AudioScapeManager	cISC4AudioScapeManager;cIGZSystemService;cIGZMessageTarget2		287FB697;29E39DB4
+cSC4AudioSemManager	cIGZUnknown		
+cSC4AudioSoundManager	cIGZSndEventHandler;cIGZSndUpdateTarget;cIGZSndCompletionFunctionObject;cIGZMessageTarget2		4A47DC0D
+cSC4AuraSimulator	cISC4AuraSimulator;cIGZMessageTarget2;cIGZSerializable	0990BDD8	452294AA;C773E880;E4FDA3D4
+cSC4AutomataAttractor	cSC4AutomataController	6A1628BA	
+cSC4AutomataAttractor::tTemplate	tControllerTemplate		
+cSC4AutomataCOMDirector	cRZCOMDllDirector		
+cSC4AutomataController	cISC4AutomataController;cIGZSerializable	4A18672B	6A1857F8;E4FDA3D4
+cSC4AutomataControllerManager	cISC4AutomataControllerManager;cIGZMessageTarget;cIGZMessageTarget2;cIGZSerializable	CA14CA03	452294AA;CA14C9FC;E4FDA3D4
+cSC4AutomataGenerator	cSC4AutomataController	4A1628C5	
+cSC4AutomataGenerator::tTemplate	tControllerTemplate		
+cSC4AutomataManager	cISC4AutomataManager;cIGZMessageTarget;cIGZSerializable;cIGZMessageTarget2	498F9CB5	098F9BF4;452294AA;E4FDA3D4
+cSC4AutomataScriptSystem	cISC4AutomataScriptSystem;cIGZMessageTarget2;cIGZMessageTarget;cIGZSerializable	4A1B664E	452294AA;8A1B6647;E4FDA3D4;E98B2F57
+cSC4Automaton	cISC4Automaton;cSC4Occupant;cIGZMessageTarget2	A9BC9AB6	452294AA;A9B40F05
+cSC4AutomatonOccupantFilter	cSC4OccupantFilter		
+cSC4Blimp	cSC4Aircraft		
+cSC4BlockingLotOccupantFilter	cSC4OccupantFilter		
+cSC4BrushDescription	cISC4ComponentDescription;cRZRefCount		
+cSC4BrushEffect	cISC4ComponentEffect;cRZRefCount		
+cSC4BudgetSimulator	cISC4BudgetSimulator;cIGZMessageTarget2;cIGZSerializable	E990BE01	452294AA;6772BD23;E4FDA3D4
+cSC4BudgetUIExpenseWinProc	cRZUnknown;cIGZWinProc;cIGZMessageTarget2		
+cSC4BudgetUIIncomeWinProc	cRZUnknown;cIGZWinProc;cIGZMessageTarget2		
+cSC4BudgetUIWinProc	cRZUnknown;cIGZWinProc;cIGZMessageTarget2		22E85D8E;452294AA
+cSC4BuildingDevelopmentSimulator	cISC4BuildingDevelopmentSimulator;cIGZMessageTarget;cIGZMessageTarget2;cIGZSerializable		
+cSC4BuildingOccupant	cISC4BuildingOccupant;cSC4Occupant	A9BD882D	87DDA3A9
+cSC4BuildingPropFilter	cSC4OccupantFilter		
+cSC4BuildingSelectWinProc	cIGZWinProc		
+cSC4Bus	cSC4Vehicle		
+cSC4BusinessUnit	cISC4BusinessUnit;cIGZSerializable;cSCPropertyHolder		6A233069;E4FDA3D4
+cSC4COMDirector	cRZCOMDllDirector		
+cSC4COMSerializer	cRZUnknown;cISC4COMSerializer		699899EA
+cSC4CachedStringTexture	cISC4CachedStringTexture		
+cSC4CameraControl	cIGZSerializable	C9C628EC	C9C628EC;E4FDA3D4
+cSC4CameraDescription	cISC4ComponentDescription;cRZRefCount		
+cSC4CameraEffect	cISC4ComponentEffect;cIGZMessageTarget2;cRZRefCount		
+cSC4CarjackedVehicle	cSC4Vehicle	CBB32B0A	
+cSC4CatalogItem	cISC4CatalogItem		
+cSC4CellTextureModel	cISC4CellTextureModel;cS3DModelInstanceBasic		A9E2831D
+cSC4CheatCodeEntryDialog	cGZWinGenDlg;cIGZWinMessageFilter		
+cSC4City	cISC4City;cIGZMessageTarget2;cIGZSerializable;cSCPropertyHolder	8990C372	66BA4DB5;8990C372;E4FDA3D4
+cSC4CityDetailManager	cISC4CityDetailManager;cIGZSerializable	EAD4BA36	
+cSC4CitySituationAdvice	cISC4CitySituationAdvice;cSC4Advice	8BE3753B	6BEB1E8A
+cSC4CitySituationManager	cISC4CitySituationManager;cIGZMessageTarget2;cIGZMessageTarget;cIGZSerializable;cIGZWinProc	0BB14381	
+cSC4CivicBuildingSimulator	cISC4CivicBuildingSimulator;cIGZMessageTarget2;cIGZSerializable	0A413481	8A41322F
+cSC4CommercialSimulator	cISC4CommercialSimulator;cIGZMessageTarget2;cIGZSerializable	8990C080	077ABEB2;452294AA;E4FDA3D4
+cSC4CompassWinProc	cIGZWinProc;cRZRefCount;cIGZMessageTarget2		22E85D8E;452294AA
+cSC4ComplexViewOccupantFilter	cSC4OccupantFilter		
+cSC4ConfigRuleManager	cISC4ConfigRuleManager;cRZUnknown		
+cSC4ConstructionOccupant	cISC4ConstructionOccupant;cIGZMessageTarget2;cSC4Occupant;cS3DModelInstanceBasic	A97F909E	496E7636
+cSC4CreditsWinProc	cIGZWinProc		
+cSC4CrimeSimulator	cISC4CrimeSimulator;cIGZMessageTarget2;cISC4PropRequester;cIGZSerializable	8990C09A	
+cSC4CtabFilter	cIGZWinMessageFilter		
+cSC4DBSegment	cISC4DBSegment;cGZDBSegmentPackedFile		499899DA;656B8F0C
+cSC4DBSegmentIStream	cRZUnknown;cISC4DBSegmentIStream		051B11BD;4999A8F5
+cSC4DBSegmentOStream	cRZUnknown;cISC4DBSegmentOStream		6999A8FB;C51B11CB
+cSC4DecalEffect	cISC4ComponentEffect		
+cSC4DecalFilter	cSC4OccupantFilter		
+cSC4DefaultOccupantFilter	cSC4OccupantFilter	C9C75EAE	
+cSC4DeleteCityDialog	cSC4DialogWinProcBase		
+cSC4DeleteRegionDialog	cSC4DialogWinProcBase		
+cSC4Demand	cISC4Demand;cIGZSerializable	8990C12D	
+cSC4DemandSimulator	cISC4DemandSimulator;cIGZMessageTarget2;cIGZSerializable	2990BFF2	452294AA;47967E16;E4FDA3D4
+cSC4DemolishByNetworksOccupantFilter	cSC4OccupantFilter		
+cSC4DemolishableOccupantFilter	cSC4OccupantFilter		
+cSC4Demolition	cISC4Demolition;cIGZMessageTarget2;cIGZSerializable	26DDE2EA	
+cSC4DemolitionOccupantFilter	cSC4RealisticOccupantFilter		
+cSC4DepartmentBudget	cISC4DepartmentBudget;cIGZSerializable	E990BFFC	223E2B67;E4FDA3D4;E990BFFC
+cSC4DialogWinProcBase	cIGZWinProc;cRZRefCount		
+cSC4DisasterInstanceEarthquake	cRZUnknown;cISC4DisasterInstance;cIGZMessageTarget2		
+cSC4DisasterInstanceEffect	cRZUnknown;cISC4DisasterInstanceEffect;cIGZMessageTarget2		22223BA4
+cSC4DisasterInstanceFire	cRZUnknown;cISC4DisasterInstanceFire;cISC4DisasterInstance;cIGZMessageTarget2		
+cSC4DisasterInstancePipeBurst	cRZUnknown;cISC4DisasterInstance;cIGZMessageTarget2		22223BA4
+cSC4DisasterInstanceRiot	cRZUnknown;cISC4DisasterInstance;cIGZSerializable;cIGZMessageTarget2		
+cSC4DisasterInstanceToxic	cRZUnknown;cISC4DisasterInstance;cIGZMessageTarget2		22223BA4;EBFB0403
+cSC4DisasterInstanceVolcano	cISC4DisasterInstance;cISC4DisasterInstanceVolcano;cIGZMessageTarget2		
+cSC4DisasterLayer	cRZUnknown;cISC4DisasterLayer;cIGZMessageTarget2		29B02A2C;452294AA
+cSC4DisasterManager	cRZUnknown;cISC4DisasterManager;cIGZMessageTarget2		021E9CBF;452294AA
+cSC4DisasterManagerEarthquake	cSC4DisasterManager	0A086BD3	
+cSC4DisasterManagerEffect	cSC4DisasterManager;cISC4DisasterManagerEffect	6A7B3E9B	CA7B3F3C
+cSC4DisasterManagerFire	cSC4DisasterManager;cISC4DisasterManagerFire;cSC4SingletonT<cSC4DisasterManagerFire>	69C1718E	49B43F57
+cSC4DisasterManagerPipeBurst	cSC4DisasterManager	4A132FDF	
+cSC4DisasterManagerRiot	cSC4DisasterManager	4A38206C	
+cSC4DisasterManagerToxic	cSC4DisasterManager;cISC4DisasterManagerToxic	EBFB0402	4C1E8345
+cSC4DisasterManagerVolcano	cSC4DisasterManager;cISC4DisasterManagerVolcano		
+cSC4DispatchManager	cISC4DispatchManager;cIGZMessageTarget2;cIGZSerializable	4990BD93	452294AA;694028EC;E4FDA3D4
+cSC4DispatchVehicleView	cSC4ViewObject3D;cIGZMessageTarget2		
+cSC4DummyAutoOccupant	cSC4Occupant		
+cSC4DummyOccupant	cSC4Occupant		
+cSC4DynamicParticleDescription	cRZRefCount		
+cSC4DynamicParticleEffect	cISC4ComponentEffect;cRZRefCount		
+cSC4DynamicParticleSystem	cSC4ViewObject3D;cIGZMessageTarget2		
+cSC4EffectMaps	cISC4EffectMaps;cRZUnknown		0A5EAA1A
+cSC4EffectsCollection	cISC4EffectsCollection		
+cSC4EffectsManager	cISC4EffectsManager;cISC4ViewObject3D;cIGZMessageTarget2;cSC4EffectMaps;cSC4EffectsCollection		0A5EAA1A;452294AA;C97CF5CD;C97CF5CE
+cSC4EffectsParser	cISC4EffectsParser;nSCRes::cCommandParser		
+cSC4EffectsResource	cISC4EffectsResource;cSC4EffectsCollection;cGZPersistResource		
+cSC4EffectsResourceFactory	cGZPersistResourceFactory		
+cSC4EmergencyVehicle	cSC4Vehicle		
+cSC4EstablishCityWinProc	cIGZWinProc		
+cSC4FeatureManager	cISC4FeatureManager		
+cSC4FireOccupant	cISC4FireOccupant;cSC4Occupant	29D25F1D	69D25C60
+cSC4FirePlaneDispatchSource	cISC4DispatchSource;cIGZMessageTarget2;cIGZSerializable		
+cSC4FireProtectionSimulator	cISC4FireProtectionSimulator;cSC4ProtectionSimulator	2990C05A	452294AA;88F54C7B;C9C00435;E4FDA3D4
+cSC4FireTruck	cSC4EmergencyVehicle	AA222B83	
+cSC4FlammabilitySimulator	cISC4FlammabilitySimulator;cIGZMessageTarget2;cIGZSerializable	E990C045	48F41617;E4FDA3D4;E990C045
+cSC4FloraBlockingOccupantFilter	cSC4OccupantFilter		
+cSC4FloraOccupant	cISC4FloraOccupant;cSC4Occupant	A9C05C85	A9C05C85
+cSC4FloraSimulator	cISC4FloraSimulator;cIGZMessageTarget2;cIGZSerializable	C990C034	06C66177;C990C034;E4FDA3D4
+cSC4FoundationModel	cS3DModelInstanceBasic		
+cSC4FoundationOccupant	cISC4FoundationOccupant;cSC4Occupant	49C05C8F	C8FCE101
+cSC4GDriversCOMDirector	cRZCOMDllDirector		
+cSC4GameDataRegistry	cISC4GameDataRegistry;cRZSystemService		E898ED03
+cSC4GamePreferencesWinProc	cIGZWinProc		
+cSC4GenericDialogWinProc	cIGZWinProc		
+cSC4GeometrySourcedParticlesEffect	cSC4ParticlesEffect		
+cSC4GetawayVan	cSC4Vehicle	EA863423	
+cSC4GlyphTextureInfo	cISC4GlyphTextureInfo		
+cSC4GlyphTextureManager	cISC4GlyphTextureManager;cRZSystemService;cIGZMessageTarget2		
+cSC4GraphsViewWinProc	cIGZMessageTarget2;cIGZWinProc		22E85D8E;452294AA
+cSC4GrowthDeveloper	cISC4GrowthDeveloper;cIGZMessageTarget2;cIGZSerializable	0990C138	452294AA;E4FDA3D4;E7CDD662
+cSC4Helicopter	cSC4Aircraft	8BA98EDA	
+cSC4HistoryWarehouse	cISC4HistoryWarehouse;cIGZMessageTarget2;cIGZSerializable	89EFA536	452294AA;69F4A803;E4FDA3D4
+cSC4HoverQueriableOccupantFilter	cSC4OccupantFilter		
+cSC4ImportCityDialog	cSC4DialogWinProcBase		
+cSC4IndustrialSimulator	cISC4IndustrialSimulator;cIGZMessageTarget2;cIGZSerializable	A990C022	452294AA;477A9E7D;E4FDA3D4
+cSC4InsideLotOccupantFilter	cSC4OccupantFilter		
+cSC4LandValueSimulator	cISC4LandValueSimulator;cIGZMessageTarget2;cIGZSerializable	E990C18E	452294AA;E4FDA3D4;E7781D8C
+cSC4LandfillDeveloper	cISC4LandfillDeveloper;cIGZMessageTarget2;cIGZSerializable	EA09D4AE	452294AA;8A09D502;E4FDA3D4
+cSC4LandfillOccupant	cISC4LandfillOccupant;cSC4Occupant	8A22BEBE	26BB767E;2A15F262;E4FDA3D4
+cSC4LandfillZone	cIGZMessageTarget2		452294AA
+cSC4LegendDialogWinProc	cIGZWinProc		
+cSC4LightingManager	cISC4LightingManager;cIGZMessageTarget2		452294AA;681BD52A
+cSC4LineGraph	cGZLineGraph		
+cSC4LineItem	cISC4LineItem;cIGZSerializable	AA313C9F	AA313C9F;E4FDA3D4
+cSC4LoadRegionDialog	cSC4DialogWinProcBase		
+cSC4Lot	cISC4Lot;cIGZSerializable;cSCPropertyHolder;cISC4TrafficSource	C9BD5D4A	
+cSC4LotBaseTextureOccupant	cISC4LotBaseTextureOccupant;cSC4Occupant	C97F987C	097F6D98
+cSC4LotConfiguration	cISC4LotConfiguration		
+cSC4LotConfigurationFilter	cISC4LotConfigurationFilter		
+cSC4LotConfigurationFilterByBuildingType	cSC4LotConfigurationFilter		
+cSC4LotConfigurationFilterMonopoly	cSC4LotConfigurationFilter		
+cSC4LotConfigurationManager	cISC4LotConfigurationManager;cIGZMessageTarget2;cIGZSerializable	299062C0	
+cSC4LotDeveloper	cISC4LotDeveloper;cIGZMessageTarget2;cIGZSerializable	A990BFE0	452294AA;4818E5D2;E4FDA3D4
+cSC4LotPropFilter	cSC4OccupantFilter		
+cSC4LotRetainingWallModel	cISC4LotRetainingWallModel;cS3DModelInstanceBasic		A9E2831E
+cSC4LotRetainingWallOccupant	cISC4LotRetainingWallOccupant;cSC4Occupant	49C05C9F	295D1162
+cSC4MassTransitTrain	cSC4Train		
+cSC4MayorLimo	cSC4Vehicle	4C0DD224	
+cSC4MissingPluginDataReporter	cRZUnknown;cIGZMessageTarget2		
+cSC4MissingPluginPackOccupantFilter	cSC4OccupantFilter		
+cSC4MissingPluginPacksDialog	cIGZWinMessageFilter		
+cSC4ModelBackgroundLoader	cIGZUnknown		
+cSC4ModelBasedParticlesEffect	cSC4ParticlesEffect		
+cSC4ModelMaker	cIGZMessageTarget2;cIGZSerializable	A9C741B3	
+cSC4MySim	cSC4Advisor;cISC4MySim	4A1DBBBF	0A1DA42F;8BC01FFE
+cSC4MySimAdvice	cSC4Advice	6A9335DE	
+cSC4MySimAgentSimulator	cISC4MySimAgentSimulator;cIGZMessageTarget2;cIGZSerializable	29E37DEC	452294AA;A9E37EBB;E4FDA3D4
+cSC4MySimBalloonAdvice	cSC4Advice;cISC4MySimBalloonAdvice	6B70EFAD	2B722C71;6B70E6D9
+cSC4MySimBalloonWinProc	cIGZWinProc;cIGZMessageTarget2;cRZUnknown		
+cSC4MySimDispatch	cRZUnknown;cIGZMessageTarget2;cIGZSerializable	CBC14674	452294AA;E4FDA3D4;EB8B6F9A
+cSC4MySimInputControlChangeHouse	cSC4ViewInputControl		
+cSC4MySimInputControlChangeJob	cSC4ViewInputControl		
+cSC4MySimInputControlDispatch	cSC4ViewInputControl;cIGZMessageTarget2		
+cSC4MySimInputControlMoveIn	cSC4ViewInputControl		
+cSC4MySimPool	cISC4MySimPool		
+cSC4MySimWinProc	cIGZWinProc;cIGZMessageTarget2;cRZUnknown		22E85D8E;452294AA
+cSC4MyStreetSim	cSC4MySim;cISC4MyStreetSim	0BF606A5	0BF606A5;0BF61276
+cSC4MyStreetSimInputControl	cSC4ViewInputControl		
+cSC4Nation	cISC4Nation;cIGZMessageTarget2;cIGZSerializable	C9DC0477	452294AA;89D2C366
+cSC4NeighborConnection	cISC4NeighborConnection;cIGZSerializable;cSCPropertyHolder;cISC4TrafficSource	0A134F24	E4FDA3D4
+cSC4NeighborDeal	cISC4NeighborDeal;cIGZSerializable;cSCPropertyHolder	2A134F42	E4FDA3D4
+cSC4NeighborsSimulator	cISC4NeighborsSimulator;cIGZMessageTarget2;cIGZSerializable	C990C0A4	0773FEF0;452294AA;E4FDA3D4
+cSC4NetworkBridgeOccupant	cSC4NetworkOccupantWithPreBuiltModel		
+cSC4NetworkConstructionCrew	cIGZMessageTarget2		
+cSC4NetworkLayoutCustomView	cISC4CustomView;cRZRefCount		
+cSC4NetworkLayoutView	cSC4ViewObject3D		
+cSC4NetworkLot	cISC4NetworkLot		
+cSC4NetworkLotConfiguration	cISC4NetworkLotConfiguration		
+cSC4NetworkLotManager	cISC4NetworkLotManager;cIGZMessageTarget2;cIGZSerializable	E9A6CD3B	452294AA;89A5BA3F;E4FDA3D4
+cSC4NetworkManager	cISC4NetworkManager;cIGZMessageTarget2;cIGZSerializable	C990BD46	452294AA;A9764C8C;E4FDA3D4
+cSC4NetworkORFilter	cSC4OccupantFilter		
+cSC4NetworkOccupant	cISC4NetworkOccupant;cSC4Occupant;cS3DModelInstanceBasic	C9C05C6E	
+cSC4NetworkOccupantFilter	cSC4OccupantFilter		
+cSC4NetworkOccupantModelInstance	cS3DModelInstance		
+cSC4NetworkOccupantWithPreBuiltModel	cSC4NetworkOccupant	49C1A034	49C1A034;A821EF94;A9764C8C
+cSC4NetworkPreview	cSC4ViewObject3D		
+cSC4NetworkTileNeighborhood	cSC4TileNeighborhood		
+cSC4NetworkTool	cISC4NetworkTool;cIGZMessageTarget2		0A74CA15;452294AA
+cSC4NetworkToolUI	cISC4NetworkToolUI;cIGZWinProc;cIGZMessageTarget2;cRZRefCount		
+cSC4NetworkTunnelOccupant	cSC4NetworkOccupantWithPreBuiltModel		
+cSC4NewRegionDialog	cSC4DialogWinProcBase		
+cSC4NewsTickerWinProc	cIGZMessageTarget2;cIGZWinProc		22E85D8E;452294AA
+cSC4ObliterateCity	cSC4ViewInputControl;cIGZMessageTarget2		
+cSC4ObliterateOccupantFilter	cSC4OccupantFilter		
+cSC4Occupant	cISC4Occupant;cIGZSerializable;cSCExemplarPropertyHolder	A9BC9AB6	26BB767E;E4FDA3D4
+cSC4OccupantFilter	cISC4OccupantFilter;cIGZSerializable	A9C74DC9	46A80026;E4FDA3D4
+cSC4OccupantFilterByGroupAndDistance	cSC4OccupantGroupOccupantFilter		
+cSC4OccupantFilterByNetworkFlags	cSC4OccupantFilter		
+cSC4OccupantGroupOccupantFilter	cSC4OccupantFilter		
+cSC4OccupantGroupTemplate	cSC4OccupantFilter		
+cSC4OccupantImmovabilityFilter	cSC4OccupantFilter		
+cSC4OccupantManager	cISC4OccupantManager;cIGZSerializable;cIGZMessageTarget2	098F964D	452294AA;C6BB8334;E4FDA3D4
+cSC4OccupantTypeFilter	cSC4OccupantFilter	E9C75ED1	
+cSC4OccupantTypesFilter	cSC4OccupantFilter	E9C75EE8	
+cSC4OccupantTypesFilterHashed	cSC4OccupantFilter		
+cSC4OrdinanceCarpoolIncentive	cSC4OrdinanceSimple		
+cSC4OrdinanceCleanAir	cSC4OrdinanceSimple		
+cSC4OrdinanceCommunityCPRTraining	cSC4OrdinanceSimple		
+cSC4OrdinanceFreeClinics	cSC4OrdinanceSimple		
+cSC4OrdinanceJuniorSportsLeague	cSC4OrdinanceSimple		
+cSC4OrdinanceLandfillGasRecovery	cSC4OrdinanceSimple		
+cSC4OrdinanceLegalizeGambling	cSC4OrdinanceSimple		
+cSC4OrdinanceMandatorySmokeDetectors	cSC4OrdinanceSimple		
+cSC4OrdinanceNeighborhoodWatch	cSC4OrdinanceSimple		
+cSC4OrdinanceNuclearFreeZone	cSC4OrdinanceSimple		
+cSC4OrdinancePaperReductionAct	cSC4OrdinanceSimple		
+cSC4OrdinancePowerConservation	cSC4OrdinanceSimple		
+cSC4OrdinanceProReadingCampaign	cSC4OrdinanceSimple		
+cSC4OrdinanceShuttleService	cSC4OrdinanceSimple		
+cSC4OrdinanceSimple	cISC4Ordinance;cIGZSerializable;cSCExemplarPropertyHolder	8BD4FC74	8BD4FC74;AA5E2247;E4FDA3D4
+cSC4OrdinanceSimulator	cISC4OrdinanceSimulator;cIGZMessageTarget2;cIGZSerializable	A990C08E	41193C3A;452294AA;A990C08E;E4FDA3D4
+cSC4OrdinanceTireRecycling	cSC4OrdinanceSimple		
+cSC4OrdinanceTouristPromotion	cSC4OrdinanceSimple		
+cSC4OrdinanceTrashPresort	cSC4OrdinanceSimple		
+cSC4OrdinanceVehicleEmissionStandard	cSC4OrdinanceSimple		
+cSC4OrdinanceWaterConservation	cSC4OrdinanceSimple		
+cSC4OrdinanceYouthCurfew	cSC4OrdinanceSimple		
+cSC4PanelUIWinProc	cIGZWinProc		
+cSC4ParkManager	cISC4ParkManager;cIGZMessageTarget2;cIGZSerializable	AA3FE6BC	452294AA;AA3FE6BC;E4FDA3D4
+cSC4ParticlesEffect	cISC4ComponentEffect;cSCParticleSimulatorBase		
+cSC4PathFinder	cISC4PathFinder		
+cSC4PathInfo	cISC4PathInfo;cGZPersistResource		456B8F1D;A9667793
+cSC4PathInfoFactory	cGZPersistResourceFactory		
+cSC4PathView	cSC4ViewObject3D		
+cSC4PatrolCar	cSC4EmergencyVehicle	4A222B98	
+cSC4Pedestrian	cSC4TrafficAutomaton	896E75AF	896E75AF;8B99EE7C
+cSC4PedestrianManager	cSC4TrafficAutomataManager	C98F9D17	C98F9D17
+cSC4PedestrianOneShot	cSC4Pedestrian		
+cSC4PickSimWinProc	cRZUnknown;cIGZWinProc;cIGZMessageTarget2		
+cSC4PipeConnectionOccupant	cSC4UndergroundConnectionOccupant	EA0A5ACF	EA0A5ACF
+cSC4PipeCustomView	cSC4UndergroundCustomView		
+cSC4PipeOccupant	cSC4UndergroundOccupant	49C05B9F	
+cSC4PipeTool	cSC4UndergroundNetworkTool		
+cSC4PlaceLotOccupantFilter	cSC4OccupantFilter		
+cSC4PlacedNetworkOccupantFilter	cSC4OccupantFilter		
+cSC4PlumbingSimulator	cISC4PlumbingSimulator;cIGZMessageTarget2;cIGZSerializable	0990C075	452294AA;47782CCC;E4FDA3D4
+cSC4PoliceHelicopterDispatchSource	cISC4DispatchSource;cIGZMessageTarget2;cIGZSerializable		
+cSC4PoliceSimulator	cISC4PoliceSimulator;cSC4ProtectionSimulator	6990C04F	452294AA;67659895;C9C00435;E4FDA3D4
+cSC4PollutionSimulator	cISC4PollutionSimulator;cIGZMessageTarget2;cISC4PropRequester;cIGZSerializable	8990C065	877181EC;8990C065;E4FDA3D4
+cSC4PortDeveloper	cISC4PortDeveloper;cIGZMessageTarget2;cIGZSerializable	0A2C4EEE	452294AA;4A2C4E69;E4FDA3D4
+cSC4PowerLineOccupant	cISC4PowerLineOccupant;cSC4Occupant	C9C05C5D	A9764C8C;C98F3B24;C9C05C5D
+cSC4PowerLineTool	cSC4NetworkTool		
+cSC4PowerPoleOccupant	cISC4PowerPoleOccupant;cIGZMessageTarget2;cSC4Occupant;cS3DModelInstanceBasic	09C05C6A	09C05C6A;26A68448;452294AA;A8C86142;A9764C8C
+cSC4PowerSimulator	cISC4PowerSimulator;cIGZMessageTarget2;cIGZSerializable	0990C005	452294AA;E4FDA3D4;E9E7BFF5
+cSC4ProgressScreen	cIGZMessageTarget2;cRZRefCount		
+cSC4PropDeveloper	cISC4PropDeveloper;cIGZMessageTarget2;cIGZSerializable	89C48F47	E4FDA3D4
+cSC4PropManager	cISC4PropManager;cIGZMessageTarget2;cIGZSerializable	A990BD10	
+cSC4PropOccupant	cISC4PropOccupant;cIGZMessageTarget2;cSC4Occupant	2977AA47	
+cSC4PropOccupantAutomataController	cISC4PropOccupantAutomataController;cSC4PropOccupant	2A4017A0	2A4017A0;8A401788
+cSC4PropOccupantBurntBuilding	cSC4PropOccupant;cS3DModelInstanceBasic		
+cSC4PropOccupantFilter	cSC4OccupantFilter		
+cSC4PropOccupantTerrainDecal	cISC4PropOccupantTerrainDecal;cSC4PropOccupant		
+cSC4PropOccupantVisualEffect	cISC4PropOccupantVisualEffect;cSC4PropOccupant	2977AA49	09820792;2977AA49
+cSC4PropPlacementProperties	cGZPersistResource		
+cSC4PropPlacementPropertiesFactory	cGZPersistResourceFactory		
+cSC4ProtectionSimulator	cIGZMessageTarget2;cISC4DispatchSource;cIGZSerializable		
+cSC4PylonOccupant	cISC4PylonOccupant;cIGZMessageTarget2;cSC4Occupant;cS3DModelInstanceBasic	49B6D69B	452294AA;C9B6D7D6
+cSC4QueriableOccupantFilter	cSC4HoverQueriableOccupantFilter		
+cSC4QueryDialogWinProc	cRZUnknown;cIGZWinProc;cIGZMessageTarget2		
+cSC4QueryMessageFilter	cIGZWinMessageFilter		
+cSC4RealisticOccupantFilter	cSC4DefaultOccupantFilter		
+cSC4Region	cISC4Region		89D2BE26
+cSC4RegionSignpostAnimatorWinProc	cIGZWinProc;cRZRefCount		
+cSC4RegionalCity	cISC4RegionalCity;cIGZMessageTarget2;cIGZSerializable	6A037C24	452294AA;69D2BE1D;E4FDA3D4
+cSC4RegionalTerrainMap	cISTETerrainMap;cRZRefCount		AB953253
+cSC4RegionalTerrainView	cSC4ViewObject3D		
+cSC4RenderProperties	cISC4RenderProperties;cRZUnknown		
+cSC4ResidentialSimulator	cISC4ResidentialSimulator;cIGZMessageTarget2;cIGZSerializable	4990C013	077AC1EE;452294AA;E4FDA3D4
+cSC4ResourceLibCOMDirector	cRZCOMDllDirector		
+cSC4RewardAdvice	cSC4Advice	AA371C32	
+cSC4RiotPolice	cSC4Pedestrian		
+cSC4RuleParser	nSCRes::cCommandParser		
+cSC4ScriptServiceResourceFactory	cIGZUIScriptServiceResourceFactory		
+cSC4ScriptedWindowCOMDirector	cRZCOMDllDirector		
+cSC4ScrubberDescription	cISC4ComponentDescription;cRZRefCount		
+cSC4ScrubberEffect	cISC4ComponentEffect;cRZRefCount		
+cSC4SeaportDeveloper	cISC4SeaportDeveloper;cSC4PortDeveloper	EA230A28	CA22FE3E
+cSC4SequenceDescription	cISC4ComponentDescription;cRZRefCount		
+cSC4SequenceEffect	cISC4ComponentEffect;cRZRefCount		
+cSC4SignOrLabelFilter	cSC4OccupantFilter		
+cSC4SignpostFilter	cSC4OccupantFilter		
+cSC4SignpostOccupant	cISC4SignpostOccupant;cSC4PropOccupant;cS3DModelInstanceBasic	AB72FBB3	4B44FBE2
+cSC4SimFireCrew	cSC4Pedestrian		
+cSC4SimGrid<double>	cISC4SimGrid<double>;cIGZSerializable		
+cSC4SimGrid<float>	cISC4SimGrid<float>;cIGZSerializable		
+cSC4SimGrid<int>	cISC4SimGrid<int>;cIGZSerializable		
+cSC4SimGrid<long long>	cISC4SimGrid<long long>;cIGZSerializable		
+cSC4SimGrid<short>	cISC4SimGrid<short>;cIGZSerializable		
+cSC4SimGrid<signed char>	cISC4SimGrid<signed char>;cIGZSerializable		
+cSC4SimGrid<unsigned char>	cISC4SimGrid<unsigned char>;cIGZSerializable		
+cSC4SimGrid<unsigned int>	cISC4SimGrid<unsigned int>;cIGZSerializable		
+cSC4SimGrid<unsigned long long>	cISC4SimGrid<unsigned long long>;cIGZSerializable		
+cSC4SimGrid<unsigned short>	cISC4SimGrid<unsigned short>;cIGZSerializable		
+cSC4Simulator	cISC4Simulator;cIGZSerializable;cRZSystemService;cIGZMessageTarget2	2990C1E5	452294AA;8695664E;E4FDA3D4
+cSC4SingletonT<cSC4DisasterManagerFire>			
+cSC4SituationUIImageWinProc	cSC4AdvisorUIImageWinProc		
+cSC4SoundDescription	cISC4ComponentDescription;cRZRefCount		
+cSC4SoundEffect	cISC4ComponentEffect;cRZRefCount		
+cSC4StoplightPropOccupantFilter	cSC4OccupantFilter		
+cSC4StringSpecificationOccupantFilter	cSC4OccupantFilter		
+cSC4SubBudgetWindow	cIGZWinProc		
+cSC4SubwayConnectionOccupant	cSC4UndergroundConnectionOccupant		
+cSC4SubwayCustomView	cSC4UndergroundCustomView		
+cSC4SubwayOccupant	cSC4UndergroundOccupant		
+cSC4SubwayOccupantFilter	cSC4OccupantFilter		
+cSC4SubwayTool	cSC4UndergroundNetworkTool		
+cSC4SurfaceNetworkOccupantFilter	cISC4OccupantFilter;cRZRefCount		
+cSC4Tank	cSC4Vehicle		
+cSC4TextDecalOccupant	cISC4TextDecalOccupant;cSC4PropOccupant	8B79C707	2B3B7D86
+cSC4TileNeighborhood			
+cSC4TiledScrollingCanvas	cSC4ViewObject3D		
+cSC4TimeDisplayMiniWindowWinProc	cIGZWinProc		
+cSC4TipOfTheDayWinProc	cIGZWinProc		
+cSC4ToolTipManager	cIGZWinToolTipMgr		
+cSC4ToxicOccupant	cISC4ToxicOccupant;cSC4Occupant	ABF98CB5	ABF98CB3
+cSC4TractDeveloper	cISC4TractDeveloper;cIGZMessageTarget2;cIGZSerializable	2990C142	452294AA;A818ED1B;E4FDA3D4
+cSC4TrafficAutomataManager	cSC4AutomataManager		
+cSC4TrafficAutomaton	cSC4Automaton		8B99EE7C
+cSC4TrafficNetworkMap	cISC4TrafficNetworkMap;cIGZMessageTarget;cIGZMessageTarget2;cIGZSerializable	6A0F82B2	452294AA;CA0F81B9;E4FDA3D4
+cSC4TrafficQueryOccupantFilter	cSC4OccupantFilter		
+cSC4TrafficSimulator	cISC4TrafficSimulator;cIGZMessageTarget2;cIGZSerializable	6990C1AA	452294AA;68027F37;E4FDA3D4
+cSC4TrailerVehicle	cSC4Vehicle		
+cSC4Train	cSC4TrainCar		
+cSC4TrainCar	cSC4Vehicle		
+cSC4TutorialSystem	cISC4TutorialSystem;cIGZMessageTarget2;cIGZMessageTarget;cIGZSerializable;cRZUnknown	AA3836FB	452294AA;AA3836F6;E4FDA3D4;E98B2F57
+cSC4TutorialTask	cISC4TutorialTask;cRZUnknown		8A09F5F5
+cSC4TutorialUIWinProc	cRZUnknown;cIGZWinProc;cIGZMessageTarget2		
+cSC4UIHTMLHook	cRZRefCount;cIGZWWWSystemURLHandler		
+cSC4UndergroundConnectionOccupant	cSC4Occupant;cIGZMessageTarget2;cS3DModelInstanceBasic	8A139184	8A139184;A9764C8C
+cSC4UndergroundCustomView	cRZRefCount;cISC4CustomView;cIGZMessageTarget2		
+cSC4UndergroundNetworkTool	cSC4NetworkTool		
+cSC4UndergroundOccupant	cSC4NetworkOccupant		4A10AFC2;A821EF94;A9764C8C
+cSC4Vehicle	cSC4TrafficAutomaton	896E714A	896E714A;8B99EE7C
+cSC4VehicleManager	cSC4TrafficAutomataManager	A98F9D3B	A98F9D3B
+cSC4VideoPreferencesWinProc	cIGZWinProc		
+cSC4View3DWin	cISC4View3DWin;cIGZMessageTarget2;cIGZWinMessageFilter;cGZWin		22BA0121;452294AA;C6AE7085
+cSC4ViewInputControl	cISC4ViewInputControl		C6BB8345
+cSC4ViewInputControlCityScroll	cSC4ViewInputControl		
+cSC4ViewInputControlCitySituations	cSC4ViewInputControl;cIGZMessageTarget2		
+cSC4ViewInputControlDemolish	cSC4ViewInputControl		
+cSC4ViewInputControlDispatch	cSC4ViewInputControl;cIGZMessageTarget2		
+cSC4ViewInputControlEffect	cSC4ViewInputControl		
+cSC4ViewInputControlEffectDisaster	cSC4ViewInputControlEffect		
+cSC4ViewInputControlFlora	cSC4ViewInputControl		
+cSC4ViewInputControlGameOfLife	cSC4ViewInputControl;cIGZMessageTarget2		
+cSC4ViewInputControlLabelTool	cSC4ViewInputControl;cIGZWinMessageFilter		
+cSC4ViewInputControlLevelTerrain	cSC4ViewInputControl		
+cSC4ViewInputControlNetworkIntxTool	cSC4ViewInputControl		
+cSC4ViewInputControlNetworkTool	cSC4ViewInputControl;cIGZMessageTarget2		
+cSC4ViewInputControlPlaceLot	cSC4ViewInputControl;cIGZMessageTarget2		452294AA;C6BB8345
+cSC4ViewInputControlPlayerDrive	cSC4ViewInputControl;cIGZMessageTarget2;cIGZWinProc		
+cSC4ViewInputControlQuery	cSC4ViewInputControl;cIGZMessageTarget2		452294AA;C6BB8345
+cSC4ViewInputControlSignLabelDemolish	cSC4ViewInputControl		
+cSC4ViewInputControlSignTool	cSC4ViewInputControl;cIGZMessageTarget		C6BB8345;E98B2F57
+cSC4ViewInputControlTerrainScrubber	cSC4ViewInputControl;cIGZMessageTarget2		
+cSC4ViewInputControlTollBooth	cSC4ViewInputControl		
+cSC4ViewInputControlTorch	cSC4ViewInputControl;cIGZMessageTarget2		
+cSC4ViewInputControlZone	cSC4ViewInputControl;cIGZMessageTarget2		452294AA;C6BB8345
+cSC4ViewLevelOccupantFilter	cSC4OccupantFilter		
+cSC4ViewObject3D	cISC4ViewObject3D;cRZUnknown		
+cSC4VisibleAnimatableOccupantFilter	cSC4OccupantFilter		
+cSC4VisualEffect	cISC4VisualEffect;cISC4ComponentEffect		2C279933
+cSC4WaterOccupantFilter	cSC4OccupantFilter		
+cSC4WaterPathFinder	cIGZMessageTarget2		
+cSC4Watercraft	cSC4Automaton	096E75F5	096E75F5
+cSC4WatercraftManager	cSC4AutomataManager	A98F9D28	A98F9D28
+cSC4WateredPipeFilter	cSC4OccupantFilter		
+cSC4WealthRequester	cISC4PropRequester;cIGZSerializable	89C49986	89C498BE;E4FDA3D4
+cSC4WeatherSimulator	cISC4WeatherSimulator;cIGZMessageTarget;cIGZMessageTarget2;cIGZSerializable	2990C1BC	452294AA;C6C66245;E4FDA3D4;E98B2F57
+cSC4WinAdviceList	cGZWin;cISC4WinAdviceList		22BA0121;CA1492A2
+cSC4WinAlertBorder	cGZWin;cRZRefCount;cISC4WinAlertBorder		22BA0121;E98B2F57
+cSC4WinAnimationRecorder	cGZWin		
+cSC4WinAuraBar	cGZWin;cRZRefCount;cISC4WinAuraBar		22BA0121;4A5D1208;E98B2F57
+cSC4WinCalloutBox	cISC4WinCalloutBox;cGZWin		C9B432CF
+cSC4WinCatalogView	cISC4WinCatalogView;cGZWin		49D98264
+cSC4WinGameDelay	cGZWin		
+cSC4WinGenTransparent	cGZWinGen		
+cSC4WinGridPopupStringListMenu	cGZWinGrid		
+cSC4WinIMECandidateList	cGZWinIMECandidateList		
+cSC4WinIntroVideoScreen	cGZWin		
+cSC4WinLoadHeightField	cGZWin		
+cSC4WinLotConfigurationChooser	cGZWinGen		
+cSC4WinLotConfigurationEditor	cGZWinGen;cIGZWinMessageFilter		22BA0121;C6AE7085;E98B2F57
+cSC4WinMapView	cISC4ViewManager;cIGZMessageTarget2;cGZWinGen		452294AA;67C5BEDE
+cSC4WinMiniMap	cGZWin;cISC4WinMiniMap;cIGZMessageTarget2		22BA0121;CA318385;E98B2F57
+cSC4WinNetworkLotChooser	cGZWinGen		
+cSC4WinNetworkLotEditor	cSC4WinLotConfigurationEditor		
+cSC4WinRCI	cISC4WinRCI;cGZWin;cIGZMessageTarget2		22BA0121;452294AA;89E1574C
+cSC4WinRegion3DView	cGZWin		
+cSC4WinRegionClouds	cGZWin		
+cSC4WinRegionScreen	cGZWin;cIGZWinMessageFilter;cIGZMessageTarget2		22BA0121;C6AE7085
+cSC4WinRegionScroll	cGZWin		
+cSC4WinRegionView	cGZWin;cISC4TiledScrollingCanvasSource		
+cSC4WinResizableOutline	cGZWin		
+cSC4WinSnapshotAlbum	cIGZWinProc		
+cSC4WinSnapshotTaker	cGZWin		
+cSC4WinSplashScreen	cGZWin;cIGZMessageTarget2		452294AA;AA38326E
+cSC4WinTertiaryMenuFrame	cISC4WinTertiaryMenuFrame;cGZWin		8A25CE2C
+cSC4WinText	cGZWinText		
+cSC4WinTrendBar	cISC4WinTrendBar;cGZWin;cIGZMessageTarget2		22BA0121;452294AA;CA5C2F84
+cSC4ZoneDeveloper	cISC4ZoneDeveloper;cISC4LotManager;cIGZMessageTarget2;cIGZSerializable	498F9B01	452294AA;681905BD;E4FDA3D4;E818ED2B
+cSC4ZoneManager	cISC4ZoneManager;cIGZMessageTarget2;cIGZSerializable	298F9B2D	452294AA;67652433;E4FDA3D4
+cSC4ZoomRotationModelChangeOccupantFilter	cSC4OccupantFilter		
+cSCBoolTextEntryView	cSCStandardTypeEntryView		
+cSCColorSequenceEntryView	cSCStandardTypeEntryView		
+cSCEditValueDlg	cGZWin		
+cSCExemplarCache	cRZSystemService;cISCExemplarCache;cRZRefCount;cIGZMessageTarget2		452294AA
+cSCExemplarPropertyHolder	cSCPropertyHolder;cISCExemplarPropertyHolder		0AC2B5F7;25216283
+cSCExemplarResourceView	cSCResCatBaseView;cISCResourceView		
+cSCFloat32TextEntryView	cSCStandardTypeEntryView		
+cSCGeneralResponseCurveEntryView	cSCStandardTypeEntryView;cISCValueFormatter		
+cSCHappinessCurveEntryView	cSCStandardTypeEntryView;cISCValueFormatter		
+cSCLua	cGZLua5;cISCLua;cISC4GameDataRegistryNotificationTarget		
+cSCLuaCOMDirector	cRZCOMDllDirector		
+cSCParticleSimulatorBase	cIGZUnknown		
+cSCProperty	cISCProperty;cRZVariant		452160EC;60FD4D2B
+cSCPropertyHolder	cISCPropertyHolder		25216283
+cSCPropertyView	cGZWin		
+cSCResCatBaseView	cGZWin		
+cSCResCatalogPickerView	cISCValueEditView;cSCResourceCatalogView		
+cSCResExemplar	cISCResExemplar;cGZPersistResource;cSCPropertyHolder	00000000	25216283;456B8F1D;A52160F5
+cSCResExemplarCohort	cISCResExemplarCohort;cGZPersistResource;cSCPropertyHolder	00000000	25216283;452160FB;456B8F1D
+cSCResExemplarCohortFactory	cGZPersistResourceFactory		
+cSCResExemplarFactory	cGZPersistResourceFactory		
+cSCResFilterFixedGroupAndTypeId	cRZUnknown;cIGZPersistResourceKeyFilter		
+cSCResKeyEnumerator	cISCResKeyEnumerator;cRZRefCount		A787D86B
+cSCResKeyInputView	cGZWin		
+cSCResKeyTable	cISCResKeyTable;cRZRefCount	67336285	E4FDA3D4
+cSCResKeyTableEntryView	cISCValueEditView;cISCValueEditResKeyTableView;cSCResCatBaseView		
+cSCResProperty	cISCResProperty;cSCProperty;cGZPersistResource		452160EC;60FD4D2B;E52184AB
+cSCResourceCatalogView	cISCResourceCatalogView;cGZWin		7A368EE3
+cSCSint32TextEntryView	cSCStandardTypeEntryView		
+cSCSint64TextEntryView	cSCStandardTypeEntryView		
+cSCSint8TextEntryView	cSCStandardTypeEntryView		
+cSCStandardTypeEntryView	cGZWin;cISCValueEditView		06C5FF7B
+cSCStringDetokenizer	cISCStringDetokenizer		
+cSCStringDetokenizerDefault	cSCStringDetokenizer		
+cSCStringEntryView	cSCStandardTypeEntryView		
+cSCUint32ComboBoxEntryView	cSCStandardTypeEntryView		
+cSCUint32SpinnerEntryView	cSCStandardTypeEntryView		
+cSCUint32TextEntryView	cSCStandardTypeEntryView		
+cSCUint8ComboBoxEntryView	cSCStandardTypeEntryView		
+cSCUint8TextEntryView	cSCStandardTypeEntryView		
+cSGLDX7D3DX	cISGLDX7D3DX;cRZRefCount		
+cSGLDX7Direct3DDevice7Stub	IDirect3DDevice7		
+cSLString	cRZString		
+cSLTokenField<cGZPersistResourceKey>	cSLTokenFieldBase		
+cSLTokenField<cRZString>	cSLTokenFieldBase		
+cSLTokenField<double>	cSLTokenFieldBase		
+cSLTokenField<float>	cSLTokenFieldBase		
+cSLTokenField<int>	cSLTokenFieldBase		
+cSLTokenField<long long>	cSLTokenFieldBase		
+cSLTokenField<short>	cSLTokenFieldBase		
+cSLTokenField<signed char>	cSLTokenFieldBase		
+cSLTokenField<unsigned char>	cSLTokenFieldBase		
+cSLTokenField<unsigned int>	cSLTokenFieldBase		
+cSLTokenField<unsigned long long>	cSLTokenFieldBase		
+cSLTokenField<unsigned short>	cSLTokenFieldBase		
+cSLTokenFieldBase	cGZPersistTokenDef		
+cSLTokenRecord	cIGZPersistTokenRecord		A2ACE662
+cSLTokenResourceFactory	cGZPersistResourceFactory		
+cSLTokenSerialRecordIO			
+cSLTokenSerialRecordIO_Text	cSLTokenSerialRecordIO		
+cSLWinLocationSaver	cISLWinLocationSaver		AA601692;AA6016B1
+cSTEChangeTerrainUI	cIGZWinMessageFilter		
+cSTEEdgeReconcileInformDamage	cIGZWinMessageFilter		
+cSTEEdgeReconcileInformMismatch	cIGZWinMessageFilter		
+cSTEEdgeReconcileInformNoMismatch	cIGZWinMessageFilter		
+cSTEOverlayManager	cISTEOverlayManager;cSC4ViewObject3D;cIGZMessageTarget2		895D6544
+cSTESelectedTerrainArea	cSC4ViewObject3D		
+cSTESurfaceWater	cISTESurfaceWater;cIGZSerializable;cIGZMessageTarget2	0B8DA7DB	452294AA;AB8DA759;E4FDA3D4
+cSTETerrain	cISTETerrain;cIGZMessageTarget2;cIGZSerializable	E98F9525	
+cSTETerrainView3D	cSC4ViewObject3D;cISTETerrainView;cIGZMessageTarget2;cIGZSerializable	C9B84E10	
+cSTEVolcanoLava	cSC4ViewObject3D;cIGZMessageTarget2		
+cSTEWaterRipple	cSC4ViewObject3D;cIGZMessageTarget2		
+cService			09B69C46;287FB697
+cStoplightPropFilter	cSC4OccupantFilter		
+cTrafficNetworkFilter_NetworkMap	cSC4OccupantFilter		
+cTrafficNetworkFilter_PlayerDrive	cSC4OccupantFilter		
+cTutorialString	cSLString		
+cWinBMPView	cGZWinBMP;cIWinBMPView		22BA0121;841471B9;C12CEA13;E98B2F57
+cWinBMPViewGVExtra	cWinBMPView		
+cWinSC4App	cGZWin;cIGZMessageTarget2		22BA0121;452294AA;E98B2F57
+cZoneDeveloperLotFilter	cSC4LotConfigurationFilter		
+nGZDrawSoftRender::cISpanRender			
+nGZDrawSoftRender::cSpanRender1555	nGZDrawSoftRender::cISpanRender		
+nGZDrawSoftRender::cSpanRender4444	nGZDrawSoftRender::cISpanRender		
+nGZDrawSoftRender::cSpanRender565	nGZDrawSoftRender::cISpanRender		
+nGZDrawSoftRender::cSpanRender8	nGZDrawSoftRender::cISpanRender		
+nGZDrawSoftRender::cSpanRender8888	nGZDrawSoftRender::cISpanRender		
+nGZLog::cDefaultOutputBackEnd	nGZLog::cOutputBackEnd		
+nGZLog::cIOutputBackEnd	cIGZUnknown		
+nGZLog::cIService	cIGZUnknown		
+nGZLog::cOutputBackEnd	nGZLog::cIOutputBackEnd		
+nGZLog::cService	cRZSystemService;nGZLog::cIService		
+nSCRes::cArrayCreateCommand	nSCRes::cSimpleCommandT<nSCRes::cCommandParser>		
+nSCRes::cBlockCommand	nSCRes::cSimpleCommand		
+nSCRes::cBlockCommandT<cSC4EffectsParser>	nSCRes::cBlockCommand		
+nSCRes::cBlockCommandT<cSC4RuleParser>	nSCRes::cBlockCommand		
+nSCRes::cBlockCommandT<nSCRes::cCommandParser>	nSCRes::cBlockCommand		
+nSCRes::cCommandParser	nSCRes::cICommandParser		
+nSCRes::cCreateCommand	nSCRes::cSimpleCommandT<nSCRes::cCommandParser>		
+nSCRes::cDefineCommand	nSCRes::cSimpleCommandT<nSCRes::cCommandParser>		
+nSCRes::cEndBlockCommand	nSCRes::cSimpleCommandT<nSCRes::cCommandParser>		
+nSCRes::cEndDefCommand	nSCRes::cSimpleCommandT<nSCRes::cCommandParser>		
+nSCRes::cEvalCommand	nSCRes::cSimpleCommandT<nSCRes::cCommandParser>		
+nSCRes::cFileParser	nSCRes::cIFileParser;cIGZMessageTarget2;cRZUnknown		
+nSCRes::cICommandParser	cIGZUnknown		
+nSCRes::cIFileParser	cIGZUnknown		
+nSCRes::cListCommandsCommand	nSCRes::cSimpleCommandT<nSCRes::cCommandParser>		
+nSCRes::cNamespaceCommand	nSCRes::cBlockCommandT<nSCRes::cCommandParser>		
+nSCRes::cParseError	cIGZExceptionBase		
+nSCRes::cSetCommand	nSCRes::cSimpleCommandT<nSCRes::cCommandParser>		
+nSCRes::cSimpleCommand			
+nSCRes::cSimpleCommandT<cSC4EffectsParser>	nSCRes::cSimpleCommand		
+nSCRes::cSimpleCommandT<cSC4RuleParser>	nSCRes::cSimpleCommand		
+nSCRes::cSimpleCommandT<nSCRes::cCommandParser>	nSCRes::cSimpleCommand		
+nSCRes::cTraceCommand	nSCRes::cSimpleCommandT<nSCRes::cCommandParser>		
+nSCRes::cVersionCommand	nSCRes::cSimpleCommandT<nSCRes::cCommandParser>		
+nSGLDX7::cGDriver	cIGZGBufferRegionExtension;cIGZGSnapshotExtension;cIGZGDriverLightingExtension;cIGZGDriver;cRZRefCount		
+nSGLDX7::cPrimitiveManager	cIGZGDriverVertexBufferExtension;cRZRefCount		
+nSGLDX7::cTextureManager	cRZRefCount		
+std::__1::__basic_string_common<true>			
+std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>	std::__1::__basic_string_common<true>		
+tAutomataState			
+tAutomataStateAttachAnim	tAutomataState		
+tAutomataStateBumped	tAutomataState		
+tAutomataStateChase	tAutomataState		
+tAutomataStateCollide	tAutomataState		
+tAutomataStatePlayerDrive	tAutomataState		
+tAutomataStatePlopJump	tAutomataState		
+tAutomataStatePlummet	tAutomataState		
+tAutomataStatePullOver	tAutomataState		
+tAutomataStateRandomWalk	tAutomataState		
+tAutomataStateRiotLeader	tAutomataState		
+tControllerTemplate			
+tCrimePropOccupantFilter	cSC4OccupantFilter		
+tCrimeSimOccupantFilter	cSC4OccupantFilter		
+tagRZVariant			

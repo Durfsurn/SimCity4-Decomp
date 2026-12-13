@@ -12,7 +12,22 @@ import fdiff
 TEXT_LO, TEXT_HI = 0x401000, 0x9E0000
 
 
+_CT = None
+
+
 def slots(va, cap=512):
+    """Slot count: work/gx/classtables/vtables.tsv when it lists the table (table boundaries from vptr stores and
+    class analysis; a plain run of code pointers runs on into the next table in 1,615 of 2,654 cases), else the run."""
+    global _CT
+    if _CT is None:
+        _CT = {}
+        p = os.path.join(D, 'work', 'gx', 'classtables', 'vtables.tsv')
+        if os.path.exists(p):
+            for l in open(p, encoding='utf-8').readlines()[1:]:
+                f = l.split('\t')
+                _CT[int(f[0], 16)] = int(f[1])
+    if va in _CT:
+        return _CT[va]
     n = 0
     data = fdiff.ref_bytes(va, cap * 4)
     for i in range(cap):

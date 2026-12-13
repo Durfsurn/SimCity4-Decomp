@@ -116,58 +116,216 @@ def classes():
 CSDIR = os.path.join(D, 'work', 'intq2_cs')
 
 
+# (12 Dec, I-13) operator names of "??<code>" mangled functions intq2 can find in a source
+_CS_OPS = {'2': r'operator\s*new', '3': r'operator\s*delete', '4': r'operator\s*=', '7': r'operator\s*!',
+           '8': r'operator\s*==', '9': r'operator\s*!=', 'A': r'operator\s*\[\s*\]', 'C': r'operator\s*->',
+           'D': r'operator\s*\*', 'E': r'operator\s*\+\+', 'F': r'operator\s*--', 'G': r'operator\s*-',
+           'H': r'operator\s*\+', 'M': r'operator\s*<', 'N': r'operator\s*<=', 'O': r'operator\s*>',
+           'P': r'operator\s*>=', 'R': r'operator\s*\(\s*\)', 'Y': r'operator\s*\+=', 'Z': r'operator\s*-=',
+           '_U': r'operator\s*new\s*\[\s*\]', '_V': r'operator\s*delete\s*\[\s*\]'}
+_CS_HINT = re.compile(r'^[ \t]*//[ \t]*@place[ \t]+(?:0x)?([0-9A-Fa-f]{8})[ \t]+(\S+)[ \t]*$', re.M)
+
+
+def _cs_target(sym):
+    """What a "// @place <VA> <symbol>" names, for codeseg_split: ('fn', scope, name regex) for a
+    function that may be ordinary code (a C name, or a C++ function outside a class template),
+    ('comdat', ..) for one that stays a COMDAT without /Gy (template members, compiler-made
+    deleting destructors), ('data', ..) for data, (None, sym, why) when intq2 cannot tell."""
+    _cs_target.word = ''     # (a plain word the definition contains: its name, class or "operator")
+    m = re.match(r'[_@]([A-Za-z_]\w*)(?:@\d+)?$', sym)
+    if m:
+        _cs_target.word = m.group(1)
+        return 'fn', [], re.escape(m.group(1))
+    if not sym.startswith('?'):
+        return None, sym, 'not an MSVC name'
+    if sym.startswith('??$') or '?$' in sym or sym.startswith(('??_G', '??_E')):
+        return 'comdat', [], ''
+    if sym.startswith(('??_7', '??_8', '??_C', '??_R')):
+        return 'data', [], ''
+    if sym.startswith('??'):
+        code = sym[2:4] if sym[2] == '_' else sym[2]
+        rest = sym[2 + len(code):]
+        if code not in ('0', '1') and code not in _CS_OPS:
+            if code.startswith('_'):
+                return 'comdat', [], ''     # (other compiler-made helpers: closures, iterators)
+            return None, sym, 'operator ??%s' % code
+    else:
+        code, rest = None, sym[1:]
+    parts = rest.split('@')
+    if code is None:
+        if not parts or not re.match(r'[A-Za-z_]\w*$', parts[0]):
+            return None, sym, 'cannot read the name'
+        name, parts = parts[0], parts[1:]
+    else:
+        name = None
+    scope = []
+    k = 0
+    while k < len(parts) and parts[k] != '':
+        t = parts[k]
+        if t.startswith('?A'):        # (an anonymous namespace: not written in a qualified name)
+            k += 1
+            continue
+        if not re.match(r'[A-Za-z_]\w*$', t):
+            return None, sym, 'scope %r (a back-reference or nested name)' % t
+        scope.append(t)
+        k += 1
+    if k >= len(parts) or k + 1 >= len(parts) or not parts[k + 1]:
+        return None, sym, 'cannot read the name'
+    tail = parts[k + 1]
+    if tail[0].isdigit():
+        return 'data', scope, ''
+    scope.reverse()                   # (mangled innermost first)
+    if code == '0' or code == '1':
+        if not scope:
+            return None, sym, 'constructor without a class'
+        _cs_target.word = scope[-1]
+        name = ('~\\s*' if code == '1' else '') + re.escape(scope[-1])
+    elif code is not None:
+        _cs_target.word = 'operator'
+        name = _CS_OPS[code]
+    else:
+        _cs_target.word = name
+        name = re.escape(name)
+    return 'fn', scope, name
+
+
+def _cs_is_def(text, pos):
+    """True if the "(" at text[pos] opens the parameter list of a function definition."""
+    depth = 0
+    i = pos
+    n = len(text)
+    while i < n:
+        c = text[i]
+        if c == '(':
+            depth += 1
+        elif c == ')':
+            depth -= 1
+            if depth == 0:
+                break
+        elif c in ';{}' and depth:
+            return False
+        i += 1
+    else:
+        return False
+    rest = text[i + 1:i + 4000]
+    rest = re.sub(r'^\s*(?:const\b\s*)?', '', rest)
+    t = re.match(r'throw\s*\(', rest)
+    if t:
+        j = rest.find(')', t.end() - 1)
+        rest = rest[j + 1:].lstrip() if j >= 0 else ''
+    if rest.startswith('{'):
+        return True
+    if rest.startswith(':') and not rest.startswith('::'):
+        cut = re.search(r'[;{]', rest)
+        return bool(cut and cut.group(0) == '{')
+    return False
+
+
+def _cs_find(lines, scope, name):
+    """Definitions of a hinted function: (qualified [(line, inline)], unqualified [(line, inline)]).
+    `inline`: written inline/__forceinline or as a template (a COMDAT without /Gy too)."""
+    text = '\n'.join(lines)
+    starts = [0]
+    for l in lines:
+        starts.append(starts[-1] + len(l) + 1)
+    import bisect
+
+    def scan(pat):
+        found = []
+        for m in re.finditer(pat, text):
+            li = bisect.bisect_right(starts, m.start()) - 1
+            s = lines[li].lstrip()
+            if s.startswith(('//', '#', '/*', '*')):
+                continue
+            if not _cs_is_def(text, m.end() - 1):
+                continue
+            first = li
+            while first > 0:
+                p = lines[first - 1].strip()
+                if not p or p.endswith((';', '}', '{', '\\', ':')) or p.startswith(('//', '#', '/*', '*')):
+                    break
+                first -= 1
+            head = text[starts[first]:m.start()]
+            inline = bool(re.search(r'\b(?:inline|__inline|__forceinline)\b|\btemplate\s*<', head))
+            found.append((first, inline))
+        return found
+    qual = []
+    if scope:
+        qual = scan(r'(?<![\w~])%s\s*::\s*%s\s*\(' % (re.escape(scope[-1]), name))
+    bare = scan(r'(?<![\w:~.>])%s\s*\(' % name) if not name.startswith('~') else \
+        scan(r'(?<![\w:])%s\s*\(' % name)
+    return qual, bare
+
+
 def codeseg_split(text):
-    """(12 Dec, I-01) dec.sh compiles with /Gy, the build without: there all ordinary
-    functions of a file share one plain .text section. A file that places two or more
-    of them by "// @place <VA> <symbol>" hints (each a COMDAT of its own under /Gy) then
-    gets them as one block at the last hint's address (objplace renames the same
-    section once per S line) and every address after it shifts. Each such function gets
-    its own #pragma code_seg(".text$<VA>") instead (its hint line goes: check.py would
-    see the function twice). Returns (new text or None if nothing to do, error or None).
-    Only extern "C"-style names (_name, _name@N) are handled; C++ names -> error."""
+    """(12 Dec, I-01; C++ names 12 Dec, I-13) dec.sh compiles with /Gy, the build without: there
+    all ordinary functions of a file share one plain .text section. A file that places two or more
+    of them by "// @place <VA> <symbol>" hints (each a COMDAT of its own under /Gy) then gets them
+    as one block at the last hint's address (objplace renames the same section once per S line)
+    and every address after it shifts. Each such function gets its own
+    #pragma code_seg(".text$<VA>") instead (its hint line goes: check.py would see the function
+    twice). Returns (new text or None if nothing to do, error or None).
+    Hints name C functions (_name, _name@N, @name@N) or C++ ones (?name@Class@@..., ??0Class@@...
+    constructors, ??1 destructors, common operators): a C++ function defined outside its class and
+    not inline is ordinary code; one defined inside its class body, inline, or a template member
+    stays a COMDAT and is left alone. A hinted function intq2 cannot find or classify (a
+    definition a macro generates, an overloaded name, an unusual mangling) is an error when the
+    file has two or more candidates: the file fails with that reason instead of being skipped."""
     if re.search(r'^\s*#\s*pragma\s+code_seg', text, re.M):
         return None, None
-    hints = re.findall(r'^[ \t]*//[ \t]*@place[ \t]+(?:0x)?([0-9A-Fa-f]{8})[ \t]+(\S+)[ \t]*$', text, re.M)
+    hints = _CS_HINT.findall(text)
     lines = text.split('\n')
-    plain = []
+    plain, unknown = [], []
     for va, sym in hints:
-        m = re.match(r'_([A-Za-z_]\w*)(?:@\d+)?$', sym)
-        if not m:
-            continue     # a C++ (template/inline) COMDAT: stays a COMDAT without /Gy
-        name = m.group(1)
-        pat = re.compile(r'(?<![\w:~])%s\s*\(' % re.escape(name))
-        defs = []
-        for i, l in enumerate(lines):
-            s = l.lstrip()
-            if s.startswith(('//', '#', '/*', '*')) or not pat.search(l):
+        kind, scope, name = _cs_target(sym)
+        word = _cs_target.word
+        if kind is None:
+            unknown.append((sym, 'its name is not understood (%s)' % name))
+            continue
+        if kind != 'fn':
+            continue
+        qual, bare = _cs_find(lines, scope, name)
+        if scope:
+            if qual:
+                defs = qual
+            elif bare:
+                continue      # (only defined inside its class body: inline, a COMDAT)
+            else:
+                defs = []
+        else:
+            defs = bare
+        if not defs:
+            # (a name the source never mentions is a stale hint: dec.sh reports it as NOHINT)
+            body = _CS_HINT.sub('', text)
+            if re.search(r'(?<!\w)%s(?!\w)' % re.escape(word), body):
+                unknown.append((sym, 'no definition found (generated by a macro?)'))
+            continue
+        if len(defs) != 1:
+            if all(d[1] for d in defs):
                 continue
-            rest = '\n'.join(lines[i:i + 40])[pat.search(l).end():]
-            cut = re.search(r'[;{]', rest)
-            if cut and cut.group(0) == '{':
-                defs.append(i)
-        plain.append((va.upper(), sym, name, defs))
-    defined = [p for p in plain if p[3]]
-    if len(defined) < 2:
+            unknown.append((sym, '%d definitions (overloads?)' % len(defs)))
+            continue
+        if defs[0][1]:
+            continue          # (inline or a template: stays a COMDAT)
+        plain.append((va.upper(), sym, defs[0][0]))
+    if len(plain) + len(unknown) < 2:
         return None, None
-    bad = [p[1] for p in defined if len(p[3]) != 1]
-    if bad:
-        return None, 'several @place functions share one .text without /Gy and %s has no unique definition: ' \
-                     'put #pragma code_seg(".text$<VA>") before each function' % bad[0]
+    if unknown:
+        sym, why = unknown[0]
+        return None, ('CODESEG several @place functions would share one .text without /Gy, and intq2 '
+                      'cannot rewrite %s: %s; put #pragma code_seg(".text$<VA>") before each ordinary '
+                      'function and drop its @place line (I-01/I-13, e.g. dec/i0512_00A64840c.cpp)' % (sym, why))
     starts = {}
-    for va, sym, name, defs in defined:
-        i = defs[0]
-        # a declaration spread over several lines ("extern \"C\" void __cdecl\nFUN_x(...)")
-        while i > 0:
-            p = lines[i - 1].strip()
-            if not p or p.endswith((';', '}', '{', '\\')) or p.startswith(('//', '#', '/*', '*')):
-                break
-            i -= 1
-        starts[i] = va
-    drop = {sym for _, sym, _, _ in defined}
+    for va, sym, first in plain:
+        if first in starts:
+            return None, ('CODESEG %s and another hinted function start on one line: put #pragma '
+                          'code_seg(".text$<VA>") before each function by hand' % sym)
+        starts[first] = va
+    drop = {sym for _, sym, _ in plain}
     out = []
     for i, l in enumerate(lines):
-        h = re.match(r'^[ \t]*//[ \t]*@place[ \t]+(?:0x)?[0-9A-Fa-f]{8}[ \t]+(\S+)[ \t]*$', l)
-        if h and h.group(1) in drop:
+        h = _CS_HINT.match(l)
+        if h and h.group(2) in drop:
             continue
         if i in starts:
             out.append('#pragma code_seg(".text$%s")' % starts[i])
@@ -268,8 +426,20 @@ def record_bad(it, reason):
         f.write('%s\t%s\t%s\n' % (it.stem, h, ' '.join(reason.split())[:300]))
 
 
+def record_bad_once(it, reason):
+    """record_bad unless the same source is already recorded (a precheck verdict repeats)."""
+    try:
+        if sha1_of(it.src) in known_bad():
+            return
+    except OSError:
+        return
+    record_bad(it, reason)
+
+
 def precheck(it):
     if it.cs_error:
+        # (12 Dec, I-13: a file codeseg_split cannot rewrite fails loudly, also in intq_bad.tsv)
+        record_bad_once(it, it.cs_error)
         return it.cs_error
     if not RETRY_BAD:
         bad = known_bad().get(sha1_of(it.src))
@@ -289,7 +459,10 @@ def precheck(it):
     if bad:
         return bad[0][:150]
     it.set_class(out)
-    return extra_functions(it, out)
+    err = extra_functions(it, out)
+    if err and err.startswith(('CODESEG', 'MISALIGNED')):
+        record_bad_once(it, err)
+    return err
 
 
 def extra_functions(it, out):
@@ -308,6 +481,37 @@ def extra_functions(it, out):
         if m:
             known.add(m.group(2))
     obj = coff.Obj(os.path.join(D, 'work', it.stem + '.obj'))
+    # (12 Dec, I-13) two or more hinted ordinary functions left in the plain .text (codeseg_split
+    # did not rewrite them): without /Gy they are one block, placed at one address
+    try:
+        hinted = {sym for _, sym in _CS_HINT.findall(open(it.src, encoding='latin-1').read())}
+    except OSError:
+        hinted = set()
+    shared = [s.label() for s in obj.sections if s.is_code and s.name == '.text' and s.label() in hinted
+              and s.label() in known and (s.comdat_sel == 1 or any(
+                  sym.cls == 3 and sym.name == s.label() for sym in s.symbols))]
+    if len(shared) >= 2:
+        return ('CODESEG %s share one .text without /Gy (one block at one address in the build): put '
+                '#pragma code_seg(".text$<VA>") before each and drop their @place lines (I-01/I-13)'
+                % ' '.join(shared[:4]))
+    # (12 Dec, I-09) a code section placed at an address its alignment does not allow: the linker
+    # pads it up and every later address shifts (I-02a: /O2 sections are 16-byte aligned, the
+    # original's /O1 code is not). Caught here instead of by a bisected build.
+    at = {}
+    for line in out.splitlines():
+        m = re.match(r'(MATCH|PLACE)\s+([0-9A-F]{8})\s+\d+\s+(?:\w+\s+)?(\S+)', line)
+        if m:
+            at.setdefault(m.group(3), set()).add(int(m.group(2), 16))
+    for s in obj.sections:
+        an = (s.chars >> 20) & 0xF
+        if not s.is_code or not an or s.label() not in at:
+            continue
+        align = 1 << (an - 1)
+        bad = sorted(va for va in at[s.label()] if va % align)
+        if bad:
+            return ('MISALIGNED %s at %08X: its section is %d-byte aligned with these flags, the linker '
+                    'would pad it and shift everything after it (an odd address: try "// flags: o1", '
+                    'whose code is 1-byte aligned; I-02a)' % (s.label(), bad[0], align))
     # an ordinary function another source file already defines (same class
     # name in two files): LNK2005 at link time
     others = {}
@@ -764,7 +968,18 @@ PLACED = os.path.join(D, 'buildroot', 'SC4000Projects', 'Ep1', 'out', 'ReleaseSR
 def full_check(why):
     snap_barrier()
     for p in glob.glob(os.path.join(PLACED, '*.obj')):
-        os.remove(p)
+        # (12 Dec: another process holding an object for a moment crashed a run here, leaving
+        # its journal and .intq2.dirty; wait up to a minute per object)
+        for k in range(60):
+            try:
+                os.remove(p)
+                break
+            except FileNotFoundError:
+                break
+            except PermissionError:
+                if k == 59:
+                    raise
+                time.sleep(1)
     # (the MSVC build decides here, whatever the pre-check says; fast mode skips the pre-check)
     ok, out = finalize(confirm=True, lld=False if state.get('fast') else None)
     log('FULLCHECK (%s, every source object placed again): %s' % (why, 'IDENTICAL' if ok else 'NOT IDENTICAL'))
@@ -1298,11 +1513,21 @@ def fsplit(live, out):
     others first; else halves. A second part whose first part passed whole fails for sure."""
     m = re.search(r'first difference: \S+ 0x[0-9A-Fa-f]+ in obj\\src\\(\S+?)\.obj', out)
     sus = [it for it in live if m and os.path.splitext(it.name)[0].upper() == m.group(1).upper()]
+    fsplit.where = 'the first difference is in its object'
+    if not sus and len(live) > 1:
+        # (12 Dec, I-09) the first difference lies inside what one item matched or placed, though
+        # another object is there in the build (e.g. I-13: the item's code went elsewhere)
+        fd = re.search(r'first difference: \S+ 0x([0-9A-Fa-f]+) in ', out)
+        if fd:
+            va = int(fd.group(1), 16)
+            sus = [it for it in live if any(a <= va < a + n for a, n in item_ranges(it))][-1:]
+            fsplit.where = 'the first difference, %08X, is inside what it places' % va
     if not sus:     # (gen_scaffold: "range <VA>+<n> overlaps": the last item that places that address)
         r = re.search(r'range ([0-9A-Fa-f]{8})\+[0-9A-Fa-f]+ overlaps', out)
         if r:
             va = int(r.group(1), 16)
             sus = [it for it in live if any(a <= va < a + n for a, n in item_ranges(it))][-1:]
+            fsplit.where = 'gen_scaffold finds its range overlapping'
     if not sus and len(live) > 1:
         # (11 Dec) a first difference in another object (a library's, an integrated source's) at a
         # relocation: the items that newly bound/defined/placeholdered the symbol it references, or
@@ -1325,7 +1550,7 @@ def fsplit(live, out):
                     fprocess([it])
                 return False
     if sus and len(live) > 1:
-        log('BLAME %s: the first difference is in its object; the batch without it first' % sus[0].stem)
+        log('BLAME %s: %s; the batch without it first' % (sus[0].stem, fsplit.where))
         whole = fprocess([it for it in live if it is not sus[0]])
         fprocess([sus[0]], known_bad=whole)
         return False

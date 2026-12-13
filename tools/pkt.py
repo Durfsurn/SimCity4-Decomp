@@ -156,11 +156,12 @@ def known_callees(asm, limit=12):
     """`call` targets of the original that are already integrated: name and source file."""
     global _NAMES
     if _NAMES is None:
-        _NAMES = {}
+        names = {}      # filled before it is published: packets are made in several threads
         for l in open(os.path.join(D, 'reconstruction', 'decompiled.txt'), encoding='utf-8', errors='replace'):
             m = re.match(r'([0-9A-F]{8}) [0-9A-F]+ text\s+#\s+(\S+)\s+(src/\S+)', l)
             if m:
-                _NAMES[int(m.group(1), 16)] = (m.group(2), m.group(3))
+                names[int(m.group(1), 16)] = (m.group(2), m.group(3))
+        _NAMES = names
     out, seen = [], set()
     for m in re.finditer(r'\bcall 0x([0-9a-f]+)', asm):
         t = int(m.group(1), 16)
@@ -197,6 +198,90 @@ def neighbour_flags(a):
             flags = first if first.startswith('// flags') else '(no flags line: game /O2)'
             out.append('%08X %s: %s' % (va, os.path.basename(src), flags))
     return '; '.join(out)
+
+
+_VT = None
+
+
+def vtable_context(a, limit=3):
+    """Lines saying which vtable slots hold function a (work/gx/classtables: third-party class tables,
+    slot dwords verified against the exe; class and method names are hints, not facts)."""
+    global _VT
+    if _VT is None:
+        # built in a local and published at the end: with --jobs N a second thread that saw a half-filled
+        # _VT printed no `virtual:` line (batch packets from ./sc4 next --batch)
+        base = os.path.join(D, 'work', 'gx', 'classtables')
+        vt = ({}, collections.defaultdict(list))
+        if os.path.exists(os.path.join(base, 'vtables.tsv')):
+            with open(os.path.join(base, 'vtables.tsv'), encoding='utf-8') as f:
+                for r in csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE):
+                    vt[0][r['va']] = r
+            with open(os.path.join(base, 'fnslots.tsv'), encoding='utf-8') as f:
+                for r in csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE):
+                    vt[1][int(r['function'], 16)].append(r)
+        _VT = vt
+    tabs, fns = _VT
+    rows = sorted(fns.get(a) or [], key=lambda r: (r['class'].startswith('Class_'), not r['mac_name']))
+    out = []
+    for r in rows[:limit]:
+        t = tabs.get(r['vftable'], {})
+        b = tabs.get(t.get('base_vftable') or '', {})
+        s = 'slot %s (+0x%X) of %s vftable %s (%s slots%s%s)' % (
+            r['slot'], 4 * int(r['slot']), r['class'], r['vftable'], t.get('slots', '?'),
+            ', subobject at this+%s: `this` arrives adjusted' % r['offset'] if r['offset'] not in ('', '0') else '',
+            ', base table %s %s' % (t['base_vftable'], b.get('class', '')) if t.get('base_vftable') else '')
+        name = r['mac_name'] or r['method']
+        if name:
+            s += '; Mac/interface name: %s' % name
+        out.append(s)
+    if len(rows) > limit:
+        out.append('... and %d more tables (a body shared by several classes, often folded by /OPT:ICF)' % (len(rows) - limit))
+    return out
+
+
+_LANE = None
+
+
+def sibling_templates(va):
+    """Integrated overrides of the same virtual slot (work/burn/lane_vslot.tsv, built by work/gx/ctlane.py
+    from the class tables): their sources are the best template for this function."""
+    global _LANE
+    if _LANE is None:
+        lane = {}
+        p = os.path.join(D, 'work', 'burn', 'lane_vslot.tsv')
+        if os.path.exists(p):
+            with open(p, encoding='utf-8', errors='replace') as f:
+                for r in csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE):
+                    lane[r['va'].upper()] = r
+        _LANE = lane
+    r = _LANE.get(va.upper())
+    if not r:
+        return []
+    out = ['templates: %s overrides the virtual slot %s of %s (%s); integrated siblings in the same slot, closest '
+           'size first (same signature and convention; copy their types and shape):' % (
+               va, r['slot'], r['root_vftable'], r['method'] or r['class'])]
+    for t in r['templates'].split():
+        tva, tsize, src = t.split(':', 2)
+        out.append('  %s (%s B) reconstruction/%s' % (tva, tsize, src))
+    return out
+
+
+def ct_name(va, ours):
+    """'name: ...' line from work/gx/ctnames.py (class tables + winmac); '' when it adds nothing."""
+    gx = os.path.join(D, 'work', 'gx')
+    if gx not in sys.path:
+        sys.path.insert(0, gx)
+    import ctnames
+    return ctnames.line(int(va, 16), ours)
+
+
+def ct_types(va, cap=2500):
+    """Generated vtable structs (work/gx/vtypes.py, class tables) for the class whose slot this function fills."""
+    gx = os.path.join(D, 'work', 'gx')
+    if gx not in sys.path:
+        sys.path.insert(0, gx)
+    import vtypes
+    return vtypes.class_block(int(va, 16), cap=cap)
 
 
 MILES = (0x864E00, 0x874340)      # the Miles Sound System objects: much of it built with VC6
@@ -242,6 +327,12 @@ def one(row, outdir):
              'size %s  status %s  score %s  rel %s  shape %s  triage %s' % (
                  row['size'], row['status'], row['score'], row['rel'], row['shape'], row['triage'] or '-'),
              'best_file %s' % bf]
+    try:
+        nl = ct_name(va, row['name'])
+        if nl:
+            parts.insert(1, nl)
+    except Exception:
+        pass
     notes = '; '.join(n.strip() for n in (row.get('notes') or '').split(' | ')
                       if n.strip() and not re.fullmatch(r'[\w.]+( \d+)?:\s*', n.strip()))
     if notes:
@@ -314,6 +405,25 @@ def one(row, outdir):
         rh = range_flags_hint(int(va, 16))
         if rh:
             parts.append(rh)
+    except Exception:
+        pass
+    try:
+        vt = vtable_context(int(va, 16))
+        if vt:
+            parts.append('virtual: ' + vt[0])
+            parts += ['         ' + x for x in vt[1:]]
+    except Exception:
+        pass
+    try:
+        parts += sibling_templates(va)
+    except Exception:
+        pass
+    try:
+        if not (SLIM and row['status'] in ('near', 'match', 'covered')):
+            ty = ct_types(va)
+            if ty:
+                parts += ['', '## class vtables (work/gx/vtypes.py from work/gx/classtables; slot order is from the exe, '
+                              'names and int types are hints)', ty.rstrip()]
     except Exception:
         pass
     try:

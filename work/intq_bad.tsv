@@ -3,3 +3,6 @@ sub12112103_00A722A0_m	415a4c6d6849697c665696a1aa8f0684848e2ef2	first difference
 sub12112103_00A72160_m	71b6397eaa351575eec8af5b9b71600f415cc45d	first difference: .text 0x005055F1 in obj\src\GM174_005055F0_M.obj:(.text$005055F0)+0x1 PRECHECK DIFFERENT
 sub12112103_00A722A0_m	415a4c6d6849697c665696a1aa8f0684848e2ef2	first difference: .text 0x005055F1 in obj\src\GM174_005055F0_M.obj:(.text$005055F0)+0x1 PRECHECK DIFFERENT
 i0312_00A7F8C0	1f99da29ad0ef68e267cfd20ac35ac6372832b24	range 00AE4D64+4 (rdata) overlaps 00AE4D60+8 of fstream:??_7?$basic_ostream@GV?$char_traits@G@_STL@@@_STL@@6B@ (gen_scaffold would refuse the build)
+gm1732_00420270	bce13ded8df6063dd6934504d57318493fe6d89e	range 00A83AC0+8 (rdata) overlaps 00A83AC0+4 of src/game/cSC4AdvisorUIImageWinProc/GM1208_00420B70_M.cpp (gen_scaffold would refuse the build)
+gm1523_00683AF0	12bd1e8b66686fccf560ed19a7861c99c4d55c83	range 00AAF7D4+18 (rdata) overlaps 00AAF7D4+C of src/game/_unsorted/GM1525_006837D0_MU.cpp (gen_scaffold would refuse the build)
+gm1194_004766F0	66a591d0d6fa11f2e87d3437f413c031e1c2ad02	range 00A8A6B8+1 overlaps or leaves its section

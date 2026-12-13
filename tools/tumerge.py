@@ -1,6 +1,9 @@
 """Add matched functions into an already-integrated source file (15 Nov).
 
-    python tools/tumerge.py <integrated src> <dec/new.cpp> [dec/new2.cpp ...] [--out dec/mg_x.cpp] [--queue q.txt]
+    python tools/tumerge.py <integrated src> <dec/new.cpp>[@VA[,VA...]] [dec/new2.cpp ...] [--out dec/mg_x.cpp] [--queue q.txt]
+
+(@VAs: bring in only those functions of the new file; ./sc4 integrate passes a merge file's merge-vas.)
+A base wrapped in `namespace X { ... }`: new chunks from inside X go in front of the base's closing brace.
 
 Some functions only match when they share a translation unit with code that is already integrated:
 callers of a file-static helper with a custom convention, the SKT socket family whose callee body
@@ -43,13 +46,52 @@ def load_ac():
     return g['KW'], g['HDR']
 
 
-def chunks(text):
-    """Split into top-level chunks: list of strings (each may span lines; blank lines dropped)."""
+NS_OPEN = re.compile(r'\s*namespace\s+(\w+)\s*(\{)?\s*(//.*)?$')
+NS_CLOSE = re.compile(r'\s*\}\s*;?\s*(//.*)?$')
+
+
+def ns_open_name(chunk):
+    """Name of the namespace a namespace-opening chunk ("namespace X {") opens, else None."""
+    m = re.match(r'\s*namespace\s+(\w+)\s*\{\s*(//.*)?$', chunk.replace('\n', ' '))
+    return m.group(1) if m else None
+
+
+def chunks(text, lines_out=None):
+    """Split into top-level chunks: list of strings (each may span lines; blank lines dropped).
+    A `namespace X {` line and its closing `}` are chunks of their own (the namespace body is split
+    like top-level code), so a block inside a namespace is compared and merged like any other.
+    lines_out (a dict), when given, gets {namespace name: index of the line that closes it}
+    (the last one when a namespace is opened several times)."""
     out, cur, depth = [], [], 0
-    for line in text.replace('\r\n', '\n').split('\n'):
+    ns = []             # open namespaces (names)
+    pending = None      # "namespace X" seen, its "{" expected on the next line
+    for ln, line in enumerate(text.replace('\r\n', '\n').split('\n')):
         st = line.strip()
         if not cur and not st:
             continue
+        if not cur and pending is not None:
+            if st == '{' or st.startswith('{') and st[1:].strip().startswith('//'):
+                out.append(pending[1] + '\n' + line)
+                ns.append(pending[0])
+                pending = None
+                continue
+            out.append(pending[1])      # not a namespace body after all: keep the line as it was
+            pending = None
+        if not cur:
+            m = NS_OPEN.match(line)
+            if m:
+                if m.group(2):
+                    out.append(line)
+                    ns.append(m.group(1))
+                else:
+                    pending = (m.group(1), line)
+                continue
+            if ns and NS_CLOSE.match(line):
+                if lines_out is not None:
+                    lines_out[ns[-1]] = ln
+                out.append(line)
+                ns.pop()
+                continue
         if not cur and (st.startswith('#') or st.startswith('//')):
             out.append(line)
             continue
@@ -60,8 +102,25 @@ def chunks(text):
         if depth <= 0 and cs and (cs.endswith(';') or cs.endswith('}')):
             out.append('\n'.join(cur))
             cur, depth = [], 0
+    if pending is not None:
+        out.append(pending[1])
     if cur:
         out.append('\n'.join(cur))
+    return out
+
+
+def ns_paths(chs):
+    """For each chunk, the tuple of namespaces it sits in (a marker chunk counts as inside)."""
+    out, ns = [], []
+    for c in chs:
+        n = ns_open_name(c)
+        if n:
+            ns.append(n)
+            out.append(tuple(ns))
+            continue
+        out.append(tuple(ns))
+        if ns and NS_CLOSE.match(c) and '\n' not in c:
+            ns.pop()
     return out
 
 
@@ -90,17 +149,18 @@ def code_seg_va(chunk):
     return m.group(1).upper() if m else None
 
 
-def blocks(lines):
-    """Group chunk list into code_seg blocks: returns list of (va or None, [chunks])."""
+def blocks(lines, indices=False):
+    """Group chunk list into code_seg blocks: returns list of (va or None, [chunks]) (with
+    indices=True, [chunk indices] instead of the chunks)."""
     out, cur, va = [], [], None
-    for c in lines:
+    for i, c in enumerate(lines):
         v = code_seg_va(c)
         if v or re.match(r'\s*#pragma\s+code_seg\(\s*\)', c):
             if cur:
                 out.append((va, cur))
-            cur, va = [c], v
+            cur, va = [i if indices else c], v
             continue
-        cur.append(c)
+        cur.append(i if indices else c)
     if cur:
         out.append((va, cur))
     return out
@@ -124,6 +184,13 @@ def declared(chunk, KW, HDR):
     return {n for n in names if n not in KW and n not in HDR and not n.startswith('__')}
 
 
+def class_defs(chunk):
+    """Names of the classes/structs/unions a chunk defines with a body (no KW/HDR filter)."""
+    code = re.sub(r'//.*', '', chunk)
+    return set(re.findall(r'^\s*(?:template\s*<[^>]*>\s*)?(?:struct|class|union)\s+(?:__declspec\(\w+\)\s+)?'
+                          r'([A-Za-z_]\w*)\s*(?::[^;{]*)?\{', code, re.M)) if '{' in code else set()
+
+
 def addr_key(name):
     m = re.match(r'((?:FUN|DAT|PTR|LAB|thunk_FUN)_[0-9a-fA-F]{6,8})(?:_|$)', name)
     return m.group(1).lower() if m else None
@@ -133,13 +200,21 @@ def merge(base, new, KW, HDR, log):
     bvas, nvas = vas_of(base), vas_of(new)
     allv = sorted(bvas | nvas)
     nva = sorted(nvas - bvas)[0] if nvas - bvas else (sorted(nvas)[0] if nvas else 'X')
-    bch, nch = chunks(base), chunks(new)
+    bclose = {}
+    bch, nch = chunks(base, bclose), chunks(new)
+    nsof = ns_paths(nch)        # (namespaces of each new chunk: kept chunks go back inside them)
     bkeys = {}
     for c in bch:
         bkeys.setdefault(norm(c, allv), c)
     bdecl = set()
     for c in bch:
         bdecl |= declared(c, KW, HDR)
+    # classes the base defines (with a body), header names included: declared() leaves header names
+    # out, so a new copy of such a class (an older draft of the base's own class) could neither be
+    # dropped nor renamed and would be defined twice
+    bclasses = set()
+    for c in bch:
+        bclasses |= class_defs(c)
     bdefined = set()
     for c in bch:
         if '{' in c and not re.match(r'\s*(struct|class|union|enum|typedef)\b', c):
@@ -178,14 +253,24 @@ def merge(base, new, KW, HDR, log):
         return pat.sub(lambda x: m[x.group(1)], s)
     nch = [apply(c, mp) for c in nch]
     bset = set(norm(c, []) for c in bch)
-    keep = []
+    keep, keep_ns, last_ns = [], [], ()
     dropped_va = set()
-    for va, cs in blocks(nch):
+    for va, idx in blocks(nch, indices=True):
         if va and va in bvas:
             dropped_va.add(va)
             continue
-        for c in cs:
+        for i in idx:
+            keep_ns += [last_ns] * (len(keep) - len(keep_ns))
+            last_ns = nsof[i]
+            c = nch[i]
             st = c.strip()
+            # namespace markers: a namespace the base has already is reopened by its own markers
+            # (the kept chunks go inside the base's namespace); others are kept as they are
+            if ns_open_name(c) or (nsof[i] and NS_CLOSE.match(c) and '\n' not in c):
+                if nsof[i][0] in bclose:
+                    continue
+                keep.append(c)
+                continue
             m = re.match(r'#define\s+(\w+)', st)
             if m:
                 if bdefs.get(m.group(1)) == st:
@@ -204,19 +289,31 @@ def merge(base, new, KW, HDR, log):
             # draft prototype differs): the base's declaration wins
             if '{' not in c and declared(c, KW, HDR) & (bdecl | set(mp.values())):
                 continue
+            # another version of a class the base defines whose name cannot be renamed (a header name):
+            # the base's definition wins
+            if class_defs(c) and class_defs(c) <= bclasses and not declared(c, KW, HDR):
+                continue
             # a body for a function the base already defines (a draft's copy of the helper)
             if '{' in c and not re.match(r'\s*(struct|class|union|enum|typedef)\b', c) \
                     and declared(c, KW, HDR) & bdefined:
                 continue
             keep.append(c)
+    keep_ns += [last_ns] * (len(keep) - len(keep_ns))
     # 4. rename colliding / generic names declared by the remaining chunks
     ndecl = set()
     for c in keep:
         ndecl |= declared(c, KW, HDR)
     sfx = re.compile(r'_(?:' + '|'.join(allv) + r')$', re.I) if allv else None
+    # a function the base declares (and calls) but does not define: the new body defines it, keep the name
+    nfuncs = set()
+    for c in keep:
+        if '{' in c and not re.match(r'\s*(struct|class|union|enum|typedef|namespace)\b', c):
+            nfuncs |= declared(c, KW, HDR)
     ren = {}
     for n in ndecl:
         if n in mp.values():
+            continue
+        if n in nfuncs and n in bdecl and n not in bdefined:
             continue
         if n in bdecl or n in bidents or not (sfx and sfx.search(n)):
             if addr_key(n) and n not in bidents:
@@ -233,7 +330,21 @@ def merge(base, new, KW, HDR, log):
                               + r')(?=@)')
             keep = [re.sub(r'(?m)^([ \t]*//[ \t]*@place[ \t]+\S+[ \t]+)(\S+)',
                            lambda x: x.group(1) + mpat.sub(lambda y: m_[y.group(1)], x.group(2)), c) for c in keep]
-    body = base.rstrip('\n') + '\n\n' + '\n'.join(keep) + '\n'
+    # chunks from inside a namespace the base also has go in front of the base's closing brace of
+    # it (a block appended after the namespace would compile outside it); the rest is appended
+    inside = {}
+    rest = []
+    for c, n in zip(keep, keep_ns):
+        if n and n[0] in bclose:
+            inside.setdefault(n[0], []).append(c)
+        else:
+            rest.append(c)
+    lines = base.rstrip('\n').split('\n')
+    for name in sorted(inside, key=lambda k: -bclose[k]):       # bottom up: line indices stay valid
+        at = bclose[name]
+        lines[at:at] = [''] + '\n'.join(inside[name]).split('\n') + ['']
+        log('  %d chunks inserted inside namespace %s (before line %d)' % (len(inside[name]), name, at + 1))
+    body = '\n'.join(lines) + '\n' + ('\n' + '\n'.join(rest) + '\n' if rest else '')
     return body, nvas
 
 
@@ -267,14 +378,17 @@ def main():
     flags = base.split('\n', 1)[0] if base.startswith('// flags:') else ''
     vas = vas_of(base)
     for n in news:
-        n, _, only = n.partition('@')     # "dec/x.cpp@VA": keep only that code_seg block (as keep.py does)
+        # "dec/x.cpp@VA" (or "@VA1,VA2"): keep only those code_seg blocks (as keep.py does); the
+        # other functions' bodies are dropped, their declarations stay
+        n, _, only = n.partition('@')
+        only = {v.upper().zfill(8) for v in re.split(r'[,@\s]+', only) if v}
         t = open(n, encoding='latin-1').read().replace('\r\n', '\n')
         if only:
             parts = re.split(r'(?m)^(?=#pragma code_seg\()', t)
             res = [parts[0]]
             for p in parts[1:]:
                 m = re.match(r'#pragma code_seg\("\.text\$([0-9A-Fa-f]+)"\)', p)
-                if not m or m.group(1).upper() == only.upper():
+                if not m or m.group(1).upper().zfill(8) in only:
                     res.append(p)
                     continue
                 k = p.find('\n}\n')
