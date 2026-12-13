@@ -1,3 +1,5 @@
+"/alternatename:?Base@G150T_00518450@@QAEXPAUG150S_00518450@@@Z=?Read@G228_005180E0_005180E0@@QAE_NPAUG228_St_005180E0_005180E0@@@Z"
+"/alternatename:?Base@G150T_005D6250@@QAE_NPAUG150S_005D6250@@@Z=?Write@G162O_005E8CD0@@QAE_NPAUG162St_005E8CD0@@@Z"
 "/alternatename:?Base@G15T@@QAE_NPAUG15Msg@@@Z=?F@Veh55_0055B6D0@@QAE_NPAUMsg55_0055B6D0@@@Z"
 "/alternatename:?Base@G16AL@@QAEXXZ=?Shutdown@cGZWin@@UAE_NXZ"
 "/alternatename:?Base@G171_T_005EF4E0@@QAE_NPAUG171_S_005EF4E0@@@Z=?FUN_005ef360@@YI_NHHPAH@Z"
@@ -966,5 +968,3 @@
 "/alternatename:?ClearSimGlobals0045B1D0_0045B1D0@@YAXXZ=?F@G269_T_00601FF0@@SA_NXZ"
 "/alternatename:?ClearTexTransform@Ctx_005EEC00@@QAEXH@Z=?F@G73A_007D4420@@QAEXH@Z"
 "/alternatename:?Clear_00411D70@G230L_List_006D0010@@QAEXXZ=?Clear@Lst_00411D70@@QAEXXZ"
-"/alternatename:?Clear_00411D70@g6ListD@@QAEXXZ=?Clear@Lst_00411D70@@QAEXXZ"
-"/alternatename:?Clear_00413e60@List@@QAEXXZ=?Clear@G24Lst@@QAEXXZ"

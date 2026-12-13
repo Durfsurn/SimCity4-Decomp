@@ -444,6 +444,7 @@
 "/alternatename:??0cPair@@QAE@ABUcResKey@@ABUcValTmp@@@Z=??0?$pair@$$CBUtKey@@UtRecData@@@_STL@@QAE@ABUtKey@@ABUtRecData@@@Z"
 "/alternatename:??0cPairF31@@QAE@ABIABUcGZMessage@@@Z=??0?$pair@$$CBIUcGZMessage@@@_STL@@QAE@ABIABUcGZMessage@@@Z"
 "/alternatename:??0cPieFontKey@@QAE@PBD@Z=?Ctor@Z408_00408480@@QAEPAU1@PBD@Z"
+"/alternatename:??0cPieFontKey_009B8210_009B8210@@QAE@PBD@Z=?Ctor@Z408_00408480@@QAEPAU1@PBD@Z"
 "/alternatename:??0cPieFontKey_009B9226@@QAE@PBD@Z=?Ctor@Z408_00408480@@QAEPAU1@PBD@Z"
 "/alternatename:??0cPieRect@@QAE@XZ=??0cNode2@@QAE@XZ"
 "/alternatename:??0cPieShape@@QAE@XZ=??0cPieShapeText@@QAE@XZ"
@@ -1050,5 +1051,3 @@
 "/alternatename:??1B_00A77BD0@@QAE@XZ=??1G14h_Owner@@QAE@XZ"
 "/alternatename:??1B_00A791B0@@QAE@XZ=??1G14h_Owner@@QAE@XZ"
 "/alternatename:??1B_580@@QAE@XZ=??1cRZRefCount@@UAE@XZ"
-"/alternatename:??1B_60A_0060AC80@@QAE@XZ=??1cRZUnknown@@UAE@XZ"
-"/alternatename:??1B_701_00701A10@@QAE@XZ=??1gm1254_D6E9@@QAE@XZ"

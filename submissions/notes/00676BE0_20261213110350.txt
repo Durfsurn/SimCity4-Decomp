@@ -1,0 +1,1 @@
+00676BE0	ploppable-llama	ploppable-llama: clean rewrite (hash node Find(const int&) creates the temp key copy in the p arg slot; decl order mp,key,dv) rel 0.135. Left: key and dv registers swapped (ours key=edi dv=ebx, orig key=ebx dv=edi). Tried: all 6 decl orders, int key, pair init, ternary, dv inline, explicit key copy.

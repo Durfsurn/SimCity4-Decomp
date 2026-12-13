@@ -12,9 +12,9 @@ toolchain, and the progress data that the numbers below come from.
 
 |  | Bytes | Share | Functions |
 | --- | ---: | ---: | ---: |
-| **Game code integrated** | 2,141.0 KB of 4,371.6 KB | **48.98%** | 16,912 of 19,823 |
-| Game code near or better | 2,963.3 KB | 67.78% | 18,275 |
-| Whole executable integrated | 3,448.6 KB of 6,449.9 KB | 53.47% | 31,010 of 35,640 |
+| **Game code integrated** | 2,149.1 KB of 4,371.6 KB | **49.16%** | 16,940 of 19,823 |
+| Game code near or better | 2,972.6 KB | 68.00% | 18,303 |
+| Whole executable integrated | 3,458.7 KB of 6,449.9 KB | 53.62% | 31,049 of 35,640 |
 
 "Integrated" counts functions merged into the source tree plus 24.5 KB of exact matches waiting to be merged. "Near" means the rebuilt bytes differ only slightly from the original.
 
@@ -24,9 +24,9 @@ toolchain, and the progress data that the numbers below come from.
 
 | Region | Functions | KB | Integrated | Near or better | Matched, not integrated KB | Near KB | Draft KB | Rough KB | Not started KB | Set aside KB |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Game code (0x407000-0x870000) | 19,823 | 4,371.6 | 48.98% | 67.78% | 17.3 | 822.3 | 1,135.0 | 238.5 | 34.9 | 0.0 |
-| Framework (0x870000-0x9E0000) | 12,082 | 1,452.1 | 64.57% | 73.73% | 4.7 | 133.0 | 158.3 | 220.3 | 0.2 | 2.6 |
-| Libraries and runtime (elsewhere) | 3,735 | 626.2 | 59.08% | 60.15% | 2.6 | 6.7 | 2.9 | 226.7 | 19.9 | 0.0 |
+| Game code (0x407000-0x870000) | 19,823 | 4,371.6 | 49.16% | 68.00% | 17.3 | 823.6 | 1,138.7 | 225.5 | 34.9 | 0.0 |
+| Framework (0x870000-0x9E0000) | 12,082 | 1,452.1 | 64.62% | 73.75% | 4.7 | 132.6 | 158.2 | 220.1 | 0.2 | 2.6 |
+| Libraries and runtime (elsewhere) | 3,735 | 626.2 | 59.28% | 60.45% | 2.6 | 7.3 | 2.9 | 224.8 | 19.9 | 0.0 |
 
 ### Game code over time
 
@@ -36,15 +36,15 @@ Cumulative game-code bytes integrated, by the day each source file last changed 
 
 ### Where the work is
 
-Game code that is not integrated yet, by status (2,247.9 KB in all):
+Game code that is not integrated yet, by status (2,239.8 KB in all):
 
 | Status | Meaning | Functions | of them >= 1 KB | KB | Share of remaining |
 | --- | --- | ---: | ---: | ---: | ---: |
 | Matched, not integrated | exact match found; only needs merging | 115 | 1 | 17.3 | 0.77% |
-| Near | a few bytes off; usually the cheapest wins | 1,363 | 207 | 822.3 | 36.58% |
-| Draft | compiles, larger differences | 1,136 | 373 | 1,135.0 | 50.49% |
-| Rough | first pass, structure only | 364 | 79 | 238.5 | 10.61% |
-| Not started | no attempt yet | 48 | 11 | 34.9 | 1.55% |
+| Near | a few bytes off; usually the cheapest wins | 1,363 | 207 | 823.6 | 36.77% |
+| Draft | compiles, larger differences | 1,142 | 373 | 1,138.7 | 50.84% |
+| Rough | first pass, structure only | 330 | 79 | 225.5 | 10.07% |
+| Not started | no attempt yet | 48 | 11 | 34.9 | 1.56% |
 
 ### By function size (game code)
 
@@ -52,9 +52,9 @@ Cells are functions / KB.
 
 | Size | Functions | KB | Integrated % | Integrated | Matched, not integrated | Near | Draft | Rough | Not started |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| < 64 B | 7,560 | 191.5 | 98.71% | 7,439 / 188.5 | 49 / 0.5 | 28 / 1.1 | 8 / 0.3 | 26 / 0.9 | 10 / 0.2 |
-| 64-255 B | 7,733 | 1,029.4 | 90.17% | 7,064 / 923.5 | 38 / 4.7 | 369 / 59.6 | 159 / 26.6 | 90 / 13.3 | 13 / 1.8 |
-| 256-1023 B | 3,768 | 1,685.8 | 52.78% | 2,203 / 878.8 | 27 / 10.9 | 759 / 380.3 | 596 / 328.6 | 169 / 79.1 | 14 / 8.0 |
+| < 64 B | 7,560 | 191.5 | 98.72% | 7,440 / 188.6 | 49 / 0.5 | 28 / 1.1 | 7 / 0.3 | 26 / 0.9 | 10 / 0.2 |
+| 64-255 B | 7,733 | 1,029.4 | 90.32% | 7,073 / 925.1 | 38 / 4.7 | 363 / 58.5 | 157 / 26.3 | 89 / 13.0 | 13 / 1.8 |
+| 256-1023 B | 3,768 | 1,685.8 | 53.16% | 2,221 / 885.2 | 27 / 10.9 | 765 / 382.7 | 605 / 332.6 | 136 / 66.3 | 14 / 8.0 |
 | 1-4 KB | 719 | 1,224.3 | 10.21% | 89 / 123.9 | 1 / 1.1 | 198 / 324.0 | 344 / 618.6 | 78 / 140.4 | 9 / 16.3 |
 | > 4 KB | 43 | 240.6 | 3.76% | 2 / 9.0 |  | 9 / 57.3 | 29 / 160.8 | 1 / 4.8 | 2 / 8.6 |
 

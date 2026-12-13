@@ -1,0 +1,1 @@
+00610B40	ploppable-llama	ploppable-llama: r=p hoisted before if(on), do-while with cached end, ref/copy entry, find-then-test, goto: 0.179-0.569, draft form stays best.

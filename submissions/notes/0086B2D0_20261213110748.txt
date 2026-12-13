@@ -1,0 +1,1 @@
+0086B2D0	ploppable-llama	ploppable-llama: while(cnt>0) with l.x=arg first / --p->cnt / for-loop forms under game /O2 and vc6: 0.158/0.205, worse than do-while draft; o1 0.425.

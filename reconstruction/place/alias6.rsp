@@ -1,3 +1,7 @@
+"/alternatename:?Alloc90cf54@@YAPAXH@Z=?RZSTLAlloc@@YAPAXI@Z"
+"/alternatename:?Alloc90cf54@@YAPAXI@Z=?RZSTLAlloc@@YAPAXI@Z"
+"/alternatename:?Alloc90cf54_007F0840_007F0840@@YAPAXI@Z=?RZSTLAlloc@@YAPAXI@Z"
+"/alternatename:?Alloc981_00419520_00419520@@YAPAXI@Z=?RZSTLAlloc@@YAPAXI@Z"
 "/alternatename:?Alloc@@YAPAXH@Z=?G20NewArray@@YAPAXI@Z"
 "/alternatename:?Alloc@@YAPAXI@Z=?G20NewArray@@YAPAXI@Z"
 "/alternatename:?Alloc@A_00615DD0@@QAEPAUE_00615DD0@@I@Z=?G64_00614930@@YGPAXH@Z"
@@ -908,5 +912,3 @@
 "/alternatename:?Base@G141P_00499D40@@QAE_NXZ=?IsInitialized@cGZWin@@QAE_NXZ"
 "/alternatename:?Base@G144_0052F3F0@@QAE_NHH@Z=?DoAnimationTick@cSC4Vehicle@@QAE_NHM@Z"
 "/alternatename:?Base@G14Bmp@@QAEXXZ=?Init@W7C0790_007C0790@@QAE_NXZ"
-"/alternatename:?Base@G150T_00518450@@QAEXPAUG150S_00518450@@@Z=?Read@G228_005180E0_005180E0@@QAE_NPAUG228_St_005180E0_005180E0@@@Z"
-"/alternatename:?Base@G150T_005D6250@@QAE_NPAUG150S_005D6250@@@Z=?Write@G162O_005E8CD0@@QAE_NPAUG162St_005E8CD0@@@Z"
