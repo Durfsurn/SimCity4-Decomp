@@ -23884,3 +23884,7 @@ dec/sub12131230_0092FB6A_mu.cpp
 dec/sub12131230_0096FA6B_mu.cpp
 dec/sub12131230_009ABB63_mu.cpp
 dec/sub12131230_009DC087_mu.cpp
+dec/sub12131432_005E1B90_mu.cpp
+dec/sub12131432_004CB740_mu.cpp
+dec/sub12131432_006EC820_mu.cpp
+dec/sub12131432_005ED840_mu.cpp

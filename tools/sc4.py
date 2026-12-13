@@ -1851,6 +1851,15 @@ def cmd_status(a):
 
 
 def cmd_readme(a):
+    """One step for README.md and every progress graph: refresh the burndown data
+    (work/burn/daily.tsv, the trend chart's source: integrated bytes by the day each
+    source file last changed) and then regenerate README.md plus
+    docs/img/progress_regions.svg and progress_trend.svg."""
+    q = subprocess.run([PY, os.path.join(WORK, 'burn', 'mk.py')], cwd=ROOT, capture_output=True, text=True)
+    if q.returncode != 0:
+        print('burndown data not refreshed (work/burn/mk.py failed): ' + (q.stdout + q.stderr).strip()[-300:])
+    else:
+        print((q.stdout or '').strip().splitlines()[-1] if (q.stdout or '').strip() else '')
     p = run([PY, os.path.join(TOOLS, 'mkreadme.py')] + a)
     print((p.stdout + p.stderr).strip())
     return OK if p.returncode == 0 else FAILED
