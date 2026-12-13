@@ -1,1 +1,0 @@
-00A72160	ploppable-llama	I-15: draft defines the global (shifts .bss, GM174 first-diff). Plain Init on extern global via placement new: rel 0.391; __forceinline ZRS ctors rel 0.219 (extra stack slot). Dtor 00A7B200 integrated. Same for 00A722A0.

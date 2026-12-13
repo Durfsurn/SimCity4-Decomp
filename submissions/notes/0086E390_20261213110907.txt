@@ -1,1 +1,0 @@
-0086E390	ploppable-llama	ploppable-llama: vc6 ternary/struct copy/int* q[1]+q[0]/r+= / ==0 forms: all edx (0.182) or worse; ecx reuse not reproduced.

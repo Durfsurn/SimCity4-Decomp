@@ -1,1 +1,0 @@
-00741830	ploppable-llama	ploppable-llama: early-return, nested ifs, if(!upd)return, cell ptr, duplicated index forms: no change (rel 0.091 best; ptr/dup worse). Pops-before-je placement untouched.

@@ -1,1 +1,0 @@
-0061D540	ploppable-llama	ploppable-llama: Upd(m,5) ecx/eax vs eax/edx unchanged (0.085) by: Upd param types (ulong/char/short/const Mdl*/void*), bool ret, member vs ref arg, local Rnd *q copy, named int k=5, bool h=Has() temp, early return, !=0. Inline Refresh(r,m) helper 0.155, all-member-access 0.147, DAT_ global for Upd 0.168.

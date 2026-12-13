@@ -1,1 +1,0 @@
-005BE1E0	ploppable-llama	ploppable-llama: reviewed only, no new variant (see earlier notes).

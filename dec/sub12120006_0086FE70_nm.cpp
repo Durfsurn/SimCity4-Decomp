@@ -1,21 +1,38 @@
-#define FABS(x) ((x) < 0.0f ? -(x) : (x))
+// flags: 
+// Error-diffusion quantiser step (name inferred): scale an integer by a float, add the
+// carried error, and choose between two candidate codes by the smaller |error|.
+typedef unsigned char uint8_t;
+#define ABSF(x) ((x) < 0.0f ? -(x) : (x))
 #pragma code_seg(".text$0086FE70")
-int FUN_0086fe70(int a, float f, unsigned char **pp, float *acc)
+int __cdecl QuantStep(int n, float scale, const uint8_t **pp, float *err)
 {
-    unsigned char *p = *pp;
-    int v = a / 2 + *p;
-    if (f < 1.0f)
-    {
-        float t = a + *acc - f * a;
-        float u = (2 * a - v) + *acc - 2 * (f * a);
-        if (FABS(t) < FABS(u)) { *pp = p + 1; *acc = t; return 0; }
-        *pp = p + 2; *acc = u; return -v;
-    }
-    float t = a + *acc - f * a;
-    float u = (v + a) + *acc - f * a;
-    p++;
-    if (FABS(t) < FABS(u)) { *pp = p; *acc = t; return 0; }
-    *pp = p; *acc = u; return v;
+	const uint8_t *p = *pp;
+	double fn = n * scale;
+	int v = n / 2 + *p;
+	float t = (float)(n + *err - fn);
+	float u;
+	if (scale < 1.0f)
+	{
+		u = (float)(2 * n - v) + *err - 2 * fn;
+		if (ABSF(t) < ABSF(u))
+		{
+			*pp = p + 1;
+			*err = t;
+			return 0;
+		}
+		*pp = p + 2;
+		*err = u;
+		return -v;
+	}
+	u = (float)(v + n) + *err - fn;
+	*pp = p + 1;
+	if (ABSF(t) < ABSF(u))
+	{
+		*err = t;
+		return 0;
+	}
+	*err = u;
+	return v;
 }
 #pragma code_seg()
 // submitted: noratheexplora; model claude
