@@ -1710,6 +1710,7 @@
 /INCLUDE:??_C@_0BB@LEHFJPJD@?5?$FLroute?5blocked?$FN?$AA@
 /INCLUDE:??_C@_0BB@LGBKFJFL@?$CFs?$DN?$CC?$CFu?3?$CFs?3?$CFu?3?3?$CC?5?$AA@
 /INCLUDE:??_C@_0BB@MADHFFEC@vscrollimageRect?$AA@
+/INCLUDE:??_C@_0BB@MEBHIJAN@Unknown?5sound?5?$CFs?$AA@
 /INCLUDE:??_C@_0BB@MFGAABMC@DecaySpeedPerSec?$AA@
 /INCLUDE:??_C@_0BB@MGCAMPDO@g_tax_rate_r_low?$AA@
 /INCLUDE:??_C@_0BB@MGDMGJGD@?5?$CIspecial?5route?$CJ?$AA@
@@ -1803,6 +1804,7 @@
 /INCLUDE:??_C@_0BD@BDGBFMD@g_garbage_imported?$AA@
 /INCLUDE:??_C@_0BD@BGFOAPKF@local_tile_outline?$AA@
 /INCLUDE:??_C@_0BD@BGOKEONM@Animation?5Recorder?$AA@
+/INCLUDE:??_C@_0BD@BLKMIDBK@cSC4TractDeveloper?$AA@
 /INCLUDE:??_C@_0BD@BPJHEOHN@Building?5Selection?$AA@
 /INCLUDE:??_C@_0BD@CAHBGNLM@g_garbage_produced?$AA@
 /INCLUDE:??_C@_0BD@CFFEJJPG@GetFileAttributesW?$AA@
@@ -1828,6 +1830,7 @@
 /INCLUDE:??_C@_0BD@FMACDGPG@coverage_cells_max?$AA@
 /INCLUDE:??_C@_0BD@FNJJGMFI@g_power_pole_count?$AA@
 /INCLUDE:??_C@_0BD@FOKKOJCL@ga_road_congestion?$AA@
+/INCLUDE:??_C@_0BD@GGFAACLF@locationUpdateRate?$AA@
 /INCLUDE:??_C@_0BD@GGNBNONP@g_nd_can_buy_water?$AA@
 /INCLUDE:??_C@_0BD@GILKDNOM@Simplified?5Chinese?$AA@
 /INCLUDE:??_C@_0BD@GJAKBPOH@GZWinWaitForWindow?$AA@
@@ -2215,5 +2218,3 @@
 /INCLUDE:??_C@_0BJ@OGKHMAAC@highlightcolorbackground?$AA@
 /INCLUDE:??_C@_0BJ@OIMPDGCD@g_small_airport_s2_count?$AA@
 /INCLUDE:??_C@_0BJ@PBJNGLJH@glClientActiveTextureARB?$AA@
-/INCLUDE:??_C@_0BJ@PLJJMPPN@?$CFs?$DN?$CI?$CFu?0?$CFu?0?$CFu?$CJ?$CI?$CFu?0?$CFu?0?$CFu?$CJ?5?$AA@
-/INCLUDE:??_C@_0BK@A@Portable?5Network?5Graphics?$AA@

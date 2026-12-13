@@ -1,3 +1,5 @@
+/INCLUDE:??_C@_0BJ@PLJJMPPN@?$CFs?$DN?$CI?$CFu?0?$CFu?0?$CFu?$CJ?$CI?$CFu?0?$CFu?0?$CFu?$CJ?5?$AA@
+/INCLUDE:??_C@_0BK@A@Portable?5Network?5Graphics?$AA@
 /INCLUDE:??_C@_0BK@BGMMMHDI@defaultselectionextension?$AA@
 /INCLUDE:??_C@_0BK@CCNLFCGP@Wrong?5number?5of?5arguments?$AA@
 /INCLUDE:??_C@_0BK@CGOINHGF@get_reward_building_state?$AA@
@@ -124,6 +126,7 @@
 /INCLUDE:??_C@_0CA@GPAPIIOL@Status?3?5Stopped?4?6Frame?5count?3?50?$AA@
 /INCLUDE:??_C@_0CA@HIHOLHLN@Exception?5code?3?50x?$CF08X?5?$CI?$CFd?$CJ?5?$CFs?4?$AA@
 /INCLUDE:??_C@_0CA@IIBNKIDH@game?4LUAExtension_camera_zoom?$CI?$CJ?$AA@
+/INCLUDE:??_C@_0CA@IMCAKNKL@sound?5description?5unimplemented?$AA@
 /INCLUDE:??_C@_0CA@JFDNMJCG@game?4LUAExtension_camera_jump?$CI?$CJ?$AA@
 /INCLUDE:??_C@_0CA@KINKEEEP@mysim_get_idle_animation_offset?$AA@
 /INCLUDE:??_C@_0CA@KOKEKKLM@ga_subway_station_utilization_p?$AA@
@@ -225,6 +228,7 @@
 /INCLUDE:??_C@_0CN@LNBBPGIJ@?$DMFONT?5COLOR?$DN?$CC?$CD8e9499?$CC?5FACE?$DN?$CCArta@
 /INCLUDE:??_C@_0CO@BJENHDG@Network?5piece?5with?5ID?5?$CF08x?5has?5n@
 /INCLUDE:??_C@_0CO@JFCEFFED@Unknown?5exception?5while?5executin@
+/INCLUDE:??_C@_0CO@MDABBFII@Need?5at?5least?5?9name?5for?5anonymou@
 /INCLUDE:??_C@_0CP@BECGGIJN@FerryMaxDockingOrientationChange@
 /INCLUDE:??_C@_0CP@CCBJOHCH@cGZFrameWork?3?3AbortiveQuit?$CI?$CJ?3?5Ca@
 /INCLUDE:??_C@_0CP@JIKGDBBO@Invalid?5Exemplar?5Res?5Key?3?5G?3?$CF08X@
@@ -1902,10 +1906,3 @@
 /INCLUDE:?Release@cKeyedTrack@@W7AEIXZ
 /INCLUDE:?Release@cKeyedTrack@@WBA@AEIXZ
 /INCLUDE:?Release@cKeyedTrack@@WBAE@AEIXZ
-/INCLUDE:?Release@cKeyedTrack@@WBE@AEIXZ
-/INCLUDE:?Release@cKeyedTrack@@WBI@AEIXZ
-/INCLUDE:?Release@cKeyedTrack@@WBM@AEIXZ
-/INCLUDE:?Release@cKeyedTrack@@WM@AEIXZ
-/INCLUDE:?Release@cPersistMgr@@WBA@AEIXZ
-/INCLUDE:?Release@cPieWinB2@@WCCM@AEIXZ
-/INCLUDE:?Release@cPieWinD4@@WCCM@AEIXZ
