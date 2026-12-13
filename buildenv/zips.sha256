@@ -1,0 +1,6 @@
+# Expected SHA-256 of the prepared compiler zips (prerequisites submodule and the copies in buildenv/).
+# ./sc4 warns when a zip on this machine differs (setup, doctor); a different zip means a different compiler.
+# <sha256>  <file name>
+b9f93cf1acabc87e9753208b52c586c2863f2c7e253117923806d8e73a8f184e  icl60_ia32.zip
+bc8298aa5d65fffd7aa878e2b9ccc01d3a2610f7609ca6f8be92a0b2ab44d030  vc6.zip
+0b400e296c3dc7cfd81fcd699a2a3b90c345c07d022d90c44bd70b7965ee39a7  vs2003_vc71.zip

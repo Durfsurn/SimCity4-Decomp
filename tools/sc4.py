@@ -364,43 +364,33 @@ def claims_claim(vas, a=(), check=False):
     """Post a claim for each VA; returns (kept, taken): VAs somebody else holds are in `taken`."""
     if not claims_enabled(a) or _CL['busy'] is None:
         return list(vas), []
-    kept, taken = [], []
-    for v in vas:
-        if not claims_enabled(a):
-            kept.append(v)
-            continue
-        try:
-            import claims
-            posted, other = claims.claim(v, _CL['me'], check=check)
-        except Exception as e:
-            claims_off(e)
-            kept.append(v)
-            continue
-        if other:
-            taken.append(v)
-            _CL['busy'][v] = other
-        else:
-            kept.append(v)
-            _CL['claimed'].append(v)
-    return kept, taken
+    try:
+        import claims
+        posted, other = claims.claim_many(list(vas), _CL['me'], check=check)   # one read (cached) + one post
+    except Exception as e:
+        claims_off(e)
+        return list(vas), []
+    for v, c in other.items():
+        _CL['busy'][v] = c
+    _CL['claimed'].extend(posted)
+    return [v for v in vas if claims.norm(v) not in other], [v for v in vas if claims.norm(v) in other]
 
 
 def claims_end(vas, how, a=()):
     """claims.done / claims.abandon for each VA (best effort, silent)."""
     if not claims_enabled(a):
         return
-    for v in vas:
-        if not claims_enabled(a):
-            return
-        try:
-            import claims
-            getattr(claims, how)(v)
-        except Exception as e:
-            claims_off(e)
+    if not vas:
+        return
+    try:
+        import claims
+        getattr(claims, how + '_many')(list(vas))      # one edit/delete per claim comment
+    except Exception as e:
+        claims_off(e)
 
 
 def cmd_claims(a):
-    """Advisory work claims (tools/claims.py): status | list | busy | check VA.. | claim VA | done VA | abandon VA"""
+    """Advisory work claims (tools/claims.py): status | list | busy | check VA.. | claim VA.. | done VA.. | abandon VA.."""
     import claims
     return claims.main(list(a))
 
@@ -1520,6 +1510,9 @@ def checks():
         add('%s (%s)' % (os.path.relpath(z, ROOT).replace(os.sep, '/') if z else name, what), z,
             'git submodule update --init --recursive (./sc4 does it at every start; the zip is searched in %s)'
             % ', '.join(ZIP_DIRS))
+    zp = zip_problems() if zip_pins() else []
+    add('compiler zips match buildenv/zips.sha256', not zp,
+        'WARNING (not blocking): ' + '; '.join(zp)[:300] + ' -> git submodule update --init --recursive', required=False)
     add('buildroot/ThirdParty/VC6 (Visual C++ 6 for the Miles code)',
         os.path.exists(os.path.join(ROOT, 'buildroot', 'ThirdParty', 'VC6')), './sc4 setup unpacks vc6.zip')
     for p, what in [('buildroot/ThirdParty/stlport453', 'STLport 4.5.3 objects'),
@@ -1707,14 +1700,89 @@ def toolchain_zip(name):
     return None
 
 
+ZIP_PIN = os.path.join(ROOT, 'buildenv', 'zips.sha256')
+_zip_warned = set()
+
+
+def zip_pins():
+    """{zip name: expected SHA-256} from buildenv/zips.sha256 ({} when the file is missing)."""
+    pins = {}
+    try:
+        for ln in open(ZIP_PIN, encoding='utf-8'):
+            ln = ln.strip()
+            m = re.match(r'^([0-9a-fA-F]{64})\s+\*?(\S+)$', ln)
+            if m and not ln.startswith('#'):
+                pins[m.group(2)] = m.group(1).lower()
+    except OSError:
+        pass
+    return pins
+
+
+def file_sha256(path):
+    """SHA-256 of a (large) file, cached by size and mtime in .local/zip_sha_cache.json."""
+    cp = os.path.join(ROOT, '.local', 'zip_sha_cache.json')
+    st = os.stat(path)
+    key = os.path.relpath(path, ROOT).replace(os.sep, '/')
+    try:
+        cache = json.load(open(cp))
+    except (OSError, ValueError):
+        cache = {}
+    e = cache.get(key)
+    if e and e.get('size') == st.st_size and e.get('mtime') == st.st_mtime_ns:
+        return e['sha']
+    h = hashlib.sha256()
+    with open(path, 'rb') as f:
+        for blk in iter(lambda: f.read(1 << 20), b''):
+            h.update(blk)
+    cache[key] = {'size': st.st_size, 'mtime': st.st_mtime_ns, 'sha': h.hexdigest()}
+    try:
+        os.makedirs(os.path.dirname(cp), exist_ok=True)
+        json.dump(cache, open(cp + '.tmp', 'w'))
+        os.replace(cp + '.tmp', cp)
+    except OSError:
+        pass
+    return cache[key]['sha']
+
+
+def zip_problems():
+    """[message] for every compiler zip present on this machine (the submodule copy and the one in
+    buildenv/) whose SHA-256 differs from buildenv/zips.sha256. Missing zips are not reported here."""
+    out = []
+    for name, want in sorted(zip_pins().items()):
+        for d in ZIP_DIRS + ['buildenv']:
+            p = os.path.join(ROOT, d, name)
+            if os.path.isfile(p):
+                got = file_sha256(p)
+                if got != want:
+                    out.append('%s/%s has SHA-256 %s... but %s... is expected (buildenv/zips.sha256)'
+                               % (d, name, got[:12], want[:12]))
+    return out
+
+
+def warn_zips():
+    """Print a WARNING for each zip whose hash does not match the pinned value (once per run).
+    Never blocks: the build may still work, but its output can differ from the reference."""
+    probs = zip_problems()
+    for m in probs:
+        if m not in _zip_warned:
+            _zip_warned.add(m)
+            print('WARNING: ' + m + '\n  The container would be built from a compiler package that is not the one the project '
+                  'was matched with; matches may fail or differ. Re-fetch it: git submodule update --init --recursive')
+    return probs
+
+
 def stage_zips():
     """Copy the zips the image build needs into buildenv/ (the docker build context; the Dockerfile
-    COPYs them from there). They are gitignored there when they come from the submodule."""
+    COPYs them from there). They are gitignored there when they come from the submodule.
+    A copy whose content differs from the source is replaced (not just one whose size differs)."""
     for name in ('icl60_ia32.zip', 'vs2003_vc71.zip'):
         src = toolchain_zip(name)
         dst = os.path.join(ROOT, 'buildenv', name)
-        if src and os.path.abspath(src) != os.path.abspath(dst) and                 (not os.path.exists(dst) or os.path.getsize(dst) != os.path.getsize(src)):
+        if src and os.path.abspath(src) != os.path.abspath(dst) and \
+                (not os.path.exists(dst) or os.path.getsize(dst) != os.path.getsize(src)
+                 or file_sha256(dst) != file_sha256(src)):
             shutil.copyfile(src, dst)
+    warn_zips()
 
 
 TOOLCHAIN = [
@@ -1818,6 +1886,7 @@ def cmd_setup(a):
         return MISSING
     derive_from_game(a)
     offer_docker()
+    warn_zips()
     unpack_vc6()
     c = {x['check'].split(' (')[0]: x['ok'] for x in checks()}
     if c.get('docker') and not c.get('build image icl-vs2003:latest') and \

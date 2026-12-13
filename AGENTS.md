@@ -135,7 +135,7 @@ during a long one. Functions get integrated all the time; with a stale checkout
 Optional but recommended: **work claims**. When several people deal functions at the
 same time, `./sc4 next` can read one shared GitHub discussion thread and skip functions
 somebody else started in the last 3 hours, and post your own claim for each function it
-deals. `submit` marks it done, `release` and `note` remove it. It is advisory only (nothing
+deals (one comment per deal, holding one line per function, so a batch costs one post). `submit` marks it done, `release` and `note` remove it. It is advisory only (nothing
 is locked) and fails open: without the GitHub CLI (`gh`), without `gh auth login`, or offline,
 everything works as before. Claims expire by themselves. Only the VA and your GitHub handle
 are posted. `./sc4 next --no-claims` or `SC4_CLAIMS=0` turns it off; `./sc4 claims status|list`
