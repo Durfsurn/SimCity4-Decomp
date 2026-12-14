@@ -1,0 +1,7 @@
+# COMDATs of src/game/cSC4BudgetUIWinProc/SUB12141141_007658A0_MU.cpp placed at their original addresses (tools/check.py)
+R ??_7WinCB_7658_007658A0@@6B@
+R ??_7MsgTarget_7658_007658A0@@6B@
+R ?_M_erase@?$_Rb_tree@PAUIWin_7658_007658A0@@PAU1@U?$_Identity@PAUIWin_7658_007658A0@@@_STL@@U?$less@PAUIWin_7658_007658A0@@@3@V?$allocator@PAUIWin_7658_007658A0@@@3@@_STL@@AAEXPAU?$_Rb_tree_node@PAUIWin_7658_007658A0@@@2@@Z
+R ??_7cSC4BudgetUIWinProc_007658A0@@6BMsgTarget_7658_007658A0@@@
+R ??_7cSC4BudgetUIWinProc_007658A0@@6BWinCB_7658_007658A0@@@
+R ??_7cSC4BudgetUIWinProc_007658A0@@6BcGZWin_7658_007658A0@@@

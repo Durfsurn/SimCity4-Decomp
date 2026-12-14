@@ -1,0 +1,8 @@
+# COMDATs of src/game/cSC4ObliterateCity/SUB12141141_0049CF90_MU.cpp placed at their original addresses (tools/check.py)
+S ??_7cSC4ObliterateCity_0049CF90@@6BcISC4ObliterateCity_0049CF90@@@ .rdata$00A8F6C4
+S ??_7cSC4ObliterateCity_0049CF90@@6BcSC4ViewInputControl_0049CF90@@@ .rdata$00A8F6D8
+R ??0cIGZUnknown@@QAE@XZ
+R ??_7cIGZUnknown@@6B@
+R ??1?$vector@HV?$allocator@H@_STL@@@_STL@@QAE@XZ
+R ??_GcSC4ObliterateCity_0049CF90@@UAEPAXI@Z
+N ??_7cIGZUnknown@@6B@ ??_7cIGZUnknown@@6B@$00A81174

@@ -1,1 +1,0 @@
-005A05F0	noratheexplora	agentJ b51: skipped; register choice (bk in ebp vs ebx) and late esi push remain, both earlier notes cover the obvious levers.

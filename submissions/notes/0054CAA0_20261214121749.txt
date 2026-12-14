@@ -1,1 +1,0 @@
-0054CAA0	noratheexplora	b51: skipped (function-local static with atexit).

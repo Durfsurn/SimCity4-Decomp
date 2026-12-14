@@ -1,3 +1,12 @@
+/INCLUDE:??_7cStmRawC@@6B@
+/INCLUDE:??_7cStmUTM@@6B@
+/INCLUDE:??_7cStmWavC@@6B@
+/INCLUDE:??_7cStmX@@6B@
+/INCLUDE:??_7cStmXA@@6B@
+/INCLUDE:??_7cSysCursor@@6B@
+/INCLUDE:??_7cTabStrip152@@6BcGZWin@@@
+/INCLUDE:??_7cTabStrip152@@6BcIGZTabsA152@@@
+/INCLUDE:??_7cTabWin2_152@@6BcGZWin@@@
 /INCLUDE:??_7cTabWin2_152@@6BcIGZTabsB152@@@
 /INCLUDE:??_7cTableCmd@@6B@
 /INCLUDE:??_7cTexMgr@nSGLDX7@@6B@
@@ -557,6 +566,7 @@
 /INCLUDE:??_C@_03LPJCBCFN@F?iv?$AA@
 /INCLUDE:??_C@_03MBPACNAH@maj?$AA@
 /INCLUDE:??_C@_03MCADLMAF@off?$AA@
+/INCLUDE:??_C@_03MCPBMLDJ@?5?3?5?$AA@
 /INCLUDE:??_C@_03MDBLCHEC@Dic?$AA@
 /INCLUDE:??_C@_03MEFGCPHP@Tor?$AA@
 /INCLUDE:??_C@_03MHGMHMMB@Lek?$AA@
@@ -614,6 +624,7 @@
 /INCLUDE:??_C@_04CELAAMIG@fall?$AA@
 /INCLUDE:??_C@_04CGFJFPFD@none?$AA@
 /INCLUDE:??_C@_04CGLAFBGF@Link?$AA@
+/INCLUDE:??_C@_04CKMFIGHG@burn?$AA@
 /INCLUDE:??_C@_04CLBLIHIH@3?f?$JM?$II?$AA@
 /INCLUDE:??_C@_04CLELJMBJ@LINK?$AA@
 /INCLUDE:??_C@_04CLMONKIF@node?$AA@
@@ -704,6 +715,7 @@
 /INCLUDE:??_C@_04LDOGFLEB@Rate?$AA@
 /INCLUDE:??_C@_04LHIOAPMO@LIME?$AA@
 /INCLUDE:??_C@_04LHKDMEDN@META?$AA@
+/INCLUDE:??_C@_04LHPFHFPH@rect?$AA@
 /INCLUDE:??_C@_04LJLIIBC@Pipe?$AA@
 /INCLUDE:??_C@_04LJMFGIIM@damp?$AA@
 /INCLUDE:??_C@_04LMHMKGMN@endZ?$AA@
@@ -716,6 +728,7 @@
 /INCLUDE:??_C@_04LOFJFGKE@?4ttc?$AA@
 /INCLUDE:??_C@_04LPEHIDLL@Maio?$AA@
 /INCLUDE:??_C@_04LPGMAPLE@port?$AA@
+/INCLUDE:??_C@_04LPJPOBEM@blob?$AA@
 /INCLUDE:??_C@_04LPMMAGEE@UNIX?$AA@
 /INCLUDE:??_C@_04MDCOKCOB@?4ttf?$AA@
 /INCLUDE:??_C@_04MEMAJGDJ@name?$AA@
@@ -814,6 +827,7 @@
 /INCLUDE:??_C@_05FIMOGKAO@9?5?f?$JM?$II?$AA@
 /INCLUDE:??_C@_05FIPINEFN@10?l?$JL?$JE?$AA@
 /INCLUDE:??_C@_05GCGACEHC@Suomi?$AA@
+/INCLUDE:??_C@_05GCLBLBKP@toxic?$AA@
 /INCLUDE:??_C@_05GCMEALHO@7?5?f?$JM?$II?$AA@
 /INCLUDE:??_C@_05GDHOMCBG@Mardi?$AA@
 /INCLUDE:??_C@_05GFDFBEAB@?b?0?$IC?0?$KM?$AA@
@@ -1037,6 +1051,7 @@
 /INCLUDE:??_C@_06MHLBHCFD@filled?$AA@
 /INCLUDE:??_C@_06MLKDMCBD@parent?$AA@
 /INCLUDE:??_C@_06MMGGMIKB@ResKey?$AA@
+/INCLUDE:??_C@_06MPLHLAGN@dezone?$AA@
 /INCLUDE:??_C@_06NFEABNME@SILVER?$AA@
 /INCLUDE:??_C@_06NJHDCCBK@Brazil?$AA@
 /INCLUDE:??_C@_06NLEJKIPA@sc4?3?1?1?$AA@
@@ -1128,6 +1143,7 @@
 /INCLUDE:??_C@_07GMMNHNIK@?$CFI64d?0?5?$AA@
 /INCLUDE:??_C@_07HCEFCNKB@Dinsdag?$AA@
 /INCLUDE:??_C@_07HCGFLGED@kes?dkuu?$AA@
+/INCLUDE:??_C@_07HIGEDOPK@?5?$FL?$CFp?$FN?5?5?$AA@
 /INCLUDE:??_C@_07HIGNCDOF@Germany?$AA@
 /INCLUDE:??_C@_07HJAFNLAO@MaxTrim?$AA@
 /INCLUDE:??_C@_07HKOKNOGK@Tirsdag?$AA@
@@ -1184,6 +1200,7 @@
 /INCLUDE:??_C@_07LKJDJBFM@noimage?$AA@
 /INCLUDE:??_C@_07LLHMGMLG@L?C?$LIrdag?$AA@
 /INCLUDE:??_C@_07LLPHDFLC@S?C?$LIndag?$AA@
+/INCLUDE:??_C@_07LOKAJMMD@explode?$AA@
 /INCLUDE:??_C@_07LPPILCAB@syyskuu?$AA@
 /INCLUDE:??_C@_07MALOAKCI@invalid?$AA@
 /INCLUDE:??_C@_07MCADLOAK@?$CD0000FF?$AA@
@@ -1227,6 +1244,7 @@
 /INCLUDE:??_C@_07OOAILOAG@SMLWash?$AA@
 /INCLUDE:??_C@_07OOGBLCCC@?$CI?$CFu?0?$CFd?$CJ?$AA@
 /INCLUDE:??_C@_07OPDOMMCB@Denmark?$AA@
+/INCLUDE:??_C@_07OPFHNMKD@noFlora?$AA@
 /INCLUDE:??_C@_07PAJNLGPL@Regions?$AA@
 /INCLUDE:??_C@_07PAPPPGFN@Ukraine?$AA@
 /INCLUDE:??_C@_07PDGFLGHI@Plugins?$AA@
@@ -1312,6 +1330,7 @@
 /INCLUDE:??_C@_08HACCIKIA@Thursday?$AA@
 /INCLUDE:??_C@_08HAELCBJP@3DEffect?$AA@
 /INCLUDE:??_C@_08HCHEGEOA@November?$AA@
+/INCLUDE:??_C@_08HCMOBAOP@demolish?$AA@
 /INCLUDE:??_C@_08HCOLHGBB@ParseMAP?$AA@
 /INCLUDE:??_C@_08HHEAOGLL@Domenica?$AA@
 /INCLUDE:??_C@_08HHKIFBDJ@MKD?5?$CFs?$AN?6?$AA@
@@ -1384,6 +1403,7 @@
 /INCLUDE:??_C@_08NGLCDIGC@Grudzie?q?$AA@
 /INCLUDE:??_C@_08NHHKPIFF@DirtRoad?$AA@
 /INCLUDE:??_C@_08NIGMNMOK@albanian?$AA@
+/INCLUDE:??_C@_08NJMNLFHG@pauseSim?$AA@
 /INCLUDE:??_C@_08NOEPOPLB@userdata?$AA@
 /INCLUDE:??_C@_08OAPMHDGC@Portgese?$AA@
 /INCLUDE:??_C@_08OEJIHGLI@MultiNet?$AA@
@@ -1556,6 +1576,7 @@
 /INCLUDE:??_C@_09POAECDPO@?f?$JI?$JP?f?$JM?$JP?d?$LK?$IM?$AA@
 /INCLUDE:??_C@_09POCBKOHP@SC3WinGen?$AA@
 /INCLUDE:??_C@_0BA@BAALNMNF@fx_00_waterdrop?$AA@
+/INCLUDE:??_C@_0BA@BCIJGGOB@minDemolishSize?$AA@
 /INCLUDE:??_C@_0BA@BEIOBKPN@g_pothole_count?$AA@
 /INCLUDE:??_C@_0BA@BIHPPLEE@Times?5New?5Roman?$AA@
 /INCLUDE:??_C@_0BA@BLFPLMCO@ordinance_is_on?$AA@
@@ -1574,6 +1595,7 @@
 /INCLUDE:??_C@_0BA@DONAMHEK@GetPathFileName?$AA@
 /INCLUDE:??_C@_0BA@DPJEKANK@iconcolumnwidth?$AA@
 /INCLUDE:??_C@_0BA@ECPBHNBJ@PitchMultiplier?$AA@
+/INCLUDE:??_C@_0BA@EDHANNLM@maxDemolishSize?$AA@
 /INCLUDE:??_C@_0BA@EHJEGPGM@columngridcolor?$AA@
 /INCLUDE:??_C@_0BA@EIDMAHJI@local?5variables?$AA@
 /INCLUDE:??_C@_0BA@ENIEIHDM@Content?9Version?$AA@
@@ -1692,6 +1714,7 @@
 /INCLUDE:??_C@_0BB@HADKAHII@Output?5Directory?$AA@
 /INCLUDE:??_C@_0BB@HCBOGHCL@coverage_network?$AA@
 /INCLUDE:??_C@_0BB@HGGKLKNP@ordinance_set_on?$AA@
+/INCLUDE:??_C@_0BB@HGJBGJDC@demolishEffectID?$AA@
 /INCLUDE:??_C@_0BB@HGOEIPNP@RemoveDirectoryW?$AA@
 /INCLUDE:??_C@_0BB@HIDBLIFF@difficulty_level?$AA@
 /INCLUDE:??_C@_0BB@HJICNNFG@g_criminal_count?$AA@
@@ -1801,6 +1824,7 @@
 /INCLUDE:??_C@_0BC@JKBPPDJN@create_controller?$AA@
 /INCLUDE:??_C@_0BC@KAEOIGKH@g_tax_rate_r_high?$AA@
 /INCLUDE:??_C@_0BC@KBCKKGAJ@unexpected?5symbol?$AA@
+/INCLUDE:??_C@_0BC@KEPGHFHF@createBurntRubble?$AA@
 /INCLUDE:??_C@_0BC@KGHCHBFF@RestoreTurnPerSec?$AA@
 /INCLUDE:??_C@_0BC@KHEGDGCL@colorfontdisabled?$AA@
 /INCLUDE:??_C@_0BC@KNBMEBEO@IsDebuggerPresent?$AA@
@@ -2208,19 +2232,3 @@
 /INCLUDE:??_C@_0BI@MFAJOOGJ@detach_controller_group?$AA@
 /INCLUDE:??_C@_0BI@MFEPBBBH@l_elevated_congestion_h?$AA@
 /INCLUDE:??_C@_0BI@MOIPFJKO@You?5must?5select?5a?5file?4?$AA@
-/INCLUDE:??_C@_0BI@NIPDNHMI@TryEnterCriticalSection?$AA@
-/INCLUDE:??_C@_0BI@NMOALEIP@kDemolishModelThreshold?$AA@
-/INCLUDE:??_C@_0BI@NPIAGEOI@kStringTextureCacheSize?$AA@
-/INCLUDE:??_C@_0BI@OAOMOODI@buttonfontcolordisabled?$AA@
-/INCLUDE:??_C@_0BI@PDBGEADI@GZWinMoveCursorToWindow?$AA@
-/INCLUDE:??_C@_0BI@PMGDHKJK@filenameforegroundcolor?$AA@
-/INCLUDE:??_C@_0BJ@BCJPLMGP@GetPopupModalDialogsSafe?$AA@
-/INCLUDE:??_C@_0BJ@CDFDAMGL@CrashMaxAltitudeIncrease?$AA@
-/INCLUDE:??_C@_0BJ@CEGFDGLN@g_small_airport_s3_count?$AA@
-/INCLUDE:??_C@_0BJ@CHOOFFMD@g_recycling_center_count?$AA@
-/INCLUDE:??_C@_0BJ@CIBLEPKO@g_large_airport_s1_count?$AA@
-/INCLUDE:??_C@_0BJ@CONAEJLG@fx_00_fireplanepropstill?$AA@
-/INCLUDE:??_C@_0BJ@DPMIOKEC@mysim_local_school_grade?$AA@
-/INCLUDE:??_C@_0BJ@ELABHKBN@LightRailBridgeExemplars?$AA@
-/INCLUDE:??_C@_0BJ@EPDHPBDA@l_seaport_no_road_access?$AA@
-/INCLUDE:??_C@_0BJ@FGEDOABA@drivenamebackgroundcolor?$AA@

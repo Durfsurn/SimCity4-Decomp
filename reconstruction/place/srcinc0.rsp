@@ -687,6 +687,7 @@
 /INCLUDE:??0?$vector@UsPair2@@V?$allocator@UsPair2@@@_STL@@@_STL@@QAE@ABV01@@Z
 /INCLUDE:??0?$vector@V?$cRZAutoRefCount@VcIGZPersistResource2@@@@V?$allocator@V?$cRZAutoRefCount@VcIGZPersistResource2@@@@@_STL@@@_STL@@QAE@ABV01@@Z
 /INCLUDE:??0?$vector@_NV?$allocator@_N@_STL@@@_STL@@QAE@ABV01@@Z
+/INCLUDE:??0Arr4B2@@QAE@ABU0@@Z
 /INCLUDE:??0CellSF62@@QAE@ABU0@@Z
 /INCLUDE:??0CellSF62@@QAE@HUS2F62@@@Z
 /INCLUDE:??0DelayedAddOrRemove@cGZMessageServer2@@QAE@ABU01@@Z
@@ -715,4 +716,3 @@
 /INCLUDE:??0sLogMsg@@QAE@ABU0@@Z
 /INCLUDE:??0sTexSlotB@nSGLDX7@@QAE@ABU01@@Z
 /INCLUDE:??0tIndexRec@@QAE@XZ
-/INCLUDE:??0tRecData@@QAE@ABU0@@Z

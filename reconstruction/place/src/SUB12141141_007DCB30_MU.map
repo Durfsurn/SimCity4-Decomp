@@ -1,0 +1,5 @@
+# COMDATs of src/game/SC4MarkedCellView/SUB12141141_007DCB30_MU.cpp placed at their original addresses (tools/check.py)
+S __real@47400000 .rdata$00ABB5B4
+L __real@47400000
+R ?__copy_trivial@_STL@@YAPAXPBX0PAX@Z
+R ?erase@?$vector@IV?$allocator@I@_STL@@@_STL@@QAEPAIPAI0@Z

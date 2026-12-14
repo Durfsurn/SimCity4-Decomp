@@ -1,3 +1,4 @@
+/INCLUDE:??0tRecData@@QAE@ABU0@@Z
 /INCLUDE:??0tRecData@@QAE@XZ
 /INCLUDE:??1?$_Deque_base@UGeneralMessageTargetInfo@cGZMessageServer@@V?$allocator@UGeneralMessageTargetInfo@cGZMessageServer@@@_STL@@@_STL@@QAE@XZ
 /INCLUDE:??1?$_List_base@HV?$allocator@H@_STL@@@_STL@@QAE@XZ
@@ -132,6 +133,7 @@
 /INCLUDE:??4?$list@HV?$allocator@H@_STL@@@_STL@@QAEAAV01@ABV01@@Z
 /INCLUDE:??4?$list@IU?$A@I$0EN@@@@_STL@@QAEAAV01@ABV01@@Z
 /INCLUDE:??4?$list@U?$pair@II@_STL@@V?$allocator@U?$pair@II@_STL@@@2@@_STL@@QAEAAV01@ABV01@@Z
+/INCLUDE:??4?$list@UG1329Val_004B69D0@@V?$allocator@UG1329Val_004B69D0@@@_STL@@@_STL@@QAEAAV01@ABV01@@Z
 /INCLUDE:??4?$list@UG200Crz_007BA6D0@@V?$allocator@UG200Crz_007BA6D0@@@_STL@@@_STL@@QAEAAV01@ABV01@@Z
 /INCLUDE:??4?$list@URefH12@@V?$allocator@URefH12@@@_STL@@@_STL@@QAEAAV01@ABV01@@Z
 /INCLUDE:??4?$list@URefH12b@@V?$allocator@URefH12b@@@_STL@@@_STL@@QAEAAV01@ABV01@@Z
@@ -1696,6 +1698,8 @@
 /INCLUDE:??_7cSC4NetworkToolUI_645D50_00645D50@@6BcRZRefCount_645D50_00645D50@@@
 /INCLUDE:??_7cSC4NewsTickerWinProc_773@@6BB1_773@@@
 /INCLUDE:??_7cSC4NewsTickerWinProc_773@@6BI0_773@@@
+/INCLUDE:??_7cSC4ObliterateCity_0049CF90@@6BcISC4ObliterateCity_0049CF90@@@
+/INCLUDE:??_7cSC4ObliterateCity_0049CF90@@6BcSC4ViewInputControl_0049CF90@@@
 /INCLUDE:??_7cSC4PipeTool@@6BcNetTool1@@@
 /INCLUDE:??_7cSC4PipeTool@@6BcNetTool2@@@
 /INCLUDE:??_7cSC4PowerLineTool_03C0@@6BIA_03C0@@@
@@ -1774,12 +1778,3 @@
 /INCLUDE:??_7cSparseSvcD5_0092AF7C@@6B@
 /INCLUDE:??_7cSparseSvcD5_0092AF7C@@6BSvcAD5_0092AF7C@@@
 /INCLUDE:??_7cSparseSvcD5_0092AF7C@@6BSvcBD5_0092AF7C@@@
-/INCLUDE:??_7cStmRawC@@6B@
-/INCLUDE:??_7cStmUTM@@6B@
-/INCLUDE:??_7cStmWavC@@6B@
-/INCLUDE:??_7cStmX@@6B@
-/INCLUDE:??_7cStmXA@@6B@
-/INCLUDE:??_7cSysCursor@@6B@
-/INCLUDE:??_7cTabStrip152@@6BcGZWin@@@
-/INCLUDE:??_7cTabStrip152@@6BcIGZTabsA152@@@
-/INCLUDE:??_7cTabWin2_152@@6BcGZWin@@@

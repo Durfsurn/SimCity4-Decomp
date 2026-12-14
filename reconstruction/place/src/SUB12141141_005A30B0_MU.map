@@ -1,0 +1,26 @@
+# COMDATs of src/game/std/SUB12141141_005A30B0_MU.cpp placed at their original addresses (tools/check.py)
+S ??_C@_0DA@FMMHNNFI@Need?5some?5options?5for?5anonymous?5@ .rdata$00AA0890
+S ??_C@_0BA@EDHANNLM@maxDemolishSize?$AA@ .rdata$00AA08C0
+S ??_C@_0BA@BCIJGGOB@minDemolishSize?$AA@ .rdata$00AA08D0
+S ??_C@_0BB@HGJBGJDC@demolishEffectID?$AA@ .rdata$00AA08E0
+S ??_C@_0BC@KEPGHFHF@createBurntRubble?$AA@ .rdata$00AA08F4
+S ??_C@_0N@GFBOKLFL@createRubble?$AA@ .rdata$00AA0908
+S ??_C@_07LOKAJMMD@explode?$AA@ .rdata$00AA0918
+S ??_C@_06MPLHLAGN@dezone?$AA@ .rdata$00AA0920
+S ??_C@_07OPFHNMKD@noFlora?$AA@ .rdata$00AA0928
+S ??_C@_0L@KMKJJFKE@noNetworks?$AA@ .rdata$00AA0930
+S ??_C@_04LHPFHFPH@rect?$AA@ .rdata$00AA093C
+S ??_C@_04LPJPOBEM@blob?$AA@ .rdata$00AA0944
+S ??_C@_0L@GPMJMCML@pauseClock?$AA@ .rdata$00AA094C
+S ??_C@_0P@DGKIMKGL@pauseSimHidden?$AA@ .rdata$00AA0958
+S ??_C@_08NJMNLFHG@pauseSim?$AA@ .rdata$00AA0968
+S ??_C@_0P@OMFJAEII@extinguishFire?$AA@ .rdata$00AA0974
+S ??_C@_05GCLBLBKP@toxic?$AA@ .rdata$00AA0984
+S ??_C@_04CKMFIGHG@burn?$AA@ .rdata$00AA098C
+S ??_C@_08HCMOBAOP@demolish?$AA@ .rdata$00AA0994
+R ??_C@_0DC@HKEMMHBO@argument?5out?5of?5range?3?5expecting@
+R ??$?8DV?$char_traits@D@_STL@@V?$allocator@D@1@@_STL@@YA_NABV?$basic_string@DV?$char_traits@D@_STL@@V?$allocator@D@2@@0@PBD@Z
+R ??_C@_06EJFMBPJF@single?$AA@
+R ??_C@_07ONPBMBOP@message?$AA@
+R ??_C@_0BF@JKBPIMB@Not?5in?5effects?5block?$AA@
+R ??_C@_00CNPNBAHC@?$AA@
