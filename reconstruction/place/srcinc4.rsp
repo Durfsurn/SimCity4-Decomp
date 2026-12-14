@@ -1,3 +1,16 @@
+/INCLUDE:?Release@cGZDBSegmentPackedFile@@W3AEIXZ
+/INCLUDE:?Release@cGZFileSystem@@W3AEIXZ
+/INCLUDE:?Release@cGZFileSystem@@WBM@AEIXZ
+/INCLUDE:?Release@cGZFramework@@W3AEIXZ
+/INCLUDE:?Release@cGZImageConv2@@WBI@AEIXZ
+/INCLUDE:?Release@cGZImageFactory2@@WBA@AEIXZ
+/INCLUDE:?Release@cGZMessageServer2@@W3AEIXZ
+/INCLUDE:?Release@cGZMessageServer2@@W7AEIXZ
+/INCLUDE:?Release@cGZMessageServer@@W3AEIXZ
+/INCLUDE:?Release@cGZMessageServer@@WBM@AEIXZ
+/INCLUDE:?Release@cGZPersistDBSerialRecordBase@@W3AEIXZ
+/INCLUDE:?Release@cGZPersistDBSerialRecordBase@@WBM@AEIXZ
+/INCLUDE:?Release@cGZPersistDBSerialRecordBase@@WCM@AEIXZ
 /INCLUDE:?Release@cGZPersistIndexTable@@W3AEIXZ
 /INCLUDE:?Release@cGZPersistStringResource@@WBE@AEIXZ
 /INCLUDE:?Release@cGZWinB@@W3AEIXZ
@@ -595,8 +608,3 @@
 /INCLUDE:?_M_new_node@?$hashtable@U?$pair@$$CBVcRZString@@UY2@@@_STL@@VcRZString@@UHasherH@@U?$_Select1st@U?$pair@$$CBVcRZString@@UY2@@@_STL@@@2@UEqH@@V?$allocator@U?$pair@$$CBVcRZString@@UY2@@@_STL@@@2@@_STL@@AAEPAU?$_Hashtable_node@U?$pair@$$CBVcRZString@@UY2@@@_STL@@@2@ABU?$pair@$$CBVcRZString@@UY2@@@2@@Z
 /INCLUDE:?_M_new_node@?$hashtable@U?$pair@$$CBVcRZString@@UsCacheEntry@@@_STL@@VcRZString@@UsCacheHash@@U?$_Select1st@U?$pair@$$CBVcRZString@@UsCacheEntry@@@_STL@@@2@UsCacheEq@@V?$allocator@U?$pair@$$CBVcRZString@@UsCacheEntry@@@_STL@@@2@@_STL@@AAEPAU?$_Hashtable_node@U?$pair@$$CBVcRZString@@UsCacheEntry@@@_STL@@@2@ABU?$pair@$$CBVcRZString@@UsCacheEntry@@@2@@Z
 /INCLUDE:?_M_new_node@?$hashtable@Uf155W0@@U1@Uf155WH0@@U?$_Identity@Uf155W0@@@_STL@@Uf155WE0@@V?$allocator@Uf155W0@@@4@@_STL@@QAEPAU?$_Hashtable_node@Uf155W0@@@2@ABUf155W0@@@Z
-/INCLUDE:?_M_pop_back_aux@?$deque@PAVcIGZPersistDBSegment@@V?$allocator@PAVcIGZPersistDBSegment@@@_STL@@@_STL@@IAEXXZ
-/INCLUDE:?_M_pop_back_aux@?$deque@UGMTIF78@@V?$allocator@UGMTIF78@@@_STL@@@_STL@@IAEXXZ
-/INCLUDE:?_M_pop_back_aux@?$deque@UcGZPersistResourceKey@@U?$f155PA@UcGZPersistResourceKey@@@@@_STL@@IAEXXZ
-/INCLUDE:?_M_pop_back_aux@?$deque@UcResInfo139@@V?$allocator@UcResInfo139@@@_STL@@@_STL@@IAEXXZ
-/INCLUDE:?_M_pop_back_aux@?$deque@V?$cRZAutoRefCount@VcIGZPersistSurveyorWriter@@@@V?$allocator@V?$cRZAutoRefCount@VcIGZPersistSurveyorWriter@@@@@_STL@@@_STL@@IAEXXZ

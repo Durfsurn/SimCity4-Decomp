@@ -1482,6 +1482,7 @@
 /INCLUDE:??_C@_09JAKKKNGN@evil_twin?$AA@
 /INCLUDE:??_C@_09JEFNCJNG@?g?$IB?$KL?f?$JL?$JM?f?$JH?$KF?$AA@
 /INCLUDE:??_C@_09JJCOGPDJ@GZWinGrid?$AA@
+/INCLUDE:??_C@_09JKLHFAGP@trip_idle?$AA@
 /INCLUDE:??_C@_09JOKEHMLM@PowerLine?$AA@
 /INCLUDE:??_C@_09KDGFPKMD@DDRAW?4DLL?$AA@
 /INCLUDE:??_C@_09KGAEGKFH@fdoutline?$AA@
@@ -1637,6 +1638,7 @@
 /INCLUDE:??_C@_0BA@NPDBPKI@backgroundimage?$AA@
 /INCLUDE:??_C@_0BA@OABGIHHP@TankTurnInPlace?$AA@
 /INCLUDE:??_C@_0BA@OGCCFEJ@FlapsChangeRate?$AA@
+/INCLUDE:??_C@_0BA@OKJNPDNE@trip_in_transit?$AA@
 /INCLUDE:??_C@_0BA@OLELJDIC@instruction_msg?$AA@
 /INCLUDE:??_C@_0BA@OONPLENH@MinAcceleration?$AA@
 /INCLUDE:??_C@_0BA@PADHEHBF@autonumbercomma?$AA@
@@ -1666,6 +1668,7 @@
 /INCLUDE:??_C@_0BB@DNPFOLFN@bynamedescending?$AA@
 /INCLUDE:??_C@_0BB@DOKGEMJB@rooticonselected?$AA@
 /INCLUDE:??_C@_0BB@DPDLBFBO@IGZWinTextTicker?$AA@
+/INCLUDE:??_C@_0BB@EEDNAEI@trip_at_location?$AA@
 /INCLUDE:??_C@_0BB@EEEMNIFJ@winflag_moveable?$AA@
 /INCLUDE:??_C@_0BB@EHDBOPOP@winflag_pbuffvid?$AA@
 /INCLUDE:??_C@_0BB@EMKBMHNP@Save?5?$CIControl?9S?$CJ?$AA@
@@ -1690,6 +1693,7 @@
 /INCLUDE:??_C@_0BB@HPLCMHFI@g_road_funding_p?$AA@
 /INCLUDE:??_C@_0BB@IEHLGGJG@ga_air_pollution?$AA@
 /INCLUDE:??_C@_0BB@JBKODGPF@Windows?5NT?5?$CFu?4?$CFu?$AA@
+/INCLUDE:??_C@_0BB@JBMCEIJF@trip_on_monorail?$AA@
 /INCLUDE:??_C@_0BB@JCFNNAFJ@create_automaton?$AA@
 /INCLUDE:??_C@_0BB@JDPNNFCG@scrollbargutters?$AA@
 /INCLUDE:??_C@_0BB@JFKEHEBC@rooticonexpanded?$AA@
@@ -2142,6 +2146,7 @@
 /INCLUDE:??_C@_0BH@LHHLHCAH@GZWinEnableUserInput?51?$AA@
 /INCLUDE:??_C@_0BH@LJKDIKLB@cSC4OrdinanceSimulator?$AA@
 /INCLUDE:??_C@_0BH@LLAOBHLM@?5?$CFlx?5?0?5?$CFlx?5?0?5?$CFlx?5?0?5?$CFlx?$AA@
+/INCLUDE:??_C@_0BH@LOJJEGLA@trip_at_transit_switch?$AA@
 /INCLUDE:??_C@_0BH@LPAPJPGH@fileextensionalignment?$AA@
 /INCLUDE:??_C@_0BH@MCHMACNM@ga_freight_trip_length?$AA@
 /INCLUDE:??_C@_0BH@MDEBICPN@kRenderParticleEffects?$AA@
@@ -2158,6 +2163,7 @@
 /INCLUDE:??_C@_0BH@OBLDAOEO@Exception?5module?3?5?5?$CFs?4?$AA@
 /INCLUDE:??_C@_0BH@PHAICAPB@PlopMode_Fire_Existing?$AA@
 /INCLUDE:??_C@_0BH@PKCNLNAF@ga_monorail_congestion?$AA@
+/INCLUDE:??_C@_0BH@PKLBKCKB@trip_on_elevated_train?$AA@
 /INCLUDE:??_C@_0BH@PMEMHADK@SymFunctionTableAccess?$AA@
 /INCLUDE:??_C@_0BI@BFOKPGOO@GZFRAMEWORK_DEBUG_LEVEL?$AA@
 /INCLUDE:??_C@_0BI@BKHCNHNB@g_nd_can_export_garbage?$AA@
@@ -2215,8 +2221,3 @@
 /INCLUDE:??_C@_0BJ@JEFKDHMD@CreateToolhelp32Snapshot?$AA@
 /INCLUDE:??_C@_0BJ@JFNKIBLH@g_power_plant_count_wind?$AA@
 /INCLUDE:??_C@_0BJ@JGHMPHBJ@?$DMname?$DO?5or?5?$GA?4?4?4?8?5expected?$AA@
-/INCLUDE:??_C@_0BJ@KDAPGHEC@g_aged_power_plant_count?$AA@
-/INCLUDE:??_C@_0BJ@KGJEEIEN@g_large_airport_s2_count?$AA@
-/INCLUDE:??_C@_0BJ@KPNNKBCP@?2VarFileInfo?2Translation?$AA@
-/INCLUDE:??_C@_0BJ@LFOOCJEN@g_monorail_station_count?$AA@
-/INCLUDE:??_C@_0BJ@LIELKFBI@CrashRunAgroundRollTotal?$AA@

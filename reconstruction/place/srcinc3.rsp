@@ -1,3 +1,8 @@
+/INCLUDE:??_C@_0BJ@KDAPGHEC@g_aged_power_plant_count?$AA@
+/INCLUDE:??_C@_0BJ@KGJEEIEN@g_large_airport_s2_count?$AA@
+/INCLUDE:??_C@_0BJ@KPNNKBCP@?2VarFileInfo?2Translation?$AA@
+/INCLUDE:??_C@_0BJ@LFOOCJEN@g_monorail_station_count?$AA@
+/INCLUDE:??_C@_0BJ@LIELKFBI@CrashRunAgroundRollTotal?$AA@
 /INCLUDE:??_C@_0BJ@LMMBGAJA@g_water_burst_pipe_count?$AA@
 /INCLUDE:??_C@_0BJ@MIOBCDKH@Lot?5configuration?5saved?4?$AA@
 /INCLUDE:??_C@_0BJ@MPDIIEED@?5model?30x?$CF8x?50x?$CF8x?50x?$CF8x?$AA@
@@ -19,6 +24,7 @@
 /INCLUDE:??_C@_0BK@EFIODAEN@get_source_building_count?$AA@
 /INCLUDE:??_C@_0BK@FCNHKEBF@Unknown?5visual?5effect?3?5?$CFs?$AA@
 /INCLUDE:??_C@_0BK@FKBAGGMI@g_nd_count_export_garbage?$AA@
+/INCLUDE:??_C@_0BK@GCCIFHON@trip_approaching_location?$AA@
 /INCLUDE:??_C@_0BK@GFNCBPLO@glCompressedTexImage1DARB?$AA@
 /INCLUDE:??_C@_0BK@GGNJMIOI@GZWinMoveCursorToPosition?$AA@
 /INCLUDE:??_C@_0BK@HPJAIBDN@?$DP?$DP?$DP?5Unknown?5exception?5?$DP?$DP?$DP?$AA@
@@ -460,6 +466,7 @@
 /INCLUDE:??_C@_0M@GFBCAHPH@trend_value?$AA@
 /INCLUDE:??_C@_0M@GFNIAEOM@playerdrive?$AA@
 /INCLUDE:??_C@_0M@GGCANANN@?$CFs?$DN?$CI?$CFd?0?$CFd?$CJ?5?$AA@
+/INCLUDE:??_C@_0M@GGDLNABG@trip_on_bus?$AA@
 /INCLUDE:??_C@_0M@GGNGGJEM@Ter?ga?9feira?$AA@
 /INCLUDE:??_C@_0M@GHMCKDEF@btnclicksnd?$AA@
 /INCLUDE:??_C@_0M@GMHKECHE@fhlcelldata?$AA@
@@ -511,6 +518,7 @@
 /INCLUDE:??_C@_0M@LIONMEOM@Bad?5map?5tag?$AA@
 /INCLUDE:??_C@_0M@LLJKKLKC@column3data?$AA@
 /INCLUDE:??_C@_0M@LNLPJFJP@?$DM?1I?$DO?$DM?1FONT?$DO?$AA@
+/INCLUDE:??_C@_0M@LPGDLIKE@trip_in_car?$AA@
 /INCLUDE:??_C@_0M@MANDGHNJ@multiselect?$AA@
 /INCLUDE:??_C@_0M@MMEPFGKC@Netherlands?$AA@
 /INCLUDE:??_C@_0M@MMNCPOGB@commentslmd?$AA@
@@ -579,6 +587,7 @@
 /INCLUDE:??_C@_0N@FHAODGGC@?$CFs?$CFs?$CFs?$CFs?$CFs?$CFs?$AA@
 /INCLUDE:??_C@_0N@FKPEKGLC@GetMayorName?$AA@
 /INCLUDE:??_C@_0N@GAHPFDMN@Pa?B?$JPdziernik?$AA@
+/INCLUDE:??_C@_0N@GAPJHJFM@trip_on_foot?$AA@
 /INCLUDE:??_C@_0N@GDOJNLL@Quarta?9feira?$AA@
 /INCLUDE:??_C@_0N@GEGILKHK@IGZWinSlider?$AA@
 /INCLUDE:??_C@_0N@GFKJICGI@settagmethod?$AA@
@@ -729,6 +738,7 @@
 /INCLUDE:??_C@_0O@LJAMGPJM@window_budget?$AA@
 /INCLUDE:??_C@_0O@LKMHPIAL@Swiss?5Italian?$AA@
 /INCLUDE:??_C@_0O@LLIIFGGN@create_target?$AA@
+/INCLUDE:??_C@_0O@LLIMBFDM@trip_on_train?$AA@
 /INCLUDE:??_C@_0O@LNMEEKAJ@coloroutlineb?$AA@
 /INCLUDE:??_C@_0O@MBOMFJMG@tutorialtasks?$AA@
 /INCLUDE:??_C@_0O@MCMFENKA@SymInitialize?$AA@
@@ -839,6 +849,7 @@
 /INCLUDE:??_C@_0P@OMKOGBMG@packedtextures?$AA@
 /INCLUDE:??_C@_0P@PDFDMJB@kShadowQuality?$AA@
 /INCLUDE:??_C@_0P@PEGNABEC@?5?5?5?5?5?5Float64?5?$AA@
+/INCLUDE:??_C@_0P@PFLBCBFK@trip_on_subway?$AA@
 /INCLUDE:??_C@_0P@PHAHCGHP@IGZWinFlatRect?$AA@
 /INCLUDE:??_C@_0P@PJFCFLIF@Accept?9Charset?$AA@
 /INCLUDE:??_C@_0P@PNKAGBJO@Sys?2Ingred?4ini?$AA@
@@ -1887,16 +1898,3 @@
 /INCLUDE:?Release@cGZCanvasW32@@WBE@AEIXZ
 /INCLUDE:?Release@cGZCanvasW32@@WBI@AEIXZ
 /INCLUDE:?Release@cGZCanvasW32@@WM@AEIXZ
-/INCLUDE:?Release@cGZDBSegmentPackedFile@@W3AEIXZ
-/INCLUDE:?Release@cGZFileSystem@@W3AEIXZ
-/INCLUDE:?Release@cGZFileSystem@@WBM@AEIXZ
-/INCLUDE:?Release@cGZFramework@@W3AEIXZ
-/INCLUDE:?Release@cGZImageConv2@@WBI@AEIXZ
-/INCLUDE:?Release@cGZImageFactory2@@WBA@AEIXZ
-/INCLUDE:?Release@cGZMessageServer2@@W3AEIXZ
-/INCLUDE:?Release@cGZMessageServer2@@W7AEIXZ
-/INCLUDE:?Release@cGZMessageServer@@W3AEIXZ
-/INCLUDE:?Release@cGZMessageServer@@WBM@AEIXZ
-/INCLUDE:?Release@cGZPersistDBSerialRecordBase@@W3AEIXZ
-/INCLUDE:?Release@cGZPersistDBSerialRecordBase@@WBM@AEIXZ
-/INCLUDE:?Release@cGZPersistDBSerialRecordBase@@WCM@AEIXZ

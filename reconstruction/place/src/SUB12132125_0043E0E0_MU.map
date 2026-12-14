@@ -1,0 +1,18 @@
+# COMDATs of src/game/cSC4MyStreetSim/SUB12132125_0043E0E0_MU.cpp placed at their original addresses (tools/check.py)
+S ??_C@_0BB@JBMCEIJF@trip_on_monorail?$AA@ .rdata$00A84F28
+S ??_C@_0BH@PKLBKCKB@trip_on_elevated_train?$AA@ .rdata$00A84F3C
+S ??_C@_0O@LLIMBFDM@trip_on_train?$AA@ .rdata$00A84F54
+S ??_C@_0M@LPGDLIKE@trip_in_car?$AA@ .rdata$00A84F64
+S ??_C@_0P@PFLBCBFK@trip_on_subway?$AA@ .rdata$00A84F70
+S ??_C@_0N@GAPJHJFM@trip_on_foot?$AA@ .rdata$00A84F80
+S ??_C@_0M@GGDLNABG@trip_on_bus?$AA@ .rdata$00A84F90
+S ??_C@_09JKLHFAGP@trip_idle?$AA@ .rdata$00A84F9C
+S ??_C@_0BH@LOJJEGLA@trip_at_transit_switch?$AA@ .rdata$00A84FA8
+S ??_C@_0BB@EEDNAEI@trip_at_location?$AA@ .rdata$00A84FD4
+S ??_C@_0BA@OKJNPDNE@trip_in_transit?$AA@ .rdata$00A84FE8
+S ??_C@_0BK@GCCIFHON@trip_approaching_location?$AA@ .rdata$00A85F14
+R ??_C@_05HDBKIDE@state?$AA@
+R __real@0000000000000000
+R __real@3ff0000000000000
+R __real@4000000000000000
+R ??_C@_06DIBLGHKI@wealth?$AA@
