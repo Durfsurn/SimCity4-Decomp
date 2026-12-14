@@ -36,7 +36,7 @@ extern void *const g_vtLogIfB[];    // 0x00AD2000
 struct cF99LogIfB0
 {
 	const void *vp1c;
-	__forceinline cF99LogIfB0() { *(const void *volatile *)&vp1c = g_vtLogIfB; }
+	__forceinline cF99LogIfB0() { *(const void **)&vp1c = g_vtLogIfB; }
 };
 struct cF99LogIfBase : public cF99LogIfB0
 {
@@ -79,3 +79,6 @@ cF99Log2::cF99Log2()
 
 
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/o1/nGZLog/D48_Log2Ctor.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/nGZLog/D48_Log2Ctor.cpp)

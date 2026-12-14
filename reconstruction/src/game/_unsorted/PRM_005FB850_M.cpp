@@ -21,7 +21,7 @@ struct lua_StateB850;
 int Fn_005fb850(lua_StateB850* L)
 {
     LuaB850* l = 0;
-    QIfB850* c_1 = *(QIfB850* volatile*)&(*(QIfB850**)((char*)L - 4));
+    QIfB850* c_1 = *(QIfB850* *)&(*(QIfB850**)((char*)L - 4));
     if (c_1)
     {
         c_1->QI(0xea10c4a2, (void**)&l);
@@ -46,3 +46,6 @@ int Fn_005fb850(lua_StateB850* L)
     return 0;
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/_unsorted/PRM_005FB850_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/_unsorted/PRM_005FB850_M.cpp)

@@ -14958,6 +14958,7 @@
 00000000 X ?Free@cStmUTM@@UAE_NXZ
 00000000 X ?FreeArray_00688370@@YAXPAX@Z
 00000000 X ?FreeEntry@cTexTable136@@QAEXI@Z
+00000000 X ?FreeList147@@3PAPATNodeObj147@@A
 00000000 X ?FreeList147@@3RCRATNodeObj147@@C
 00000000 X ?FreeMem@@YAXPAX@Z
 00000000 X ?FreeMem_004626E0_004626E0@@YAXPAX@Z
@@ -20869,6 +20870,7 @@
 00000000 X ?RZAtoUint32HexA_004184B0@@YAIPBD@Z
 00000000 X ?RZAtoUint32HexA_47B_0047B050@@YAIPBD@Z
 00000000 X ?RZAtofEnglishA@@YAMPBD@Z
+00000000 X ?RZAtomicAdd@@YAHPAIH@Z
 00000000 X ?RZAtomicAdd@@YAHPCIH@Z
 00000000 X ?RZCharLength_00910855@@YAIPBDIH@Z
 00000000 X ?RZCharStringToRZString@@YAXABV?$basic_string@DV?$char_traits@D@_STL@@V?$allocator@D@2@@_STL@@AAVcRZString@@@Z
@@ -25572,6 +25574,7 @@
 00000000 X ?_M_xsputnc@?$basic_streambuf@GV?$char_traits@G@_STL@@@_STL@@MAEHGH@Z
 00000000 X ?_Rebalance@?$_Rb_global@_N@_STL@@SAXPAU_Rb_tree_node_base@2@AAPAU32@@Z
 00000000 X ?_Rebalance_for_erase@?$_Rb_global@_N@_STL@@SAPAU_Rb_tree_node_base@2@PAU32@AAPAU32@11@Z
+00000000 X ?_S_free_list@d14NodeAlloc@@2PAPAUd14NodeObj@@A
 00000000 X ?_S_free_list@d14NodeAlloc@@2RCRAUd14NodeObj@@C
 00000000 X ?_S_initialize@locale@_STL@@SAXXZ
 00000000 X ?_S_nsec_sleep@?$_STLP_mutex_spin@$0A@@_STL@@SAXH@Z

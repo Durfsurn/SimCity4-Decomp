@@ -19,7 +19,7 @@ void H_0056D6E0::Erase(N_0056D6E0 **pn)
             {
                 t->v2();
             }
-            O_0056D6E0 * c_40 = *(O_0056D6E0 * volatile*)&(cur->a);
+            O_0056D6E0 * c_40 = *(O_0056D6E0 * *)&(cur->a);
             if (c_40)
             {
                 c_40->v2();
@@ -46,3 +46,6 @@ void H_0056D6E0::Erase(N_0056D6E0 **pn)
     }
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/_unsorted/PRM_0056D6E0_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/_unsorted/PRM_0056D6E0_M.cpp)

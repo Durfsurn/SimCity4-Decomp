@@ -26,7 +26,7 @@ void __cdecl RZFreeF83(void *p);   // 0x005E5620
 #pragma code_seg(".text$0092A4FA")
 void cNodeF83::Dtor()
 {
-	*(void *volatile *)&vt = (void *)0xAD16C8;
+	*(void **)&vt = (void *)0xAD16C8;
 	((VarF83 *)var)->Dtor();
 	((InnerF83 *)inner)->Dtor();
 }
@@ -57,3 +57,6 @@ void __stdcall CreateNodeF83(IAddRefF83 **out)
 }
 
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/o1/cGZCommandParameterSet/Reg92_e.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cGZCommandParameterSet/Reg92_e.cpp)

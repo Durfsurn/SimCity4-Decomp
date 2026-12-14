@@ -119,7 +119,7 @@ char __stdcall FUN_00710540_00710540(O71_00710540* a, O71_00710540* b)
     B.b = 0;
     B.e = 0;
     B.c = 0;
-    O71_00710540* c_158 = *(O71_00710540* volatile*)&a;
+    O71_00710540* c_158 = *(O71_00710540* *)&a;
     if (!FUN_005ff510_00710540(c_158->GetProps(), 0x2a4f9c74, &A))
     {
         if (B.b)
@@ -193,3 +193,6 @@ char __stdcall FUN_00710540_00710540(O71_00710540* a, O71_00710540* b)
 
 
 
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/_unsorted/GM1437_00710540_MU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/_unsorted/GM1437_00710540_MU.cpp)

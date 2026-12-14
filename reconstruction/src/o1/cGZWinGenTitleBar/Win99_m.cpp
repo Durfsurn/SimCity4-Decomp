@@ -3,7 +3,7 @@
 typedef unsigned int uint32_t;
 typedef unsigned char uint8_t;
 #define FLD(t, o) (*(t *)((char *)this + (o)))
-#define VF(t, o) (*(volatile t *)((char *)this + (o)))
+#define VF(t, o) (*(t *)((char *)this + (o)))
 
 template <int N> struct Idx {};
 template <int N> struct Fill : Fill<N - 1> { virtual void f(Idx<N>) = 0; };
@@ -103,3 +103,6 @@ bool Obj::f99B50F(uint32_t code, bool on)
 	return true;
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/o1/cGZWinGenTitleBar/Win99_m.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cGZWinGenTitleBar/Win99_m.cpp)

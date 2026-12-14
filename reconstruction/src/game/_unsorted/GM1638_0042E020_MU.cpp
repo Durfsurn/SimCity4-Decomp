@@ -269,22 +269,22 @@ void Si42E_0042E020::SetOcc(Oc42E_0042E020 *o)
                         mc8 = t->S38(*px, *pz, m54);
                     }
                     int * c_258 = a;
-                    c_258[0] = *(volatile int *)&mc4;
-                    c_258[1] = *(volatile int *)&mc4;
+                    c_258[0] = *(int *)&mc4;
+                    c_258[1] = *(int *)&mc4;
                     int * c_212 = c_258;
-                    c_212[2] = *(volatile int *)&mc4;
-                    c_212[3] = *(volatile int *)&mc4;
-                    c_212[4] = *(volatile int *)&mc4;
-                    c_212[5] = *(volatile int *)&mc4;
+                    c_212[2] = *(int *)&mc4;
+                    c_212[3] = *(int *)&mc4;
+                    c_212[4] = *(int *)&mc4;
+                    c_212[5] = *(int *)&mc4;
                     int * c_573 = b;
-                    c_573[0] = *(volatile int *)&mc8;
+                    c_573[0] = *(int *)&mc8;
                     int * c_104;
                     c_104 = b;
-                    c_104[1] = *(volatile int *)&mc8;
-                    c_104[2] = *(volatile int *)&mc8;
-                    c_104[3] = *(volatile int *)&mc8;
-                    c_104[4] = *(volatile int *)&mc8;
-                    c_104[5] = *(volatile int *)&mc8;
+                    c_104[1] = *(int *)&mc8;
+                    c_104[2] = *(int *)&mc8;
+                    c_104[3] = *(int *)&mc8;
+                    c_104[4] = *(int *)&mc8;
+                    c_104[5] = *(int *)&mc8;
                     {
                         Mm42E_0042E020 *msg;
                         msg = new Mm42E_0042E020;
@@ -327,3 +327,6 @@ void Si42E_0042E020::SetOcc(Oc42E_0042E020 *o)
 #pragma code_seg()
 
 
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/_unsorted/GM1638_0042E020_MU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/_unsorted/GM1638_0042E020_MU.cpp)

@@ -10,7 +10,7 @@ extern void* DAT_00a80810_00646710[];
 void* FUN_0090cf54_00646710(uint);
 void FUN_0090cf63_00646710(void*);
 struct Str_00646710 {
-    void** volatile v; char* b; char* e; char* c; int f;
+    void** v; char* b; char* e; char* c; int f;
     __forceinline Str_00646710() { b = 0; e = 0; c = 0; char* p = (char*)FUN_0090cf54_00646710(8); b = p; e = p; c = p + 8; *p = 0; v = DAT_00a80810_00646710; f = 0; }
     __forceinline ~Str_00646710() { char* p = b; v = DAT_00a80810_00646710; if (p) FUN_0090cf63_00646710(p); }
 };
@@ -77,3 +77,6 @@ char UI_00646710::UpdatePreview()
     return ok;
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4NetworkToolUI/PRM_00646710_MU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4NetworkToolUI/PRM_00646710_MU.cpp)

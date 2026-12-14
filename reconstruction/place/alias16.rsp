@@ -285,6 +285,7 @@
 "/alternatename:?Free@cStmUTM@@UAE_NXZ=?Free@cStmC@@QAE_NXZ"
 "/alternatename:?FreeArray_00688370@@YAXPAX@Z=?G84L_DelArr_005E5620@@YAXPAX@Z"
 "/alternatename:?FreeEntry@cTexTable136@@QAEXI@Z=_sub_008DEA60"
+"/alternatename:?FreeList147@@3PAPATNodeObj147@@A=?_S_free_list@?$__node_alloc@$00$0A@@_STL@@0RCRAV_Node_alloc_obj@2@C"
 "/alternatename:?FreeList147@@3RCRATNodeObj147@@C=?_S_free_list@?$__node_alloc@$00$0A@@_STL@@0RCRAV_Node_alloc_obj@2@C"
 "/alternatename:?FreeMem@@YAXPAX@Z=?RZSTLFree@@YAXPAX@Z"
 "/alternatename:?FreeMem_004626E0_004626E0@@YAXPAX@Z=?RZSTLFree@@YAXPAX@Z"
@@ -1018,4 +1019,3 @@
 "/alternatename:?G170Z_Rd5d9730_005DB3C0@@YAXPAUG170Z_S_005DB3C0@@IPAIH@Z=?F_005D9730@@YA_NPAUS_005D9730@@HPAPAXH@Z"
 "/alternatename:?G171_Del_00489CF0@@YAXPAX@Z=?RZSTLFree@@YAXPAX@Z"
 "/alternatename:?G171_Del_00809690@@YAXPAX@Z=?RZSTLFree@@YAXPAX@Z"
-"/alternatename:?G171_Get_004C3B10@@YAMHH@Z=?F412i_004C3B10@@YAMII@Z"

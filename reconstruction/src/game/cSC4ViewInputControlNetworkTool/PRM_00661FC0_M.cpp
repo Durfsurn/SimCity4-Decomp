@@ -6,7 +6,7 @@ struct C86_00661FC0 { virtual void v0(); char pad0[0x1c-4]; B86_00661FC0 *b; cha
 bool C86_00661FC0::M()
 {
     F_005FB150();
-    A86_00661FC0 * c_14 = *(A86_00661FC0 * volatile*)&a;
+    A86_00661FC0 * c_14 = *(A86_00661FC0 * *)&a;
     if (c_14 && c_14->V5())
     {
         a->V4(0);
@@ -17,3 +17,6 @@ bool C86_00661FC0::M()
     return true;
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4ViewInputControlNetworkTool/PRM_00661FC0_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4ViewInputControlNetworkTool/PRM_00661FC0_M.cpp)

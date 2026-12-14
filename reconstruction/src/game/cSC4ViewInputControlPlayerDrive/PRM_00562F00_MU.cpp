@@ -40,7 +40,7 @@ void S376s_00562F00::F(bool on)
                 a0->v12();
             }
         }
-        Q376s_00562F00 * c_30 = *(Q376s_00562F00 * volatile*)&a8c;
+        Q376s_00562F00 * c_30 = *(Q376s_00562F00 * *)&a8c;
         if (c_30)
         {
             c_30->v10();
@@ -60,3 +60,6 @@ void S376s_00562F00::F(bool on)
     }
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4ViewInputControlPlayerDrive/PRM_00562F00_MU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4ViewInputControlPlayerDrive/PRM_00562F00_MU.cpp)

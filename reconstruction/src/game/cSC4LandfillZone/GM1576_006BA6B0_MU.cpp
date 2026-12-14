@@ -33,7 +33,7 @@ void Z16_006BA6B0::LevelRect(int* r, float p, bool f)
         L[2] = c_196[2] >= c_25->W() ? g->W() : c_196[2];
         {
             g = g;
-            G16_006BA6B0* c_244 = *(G16_006BA6B0* volatile*)&g;
+            G16_006BA6B0* c_244 = *(G16_006BA6B0* *)&g;
             int* c_431 = c_196;
             if (c_431[3] >= c_244->H())
             {
@@ -73,3 +73,6 @@ void Z16_006BA6B0::LevelRect(int* r, float p, bool f)
 #pragma code_seg()
 
 
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4LandfillZone/GM1576_006BA6B0_MU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4LandfillZone/GM1576_006BA6B0_MU.cpp)

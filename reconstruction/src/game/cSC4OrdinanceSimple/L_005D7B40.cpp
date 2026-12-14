@@ -1,16 +1,19 @@
 #include "gzcom.h"
 
-struct cThing
+struct cThing_005D7B40
 {
     uint8_t pad0[0x24];
-    volatile uint32_t count;
+    uint32_t count;
 
-    void Increment();
+    uint32_t Increment();
 };
 
 #pragma code_seg(".text$005D7B40")
-void cThing::Increment()
+uint32_t cThing_005D7B40::Increment()
 {
-    ++count;
+    return ++count;
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4OrdinanceSimple/L_005D7B40.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4OrdinanceSimple/L_005D7B40.cpp)

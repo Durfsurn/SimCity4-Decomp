@@ -7,7 +7,7 @@ struct G257_D_0080FE50 {
     static void Destroy(G257_E_0080FE50 *f, G257_E_0080FE50 *l)
     {
         for (; f != l; ++f)
-            { G257_R_0080FE50 *q = *(G257_R_0080FE50 *volatile *)&f->p; if (q) q->Release(); }
+            { G257_R_0080FE50 *q = *(G257_R_0080FE50 **)&f->p; if (q) q->Release(); }
     }
     void clear();
 };
@@ -27,3 +27,6 @@ void G257_D_0080FE50::clear()
     finish = start;
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4MadCowPlayerWin/GM257_0080FE50_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4MadCowPlayerWin/GM257_0080FE50_M.cpp)

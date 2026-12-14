@@ -11,7 +11,7 @@ bool C111_005DF310_005DF310::Cov(unsigned x, unsigned y, bool *out)
     {
         *out = r;
     }
-    E111_005DF310_005DF310 * c_137 = *(E111_005DF310_005DF310 * volatile*)&end;
+    E111_005DF310_005DF310 * c_137 = *(E111_005DF310_005DF310 * *)&end;
     int n = c_137 - beg;
     for (int i = 0; i < n; i++)
     {
@@ -30,3 +30,6 @@ bool C111_005DF310_005DF310::Cov(unsigned x, unsigned y, bool *out)
     return r;
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4CellTextureModel/PRM_005DF310_MU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4CellTextureModel/PRM_005DF310_MU.cpp)

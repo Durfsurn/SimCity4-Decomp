@@ -1,3 +1,4 @@
+"/alternatename:?WriteBoolArray@cGZPersistSurveyorWriter@@UAEXPBDPB_NI@Z=?Nop3@cStubs@@QAEXIII@Z"
 "/alternatename:?WriteBool_004251A0@@YAXPAVcIGZOStream_004251A0@@E@Z=?op5@@YAPAUA5@@PAU1@H@Z"
 "/alternatename:?WriteBool_005CD250@@YAXPAVcIGZOStream_005CD250@@_N@Z=?op5@@YAPAUA5@@PAU1@H@Z"
 "/alternatename:?WriteBool_00697800@@YAPAVcIGZOStream_00697800@@PAV1@_N@Z=?op5@@YAPAUA5@@PAU1@H@Z"
@@ -341,4 +342,3 @@
 "/alternatename:?_M_initialize_buckets@?$hashtable@KKUH616_00618440@@U?$_Identity@K@_STL@@U?$equal_to@K@3@V?$allocator@K@3@@_STL@@AAEXI@Z=?_M_initialize_buckets@?$hashtable@KKUH616@@U?$_Identity@K@_STL@@U?$equal_to@K@3@V?$allocator@K@3@@_STL@@AAEXI@Z"
 "/alternatename:?_M_initialize_buckets@?$hashtable@KKUH616_00618500@@U?$_Identity@K@_STL@@U?$equal_to@K@3@V?$allocator@K@3@@_STL@@AAEXI@Z=?_M_initialize_buckets@?$hashtable@KKUH616@@U?$_Identity@K@_STL@@U?$equal_to@K@3@V?$allocator@K@3@@_STL@@AAEXI@Z"
 "/alternatename:?_M_initialize_buckets@?$hashtable@PAUE6CC_006CCEF0@@PAU1@UH6CC_006CCEF0@@U?$_Identity@PAUE6CC_006CCEF0@@@_STL@@U?$equal_to@PAUE6CC_006CCEF0@@@4@V?$allocator@PAUE6CC_006CCEF0@@@4@@_STL@@AAEXI@Z=?_M_initialize_buckets@?$hashtable@U?$pair@$$CBIPAX@_STL@@IU?$hash@I@2@U?$_Select1st@U?$pair@$$CBIPAX@_STL@@@2@U?$equal_to@I@2@U?$Al_448_00448E30@U?$pair@$$CBIPAX@_STL@@@@@_STL@@AAEXI@Z"
-"/alternatename:?_M_initialize_buckets@?$hashtable@U?$pair@$$CBHUsLuaThread@@@_STL@@HU?$hash@H@2@U?$_Select1st@U?$pair@$$CBHUsLuaThread@@@_STL@@@2@U?$equal_to@H@2@V?$allocator@U?$pair@$$CBHUsLuaThread@@@_STL@@@2@@_STL@@AAEXI@Z=?_M_initialize_buckets@?$hashtable@U?$pair@$$CBIPAX@_STL@@IU?$hash@I@2@U?$_Select1st@U?$pair@$$CBIPAX@_STL@@@2@U?$equal_to@I@2@U?$Al_448_00448E30@U?$pair@$$CBIPAX@_STL@@@@@_STL@@AAEXI@Z"

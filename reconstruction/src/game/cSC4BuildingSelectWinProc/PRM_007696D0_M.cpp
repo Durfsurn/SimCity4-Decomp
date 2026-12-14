@@ -33,7 +33,7 @@ void G153_007696D0::EnableStyleButtons()
     {
         do
         {
-            G153W_007696D0 * c_2 = *(G153W_007696D0 * volatile*)&f0c;
+            G153W_007696D0 * c_2 = *(G153W_007696D0 * *)&f0c;
             if (F009afebc_153(c_2, i))
             {
                 F009afd73_153(f0c, i, 0);
@@ -44,3 +44,6 @@ void G153_007696D0::EnableStyleButtons()
     }
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4BuildingSelectWinProc/PRM_007696D0_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4BuildingSelectWinProc/PRM_007696D0_M.cpp)

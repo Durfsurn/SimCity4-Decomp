@@ -119,7 +119,7 @@ bool K6D2_T_006D2870::Fn(void* obj)
         K6D2_Ref_006D2870 r(c_138);
         {
             {
-                K6D2_N_006D2870* pos = (*(K6D2_N_006D2870* volatile*)&l20.h);
+                K6D2_N_006D2870* pos = (*(K6D2_N_006D2870* *)&l20.h);
                 {
                     K6D2_N_006D2870* n = l20.Alloc(1, 0);
                     void* c_339 = n->v;
@@ -130,7 +130,7 @@ bool K6D2_T_006D2870::Fn(void* obj)
                         void* c_689 = r.p;
                         ((K6D2_O_006D2870*)c_689)->AddRef();
                     }
-                    K6D2_N_006D2870* c_823 = *(K6D2_N_006D2870* volatile*)&pos->prev;
+                    K6D2_N_006D2870* c_823 = *(K6D2_N_006D2870* *)&pos->prev;
                     c_14 = c_823;
                     c_75 = n->prev;
                     n->next = pos;
@@ -207,3 +207,6 @@ bool K6D2_T_006D2870::Fn(void* obj)
 #pragma code_seg()
 
 
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4NeighborsSimulator/GM1567_006D2870_MKU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4NeighborsSimulator/GM1567_006D2870_MKU.cpp)

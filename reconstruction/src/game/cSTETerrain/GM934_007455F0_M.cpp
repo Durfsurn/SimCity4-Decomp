@@ -46,7 +46,7 @@ bool S286_007455F0::Load(void* src)
                 off = 0;
                 do
                 {
-                    IO286* c_100 = *(IO286* volatile*)&a.io;
+                    IO286* c_100 = *(IO286* *)&a.io;
                     c_100->Do(arr + off);
                     i++;
                     off += 0x24;
@@ -63,3 +63,6 @@ bool S286_007455F0::Load(void* src)
 
 
 
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSTETerrain/GM934_007455F0_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSTETerrain/GM934_007455F0_M.cpp)

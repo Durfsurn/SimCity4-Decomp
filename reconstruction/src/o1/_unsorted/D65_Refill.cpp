@@ -11,7 +11,7 @@ union NodeObj147
 	NodeObj147 *link;
 	char client[1];
 };
-extern NodeObj147 *volatile FreeList147[16];                    // 0x00BAC150
+extern NodeObj147 *FreeList147[16];                    // 0x00BAC150
 char *__cdecl ChunkAlloc147(unsigned size, int &nobjs);          // 0x009DC810
 
 #pragma code_seg(".text$009DCCA0")
@@ -20,7 +20,7 @@ void *__cdecl Refill147(unsigned __n)
 	int __nobjs = 20;
 	__n = (__n + 7) & ~7u;
 	char *__chunk = ChunkAlloc147(__n, __nobjs);
-	NodeObj147 *volatile *__my_free_list;
+	NodeObj147 **__my_free_list;
 	NodeObj147 *__result;
 	NodeObj147 *__current_obj;
 	NodeObj147 *__next_obj;
@@ -47,3 +47,6 @@ void *__cdecl Refill147(unsigned __n)
 
 #pragma optimize("", on)
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/o1/_unsorted/D65_Refill.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/_unsorted/D65_Refill.cpp)

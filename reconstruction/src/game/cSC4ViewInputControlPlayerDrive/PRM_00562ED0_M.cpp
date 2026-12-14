@@ -9,7 +9,7 @@ struct W383n_00562ED0 { char pad[0x30]; D383n_00562ED0 *d; bool F(); };
 bool W383n_00562ED0::F()
 {
     bool r = false;
-    D383n_00562ED0 * c_1 = *(D383n_00562ED0 * volatile*)&d;
+    D383n_00562ED0 * c_1 = *(D383n_00562ED0 * *)&d;
     if ((c_1) && (!c_1->Chk(0x8000000)))
     {
         if (!d->Chk(1))
@@ -20,3 +20,6 @@ bool W383n_00562ED0::F()
     return r;
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4ViewInputControlPlayerDrive/PRM_00562ED0_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4ViewInputControlPlayerDrive/PRM_00562ED0_M.cpp)

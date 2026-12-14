@@ -949,8 +949,8 @@ struct cTEVec
 	void InsertOverflow(cTEElem *pos, const cTEElem &x, const cTETag &tag, uint32_t n, bool atEnd);   // 0x009BFE4B
 	void Free();   // 0x009BFA74
 	uint32_t size() const { return finish - start; }
-	uint32_t sizeV() { return *(cTEElem * volatile *)&finish - *(cTEElem * volatile *)&start; }
-	cTEElem *beginV() { return *(cTEElem * volatile *)&start; }
+	uint32_t sizeV() { return *(cTEElem * *)&finish - *(cTEElem * *)&start; }
+	cTEElem *beginV() { return *(cTEElem * *)&start; }
 	bool empty() const { return start == finish; }
 	cTEElem &back() { return *(finish - 1); }
 	cTEElem *begin() { return start; }
@@ -1243,3 +1243,6 @@ uint32_t cGZWinTextEdit::StripNewlines(char *buf, uint32_t *len)
 
 
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/o1/cGZWinTextEdit/D49_StripNewlines.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cGZWinTextEdit/D49_StripNewlines.cpp)

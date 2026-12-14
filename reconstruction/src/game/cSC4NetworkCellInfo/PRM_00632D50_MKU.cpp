@@ -464,7 +464,7 @@ undefined4 * __fastcall FUN_00632d50_00632D50(undefined4 *param_1, int _edx, und
     int *piVar3;
     undefined4 *puVar4;
     int iVar5;
-    int * c_38 = *(int * volatile*)&param_2;
+    int * c_38 = *(int * *)&param_2;
     *param_1 = *c_38;
     param_1[1] = c_38[1];
     param_1[2] = c_38[2];
@@ -529,3 +529,6 @@ undefined4 * __fastcall FUN_00632d50_00632D50(undefined4 *param_1, int _edx, und
     return param_1;
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4NetworkCellInfo/PRM_00632D50_MKU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4NetworkCellInfo/PRM_00632D50_MKU.cpp)

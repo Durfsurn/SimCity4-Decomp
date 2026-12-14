@@ -35,7 +35,7 @@ Res* Sit::FUN_00524f00(int a1, UVec* a2)
         L->s43(a1);
         if (L->s71(-1))
         {
-            Lua* c_311 = *(Lua* volatile*)&L;
+            Lua* c_311 = *(Lua* *)&L;
             c_311->s43(sc->s30());
             L->s44();
             int t2 = L->s6();
@@ -76,3 +76,6 @@ Res* Sit::FUN_00524f00(int a1, UVec* a2)
     return r;
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4CitySituationManager/PRM_00524F00_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4CitySituationManager/PRM_00524F00_M.cpp)

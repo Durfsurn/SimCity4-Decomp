@@ -6,7 +6,7 @@ typedef unsigned int uint32_t;
 typedef unsigned char uint8_t;
 typedef unsigned short uint16_t;
 #define FLD(t, o) (*(t *)((char *)this + (o)))
-#define VF(t, o) (*(volatile t *)((char *)this + (o)))
+#define VF(t, o) (*(t *)((char *)this + (o)))
 #define AT(t, p, o) (*(t *)((char *)(p) + (o)))
 
 template <int N> struct Idx {};
@@ -134,3 +134,6 @@ bool WinN::f99B285()
 
 
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/o1/cGZWinGenTitleBar/D80_WinLayout.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cGZWinGenTitleBar/D80_WinLayout.cpp)

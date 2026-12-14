@@ -437,7 +437,7 @@ bool C5D2_005D2F60::F(P5D2_005D2F60 *p, unsigned n, int *out)
             char z = 0;
             buf.resize_004610a0(n + 1, z);
         }
-        char * c_38 = *(char * volatile*)&buf.b;
+        char * c_38 = *(char * *)&buf.b;
         if (p->s27(c_38, n))
         {
             buf.b[n] = 0;
@@ -450,3 +450,6 @@ bool C5D2_005D2F60::F(P5D2_005D2F60 *p, unsigned n, int *out)
     return r;
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/_unsorted/PRM_005D2F60_MU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/_unsorted/PRM_005D2F60_MU.cpp)

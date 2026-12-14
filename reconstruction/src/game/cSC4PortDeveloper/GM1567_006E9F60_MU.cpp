@@ -144,7 +144,7 @@ char Self6e_006E9F60::FUN_006e9f60()
                                         {
                                             Node6e_006E9F60* c_1166 = f44;
                                             {
-                                                Node6e_006E9F60* c_476 = *(Node6e_006E9F60* volatile*)&f44;
+                                                Node6e_006E9F60* c_476 = *(Node6e_006E9F60* *)&f44;
                                                 *(&c_476->prev) = c_476;
                                             }
                                         }
@@ -215,3 +215,6 @@ char Self6e_006E9F60::FUN_006e9f60()
 
 
 
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4PortDeveloper/GM1567_006E9F60_MU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4PortDeveloper/GM1567_006E9F60_MU.cpp)

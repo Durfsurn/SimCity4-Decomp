@@ -85,7 +85,7 @@ protected:
 #include <new>
 void RZSTLFree_006A05E0(void *);
 void *RZSTLAlloc_006A05E0(uint32_t);
-#define VF(t, o) (*(volatile t *)((char *)this + (o)))
+#define VF(t, o) (*(t *)((char *)this + (o)))
 
 struct IS_006A05E0 {
     V4 V1 V1 V1
@@ -151,3 +151,6 @@ bool Crime_006A05E0::Read(IS_006A05E0* s)
     return !s->R18();
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4CrimeSimulator/GM1783_006A05E0_MU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4CrimeSimulator/GM1783_006A05E0_MU.cpp)

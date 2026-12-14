@@ -84,7 +84,7 @@ protected:
 #include <new>
 void RZSTLFree_007862B0(void *);
 void *RZSTLAlloc_007862B0(uint32_t);
-#define VF(t, o) (*(volatile t *)((char *)this + (o)))
+#define VF(t, o) (*(t *)((char *)this + (o)))
 
 struct SubBudgetHdr_007862B0 {
     void** vt; int m4; char m8;
@@ -134,3 +134,6 @@ SubBudget_007862B0::SubBudget_007862B0() : m11c_007862B0(0), m120_007862B0(0), m
     v5 = SLStr_007862B0(0x6a3ff01c, 0x8a5796d1, 1);
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4SubBudgetWindow/GM1783_007862B0_MU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4SubBudgetWindow/GM1783_007862B0_MU.cpp)

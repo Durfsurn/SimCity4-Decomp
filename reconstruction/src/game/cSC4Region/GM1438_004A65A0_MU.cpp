@@ -122,7 +122,7 @@ void C4A_004A65A0::Delete()
     s1.r.e = 0;
     s1.r.c = 0;
     s1.r.FUN_00407fa0(d, d + len, &al);
-    ((*(void * volatile*)&s1.vt)) = &PTR_FUN_00a80810_004A65A0;
+    ((*(void * *)&s1.vt)) = &PTR_FUN_00a80810_004A65A0;
     s1.f = 0;
     R4A_004A65A0 *x = FUN_0044d440_004A65A0(&tmp, m20 ? m20 + 4 : 0, 0x5c);
     s1.r.FUN_004081d0(x->b, x->e, &al);
@@ -161,7 +161,7 @@ void C4A_004A65A0::Delete()
     {
         FUN_0090cf63_004A65A0(s3.r.b);
     }
-    ((*(void * volatile*)&s2.vt)) = &PTR_FUN_00a80810_004A65A0;
+    ((*(void * *)&s2.vt)) = &PTR_FUN_00a80810_004A65A0;
     if (s2.r.b)
     {
         FUN_0090cf63_004A65A0(s2.r.b);
@@ -180,3 +180,6 @@ void C4A_004A65A0::Delete()
 
 
 
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4Region/GM1438_004A65A0_MU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4Region/GM1438_004A65A0_MU.cpp)

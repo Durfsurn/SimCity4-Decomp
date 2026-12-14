@@ -1079,7 +1079,7 @@ bool cRI::SetPos147(int32_t v, bool notify)
 		r->InvalidateSelfAndParents();
 		pos = nv;
 		if (notify && r->IsInitialized())
-			r->SendMsgData(*(cIGZWin *volatile *)((char *)this - 0x8C), 0x4B42DCC7, (uint32_t)((char *)this - 0xD8), r->GetID(), v);
+			r->SendMsgData(*(cIGZWin **)((char *)this - 0x8C), 0x4B42DCC7, (uint32_t)((char *)this - 0xD8), r->GetID(), v);
 	}
 	return true;
 }
@@ -1178,3 +1178,6 @@ struct cRWObj { cRWObj(); char pad[0x154]; };   // constructor 0x009D9445
 
 #pragma code_seg()
 
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/o1/cGZWinScrollbar2/D65_RiSetPos.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cGZWinScrollbar2/D65_RiSetPos.cpp)

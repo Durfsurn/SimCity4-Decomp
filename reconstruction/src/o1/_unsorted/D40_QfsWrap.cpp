@@ -17,12 +17,12 @@ static __declspec(noinline) void PutBigEndian(uint8_t *p, uint32_t value, int co
 {
 	int *pc = &count;
 	value <<= (4 - count) * 8;
-	if (*(volatile int *)&count)
+	if (*(int *)&count)
 	{
-		int n = *(volatile int *)&count;
+		int n = *(int *)&count;
 		do
 		{
-			*p++ = (uint8_t)(*(volatile uint32_t *)&value >> 24);
+			*p++ = (uint8_t)(*(uint32_t *)&value >> 24);
 			value <<= 8;
 		} while (--n);
 	}
@@ -42,3 +42,6 @@ int RefPackCompress(const uint8_t *src, int length, uint8_t *dst, const int *fla
 }
 #pragma code_seg()
 
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/o1/_unsorted/D40_QfsWrap.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/_unsorted/D40_QfsWrap.cpp)

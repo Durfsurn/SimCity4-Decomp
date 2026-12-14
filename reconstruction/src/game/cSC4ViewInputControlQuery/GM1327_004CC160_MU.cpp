@@ -11,7 +11,7 @@ bool __cdecl F361_004CC160_004CC160(unsigned p0, unsigned p1, unsigned p2)
     id[0] = 0x6534284a;
     id[1] = 0x67cd5fa1;
     id[2] = 0xca270e9d;
-    Svc361a_004CC160 * c_10 = *(Svc361a_004CC160 * volatile*)&DAT_00b43ca8_004CC160;
+    Svc361a_004CC160 * c_10 = *(Svc361a_004CC160 * *)&DAT_00b43ca8_004CC160;
     if (c_10->Get(id, 0xa52160f5, (void **)&o, 0, 0))
     {
         unsigned a_132 = o->M1C();
@@ -28,3 +28,6 @@ bool __cdecl F361_004CC160_004CC160(unsigned p0, unsigned p1, unsigned p2)
 
 
 
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4ViewInputControlQuery/GM1327_004CC160_MU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4ViewInputControlQuery/GM1327_004CC160_MU.cpp)

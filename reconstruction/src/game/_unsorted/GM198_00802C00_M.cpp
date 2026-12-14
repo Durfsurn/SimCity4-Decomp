@@ -7,7 +7,7 @@ struct G198_V_00802C00 {
 #pragma code_seg(".text$00802C00")
 unsigned long *G198_V_00802C00::Insert(unsigned long *pos, const unsigned long *x)
 {
-    unsigned long *e = eos; unsigned n = pos - *(unsigned long * volatile *)&start;
+    unsigned long *e = eos; unsigned n = pos - *(unsigned long * *)&start;
     if (finish != e) {
         if (pos == finish) {
             if (finish) *finish = *x;
@@ -27,3 +27,6 @@ unsigned long *G198_V_00802C00::Insert(unsigned long *pos, const unsigned long *
 }
 #pragma code_seg()
 
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/_unsorted/GM198_00802C00_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/_unsorted/GM198_00802C00_M.cpp)

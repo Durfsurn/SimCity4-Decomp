@@ -133,9 +133,9 @@ struct tQ
 #pragma code_seg(".text$0097E8A2")
 int tQ::Call(tSubB *p) { return p->m13(m1c); }
 
-int __cdecl RZAtomicAdd(volatile uint32_t *value, int delta);   // 0x00933015
+int __cdecl RZAtomicAdd(uint32_t *value, int delta);   // 0x00933015
 
-struct tT { char pad[8]; volatile uint32_t rc; uint32_t AddRefSub(); };
+struct tT { char pad[8]; uint32_t rc; uint32_t AddRefSub(); };
 #pragma code_seg(".text$009792D1")
 uint32_t tT::AddRefSub() { return RZAtomicAdd(&rc, 1); }
 
@@ -185,3 +185,6 @@ struct tY : FF<18, tRoot> { virtual bool m18(uint32_t a, uint32_t b) = 0; bool F
 #pragma code_seg(".text$00979338")
 bool tY::F(uint32_t a) { return m18(0, a); }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/o1/cGZDBSegmentDirectoryFiles/TinyStubs97.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cGZDBSegmentDirectoryFiles/TinyStubs97.cpp)

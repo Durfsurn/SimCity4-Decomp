@@ -10,7 +10,7 @@ struct gm1255_X_458F80 {
 #pragma code_seg(".text$00458F80")
 void *gm1255_X_458F80::Del(unsigned f)
 {
-    void * volatile *vp = p;
+    void * *vp = p;
     vp[0] = PTR_FUN_00a872c0;
     vp[1] = PTR_FUN_00a87238;
     vp[2] = PTR_FUN_00a8721c;
@@ -34,3 +34,6 @@ void *gm1255_X_458F80::Del(unsigned f)
 
 
 
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/_unsorted/GM1255_00458F80_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/_unsorted/GM1255_00458F80_M.cpp)

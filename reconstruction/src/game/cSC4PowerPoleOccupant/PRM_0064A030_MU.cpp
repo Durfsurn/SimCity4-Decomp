@@ -158,7 +158,7 @@ bool G306QI_0064A030_0064A030::F(unsigned id, void** out)
         }
         if (id == 0x26a68448)
         {
-            G306X_0064A030_0064A030 * c_315 = *(G306X_0064A030_0064A030 * volatile*)&f_bc;
+            G306X_0064A030_0064A030 * c_315 = *(G306X_0064A030_0064A030 * *)&f_bc;
             if (c_315)
             {
                 return c_315->QI(id, out);
@@ -182,3 +182,6 @@ bool G306QI_0064A030_0064A030::F(unsigned id, void** out)
     }
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4PowerPoleOccupant/PRM_0064A030_MU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4PowerPoleOccupant/PRM_0064A030_MU.cpp)

@@ -56,7 +56,7 @@ void T15::F(unsigned sh)
         while (n != h);
     }
     lst.F00413e60();
-    Node * c_53 = *(Node * volatile*)&lst.h;
+    Node * c_53 = *(Node * *)&lst.h;
     GETALLOC
     DAT_00b207e4->Free(c_53);
 }
@@ -65,3 +65,6 @@ void T15::F(unsigned sh)
 
 
 
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4ModelMaker/GM942_00492780_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4ModelMaker/GM942_00492780_M.cpp)

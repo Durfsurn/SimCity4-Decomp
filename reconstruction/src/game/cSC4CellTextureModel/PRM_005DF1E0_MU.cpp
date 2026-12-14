@@ -25,7 +25,7 @@ bool T::Write(S *s)
                 {
                     c_9->M24(f50 - f4c);
                     {
-                        El_005DF1E0 * c_920 = *(El_005DF1E0 * volatile*)&f50;
+                        El_005DF1E0 * c_920 = *(El_005DF1E0 * *)&f50;
                         n = c_920 - f4c;
                     }
                     if (0 < n)
@@ -65,3 +65,6 @@ bool T::Write(S *s)
     return !s->M48();
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4CellTextureModel/PRM_005DF1E0_MU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4CellTextureModel/PRM_005DF1E0_MU.cpp)

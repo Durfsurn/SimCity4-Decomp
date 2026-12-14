@@ -1,3 +1,4 @@
+"/alternatename:?Spin_00682590@G200_00683130@@QAE_NPAUG200Mg_00683130@@I@Z=?doSpinnerChange@KeyView@@QAE_NIH@Z"
 "/alternatename:?Splash_004E1060@App_004E1060@@QAEDXZ=?F@G168_004E0CB0@@QAE_NXZ"
 "/alternatename:?Split@cRZString@@QAE_NDPAV1@@Z=?SplitTokenSeparated@cRZString@@QAE_NDAAV1@@Z"
 "/alternatename:?SplitAppPath@cGZFileSystem@@UAEXXZ=_sub_00890D3A"
@@ -1122,4 +1123,3 @@
 "/alternatename:?WriteBool@@YAXPAUcIGZOStream@@_N@Z=?op5@@YAPAUA5@@PAU1@H@Z"
 "/alternatename:?WriteBool@cGZPersistBinaryWriter@@UAEXPBD_N@Z=?WriteUint8@cGZPersistBinaryWriter@@UAEXPBDE@Z"
 "/alternatename:?WriteBool@cGZPersistSurveyorWriter@@UAEXPBD_N@Z=?Draw@cPieShape@@UAEXPAVcIGZWinPie@@PAVcIGZPieCanvas@@@Z"
-"/alternatename:?WriteBoolArray@cGZPersistSurveyorWriter@@UAEXPBDPB_NI@Z=?Nop3@cStubs@@QAEXIII@Z"

@@ -28,7 +28,7 @@ class cIGZPersistResourceKeyFilter;
 class cIGZPersistResourceKeyList;
 class cIGZPersistRESIDtoExtensionMap;
 
-int __cdecl RZAtomicAdd(volatile uint32_t *value, int delta);   // 0x00933015
+int __cdecl RZAtomicAdd(uint32_t *value, int delta);   // 0x00933015
 
 class cRZString : public cIGZString, public std::string
 {
@@ -569,3 +569,6 @@ void cDirFiles::StartBackgroundThread()
 }
 
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/o1/cGZDBSegmentDirectoryFiles/D6_dirfiles.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cGZDBSegmentDirectoryFiles/D6_dirfiles.cpp)

@@ -68,7 +68,7 @@ void G175_T_007766A0_007766A0::F()
     int x = l50, y = l54;
     int e = G175_Er_007766A0_007766A0(y, y, x, &t, 0);
     G175_Er2_007766A0_007766A0(e, l54, &t);
-    *(int *volatile)&l54 = e;
+    *(int *)&l54 = e;
     G175_D_007766A0_007766A0 *& pm_d = d;
     if (pm_d)
     {
@@ -80,3 +80,6 @@ void G175_T_007766A0_007766A0::F()
     Release();
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4PickSimWinProc/PRM_007766A0_MU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4PickSimWinProc/PRM_007766A0_MU.cpp)

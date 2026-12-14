@@ -10,7 +10,7 @@ struct d14NodeAlloc
 	static char *_S_start_free;                 // 0x00BAC148
 	static char *_S_end_free;                   // 0x00BAC144
 	static unsigned _S_heap_size;               // 0x00BAC140
-	static d14NodeObj *volatile _S_free_list[16];   // 0x00BAC150
+	static d14NodeObj *_S_free_list[16];   // 0x00BAC150
 	static char *ChunkAlloc(unsigned size, int &nobjs);
 };
 void *__cdecl d14StlNew(unsigned);   // 0x009DC760
@@ -40,7 +40,7 @@ char *d14NodeAlloc::ChunkAlloc(unsigned _p_size, int &__nobjs)
 		unsigned __bytes_to_get = 2 * __total_bytes + (((_S_heap_size >> 4) + 7) & ~7u);
 		if (__bytes_left > 0)
 		{
-			d14NodeObj *volatile *__my_free_list = _S_free_list + ((__bytes_left - 1) >> 3);
+			d14NodeObj **__my_free_list = _S_free_list + ((__bytes_left - 1) >> 3);
 			((d14NodeObj *)_S_start_free)->link = *__my_free_list;
 			*__my_free_list = (d14NodeObj *)_S_start_free;
 		}
@@ -48,7 +48,7 @@ char *d14NodeAlloc::ChunkAlloc(unsigned _p_size, int &__nobjs)
 		if (0 == _S_start_free)
 		{
 			unsigned __i;
-			d14NodeObj *volatile *__my_free_list;
+			d14NodeObj **__my_free_list;
 			d14NodeObj *__p;
 			__i = _p_size;
 			for (; __i <= 128u; __i += 8u)
@@ -72,3 +72,6 @@ char *d14NodeAlloc::ChunkAlloc(unsigned _p_size, int &__nobjs)
 	}
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/od/_unsorted/OD1_ChunkAlloc.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/od/_unsorted/OD1_ChunkAlloc.cpp)

@@ -35,7 +35,7 @@ struct cSC4ViewInputControlDemolish_VT {        // vtable 00a901a0, 30 slots (Op
 // ---- end generated types ----
 #define FLD(t, o) (*(t *)((char *)this + (o)))
 void *__cdecl New_0090cf54(unsigned n);
-extern volatile unsigned g331;
+extern unsigned g331;
 struct B331 { void Init(); };
 struct N331 { char c; char p[3]; unsigned a, l, r; };
 struct C331 { C331 *F(); static N331 *Buy() { return (N331 *)New_0090cf54(0x14); } };
@@ -90,3 +90,6 @@ C331 *C331::F()
 
 
 
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4ViewInputControlDemolish/GM1153_004B9070_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4ViewInputControlDemolish/GM1153_004B9070_M.cpp)

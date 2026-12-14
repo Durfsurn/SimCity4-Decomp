@@ -401,7 +401,7 @@ protected:
 #include <new>
 void RZSTLFree_008B5600(void *);
 void *RZSTLAlloc_008B5600(uint32_t);
-#define VF(t, o) (*(volatile t *)((char *)this + (o)))
+#define VF(t, o) (*(t *)((char *)this + (o)))
 struct cIMemSvc_008B5600 : Fill<3>
 {
 	virtual void *Alloc(uint32_t n) = 0;   // 3
@@ -706,3 +706,6 @@ bool cDbgWinD3_008B5600::DoMessageD3(cGZMsgD3_008B5600 *m)
     return DoMessageBase_008B5600(m);
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cGZWinLuaScriptView/PRM_008B5600_MU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cGZWinLuaScriptView/PRM_008B5600_MU.cpp)

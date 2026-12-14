@@ -49,7 +49,7 @@ char Editor::DoSetNetworkTileUI()
     key.a = 0;
     key.b = 0x96a006b0;
     key.c = 0xe9263d4c;
-    void* c_128 = *(void* volatile*)&DAT_00b43dc8;
+    void* c_128 = *(void* *)&DAT_00b43dc8;
     Win* w = FUN_005f9390(&key, c_128, 0xc9264be2);
     if (w != 0)
     {
@@ -88,3 +88,6 @@ char Editor::DoSetNetworkTileUI()
     return ok;
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4WinNetworkLotEditor/PRM_0049A8A0_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4WinNetworkLotEditor/PRM_0049A8A0_M.cpp)

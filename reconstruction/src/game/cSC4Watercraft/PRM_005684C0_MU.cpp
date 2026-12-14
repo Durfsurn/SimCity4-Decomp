@@ -4,7 +4,7 @@ struct C5_005684C0 { char pad[0x2a4]; P5_005684C0* b; P5_005684C0* e; int F(unsi
 #pragma code_seg(".text$005684C0")
 int C5_005684C0::F(unsigned i)
 {
-    if (i >= (unsigned)(((*(P5_005684C0* volatile*)&e) - b) - 2))
+    if (i >= (unsigned)(((*(P5_005684C0* *)&e) - b) - 2))
     {
         return 0;
     }
@@ -49,3 +49,6 @@ int C5_005684C0::F(unsigned i)
     }
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4Watercraft/PRM_005684C0_MU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4Watercraft/PRM_005684C0_MU.cpp)

@@ -7,11 +7,11 @@ struct NodeObj181
 {
 	NodeObj181 *link;
 };
-extern NodeObj181 *volatile FreeList181[16];                    // 0x00BAC150
+extern NodeObj181 *FreeList181[16];                    // 0x00BAC150
 
 struct NodeMutex181
 {
-	volatile long flag;
+	long flag;
 	void Acquire();                                              // 0x009DCDB0
 	void Release();                                              // 0x009DC730
 };
@@ -53,3 +53,6 @@ void __cdecl DeallocateBytes181(void *p, unsigned n)
 
 #pragma optimize("", on)
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/o1eh/std/F181_alloc.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1eh/std/F181_alloc.cpp)

@@ -15,7 +15,7 @@ bool Init_0069D1D0()
     {
         DAT_00b48540 = 1;
         DAT_00b43c94->Reg((void*)F69b850, 0);
-        W_0069D1D0 * c_24 = *(W_0069D1D0 * volatile*)&DAT_00b43ca8;
+        W_0069D1D0 * c_24 = *(W_0069D1D0 * *)&DAT_00b43ca8;
         if (c_24)
         {
             T_0069D1D0 *t = 0;
@@ -31,3 +31,6 @@ bool Init_0069D1D0()
     return true;
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4BuildingDevelopmentSimulator/PRM_0069D1D0_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4BuildingDevelopmentSimulator/PRM_0069D1D0_M.cpp)

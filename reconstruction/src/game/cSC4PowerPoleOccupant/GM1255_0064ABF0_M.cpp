@@ -10,7 +10,7 @@ struct gm1255_X_64ABF0 {
 #pragma code_seg(".text$0064ABF0")
 void *gm1255_X_64ABF0::Del(unsigned f)
 {
-    void * volatile *vp = p;
+    void * *vp = p;
     vp[0] = PTR_FUN_00aa9c80;
     vp[1] = PTR_FUN_00aa9bf8;
     vp[2] = PTR_FUN_00aa9bdc;
@@ -34,3 +34,6 @@ void *gm1255_X_64ABF0::Del(unsigned f)
 
 
 
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4PowerPoleOccupant/GM1255_0064ABF0_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4PowerPoleOccupant/GM1255_0064ABF0_M.cpp)

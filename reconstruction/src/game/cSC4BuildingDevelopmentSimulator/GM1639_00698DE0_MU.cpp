@@ -118,7 +118,7 @@ L12Bldg_00698DE0* L12Sim_00698DE0::Create(int id, L12V3_00698DE0* pos, int rot)
                                                                                                                         r[1] = a.z;
                                                                                                                         r[2] = c.x;
                                                                                                                         r[3] = c.z;
-                                                                                                                        *W_addr_00698DE0(pos->y) = (*(L12Terr_00698DE0* volatile*)&m6c)->Height(r, 0, 1);
+                                                                                                                        *W_addr_00698DE0(pos->y) = (*(L12Terr_00698DE0* *)&m6c)->Height(r, 0, 1);
                                                                                                                     }
                                                                                                                 }
                                                                                                                 {
@@ -189,3 +189,6 @@ L12Bldg_00698DE0* L12Sim_00698DE0::Create(int id, L12V3_00698DE0* pos, int rot)
 #pragma code_seg()
 
 
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4BuildingDevelopmentSimulator/GM1639_00698DE0_MU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4BuildingDevelopmentSimulator/GM1639_00698DE0_MU.cpp)

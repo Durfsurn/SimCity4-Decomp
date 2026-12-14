@@ -29,7 +29,7 @@ void G108C_005EBCD0_005EBCD0::FinalRelease()
 {
     int n;
     {
-        G108R_005EBCD0_005EBCD0 * c_11 = *(G108R_005EBCD0_005EBCD0 * volatile*)&first;
+        G108R_005EBCD0_005EBCD0 * c_11 = *(G108R_005EBCD0_005EBCD0 * *)&first;
         if (c_11)
         {
             c_11->Release();
@@ -49,3 +49,6 @@ void G108C_005EBCD0_005EBCD0::FinalRelease()
     Done_005EBCD0(1);
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/_unsorted/PRM_005EBCD0_MU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/_unsorted/PRM_005EBCD0_MU.cpp)

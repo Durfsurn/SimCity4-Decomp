@@ -24,7 +24,7 @@ void G6_View::createButton(G6_Win** out, int a, int b, int id)
 {
     G6_Buf buf(0, b, a, 1, 0);
     G6_Str s;
-    G6_Obj* c_33 = *(G6_Obj* volatile*)&buf.f4;
+    G6_Obj* c_33 = *(G6_Obj* *)&buf.f4;
     if (c_33 != 0)
     {
         G6_WCM* w = FUN_00913c72();
@@ -38,3 +38,6 @@ void G6_View::createButton(G6_Win** out, int a, int b, int id)
     }
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSCResKeyInputView/PRM_006824A0_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSCResKeyInputView/PRM_006824A0_M.cpp)

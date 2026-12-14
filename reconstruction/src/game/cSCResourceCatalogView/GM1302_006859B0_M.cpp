@@ -52,7 +52,7 @@ void __stdcall CreateButton78(Win78** out, int a2, int a3, int a4, int a5)
 {
     SLBuf78 buf(0, a3, a2, 1, 0);
     RZString78 str;
-    Par78* c = *(Par78* volatile*)&buf.f4;
+    Par78* c = *(Par78* *)&buf.f4;
     if (c) {
         WCM78* w = RZWCM78();
         *out = w->S20(a4, &str, c, c->S12(), 0);
@@ -75,3 +75,6 @@ void __stdcall CreateButton78(Win78** out, int a2, int a3, int a4, int a5)
 
 
 
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSCResourceCatalogView/GM1302_006859B0_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSCResourceCatalogView/GM1302_006859B0_M.cpp)

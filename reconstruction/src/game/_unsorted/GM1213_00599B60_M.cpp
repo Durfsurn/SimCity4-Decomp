@@ -26,7 +26,7 @@ void __stdcall FUN_00599b60(Src *s, Obj *o)
     {
         do
         {
-            char * c_49 = *(char * volatile*)&s->base;
+            char * c_49 = *(char * *)&s->base;
             char * c_17 = c_49;
             float x = FUN_0067bba0(c_17 + DAT_00b22d2c.first[i] * 20);
             ((std::vector<float>*)v)->push_back(x);
@@ -60,3 +60,6 @@ void __stdcall FUN_00599b60(Src *s, Obj *o)
 
 
 
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/_unsorted/GM1213_00599B60_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/_unsorted/GM1213_00599B60_M.cpp)

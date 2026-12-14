@@ -948,8 +948,8 @@ struct cTEVec
 	void InsertOverflow(cTEElem *pos, const cTEElem &x, const cTETag &tag, uint32_t n, bool atEnd);   // 0x009BFE4B
 	void Free();   // 0x009BFA74
 	uint32_t size() const { return finish - start; }
-	uint32_t sizeV() { return *(cTEElem * volatile *)&finish - *(cTEElem * volatile *)&start; }
-	cTEElem *beginV() { return *(cTEElem * volatile *)&start; }
+	uint32_t sizeV() { return *(cTEElem * *)&finish - *(cTEElem * *)&start; }
+	cTEElem *beginV() { return *(cTEElem * *)&start; }
 	bool empty() const { return start == finish; }
 	cTEElem &back() { return *(finish - 1); }
 	cTEElem *begin() { return start; }
@@ -1226,7 +1226,7 @@ public:
 };
 struct cTEScrollRef
 {
-	cIGZPieScroll * volatile p;
+	cIGZPieScroll * p;
 	operator bool() const { return p != 0; }
 	cIGZPieScroll *operator->() const { return p; }
 	bool Has() const { return p != 0; }
@@ -1296,3 +1296,6 @@ void cGZWinTextEdit::if77(uint32_t flags)
 }
 
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/o1/cGZWinTextEdit/F173_te_if77.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cGZWinTextEdit/F173_te_if77.cpp)

@@ -1,3 +1,4 @@
+"/alternatename:?SetBlendFunc@DC_00752240_00752240@@QAEXHH@Z=?SetBlend@G157C_007D28F0@@QAEXHH@Z"
 "/alternatename:?SetBlendFunc@SC4DrawContext_007DC9F0@@QAEXHH@Z=?SetBlend@G157C_007D28F0@@QAEXHH@Z"
 "/alternatename:?SetBlinking_009BFB9C@cGZWinTextEdit_009BFB9C@@QAE_N_N@Z=?SetBlinking@cGZWinTextEdit@@QAE_N_N@Z"
 "/alternatename:?SetBtnWidth@cGZWinCombo@@UAE_NC@Z=?SetByte5C@cGZWinE@@UAE_N_N@Z"
@@ -1082,4 +1083,3 @@
 "/alternatename:?SpecAtoi_0068A640@@YAHPBD@Z=?SpecAtoi@@YAHPBD@Z"
 "/alternatename:?SpecParseFlags@@YAIPBD@Z=?RZHexToULong_0090FCEF@@YAKPBD@Z"
 "/alternatename:?SpecSplit@@YAXPBDIDPAUcSpecElem@@PAI@Z=_sub_00910BD3"
-"/alternatename:?Spin_00682590@G200_00683130@@QAE_NPAUG200Mg_00683130@@I@Z=?doSpinnerChange@KeyView@@QAE_NIH@Z"

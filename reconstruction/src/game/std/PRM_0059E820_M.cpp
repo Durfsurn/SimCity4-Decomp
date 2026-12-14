@@ -456,10 +456,13 @@ void __stdcall Cmd_E820(const std::vector<RZ_E820> &args, Tgt_E820 *t)
     Info_E820 info;
     info.id = ParseUint_E820(args[g_idx_E820[0]]);
     static_cast<std::string &>(info.name) = *static_cast<const std::string *>(&args[g_idx_E820[1]]);
-    void * c_7 = *(void * volatile*)&t->sink;
+    void * c_7 = *(void * *)&t->sink;
     if (c_7)
     {
         VC1(c_7, 21, &info);
     }
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/std/PRM_0059E820_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/std/PRM_0059E820_M.cpp)

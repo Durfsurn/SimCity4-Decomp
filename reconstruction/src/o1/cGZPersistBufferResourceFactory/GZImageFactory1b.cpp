@@ -136,7 +136,7 @@ public:
 	virtual bool SetInstance(uint32_t instance);                 // 0x0097541C
 	virtual bool Unused11();
 	virtual ~cGZPersistResourceImpl();   // 0x0097538E
-	volatile uint32_t refCount;      // +4
+	uint32_t refCount;      // +4
 	uint32_t field8;                 // +8
 	cGZPersistResourceKey key;       // +0xC
 };
@@ -245,3 +245,6 @@ bool cGZImageFactory1::SerialRead(cIGZPersistResource &resource, cIGZPersistDBSe
 	return ok;
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/o1/cGZPersistBufferResourceFactory/GZImageFactory1b.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cGZPersistBufferResourceFactory/GZImageFactory1b.cpp)

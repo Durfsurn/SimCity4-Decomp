@@ -159,7 +159,7 @@ struct sItemVec { void PushBack(cHtmlItem *const *p); };   // 0x8FF785
 // ---- vcall helpers (work/d7/prelude.txt) ----
 typedef unsigned char uint8_t;
 typedef unsigned short uint16_t;
-#define VF(t, o) (*(volatile t *)((char *)this + (o)))
+#define VF(t, o) (*(t *)((char *)this + (o)))
 
 template <int N> struct Idx {};
 template <int N> struct Fill : Fill<N - 1> { virtual void f(Idx<N>) = 0; };
@@ -286,3 +286,6 @@ struct cBackend2
 };
 
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/o1/cGZWWWSystem/D4_reply.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cGZWWWSystem/D4_reply.cpp)

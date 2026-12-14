@@ -15,12 +15,15 @@ bool __cdecl F_004C83B0(int a, int b, bool flag, int d)
 	if (flag) {
 		unsigned* pv = (unsigned*)&flag;
 		*pv = 0;
-		G211_G_004C83B0* g = *(G211_G_004C83B0* volatile*)DAT_00b43d9c;
+		G211_G_004C83B0* g = *(G211_G_004C83B0* *)DAT_00b43d9c;
 		g->S58(d, pv);
-		g = *(G211_G_004C83B0* volatile*)DAT_00b43d9c;
+		g = *(G211_G_004C83B0* *)DAT_00b43d9c;
 		*pv = (int)(g->S48() * (float)*pv);
 		return FUN_004c6bf0_211(a, b, *pv);
 	}
 	return true;
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4ViewInputControlQuery/GM211_004C83B0_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4ViewInputControlQuery/GM211_004C83B0_M.cpp)

@@ -1,4 +1,4 @@
-#define R(o) { G257Q_004FDFF0 *p = *(G257Q_004FDFF0 *volatile *)((char *)this + (o)); if (p) p->Release(); }
+#define R(o) { G257Q_004FDFF0 *p = *(G257Q_004FDFF0 **)((char *)this + (o)); if (p) p->Release(); }
 struct G257Q_004FDFF0 { virtual void q0(); virtual void q1(); virtual void Release(); };
 struct G257B_004FDFF0 { void Base(); };
 struct G257_004FDFF0 : G257B_004FDFF0 {
@@ -11,3 +11,6 @@ void G257_004FDFF0::F()
   Base();
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/_unsorted/GM257_004FDFF0_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/_unsorted/GM257_004FDFF0_M.cpp)

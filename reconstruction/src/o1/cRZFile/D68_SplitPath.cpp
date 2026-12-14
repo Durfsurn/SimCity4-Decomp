@@ -91,7 +91,7 @@ bool RZSplitPathStrings(const cRZString *path, cRZString *out, int *count)
 				i++;
 				o++;
 				p += 260;
-			} while (*(volatile int *)&i < *count);
+			} while (*(int *)&i < *count);
 		}
 		if (i < n)
 		{
@@ -110,3 +110,6 @@ bool RZSplitPathStrings(const cRZString *path, cRZString *out, int *count)
 	return r;
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/o1/cRZFile/D68_SplitPath.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cRZFile/D68_SplitPath.cpp)

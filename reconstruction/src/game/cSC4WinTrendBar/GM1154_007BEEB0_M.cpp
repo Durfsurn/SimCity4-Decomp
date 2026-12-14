@@ -352,7 +352,7 @@ void __fastcall FUN_007beeb0(int param_1, int _edx, int *param_2, int *param_3)
     if ((o->f4))
     {
         G7B * g = (G7B *)FUN_00913c1a();
-        R7B * c_128 = *(R7B * volatile*)&(o->f4);
+        R7B * c_128 = *(R7B * *)&(o->f4);
         c_128->SetColor(g->Color(0xff, 0, 0xff));
     }
     o->sub.Refresh();
@@ -446,3 +446,6 @@ void __fastcall FUN_007beeb0(int param_1, int _edx, int *param_2, int *param_3)
 
 
 
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4WinTrendBar/GM1154_007BEEB0_M.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4WinTrendBar/GM1154_007BEEB0_M.cpp)

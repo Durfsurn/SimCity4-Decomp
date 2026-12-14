@@ -56,7 +56,7 @@ void Net981f_006F2330::Do(O981f_006F2330 *o)
     unsigned n = arr->e - arr->b;
     List981f_006F2330 lst;
     mgr->Collect(&lst, o);
-    LN981f_006F2330 * c_7 = *(LN981f_006F2330 * volatile*)&lst.head;
+    LN981f_006F2330 * c_7 = *(LN981f_006F2330 * *)&lst.head;
     for (LN981f_006F2330 *p = c_7->next; p != c_7; p = p->next)
     {
         Occ981f_006F2330 *occ = p->val;
@@ -80,3 +80,6 @@ void Net981f_006F2330::Do(O981f_006F2330 *o)
     }
 }
 #pragma code_seg()
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/cSC4PropDeveloper/PRM_006F2330_MU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4PropDeveloper/PRM_006F2330_MU.cpp)
