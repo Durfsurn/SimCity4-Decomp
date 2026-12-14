@@ -1,3 +1,12 @@
+/INCLUDE:??_7cSndTrack@@6BcIAA11A64F@@@
+/INCLUDE:??_7cSndTrack@@6BcIDD583E2D@@@
+/INCLUDE:??_7cSndTrack@@6BcIE9D00A9A@@@
+/INCLUDE:??_7cSndTrack@@6BcIPropertyStore@@@
+/INCLUDE:??_7cSndTrack@@6BcITrack@@@
+/INCLUDE:??_7cSndValue@@6B@
+/INCLUDE:??_7cSparseSvcD5_0092AF7C@@6B@
+/INCLUDE:??_7cSparseSvcD5_0092AF7C@@6BSvcAD5_0092AF7C@@@
+/INCLUDE:??_7cSparseSvcD5_0092AF7C@@6BSvcBD5_0092AF7C@@@
 /INCLUDE:??_7cStmRawC@@6B@
 /INCLUDE:??_7cStmUTM@@6B@
 /INCLUDE:??_7cStmWavC@@6B@
@@ -2225,10 +2234,3 @@
 /INCLUDE:??_C@_0BI@KFLNLIDH@SideMotionPitchModifier?$AA@
 /INCLUDE:??_C@_0BI@KOEOGHHB@?$CFs?0?$CFs?0?$CFu?0?$CFu?0?$CFu?0?$CFd?0?$CFd?0?$CFd?$AA@
 /INCLUDE:??_C@_0BI@LHBAGDJP@l_monorail_congestion_h?$AA@
-/INCLUDE:??_C@_0BI@LHCLHJIJ@attach_controller_group?$AA@
-/INCLUDE:??_C@_0BI@LLHAKGAJ@DBSegmentDirectoryFiles?$AA@
-/INCLUDE:??_C@_0BI@LNJGCMDE@g_nd_can_import_garbage?$AA@
-/INCLUDE:??_C@_0BI@MEHKPPMC@filenamebackgroundcolor?$AA@
-/INCLUDE:??_C@_0BI@MFAJOOGJ@detach_controller_group?$AA@
-/INCLUDE:??_C@_0BI@MFEPBBBH@l_elevated_congestion_h?$AA@
-/INCLUDE:??_C@_0BI@MOIPFJKO@You?5must?5select?5a?5file?4?$AA@

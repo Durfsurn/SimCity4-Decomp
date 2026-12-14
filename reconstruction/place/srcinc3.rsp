@@ -1,3 +1,10 @@
+/INCLUDE:??_C@_0BI@LHCLHJIJ@attach_controller_group?$AA@
+/INCLUDE:??_C@_0BI@LLHAKGAJ@DBSegmentDirectoryFiles?$AA@
+/INCLUDE:??_C@_0BI@LNJGCMDE@g_nd_can_import_garbage?$AA@
+/INCLUDE:??_C@_0BI@MEHKPPMC@filenamebackgroundcolor?$AA@
+/INCLUDE:??_C@_0BI@MFAJOOGJ@detach_controller_group?$AA@
+/INCLUDE:??_C@_0BI@MFEPBBBH@l_elevated_congestion_h?$AA@
+/INCLUDE:??_C@_0BI@MOIPFJKO@You?5must?5select?5a?5file?4?$AA@
 /INCLUDE:??_C@_0BI@NIPDNHMI@TryEnterCriticalSection?$AA@
 /INCLUDE:??_C@_0BI@NMOALEIP@kDemolishModelThreshold?$AA@
 /INCLUDE:??_C@_0BI@NPIAGEOI@kStringTextureCacheSize?$AA@
@@ -1878,11 +1885,3 @@
 /INCLUDE:?QueryInterface@cTabWin2_152@@W3AE_NIPAPAX@Z
 /INCLUDE:?QueryInterface@cWinA152@@WNI@AE_NIPAPAX@Z
 /INCLUDE:?QueryInterface@cWinB152@@WNI@AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@cWinG79AFF0@@W3AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@cWinG79B500@@W3AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@f104FactDerived@@WBA@AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@f104FileRd@@W3AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@f104FileRd@@W7AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@f104FileRd@@WCA@AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@f104FileRd@@WDA@AE_NIPAPAX@Z
-/INCLUDE:?Read@cSC4City@@W3AE_NAAVcIGZIStream@@@Z

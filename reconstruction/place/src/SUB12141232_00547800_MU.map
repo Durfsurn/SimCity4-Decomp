@@ -1,0 +1,12 @@
+# COMDATs of src/game/cSC4RiotPolice/SUB12141232_00547800_MU.cpp placed at their original addresses (tools/check.py)
+S ??_7cSC4RiotPolice_00547800@@6BcRiotBase5_00547800@@@ .rdata$00A9AE98
+S ??_7cSC4RiotPolice_00547800@@6BcRiotBase4_00547800@@@ .rdata$00A9AEA8
+S ??_7cSC4RiotPolice_00547800@@6BcRiotBase3_00547800@@@ .rdata$00A9AEC0
+S ??_7cSC4RiotPolice_00547800@@6BcRiotBase2_00547800@@@ .rdata$00A9AF24
+S ??_7cSC4RiotPolice_00547800@@6BcRiotBase1_00547800@@@ .rdata$00A9AF40
+S ??_7cSC4RiotPolice_00547800@@6BcRiotBase0_00547800@@@ .rdata$00A9AFC8
+R ?vfn_0x0_00547800@cSC4RiotPolice_00547800@@W3AEXXZ
+R ?vfn_0x0_00547800@cSC4RiotPolice_00547800@@W7AEXXZ
+R ?vfn_0x0_00547800@cSC4RiotPolice_00547800@@WM@AEXXZ
+R ?vfn_0x0_00547800@cSC4RiotPolice_00547800@@WCA@AEXXZ
+R ?vfn_0x0_00547800@cSC4RiotPolice_00547800@@WDI@AEXXZ

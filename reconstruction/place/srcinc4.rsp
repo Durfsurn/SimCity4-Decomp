@@ -1,3 +1,11 @@
+/INCLUDE:?QueryInterface@cWinG79AFF0@@W3AE_NIPAPAX@Z
+/INCLUDE:?QueryInterface@cWinG79B500@@W3AE_NIPAPAX@Z
+/INCLUDE:?QueryInterface@f104FactDerived@@WBA@AE_NIPAPAX@Z
+/INCLUDE:?QueryInterface@f104FileRd@@W3AE_NIPAPAX@Z
+/INCLUDE:?QueryInterface@f104FileRd@@W7AE_NIPAPAX@Z
+/INCLUDE:?QueryInterface@f104FileRd@@WCA@AE_NIPAPAX@Z
+/INCLUDE:?QueryInterface@f104FileRd@@WDA@AE_NIPAPAX@Z
+/INCLUDE:?Read@cSC4City@@W3AE_NAAVcIGZIStream@@@Z
 /INCLUDE:?ReadTun@Poll684_006E5B10@@QAEXXZ
 /INCLUDE:?Realize@cDDraw@@UAE_N_N@Z
 /INCLUDE:?Refresh@cPieWinB2@@WBFE@AEXPAVcIGZPieCanvas@@@Z
@@ -653,4 +661,3 @@
 /INCLUDE:?_M_new_node@?$hashtable@U?$pair@$$CBGD@_STL@@GU?$hash@G@2@U?$_Select1st@U?$pair@$$CBGD@_STL@@@2@U?$equal_to@G@2@V?$allocator@U?$pair@$$CBGD@_STL@@@2@@_STL@@AAEPAU?$_Hashtable_node@U?$pair@$$CBGD@_STL@@@2@ABU?$pair@$$CBGD@2@@Z
 /INCLUDE:?_M_new_node@?$hashtable@U?$pair@$$CBHUsLuaThread@@@_STL@@HU?$hash@H@2@U?$_Select1st@U?$pair@$$CBHUsLuaThread@@@_STL@@@2@U?$equal_to@H@2@V?$allocator@U?$pair@$$CBHUsLuaThread@@@_STL@@@2@@_STL@@AAEPAU?$_Hashtable_node@U?$pair@$$CBHUsLuaThread@@@_STL@@@2@ABU?$pair@$$CBHUsLuaThread@@@2@@Z
 /INCLUDE:?_M_new_node@?$hashtable@U?$pair@$$CBIPAV?$list@PAVcIGZMessageTarget@@V?$allocator@PAVcIGZMessageTarget@@@_STL@@@_STL@@@_STL@@IUTargetHash@cGZMessageServer@@U?$_Select1st@U?$pair@$$CBIPAV?$list@PAVcIGZMessageTarget@@V?$allocator@PAVcIGZMessageTarget@@@_STL@@@_STL@@@_STL@@@2@U?$equal_to@I@2@V?$allocator@U?$pair@$$CBIPAV?$list@PAVcIGZMessageTarget@@V?$allocator@PAVcIGZMessageTarget@@@_STL@@@_STL@@@_STL@@@2@@_STL@@AAEPAU?$_Hashtable_node@U?$pair@$$CBIPAV?$list@PAVcIGZMessageTarget@@V?$allocator@PAVcIGZMessageTarget@@@_STL@@@_STL@@@_STL@@@2@ABU?$pair@$$CBIPAV?$list@PAVcIGZMessageTarget@@V?$allocator@PAVcIGZMessageTarget@@@_STL@@@_STL@@@2@@Z
-/INCLUDE:?_M_new_node@?$hashtable@U?$pair@$$CBIU?$pair@P6AXXZW4FactoryFunctionType@cRZCOMDllDirector@@@_STL@@@_STL@@IU?$hash@I@2@U?$_Select1st@U?$pair@$$CBIU?$pair@P6AXXZW4FactoryFunctionType@cRZCOMDllDirector@@@_STL@@@_STL@@@2@U?$equal_to@I@2@V?$allocator@U?$pair@$$CBIU?$pair@P6AXXZW4FactoryFunctionType@cRZCOMDllDirector@@@_STL@@@_STL@@@2@@_STL@@AAEPAU?$_Hashtable_node@U?$pair@$$CBIU?$pair@P6AXXZW4FactoryFunctionType@cRZCOMDllDirector@@@_STL@@@_STL@@@2@ABU?$pair@$$CBIU?$pair@P6AXXZW4FactoryFunctionType@cRZCOMDllDirector@@@_STL@@@2@@Z
