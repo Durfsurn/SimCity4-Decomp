@@ -190,6 +190,33 @@ field. Exit codes: 0 ok, 1 check failed, 2 usage, 3 compile/binding error,
   swapped arguments, wrong offsets, code after return): compare the draft
   with the assembly before polishing registers.
 
+### Style preferences (soft: never at the cost of a match)
+
+A match always comes first. These are not rules and `submit` does not check them;
+do them when they cost you nothing, and skip them when they would cost an extra
+variant. They keep the new source readable, and a later cleanup pass does not have
+to redo them:
+
+- Name locals and parameters for what they hold (`count`, `node`, `dst`), not
+  `iVar3`, `param_1`, `local_8`, `v12`. Names never change the bytes.
+- Use real class members and real types: a field of the class, not
+  `*(T*)((char*)this + 0x34)` or `*(T*)(p + off)`. Name padding after its offset
+  (`pad_0x94`) instead of `p94`. If a member must sit at an offset, add
+  `static_assert(offsetof(C, m) == 0x34, "")`.
+- Call virtuals through a declared class with a named virtual, not a cast function
+  pointer read from a vtable offset. Name placeholder slots after their offset
+  (`vfn_0x30`) when you do not know what they do, and keep the slot count and order.
+- Do not copy scaffolding from old drafts (`W_prmw<T>`, `W_addr`, `CONCATnn`,
+  `halt_baddata`, `typedef unsigned int u32`, empty structs, leftover
+  `// replaces-volatile:` lines). Leave out whatever the function does not use.
+- Prefer structured control flow over `goto`, and `static_cast`/`reinterpret_cast`
+  over `*(int*)&x` or `(int)this`, when the bytes come out the same.
+- Name globals you recognise. Keep `DAT_xxxxxxxx` / `PTR_FUN_xxxxxxxx` names that
+  the build derives symbols from (changing them can break linking).
+- Keep `#pragma code_seg` lines as the draft has them.
+- Reusing a type that an integrated neighbour already declares beats declaring a
+  private copy with an address-suffixed name (`G97E_S_005D1990`).
+
 ## 4. Where the knowledge is
 
 Read these when a function does not match; they are the project's
