@@ -137,7 +137,7 @@ same time, `./sc4 next` can read one shared GitHub discussion thread and skip fu
 somebody else started in the last 3 hours, and post your own claim for each function it
 deals (one comment per deal, holding one line per function, so a batch costs one post). `submit` marks it done, `release` and `note` remove it. It is advisory only (nothing
 is locked) and fails open: without the GitHub CLI (`gh`), without `gh auth login`, or offline,
-everything works as before. Claims expire by themselves. Only the VA and your GitHub handle
+everything works as before. Claims expire by themselves, and finished claims (expired, or done for a function that is now integrated) are pruned automatically from your own comments when you deal new work. Only the VA and your GitHub handle
 are posted. `./sc4 next --no-claims` or `SC4_CLAIMS=0` turns it off; `./sc4 claims status|list`
 shows it and `./sc4 doctor` reports it as an optional check.
 
