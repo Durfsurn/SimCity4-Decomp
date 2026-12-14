@@ -1,3 +1,4 @@
+/INCLUDE:??_C@_0BJ@JGHMPHBJ@?$DMname?$DO?5or?5?$GA?4?4?4?8?5expected?$AA@
 /INCLUDE:??_C@_0BJ@KDAPGHEC@g_aged_power_plant_count?$AA@
 /INCLUDE:??_C@_0BJ@KGJEEIEN@g_large_airport_s2_count?$AA@
 /INCLUDE:??_C@_0BJ@KPNNKBCP@?2VarFileInfo?2Translation?$AA@
@@ -1102,6 +1103,7 @@
 /INCLUDE:??_GcHtmlItem@@UAEPAXI@Z
 /INCLUDE:??_GcKeyMessage@@UAEPAXI@Z
 /INCLUDE:??_GcMouseMessage@@UAEPAXI@Z
+/INCLUDE:??_GcMpegX_00A667B4_00A667B4@@UAEPAXI@Z
 /INCLUDE:??_GcMsgHandlerR@@UAEPAXI@Z
 /INCLUDE:??_GcNetCache@@UAEPAXI@Z
 /INCLUDE:??_GcNotifierF31@@UAEPAXI@Z
@@ -1896,5 +1898,3 @@
 /INCLUDE:?Release@cGZCanvasW32@@W7AEIXZ
 /INCLUDE:?Release@cGZCanvasW32@@WBA@AEIXZ
 /INCLUDE:?Release@cGZCanvasW32@@WBE@AEIXZ
-/INCLUDE:?Release@cGZCanvasW32@@WBI@AEIXZ
-/INCLUDE:?Release@cGZCanvasW32@@WM@AEIXZ

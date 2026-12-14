@@ -1,0 +1,4 @@
+# COMDATs of src/game/cSTETerrainView3D/SUB12132316_00752520_MU.cpp placed at their original addresses (tools/check.py)
+S __real@3c4ccccd .rdata$00AB43D8
+R __real@41800000
+R __real@4f800000

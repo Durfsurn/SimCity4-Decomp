@@ -1,3 +1,4 @@
+/INCLUDE:?_M_new_node@?$hashtable@Uf155W0@@U1@Uf155WH0@@U?$_Identity@Uf155W0@@@_STL@@Uf155WE0@@V?$allocator@Uf155W0@@@4@@_STL@@QAEPAU?$_Hashtable_node@Uf155W0@@@2@ABUf155W0@@@Z
 /INCLUDE:?_M_pop_back_aux@?$deque@PAVcIGZPersistDBSegment@@V?$allocator@PAVcIGZPersistDBSegment@@@_STL@@@_STL@@IAEXXZ
 /INCLUDE:?_M_pop_back_aux@?$deque@UGMTIF78@@V?$allocator@UGMTIF78@@@_STL@@@_STL@@IAEXXZ
 /INCLUDE:?_M_pop_back_aux@?$deque@UcGZPersistResourceKey@@U?$f155PA@UcGZPersistResourceKey@@@@@_STL@@IAEXXZ

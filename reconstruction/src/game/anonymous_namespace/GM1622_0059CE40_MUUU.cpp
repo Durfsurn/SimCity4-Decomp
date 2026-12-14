@@ -36,7 +36,7 @@ void __stdcall FUN_0059ce40_0059CE40_0059CE40_0059CE40(Src_0059CE40_0059CE40_005
     {
         do
         {
-            char * c_49 = *(char * volatile*)&s->base;
+            char * c_49 = *(char * *)&s->base;
             char * c_17 = c_49;
             float x = FUN_0067bba0_0059CE40_0059CE40_0059CE40((Arg_0059CE40_0059CE40_0059CE40_0059CE40 *)(c_17 + DAT_00b22d2c_0059CE40_0059CE40_0059CE40.first[i] * 20));
             ((std::vector<float>*)v)->push_back(x);
@@ -82,3 +82,6 @@ void __stdcall FUN_0059ce40_0059CE40_0059CE40_0059CE40(Src_0059CE40_0059CE40_005
 
 
 
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/game/anonymous_namespace/GM1622_0059CE40_MUUU.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/anonymous_namespace/GM1622_0059CE40_MUUU.cpp)
