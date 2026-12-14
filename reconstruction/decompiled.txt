@@ -34964,3 +34964,13 @@
 006DC9E0 3B8 text  # ?Init@T_006DC9E0_006DC9E0@@QAEXXZ  src/game/cSC4PlumbingSimulator/SUB12131536_006DC9E0_MU.cpp
 006F0110 29E text  # ?Shutdown@cSC4PowerSimulator_006F0110@@QAE_NXZ  src/game/cSC4PowerSimulator/SUB12131536_006F0110_MU.cpp
 009BFB9C 109 text  # ?Init@cGZWinTextEdit_009BFB9C@@UAE_NXZ  src/o1/cGZWinTextEdit/SUB12131536_009BFB9C_MU.cpp
+0065D810 A50 text  # ?CreateUndergroundModel@cSC4UndergroundOccupant_0065D810@@QAEXHDD@Z  src/game/cSC4UndergroundOccupant/SUB12131616_0065D810_MU.cpp
+00684F10 6CC text  # ?Init_00684F10@View625_00684F10@@QAEDXZ  src/game/cSCResKeyTableEntryView/SUB12131616_00684F10_MU.cpp
+00AAF7C4 F rdata  # ??_C@_0P@CGPKFEHA@systemloadsave?$AA@  src/game/cSCResKeyTableEntryView/SUB12131616_00684F10_MU.cpp
+00AAFB94 7 rdata  # ??_C@_06MMGGMIKB@ResKey?$AA@  src/game/cSCResKeyTableEntryView/SUB12131616_00684F10_MU.cpp
+00AAFB9C B rdata  # ??_C@_0L@CGGDBLBO@Debug?5Name?$AA@  src/game/cSCResKeyTableEntryView/SUB12131616_00684F10_MU.cpp
+00AAFBA8 D rdata  # ??_C@_0N@LJEFBJAE@ResKey?5Table?$AA@  src/game/cSCResKeyTableEntryView/SUB12131616_00684F10_MU.cpp
+00AAFBB8 14 rdata  # ??_C@_0BE@EGFBPCGI@Delete?5Selected?5Key?$AA@  src/game/cSCResKeyTableEntryView/SUB12131616_00684F10_MU.cpp
+00AAFBCC 12 rdata  # ??_C@_0BC@DAJLKJJP@Edit?5Selected?5Key?$AA@  src/game/cSCResKeyTableEntryView/SUB12131616_00684F10_MU.cpp
+00AAFBE0 8 rdata  # ??_C@_07KOEDPMBD@Add?5Key?$AA@  src/game/cSCResKeyTableEntryView/SUB12131616_00684F10_MU.cpp
+00AAFBE8 B rdata  # ??_C@_0L@GECLDBFG@Save?5Table?$AA@  src/game/cSCResKeyTableEntryView/SUB12131616_00684F10_MU.cpp

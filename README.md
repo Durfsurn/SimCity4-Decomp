@@ -12,9 +12,9 @@ toolchain, and the progress data that the numbers below come from.
 
 |  | Bytes | Share | Functions |
 | --- | ---: | ---: | ---: |
-| **Game code integrated** | 2,169.7 KB of 4,371.6 KB | **49.63%** | 17,005 of 19,823 |
+| **Game code integrated** | 2,174.0 KB of 4,371.6 KB | **49.73%** | 17,007 of 19,823 |
 | Game code near or better | 2,991.8 KB | 68.44% | 18,348 |
-| Whole executable integrated | 3,480.9 KB of 6,449.9 KB | 53.97% | 31,127 of 35,640 |
+| Whole executable integrated | 3,485.2 KB of 6,449.9 KB | 54.03% | 31,129 of 35,640 |
 
 "Integrated" counts functions merged into the source tree plus 24.5 KB of exact matches waiting to be merged. "Near" means the rebuilt bytes differ only slightly from the original.
 
@@ -24,7 +24,7 @@ toolchain, and the progress data that the numbers below come from.
 
 | Region | Functions | KB | Integrated | Near or better | Matched, not integrated KB | Near KB | Draft KB | Rough KB | Not started KB | Set aside KB |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Game code (0x407000-0x870000) | 19,823 | 4,371.6 | 49.63% | 68.44% | 17.3 | 822.1 | 1,124.8 | 224.5 | 30.6 | 0.0 |
+| Game code (0x407000-0x870000) | 19,823 | 4,371.6 | 49.73% | 68.44% | 17.3 | 817.8 | 1,124.8 | 224.5 | 30.6 | 0.0 |
 | Framework (0x870000-0x9E0000) | 12,082 | 1,452.1 | 64.73% | 73.82% | 4.7 | 132.0 | 158.4 | 219.0 | 0.2 | 2.6 |
 | Libraries and runtime (elsewhere) | 3,735 | 626.2 | 59.28% | 60.45% | 2.6 | 7.3 | 2.9 | 224.8 | 19.9 | 0.0 |
 
@@ -32,18 +32,18 @@ toolchain, and the progress data that the numbers below come from.
 
 ![Integrated game code bytes over time](docs/img/progress_trend.svg)
 
-Cumulative game-code bytes integrated, by the day each source file last changed (`work/burn/daily.tsv`; the first point is code with no dated source file). Latest: 2,169.7 KB (49.63%); this file is rebuilt by `work/burn/mk.py` and can trail the headline numbers above.
+Cumulative game-code bytes integrated, by the day each source file last changed (`work/burn/daily.tsv`; the first point is code with no dated source file). Latest: 2,174.0 KB (49.73%); this file is rebuilt by `work/burn/mk.py` and can trail the headline numbers above.
 
 ### Where the work is
 
-Game code that is not integrated yet, by status (2,219.1 KB in all):
+Game code that is not integrated yet, by status (2,214.9 KB in all):
 
 | Status | Meaning | Functions | of them >= 1 KB | KB | Share of remaining |
 | --- | --- | ---: | ---: | ---: | ---: |
 | Matched, not integrated | exact match found; only needs merging | 115 | 1 | 17.3 | 0.78% |
-| Near | a few bytes off; usually the cheapest wins | 1,343 | 209 | 822.1 | 37.04% |
-| Draft | compiles, larger differences | 1,119 | 369 | 1,124.8 | 50.68% |
-| Rough | first pass, structure only | 325 | 78 | 224.5 | 10.12% |
+| Near | a few bytes off; usually the cheapest wins | 1,341 | 207 | 817.8 | 36.92% |
+| Draft | compiles, larger differences | 1,119 | 369 | 1,124.8 | 50.78% |
+| Rough | first pass, structure only | 325 | 78 | 224.5 | 10.14% |
 | Not started | no attempt yet | 31 | 11 | 30.6 | 1.38% |
 
 ### By function size (game code)
@@ -55,7 +55,7 @@ Cells are functions / KB.
 | < 64 B | 7,560 | 191.5 | 98.87% | 7,447 / 188.8 | 49 / 0.5 | 25 / 1.0 | 6 / 0.2 | 23 / 0.8 | 10 / 0.2 |
 | 64-255 B | 7,733 | 1,029.4 | 90.76% | 7,104 / 929.6 | 38 / 4.7 | 355 / 57.4 | 146 / 24.6 | 88 / 12.9 | 2 / 0.3 |
 | 256-1023 B | 3,768 | 1,685.8 | 53.82% | 2,245 / 896.4 | 27 / 10.9 | 754 / 377.6 | 598 / 329.0 | 136 / 66.7 | 8 / 5.3 |
-| 1-4 KB | 719 | 1,224.3 | 10.60% | 92 / 128.7 | 1 / 1.1 | 199 / 324.4 | 341 / 614.5 | 77 / 139.3 | 9 / 16.3 |
+| 1-4 KB | 719 | 1,224.3 | 10.95% | 94 / 132.9 | 1 / 1.1 | 197 / 320.1 | 341 / 614.5 | 77 / 139.3 | 9 / 16.3 |
 | > 4 KB | 43 | 240.6 | 3.76% | 2 / 9.0 |  | 10 / 61.7 | 28 / 156.4 | 1 / 4.8 | 2 / 8.6 |
 
 ### Top classes by remaining bytes

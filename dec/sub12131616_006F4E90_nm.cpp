@@ -28,7 +28,11 @@ extern Mode621* g_b43ddc;
 extern Rng621* g_b43d5c;
 extern Bus621* g_b43ccc;
 struct Node621 { Node621* next; Node621* prev; Prop621* val; };
-struct List621 { Node621* head; void pop_back(); };
+struct LIt621 { Node621* n; __forceinline bool operator!=(const LIt621& o) const { return n != o.n; } __forceinline Prop621*& operator*() const { return n->val; } };
+struct List621 { Node621* head; void pop_back();
+  __forceinline LIt621 begin() { LIt621 r; r.n = head->next; return r; }
+  __forceinline LIt621 end() { LIt621 r; r.n = head; return r; }
+  __forceinline Prop621*& back() { return head->prev->val; } };
 struct Entry621 { int k0; int k1; Node621* head; };
 struct It621 { Entry621* e; int _pad_prm[1]; };
 struct Map621 { void find(It621*, int*); };
@@ -61,57 +65,31 @@ bool Tgt621::DoMessage(Msg621* m)
             t = (float)c->s10() + t;
             if ((float)fabs(a40 - t) >= a3c)
             {
+                a40 = t;
+                Node621* it = a5c.head->next;
+                while (it != a5c.head)
                 {
-                    a40 = t;
-                    List621* l = &a5c;
-                    Node621* it = l->head->next;
-                    if (it != l->head)
+                    Prop621* p = it->val;
+                    if (p)
                     {
-                        do
+                        float start, end;
+                        p->s14(&start, &end);
+                        Flag621 on;
+                        if (end >= start)
                         {
-                            Prop621* p = it->val;
-                            if (p)
-                            {
-                                float start, end;
-                                p->s14(&start, &end);
-                                Flag621 on;
-                                if (end >= start)
-                                {
-                                    if (t >= start && t <= end)
-                                    {
-                                        on.v = true;
-                                    }
-                                    else
-                                    {
-                                        on.v = false;
-                                    }
-                                }
-                                else
-                                {
-                                    if (t <= end || t >= start)
-                                    {
-                                        on.v = true;
-                                    }
-                                    else
-                                    {
-                                        on.v = false;
-                                    }
-                                }
-                                p->s21(1, on);
-                                it = it->next;
-                            }
-                            else
-                            {
-                                Node621* c_566 = *(Node621* *)&l->head;
-                                Node621* h = c_566;
-                                if (it->next != h)
-                                {
-                                    it->val = h->prev->val;
-                                }
-                                l->pop_back();
-                            }
+                            if (t >= start && t <= end) on.v = true; else on.v = false;
                         }
-                        while (it != l->head);
+                        else
+                        {
+                            if (t <= end || t >= start) on.v = true; else on.v = false;
+                        }
+                        p->s21(1, on);
+                        it = it->next;
+                    }
+                    else
+                    {
+                        if (it->next != a5c.head) it->val = a5c.head->prev->val;
+                        a5c.pop_back();
                     }
                 }
                 break;
@@ -165,10 +143,10 @@ bool Tgt621::DoMessage(Msg621* m)
         }
         case 0x678e6e3a:
         {
-            int s;
+            int s[2];
             m->s9();
             m->s14();
-            OWN->F1270(&s);
+            OWN->F1270(s);
             break;
         }
         case 0x6695681a:
@@ -346,4 +324,6 @@ bool Tgt621::DoMessage(Msg621* m)
 }
 #pragma code_seg()
 // submitted: wave17-e; model Claude Opus 5.5
+// improves: 006F4E90
+// submitted: ploppable-llama; model claude-opus-5-5
 // improves: 006F4E90

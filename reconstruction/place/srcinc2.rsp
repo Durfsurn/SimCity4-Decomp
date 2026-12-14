@@ -1030,6 +1030,7 @@
 /INCLUDE:??_C@_06MENCEDMD@?l?$JM?$KA?l?$JL?$JE?$AA@
 /INCLUDE:??_C@_06MHLBHCFD@filled?$AA@
 /INCLUDE:??_C@_06MLKDMCBD@parent?$AA@
+/INCLUDE:??_C@_06MMGGMIKB@ResKey?$AA@
 /INCLUDE:??_C@_06NFEABNME@SILVER?$AA@
 /INCLUDE:??_C@_06NJHDCCBK@Brazil?$AA@
 /INCLUDE:??_C@_06NLEJKIPA@sc4?3?1?1?$AA@
@@ -1165,6 +1166,7 @@
 /INCLUDE:??_C@_07KKBMCOOB@FUCHSIA?$AA@
 /INCLUDE:??_C@_07KKDKGKLE@Oktober?$AA@
 /INCLUDE:??_C@_07KLBLHACG@backdir?$AA@
+/INCLUDE:??_C@_07KOEDPMBD@Add?5Key?$AA@
 /INCLUDE:??_C@_07KPGPJKJD@Octubre?$AA@
 /INCLUDE:??_C@_07KPICCEAF@Sonntag?$AA@
 /INCLUDE:??_C@_07LBMHMIIK@Hungray?$AA@
@@ -1749,6 +1751,7 @@
 /INCLUDE:??_C@_0BC@CLCBPLCB@cSC4PortDeveloper?$AA@
 /INCLUDE:??_C@_0BC@CLJJJNBD@GetSimulationDate?$AA@
 /INCLUDE:??_C@_0BC@CLKODIGG@ordinance_set_off?$AA@
+/INCLUDE:??_C@_0BC@DAJLKJJP@Edit?5Selected?5Key?$AA@
 /INCLUDE:??_C@_0BC@DDGEOLIK@g_water_funding_p?$AA@
 /INCLUDE:??_C@_0BC@DEODHGML@attach_controller?$AA@
 /INCLUDE:??_C@_0BC@DFOJMDGO@notifyonlostfocus?$AA@
@@ -1889,6 +1892,7 @@
 /INCLUDE:??_C@_0BE@DDBHAKNF@If?9Unmodified?9Since?$AA@
 /INCLUDE:??_C@_0BE@DOGNHHHO@min_target_distance?$AA@
 /INCLUDE:??_C@_0BE@EBIBOAGA@Traditional?5Chinese?$AA@
+/INCLUDE:??_C@_0BE@EGFBPCGI@Delete?5Selected?5Key?$AA@
 /INCLUDE:??_C@_0BE@EGHIJMJF@colorfonthilitedbkg?$AA@
 /INCLUDE:??_C@_0BE@EIIKBGJO@rootcolorbackground?$AA@
 /INCLUDE:??_C@_0BE@EIKLBBKP@rootcolorforeground?$AA@
@@ -2215,6 +2219,3 @@
 /INCLUDE:??_C@_0BJ@MPDIIEED@?5model?30x?$CF8x?50x?$CF8x?50x?$CF8x?$AA@
 /INCLUDE:??_C@_0BJ@NAFMMENP@l_power_plant_funding_pl?$AA@
 /INCLUDE:??_C@_0BJ@OGFECCBM@g_power_plant_count_coal?$AA@
-/INCLUDE:??_C@_0BJ@OGIGMHDD@highlightcolorforeground?$AA@
-/INCLUDE:??_C@_0BJ@OGKHMAAC@highlightcolorbackground?$AA@
-/INCLUDE:??_C@_0BJ@OIMPDGCD@g_small_airport_s2_count?$AA@

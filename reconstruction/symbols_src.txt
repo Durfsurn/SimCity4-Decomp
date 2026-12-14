@@ -33158,3 +33158,13 @@
 00000000 X ?Init@T_006DC9E0_006DC9E0@@QAEXXZ  # src/game/cSC4PlumbingSimulator/SUB12131536_006DC9E0_MU.cpp
 00000000 X ?Shutdown@cSC4PowerSimulator_006F0110@@QAE_NXZ  # src/game/cSC4PowerSimulator/SUB12131536_006F0110_MU.cpp
 00000000 X ?Init@cGZWinTextEdit_009BFB9C@@UAE_NXZ  # src/o1/cGZWinTextEdit/SUB12131536_009BFB9C_MU.cpp
+00000000 X ?CreateUndergroundModel@cSC4UndergroundOccupant_0065D810@@QAEXHDD@Z  # src/game/cSC4UndergroundOccupant/SUB12131616_0065D810_MU.cpp
+00000000 X ??_C@_06MMGGMIKB@ResKey?$AA@  # src/game/cSCResKeyTableEntryView/SUB12131616_00684F10_MU.cpp
+00000000 X ??_C@_07KOEDPMBD@Add?5Key?$AA@  # src/game/cSCResKeyTableEntryView/SUB12131616_00684F10_MU.cpp
+00000000 X ??_C@_0BC@DAJLKJJP@Edit?5Selected?5Key?$AA@  # src/game/cSCResKeyTableEntryView/SUB12131616_00684F10_MU.cpp
+00000000 X ??_C@_0BE@EGFBPCGI@Delete?5Selected?5Key?$AA@  # src/game/cSCResKeyTableEntryView/SUB12131616_00684F10_MU.cpp
+00000000 X ??_C@_0L@CGGDBLBO@Debug?5Name?$AA@  # src/game/cSCResKeyTableEntryView/SUB12131616_00684F10_MU.cpp
+00000000 X ??_C@_0L@GECLDBFG@Save?5Table?$AA@  # src/game/cSCResKeyTableEntryView/SUB12131616_00684F10_MU.cpp
+00000000 X ??_C@_0N@LJEFBJAE@ResKey?5Table?$AA@  # src/game/cSCResKeyTableEntryView/SUB12131616_00684F10_MU.cpp
+00000000 X ??_C@_0P@CGPKFEHA@systemloadsave?$AA@  # src/game/cSCResKeyTableEntryView/SUB12131616_00684F10_MU.cpp
+00000000 X ?Init_00684F10@View625_00684F10@@QAEDXZ  # src/game/cSCResKeyTableEntryView/SUB12131616_00684F10_MU.cpp

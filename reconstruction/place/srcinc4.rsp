@@ -1,3 +1,12 @@
+/INCLUDE:?Release@cGZWinText@@WNI@AEIXZ
+/INCLUDE:?Release@cGfxDriverBase@@W3AEIXZ
+/INCLUDE:?Release@cGfxDriverBase@@WBM@AEIXZ
+/INCLUDE:?Release@cGfxDriverBase@@WCA@AEIXZ
+/INCLUDE:?Release@cGfxDriverBase@@WCE@AEIXZ
+/INCLUDE:?Release@cGfxDriverBase@@WCI@AEIXZ
+/INCLUDE:?Release@cGfxDriverBase@@WCM@AEIXZ
+/INCLUDE:?Release@cGfxDriverDD@@W3AEIXZ
+/INCLUDE:?Release@cGfxDriverDD@@WBHA@AEIXZ
 /INCLUDE:?Release@cGfxDriverDD@@WBHE@AEIXZ
 /INCLUDE:?Release@cGfxDriverDD@@WCE@AEIXZ
 /INCLUDE:?Release@cGfxDriverDD@@WCI@AEIXZ
@@ -582,6 +591,3 @@
 /INCLUDE:?_M_push_back_aux_v@?$deque@PAUB_006266E0@@V?$allocator@PAUB_006266E0@@@_STL@@@_STL@@IAEXABQAUB_006266E0@@@Z
 /INCLUDE:?_M_push_back_aux_v@?$deque@PAVcIGZPersistDBSegment@@V?$allocator@PAVcIGZPersistDBSegment@@@_STL@@@_STL@@IAEXABQAVcIGZPersistDBSegment@@@Z
 /INCLUDE:?_M_push_back_aux_v@?$deque@UE279_0080FF30@@V?$allocator@UE279_0080FF30@@@_STL@@@_STL@@IAEXABUE279_0080FF30@@@Z
-/INCLUDE:?_M_push_back_aux_v@?$deque@UGM83@@V?$allocator@UGM83@@@_STL@@@_STL@@IAEXABUGM83@@@Z
-/INCLUDE:?_M_push_back_aux_v@?$deque@USwitchSeg_00434E30@@V?$allocator@USwitchSeg_00434E30@@@_STL@@@_STL@@IAEXABUSwitchSeg_00434E30@@@Z
-/INCLUDE:?_M_push_back_aux_v@?$deque@UT20_A6CD60@@V?$allocator@UT20_A6CD60@@@_STL@@@_STL@@IAEXABUT20_A6CD60@@@Z

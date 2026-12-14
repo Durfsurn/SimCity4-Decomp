@@ -689,7 +689,8 @@ struct Ob542 {
 };
 struct Rec542 { int r0, r1; Ob542* p; ushort ver; ushort pad; void FUN_005d9aa0(St542*, uint, uint, int); void FUN_005d9490(); };
 struct Vc542 { void* b; void* e; void* c; void FUN_0045c590(uint); };
-struct PL542 { void* vt; void* buf; int x[2]; void FUN_00578390(); };
+struct Str_00578390 { void* vt; void* buf; char* e; char* c; int ref; Str_00578390();
+  __forceinline ~Str_00578390() { vt = (void*)&PTR_FUN_00a80810; if (buf != 0) FUN_0090cf63(buf); } };
 struct Bs542 { virtual void a0(); char FUN_0045a850(uint); };
 struct Pr542 { char FUN_005ff280(St542*); };
 struct Ct542 { char Read(St542* s); };
@@ -710,7 +711,6 @@ char Ct542::Read(St542* s)
         *A542(0x24) = 1;
         r = 0;
         {
-            PL542 pl;
             if (!s->R18())
             {
                 s->R7(&ver);
@@ -833,14 +833,13 @@ char Ct542::Read(St542* s)
                     Ob542* g = G542;
                     if (g != 0)
                     {
-                        Vc542 v2;
                         uint n2 = 0;
-                        v2.b = 0;
-                        v2.e = 0;
-                        v2.c = 0;
+                        vec.b = 0;
+                        vec.e = 0;
+                        vec.c = 0;
                         rec.p->v13(&n2);
-                        v2.FUN_0045c590(n2);
-                        void* d = v2.b;
+                        vec.FUN_0045c590(n2);
+                        void* d = vec.b;
                         rec.p->v27(d, n2);
                         g->v12(d, n2);
                         if (d != 0)
@@ -854,7 +853,7 @@ char Ct542::Read(St542* s)
                     Ob542* lm = (Ob542*)FUN_00913d7a();
                     int inst = lm->v7();
                     uint seg = FUN_0045ba70(s);
-                    pl.FUN_00578390();
+                    Str_00578390 pl;
                     if ((char)FUN_005dbe20(seg, 0x6aaee931, inst, &pl))
                     {
                         B542->v13(&pl);
@@ -865,11 +864,6 @@ char Ct542::Read(St542* s)
                     }
                     ((Bs542*)((char*)this - 8))->FUN_0045a850(seg);
                     r = 1;
-                    if (pl.buf != 0)
-                    {
-                        FUN_0090cf63(pl.buf);
-                    }
-                    pl.vt = (void*)&PTR_FUN_00a80810;
                 }
             }
         }
@@ -877,4 +871,6 @@ char Ct542::Read(St542* s)
     }
 }
 // submitted: wave11-b; model claude-opus-5-5
+// improves: 0045CB10
+// submitted: ploppable-llama; model claude-opus-5-5
 // improves: 0045CB10

@@ -8,15 +8,21 @@
 void* __cdecl OpNew(unsigned int);
 void* __cdecl StrAlloc(unsigned int);
 void __cdecl StrFree(void*);
-struct cRZString {
-  char* b; char* e; char* c; int r;
-  cRZString(const char* s);
-  __forceinline cRZString() : b(0), e(0), c(0) {
+struct __declspec(novtable) IStr { virtual void v0(); };
+struct SBuf {
+  char* b; char* e; char* c;
+  __forceinline SBuf() : b(0), e(0), c(0) {
     char* p = (char*)StrAlloc(8);
-    b = p; e = p; c = p + 8; *p = 0; r = 0;
+    b = p; e = p; c = p + 8; *p = 0;
   }
+  __forceinline ~SBuf() { if (b) StrFree(b); }
+};
+struct cRZString : IStr, SBuf {
+  int r;
+  cRZString(const char* s);
+  __forceinline cRZString() : r(0) {}
   virtual void v0();
-  __forceinline ~cRZString() { if (b) StrFree(b); }
+  virtual ~cRZString() {}
 };
 struct Win {
   P1(a) virtual void AddRef(); virtual void Release();
@@ -217,4 +223,6 @@ char Rec::Init()
 #pragma code_seg()
 // submitted: wave15-d; model claude-opus-5-5
 // fixes-bug: g3->Reg(outl, 1) was called before the GetPos/Check/SetSize block; the original calls it after (between SetSize and Reg(this))
+// improves: 00796630
+// submitted: ploppable-llama; model claude-opus-5-5
 // improves: 00796630

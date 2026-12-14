@@ -1,0 +1,9 @@
+# COMDATs of src/game/cSCResKeyTableEntryView/SUB12131616_00684F10_MU.cpp placed at their original addresses (tools/check.py)
+S ??_C@_0P@CGPKFEHA@systemloadsave?$AA@ .rdata$00AAF7C4
+S ??_C@_06MMGGMIKB@ResKey?$AA@ .rdata$00AAFB94
+S ??_C@_0L@CGGDBLBO@Debug?5Name?$AA@ .rdata$00AAFB9C
+S ??_C@_0N@LJEFBJAE@ResKey?5Table?$AA@ .rdata$00AAFBA8
+S ??_C@_0BE@EGFBPCGI@Delete?5Selected?5Key?$AA@ .rdata$00AAFBB8
+S ??_C@_0BC@DAJLKJJP@Edit?5Selected?5Key?$AA@ .rdata$00AAFBCC
+S ??_C@_07KOEDPMBD@Add?5Key?$AA@ .rdata$00AAFBE0
+S ??_C@_0L@GECLDBFG@Save?5Table?$AA@ .rdata$00AAFBE8

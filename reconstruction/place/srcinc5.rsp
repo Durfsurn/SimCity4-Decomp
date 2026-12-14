@@ -1,3 +1,6 @@
+/INCLUDE:?_M_push_back_aux_v@?$deque@UGM83@@V?$allocator@UGM83@@@_STL@@@_STL@@IAEXABUGM83@@@Z
+/INCLUDE:?_M_push_back_aux_v@?$deque@USwitchSeg_00434E30@@V?$allocator@USwitchSeg_00434E30@@@_STL@@@_STL@@IAEXABUSwitchSeg_00434E30@@@Z
+/INCLUDE:?_M_push_back_aux_v@?$deque@UT20_A6CD60@@V?$allocator@UT20_A6CD60@@@_STL@@@_STL@@IAEXABUT20_A6CD60@@@Z
 /INCLUDE:?_M_push_back_aux_v@?$deque@UcGZPersistResourceKey@@U?$f155PA@UcGZPersistResourceKey@@@@@_STL@@IAEXABUcGZPersistResourceKey@@@Z
 /INCLUDE:?_M_push_back_aux_v@?$deque@UcResInfo139@@V?$allocator@UcResInfo139@@@_STL@@@_STL@@IAEXABUcResInfo139@@@Z
 /INCLUDE:?_M_push_back_aux_v@?$deque@Us12@@V?$allocator@Us12@@@_STL@@@_STL@@IAEXABUs12@@@Z

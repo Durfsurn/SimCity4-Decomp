@@ -1,3 +1,5 @@
+"/alternatename:??$__partial_sort@PAURec_008054A0@@U1@U?$less@URec_008054A0@@@_STL@@@_STL@@YAXPAURec_008054A0@@000U?$less@URec_008054A0@@@0@@Z=?F806990_00806990@@YAXPAUE806990_00806990@@00HH@Z"
+"/alternatename:??$__pop_heap@PAHHUCmp6A@@H@_STL@@YAXPAH00HUCmp6A@@0@Z=?PopHeap_7B60@@YAXPAH00HUCmp_7B60@@@Z"
 "/alternatename:??$__pop_heap@PAUcLBItem@@U1@UcLBCmp70@@H@_STL@@YAXPAUcLBItem@@00U1@UcLBCmp70@@PAH@Z=??$__pop_heap@PAUf155LB0@@U1@Uf155LBCmp0@@H@_STL@@YAXPAUf155LB0@@00U1@Uf155LBCmp0@@PAH@Z"
 "/alternatename:??$__push_heap@PAIHIU?$less@I@_STL@@@_STL@@YAXPAIHHIU?$less@I@0@@Z=?G390F_00489740@@YAXPAIHHI@Z"
 "/alternatename:??$__push_heap@PAUf155LB0@@HU1@Uf155LBCmp0@@@_STL@@YAXPAUf155LB0@@HHU1@Uf155LBCmp0@@@Z=??$__push_heap@PAUcLBItem@@HU1@UcLBCmp70@@@_STL@@YAXPAUcLBItem@@HHU1@UcLBCmp70@@@Z"
@@ -453,4 +455,3 @@
 "/alternatename:??0?$_Rb_tree@IIU?$_Identity@I@_STL@@U?$L@$00@@V?$allocator@I@2@@_STL@@QAE@ABU?$L@$00@@ABV?$allocator@I@1@@Z=??0?$_Rb_tree@HHU?$_Identity@H@_STL@@U?$LI@$00@@V?$allocator@H@2@@_STL@@QAE@ABU?$LI@$00@@ABV?$allocator@H@1@@Z"
 "/alternatename:??0?$_Rb_tree@IIU?$_Identity@I@_STL@@U?$L@$06@@V?$allocator@I@2@@_STL@@QAE@ABU?$L@$06@@ABV?$allocator@I@1@@Z=??0?$_Rb_tree@HU?$pair@$$CBHH@_STL@@U?$_Select1st@U?$pair@$$CBHH@_STL@@@2@U?$less@H@2@V?$allocator@U?$pair@$$CBHH@_STL@@@2@@_STL@@QAE@ABU?$less@H@1@ABV?$allocator@U?$pair@$$CBHH@_STL@@@1@@Z"
 "/alternatename:??0?$_Rb_tree@IIU?$_Identity@I@_STL@@U?$less@I@2@V?$allocator@I@2@@_STL@@QAE@ABV01@@Z=??0cRZVariant@@QAE@ABV0@@Z"
-"/alternatename:??0?$_Rb_tree@IIU?$_Identity@I@_STL@@UcIdLess2@@V?$allocator@I@2@@_STL@@QAE@ABUcIdLess2@@ABV?$allocator@I@1@@Z=??0?$_Rb_tree@IU?$pair@$$CBIV?$cRZAutoRefCount@VcIGZUnknown@@@@@_STL@@U?$_Select1st@U?$pair@$$CBIV?$cRZAutoRefCount@VcIGZUnknown@@@@@_STL@@@2@UcMapLessA@@V?$allocator@U?$pair@$$CBIV?$cRZAutoRefCount@VcIGZUnknown@@@@@_STL@@@2@@_STL@@QAE@ABUcMapLessA@@ABV?$allocator@U?$pair@$$CBIV?$cRZAutoRefCount@VcIGZUnknown@@@@@_STL@@@1@@Z"
