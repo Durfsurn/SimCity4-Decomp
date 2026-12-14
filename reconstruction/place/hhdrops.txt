@@ -12817,6 +12817,7 @@
 ?Add@Tool@@QAEXHHHHDD@Z
 ?Add@cClass7B1ACFCD@@UAE_NI@Z
 ?Add@cExtMap@@UAE_NIABVcIGZString@@@Z
+?Add@cSpanList_009322D0@@QAEXHHH@Z
 ?Add@cWC152Rect@@QAEXPBUcRZPoint@@@Z
 ?AddAgentEffect_006a5920@Sim844_006A9470@@QAEXPAXEH@Z
 ?AddAlarm@S_004EA7D0@@QAEDPAUOcc@@IPAUVec3@@H@Z
@@ -43051,6 +43052,7 @@
 ?begin@?$hashtable@U?$pair@$$CBKUElem_647E60_00647E60@@@_STL@@KU?$hash@K@2@U?$_Select1st@U?$pair@$$CBKUElem_647E60_00647E60@@@_STL@@@2@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKUElem_647E60_00647E60@@@_STL@@@2@@_STL@@QAE?AU?$_Ht_iterator@U?$pair@$$CBKUElem_647E60_00647E60@@@_STL@@U?$_Nonconst_traits@U?$pair@$$CBKUElem_647E60_00647E60@@@_STL@@@2@KU?$hash@K@2@U?$_Select1st@U?$pair@$$CBKUElem_647E60_00647E60@@@_STL@@@2@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKUElem_647E60_00647E60@@@_STL@@@2@@2@XZ
 ?begin@?$hashtable@U?$pair@$$CBKUJV_0053F000@@@_STL@@KU?$hash@K@2@U?$_Select1st@U?$pair@$$CBKUJV_0053F000@@@_STL@@@2@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKUJV_0053F000@@@_STL@@@2@@_STL@@QAE?AU?$_Ht_iterator@U?$pair@$$CBKUJV_0053F000@@@_STL@@U?$_Nonconst_traits@U?$pair@$$CBKUJV_0053F000@@@_STL@@@2@KU?$hash@K@2@U?$_Select1st@U?$pair@$$CBKUJV_0053F000@@@_STL@@@2@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKUJV_0053F000@@@_STL@@@2@@2@XZ
 ?begin@?$hashtable@U?$pair@$$CBKUJ_Val_007137D0@@@_STL@@KU?$hash@K@2@U?$_Select1st@U?$pair@$$CBKUJ_Val_007137D0@@@_STL@@@2@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKUJ_Val_007137D0@@@_STL@@@2@@_STL@@QAE?AU?$_Ht_iterator@U?$pair@$$CBKUJ_Val_007137D0@@@_STL@@U?$_Nonconst_traits@U?$pair@$$CBKUJ_Val_007137D0@@@_STL@@@2@KU?$hash@K@2@U?$_Select1st@U?$pair@$$CBKUJ_Val_007137D0@@@_STL@@@2@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKUJ_Val_007137D0@@@_STL@@@2@@2@XZ
+?begin@?$hashtable@U?$pair@$$CBKUPIPath_0053EE90@@@_STL@@KU?$hash@K@2@U?$_Select1st@U?$pair@$$CBKUPIPath_0053EE90@@@_STL@@@2@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKUPIPath_0053EE90@@@_STL@@@2@@_STL@@QAE?AU?$_Ht_iterator@U?$pair@$$CBKUPIPath_0053EE90@@@_STL@@U?$_Nonconst_traits@U?$pair@$$CBKUPIPath_0053EE90@@@_STL@@@2@KU?$hash@K@2@U?$_Select1st@U?$pair@$$CBKUPIPath_0053EE90@@@_STL@@@2@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKUPIPath_0053EE90@@@_STL@@@2@@2@XZ
 ?begin@?$hashtable@U?$pair@$$CBKUPathRec_0053FA40@@@_STL@@KU?$hash@K@2@U?$_Select1st@U?$pair@$$CBKUPathRec_0053FA40@@@_STL@@@2@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKUPathRec_0053FA40@@@_STL@@@2@@_STL@@QAE?AU?$_Ht_iterator@U?$pair@$$CBKUPathRec_0053FA40@@@_STL@@U?$_Nonconst_traits@U?$pair@$$CBKUPathRec_0053FA40@@@_STL@@@2@KU?$hash@K@2@U?$_Select1st@U?$pair@$$CBKUPathRec_0053FA40@@@_STL@@@2@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKUPathRec_0053FA40@@@_STL@@@2@@2@XZ
 ?begin@?$hashtable@U?$pair@$$CBKUV647_00647B40@@@_STL@@KU?$hash@K@2@U?$_Select1st@U?$pair@$$CBKUV647_00647B40@@@_STL@@@2@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKUV647_00647B40@@@_STL@@@2@@_STL@@QAE?AU?$_Ht_iterator@U?$pair@$$CBKUV647_00647B40@@@_STL@@U?$_Nonconst_traits@U?$pair@$$CBKUV647_00647B40@@@_STL@@@2@KU?$hash@K@2@U?$_Select1st@U?$pair@$$CBKUV647_00647B40@@@_STL@@@2@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKUV647_00647B40@@@_STL@@@2@@2@XZ
 ?begin@?$hashtable@U?$pair@$$CBKUVq_0051A6F0@@@_STL@@KU?$hash@K@2@U?$_Select1st@U?$pair@$$CBKUVq_0051A6F0@@@_STL@@@2@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKUVq_0051A6F0@@@_STL@@@2@@_STL@@QAE?AU?$_Ht_iterator@U?$pair@$$CBKUVq_0051A6F0@@@_STL@@U?$_Nonconst_traits@U?$pair@$$CBKUVq_0051A6F0@@@_STL@@@2@KU?$hash@K@2@U?$_Select1st@U?$pair@$$CBKUVq_0051A6F0@@@_STL@@@2@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKUVq_0051A6F0@@@_STL@@@2@@2@XZ
@@ -47889,6 +47891,7 @@
 ?kVtbl4280@@3QBDB
 ?kVtbl42C0@@3QBDB
 ?kVtbl4444@@3QBDB
+?kZeroF_b228c4_0053EE90@@3MA
 ?k_empty_004E7A90@@3QBDB
 ?l0_006C2340@cISC4Lot6C_006C2340@@UAEXXZ
 ?l0_006C2340@cSC4Lot6C_006C2340@@UAEXXZ
@@ -52600,6 +52603,7 @@
 ?reserve@?$vector@UcSC4LotConfigurationObject_0049C480@@V?$allocator@UcSC4LotConfigurationObject_0049C480@@@_STL@@@_STL@@QAEXI@Z
 ?reserve@?$vector@UcSC4NamedValue@@V?$allocator@UcSC4NamedValue@@@_STL@@@_STL@@QAEXI@Z
 ?reserve@?$vector@UcSpan@@V?$allocator@UcSpan@@@_STL@@@_STL@@QAEXI@Z
+?reserve@?$vector@UcSpan_009322D0@@V?$allocator@UcSpan_009322D0@@@_STL@@@_STL@@QAEXI@Z
 ?reserve@?$vector@Uf151W4_0@@U?$f151Al@Uf151W4_0@@@@@_STL@@QAEXI@Z
 ?reserve@?$vector@Ugm1308_E694@@V?$allocator@Ugm1308_E694@@@_STL@@@_STL@@QAEXI@Z
 ?reserve@?$vector@_NV?$allocator@_N@_STL@@@_STL@@QAEXI@Z

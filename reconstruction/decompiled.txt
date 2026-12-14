@@ -34997,3 +34997,5 @@
 007CB530 3EB text  # ?Draw@R684_007CB530@@QAEDXZ  src/game/cSC43DRender/SUB12131900_007CB530_MU.cpp
 0097BC17 255 text  # ?OpenRecordInternal@cDirFiles_0097BC17@@UAE_NABUcGZPersistResourceKey@@PAPAVcIGZPersistDBRecord_0097BC17@@I@Z  src/o1/cGZDBSegmentDirectoryFiles/SUB12131900_0097BC17_MU.cpp
 00918852 53 text  # ?TruncateName@@YAXAAVcRZString@@I@Z  src/o1/std/F170_tmpname.cpp
+0053EE90 167 text  # ?GetDispatchDestination@cSC4PathInfo_0053EE90@@UAE_NKABUcS3DVector3_0053EE90@@AAU2@PAK@Z  src/game/cSC4PathInfo/SUB12131918_0053EE90_MU.cpp
+009322D0 171 text  # ?FillEllipse@cSpanList_009322D0@@QAEXMMMM@Z  src/game/cRZSpanList/SUB12131918_009322D0_MU.cpp

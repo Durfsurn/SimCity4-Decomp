@@ -43300,3 +43300,7 @@
 00979985 F ??0tRecObj_0097BC17@@QAE@PAVcGZPersistDBSegment_0097BC17@@@Z
 00979A45 F ?EraseRecord@tRecData_0097BC17@@QAEXPAVcIGZPersistDBRecord_0097BC17@@@Z
 0097BB9D F ?Get@tOpenRecordMap_0097BC17@@QAEAAVtRecData_0097BC17@@ABUcGZPersistResourceKey@@@Z
+004B0390 F ?begin@?$hashtable@U?$pair@$$CBKUPIPath_0053EE90@@@_STL@@KU?$hash@K@2@U?$_Select1st@U?$pair@$$CBKUPIPath_0053EE90@@@_STL@@@2@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKUPIPath_0053EE90@@@_STL@@@2@@_STL@@QAE?AU?$_Ht_iterator@U?$pair@$$CBKUPIPath_0053EE90@@@_STL@@U?$_Nonconst_traits@U?$pair@$$CBKUPIPath_0053EE90@@@_STL@@@2@KU?$hash@K@2@U?$_Select1st@U?$pair@$$CBKUPIPath_0053EE90@@@_STL@@@2@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKUPIPath_0053EE90@@@_STL@@@2@@2@XZ
+00B228C4 D ?kZeroF_b228c4_0053EE90@@3MA
+009320D0 F ?reserve@?$vector@UcSpan_009322D0@@V?$allocator@UcSpan_009322D0@@@_STL@@@_STL@@QAEXI@Z
+00932260 F ?Add@cSpanList_009322D0@@QAEXHHH@Z
