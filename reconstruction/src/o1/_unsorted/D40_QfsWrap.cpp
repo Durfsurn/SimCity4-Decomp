@@ -44,4 +44,3 @@ int RefPackCompress(const uint8_t *src, int length, uint8_t *dst, const int *fla
 
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/o1/_unsorted/D40_QfsWrap.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/_unsorted/D40_QfsWrap.cpp)

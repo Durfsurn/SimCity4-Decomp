@@ -29,4 +29,3 @@ void G257_D_0080FE50::clear()
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4MadCowPlayerWin/GM257_0080FE50_M.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4MadCowPlayerWin/GM257_0080FE50_M.cpp)

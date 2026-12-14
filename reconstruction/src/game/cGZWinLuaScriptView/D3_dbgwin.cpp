@@ -629,4 +629,3 @@ bool cDbgWinD3::Fn8B53C0(cRZString *name, int line)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cGZWinLuaScriptView/D3_dbgwin.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cGZWinLuaScriptView/D3_dbgwin.cpp)

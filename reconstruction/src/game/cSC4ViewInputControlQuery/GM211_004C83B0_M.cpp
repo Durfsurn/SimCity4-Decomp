@@ -26,4 +26,3 @@ bool __cdecl F_004C83B0(int a, int b, bool flag, int d)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4ViewInputControlQuery/GM211_004C83B0_M.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4ViewInputControlQuery/GM211_004C83B0_M.cpp)

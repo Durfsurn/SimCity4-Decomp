@@ -171,4 +171,3 @@ void C_006AD320_006AD320::F()
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4FireProtectionSimulator/PRM_006AD320_MU.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4FireProtectionSimulator/PRM_006AD320_MU.cpp)

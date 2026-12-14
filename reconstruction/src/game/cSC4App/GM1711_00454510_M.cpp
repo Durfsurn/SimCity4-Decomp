@@ -6,13 +6,13 @@ typedef int code(...); typedef double float10;
 int FUN_0044c170(...);
 int FUN_0044c2b0(...);
 int FUN_0044ccf0(...);
-void  FUN_0044cd70(int *param_1, int *param_2);
-int * __fastcall FUN_0044d330(int *param_1, int _edx, uint param_2, int *param_3);
-undefined4 *  FUN_0044d440(undefined4 *param_1, int *param_2, undefined4 param_3);
+void  FUN_0044cd70(int *arg1, int *arg2);
+int * __fastcall FUN_0044d330(int *arg1, int _edx, uint arg2, int *arg3);
+undefined4 *  FUN_0044d440(undefined4 *arg1, int *arg2, undefined4 arg3);
 int FUN_0044d6a0(...);
 int FUN_0044d6e0(...);
 int FUN_0044d760(...);
-void  FUN_0044d7f0(undefined4 param_1, undefined4 param_2);
+void  FUN_0044d7f0(undefined4 arg1, undefined4 arg2);
 int FUN_0044eaf0(...);
 int FUN_0044ed40(...);
 int FUN_0044eda0(...);
@@ -20,29 +20,29 @@ int FUN_00451c30(...);
 int FUN_00451ed0(...);
 int FUN_00451fd0(...);
 int FUN_004522f0(...);
-uint __fastcall FUN_00454370(int *param_1, int _edx, int param_2);
-undefined4 __fastcall FUN_004543b0(int *param_1, int _edx, char param_2);
-undefined4 __fastcall FUN_004544c0(int param_1);
-char __fastcall FUN_00454510(int param_1, int _edx, undefined4 param_2);
-uint __fastcall FUN_004545d0(int param_1, int _edx, int *param_2);
+uint __fastcall FUN_00454370(int *arg1, int _edx, int arg2);
+undefined4 __fastcall FUN_004543b0(int *arg1, int _edx, char arg2);
+undefined4 __fastcall FUN_004544c0(int arg1);
+char __fastcall FUN_00454510(int arg1, int _edx, undefined4 arg2);
+uint __fastcall FUN_004545d0(int arg1, int _edx, int *arg2);
 int FUN_004546b0(...);
 int FUN_00454800(...);
 int FUN_004548b0(...);
-void __fastcall FUN_00454a10(int param_1);
+void __fastcall FUN_00454a10(int arg1);
 int FUN_00454a60(...);
-void __fastcall FUN_00454b20(int param_1, int _edx, undefined4 param_2);
-undefined4  FUN_00454bb0(int param_1, int param_2);
+void __fastcall FUN_00454b20(int arg1, int _edx, undefined4 arg2);
+undefined4  FUN_00454bb0(int arg1, int arg2);
 int FUN_00454c10(...);
-undefined4 *  FUN_00455540(undefined4 *param_1, char *param_2, int *param_3);
+undefined4 *  FUN_00455540(undefined4 *arg1, char *arg2, int *arg3);
 int FUN_004559e0(...);
 int FUN_00456860(...);
 int FUN_00456910(...);
 int FUN_00456a60(...);
-void  FUN_00457250(int *param_1, int param_2, int param_3);
+void  FUN_00457250(int *arg1, int arg2, int arg3);
 int FUN_004580e0(...);
 int FUN_00458100(...);
-int __fastcall FUN_00458830(int param_1);
-undefined4 __fastcall FUN_00458840(int param_1, int _edx, int param_2);
+int __fastcall FUN_00458830(int arg1);
+undefined4 __fastcall FUN_00458840(int arg1, int _edx, int arg2);
 int FUN_00407fa0(...);
 int FUN_00408170(...);
 int FUN_004081d0(...);
@@ -168,39 +168,39 @@ struct GA { char pad[0x20]; void Ctor_005F8630(int); void Dtor_005F90D0(); };
 struct GB { int x; void Ctor_005F9320(int,int,int,int); void Dtor_005F9360(); };
 struct GN { int Ctor_005D3740(); };
 #pragma code_seg(".text$00454510")
-char __fastcall FUN_00454510(int param_1, int _edx, undefined4 param_2)
+char __fastcall FUN_00454510(int arg1, int _edx, undefined4 arg2)
 {
-    char cVar1;
-    int iVar2;
-    int *piVar3;
+    char c1;
+    int i2;
+    int *pi3;
     GA ga;
     GB gb;
     ga.Ctor_005F8630(1000);
     gb.Ctor_005F9320(0,1,1,1);
-    iVar2 = FUN_005e55e0(0x1dc);
-    if (iVar2 != 0)
+    i2 = FUN_005e55e0(0x1dc);
+    if (i2 != 0)
     {
-        piVar3 = (int *)((GN*)iVar2)->Ctor_005D3740();
+        pi3 = (int *)((GN*)i2)->Ctor_005D3740();
     }
     else
     {
-        piVar3 = (int *)0x0;
+        pi3 = (int *)0x0;
     }
-    piVar3 = (int *)VC0(piVar3,3);
-    VC0(piVar3,1);
-    cVar1 = VC0(piVar3,4);
-    if (cVar1 != '\0')
+    pi3 = (int *)VC0(pi3,3);
+    VC0(pi3,1);
+    c1 = VC0(pi3,4);
+    if (c1 != '\0')
     {
-        VC1(piVar3,11,param_2);
-        cVar1 = VC2(piVar3,6,0,1);
-        if (cVar1 != '\0')
+        VC1(pi3,11,arg2);
+        c1 = VC2(pi3,6,0,1);
+        if (c1 != '\0')
         {
-            VC1(*(int **)(param_1 + 0x5c),109,piVar3);
-            VC0(piVar3,8);
+            VC1(*(int **)(arg1 + 0x5c),109,pi3);
+            VC0(pi3,8);
         }
-        VC0(piVar3,5);
+        VC0(pi3,5);
     }
-    VC0(piVar3,2);
+    VC0(pi3,2);
     gb.Dtor_005F9360();
     ga.Dtor_005F90D0();
     return 1;

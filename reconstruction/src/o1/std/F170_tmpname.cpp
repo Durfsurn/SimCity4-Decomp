@@ -132,4 +132,3 @@ template<int N> struct cF170TmpAnchor
 template struct cF170TmpAnchor<0>;
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/o1/std/F170_tmpname.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/std/F170_tmpname.cpp)

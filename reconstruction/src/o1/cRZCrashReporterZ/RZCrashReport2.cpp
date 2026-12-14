@@ -58,7 +58,6 @@ protected:
 	uint32_t refCount;
 };
 
-typedef unsigned int u32;
 template class std::vector<cRZString>;
 
 #define NOMINMAX

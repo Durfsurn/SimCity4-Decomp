@@ -6,7 +6,6 @@
 #define F(T, p, o) (*(T *)((char *)(p) + (o)))
 typedef unsigned char u8;
 typedef unsigned short u16;
-typedef unsigned int u32;
 
 // ---------------------------------------------------------------- 0x88F130
 extern u8 gB1341D;   // 0xB1341D

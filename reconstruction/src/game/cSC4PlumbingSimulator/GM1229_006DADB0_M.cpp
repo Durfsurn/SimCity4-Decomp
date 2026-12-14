@@ -4,28 +4,28 @@ typedef unsigned char undefined; typedef unsigned char undefined1; typedef unsig
 typedef unsigned int undefined4; typedef unsigned long long undefined8; typedef unsigned long long ulonglong; typedef long long longlong;
 typedef unsigned int uint32_t; typedef int int32_t;
 typedef int code(...); typedef double float10;
-bool __fastcall FUN_006dadb0(int param_1, int _edx, int *param_2, undefined4 *param_3, undefined4 *param_4, undefined4 *param_5, undefined1 *param_6, int param_7);
+bool __fastcall FUN_006dadb0(int arg1, int _edx, int *arg2, undefined4 *arg3, undefined4 *arg4, undefined4 *arg5, undefined1 *arg6, int arg7);
 int FUN_006daf50(...);
 int FUN_006db010(...);
-void  FUN_006db060(int param_1, undefined4 param_2, int param_3, int param_4, int param_5);
-undefined4 __fastcall FUN_006db090(int param_1, int _edx, int *param_2);
-undefined4 __fastcall FUN_006db2b0(int param_1, int _edx, undefined4 param_2, undefined4 param_3, int param_4, undefined4 param_5);
-void  FUN_006db400(int param_1, int param_2, int *param_3);
-void __fastcall FUN_006db440(undefined4 *param_1);
+void  FUN_006db060(int arg1, undefined4 arg2, int arg3, int arg4, int arg5);
+undefined4 __fastcall FUN_006db090(int arg1, int _edx, int *arg2);
+undefined4 __fastcall FUN_006db2b0(int arg1, int _edx, undefined4 arg2, undefined4 arg3, int arg4, undefined4 arg5);
+void  FUN_006db400(int arg1, int arg2, int *arg3);
+void __fastcall FUN_006db440(undefined4 *arg1);
 int FUN_006db4a0(...);
 int FUN_006db5e0(...);
 int FUN_006dc2c0(...);
-void __fastcall FUN_006dc360(int param_1, int _edx, undefined2 *param_2);
+void __fastcall FUN_006dc360(int arg1, int _edx, undefined2 *arg2);
 int FUN_006dc3d0(...);
-undefined4 __fastcall FUN_006dc680(int param_1);
-undefined4 __fastcall FUN_006dc690(int param_1);
-undefined4 __fastcall FUN_006dc6a0(int param_1);
-undefined4 __fastcall FUN_006dc6b0(int param_1);
+undefined4 __fastcall FUN_006dc680(int arg1);
+undefined4 __fastcall FUN_006dc690(int arg1);
+undefined4 __fastcall FUN_006dc6a0(int arg1);
+undefined4 __fastcall FUN_006dc6b0(int arg1);
 void  FUN_006dc6d0();
 void  FUN_006dc6e0();
 void  FUN_006dc6f0();
 void  FUN_006dc700();
-int __fastcall FUN_006dc710(int param_1);
+int __fastcall FUN_006dc710(int arg1);
 int FUN_006dc730(...);
 int FUN_006dc7d0(...);
 int FUN_006dc970(...);
@@ -66,34 +66,34 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 #define VC5(o,n,a0,a1,a2,a3,a4) ((V5*)(o))->s##n((int)(a0),(int)(a1),(int)(a2),(int)(a3),(int)(a4))
 
 #pragma code_seg(".text$006DADB0")
-bool __fastcall FUN_006dadb0(int param_1, int _edx, int *param_2, undefined4 *param_3, undefined4 *param_4, undefined4 *param_5, undefined1 *param_6, int param_7)
+bool __fastcall FUN_006dadb0(int arg1, int _edx, int *arg2, undefined4 *arg3, undefined4 *arg4, undefined4 *arg5, undefined1 *arg6, int arg7)
 {
 
-  undefined4 *puVar1;
-  undefined4 uVar2;
+  undefined4 *pu1;
+  undefined4 u2;
   
-  puVar1 = (undefined4 *)**(undefined4 **)(param_1 + 0xbc);
+  pu1 = (undefined4 *)**(undefined4 **)(arg1 + 0xbc);
   while( true ) {
-    if (puVar1 == *(undefined4 **)(param_1 + 0xbc)) {
+    if (pu1 == *(undefined4 **)(arg1 + 0xbc)) {
       return 0;
     }
-    if ((int *)puVar1[0xd] == param_2) break;
-    puVar1 = (undefined4 *)*puVar1;
+    if ((int *)pu1[0xd] == arg2) break;
+    pu1 = (undefined4 *)*pu1;
   }
-  if (param_3 != (undefined4 *)0x0) {
-    *param_3 = puVar1[10];
+  if (arg3 != (undefined4 *)0x0) {
+    *arg3 = pu1[10];
   }
-  if (param_4 != (undefined4 *)0x0) {
-    *param_4 = puVar1[9];
+  if (arg4 != (undefined4 *)0x0) {
+    *arg4 = pu1[9];
   }
-  if (param_5 != (undefined4 *)0x0) {
-    *param_5 = puVar1[0xb];
+  if (arg5 != (undefined4 *)0x0) {
+    *arg5 = pu1[0xb];
   }
-  if (param_6 != (undefined1 *)0x0) {
-    *param_6 = *(undefined1 *)(puVar1 + 0xc);
+  if (arg6 != (undefined1 *)0x0) {
+    *arg6 = *(undefined1 *)(pu1 + 0xc);
   }
-  if (param_7 != 0) {
-    FUN_005fd480(VC0(param_2,6),0x8d9763d,param_7);
+  if (arg7 != 0) {
+    FUN_005fd480(VC0(arg2,6),0x8d9763d,arg7);
   }
   return 1;
 }

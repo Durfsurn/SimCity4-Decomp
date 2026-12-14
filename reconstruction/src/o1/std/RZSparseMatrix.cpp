@@ -4,7 +4,6 @@
 // them (the folded instantiations share their code here).
 #include <map>
 #include <climits>
-typedef unsigned int u32;
 typedef void *CellData;
 
 template<class T> class cRZSparseMatrix

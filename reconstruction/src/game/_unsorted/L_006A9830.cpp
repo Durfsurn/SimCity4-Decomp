@@ -16,4 +16,3 @@ uint32_t cThing_006A9830_006A9830::Inc()
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/_unsorted/L_006A9830.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/_unsorted/L_006A9830.cpp)

@@ -156,4 +156,3 @@ Obj *Obj::f9960ED(uint32_t flags)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/o1/cGZWinIMEProxy/Win99_i.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cGZWinIMEProxy/Win99_i.cpp)

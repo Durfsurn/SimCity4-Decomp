@@ -8,7 +8,6 @@ typedef int code(...); typedef long double float10_0077C4C0_0077C4C0; typedef un
 typedef unsigned int dword_0077C4C0_0077C4C0; typedef unsigned short word; typedef unsigned int uint32_t; typedef int int32_t;
  typedef unsigned short wchar_t; typedef unsigned int size_t; extern uint ExceptionList_0077C4C0_0077C4C0;
 typedef struct _iobuf_0077C4C0_0077C4C0 FILE; typedef int BOOL; typedef struct _tiddata_0077C4C0_0077C4C0 *_ptiddata_0077C4C0_0077C4C0; void int3_0077C4C0_0077C4C0(...);
-#define halt_baddata() do{}while(0)
 #define swi(x) ((code*)0)
 #define SQRT(x) (x)
 #define ROUND(x) ((longlong)(x))
@@ -17,35 +16,27 @@ typedef struct _iobuf_0077C4C0_0077C4C0 FILE; typedef int BOOL; typedef struct _
 #define UNLOCK() do{}while(0)
 #define in(x) 0
 #define out(x,y) do{}while(0)
-#define CONCAT11(a,b) ((ushort)(((ulonglong_0077C4C0_0077C4C0)(a)<<8)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffULL)))
 #define SUB11(x,o) ((uchar)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT11(x) ((uchar)(x))
 #define SEXT11(x) ((sbyte_0077C4C0_0077C4C0)(x))
-#define CONCAT12(a,b) ((uint)(((ulonglong_0077C4C0_0077C4C0)(a)<<16)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffULL)))
 #define SUB12(x,o) ((ushort)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT12(x) ((ushort)(x))
 #define SEXT12(x) ((short)(x))
-#define CONCAT13(a,b) ((uint)(((ulonglong_0077C4C0_0077C4C0)(a)<<24)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffULL)))
 #define SUB13(x,o) ((uint)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT13(x) ((uint)(x))
 #define SEXT13(x) ((int)(x))
-#define CONCAT14(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<32)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffULL)))
 #define SUB14(x,o) ((uint)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT14(x) ((uint)(x))
 #define SEXT14(x) ((int)(x))
-#define CONCAT15(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<40)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffULL)))
 #define SUB15(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT15(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT15(x) ((longlong)(x))
-#define CONCAT16(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<48)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffULL)))
 #define SUB16(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT16(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT16(x) ((longlong)(x))
-#define CONCAT17(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<56)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffffULL)))
 #define SUB17(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT17(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT17(x) ((longlong)(x))
-#define CONCAT18(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<64)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffffffULL)))
 #define SUB18(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT18(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT18(x) ((longlong)(x))
@@ -53,35 +44,27 @@ typedef struct _iobuf_0077C4C0_0077C4C0 FILE; typedef int BOOL; typedef struct _
 #define SCARRY1(a,b) (0)
 #define SBORROW1(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT21(a,b) ((uint)(((ulonglong_0077C4C0_0077C4C0)(a)<<8)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffULL)))
 #define SUB21(x,o) ((uchar)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT21(x) ((uchar)(x))
 #define SEXT21(x) ((sbyte_0077C4C0_0077C4C0)(x))
-#define CONCAT22(a,b) ((uint)(((ulonglong_0077C4C0_0077C4C0)(a)<<16)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffULL)))
 #define SUB22(x,o) ((ushort)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT22(x) ((ushort)(x))
 #define SEXT22(x) ((short)(x))
-#define CONCAT23(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<24)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffULL)))
 #define SUB23(x,o) ((uint)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT23(x) ((uint)(x))
 #define SEXT23(x) ((int)(x))
-#define CONCAT24(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<32)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffULL)))
 #define SUB24(x,o) ((uint)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT24(x) ((uint)(x))
 #define SEXT24(x) ((int)(x))
-#define CONCAT25(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<40)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffULL)))
 #define SUB25(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT25(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT25(x) ((longlong)(x))
-#define CONCAT26(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<48)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffULL)))
 #define SUB26(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT26(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT26(x) ((longlong)(x))
-#define CONCAT27(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<56)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffffULL)))
 #define SUB27(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT27(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT27(x) ((longlong)(x))
-#define CONCAT28(a,b) ((float10_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<64)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffffffULL)))
 #define SUB28(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT28(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT28(x) ((longlong)(x))
@@ -89,35 +72,27 @@ typedef struct _iobuf_0077C4C0_0077C4C0 FILE; typedef int BOOL; typedef struct _
 #define SCARRY2(a,b) (0)
 #define SBORROW2(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT31(a,b) ((uint)(((ulonglong_0077C4C0_0077C4C0)(a)<<8)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffULL)))
 #define SUB31(x,o) ((uchar)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT31(x) ((uchar)(x))
 #define SEXT31(x) ((sbyte_0077C4C0_0077C4C0)(x))
-#define CONCAT32(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<16)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffULL)))
 #define SUB32(x,o) ((ushort)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT32(x) ((ushort)(x))
 #define SEXT32(x) ((short)(x))
-#define CONCAT33(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<24)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffULL)))
 #define SUB33(x,o) ((uint)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT33(x) ((uint)(x))
 #define SEXT33(x) ((int)(x))
-#define CONCAT34(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<32)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffULL)))
 #define SUB34(x,o) ((uint)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT34(x) ((uint)(x))
 #define SEXT34(x) ((int)(x))
-#define CONCAT35(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<40)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffULL)))
 #define SUB35(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT35(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT35(x) ((longlong)(x))
-#define CONCAT36(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<48)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffULL)))
 #define SUB36(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT36(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT36(x) ((longlong)(x))
-#define CONCAT37(a,b) ((float10_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<56)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffffULL)))
 #define SUB37(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT37(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT37(x) ((longlong)(x))
-#define CONCAT38(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<64)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffffffULL)))
 #define SUB38(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT38(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT38(x) ((longlong)(x))
@@ -125,35 +100,27 @@ typedef struct _iobuf_0077C4C0_0077C4C0 FILE; typedef int BOOL; typedef struct _
 #define SCARRY3(a,b) (0)
 #define SBORROW3(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT41(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<8)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffULL)))
 #define SUB41(x,o) ((uchar)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT41(x) ((uchar)(x))
 #define SEXT41(x) ((sbyte_0077C4C0_0077C4C0)(x))
-#define CONCAT42(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<16)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffULL)))
 #define SUB42(x,o) ((ushort)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT42(x) ((ushort)(x))
 #define SEXT42(x) ((short)(x))
-#define CONCAT43(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<24)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffULL)))
 #define SUB43(x,o) ((uint)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT43(x) ((uint)(x))
 #define SEXT43(x) ((int)(x))
-#define CONCAT44(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<32)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffULL)))
 #define SUB44(x,o) ((uint)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT44(x) ((uint)(x))
 #define SEXT44(x) ((int)(x))
-#define CONCAT45(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<40)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffULL)))
 #define SUB45(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT45(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT45(x) ((longlong)(x))
-#define CONCAT46(a,b) ((float10_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<48)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffULL)))
 #define SUB46(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT46(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT46(x) ((longlong)(x))
-#define CONCAT47(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<56)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffffULL)))
 #define SUB47(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT47(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT47(x) ((longlong)(x))
-#define CONCAT48(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<64)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffffffULL)))
 #define SUB48(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT48(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT48(x) ((longlong)(x))
@@ -161,35 +128,27 @@ typedef struct _iobuf_0077C4C0_0077C4C0 FILE; typedef int BOOL; typedef struct _
 #define SCARRY4(a,b) (0)
 #define SBORROW4(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT51(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<8)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffULL)))
 #define SUB51(x,o) ((uchar)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT51(x) ((uchar)(x))
 #define SEXT51(x) ((sbyte_0077C4C0_0077C4C0)(x))
-#define CONCAT52(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<16)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffULL)))
 #define SUB52(x,o) ((ushort)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT52(x) ((ushort)(x))
 #define SEXT52(x) ((short)(x))
-#define CONCAT53(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<24)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffULL)))
 #define SUB53(x,o) ((uint)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT53(x) ((uint)(x))
 #define SEXT53(x) ((int)(x))
-#define CONCAT54(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<32)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffULL)))
 #define SUB54(x,o) ((uint)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT54(x) ((uint)(x))
 #define SEXT54(x) ((int)(x))
-#define CONCAT55(a,b) ((float10_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<40)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffULL)))
 #define SUB55(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT55(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT55(x) ((longlong)(x))
-#define CONCAT56(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<48)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffULL)))
 #define SUB56(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT56(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT56(x) ((longlong)(x))
-#define CONCAT57(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<56)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffffULL)))
 #define SUB57(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT57(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT57(x) ((longlong)(x))
-#define CONCAT58(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<64)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffffffULL)))
 #define SUB58(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT58(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT58(x) ((longlong)(x))
@@ -197,35 +156,27 @@ typedef struct _iobuf_0077C4C0_0077C4C0 FILE; typedef int BOOL; typedef struct _
 #define SCARRY5(a,b) (0)
 #define SBORROW5(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT61(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<8)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffULL)))
 #define SUB61(x,o) ((uchar)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT61(x) ((uchar)(x))
 #define SEXT61(x) ((sbyte_0077C4C0_0077C4C0)(x))
-#define CONCAT62(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<16)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffULL)))
 #define SUB62(x,o) ((ushort)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT62(x) ((ushort)(x))
 #define SEXT62(x) ((short)(x))
-#define CONCAT63(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<24)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffULL)))
 #define SUB63(x,o) ((uint)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT63(x) ((uint)(x))
 #define SEXT63(x) ((int)(x))
-#define CONCAT64(a,b) ((float10_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<32)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffULL)))
 #define SUB64(x,o) ((uint)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT64(x) ((uint)(x))
 #define SEXT64(x) ((int)(x))
-#define CONCAT65(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<40)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffULL)))
 #define SUB65(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT65(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT65(x) ((longlong)(x))
-#define CONCAT66(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<48)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffULL)))
 #define SUB66(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT66(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT66(x) ((longlong)(x))
-#define CONCAT67(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<56)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffffULL)))
 #define SUB67(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT67(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT67(x) ((longlong)(x))
-#define CONCAT68(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<64)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffffffULL)))
 #define SUB68(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT68(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT68(x) ((longlong)(x))
@@ -233,35 +184,27 @@ typedef struct _iobuf_0077C4C0_0077C4C0 FILE; typedef int BOOL; typedef struct _
 #define SCARRY6(a,b) (0)
 #define SBORROW6(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT71(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<8)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffULL)))
 #define SUB71(x,o) ((uchar)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT71(x) ((uchar)(x))
 #define SEXT71(x) ((sbyte_0077C4C0_0077C4C0)(x))
-#define CONCAT72(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<16)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffULL)))
 #define SUB72(x,o) ((ushort)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT72(x) ((ushort)(x))
 #define SEXT72(x) ((short)(x))
-#define CONCAT73(a,b) ((float10_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<24)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffULL)))
 #define SUB73(x,o) ((uint)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT73(x) ((uint)(x))
 #define SEXT73(x) ((int)(x))
-#define CONCAT74(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<32)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffULL)))
 #define SUB74(x,o) ((uint)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT74(x) ((uint)(x))
 #define SEXT74(x) ((int)(x))
-#define CONCAT75(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<40)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffULL)))
 #define SUB75(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT75(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT75(x) ((longlong)(x))
-#define CONCAT76(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<48)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffULL)))
 #define SUB76(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT76(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT76(x) ((longlong)(x))
-#define CONCAT77(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<56)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffffULL)))
 #define SUB77(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT77(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT77(x) ((longlong)(x))
-#define CONCAT78(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<64)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffffffULL)))
 #define SUB78(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT78(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT78(x) ((longlong)(x))
@@ -269,35 +212,27 @@ typedef struct _iobuf_0077C4C0_0077C4C0 FILE; typedef int BOOL; typedef struct _
 #define SCARRY7(a,b) (0)
 #define SBORROW7(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT81(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<8)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffULL)))
 #define SUB81(x,o) ((uchar)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT81(x) ((uchar)(x))
 #define SEXT81(x) ((sbyte_0077C4C0_0077C4C0)(x))
-#define CONCAT82(a,b) ((float10_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<16)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffULL)))
 #define SUB82(x,o) ((ushort)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT82(x) ((ushort)(x))
 #define SEXT82(x) ((short)(x))
-#define CONCAT83(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<24)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffULL)))
 #define SUB83(x,o) ((uint)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT83(x) ((uint)(x))
 #define SEXT83(x) ((int)(x))
-#define CONCAT84(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<32)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffULL)))
 #define SUB84(x,o) ((uint)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT84(x) ((uint)(x))
 #define SEXT84(x) ((int)(x))
-#define CONCAT85(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<40)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffULL)))
 #define SUB85(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT85(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT85(x) ((longlong)(x))
-#define CONCAT86(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<48)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffULL)))
 #define SUB86(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT86(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT86(x) ((longlong)(x))
-#define CONCAT87(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<56)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffffULL)))
 #define SUB87(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT87(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT87(x) ((longlong)(x))
-#define CONCAT88(a,b) ((ulonglong_0077C4C0_0077C4C0)(((ulonglong_0077C4C0_0077C4C0)(a)<<64)|((ulonglong_0077C4C0_0077C4C0)(b)&0xffffffffffffffffULL)))
 #define SUB88(x,o) ((ulonglong_0077C4C0_0077C4C0)((ulonglong_0077C4C0_0077C4C0)(x)>>(8*(o))))
 #define ZEXT88(x) ((ulonglong_0077C4C0_0077C4C0)(x))
 #define SEXT88(x) ((longlong)(x))
@@ -305,39 +240,39 @@ typedef struct _iobuf_0077C4C0_0077C4C0 FILE; typedef int BOOL; typedef struct _
 #define SCARRY8(a,b) (0)
 #define SBORROW8(a,b) (0)
 #define POPCOUNT(x) (0)
-undefined4 __fastcall FUN_0077c3c0_0077C4C0_0077C4C0(int param_1, int _edx, undefined4 param_2, undefined4 param_3);
-undefined4 __fastcall FUN_0077c420_0077C4C0_0077C4C0(int param_1, int _edx, undefined4 param_2, undefined4 param_3);
-void __fastcall FUN_0077c4c0_0077C4C0_0077C4C0(undefined4 *param_1);
-void __fastcall FUN_0077d7e0_0077C4C0_0077C4C0(int *param_1, int _edx, undefined4 param_2, undefined4 *param_3, undefined4 param_4, uint param_5, char param_6);
-void __fastcall FUN_0077d8c0_0077C4C0_0077C4C0(int *param_1, int _edx, undefined4 param_2, int *param_3, undefined4 param_4, uint param_5, char param_6);
-void __fastcall FUN_0077d9b0_0077C4C0_0077C4C0(int *param_1, int _edx, undefined4 param_2, undefined4 *param_3, undefined4 param_4, uint param_5, char param_6);
-/* WARNING: Removing unreachable block (ram,0x0077e4a5) */ /* WARNING: Removing unreachable block (ram,0x0077e4d8) */ undefined4 __fastcall FUN_0077e440_0077C4C0_0077C4C0(int *param_1);
-void __fastcall FUN_0077e550_0077C4C0_0077C4C0(int param_1, int _edx, undefined4 *param_2);
-void __fastcall FUN_0077e5a0_0077C4C0_0077C4C0(int param_1, int _edx, undefined4 *param_2);
-/* WARNING: Removing unreachable block (ram,0x00785b08) */ /* WARNING: Removing unreachable block (ram,0x00785b72) */ /* WARNING: Removing unreachable block (ram,0x00785bb1) */ /* WARNING: Removing unreachable block (ram,0x00785aa4) */ /* WARNING: Removing unreachable block (ram,0x00785c68) */ /* WARNING: Removing unreachable block (ram,0x00785cf2) */ /* WARNING: Removing unreachable block (ram,0x00785d66) */ /* WARNING: Removing unreachable block (ram,0x00785d6c) */ /* WARNING: Removing unreachable block (ram,0x00785d94) */ /* WARNING: Removing unreachable block (ram,0x00785d9a) */ /* WARNING: Removing unreachable block (ram,0x00785db6) */ /* WARNING: Removing unreachable block (ram,0x00786109) */ /* WARNING: Removing unreachable block (ram,0x00785bdf) */ /* WARNING: Removing unreachable block (ram,0x00785c34) */ /* WARNING: Removing unreachable block (ram,0x00785c46) */ /* WARNING: Removing unreachable block (ram,0x00785993) */ /* WARNING: Removing unreachable block (ram,0x007859bd) */ /* WARNING: Removing unreachable block (ram,0x00785a31) */ /* WARNING: Removing unreachable block (ram,0x00785a37) */ /* WARNING: Removing unreachable block (ram,0x00785a5f) */ /* WARNING: Removing unreachable block (ram,0x00785a65) */ /* WARNING: Removing unreachable block (ram,0x00785a81) */ /* WARNING: Removing unreachable block (ram,0x00785dc8) */ /* WARNING: Removing unreachable block (ram,0x00785dcc) */ void __fastcall FUN_00785740_0077C4C0_0077C4C0(int param_1);
-undefined4 * __fastcall FUN_007862b0_0077C4C0_0077C4C0(undefined4 *param_1);
-void __fastcall FUN_00786530_0077C4C0_0077C4C0(int param_1, int _edx, int *param_2);
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */ void __fastcall FUN_00786690_0077C4C0_0077C4C0(int param_1);
-/* WARNING: Removing unreachable block (ram,0x00788457) */ /* WARNING: Removing unreachable block (ram,0x00788488) */ /* WARNING: Removing unreachable block (ram,0x0078849b) */ /* WARNING: Removing unreachable block (ram,0x007884aa) */ /* WARNING: Removing unreachable block (ram,0x00788695) */ /* WARNING: Removing unreachable block (ram,0x007884b5) */ /* WARNING: Removing unreachable block (ram,0x007884bf) */ /* WARNING: Removing unreachable block (ram,0x007884c6) */ /* WARNING: Removing unreachable block (ram,0x007884cd) */ /* WARNING: Removing unreachable block (ram,0x007884e5) */ /* WARNING: Removing unreachable block (ram,0x00788652) */ /* WARNING: Removing unreachable block (ram,0x0078865b) */ /* WARNING: Removing unreachable block (ram,0x007886d6) */ /* WARNING: Removing unreachable block (ram,0x007886e1) */ /* WARNING: Removing unreachable block (ram,0x007886f2) */ /* WARNING: Removing unreachable block (ram,0x00788706) */ /* WARNING: Removing unreachable block (ram,0x0078871a) */ /* WARNING: Removing unreachable block (ram,0x00788829) */ /* WARNING: Removing unreachable block (ram,0x0078881f) */ /* WARNING: Removing unreachable block (ram,0x00788831) */ /* WARNING: Removing unreachable block (ram,0x0078885b) */ /* WARNING: Removing unreachable block (ram,0x00788873) */ /* WARNING: Removing unreachable block (ram,0x0078887e) */ /* WARNING: Removing unreachable block (ram,0x00788880) */ /* WARNING: Removing unreachable block (ram,0x0078889c) */ /* WARNING: Removing unreachable block (ram,0x007888be) */ /* WARNING: Removing unreachable block (ram,0x0078974d) */ /* WARNING: Removing unreachable block (ram,0x00789750) */ /* WARNING: Removing unreachable block (ram,0x00788189) */ /* WARNING: Removing unreachable block (ram,0x00788190) */ /* WARNING: Removing unreachable block (ram,0x0078805e) */ /* WARNING: Removing unreachable block (ram,0x00788062) */ /* WARNING: Removing unreachable block (ram,0x007880f0) */ /* WARNING: Removing unreachable block (ram,0x007880f4) */ /* WARNING: Removing unreachable block (ram,0x00788103) */ /* WARNING: Removing unreachable block (ram,0x0078810a) */ /* WARNING: Removing unreachable block (ram,0x00788111) */ /* WARNING: Removing unreachable block (ram,0x00788125) */ /* WARNING: Removing unreachable block (ram,0x0078812b) */ /* WARNING: Removing unreachable block (ram,0x0078813b) */ /* WARNING: Removing unreachable block (ram,0x0078814c) */ /* WARNING: Removing unreachable block (ram,0x0078815c) */ /* WARNING: Removing unreachable block (ram,0x00788071) */ /* WARNING: Removing unreachable block (ram,0x00788079) */ /* WARNING: Removing unreachable block (ram,0x0078808b) */ /* WARNING: Removing unreachable block (ram,0x00788092) */ /* WARNING: Removing unreachable block (ram,0x00788099) */ /* WARNING: Removing unreachable block (ram,0x007880ad) */ /* WARNING: Removing unreachable block (ram,0x007880b3) */ /* WARNING: Removing unreachable block (ram,0x007880c7) */ /* WARNING: Removing unreachable block (ram,0x007880d8) */ /* WARNING: Removing unreachable block (ram,0x007880e8) */ /* WARNING: Removing unreachable block (ram,0x00788162) */ /* WARNING: Removing unreachable block (ram,0x0078817a) */ /* WARNING: Removing unreachable block (ram,0x007889f4) */ /* WARNING: Removing unreachable block (ram,0x00788a2b) */ /* WARNING: Removing unreachable block (ram,0x00788a30) */ /* WARNING: Removing unreachable block (ram,0x00788a46) */ /* WARNING: Removing unreachable block (ram,0x00788a55) */ /* WARNING: Removing unreachable block (ram,0x00788edb) */ /* WARNING: Removing unreachable block (ram,0x00788a6b) */ /* WARNING: Removing unreachable block (ram,0x00788a75) */ /* WARNING: Removing unreachable block (ram,0x00788a7c) */ /* WARNING: Removing unreachable block (ram,0x00788a83) */ /* WARNING: Removing unreachable block (ram,0x00788a97) */ /* WARNING: Removing unreachable block (ram,0x00788aed) */ /* WARNING: Removing unreachable block (ram,0x00788b09) */ /* WARNING: Removing unreachable block (ram,0x00788afb) */ /* WARNING: Removing unreachable block (ram,0x00788b0b) */ /* WARNING: Removing unreachable block (ram,0x00788b1d) */ /* WARNING: Removing unreachable block (ram,0x00788c5f) */ /* WARNING: Removing unreachable block (ram,0x00788c68) */ /* WARNING: Removing unreachable block (ram,0x00788d51) */ /* WARNING: Removing unreachable block (ram,0x00788d63) */ /* WARNING: Removing unreachable block (ram,0x00788db5) */ /* WARNING: Removing unreachable block (ram,0x00788d83) */ /* WARNING: Removing unreachable block (ram,0x00788de5) */ /* WARNING: Removing unreachable block (ram,0x00788e2c) */ /* WARNING: Removing unreachable block (ram,0x00788e33) */ /* WARNING: Removing unreachable block (ram,0x00788e48) */ /* WARNING: Removing unreachable block (ram,0x00788e3a) */ /* WARNING: Removing unreachable block (ram,0x00788e41) */ /* WARNING: Removing unreachable block (ram,0x00788e4f) */ /* WARNING: Removing unreachable block (ram,0x00788e09) */ /* WARNING: Removing unreachable block (ram,0x00788e0b) */ /* WARNING: Removing unreachable block (ram,0x00788e56) */ /* WARNING: Removing unreachable block (ram,0x00788e12) */ /* WARNING: Removing unreachable block (ram,0x00788e17) */ /* WARNING: Removing unreachable block (ram,0x00788e1e) */ /* WARNING: Removing unreachable block (ram,0x00788e25) */ /* WARNING: Removing unreachable block (ram,0x00788e5b) */ /* WARNING: Removing unreachable block (ram,0x00788e6e) */ /* WARNING: Removing unreachable block (ram,0x00788ed2) */ /* WARNING: Removing unreachable block (ram,0x00788f18) */ /* WARNING: Removing unreachable block (ram,0x00788f23) */ /* WARNING: Removing unreachable block (ram,0x00788f38) */ /* WARNING: Removing unreachable block (ram,0x00788f50) */ /* WARNING: Removing unreachable block (ram,0x00788f68) */ /* WARNING: Removing unreachable block (ram,0x007890bb) */ /* WARNING: Removing unreachable block (ram,0x007890af) */ /* WARNING: Removing unreachable block (ram,0x007890c5) */ /* WARNING: Removing unreachable block (ram,0x007891a0) */ /* WARNING: Removing unreachable block (ram,0x007891b2) */ /* WARNING: Removing unreachable block (ram,0x0078925f) */ /* WARNING: Removing unreachable block (ram,0x00789266) */ /* WARNING: Removing unreachable block (ram,0x00789288) */ /* WARNING: Removing unreachable block (ram,0x00789299) */ /* WARNING: Removing unreachable block (ram,0x007892a0) */ /* WARNING: Removing unreachable block (ram,0x007892c8) */ /* WARNING: Removing unreachable block (ram,0x00789788) */ /* WARNING: Removing unreachable block (ram,0x00788285) */ /* WARNING: Removing unreachable block (ram,0x007882d7) */ undefined4 __fastcall FUN_007876b0_0077C4C0_0077C4C0(int param_1, int _edx, int *param_2);
-undefined4 __fastcall FUN_0078b120_0077C4C0_0077C4C0(int param_1, int _edx, int *param_2, uint param_3);
-/* WARNING: Removing unreachable block (ram,0x0078bffa) */ /* WARNING: Removing unreachable block (ram,0x0078c00f) */ undefined4 __fastcall FUN_0078bca0_0077C4C0_0077C4C0(float param_1, int _edx, int *param_2, uint param_3, int param_4, uint param_5);
-undefined4 __fastcall FUN_0078c200_0077C4C0_0077C4C0(int *param_1, int _edx, int param_2, undefined4 *param_3);
-undefined4 __fastcall FUN_0078c230_0077C4C0_0077C4C0(int param_1);
-void __fastcall FUN_0078c2b0_0077C4C0_0077C4C0(int *param_1);
-undefined4 * __fastcall FUN_0078c340_0077C4C0_0077C4C0(undefined4 *param_1);
-undefined4 * __fastcall FUN_0078c3a0_0077C4C0_0077C4C0(undefined4 *param_1, int _edx, byte param_2);
-void __fastcall FUN_0078c3f0_0077C4C0_0077C4C0(int param_1);
+undefined4 __fastcall FUN_0077c3c0_0077C4C0_0077C4C0(int arg1, int _edx, undefined4 arg2, undefined4 arg3);
+undefined4 __fastcall FUN_0077c420_0077C4C0_0077C4C0(int arg1, int _edx, undefined4 arg2, undefined4 arg3);
+void __fastcall FUN_0077c4c0_0077C4C0_0077C4C0(undefined4 *arg1);
+void __fastcall FUN_0077d7e0_0077C4C0_0077C4C0(int *arg1, int _edx, undefined4 arg2, undefined4 *arg3, undefined4 arg4, uint arg5, char arg6);
+void __fastcall FUN_0077d8c0_0077C4C0_0077C4C0(int *arg1, int _edx, undefined4 arg2, int *arg3, undefined4 arg4, uint arg5, char arg6);
+void __fastcall FUN_0077d9b0_0077C4C0_0077C4C0(int *arg1, int _edx, undefined4 arg2, undefined4 *arg3, undefined4 arg4, uint arg5, char arg6);
+/* WARNING: Removing unreachable block (ram,0x0077e4a5) */ /* WARNING: Removing unreachable block (ram,0x0077e4d8) */ undefined4 __fastcall FUN_0077e440_0077C4C0_0077C4C0(int *arg1);
+void __fastcall FUN_0077e550_0077C4C0_0077C4C0(int arg1, int _edx, undefined4 *arg2);
+void __fastcall FUN_0077e5a0_0077C4C0_0077C4C0(int arg1, int _edx, undefined4 *arg2);
+/* WARNING: Removing unreachable block (ram,0x00785b08) */ /* WARNING: Removing unreachable block (ram,0x00785b72) */ /* WARNING: Removing unreachable block (ram,0x00785bb1) */ /* WARNING: Removing unreachable block (ram,0x00785aa4) */ /* WARNING: Removing unreachable block (ram,0x00785c68) */ /* WARNING: Removing unreachable block (ram,0x00785cf2) */ /* WARNING: Removing unreachable block (ram,0x00785d66) */ /* WARNING: Removing unreachable block (ram,0x00785d6c) */ /* WARNING: Removing unreachable block (ram,0x00785d94) */ /* WARNING: Removing unreachable block (ram,0x00785d9a) */ /* WARNING: Removing unreachable block (ram,0x00785db6) */ /* WARNING: Removing unreachable block (ram,0x00786109) */ /* WARNING: Removing unreachable block (ram,0x00785bdf) */ /* WARNING: Removing unreachable block (ram,0x00785c34) */ /* WARNING: Removing unreachable block (ram,0x00785c46) */ /* WARNING: Removing unreachable block (ram,0x00785993) */ /* WARNING: Removing unreachable block (ram,0x007859bd) */ /* WARNING: Removing unreachable block (ram,0x00785a31) */ /* WARNING: Removing unreachable block (ram,0x00785a37) */ /* WARNING: Removing unreachable block (ram,0x00785a5f) */ /* WARNING: Removing unreachable block (ram,0x00785a65) */ /* WARNING: Removing unreachable block (ram,0x00785a81) */ /* WARNING: Removing unreachable block (ram,0x00785dc8) */ /* WARNING: Removing unreachable block (ram,0x00785dcc) */ void __fastcall FUN_00785740_0077C4C0_0077C4C0(int arg1);
+undefined4 * __fastcall FUN_007862b0_0077C4C0_0077C4C0(undefined4 *arg1);
+void __fastcall FUN_00786530_0077C4C0_0077C4C0(int arg1, int _edx, int *arg2);
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */ void __fastcall FUN_00786690_0077C4C0_0077C4C0(int arg1);
+/* WARNING: Removing unreachable block (ram,0x00788457) */ /* WARNING: Removing unreachable block (ram,0x00788488) */ /* WARNING: Removing unreachable block (ram,0x0078849b) */ /* WARNING: Removing unreachable block (ram,0x007884aa) */ /* WARNING: Removing unreachable block (ram,0x00788695) */ /* WARNING: Removing unreachable block (ram,0x007884b5) */ /* WARNING: Removing unreachable block (ram,0x007884bf) */ /* WARNING: Removing unreachable block (ram,0x007884c6) */ /* WARNING: Removing unreachable block (ram,0x007884cd) */ /* WARNING: Removing unreachable block (ram,0x007884e5) */ /* WARNING: Removing unreachable block (ram,0x00788652) */ /* WARNING: Removing unreachable block (ram,0x0078865b) */ /* WARNING: Removing unreachable block (ram,0x007886d6) */ /* WARNING: Removing unreachable block (ram,0x007886e1) */ /* WARNING: Removing unreachable block (ram,0x007886f2) */ /* WARNING: Removing unreachable block (ram,0x00788706) */ /* WARNING: Removing unreachable block (ram,0x0078871a) */ /* WARNING: Removing unreachable block (ram,0x00788829) */ /* WARNING: Removing unreachable block (ram,0x0078881f) */ /* WARNING: Removing unreachable block (ram,0x00788831) */ /* WARNING: Removing unreachable block (ram,0x0078885b) */ /* WARNING: Removing unreachable block (ram,0x00788873) */ /* WARNING: Removing unreachable block (ram,0x0078887e) */ /* WARNING: Removing unreachable block (ram,0x00788880) */ /* WARNING: Removing unreachable block (ram,0x0078889c) */ /* WARNING: Removing unreachable block (ram,0x007888be) */ /* WARNING: Removing unreachable block (ram,0x0078974d) */ /* WARNING: Removing unreachable block (ram,0x00789750) */ /* WARNING: Removing unreachable block (ram,0x00788189) */ /* WARNING: Removing unreachable block (ram,0x00788190) */ /* WARNING: Removing unreachable block (ram,0x0078805e) */ /* WARNING: Removing unreachable block (ram,0x00788062) */ /* WARNING: Removing unreachable block (ram,0x007880f0) */ /* WARNING: Removing unreachable block (ram,0x007880f4) */ /* WARNING: Removing unreachable block (ram,0x00788103) */ /* WARNING: Removing unreachable block (ram,0x0078810a) */ /* WARNING: Removing unreachable block (ram,0x00788111) */ /* WARNING: Removing unreachable block (ram,0x00788125) */ /* WARNING: Removing unreachable block (ram,0x0078812b) */ /* WARNING: Removing unreachable block (ram,0x0078813b) */ /* WARNING: Removing unreachable block (ram,0x0078814c) */ /* WARNING: Removing unreachable block (ram,0x0078815c) */ /* WARNING: Removing unreachable block (ram,0x00788071) */ /* WARNING: Removing unreachable block (ram,0x00788079) */ /* WARNING: Removing unreachable block (ram,0x0078808b) */ /* WARNING: Removing unreachable block (ram,0x00788092) */ /* WARNING: Removing unreachable block (ram,0x00788099) */ /* WARNING: Removing unreachable block (ram,0x007880ad) */ /* WARNING: Removing unreachable block (ram,0x007880b3) */ /* WARNING: Removing unreachable block (ram,0x007880c7) */ /* WARNING: Removing unreachable block (ram,0x007880d8) */ /* WARNING: Removing unreachable block (ram,0x007880e8) */ /* WARNING: Removing unreachable block (ram,0x00788162) */ /* WARNING: Removing unreachable block (ram,0x0078817a) */ /* WARNING: Removing unreachable block (ram,0x007889f4) */ /* WARNING: Removing unreachable block (ram,0x00788a2b) */ /* WARNING: Removing unreachable block (ram,0x00788a30) */ /* WARNING: Removing unreachable block (ram,0x00788a46) */ /* WARNING: Removing unreachable block (ram,0x00788a55) */ /* WARNING: Removing unreachable block (ram,0x00788edb) */ /* WARNING: Removing unreachable block (ram,0x00788a6b) */ /* WARNING: Removing unreachable block (ram,0x00788a75) */ /* WARNING: Removing unreachable block (ram,0x00788a7c) */ /* WARNING: Removing unreachable block (ram,0x00788a83) */ /* WARNING: Removing unreachable block (ram,0x00788a97) */ /* WARNING: Removing unreachable block (ram,0x00788aed) */ /* WARNING: Removing unreachable block (ram,0x00788b09) */ /* WARNING: Removing unreachable block (ram,0x00788afb) */ /* WARNING: Removing unreachable block (ram,0x00788b0b) */ /* WARNING: Removing unreachable block (ram,0x00788b1d) */ /* WARNING: Removing unreachable block (ram,0x00788c5f) */ /* WARNING: Removing unreachable block (ram,0x00788c68) */ /* WARNING: Removing unreachable block (ram,0x00788d51) */ /* WARNING: Removing unreachable block (ram,0x00788d63) */ /* WARNING: Removing unreachable block (ram,0x00788db5) */ /* WARNING: Removing unreachable block (ram,0x00788d83) */ /* WARNING: Removing unreachable block (ram,0x00788de5) */ /* WARNING: Removing unreachable block (ram,0x00788e2c) */ /* WARNING: Removing unreachable block (ram,0x00788e33) */ /* WARNING: Removing unreachable block (ram,0x00788e48) */ /* WARNING: Removing unreachable block (ram,0x00788e3a) */ /* WARNING: Removing unreachable block (ram,0x00788e41) */ /* WARNING: Removing unreachable block (ram,0x00788e4f) */ /* WARNING: Removing unreachable block (ram,0x00788e09) */ /* WARNING: Removing unreachable block (ram,0x00788e0b) */ /* WARNING: Removing unreachable block (ram,0x00788e56) */ /* WARNING: Removing unreachable block (ram,0x00788e12) */ /* WARNING: Removing unreachable block (ram,0x00788e17) */ /* WARNING: Removing unreachable block (ram,0x00788e1e) */ /* WARNING: Removing unreachable block (ram,0x00788e25) */ /* WARNING: Removing unreachable block (ram,0x00788e5b) */ /* WARNING: Removing unreachable block (ram,0x00788e6e) */ /* WARNING: Removing unreachable block (ram,0x00788ed2) */ /* WARNING: Removing unreachable block (ram,0x00788f18) */ /* WARNING: Removing unreachable block (ram,0x00788f23) */ /* WARNING: Removing unreachable block (ram,0x00788f38) */ /* WARNING: Removing unreachable block (ram,0x00788f50) */ /* WARNING: Removing unreachable block (ram,0x00788f68) */ /* WARNING: Removing unreachable block (ram,0x007890bb) */ /* WARNING: Removing unreachable block (ram,0x007890af) */ /* WARNING: Removing unreachable block (ram,0x007890c5) */ /* WARNING: Removing unreachable block (ram,0x007891a0) */ /* WARNING: Removing unreachable block (ram,0x007891b2) */ /* WARNING: Removing unreachable block (ram,0x0078925f) */ /* WARNING: Removing unreachable block (ram,0x00789266) */ /* WARNING: Removing unreachable block (ram,0x00789288) */ /* WARNING: Removing unreachable block (ram,0x00789299) */ /* WARNING: Removing unreachable block (ram,0x007892a0) */ /* WARNING: Removing unreachable block (ram,0x007892c8) */ /* WARNING: Removing unreachable block (ram,0x00789788) */ /* WARNING: Removing unreachable block (ram,0x00788285) */ /* WARNING: Removing unreachable block (ram,0x007882d7) */ undefined4 __fastcall FUN_007876b0_0077C4C0_0077C4C0(int arg1, int _edx, int *arg2);
+undefined4 __fastcall FUN_0078b120_0077C4C0_0077C4C0(int arg1, int _edx, int *arg2, uint arg3);
+/* WARNING: Removing unreachable block (ram,0x0078bffa) */ /* WARNING: Removing unreachable block (ram,0x0078c00f) */ undefined4 __fastcall FUN_0078bca0_0077C4C0_0077C4C0(float arg1, int _edx, int *arg2, uint arg3, int arg4, uint arg5);
+undefined4 __fastcall FUN_0078c200_0077C4C0_0077C4C0(int *arg1, int _edx, int arg2, undefined4 *arg3);
+undefined4 __fastcall FUN_0078c230_0077C4C0_0077C4C0(int arg1);
+void __fastcall FUN_0078c2b0_0077C4C0_0077C4C0(int *arg1);
+undefined4 * __fastcall FUN_0078c340_0077C4C0_0077C4C0(undefined4 *arg1);
+undefined4 * __fastcall FUN_0078c3a0_0077C4C0_0077C4C0(undefined4 *arg1, int _edx, byte arg2);
+void __fastcall FUN_0078c3f0_0077C4C0_0077C4C0(int arg1);
 /* WARNING: Removing unreachable block (ram,0x0078c753) */ undefined4  FUN_0078c590_0077C4C0_0077C4C0(...);
-/* WARNING: Removing unreachable block (ram,0x0078c8ae) */ void __fastcall FUN_0078c770_0077C4C0_0077C4C0(int *param_1);
+/* WARNING: Removing unreachable block (ram,0x0078c8ae) */ void __fastcall FUN_0078c770_0077C4C0_0077C4C0(int *arg1);
 uint  FUN_0078c8c0_0077C4C0_0077C4C0(...);
-undefined4 * __fastcall FUN_0078c9e0_0077C4C0_0077C4C0(undefined4 *param_1, int _edx, byte param_2);
-/* WARNING: Removing unreachable block (ram,0x0078cb2f) */ void __fastcall FUN_0078ca40_0077C4C0_0077C4C0(int param_1, int _edx, undefined4 *param_2);
-void  FUN_0078cb40_0077C4C0_0077C4C0(undefined4 param_1);
+undefined4 * __fastcall FUN_0078c9e0_0077C4C0_0077C4C0(undefined4 *arg1, int _edx, byte arg2);
+/* WARNING: Removing unreachable block (ram,0x0078cb2f) */ void __fastcall FUN_0078ca40_0077C4C0_0077C4C0(int arg1, int _edx, undefined4 *arg2);
+void  FUN_0078cb40_0077C4C0_0077C4C0(undefined4 arg1);
 void  FUN_0078cc70_0077C4C0_0077C4C0(...);
 char  FUN_0078cce0_0077C4C0_0077C4C0(...);
-void __fastcall FUN_0078cdb0_0077C4C0_0077C4C0(int param_1);
-undefined4 * __fastcall FUN_0078d050_0077C4C0_0077C4C0(undefined4 *param_1);
-undefined4 * __fastcall FUN_0078d080_0077C4C0_0077C4C0(undefined4 *param_1, int _edx, byte param_2);
+void __fastcall FUN_0078cdb0_0077C4C0_0077C4C0(int arg1);
+undefined4 * __fastcall FUN_0078d050_0077C4C0_0077C4C0(undefined4 *arg1);
+undefined4 * __fastcall FUN_0078d080_0077C4C0_0077C4C0(undefined4 *arg1, int _edx, byte arg2);
 undefined1  FUN_0078d0c0_0077C4C0_0077C4C0(...);
 uint FUN_00407fa0_0077C4C0_0077C4C0(...);
 uint FUN_00408420_0077C4C0_0077C4C0(...);

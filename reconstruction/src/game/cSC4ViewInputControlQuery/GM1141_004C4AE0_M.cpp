@@ -33,7 +33,6 @@ struct cSC4ViewInputControlQuery_VT {        // vtable 00a90a88, 30 slots (OpenS
 };
 // ---- end generated types ----
 //@@block 004C4AE0
-typedef unsigned int u32;
 struct Cell_4C4 { short x, y; char type; char pad[7]; };
 struct Reader_4C4 { char d[0x18]; void SetData(void* r); bool GetNext(Cell_4C4*); };
 struct Rect_4C4 { int x0, y0, x1, y1; };

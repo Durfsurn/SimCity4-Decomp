@@ -15,4 +15,3 @@ uint32_t cThing_00447E30::Inc()
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cThing/L_00447E30.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cThing/L_00447E30.cpp)

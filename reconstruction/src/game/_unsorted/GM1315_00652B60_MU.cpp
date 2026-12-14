@@ -18,13 +18,13 @@ struct D_00652B60_00652B60 : U_00652B60_00652B60 {
   ~D_00652B60_00652B60() {}
 };
 #pragma code_seg(".text$00652B60")
-D_00652B60_00652B60 * __fastcall FUN_00652b60_00652B60(D_00652B60_00652B60 *param_1, int _edx, unsigned char param_2)
+D_00652B60_00652B60 * __fastcall FUN_00652b60_00652B60(D_00652B60_00652B60 *arg1, int _edx, unsigned char arg2)
 {
-  param_1->D_00652B60_00652B60::~D_00652B60_00652B60();
-  if ((param_2 & 1) != 0) {
-    FUN_005e5620_00652B60(param_1);
+  arg1->D_00652B60_00652B60::~D_00652B60_00652B60();
+  if ((arg2 & 1) != 0) {
+    FUN_005e5620_00652B60(arg1);
   }
-  return param_1;
+  return arg1;
 }
 #pragma code_seg()
 

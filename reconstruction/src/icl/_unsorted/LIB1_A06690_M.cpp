@@ -1,6 +1,5 @@
 // flags: icl
 // lib1: Gimex image-format helpers (Intel C++), small functions.
-typedef unsigned int u32;
 extern int __stdcall lib1_Free(void *p);                       // 0x0090CD4A
 extern int __stdcall lib1_Read(void *h, void *buf, int n);     // 0x0090CD8C
 extern int __stdcall lib1_Write(void *h, void *buf, int n);    // 0x0090CD65

@@ -298,4 +298,3 @@ int cBackend2::Request(cURL2c *url, void *req, int mode, int extra)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/o1/cGZWWWSystem/D4_req.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cGZWWWSystem/D4_req.cpp)

@@ -3,45 +3,45 @@ typedef unsigned char undefined; typedef unsigned char undefined1; typedef unsig
 typedef unsigned int undefined4; typedef unsigned long long undefined8; typedef unsigned long long ulonglong; typedef long long longlong;
 typedef unsigned int uint32_t; typedef int int32_t;
 typedef int code(...); typedef double float10;
-undefined4 __fastcall FUN_0054ea30(int *param_1);
+undefined4 __fastcall FUN_0054ea30(int *arg1);
 int FUN_0054ea80(...);
-void __fastcall FUN_0054eb20(int *param_1, int _edx, undefined4 param_2);
-/* WARNING: Removing unreachable block (ram,0x0054ec35) */ char __fastcall FUN_0054eb90(int param_1, int _edx, uint param_2);
-undefined4  FUN_0054ec60(int *param_1);
-undefined4  FUN_0054ecc0(int param_1);
+void __fastcall FUN_0054eb20(int *arg1, int _edx, undefined4 arg2);
+/* WARNING: Removing unreachable block (ram,0x0054ec35) */ char __fastcall FUN_0054eb90(int arg1, int _edx, uint arg2);
+undefined4  FUN_0054ec60(int *arg1);
+undefined4  FUN_0054ecc0(int arg1);
 int FUN_0054ed10(...);
-undefined1 __fastcall FUN_0054ed90(int param_1, int _edx, int *param_2);
-void __fastcall FUN_0054f7b0(int param_1);
-void __fastcall FUN_0054fbc0(int param_1, int _edx, int param_2);
+undefined1 __fastcall FUN_0054ed90(int arg1, int _edx, int *arg2);
+void __fastcall FUN_0054f7b0(int arg1);
+void __fastcall FUN_0054fbc0(int arg1, int _edx, int arg2);
 int FUN_0054fdc0(...);
 int FUN_005504e0(...);
 int FUN_005510d0(...);
-uint __fastcall FUN_00551630(int *param_1, int _edx, int param_2, int param_3);
-undefined4 __fastcall FUN_00551690(int *param_1, int _edx, undefined4 *param_2);
-void __fastcall FUN_005516c0(int param_1, int _edx, int *param_2);
-void __fastcall FUN_00551f70(int *param_1);
-void __fastcall FUN_00551fc0(int *param_1);
+uint __fastcall FUN_00551630(int *arg1, int _edx, int arg2, int arg3);
+undefined4 __fastcall FUN_00551690(int *arg1, int _edx, undefined4 *arg2);
+void __fastcall FUN_005516c0(int arg1, int _edx, int *arg2);
+void __fastcall FUN_00551f70(int *arg1);
+void __fastcall FUN_00551fc0(int *arg1);
 int FUN_00552a20(...);
-bool __fastcall FUN_00552a80(int *param_1, int _edx, int *param_2);
+bool __fastcall FUN_00552a80(int *arg1, int _edx, int *arg2);
 int FUN_00552b80(...);
-void __fastcall FUN_00552bd0(int *param_1);
+void __fastcall FUN_00552bd0(int *arg1);
 int FUN_00552d00(...);
 int FUN_00552de0(...);
 int FUN_00553300(...);
 int FUN_00553370(...);
-void __fastcall FUN_00553570(int param_1, int _edx, int *param_2);
+void __fastcall FUN_00553570(int arg1, int _edx, int *arg2);
 int FUN_005535d0(...);
-void __fastcall FUN_00553720(int *param_1);
-void __fastcall FUN_00553780(int param_1, int _edx, int *param_2);
-void  FUN_00553830(undefined4 param_1, undefined4 param_2, undefined4 param_3);
+void __fastcall FUN_00553720(int *arg1);
+void __fastcall FUN_00553780(int arg1, int _edx, int *arg2);
+void  FUN_00553830(undefined4 arg1, undefined4 arg2, undefined4 arg3);
 int FUN_00553860(...);
-uint __fastcall FUN_005538d0(int param_1, int _edx, undefined4 param_2, int *param_3, undefined4 param_4, undefined1 param_5, undefined1 param_6, uint param_7);
-/* WARNING: Removing unreachable block (ram,0x00553a67) */ /* WARNING: Removing unreachable block (ram,0x00553a87) */ void  FUN_005539a0(int *param_1, uint param_2);
+uint __fastcall FUN_005538d0(int arg1, int _edx, undefined4 arg2, int *arg3, undefined4 arg4, undefined1 arg5, undefined1 arg6, uint arg7);
+/* WARNING: Removing unreachable block (ram,0x00553a67) */ /* WARNING: Removing unreachable block (ram,0x00553a87) */ void  FUN_005539a0(int *arg1, uint arg2);
 int FUN_00553aa0(...);
 int FUN_00553cf0(...);
 int FUN_00554160(...);
-void __fastcall FUN_00554230(int param_1, int _edx, int *param_2);
-void __fastcall FUN_00554280(undefined4 *param_1);
+void __fastcall FUN_00554230(int arg1, int _edx, int *arg2);
+void __fastcall FUN_00554280(undefined4 *arg1);
 int FUN_00554360(...);
 int FUN_004a86f0(...);
 int FUN_004fc900(...);
@@ -109,64 +109,64 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 
 struct VBig { virtual int f0(); virtual int f1(); virtual int f2(); virtual int f3(); virtual int f4(); virtual int f5(); virtual int f6(); virtual int f7(); virtual int f8(); virtual int f9(); virtual int f10(); virtual int f11(); virtual int f12(); virtual int f13(); virtual int f14(); virtual int f15(); virtual int f16(); virtual int f17(); virtual int f18(); virtual int f19(); virtual int f20(); virtual int f21(); virtual int f22(); virtual int f23(); virtual int f24(); virtual int f25(); virtual int f26(); virtual int f27(); virtual int f28(); virtual int f29(); virtual int f30(); virtual int f31(); virtual int f32(); virtual int f33(); virtual int f34(); virtual int f35(); virtual int f36(); virtual int f37(); virtual int f38(); virtual int f39(); virtual int f40(); virtual int f41(); virtual int f42(); virtual int f43(); virtual int f44(); virtual int f45(); virtual int f46(); virtual int f47(); virtual int f48(); virtual int f49(); virtual int f50(); virtual int f51(); virtual int f52(); virtual int f53(); virtual int f54(); virtual int f55(); virtual int f56(); virtual int f57(); virtual int f58(); virtual int f59(); virtual int f60(); virtual int f61(); virtual int f62(); virtual int f63(); virtual int f64(); virtual int f65(); virtual int f66(); virtual int f67(); virtual int f68(); virtual int f69(); virtual int f70(); virtual int f71(); virtual int f72(); virtual int f73(); virtual int f74(); virtual int f75(); virtual int f76(); virtual int f77(); virtual int f78(); virtual int f79(); virtual int f80(); virtual int f81(); virtual int f82(); virtual int f83(); virtual int f84(); virtual int f85(); virtual int f86(); virtual int f87(); virtual int f88(); virtual int f89(); virtual int f90(); virtual int f91(); virtual int f92(); virtual int f93(); virtual int f94(); virtual int f95(); virtual int f96(); virtual int f97(); virtual int f98(); virtual int f99(); virtual int f100(); virtual int f101(); virtual int f102(); virtual int f103(); virtual int f104(); virtual int f105(); virtual int f106(); virtual int f107(); virtual int f108(); virtual int f109(); virtual int f110(); virtual int f111(); virtual int f112(); virtual int f113(); virtual int f114(); virtual int f115(); virtual int f116(); virtual int f117(); virtual int f118(); virtual int f119(); virtual int f120(); virtual int f121(); virtual int f122(); virtual int f123(); virtual int f124(); virtual int f125(); virtual int f126(); virtual int f127(); virtual int f128(); virtual int f129(); virtual int f130(); virtual int f131(); virtual int f132(); virtual int f133(); virtual int f134(); virtual int f135(); virtual int f136(); virtual int f137(); virtual int f138(); virtual int f139(); virtual int f140(); virtual int f141(); virtual int f142(); virtual int f143(); virtual int f144(); virtual int f145(); virtual int f146(); virtual int f147(); virtual int s148(); virtual int f149(); virtual char s150(); };
 #pragma code_seg(".text$0054F7B0")
-void __fastcall FUN_0054f7b0(int param_1)
+void __fastcall FUN_0054f7b0(int arg1)
 {
-    int *piVar1;
-    int *piVar2;
-    char cVar3;
-    int *piVar4;
-    int iVar5;
-    int *piVar6;
+    int *pi1;
+    int *pi2;
+    char c3;
+    int *pi4;
+    int i5;
+    int *pi6;
     FUN_0050f2c0();
-    if ((*(char *)(param_1 + 0x10) != '\0') &&
-     (piVar6 = (int *)**(int **)(param_1 + 0x44), piVar6 != *(int **)(param_1 + 0x44)))
+    if ((*(char *)(arg1 + 0x10) != '\0') &&
+     (pi6 = (int *)**(int **)(arg1 + 0x44), pi6 != *(int **)(arg1 + 0x44)))
     {
         do
         {
-            piVar1 = (int *)piVar6[2];
-            if ((int *)piVar1[0x7b] != (int *)0x0)
+            pi1 = (int *)pi6[2];
+            if ((int *)pi1[0x7b] != (int *)0x0)
             {
-                piVar4 = (int *)VC0((int *)piVar1[0x7b],49);
-                piVar2 = (int *)piVar1[0x7c];
-                if (piVar4 != piVar2)
+                pi4 = (int *)VC0((int *)pi1[0x7b],49);
+                pi2 = (int *)pi1[0x7c];
+                if (pi4 != pi2)
                 {
-                    if (piVar4 != (int *)0x0)
+                    if (pi4 != (int *)0x0)
                     {
-                        VC0(piVar4,1);
+                        VC0(pi4,1);
                     }
-                    piVar1[0x7c] = (int)piVar4;
-                    if (piVar2 != (int *)0x0)
+                    pi1[0x7c] = (int)pi4;
+                    if (pi2 != (int *)0x0)
                     {
-                        VC0(piVar2,2);
+                        VC0(pi2,2);
                     }
                 }
-                if ((int *)piVar1[0x7c] != (int *)0x0)
+                if ((int *)pi1[0x7c] != (int *)0x0)
                 {
-                    iVar5 = VC2((int *)piVar1[0x7c],3,piVar1[0x7d],0);
-                    piVar1[0x7e] = iVar5;
+                    i5 = VC2((int *)pi1[0x7c],3,pi1[0x7d],0);
+                    pi1[0x7e] = i5;
                 }
             }
-            cVar3 = ((VBig *)piVar1)->s150();
-            if (cVar3 != '\0')
+            c3 = ((VBig *)pi1)->s150();
+            if (c3 != '\0')
             {
-                piVar4 = (int *)((VBig *)piVar1)->s148();
-                piVar2 = (int *)piVar1[0x2c];
-                if (piVar4 != piVar2)
+                pi4 = (int *)((VBig *)pi1)->s148();
+                pi2 = (int *)pi1[0x2c];
+                if (pi4 != pi2)
                 {
-                    if (piVar4 != (int *)0x0)
+                    if (pi4 != (int *)0x0)
                     {
-                        VC0(piVar4,1);
+                        VC0(pi4,1);
                     }
-                    piVar1[0x2c] = (int)piVar4;
-                    if (piVar2 != (int *)0x0)
+                    pi1[0x2c] = (int)pi4;
+                    if (pi2 != (int *)0x0)
                     {
-                        VC0(piVar2,2);
+                        VC0(pi2,2);
                     }
                 }
             }
-            piVar6 = (int *)*piVar6;
+            pi6 = (int *)*pi6;
         }
-        while (piVar6 != (int *)*(int *)(param_1 + 0x44));
+        while (pi6 != (int *)*(int *)(arg1 + 0x44));
     }
     return;
 }

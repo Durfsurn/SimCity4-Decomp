@@ -78,4 +78,3 @@ void cSTEWaterRipple_00761CF0::CreateRipples()
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSTEWaterRipple/AS_00761CF0_MU.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSTEWaterRipple/AS_00761CF0_MU.cpp)

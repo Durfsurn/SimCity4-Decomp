@@ -710,4 +710,3 @@ struct cObjBy
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cGZWinLuaScriptConsole/D55_DbgWin.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cGZWinLuaScriptConsole/D55_DbgWin.cpp)

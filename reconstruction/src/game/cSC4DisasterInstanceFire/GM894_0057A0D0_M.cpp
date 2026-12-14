@@ -5,12 +5,12 @@ typedef unsigned int undefined4; typedef unsigned long long undefined8; typedef 
 typedef unsigned int uint32_t; typedef int int32_t;
 typedef int code(...); typedef double float10;
 int FUN_00578390(...);
-void __fastcall FUN_005784b0(int param_1, int _edx, int *param_2);
+void __fastcall FUN_005784b0(int arg1, int _edx, int *arg2);
 int FUN_005785b0(...);
 int FUN_00578600(...);
 int FUN_00578690(...);
 int FUN_00578730(...);
-int  FUN_00578760(int param_1, int param_2, int param_3);
+int  FUN_00578760(int arg1, int arg2, int arg3);
 int FUN_005787d0(...);
 int FUN_00578930(...);
 int FUN_00578a10(...);
@@ -18,31 +18,31 @@ int FUN_00578b30(...);
 int FUN_00578b70(...);
 int FUN_00578ba0(...);
 int FUN_00578d80(...);
-undefined4  FUN_00578e10(int *param_1);
+undefined4  FUN_00578e10(int *arg1);
 int FUN_00578f10(...);
 int FUN_00578fc0(...);
 int FUN_005790c0(...);
-int __fastcall FUN_00579100(int param_1);
-undefined1 __fastcall FUN_00579110(int *param_1, int _edx, undefined4 param_2, undefined4 param_3, undefined4 param_4);
-undefined4 __fastcall FUN_00579150(int param_1, int _edx, undefined4 param_2, undefined4 param_3);
-void __fastcall FUN_00579190(int param_1);
-undefined4 __fastcall FUN_005791b0(int *param_1, int _edx, int param_2, int *param_3);
-undefined4 __fastcall FUN_00579230(int param_1, int _edx, undefined4 param_2);
-undefined4  FUN_00579250(int param_1);
+int __fastcall FUN_00579100(int arg1);
+undefined1 __fastcall FUN_00579110(int *arg1, int _edx, undefined4 arg2, undefined4 arg3, undefined4 arg4);
+undefined4 __fastcall FUN_00579150(int arg1, int _edx, undefined4 arg2, undefined4 arg3);
+void __fastcall FUN_00579190(int arg1);
+undefined4 __fastcall FUN_005791b0(int *arg1, int _edx, int arg2, int *arg3);
+undefined4 __fastcall FUN_00579230(int arg1, int _edx, undefined4 arg2);
+undefined4  FUN_00579250(int arg1);
 void  FUN_005793e0();
-void __fastcall FUN_00579400(int param_1, int _edx, int param_2);
-void __fastcall FUN_00579480(int param_1, int _edx, int param_2);
+void __fastcall FUN_00579400(int arg1, int _edx, int arg2);
+void __fastcall FUN_00579480(int arg1, int _edx, int arg2);
 int FUN_00579570(...);
-undefined4 __fastcall FUN_00579600(int param_1, int _edx, int *param_2);
-int __fastcall FUN_005796b0(int param_1, int _edx, uint param_2);
-int * __fastcall FUN_00579a20(int param_1, int _edx, int param_2);
+undefined4 __fastcall FUN_00579600(int arg1, int _edx, int *arg2);
+int __fastcall FUN_005796b0(int arg1, int _edx, uint arg2);
+int * __fastcall FUN_00579a20(int arg1, int _edx, int arg2);
 int FUN_00579a60(...);
 int FUN_00579ae0(...);
 int FUN_00579b40(...);
-undefined4 __fastcall FUN_00579ba0(int param_1);
+undefined4 __fastcall FUN_00579ba0(int arg1);
 int FUN_00579bd0(...);
 int FUN_00579bf0(...);
-void __fastcall FUN_0057a0d0(int param_1);
+void __fastcall FUN_0057a0d0(int arg1);
 int FUN_0057a200(...);
 int FUN_00408420(...);
 int FUN_004089b0(...);
@@ -121,25 +121,25 @@ struct Fire894 { void SetSev(int); void SetPh(int); };
 struct Tree894 { int *hdr; int size; void Erase(int); };
 struct Tm894 { undefined4 Elapsed(); };
 #pragma code_seg(".text$0057A0D0")
-void __fastcall FUN_0057a0d0(int param_1)
+void __fastcall FUN_0057a0d0(int arg1)
 {
 
-  int *piVar1;
-  undefined4 uVar2;
+  int *pi1;
+  undefined4 u2;
   
-  if ((int *)**(int **)(param_1 + 0xe0) == *(int **)(param_1 + 0xe0)) {
-    if (*(int *)(param_1 + 0xcc) == 1) {
-      ((Fire894*)param_1)->SetSev(0);
-      ((Fire894*)param_1)->SetPh(3);
-      piVar1 = (int *)VC0(*(int**)&DAT_00b43cec,72);
-      if (piVar1 != (int *)0x0) {
-        VC1(piVar1,14,param_1 + 0xc);
-        VC0(piVar1,9);
+  if ((int *)**(int **)(arg1 + 0xe0) == *(int **)(arg1 + 0xe0)) {
+    if (*(int *)(arg1 + 0xcc) == 1) {
+      ((Fire894*)arg1)->SetSev(0);
+      ((Fire894*)arg1)->SetPh(3);
+      pi1 = (int *)VC0(*(int**)&DAT_00b43cec,72);
+      if (pi1 != (int *)0x0) {
+        VC1(pi1,14,arg1 + 0xc);
+        VC0(pi1,9);
       }
       VC2(*(int**)&DAT_00b43dc0,12,0x49d15b74,1);
-      piVar1 = (int *)FUN_00602600();
-      VC2(piVar1,6,param_1 + 0x10,0xc0);
-      Tree894 *t = (Tree894 *)(param_1 + 0xf0);
+      pi1 = (int *)FUN_00602600();
+      VC2(pi1,6,arg1 + 0x10,0xc0);
+      Tree894 *t = (Tree894 *)(arg1 + 0xf0);
       if (t->size != 0) {
         t->Erase(t->hdr[1]);
         t->hdr[2] = (int)t->hdr;
@@ -150,18 +150,18 @@ void __fastcall FUN_0057a0d0(int param_1)
       }
     }
   }
-  else if ((*(int *)(param_1 + 0xcc) != 1) &&
-          (*(undefined4 *)(param_1 + 0xdc) = 0, *(int *)&DAT_00b43d5c != 0)) {
-    piVar1 = (int *)VC0(*(int**)&DAT_00b43cec,72);
-    if (piVar1 != (int *)0x0) {
-      VC1(piVar1,8,param_1 + 0xc);
+  else if ((*(int *)(arg1 + 0xcc) != 1) &&
+          (*(undefined4 *)(arg1 + 0xdc) = 0, *(int *)&DAT_00b43d5c != 0)) {
+    pi1 = (int *)VC0(*(int**)&DAT_00b43cec,72);
+    if (pi1 != (int *)0x0) {
+      VC1(pi1,8,arg1 + 0xc);
     }
-    piVar1 = (int *)FUN_00602600();
-    VC2(piVar1,5,param_1 + 0x10,0xc0);
-    uVar2 = ((Tm894 *)(param_1 + 0x30))->Elapsed();
-    *(undefined4 *)(param_1 + 200) = uVar2;
-    ((Fire894*)param_1)->SetPh(1);
-    ((Fire894*)param_1)->SetSev(1);
+    pi1 = (int *)FUN_00602600();
+    VC2(pi1,5,arg1 + 0x10,0xc0);
+    u2 = ((Tm894 *)(arg1 + 0x30))->Elapsed();
+    *(undefined4 *)(arg1 + 200) = u2;
+    ((Fire894*)arg1)->SetPh(1);
+    ((Fire894*)arg1)->SetSev(1);
   }
   return;
 }

@@ -48,4 +48,3 @@ int Fn_005fb850(lua_StateB850* L)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/_unsorted/PRM_005FB850_M.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/_unsorted/PRM_005FB850_M.cpp)

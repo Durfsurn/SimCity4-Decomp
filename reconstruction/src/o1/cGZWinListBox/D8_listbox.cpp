@@ -157,4 +157,3 @@ bool ListX::GZOnMouseMove(int x, int z, unsigned flags)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/o1/cGZWinListBox/D8_listbox.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cGZWinListBox/D8_listbox.cpp)

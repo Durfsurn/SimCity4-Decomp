@@ -91,4 +91,3 @@ void NLM887_0060D410::CreateLotObjects(ILot887_0060D410* lot)
 
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4NetworkLotManager/GM1396_0060D410_MU.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4NetworkLotManager/GM1396_0060D410_MU.cpp)

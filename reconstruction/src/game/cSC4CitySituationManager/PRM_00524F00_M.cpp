@@ -78,4 +78,3 @@ Res* Sit::FUN_00524f00(int a1, UVec* a2)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4CitySituationManager/PRM_00524F00_M.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4CitySituationManager/PRM_00524F00_M.cpp)

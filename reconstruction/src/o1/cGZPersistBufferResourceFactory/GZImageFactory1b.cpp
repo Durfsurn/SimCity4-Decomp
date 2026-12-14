@@ -247,4 +247,3 @@ bool cGZImageFactory1::SerialRead(cIGZPersistResource &resource, cIGZPersistDBSe
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/o1/cGZPersistBufferResourceFactory/GZImageFactory1b.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cGZPersistBufferResourceFactory/GZImageFactory1b.cpp)

@@ -187,4 +187,3 @@ bool tY::F(uint32_t a) { return m18(0, a); }
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/o1/cGZDBSegmentDirectoryFiles/TinyStubs97.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cGZDBSegmentDirectoryFiles/TinyStubs97.cpp)

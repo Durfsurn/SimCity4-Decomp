@@ -209,4 +209,3 @@ bool K6D2_T_006D2870::Fn(void* obj)
 
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4NeighborsSimulator/GM1567_006D2870_MKU.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4NeighborsSimulator/GM1567_006D2870_MKU.cpp)

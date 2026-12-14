@@ -77,4 +77,3 @@ void __stdcall CreateButton78(Win78** out, int a2, int a3, int a4, int a5)
 
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSCResourceCatalogView/GM1302_006859B0_M.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSCResourceCatalogView/GM1302_006859B0_M.cpp)

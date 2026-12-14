@@ -105,7 +105,7 @@ protected:
 #pragma code_seg(".text$009DA84F")
 uint32_t cWinMgr120_009DA84F::Pump(uint32_t a1, cWmRun120_009DA84F *a2, uint32_t a3, uint32_t a4)
 {
-    uint32_t local_c = Fn9DA71A_009DA84F(0xF);
+    uint32_t loc_c = Fn9DA71A_009DA84F(0xF);
     bool flag = true;
     uint32_t counter = 0;
     uint32_t result = a3;
@@ -121,7 +121,7 @@ uint32_t cWinMgr120_009DA84F::Pump(uint32_t a1, cWmRun120_009DA84F *a2, uint32_t
                 flag = false;
                 break;
             }
-            if (msg.message == local_c)
+            if (msg.message == loc_c)
             {
                 if (msg.wParam == a1)
                 {

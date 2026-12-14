@@ -3,18 +3,18 @@ typedef unsigned char undefined; typedef unsigned char undefined1; typedef unsig
 typedef unsigned int undefined4; typedef unsigned long long undefined8; typedef unsigned long long ulonglong; typedef long long longlong;
 typedef unsigned int uint32_t; typedef int int32_t;
 typedef int code(...); typedef double float10;
-int  FUN_007de140(int param_1, int param_2, undefined4 param_3);
-void  FUN_007de170(int param_1, int param_2);
-void  FUN_007de1b0(int param_1, int param_2);
+int  FUN_007de140(int arg1, int arg2, undefined4 arg3);
+void  FUN_007de170(int arg1, int arg2);
+void  FUN_007de1b0(int arg1, int arg2);
 int FUN_007de1f0(...);
 int FUN_007de320(...);
 int FUN_007de470(...);
-undefined4 *  FUN_007de5c0(int param_1, int param_2, undefined4 *param_3);
-undefined4 *  FUN_007de660(int param_1, int param_2, undefined4 *param_3);
-void  FUN_007de710(undefined4 *param_1, undefined4 *param_2, undefined4 *param_3);
-void  FUN_007de790(undefined4 *param_1, undefined4 *param_2, undefined4 *param_3);
-undefined4 *  FUN_007de810(undefined4 *param_1, int param_2, undefined4 *param_3);
-undefined4 *  FUN_007de8b0(undefined4 *param_1, int param_2, undefined4 *param_3);
+undefined4 *  FUN_007de5c0(int arg1, int arg2, undefined4 *arg3);
+undefined4 *  FUN_007de660(int arg1, int arg2, undefined4 *arg3);
+void  FUN_007de710(undefined4 *arg1, undefined4 *arg2, undefined4 *arg3);
+void  FUN_007de790(undefined4 *arg1, undefined4 *arg2, undefined4 *arg3);
+undefined4 *  FUN_007de810(undefined4 *arg1, int arg2, undefined4 *arg3);
+undefined4 *  FUN_007de8b0(undefined4 *arg1, int arg2, undefined4 *arg3);
 int FUN_007de960(...);
 int FUN_007de9f0(...);
 int FUN_007dea00(...);
@@ -94,37 +94,37 @@ extern undefined DAT_00b4e3b8;
 extern undefined PTR_FUN_00abb6a8;
 extern undefined PTR_FUN_00abb6c0;
 
-int  FUN_007de140(int param_1, int param_2, undefined4 param_3);
-undefined4 *  FUN_007de5c0(int param_1, int param_2, undefined4 *param_3);
-undefined4 *  FUN_007de660(int param_1, int param_2, undefined4 *param_3);
-void  FUN_007de710(undefined4 *param_1, undefined4 *param_2, undefined4 *param_3);
-void  FUN_007de790(undefined4 *param_1, undefined4 *param_2, undefined4 *param_3);
-undefined4 *  FUN_007de810(undefined4 *param_1, int param_2, undefined4 *param_3);
-undefined4 *  FUN_007de8b0(undefined4 *param_1, int param_2, undefined4 *param_3);
+int  FUN_007de140(int arg1, int arg2, undefined4 arg3);
+undefined4 *  FUN_007de5c0(int arg1, int arg2, undefined4 *arg3);
+undefined4 *  FUN_007de660(int arg1, int arg2, undefined4 *arg3);
+void  FUN_007de710(undefined4 *arg1, undefined4 *arg2, undefined4 *arg3);
+void  FUN_007de790(undefined4 *arg1, undefined4 *arg2, undefined4 *arg3);
+undefined4 *  FUN_007de810(undefined4 *arg1, int arg2, undefined4 *arg3);
+undefined4 *  FUN_007de8b0(undefined4 *arg1, int arg2, undefined4 *arg3);
 
 #pragma code_seg(".text$007DE170")
-void  FUN_007de170(int param_1, int param_2)
+void  FUN_007de170(int arg1, int arg2)
 {
-  for (; param_1 != param_2; param_1 = param_1 + 0x20) {
-    if (*(int *)(param_1 + 0x10) != 0) {
-      FUN_0090cf63(*(int *)(param_1 + 0x10));
+  for (; arg1 != arg2; arg1 = arg1 + 0x20) {
+    if (*(int *)(arg1 + 0x10) != 0) {
+      FUN_0090cf63(*(int *)(arg1 + 0x10));
     }
-    if (*(int *)(param_1 + 4) != 0) {
-      FUN_0090cf63(*(int *)(param_1 + 4));
+    if (*(int *)(arg1 + 4) != 0) {
+      FUN_0090cf63(*(int *)(arg1 + 4));
     }
   }
   return;
 }
 
 #pragma code_seg(".text$007DE1B0")
-void  FUN_007de1b0(int param_1, int param_2)
+void  FUN_007de1b0(int arg1, int arg2)
 {
-  for (; param_1 != param_2; param_1 = param_1 + 0x28) {
-    if (*(int *)(param_1 + 0x10) != 0) {
-      FUN_0090cf63(*(int *)(param_1 + 0x10));
+  for (; arg1 != arg2; arg1 = arg1 + 0x28) {
+    if (*(int *)(arg1 + 0x10) != 0) {
+      FUN_0090cf63(*(int *)(arg1 + 0x10));
     }
-    if (*(int *)(param_1 + 4) != 0) {
-      FUN_0090cf63(*(int *)(param_1 + 4));
+    if (*(int *)(arg1 + 4) != 0) {
+      FUN_0090cf63(*(int *)(arg1 + 4));
     }
   }
   return;

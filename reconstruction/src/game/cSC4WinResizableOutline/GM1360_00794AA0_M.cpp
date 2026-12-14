@@ -159,15 +159,15 @@ typedef unsigned char undefined; typedef unsigned char undefined1; typedef unsig
 typedef unsigned int undefined4; typedef unsigned long long undefined8; typedef unsigned long long ulonglong; typedef long long longlong;
 typedef unsigned int uint32_t; typedef int int32_t;
 typedef int code(...); typedef double float10;
-undefined4 __fastcall FUN_007940e0(undefined4 param_1, int _edx, byte param_2);
+undefined4 __fastcall FUN_007940e0(undefined4 arg1, int _edx, byte arg2);
 int  FUN_007941c0();
-void __fastcall FUN_007941f0(int param_1);
-undefined4 __fastcall FUN_00794220(int *param_1);
-void __fastcall FUN_00794260(int *param_1, int _edx, undefined1 param_2, undefined1 param_3);
-void __fastcall FUN_007942f0(int *param_1, int _edx, undefined4 param_2, undefined4 param_3, undefined4 param_4);
-undefined4 __fastcall FUN_00794360(int param_1, int _edx, undefined4 param_2, undefined4 param_3);
+void __fastcall FUN_007941f0(int arg1);
+undefined4 __fastcall FUN_00794220(int *arg1);
+void __fastcall FUN_00794260(int *arg1, int _edx, undefined1 arg2, undefined1 arg3);
+void __fastcall FUN_007942f0(int *arg1, int _edx, undefined4 arg2, undefined4 arg3, undefined4 arg4);
+undefined4 __fastcall FUN_00794360(int arg1, int _edx, undefined4 arg2, undefined4 arg3);
 undefined1  FUN_00794390();
-undefined4 __fastcall FUN_007943b0(int *param_1);
+undefined4 __fastcall FUN_007943b0(int *arg1);
 int FUN_00794490(...);
 void  FUN_007945da();
 void  FUN_007945e6();
@@ -177,16 +177,16 @@ void  FUN_0079460a();
 void  FUN_00794616();
 void  FUN_00794622();
 void  FUN_0079462e();
-void __fastcall FUN_00794700(int param_1, int _edx, int *param_2);
-undefined4 __fastcall FUN_00794760(int *param_1, int _edx, int param_2, int param_3);
-/* WARNING: Type propagation algorithm not settling */ undefined4 __fastcall FUN_007947d0(int *param_1, int _edx, int param_2, int param_3);
-/* WARNING: Removing unreachable block (ram,0x00794a75) */ undefined4 __fastcall FUN_00794a20(int param_1);
-char __fastcall FUN_00794aa0(int *param_1);
+void __fastcall FUN_00794700(int arg1, int _edx, int *arg2);
+undefined4 __fastcall FUN_00794760(int *arg1, int _edx, int arg2, int arg3);
+/* WARNING: Type propagation algorithm not settling */ undefined4 __fastcall FUN_007947d0(int *arg1, int _edx, int arg2, int arg3);
+/* WARNING: Removing unreachable block (ram,0x00794a75) */ undefined4 __fastcall FUN_00794a20(int arg1);
+char __fastcall FUN_00794aa0(int *arg1);
 int FUN_00794da0(...);
 int FUN_00794ed0(...);
 int FUN_00795020(...);
 int FUN_007950e0(...);
-void __fastcall FUN_00795100(int param_1, int _edx, undefined4 param_2, char param_3);
+void __fastcall FUN_00795100(int arg1, int _edx, undefined4 arg2, char arg3);
 int FUN_00795180(...);
 int FUN_007954f0(...);
 int FUN_00795a00(...);
@@ -200,25 +200,25 @@ int FUN_007976e0(...);
 int FUN_00797b00(...);
 undefined4  FUN_00797bb0();
 int FUN_00797bc0(...);
-void __fastcall FUN_00797c20(int param_1, int _edx, double param_2);
+void __fastcall FUN_00797c20(int arg1, int _edx, double arg2);
 int FUN_00797ca0(...);
 int FUN_00797cb0(...);
-undefined4 __fastcall FUN_00797cc0(int *param_1);
-void __fastcall FUN_00797e10(int param_1, int _edx, int *param_2);
+undefined4 __fastcall FUN_00797cc0(int *arg1);
+void __fastcall FUN_00797e10(int arg1, int _edx, int *arg2);
 int FUN_00797e60(...);
 int FUN_00797ec0(...);
 int  FUN_00797f20();
 int FUN_00797f50(...);
-void __fastcall FUN_00797f80(int param_1, int _edx, undefined4 param_2);
-int __fastcall FUN_00797fd0(int param_1);
-void __fastcall FUN_00797fe0(int param_1, int _edx, undefined4 param_2);
-int __fastcall FUN_00798030(int param_1);
-int __fastcall FUN_00798040(int param_1);
-int __fastcall FUN_00798050(int param_1);
-int __fastcall FUN_00798060(int param_1);
-undefined4 __fastcall FUN_00798070(int *param_1, int _edx, int *param_2);
-void __fastcall FUN_00798090(int *param_1, int _edx, int *param_2, int *param_3);
-undefined4 __fastcall FUN_00798220(int param_1);
+void __fastcall FUN_00797f80(int arg1, int _edx, undefined4 arg2);
+int __fastcall FUN_00797fd0(int arg1);
+void __fastcall FUN_00797fe0(int arg1, int _edx, undefined4 arg2);
+int __fastcall FUN_00798030(int arg1);
+int __fastcall FUN_00798040(int arg1);
+int __fastcall FUN_00798050(int arg1);
+int __fastcall FUN_00798060(int arg1);
+undefined4 __fastcall FUN_00798070(int *arg1, int _edx, int *arg2);
+void __fastcall FUN_00798090(int *arg1, int _edx, int *arg2, int *arg3);
+undefined4 __fastcall FUN_00798220(int arg1);
 int FUN_00407fa0(...);
 int FUN_00408420(...);
 int FUN_00408480(...);
@@ -325,56 +325,56 @@ int __fastcall FUN_0099bc31(int *self);
 int __fastcall FUN_0099c2c3(int *self);
 int __fastcall FUN_0099bf14(int *self);
 #pragma code_seg(".text$00794AA0")
-char __fastcall FUN_00794aa0(int *param_1)
+char __fastcall FUN_00794aa0(int *arg1)
 {
 
 
-  char cVar1;
-  int iVar2;
-  int *piVar3;
-  undefined4 uVar4;
-  undefined4 uVar5;
-  undefined4 uVar6;
-  undefined4 uVar7;
-  undefined4 uVar8;
+  char c1;
+  int i2;
+  int *pi3;
+  undefined4 u4;
+  undefined4 u5;
+  undefined4 u6;
+  undefined4 u7;
+  undefined4 u8;
   int iStack_14;
   
-  if ((char)FUN_0099bc31(param_1)) return 1;
+  if ((char)FUN_0099bc31(arg1)) return 1;
   {
-    cVar1 = VC1(param_1,67,0x10000);
-    if (cVar1 != '\0') {
-      VC2(param_1,68,0x20000,1);
-      VC2(param_1,68,0x40000,1);
+    c1 = VC1(arg1,67,0x10000);
+    if (c1 != '\0') {
+      VC2(arg1,68,0x20000,1);
+      VC2(arg1,68,0x40000,1);
     }
-    FUN_0099c2c3(param_1);
-    if (param_1[0x38] == -0xff) {
-      iVar2 = VC3(param_1,108,0,0,0);
-      param_1[0x38] = iVar2;
+    FUN_0099c2c3(arg1);
+    if (arg1[0x38] == -0xff) {
+      i2 = VC3(arg1,108,0,0,0);
+      arg1[0x38] = i2;
     }
-    if (param_1[0x39] == -0xff) {
-      iVar2 = VC3(param_1,108,0xff,0xff,0xff);
-      param_1[0x39] = iVar2;
+    if (arg1[0x39] == -0xff) {
+      i2 = VC3(arg1,108,0xff,0xff,0xff);
+      arg1[0x39] = i2;
     }
-    if (param_1[0x3a] == -0xff) {
-      iVar2 = VC3(param_1,108,200,0,0);
-      param_1[0x3a] = iVar2;
+    if (arg1[0x3a] == -0xff) {
+      i2 = VC3(arg1,108,200,0,0);
+      arg1[0x3a] = i2;
     }
-    if (param_1[0x3e] == 0) {
+    if (arg1[0x3e] == 0) {
       S79 fn;
-      piVar3 = (int *)FUN_00913d22();
+      pi3 = (int *)FUN_00913d22();
 
-      iVar2 = VC5(piVar3,11,fn.FUN_00408480("Arial MT"),0,0xe,0,1);
-      param_1[0x3e] = iVar2;
+      i2 = VC5(pi3,11,fn.FUN_00408480("Arial MT"),0,0xe,0,1);
+      arg1[0x3e] = i2;
       fn.vt = &PTR_FUN_00a80810;
       if (fn.b != 0) {
         FUN_0090cf63(fn.b);
       }
     }
-    if (*(char *)((int)param_1 + 0xd9) != '\0') {
-      VC1(param_1,85,VC2(FUN_0099bf14(param_1),9,0x11,0));
+    if (*(char *)((int)arg1 + 0xd9) != '\0') {
+      VC1(arg1,85,VC2(FUN_0099bf14(arg1),9,0x11,0));
       return 1;
     }
-    VC2(param_1,85,0,0);
+    VC2(arg1,85,0,0);
   }
   return 1;
 }

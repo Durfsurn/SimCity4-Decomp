@@ -162,4 +162,3 @@ struct CastX { void *at(const unsigned *idx); };
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/o1/cGZWinMgrBase/D37_SvcBase.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cGZWinMgrBase/D37_SvcBase.cpp)

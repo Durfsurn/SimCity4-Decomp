@@ -182,4 +182,3 @@ void C4A_004A65A0::Delete()
 
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4Region/GM1438_004A65A0_MU.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4Region/GM1438_004A65A0_MU.cpp)

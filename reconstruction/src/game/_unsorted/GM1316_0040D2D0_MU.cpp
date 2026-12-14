@@ -19,13 +19,13 @@ struct D1316_0040D2D0_0040D2D0 : VO3D_1316_0040D2D0_0040D2D0, I2_1316_0040D2D0_0
     ~D1316_0040D2D0_0040D2D0() { f24 = RP_1316_0040D2D0_0040D2D0(); }
 };
 #pragma code_seg(".text$0040D2D0")
-D1316_0040D2D0_0040D2D0 * __fastcall FUN_0040d2d0_0040D2D0(D1316_0040D2D0_0040D2D0 *param_1, int _edx, unsigned char param_2)
+D1316_0040D2D0_0040D2D0 * __fastcall FUN_0040d2d0_0040D2D0(D1316_0040D2D0_0040D2D0 *arg1, int _edx, unsigned char arg2)
 {
-    param_1->D1316_0040D2D0_0040D2D0::~D1316_0040D2D0_0040D2D0();
-    if ((param_2 & 1) != 0) {
-        FUN_005e5620_0040D2D0(param_1);
+    arg1->D1316_0040D2D0_0040D2D0::~D1316_0040D2D0_0040D2D0();
+    if ((arg2 & 1) != 0) {
+        FUN_005e5620_0040D2D0(arg1);
     }
-    return param_1;
+    return arg1;
 }
 #pragma code_seg()
 

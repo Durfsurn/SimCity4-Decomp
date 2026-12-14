@@ -157,7 +157,6 @@ typedef unsigned char uchar; typedef signed char sbyte; typedef unsigned int uin
 typedef int code(...); typedef long double float10; typedef unsigned short wchar16; typedef int bool32;
 typedef unsigned int dword; typedef unsigned short word; typedef unsigned int uint32_t; typedef int int32_t;
  typedef unsigned short wchar_t; typedef unsigned int size_t; extern uint ExceptionList;
-#define halt_baddata() do{}while(0)
 #define swi(x) ((code*)0)
 #define SQRT(x) (x)
 #define ROUND(x) ((longlong)(x))
@@ -166,35 +165,27 @@ typedef unsigned int dword; typedef unsigned short word; typedef unsigned int ui
 #define UNLOCK() do{}while(0)
 #define in(x) 0
 #define out(x,y) do{}while(0)
-#define CONCAT11(a,b) ((ushort)(((ulonglong)(a)<<8)|((ulonglong)(b)&0xffULL)))
 #define SUB11(x,o) ((uchar)((ulonglong)(x)>>(8*(o))))
 #define ZEXT11(x) ((uchar)(x))
 #define SEXT11(x) ((sbyte)(x))
-#define CONCAT12(a,b) ((uint)(((ulonglong)(a)<<16)|((ulonglong)(b)&0xffffULL)))
 #define SUB12(x,o) ((ushort)((ulonglong)(x)>>(8*(o))))
 #define ZEXT12(x) ((ushort)(x))
 #define SEXT12(x) ((short)(x))
-#define CONCAT13(a,b) ((uint)(((ulonglong)(a)<<24)|((ulonglong)(b)&0xffffffULL)))
 #define SUB13(x,o) ((uint)((ulonglong)(x)>>(8*(o))))
 #define ZEXT13(x) ((uint)(x))
 #define SEXT13(x) ((int)(x))
-#define CONCAT14(a,b) ((ulonglong)(((ulonglong)(a)<<32)|((ulonglong)(b)&0xffffffffULL)))
 #define SUB14(x,o) ((uint)((ulonglong)(x)>>(8*(o))))
 #define ZEXT14(x) ((uint)(x))
 #define SEXT14(x) ((int)(x))
-#define CONCAT15(a,b) ((ulonglong)(((ulonglong)(a)<<40)|((ulonglong)(b)&0xffffffffffULL)))
 #define SUB15(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT15(x) ((ulonglong)(x))
 #define SEXT15(x) ((longlong)(x))
-#define CONCAT16(a,b) ((ulonglong)(((ulonglong)(a)<<48)|((ulonglong)(b)&0xffffffffffffULL)))
 #define SUB16(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT16(x) ((ulonglong)(x))
 #define SEXT16(x) ((longlong)(x))
-#define CONCAT17(a,b) ((ulonglong)(((ulonglong)(a)<<56)|((ulonglong)(b)&0xffffffffffffffULL)))
 #define SUB17(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT17(x) ((ulonglong)(x))
 #define SEXT17(x) ((longlong)(x))
-#define CONCAT18(a,b) ((ulonglong)(((ulonglong)(a)<<64)|((ulonglong)(b)&0xffffffffffffffffULL)))
 #define SUB18(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT18(x) ((ulonglong)(x))
 #define SEXT18(x) ((longlong)(x))
@@ -202,35 +193,27 @@ typedef unsigned int dword; typedef unsigned short word; typedef unsigned int ui
 #define SCARRY1(a,b) (0)
 #define SBORROW1(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT21(a,b) ((uint)(((ulonglong)(a)<<8)|((ulonglong)(b)&0xffULL)))
 #define SUB21(x,o) ((uchar)((ulonglong)(x)>>(8*(o))))
 #define ZEXT21(x) ((uchar)(x))
 #define SEXT21(x) ((sbyte)(x))
-#define CONCAT22(a,b) ((uint)(((ulonglong)(a)<<16)|((ulonglong)(b)&0xffffULL)))
 #define SUB22(x,o) ((ushort)((ulonglong)(x)>>(8*(o))))
 #define ZEXT22(x) ((ushort)(x))
 #define SEXT22(x) ((short)(x))
-#define CONCAT23(a,b) ((ulonglong)(((ulonglong)(a)<<24)|((ulonglong)(b)&0xffffffULL)))
 #define SUB23(x,o) ((uint)((ulonglong)(x)>>(8*(o))))
 #define ZEXT23(x) ((uint)(x))
 #define SEXT23(x) ((int)(x))
-#define CONCAT24(a,b) ((ulonglong)(((ulonglong)(a)<<32)|((ulonglong)(b)&0xffffffffULL)))
 #define SUB24(x,o) ((uint)((ulonglong)(x)>>(8*(o))))
 #define ZEXT24(x) ((uint)(x))
 #define SEXT24(x) ((int)(x))
-#define CONCAT25(a,b) ((ulonglong)(((ulonglong)(a)<<40)|((ulonglong)(b)&0xffffffffffULL)))
 #define SUB25(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT25(x) ((ulonglong)(x))
 #define SEXT25(x) ((longlong)(x))
-#define CONCAT26(a,b) ((ulonglong)(((ulonglong)(a)<<48)|((ulonglong)(b)&0xffffffffffffULL)))
 #define SUB26(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT26(x) ((ulonglong)(x))
 #define SEXT26(x) ((longlong)(x))
-#define CONCAT27(a,b) ((ulonglong)(((ulonglong)(a)<<56)|((ulonglong)(b)&0xffffffffffffffULL)))
 #define SUB27(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT27(x) ((ulonglong)(x))
 #define SEXT27(x) ((longlong)(x))
-#define CONCAT28(a,b) ((float10)(((ulonglong)(a)<<64)|((ulonglong)(b)&0xffffffffffffffffULL)))
 #define SUB28(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT28(x) ((ulonglong)(x))
 #define SEXT28(x) ((longlong)(x))
@@ -238,35 +221,27 @@ typedef unsigned int dword; typedef unsigned short word; typedef unsigned int ui
 #define SCARRY2(a,b) (0)
 #define SBORROW2(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT31(a,b) ((uint)(((ulonglong)(a)<<8)|((ulonglong)(b)&0xffULL)))
 #define SUB31(x,o) ((uchar)((ulonglong)(x)>>(8*(o))))
 #define ZEXT31(x) ((uchar)(x))
 #define SEXT31(x) ((sbyte)(x))
-#define CONCAT32(a,b) ((ulonglong)(((ulonglong)(a)<<16)|((ulonglong)(b)&0xffffULL)))
 #define SUB32(x,o) ((ushort)((ulonglong)(x)>>(8*(o))))
 #define ZEXT32(x) ((ushort)(x))
 #define SEXT32(x) ((short)(x))
-#define CONCAT33(a,b) ((ulonglong)(((ulonglong)(a)<<24)|((ulonglong)(b)&0xffffffULL)))
 #define SUB33(x,o) ((uint)((ulonglong)(x)>>(8*(o))))
 #define ZEXT33(x) ((uint)(x))
 #define SEXT33(x) ((int)(x))
-#define CONCAT34(a,b) ((ulonglong)(((ulonglong)(a)<<32)|((ulonglong)(b)&0xffffffffULL)))
 #define SUB34(x,o) ((uint)((ulonglong)(x)>>(8*(o))))
 #define ZEXT34(x) ((uint)(x))
 #define SEXT34(x) ((int)(x))
-#define CONCAT35(a,b) ((ulonglong)(((ulonglong)(a)<<40)|((ulonglong)(b)&0xffffffffffULL)))
 #define SUB35(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT35(x) ((ulonglong)(x))
 #define SEXT35(x) ((longlong)(x))
-#define CONCAT36(a,b) ((ulonglong)(((ulonglong)(a)<<48)|((ulonglong)(b)&0xffffffffffffULL)))
 #define SUB36(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT36(x) ((ulonglong)(x))
 #define SEXT36(x) ((longlong)(x))
-#define CONCAT37(a,b) ((float10)(((ulonglong)(a)<<56)|((ulonglong)(b)&0xffffffffffffffULL)))
 #define SUB37(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT37(x) ((ulonglong)(x))
 #define SEXT37(x) ((longlong)(x))
-#define CONCAT38(a,b) ((ulonglong)(((ulonglong)(a)<<64)|((ulonglong)(b)&0xffffffffffffffffULL)))
 #define SUB38(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT38(x) ((ulonglong)(x))
 #define SEXT38(x) ((longlong)(x))
@@ -274,35 +249,27 @@ typedef unsigned int dword; typedef unsigned short word; typedef unsigned int ui
 #define SCARRY3(a,b) (0)
 #define SBORROW3(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT41(a,b) ((ulonglong)(((ulonglong)(a)<<8)|((ulonglong)(b)&0xffULL)))
 #define SUB41(x,o) ((uchar)((ulonglong)(x)>>(8*(o))))
 #define ZEXT41(x) ((uchar)(x))
 #define SEXT41(x) ((sbyte)(x))
-#define CONCAT42(a,b) ((ulonglong)(((ulonglong)(a)<<16)|((ulonglong)(b)&0xffffULL)))
 #define SUB42(x,o) ((ushort)((ulonglong)(x)>>(8*(o))))
 #define ZEXT42(x) ((ushort)(x))
 #define SEXT42(x) ((short)(x))
-#define CONCAT43(a,b) ((ulonglong)(((ulonglong)(a)<<24)|((ulonglong)(b)&0xffffffULL)))
 #define SUB43(x,o) ((uint)((ulonglong)(x)>>(8*(o))))
 #define ZEXT43(x) ((uint)(x))
 #define SEXT43(x) ((int)(x))
-#define CONCAT44(a,b) ((ulonglong)(((ulonglong)(a)<<32)|((ulonglong)(b)&0xffffffffULL)))
 #define SUB44(x,o) ((uint)((ulonglong)(x)>>(8*(o))))
 #define ZEXT44(x) ((uint)(x))
 #define SEXT44(x) ((int)(x))
-#define CONCAT45(a,b) ((ulonglong)(((ulonglong)(a)<<40)|((ulonglong)(b)&0xffffffffffULL)))
 #define SUB45(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT45(x) ((ulonglong)(x))
 #define SEXT45(x) ((longlong)(x))
-#define CONCAT46(a,b) ((float10)(((ulonglong)(a)<<48)|((ulonglong)(b)&0xffffffffffffULL)))
 #define SUB46(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT46(x) ((ulonglong)(x))
 #define SEXT46(x) ((longlong)(x))
-#define CONCAT47(a,b) ((ulonglong)(((ulonglong)(a)<<56)|((ulonglong)(b)&0xffffffffffffffULL)))
 #define SUB47(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT47(x) ((ulonglong)(x))
 #define SEXT47(x) ((longlong)(x))
-#define CONCAT48(a,b) ((ulonglong)(((ulonglong)(a)<<64)|((ulonglong)(b)&0xffffffffffffffffULL)))
 #define SUB48(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT48(x) ((ulonglong)(x))
 #define SEXT48(x) ((longlong)(x))
@@ -310,35 +277,27 @@ typedef unsigned int dword; typedef unsigned short word; typedef unsigned int ui
 #define SCARRY4(a,b) (0)
 #define SBORROW4(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT51(a,b) ((ulonglong)(((ulonglong)(a)<<8)|((ulonglong)(b)&0xffULL)))
 #define SUB51(x,o) ((uchar)((ulonglong)(x)>>(8*(o))))
 #define ZEXT51(x) ((uchar)(x))
 #define SEXT51(x) ((sbyte)(x))
-#define CONCAT52(a,b) ((ulonglong)(((ulonglong)(a)<<16)|((ulonglong)(b)&0xffffULL)))
 #define SUB52(x,o) ((ushort)((ulonglong)(x)>>(8*(o))))
 #define ZEXT52(x) ((ushort)(x))
 #define SEXT52(x) ((short)(x))
-#define CONCAT53(a,b) ((ulonglong)(((ulonglong)(a)<<24)|((ulonglong)(b)&0xffffffULL)))
 #define SUB53(x,o) ((uint)((ulonglong)(x)>>(8*(o))))
 #define ZEXT53(x) ((uint)(x))
 #define SEXT53(x) ((int)(x))
-#define CONCAT54(a,b) ((ulonglong)(((ulonglong)(a)<<32)|((ulonglong)(b)&0xffffffffULL)))
 #define SUB54(x,o) ((uint)((ulonglong)(x)>>(8*(o))))
 #define ZEXT54(x) ((uint)(x))
 #define SEXT54(x) ((int)(x))
-#define CONCAT55(a,b) ((float10)(((ulonglong)(a)<<40)|((ulonglong)(b)&0xffffffffffULL)))
 #define SUB55(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT55(x) ((ulonglong)(x))
 #define SEXT55(x) ((longlong)(x))
-#define CONCAT56(a,b) ((ulonglong)(((ulonglong)(a)<<48)|((ulonglong)(b)&0xffffffffffffULL)))
 #define SUB56(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT56(x) ((ulonglong)(x))
 #define SEXT56(x) ((longlong)(x))
-#define CONCAT57(a,b) ((ulonglong)(((ulonglong)(a)<<56)|((ulonglong)(b)&0xffffffffffffffULL)))
 #define SUB57(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT57(x) ((ulonglong)(x))
 #define SEXT57(x) ((longlong)(x))
-#define CONCAT58(a,b) ((ulonglong)(((ulonglong)(a)<<64)|((ulonglong)(b)&0xffffffffffffffffULL)))
 #define SUB58(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT58(x) ((ulonglong)(x))
 #define SEXT58(x) ((longlong)(x))
@@ -346,35 +305,27 @@ typedef unsigned int dword; typedef unsigned short word; typedef unsigned int ui
 #define SCARRY5(a,b) (0)
 #define SBORROW5(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT61(a,b) ((ulonglong)(((ulonglong)(a)<<8)|((ulonglong)(b)&0xffULL)))
 #define SUB61(x,o) ((uchar)((ulonglong)(x)>>(8*(o))))
 #define ZEXT61(x) ((uchar)(x))
 #define SEXT61(x) ((sbyte)(x))
-#define CONCAT62(a,b) ((ulonglong)(((ulonglong)(a)<<16)|((ulonglong)(b)&0xffffULL)))
 #define SUB62(x,o) ((ushort)((ulonglong)(x)>>(8*(o))))
 #define ZEXT62(x) ((ushort)(x))
 #define SEXT62(x) ((short)(x))
-#define CONCAT63(a,b) ((ulonglong)(((ulonglong)(a)<<24)|((ulonglong)(b)&0xffffffULL)))
 #define SUB63(x,o) ((uint)((ulonglong)(x)>>(8*(o))))
 #define ZEXT63(x) ((uint)(x))
 #define SEXT63(x) ((int)(x))
-#define CONCAT64(a,b) ((float10)(((ulonglong)(a)<<32)|((ulonglong)(b)&0xffffffffULL)))
 #define SUB64(x,o) ((uint)((ulonglong)(x)>>(8*(o))))
 #define ZEXT64(x) ((uint)(x))
 #define SEXT64(x) ((int)(x))
-#define CONCAT65(a,b) ((ulonglong)(((ulonglong)(a)<<40)|((ulonglong)(b)&0xffffffffffULL)))
 #define SUB65(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT65(x) ((ulonglong)(x))
 #define SEXT65(x) ((longlong)(x))
-#define CONCAT66(a,b) ((ulonglong)(((ulonglong)(a)<<48)|((ulonglong)(b)&0xffffffffffffULL)))
 #define SUB66(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT66(x) ((ulonglong)(x))
 #define SEXT66(x) ((longlong)(x))
-#define CONCAT67(a,b) ((ulonglong)(((ulonglong)(a)<<56)|((ulonglong)(b)&0xffffffffffffffULL)))
 #define SUB67(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT67(x) ((ulonglong)(x))
 #define SEXT67(x) ((longlong)(x))
-#define CONCAT68(a,b) ((ulonglong)(((ulonglong)(a)<<64)|((ulonglong)(b)&0xffffffffffffffffULL)))
 #define SUB68(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT68(x) ((ulonglong)(x))
 #define SEXT68(x) ((longlong)(x))
@@ -382,35 +333,27 @@ typedef unsigned int dword; typedef unsigned short word; typedef unsigned int ui
 #define SCARRY6(a,b) (0)
 #define SBORROW6(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT71(a,b) ((ulonglong)(((ulonglong)(a)<<8)|((ulonglong)(b)&0xffULL)))
 #define SUB71(x,o) ((uchar)((ulonglong)(x)>>(8*(o))))
 #define ZEXT71(x) ((uchar)(x))
 #define SEXT71(x) ((sbyte)(x))
-#define CONCAT72(a,b) ((ulonglong)(((ulonglong)(a)<<16)|((ulonglong)(b)&0xffffULL)))
 #define SUB72(x,o) ((ushort)((ulonglong)(x)>>(8*(o))))
 #define ZEXT72(x) ((ushort)(x))
 #define SEXT72(x) ((short)(x))
-#define CONCAT73(a,b) ((float10)(((ulonglong)(a)<<24)|((ulonglong)(b)&0xffffffULL)))
 #define SUB73(x,o) ((uint)((ulonglong)(x)>>(8*(o))))
 #define ZEXT73(x) ((uint)(x))
 #define SEXT73(x) ((int)(x))
-#define CONCAT74(a,b) ((ulonglong)(((ulonglong)(a)<<32)|((ulonglong)(b)&0xffffffffULL)))
 #define SUB74(x,o) ((uint)((ulonglong)(x)>>(8*(o))))
 #define ZEXT74(x) ((uint)(x))
 #define SEXT74(x) ((int)(x))
-#define CONCAT75(a,b) ((ulonglong)(((ulonglong)(a)<<40)|((ulonglong)(b)&0xffffffffffULL)))
 #define SUB75(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT75(x) ((ulonglong)(x))
 #define SEXT75(x) ((longlong)(x))
-#define CONCAT76(a,b) ((ulonglong)(((ulonglong)(a)<<48)|((ulonglong)(b)&0xffffffffffffULL)))
 #define SUB76(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT76(x) ((ulonglong)(x))
 #define SEXT76(x) ((longlong)(x))
-#define CONCAT77(a,b) ((ulonglong)(((ulonglong)(a)<<56)|((ulonglong)(b)&0xffffffffffffffULL)))
 #define SUB77(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT77(x) ((ulonglong)(x))
 #define SEXT77(x) ((longlong)(x))
-#define CONCAT78(a,b) ((ulonglong)(((ulonglong)(a)<<64)|((ulonglong)(b)&0xffffffffffffffffULL)))
 #define SUB78(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT78(x) ((ulonglong)(x))
 #define SEXT78(x) ((longlong)(x))
@@ -418,35 +361,27 @@ typedef unsigned int dword; typedef unsigned short word; typedef unsigned int ui
 #define SCARRY7(a,b) (0)
 #define SBORROW7(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT81(a,b) ((ulonglong)(((ulonglong)(a)<<8)|((ulonglong)(b)&0xffULL)))
 #define SUB81(x,o) ((uchar)((ulonglong)(x)>>(8*(o))))
 #define ZEXT81(x) ((uchar)(x))
 #define SEXT81(x) ((sbyte)(x))
-#define CONCAT82(a,b) ((float10)(((ulonglong)(a)<<16)|((ulonglong)(b)&0xffffULL)))
 #define SUB82(x,o) ((ushort)((ulonglong)(x)>>(8*(o))))
 #define ZEXT82(x) ((ushort)(x))
 #define SEXT82(x) ((short)(x))
-#define CONCAT83(a,b) ((ulonglong)(((ulonglong)(a)<<24)|((ulonglong)(b)&0xffffffULL)))
 #define SUB83(x,o) ((uint)((ulonglong)(x)>>(8*(o))))
 #define ZEXT83(x) ((uint)(x))
 #define SEXT83(x) ((int)(x))
-#define CONCAT84(a,b) ((ulonglong)(((ulonglong)(a)<<32)|((ulonglong)(b)&0xffffffffULL)))
 #define SUB84(x,o) ((uint)((ulonglong)(x)>>(8*(o))))
 #define ZEXT84(x) ((uint)(x))
 #define SEXT84(x) ((int)(x))
-#define CONCAT85(a,b) ((ulonglong)(((ulonglong)(a)<<40)|((ulonglong)(b)&0xffffffffffULL)))
 #define SUB85(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT85(x) ((ulonglong)(x))
 #define SEXT85(x) ((longlong)(x))
-#define CONCAT86(a,b) ((ulonglong)(((ulonglong)(a)<<48)|((ulonglong)(b)&0xffffffffffffULL)))
 #define SUB86(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT86(x) ((ulonglong)(x))
 #define SEXT86(x) ((longlong)(x))
-#define CONCAT87(a,b) ((ulonglong)(((ulonglong)(a)<<56)|((ulonglong)(b)&0xffffffffffffffULL)))
 #define SUB87(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT87(x) ((ulonglong)(x))
 #define SEXT87(x) ((longlong)(x))
-#define CONCAT88(a,b) ((ulonglong)(((ulonglong)(a)<<64)|((ulonglong)(b)&0xffffffffffffffffULL)))
 #define SUB88(x,o) ((ulonglong)((ulonglong)(x)>>(8*(o))))
 #define ZEXT88(x) ((ulonglong)(x))
 #define SEXT88(x) ((longlong)(x))
@@ -454,39 +389,39 @@ typedef unsigned int dword; typedef unsigned short word; typedef unsigned int ui
 #define SCARRY8(a,b) (0)
 #define SBORROW8(a,b) (0)
 #define POPCOUNT(x) (0)
-void __fastcall FUN_004580e0(undefined4 *param_1, int _edx, undefined4 param_2);
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */ void  FUN_00458100(int param_1, int param_2);
+void __fastcall FUN_004580e0(undefined4 *arg1, int _edx, undefined4 arg2);
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */ void  FUN_00458100(int arg1, int arg2);
 undefined4  FUN_004584a0(...);
-void __fastcall FUN_00458880(int param_1);
-uint __fastcall FUN_00458b10(int param_1, int _edx, int *param_2);
-void __fastcall FUN_00458d10(int *param_1, int _edx, int param_2, undefined4 param_3);
-undefined4 * __fastcall FUN_00458e90(undefined4 *param_1);
+void __fastcall FUN_00458880(int arg1);
+uint __fastcall FUN_00458b10(int arg1, int _edx, int *arg2);
+void __fastcall FUN_00458d10(int *arg1, int _edx, int arg2, undefined4 arg3);
+undefined4 * __fastcall FUN_00458e90(undefined4 *arg1);
 void  FUN_00458f40(...);
-undefined4 * __fastcall FUN_00458f80(undefined4 *param_1, int _edx, byte param_2);
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */ undefined * __fastcall FUN_00459050(int param_1);
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */ undefined * __fastcall FUN_004590e0(int param_1);
-void __fastcall FUN_00459220(int param_1);
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */ undefined * __fastcall FUN_00459250(int param_1);
-void __fastcall FUN_00459b20(int param_1, int _edx, int *param_2, int param_3, int param_4);
-undefined4 * __fastcall FUN_00459e80(undefined4 *param_1, int _edx, int *param_2);
-undefined4 __fastcall FUN_0045a850(int param_1, int _edx, int *param_2);
-void __fastcall FUN_0045aa10(int param_1);
-undefined4 __fastcall FUN_0045b1d0(int param_1);
-void __fastcall FUN_0045bb20(int *param_1, int _edx, void *param_2, undefined1 *param_3, undefined4 param_4, undefined1 *param_5, char param_6);
-void __fastcall FUN_0045bbf0(int param_1, int _edx, undefined4 *param_2, uint param_3, undefined1 *param_4);
-undefined4 __fastcall FUN_0045bd20(int param_1);
-undefined4 __fastcall FUN_0045c1a0(int param_1, int _edx, int *param_2);
-void __fastcall FUN_0045c590(uint3 param_1, int _edx, undefined4 param_2);
-char __fastcall FUN_0045c5b0(int param_1, int _edx, int *param_2);
-undefined1 __fastcall FUN_0045cb10(int param_1, int _edx, int *param_2);
-undefined4 __fastcall FUN_0045d280(int *param_1, int _edx, int param_2, int *param_3);
-undefined4 * __fastcall FUN_0045d350(undefined4 *param_1, int _edx, byte param_2);
-undefined4 __fastcall FUN_0045d3b0(int param_1, int _edx, int *param_2);
+undefined4 * __fastcall FUN_00458f80(undefined4 *arg1, int _edx, byte arg2);
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */ undefined * __fastcall FUN_00459050(int arg1);
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */ undefined * __fastcall FUN_004590e0(int arg1);
+void __fastcall FUN_00459220(int arg1);
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */ undefined * __fastcall FUN_00459250(int arg1);
+void __fastcall FUN_00459b20(int arg1, int _edx, int *arg2, int arg3, int arg4);
+undefined4 * __fastcall FUN_00459e80(undefined4 *arg1, int _edx, int *arg2);
+undefined4 __fastcall FUN_0045a850(int arg1, int _edx, int *arg2);
+void __fastcall FUN_0045aa10(int arg1);
+undefined4 __fastcall FUN_0045b1d0(int arg1);
+void __fastcall FUN_0045bb20(int *arg1, int _edx, void *arg2, undefined1 *arg3, undefined4 arg4, undefined1 *arg5, char arg6);
+void __fastcall FUN_0045bbf0(int arg1, int _edx, undefined4 *arg2, uint arg3, undefined1 *arg4);
+undefined4 __fastcall FUN_0045bd20(int arg1);
+undefined4 __fastcall FUN_0045c1a0(int arg1, int _edx, int *arg2);
+void __fastcall FUN_0045c590(uint3 arg1, int _edx, undefined4 arg2);
+char __fastcall FUN_0045c5b0(int arg1, int _edx, int *arg2);
+undefined1 __fastcall FUN_0045cb10(int arg1, int _edx, int *arg2);
+undefined4 __fastcall FUN_0045d280(int *arg1, int _edx, int arg2, int *arg3);
+undefined4 * __fastcall FUN_0045d350(undefined4 *arg1, int _edx, byte arg2);
+undefined4 __fastcall FUN_0045d3b0(int arg1, int _edx, int *arg2);
 undefined4 *  FUN_0045d420(...);
-void __fastcall FUN_0045d4f0(int *param_1, int _edx, uint param_2);
-undefined4  FUN_0045d5e0(int *param_1);
+void __fastcall FUN_0045d4f0(int *arg1, int _edx, uint arg2);
+undefined4  FUN_0045d5e0(int *arg1);
 void  FUN_0045d690(...);
-void __fastcall FUN_0045ddb0(undefined4 *param_1);
+void __fastcall FUN_0045ddb0(undefined4 *arg1);
 uint FUN_00407fa0(...);
 uint FUN_00408420(...);
 uint FUN_00408480(...);
@@ -661,183 +596,183 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 #define VC5(o,n,a0,a1,a2,a3,a4) ((V5*)(o))->s##n((int)(a0),(int)(a1),(int)(a2),(int)(a3),(int)(a4))
 
 #pragma code_seg(".text$0045AA10")
-void __fastcall FUN_0045aa10(int param_1)
+void __fastcall FUN_0045aa10(int arg1)
 {
 
-  int *piVar1;
+  int *pi1;
   
-  piVar1 = (int *)FUN_0090ddf1();
-  if (*(int *)(param_1 + 0x158) == 0) {
-    VC3(piVar1,3,0x2990c1e5,0x8695664e,param_1 + 0x158);
+  pi1 = (int *)FUN_0090ddf1();
+  if (*(int *)(arg1 + 0x158) == 0) {
+    VC3(pi1,3,0x2990c1e5,0x8695664e,arg1 + 0x158);
   }
-  if (*(int *)(param_1 + 500) == 0) {
-    VC3(piVar1,3,0xe98f9525,0xc70bd37e,param_1 + 500);
+  if (*(int *)(arg1 + 500) == 0) {
+    VC3(pi1,3,0xe98f9525,0xc70bd37e,arg1 + 500);
   }
-  if (*(int *)(param_1 + 0x1f0) == 0) {
-    VC3(piVar1,3,0xb8da7db,0xab8da759,param_1 + 0x1f0);
+  if (*(int *)(arg1 + 0x1f0) == 0) {
+    VC3(pi1,3,0xb8da7db,0xab8da759,arg1 + 0x1f0);
   }
-  if (*(int *)(param_1 + 0x1fc) == 0) {
-    VC3(piVar1,3,0x49822f75,0xc97cf5cd,param_1 + 0x1fc);
+  if (*(int *)(arg1 + 0x1fc) == 0) {
+    VC3(pi1,3,0x49822f75,0xc97cf5cd,arg1 + 0x1fc);
   }
-  if (*(int *)(param_1 + 300) == 0) {
-    VC3(piVar1,3,0x98f964d,0xc6bb8334,(undefined4 *)(param_1 + 300));
-    VC2(*(int **)(param_1 + 300),5,*(undefined4 *)(param_1 + 0x100),*(undefined4 *)(param_1 + 0x104));
+  if (*(int *)(arg1 + 300) == 0) {
+    VC3(pi1,3,0x98f964d,0xc6bb8334,(undefined4 *)(arg1 + 300));
+    VC2(*(int **)(arg1 + 300),5,*(undefined4 *)(arg1 + 0x100),*(undefined4 *)(arg1 + 0x104));
   }
-  if (*(int *)(param_1 + 0x138) == 0) {
-    VC3(piVar1,3,0x498f9b01,0xe818ed2b,(undefined4 *)(param_1 + 0x138));
+  if (*(int *)(arg1 + 0x138) == 0) {
+    VC3(pi1,3,0x498f9b01,0xe818ed2b,(undefined4 *)(arg1 + 0x138));
   }
-  if (*(int *)(param_1 + 0x13c) == 0) {
-    VC3(piVar1,3,0xa990bfe0,0x4818e5d2,param_1 + 0x13c);
+  if (*(int *)(arg1 + 0x13c) == 0) {
+    VC3(pi1,3,0xa990bfe0,0x4818e5d2,arg1 + 0x13c);
   }
-  if (*(int *)(param_1 + 0x140) == 0) {
-    VC3(piVar1,3,0x2990c142,0xa818ed1b,param_1 + 0x140);
+  if (*(int *)(arg1 + 0x140) == 0) {
+    VC3(pi1,3,0x2990c142,0xa818ed1b,arg1 + 0x140);
   }
-  if (*(int *)(param_1 + 0x1b4) == 0) {
-    VC3(piVar1,3,0xea09d4ae,0x8a09d502,param_1 + 0x1b4);
+  if (*(int *)(arg1 + 0x1b4) == 0) {
+    VC3(pi1,3,0xea09d4ae,0x8a09d502,arg1 + 0x1b4);
   }
-  if (*(int *)(param_1 + 0x1b8) == 0) {
-    VC3(piVar1,3,0xaa2049a1,0xea20548d,param_1 + 0x1b8);
+  if (*(int *)(arg1 + 0x1b8) == 0) {
+    VC3(pi1,3,0xaa2049a1,0xea20548d,arg1 + 0x1b8);
   }
-  if (*(int *)(param_1 + 0x1bc) == 0) {
-    VC3(piVar1,3,0xea230a28,0xca22fe3e,param_1 + 0x1bc);
+  if (*(int *)(arg1 + 0x1bc) == 0) {
+    VC3(pi1,3,0xea230a28,0xca22fe3e,arg1 + 0x1bc);
   }
-  if (*(int *)(param_1 + 0x1c0) == 0) {
-    VC3(piVar1,3,0xaa3fe6bc,0xaa3fe6bc,param_1 + 0x1c0);
+  if (*(int *)(arg1 + 0x1c0) == 0) {
+    VC3(pi1,3,0xaa3fe6bc,0xaa3fe6bc,arg1 + 0x1c0);
   }
-  if (*(int *)(param_1 + 0x144) == 0) {
-    VC2(*(int **)(param_1 + 0x138),0,0x681905bd,param_1 + 0x144);
+  if (*(int *)(arg1 + 0x144) == 0) {
+    VC2(*(int **)(arg1 + 0x138),0,0x681905bd,arg1 + 0x144);
   }
-  if (*(int *)(param_1 + 0x134) == 0) {
-    VC3(piVar1,3,0x298f9b2d,0x67652433,param_1 + 0x134);
+  if (*(int *)(arg1 + 0x134) == 0) {
+    VC3(pi1,3,0x298f9b2d,0x67652433,arg1 + 0x134);
   }
-  if (*(int *)(param_1 + 0x148) == 0) {
-    VC3(piVar1,3,0x299062c0,0xc8edbec0,param_1 + 0x148);
+  if (*(int *)(arg1 + 0x148) == 0) {
+    VC3(pi1,3,0x299062c0,0xc8edbec0,arg1 + 0x148);
   }
-  if (*(int *)(param_1 + 0x14c) == 0) {
-    VC3(piVar1,3,0x89c48f47,0xe9a1f4b6,param_1 + 0x14c);
+  if (*(int *)(arg1 + 0x14c) == 0) {
+    VC3(pi1,3,0x89c48f47,0xe9a1f4b6,arg1 + 0x14c);
   }
-  if (*(int *)(param_1 + 0x150) == 0) {
-    VC3(piVar1,3,0xe9a6cd3b,0x89a5ba3f,param_1 + 0x150);
+  if (*(int *)(arg1 + 0x150) == 0) {
+    VC3(pi1,3,0xe9a6cd3b,0x89a5ba3f,arg1 + 0x150);
   }
-  if (*(int *)(param_1 + 0x154) == 0) {
-    VC3(piVar1,3,0xead4ba36,0x6ad4b9f1,param_1 + 0x154);
+  if (*(int *)(arg1 + 0x154) == 0) {
+    VC3(pi1,3,0xead4ba36,0x6ad4b9f1,arg1 + 0x154);
   }
-  if (*(int *)(param_1 + 0x1f8) == 0) {
-    VC3(piVar1,3,0xa7e7f929,0x681bd53a,param_1 + 0x1f8);
+  if (*(int *)(arg1 + 0x1f8) == 0) {
+    VC3(pi1,3,0xa7e7f929,0x681bd53a,arg1 + 0x1f8);
   }
-  if (*(int *)(param_1 + 0x130) == 0) {
-    VC3(piVar1,3,0xa990bd10,0x28326f3e,param_1 + 0x130);
+  if (*(int *)(arg1 + 0x130) == 0) {
+    VC3(pi1,3,0xa990bd10,0x28326f3e,arg1 + 0x130);
   }
-  if (*(int *)(param_1 + 0x200) == 0) {
-    VC3(piVar1,3,0xc990bd46,0xa9764c8c,param_1 + 0x200);
+  if (*(int *)(arg1 + 0x200) == 0) {
+    VC3(pi1,3,0xc990bd46,0xa9764c8c,arg1 + 0x200);
   }
-  if (*(int *)(param_1 + 0x124) == 0) {
-    VC3(piVar1,3,0x4990bd93,0x694028ec,param_1 + 0x124);
+  if (*(int *)(arg1 + 0x124) == 0) {
+    VC3(pi1,3,0x4990bd93,0x694028ec,arg1 + 0x124);
   }
-  if (*(int *)(param_1 + 0x15c) == 0) {
-    VC3(piVar1,3,0x990bdd8,0xc773e880,param_1 + 0x15c);
+  if (*(int *)(arg1 + 0x15c) == 0) {
+    VC3(pi1,3,0x990bdd8,0xc773e880,arg1 + 0x15c);
   }
-  if (*(int *)(param_1 + 0x160) == 0) {
-    VC3(piVar1,3,0xe990be01,0x6772bd23,param_1 + 0x160);
+  if (*(int *)(arg1 + 0x160) == 0) {
+    VC3(pi1,3,0xe990be01,0x6772bd23,arg1 + 0x160);
   }
-  if (*(int *)(param_1 + 0x164) == 0) {
-    VC3(piVar1,3,0x8990be7a,0x7813eae,param_1 + 0x164);
+  if (*(int *)(arg1 + 0x164) == 0) {
+    VC3(pi1,3,0x8990be7a,0x7813eae,arg1 + 0x164);
   }
-  if (*(int *)(param_1 + 0x168) == 0) {
-    VC3(piVar1,3,0x8990c080,0x77abeb2,param_1 + 0x168);
+  if (*(int *)(arg1 + 0x168) == 0) {
+    VC3(pi1,3,0x8990c080,0x77abeb2,arg1 + 0x168);
   }
-  if (*(int *)(param_1 + 0x16c) == 0) {
-    VC3(piVar1,3,0x8990c09a,0x67659555,param_1 + 0x16c);
+  if (*(int *)(arg1 + 0x16c) == 0) {
+    VC3(pi1,3,0x8990c09a,0x67659555,arg1 + 0x16c);
   }
-  if (*(int *)(param_1 + 0x170) == 0) {
-    VC3(piVar1,3,0x2990bff2,0x47967e16,param_1 + 0x170);
+  if (*(int *)(arg1 + 0x170) == 0) {
+    VC3(pi1,3,0x2990bff2,0x47967e16,arg1 + 0x170);
   }
-  if (*(int *)(param_1 + 0x174) == 0) {
-    VC3(piVar1,3,0x2990c05a,0x88f54c7b,param_1 + 0x174);
+  if (*(int *)(arg1 + 0x174) == 0) {
+    VC3(pi1,3,0x2990c05a,0x88f54c7b,arg1 + 0x174);
   }
-  if (*(int *)(param_1 + 0x178) == 0) {
-    VC3(piVar1,3,0xe990c045,0x48f41617,param_1 + 0x178);
+  if (*(int *)(arg1 + 0x178) == 0) {
+    VC3(pi1,3,0xe990c045,0x48f41617,arg1 + 0x178);
   }
-  if (*(int *)(param_1 + 0x17c) == 0) {
-    VC3(piVar1,3,0xc990c034,0x6c66177,param_1 + 0x17c);
+  if (*(int *)(arg1 + 0x17c) == 0) {
+    VC3(pi1,3,0xc990c034,0x6c66177,arg1 + 0x17c);
   }
-  if (*(int *)(param_1 + 0x180) == 0) {
-    VC3(piVar1,3,0xa990c022,0x477a9e7d,param_1 + 0x180);
+  if (*(int *)(arg1 + 0x180) == 0) {
+    VC3(pi1,3,0xa990c022,0x477a9e7d,arg1 + 0x180);
   }
-  if (*(int *)(param_1 + 0x184) == 0) {
-    VC3(piVar1,3,0xe990c18e,0xe7781d8c,param_1 + 0x184);
+  if (*(int *)(arg1 + 0x184) == 0) {
+    VC3(pi1,3,0xe990c18e,0xe7781d8c,arg1 + 0x184);
   }
-  if (*(int *)(param_1 + 0x188) == 0) {
-    VC3(piVar1,3,0xc990c0a4,0x773fef0,param_1 + 0x188);
+  if (*(int *)(arg1 + 0x188) == 0) {
+    VC3(pi1,3,0xc990c0a4,0x773fef0,arg1 + 0x188);
   }
-  if (*(int *)(param_1 + 0x18c) == 0) {
-    VC3(piVar1,3,0xa990c08e,0x41193c3a,param_1 + 0x18c);
+  if (*(int *)(arg1 + 0x18c) == 0) {
+    VC3(pi1,3,0xa990c08e,0x41193c3a,arg1 + 0x18c);
   }
-  if (*(int *)(param_1 + 400) == 0) {
-    VC3(piVar1,3,0x990c075,0x47782ccc,param_1 + 400);
+  if (*(int *)(arg1 + 400) == 0) {
+    VC3(pi1,3,0x990c075,0x47782ccc,arg1 + 400);
   }
-  if (*(int *)(param_1 + 0x194) == 0) {
-    VC3(piVar1,3,0x6990c04f,0x67659895,param_1 + 0x194);
+  if (*(int *)(arg1 + 0x194) == 0) {
+    VC3(pi1,3,0x6990c04f,0x67659895,arg1 + 0x194);
   }
-  if (*(int *)(param_1 + 0x198) == 0) {
-    VC3(piVar1,3,0x8990c065,0x877181ec,param_1 + 0x198);
+  if (*(int *)(arg1 + 0x198) == 0) {
+    VC3(pi1,3,0x8990c065,0x877181ec,arg1 + 0x198);
   }
-  if (*(int *)(param_1 + 0x19c) == 0) {
-    VC3(piVar1,3,0x990c005,0xe9e7bff5,param_1 + 0x19c);
+  if (*(int *)(arg1 + 0x19c) == 0) {
+    VC3(pi1,3,0x990c005,0xe9e7bff5,arg1 + 0x19c);
   }
-  if (*(int *)(param_1 + 0x1a0) == 0) {
-    VC3(piVar1,3,0x4990c013,0x77ac1ee,param_1 + 0x1a0);
+  if (*(int *)(arg1 + 0x1a0) == 0) {
+    VC3(pi1,3,0x4990c013,0x77ac1ee,arg1 + 0x1a0);
   }
-  if (*(int *)(param_1 + 0x1a4) == 0) {
-    VC3(piVar1,3,0x6990c1aa,0x68027f37,param_1 + 0x1a4);
+  if (*(int *)(arg1 + 0x1a4) == 0) {
+    VC3(pi1,3,0x6990c1aa,0x68027f37,arg1 + 0x1a4);
   }
-  if (*(int *)(param_1 + 0x1a8) == 0) {
-    VC3(piVar1,3,0x2990c1bc,0xc6c66245,param_1 + 0x1a8);
+  if (*(int *)(arg1 + 0x1a8) == 0) {
+    VC3(pi1,3,0x2990c1bc,0xc6c66245,arg1 + 0x1a8);
   }
-  if (*(int *)(param_1 + 0x1ac) == 0) {
-    VC3(piVar1,3,0x29e37dec,0xa9e37ebb,param_1 + 0x1ac);
+  if (*(int *)(arg1 + 0x1ac) == 0) {
+    VC3(pi1,3,0x29e37dec,0xa9e37ebb,arg1 + 0x1ac);
   }
-  if (*(int *)(param_1 + 0x1b0) == 0) {
-    VC3(piVar1,3,0xa413481,0x8a41322f,param_1 + 0x1b0);
+  if (*(int *)(arg1 + 0x1b0) == 0) {
+    VC3(pi1,3,0xa413481,0x8a41322f,arg1 + 0x1b0);
   }
-  if (*(int *)(param_1 + 0x1c4) == 0) {
-    VC3(piVar1,3,0x61f6abf5,0x29b02a2c,param_1 + 0x1c4);
+  if (*(int *)(arg1 + 0x1c4) == 0) {
+    VC3(pi1,3,0x61f6abf5,0x29b02a2c,arg1 + 0x1c4);
   }
-  if (*(int *)(param_1 + 0x120) == 0) {
-    VC3(piVar1,3,0x990c38a,0x26dde2ea,param_1 + 0x120);
+  if (*(int *)(arg1 + 0x120) == 0) {
+    VC3(pi1,3,0x990c38a,0x26dde2ea,arg1 + 0x120);
   }
-  if (*(int *)(param_1 + 0x128) == 0) {
-    VC3(piVar1,3,0x89efa536,0x69f4a803,param_1 + 0x128);
+  if (*(int *)(arg1 + 0x128) == 0) {
+    VC3(pi1,3,0x89efa536,0x69f4a803,arg1 + 0x128);
   }
-  if (*(int *)(param_1 + 0x1e8) == 0) {
-    VC3(piVar1,3,0x6a0f82b2,0xca0f81b9,param_1 + 0x1e8);
+  if (*(int *)(arg1 + 0x1e8) == 0) {
+    VC3(pi1,3,0x6a0f82b2,0xca0f81b9,arg1 + 0x1e8);
   }
-  if (*(int *)(param_1 + 0x1d0) == 0) {
-    VC3(piVar1,3,0xa98f9d3b,0x98f9bf4,param_1 + 0x1d0);
+  if (*(int *)(arg1 + 0x1d0) == 0) {
+    VC3(pi1,3,0xa98f9d3b,0x98f9bf4,arg1 + 0x1d0);
   }
-  if (*(int *)(param_1 + 0x1d4) == 0) {
-    VC3(piVar1,3,0xc98f9d17,0x98f9bf4,param_1 + 0x1d4);
+  if (*(int *)(arg1 + 0x1d4) == 0) {
+    VC3(pi1,3,0xc98f9d17,0x98f9bf4,arg1 + 0x1d4);
   }
-  if (*(int *)(param_1 + 0x1d8) == 0) {
-    VC3(piVar1,3,0xc98f9d4a,0x98f9bf4,param_1 + 0x1d8);
+  if (*(int *)(arg1 + 0x1d8) == 0) {
+    VC3(pi1,3,0xc98f9d4a,0x98f9bf4,arg1 + 0x1d8);
   }
-  if (*(int *)(param_1 + 0x1dc) == 0) {
-    VC3(piVar1,3,0xa98f9d28,0x98f9bf4,param_1 + 0x1dc);
+  if (*(int *)(arg1 + 0x1dc) == 0) {
+    VC3(pi1,3,0xa98f9d28,0x98f9bf4,arg1 + 0x1dc);
   }
-  if (*(int *)(param_1 + 0x1e4) == 0) {
-    VC3(piVar1,3,0x4a1b664e,0x8a1b6647,param_1 + 0x1e4);
+  if (*(int *)(arg1 + 0x1e4) == 0) {
+    VC3(pi1,3,0x4a1b664e,0x8a1b6647,arg1 + 0x1e4);
   }
-  if (*(int *)(param_1 + 0x1e0) == 0) {
-    VC3(piVar1,3,0xca14ca03,0xca14c9fc,param_1 + 0x1e0);
+  if (*(int *)(arg1 + 0x1e0) == 0) {
+    VC3(pi1,3,0xca14ca03,0xca14c9fc,arg1 + 0x1e0);
   }
-  if (*(int *)(param_1 + 0x1ec) == 0) {
-    VC3(piVar1,3,0xbb14381,0x6bb1437a,param_1 + 0x1ec);
+  if (*(int *)(arg1 + 0x1ec) == 0) {
+    VC3(pi1,3,0xbb14381,0x6bb1437a,arg1 + 0x1ec);
   }
-  if (*(int *)(param_1 + 0x1c8) == 0) {
-    VC3(piVar1,3,0x4a0dd616,0x4a0dd617,param_1 + 0x1c8);
+  if (*(int *)(arg1 + 0x1c8) == 0) {
+    VC3(pi1,3,0x4a0dd616,0x4a0dd617,arg1 + 0x1c8);
   }
-  if (*(int *)(param_1 + 0x1cc) == 0) {
-    VC3(piVar1,3,0xaa3836fb,0xaa3836f6,param_1 + 0x1cc);
+  if (*(int *)(arg1 + 0x1cc) == 0) {
+    VC3(pi1,3,0xaa3836fb,0xaa3836f6,arg1 + 0x1cc);
   }
   return;
 }

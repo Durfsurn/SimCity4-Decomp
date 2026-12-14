@@ -149,4 +149,3 @@ bool ScrollX::PaintImageSB()
 
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/o1/cGZWinScrollbar/D82_ScrollX_PaintImageSB.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cGZWinScrollbar/D82_ScrollX_PaintImageSB.cpp)

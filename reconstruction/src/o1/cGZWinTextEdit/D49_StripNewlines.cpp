@@ -1245,4 +1245,3 @@ uint32_t cGZWinTextEdit::StripNewlines(char *buf, uint32_t *len)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/o1/cGZWinTextEdit/D49_StripNewlines.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cGZWinTextEdit/D49_StripNewlines.cpp)

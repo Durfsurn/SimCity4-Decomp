@@ -508,4 +508,3 @@ void WinW::F8B69A0(int a)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cGZWinLuaScriptConsole/LuaDbg86_j.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cGZWinLuaScriptConsole/LuaDbg86_j.cpp)

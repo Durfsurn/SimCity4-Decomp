@@ -5,40 +5,40 @@ typedef unsigned int undefined4; typedef unsigned long long undefined8; typedef 
 typedef unsigned int uint32_t; typedef int int32_t;
 typedef int code(...); typedef double float10;
 int FUN_004fb2b0(...);
-undefined4 __fastcall FUN_004fb340(int param_1);
+undefined4 __fastcall FUN_004fb340(int arg1);
 int FUN_004fb380(...);
-void __fastcall FUN_004fb570(int param_1, int _edx, float param_2, undefined4 param_3);
-bool __fastcall FUN_004fb5b0(int param_1, int _edx, int *param_2);
-void __fastcall FUN_004fb6c0(int *param_1, int _edx, int *param_2, uint *param_3);
-void __fastcall FUN_004fb780(int *param_1);
-undefined4 __fastcall FUN_004fb9f0(int param_1, int _edx, undefined4 param_2, undefined4 param_3);
+void __fastcall FUN_004fb570(int arg1, int _edx, float arg2, undefined4 arg3);
+bool __fastcall FUN_004fb5b0(int arg1, int _edx, int *arg2);
+void __fastcall FUN_004fb6c0(int *arg1, int _edx, int *arg2, uint *arg3);
+void __fastcall FUN_004fb780(int *arg1);
+undefined4 __fastcall FUN_004fb9f0(int arg1, int _edx, undefined4 arg2, undefined4 arg3);
 int FUN_004fba20(...);
 int FUN_004fbb40(...);
-void __fastcall FUN_004fbbf0(int param_1);
-void __fastcall FUN_004fbc00(int param_1);
+void __fastcall FUN_004fbbf0(int arg1);
+void __fastcall FUN_004fbc00(int arg1);
 int FUN_004fbcf0(...);
-void __fastcall FUN_004fbd30(int param_1, int _edx, int param_2, uint param_3, undefined4 *param_4);
+void __fastcall FUN_004fbd30(int arg1, int _edx, int arg2, uint arg3, undefined4 *arg4);
 int FUN_004fc6b0(...);
-undefined1  FUN_004fc710(int *param_1);
-int __fastcall FUN_004fc8e0(int param_1);
+undefined1  FUN_004fc710(int *arg1);
+int __fastcall FUN_004fc8e0(int arg1);
 undefined1  FUN_004fc900();
 int FUN_004fc910(...);
-void __fastcall FUN_004fcca0(int *param_1);
-void __fastcall FUN_004fcef0(int param_1, int _edx, int param_2);
-void __fastcall FUN_004fcfc0(int *param_1, int _edx, int param_2);
+void __fastcall FUN_004fcca0(int *arg1);
+void __fastcall FUN_004fcef0(int arg1, int _edx, int arg2);
+void __fastcall FUN_004fcfc0(int *arg1, int _edx, int arg2);
 int FUN_004fcfe0(...);
-void __fastcall FUN_004fd2a0(int param_1, int _edx, undefined2 param_2);
+void __fastcall FUN_004fd2a0(int arg1, int _edx, undefined2 arg2);
 int FUN_004fd2c0(...);
-bool __fastcall FUN_004fd380(int param_1, int _edx, int *param_2);
+bool __fastcall FUN_004fd380(int arg1, int _edx, int *arg2);
 int FUN_004fd420(...);
-void __fastcall FUN_004fd600(float *param_1, int _edx, float param_2, float param_3);
+void __fastcall FUN_004fd600(float *arg1, int _edx, float arg2, float arg3);
 int FUN_004fd640(...);
 int FUN_004fd700(...);
 int FUN_004fd750(...);
 int FUN_004fd790(...);
 int FUN_004fdcf0(...);
-void __fastcall FUN_004fdf90(float *param_1, int _edx, float param_2, float param_3);
-void __fastcall FUN_004fdff0(int param_1);
+void __fastcall FUN_004fdf90(float *arg1, int _edx, float arg2, float arg3);
+void __fastcall FUN_004fdff0(int arg1);
 int FUN_004ff3f0(...);
 int FUN_004ff6e0(...);
 int FUN_004ff840(...);
@@ -128,21 +128,21 @@ struct G929_ST { virtual void s0(); virtual void s1(); virtual void s2(); virtua
     virtual void s5(unsigned char); virtual void s6(); virtual void s7(); virtual void s8(); virtual void s9();
     virtual void s10(); virtual void s11(); virtual void s12(); virtual void s13(); virtual void s14();
     virtual void s15(); virtual void s16(); virtual void s17(); virtual char s18(); };
-bool __fastcall FUN_004fb5b0(int param_1, int _edx, int *param_2)
+bool __fastcall FUN_004fb5b0(int arg1, int _edx, int *arg2)
 {
-    VC1(param_2,7,5);
-    if (((G929_AM*)param_1)->Write(param_2))
+    VC1(arg2,7,5);
+    if (((G929_AM*)arg1)->Write(arg2))
     {
-        VC1(param_2,9,*(undefined4 *)(param_1 + 0xa84));
-        G929_TN* hd = *(G929_TN**)(param_1 + 0xa80);
+        VC1(arg2,9,*(undefined4 *)(arg1 + 0xa84));
+        G929_TN* hd = *(G929_TN**)(arg1 + 0xa80);
         G929_TN* n = hd->left;
         if (n != hd)
         {
             do
             {
                 int v = n->v;
-                FUN_005d99a0(param_2, n->k);
-                FUN_005d99a0(param_2, v);
+                FUN_005d99a0(arg2, n->k);
+                FUN_005d99a0(arg2, v);
                 G929_TN* p = n;
                 if (n->right != 0)
                 {
@@ -163,27 +163,27 @@ bool __fastcall FUN_004fb5b0(int param_1, int _edx, int *param_2)
                 }
                 n = p;
             }
-            while (n != *(G929_TN**)(param_1 + 0xa80));
+            while (n != *(G929_TN**)(arg1 + 0xa80));
         }
         int cnt = 0;
-        G929_LN* lh = *(G929_LN**)(param_1 + 0xa8c);
+        G929_LN* lh = *(G929_LN**)(arg1 + 0xa8c);
         for (G929_LN* q = lh->next; q != lh; q = q->next)
             cnt++;
-        VC1(param_2,9,cnt);
-        G929_LN* e = (*(G929_LN**)(param_1 + 0xa8c))->next;
-        if (e != *(G929_LN**)(param_1 + 0xa8c))
+        VC1(arg2,9,cnt);
+        G929_LN* e = (*(G929_LN**)(arg1 + 0xa8c))->next;
+        if (e != *(G929_LN**)(arg1 + 0xa8c))
         {
             do
             {
                 char* d = e->d;
-                FUN_005da580(param_2, d);
-                ((G929_ST*)param_2)->s5(((unsigned char*)d)[0xc]);
+                FUN_005da580(arg2, d);
+                ((G929_ST*)arg2)->s5(((unsigned char*)d)[0xc]);
                 e = e->next;
             }
-            while (e != *(G929_LN**)(param_1 + 0xa8c));
+            while (e != *(G929_LN**)(arg1 + 0xa8c));
         }
     }
-    return ((G929_ST*)param_2)->s18() == 0;
+    return ((G929_ST*)arg2)->s18() == 0;
 }
 #pragma code_seg()
 

@@ -4,26 +4,26 @@ typedef unsigned char undefined; typedef unsigned char undefined1; typedef unsig
 typedef unsigned int undefined4; typedef unsigned long long undefined8; typedef unsigned long long ulonglong; typedef long long longlong;
 typedef unsigned int uint32_t; typedef int int32_t;
 typedef int code(...); typedef double float10;
-void  FUN_0056f740(int *param_1, int *param_2);
-void  FUN_0056f7c0(int param_1);
+void  FUN_0056f740(int *arg1, int *arg2);
+void  FUN_0056f7c0(int arg1);
 int FUN_0056fd60(...);
-void __fastcall FUN_00570140(int *param_1, int _edx, int param_2);
-undefined4 __fastcall FUN_00570620(int *param_1);
-void __fastcall FUN_00570c50(int *param_1);
-int *  FUN_00570cc0(int *param_1, int param_2, int *param_3);
-int *  FUN_00570d10(int *param_1, int *param_2, int *param_3);
-int *  FUN_00570d60(int *param_1, int param_2, int *param_3);
+void __fastcall FUN_00570140(int *arg1, int _edx, int arg2);
+undefined4 __fastcall FUN_00570620(int *arg1);
+void __fastcall FUN_00570c50(int *arg1);
+int *  FUN_00570cc0(int *arg1, int arg2, int *arg3);
+int *  FUN_00570d10(int *arg1, int *arg2, int *arg3);
+int *  FUN_00570d60(int *arg1, int arg2, int *arg3);
 int FUN_00572360(...);
 int FUN_00572770(...);
 int FUN_00573230(...);
-int * __fastcall FUN_005732b0(int *param_1);
+int * __fastcall FUN_005732b0(int *arg1);
 int FUN_005732d0(...);
-undefined4 __fastcall FUN_00573340(int *param_1, int _edx, float param_2);
+undefined4 __fastcall FUN_00573340(int *arg1, int _edx, float arg2);
 int FUN_005734e0(...);
-int * __fastcall FUN_00573520(int *param_1, int _edx, int *param_2, int *param_3);
+int * __fastcall FUN_00573520(int *arg1, int _edx, int *arg2, int *arg3);
 int FUN_00573580(...);
 int FUN_005736a0(...);
-void  FUN_00574230(int param_1);
+void  FUN_00574230(int arg1);
 int FUN_00574260(...);
 int FUN_00574340(...);
 int FUN_005743d0(...);
@@ -31,19 +31,19 @@ int FUN_00574520(...);
 int FUN_00574830(...);
 int FUN_00574860(...);
 int FUN_00574970(...);
-undefined4 __fastcall FUN_00575500(int param_1, int _edx, int *param_2);
-undefined4 __fastcall FUN_005755b0(int param_1, int _edx, float param_2, float param_3);
-int __fastcall FUN_00575630(int param_1);
+undefined4 __fastcall FUN_00575500(int arg1, int _edx, int *arg2);
+undefined4 __fastcall FUN_005755b0(int arg1, int _edx, float arg2, float arg3);
+int __fastcall FUN_00575630(int arg1);
 int FUN_00575670(...);
 int FUN_005756b0(...);
 int FUN_00575750(...);
-void __fastcall FUN_005759b0(int param_1, int _edx, int param_2);
-void  FUN_00575a30(int *param_1, float param_2, float *param_3);
+void __fastcall FUN_005759b0(int arg1, int _edx, int arg2);
+void  FUN_00575a30(int *arg1, float arg2, float *arg3);
 int FUN_00575ac0(...);
-void __fastcall FUN_00575b70(int param_1, int _edx, undefined4 param_2, undefined4 *param_3);
+void __fastcall FUN_00575b70(int arg1, int _edx, undefined4 arg2, undefined4 *arg3);
 int FUN_00575de0(...);
 int FUN_00576150(...);
-/* WARNING: Removing unreachable block (ram,0x005762de) */ void __fastcall FUN_00576280(int param_1);
+/* WARNING: Removing unreachable block (ram,0x005762de) */ void __fastcall FUN_00576280(int arg1);
 int FUN_00459e80(...);
 int FUN_00461210(...);
 int FUN_004665c0(...);
@@ -152,33 +152,33 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 
 struct S572360_00573520 { int *F(int *src); };
 #pragma code_seg(".text$00573520")
-int * __fastcall FUN_00573520(int *param_1, int _edx, int *param_2, int *param_3)
+int * __fastcall FUN_00573520(int *arg1, int _edx, int *arg2, int *arg3)
 {
 
-  int *piVar1;
+  int *pi1;
   
-  param_2 = (int *)*param_2;
-  *param_1 = (int)param_2;
-  if (param_2 != (int *)0x0) {
-    VC0(param_2,1);
+  arg2 = (int *)*arg2;
+  *arg1 = (int)arg2;
+  if (arg2 != (int *)0x0) {
+    VC0(arg2,1);
   }
-  piVar1 = (int *)*param_3;
-  param_1[1] = (int)piVar1;
-  if (piVar1 != (int *)0x0) {
-    VC0(piVar1,1);
+  pi1 = (int *)*arg3;
+  arg1[1] = (int)pi1;
+  if (pi1 != (int *)0x0) {
+    VC0(pi1,1);
   }
-  piVar1 = (int *)param_3[1];
-  param_1[2] = (int)piVar1;
-  if (piVar1 != (int *)0x0) {
-    VC0(piVar1,1);
+  pi1 = (int *)arg3[1];
+  arg1[2] = (int)pi1;
+  if (pi1 != (int *)0x0) {
+    VC0(pi1,1);
   }
-  ((S572360_00573520 *)(param_1 + 3))->F(param_3 + 2);
-  piVar1 = (int *)param_3[5];
-  param_1[6] = (int)piVar1;
-  if (piVar1 != (int *)0x0) {
-    VC0(piVar1,1);
+  ((S572360_00573520 *)(arg1 + 3))->F(arg3 + 2);
+  pi1 = (int *)arg3[5];
+  arg1[6] = (int)pi1;
+  if (pi1 != (int *)0x0) {
+    VC0(pi1,1);
   }
-  return param_1;
+  return arg1;
 }
 #pragma code_seg()
 

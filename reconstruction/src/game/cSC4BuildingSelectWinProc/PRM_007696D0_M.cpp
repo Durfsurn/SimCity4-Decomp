@@ -46,4 +46,3 @@ void G153_007696D0::EnableStyleButtons()
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4BuildingSelectWinProc/PRM_007696D0_M.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4BuildingSelectWinProc/PRM_007696D0_M.cpp)

@@ -9,7 +9,6 @@ typedef int code(...); typedef long double float10_00632D50; typedef unsigned sh
 typedef unsigned int dword_00632D50; typedef unsigned short word; typedef unsigned int uint32_t; typedef int int32_t;
  typedef unsigned short wchar_t; typedef unsigned int size_t; extern uint ExceptionList_00632D50;
 typedef struct _iobuf_00632D50 FILE; typedef int BOOL; typedef struct _tiddata_00632D50 *_ptiddata_00632D50; void int3_00632D50(...);
-#define halt_baddata() do{}while(0)
 #define swi(x) ((code*)0)
 #define SQRT(x) (x)
 #define ROUND(x) ((longlong)(x))
@@ -18,35 +17,27 @@ typedef struct _iobuf_00632D50 FILE; typedef int BOOL; typedef struct _tiddata_0
 #define UNLOCK() do{}while(0)
 #define in(x) 0
 #define out(x,y) do{}while(0)
-#define CONCAT11(a,b) ((ushort)(((ulonglong_00632D50)(a)<<8)|((ulonglong_00632D50)(b)&0xffULL)))
 #define SUB11(x,o) ((uchar)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT11(x) ((uchar)(x))
 #define SEXT11(x) ((sbyte_00632D50)(x))
-#define CONCAT12(a,b) ((uint)(((ulonglong_00632D50)(a)<<16)|((ulonglong_00632D50)(b)&0xffffULL)))
 #define SUB12(x,o) ((ushort)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT12(x) ((ushort)(x))
 #define SEXT12(x) ((short)(x))
-#define CONCAT13(a,b) ((uint)(((ulonglong_00632D50)(a)<<24)|((ulonglong_00632D50)(b)&0xffffffULL)))
 #define SUB13(x,o) ((uint)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT13(x) ((uint)(x))
 #define SEXT13(x) ((int)(x))
-#define CONCAT14(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<32)|((ulonglong_00632D50)(b)&0xffffffffULL)))
 #define SUB14(x,o) ((uint)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT14(x) ((uint)(x))
 #define SEXT14(x) ((int)(x))
-#define CONCAT15(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<40)|((ulonglong_00632D50)(b)&0xffffffffffULL)))
 #define SUB15(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT15(x) ((ulonglong_00632D50)(x))
 #define SEXT15(x) ((longlong)(x))
-#define CONCAT16(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<48)|((ulonglong_00632D50)(b)&0xffffffffffffULL)))
 #define SUB16(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT16(x) ((ulonglong_00632D50)(x))
 #define SEXT16(x) ((longlong)(x))
-#define CONCAT17(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<56)|((ulonglong_00632D50)(b)&0xffffffffffffffULL)))
 #define SUB17(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT17(x) ((ulonglong_00632D50)(x))
 #define SEXT17(x) ((longlong)(x))
-#define CONCAT18(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<64)|((ulonglong_00632D50)(b)&0xffffffffffffffffULL)))
 #define SUB18(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT18(x) ((ulonglong_00632D50)(x))
 #define SEXT18(x) ((longlong)(x))
@@ -54,35 +45,27 @@ typedef struct _iobuf_00632D50 FILE; typedef int BOOL; typedef struct _tiddata_0
 #define SCARRY1(a,b) (0)
 #define SBORROW1(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT21(a,b) ((uint)(((ulonglong_00632D50)(a)<<8)|((ulonglong_00632D50)(b)&0xffULL)))
 #define SUB21(x,o) ((uchar)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT21(x) ((uchar)(x))
 #define SEXT21(x) ((sbyte_00632D50)(x))
-#define CONCAT22(a,b) ((uint)(((ulonglong_00632D50)(a)<<16)|((ulonglong_00632D50)(b)&0xffffULL)))
 #define SUB22(x,o) ((ushort)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT22(x) ((ushort)(x))
 #define SEXT22(x) ((short)(x))
-#define CONCAT23(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<24)|((ulonglong_00632D50)(b)&0xffffffULL)))
 #define SUB23(x,o) ((uint)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT23(x) ((uint)(x))
 #define SEXT23(x) ((int)(x))
-#define CONCAT24(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<32)|((ulonglong_00632D50)(b)&0xffffffffULL)))
 #define SUB24(x,o) ((uint)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT24(x) ((uint)(x))
 #define SEXT24(x) ((int)(x))
-#define CONCAT25(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<40)|((ulonglong_00632D50)(b)&0xffffffffffULL)))
 #define SUB25(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT25(x) ((ulonglong_00632D50)(x))
 #define SEXT25(x) ((longlong)(x))
-#define CONCAT26(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<48)|((ulonglong_00632D50)(b)&0xffffffffffffULL)))
 #define SUB26(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT26(x) ((ulonglong_00632D50)(x))
 #define SEXT26(x) ((longlong)(x))
-#define CONCAT27(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<56)|((ulonglong_00632D50)(b)&0xffffffffffffffULL)))
 #define SUB27(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT27(x) ((ulonglong_00632D50)(x))
 #define SEXT27(x) ((longlong)(x))
-#define CONCAT28(a,b) ((float10_00632D50)(((ulonglong_00632D50)(a)<<64)|((ulonglong_00632D50)(b)&0xffffffffffffffffULL)))
 #define SUB28(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT28(x) ((ulonglong_00632D50)(x))
 #define SEXT28(x) ((longlong)(x))
@@ -90,35 +73,27 @@ typedef struct _iobuf_00632D50 FILE; typedef int BOOL; typedef struct _tiddata_0
 #define SCARRY2(a,b) (0)
 #define SBORROW2(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT31(a,b) ((uint)(((ulonglong_00632D50)(a)<<8)|((ulonglong_00632D50)(b)&0xffULL)))
 #define SUB31(x,o) ((uchar)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT31(x) ((uchar)(x))
 #define SEXT31(x) ((sbyte_00632D50)(x))
-#define CONCAT32(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<16)|((ulonglong_00632D50)(b)&0xffffULL)))
 #define SUB32(x,o) ((ushort)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT32(x) ((ushort)(x))
 #define SEXT32(x) ((short)(x))
-#define CONCAT33(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<24)|((ulonglong_00632D50)(b)&0xffffffULL)))
 #define SUB33(x,o) ((uint)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT33(x) ((uint)(x))
 #define SEXT33(x) ((int)(x))
-#define CONCAT34(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<32)|((ulonglong_00632D50)(b)&0xffffffffULL)))
 #define SUB34(x,o) ((uint)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT34(x) ((uint)(x))
 #define SEXT34(x) ((int)(x))
-#define CONCAT35(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<40)|((ulonglong_00632D50)(b)&0xffffffffffULL)))
 #define SUB35(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT35(x) ((ulonglong_00632D50)(x))
 #define SEXT35(x) ((longlong)(x))
-#define CONCAT36(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<48)|((ulonglong_00632D50)(b)&0xffffffffffffULL)))
 #define SUB36(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT36(x) ((ulonglong_00632D50)(x))
 #define SEXT36(x) ((longlong)(x))
-#define CONCAT37(a,b) ((float10_00632D50)(((ulonglong_00632D50)(a)<<56)|((ulonglong_00632D50)(b)&0xffffffffffffffULL)))
 #define SUB37(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT37(x) ((ulonglong_00632D50)(x))
 #define SEXT37(x) ((longlong)(x))
-#define CONCAT38(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<64)|((ulonglong_00632D50)(b)&0xffffffffffffffffULL)))
 #define SUB38(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT38(x) ((ulonglong_00632D50)(x))
 #define SEXT38(x) ((longlong)(x))
@@ -126,35 +101,27 @@ typedef struct _iobuf_00632D50 FILE; typedef int BOOL; typedef struct _tiddata_0
 #define SCARRY3(a,b) (0)
 #define SBORROW3(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT41(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<8)|((ulonglong_00632D50)(b)&0xffULL)))
 #define SUB41(x,o) ((uchar)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT41(x) ((uchar)(x))
 #define SEXT41(x) ((sbyte_00632D50)(x))
-#define CONCAT42(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<16)|((ulonglong_00632D50)(b)&0xffffULL)))
 #define SUB42(x,o) ((ushort)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT42(x) ((ushort)(x))
 #define SEXT42(x) ((short)(x))
-#define CONCAT43(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<24)|((ulonglong_00632D50)(b)&0xffffffULL)))
 #define SUB43(x,o) ((uint)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT43(x) ((uint)(x))
 #define SEXT43(x) ((int)(x))
-#define CONCAT44(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<32)|((ulonglong_00632D50)(b)&0xffffffffULL)))
 #define SUB44(x,o) ((uint)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT44(x) ((uint)(x))
 #define SEXT44(x) ((int)(x))
-#define CONCAT45(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<40)|((ulonglong_00632D50)(b)&0xffffffffffULL)))
 #define SUB45(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT45(x) ((ulonglong_00632D50)(x))
 #define SEXT45(x) ((longlong)(x))
-#define CONCAT46(a,b) ((float10_00632D50)(((ulonglong_00632D50)(a)<<48)|((ulonglong_00632D50)(b)&0xffffffffffffULL)))
 #define SUB46(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT46(x) ((ulonglong_00632D50)(x))
 #define SEXT46(x) ((longlong)(x))
-#define CONCAT47(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<56)|((ulonglong_00632D50)(b)&0xffffffffffffffULL)))
 #define SUB47(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT47(x) ((ulonglong_00632D50)(x))
 #define SEXT47(x) ((longlong)(x))
-#define CONCAT48(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<64)|((ulonglong_00632D50)(b)&0xffffffffffffffffULL)))
 #define SUB48(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT48(x) ((ulonglong_00632D50)(x))
 #define SEXT48(x) ((longlong)(x))
@@ -162,35 +129,27 @@ typedef struct _iobuf_00632D50 FILE; typedef int BOOL; typedef struct _tiddata_0
 #define SCARRY4(a,b) (0)
 #define SBORROW4(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT51(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<8)|((ulonglong_00632D50)(b)&0xffULL)))
 #define SUB51(x,o) ((uchar)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT51(x) ((uchar)(x))
 #define SEXT51(x) ((sbyte_00632D50)(x))
-#define CONCAT52(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<16)|((ulonglong_00632D50)(b)&0xffffULL)))
 #define SUB52(x,o) ((ushort)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT52(x) ((ushort)(x))
 #define SEXT52(x) ((short)(x))
-#define CONCAT53(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<24)|((ulonglong_00632D50)(b)&0xffffffULL)))
 #define SUB53(x,o) ((uint)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT53(x) ((uint)(x))
 #define SEXT53(x) ((int)(x))
-#define CONCAT54(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<32)|((ulonglong_00632D50)(b)&0xffffffffULL)))
 #define SUB54(x,o) ((uint)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT54(x) ((uint)(x))
 #define SEXT54(x) ((int)(x))
-#define CONCAT55(a,b) ((float10_00632D50)(((ulonglong_00632D50)(a)<<40)|((ulonglong_00632D50)(b)&0xffffffffffULL)))
 #define SUB55(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT55(x) ((ulonglong_00632D50)(x))
 #define SEXT55(x) ((longlong)(x))
-#define CONCAT56(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<48)|((ulonglong_00632D50)(b)&0xffffffffffffULL)))
 #define SUB56(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT56(x) ((ulonglong_00632D50)(x))
 #define SEXT56(x) ((longlong)(x))
-#define CONCAT57(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<56)|((ulonglong_00632D50)(b)&0xffffffffffffffULL)))
 #define SUB57(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT57(x) ((ulonglong_00632D50)(x))
 #define SEXT57(x) ((longlong)(x))
-#define CONCAT58(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<64)|((ulonglong_00632D50)(b)&0xffffffffffffffffULL)))
 #define SUB58(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT58(x) ((ulonglong_00632D50)(x))
 #define SEXT58(x) ((longlong)(x))
@@ -198,35 +157,27 @@ typedef struct _iobuf_00632D50 FILE; typedef int BOOL; typedef struct _tiddata_0
 #define SCARRY5(a,b) (0)
 #define SBORROW5(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT61(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<8)|((ulonglong_00632D50)(b)&0xffULL)))
 #define SUB61(x,o) ((uchar)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT61(x) ((uchar)(x))
 #define SEXT61(x) ((sbyte_00632D50)(x))
-#define CONCAT62(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<16)|((ulonglong_00632D50)(b)&0xffffULL)))
 #define SUB62(x,o) ((ushort)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT62(x) ((ushort)(x))
 #define SEXT62(x) ((short)(x))
-#define CONCAT63(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<24)|((ulonglong_00632D50)(b)&0xffffffULL)))
 #define SUB63(x,o) ((uint)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT63(x) ((uint)(x))
 #define SEXT63(x) ((int)(x))
-#define CONCAT64(a,b) ((float10_00632D50)(((ulonglong_00632D50)(a)<<32)|((ulonglong_00632D50)(b)&0xffffffffULL)))
 #define SUB64(x,o) ((uint)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT64(x) ((uint)(x))
 #define SEXT64(x) ((int)(x))
-#define CONCAT65(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<40)|((ulonglong_00632D50)(b)&0xffffffffffULL)))
 #define SUB65(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT65(x) ((ulonglong_00632D50)(x))
 #define SEXT65(x) ((longlong)(x))
-#define CONCAT66(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<48)|((ulonglong_00632D50)(b)&0xffffffffffffULL)))
 #define SUB66(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT66(x) ((ulonglong_00632D50)(x))
 #define SEXT66(x) ((longlong)(x))
-#define CONCAT67(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<56)|((ulonglong_00632D50)(b)&0xffffffffffffffULL)))
 #define SUB67(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT67(x) ((ulonglong_00632D50)(x))
 #define SEXT67(x) ((longlong)(x))
-#define CONCAT68(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<64)|((ulonglong_00632D50)(b)&0xffffffffffffffffULL)))
 #define SUB68(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT68(x) ((ulonglong_00632D50)(x))
 #define SEXT68(x) ((longlong)(x))
@@ -234,35 +185,27 @@ typedef struct _iobuf_00632D50 FILE; typedef int BOOL; typedef struct _tiddata_0
 #define SCARRY6(a,b) (0)
 #define SBORROW6(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT71(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<8)|((ulonglong_00632D50)(b)&0xffULL)))
 #define SUB71(x,o) ((uchar)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT71(x) ((uchar)(x))
 #define SEXT71(x) ((sbyte_00632D50)(x))
-#define CONCAT72(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<16)|((ulonglong_00632D50)(b)&0xffffULL)))
 #define SUB72(x,o) ((ushort)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT72(x) ((ushort)(x))
 #define SEXT72(x) ((short)(x))
-#define CONCAT73(a,b) ((float10_00632D50)(((ulonglong_00632D50)(a)<<24)|((ulonglong_00632D50)(b)&0xffffffULL)))
 #define SUB73(x,o) ((uint)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT73(x) ((uint)(x))
 #define SEXT73(x) ((int)(x))
-#define CONCAT74(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<32)|((ulonglong_00632D50)(b)&0xffffffffULL)))
 #define SUB74(x,o) ((uint)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT74(x) ((uint)(x))
 #define SEXT74(x) ((int)(x))
-#define CONCAT75(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<40)|((ulonglong_00632D50)(b)&0xffffffffffULL)))
 #define SUB75(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT75(x) ((ulonglong_00632D50)(x))
 #define SEXT75(x) ((longlong)(x))
-#define CONCAT76(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<48)|((ulonglong_00632D50)(b)&0xffffffffffffULL)))
 #define SUB76(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT76(x) ((ulonglong_00632D50)(x))
 #define SEXT76(x) ((longlong)(x))
-#define CONCAT77(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<56)|((ulonglong_00632D50)(b)&0xffffffffffffffULL)))
 #define SUB77(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT77(x) ((ulonglong_00632D50)(x))
 #define SEXT77(x) ((longlong)(x))
-#define CONCAT78(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<64)|((ulonglong_00632D50)(b)&0xffffffffffffffffULL)))
 #define SUB78(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT78(x) ((ulonglong_00632D50)(x))
 #define SEXT78(x) ((longlong)(x))
@@ -270,35 +213,27 @@ typedef struct _iobuf_00632D50 FILE; typedef int BOOL; typedef struct _tiddata_0
 #define SCARRY7(a,b) (0)
 #define SBORROW7(a,b) (0)
 #define POPCOUNT(x) (0)
-#define CONCAT81(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<8)|((ulonglong_00632D50)(b)&0xffULL)))
 #define SUB81(x,o) ((uchar)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT81(x) ((uchar)(x))
 #define SEXT81(x) ((sbyte_00632D50)(x))
-#define CONCAT82(a,b) ((float10_00632D50)(((ulonglong_00632D50)(a)<<16)|((ulonglong_00632D50)(b)&0xffffULL)))
 #define SUB82(x,o) ((ushort)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT82(x) ((ushort)(x))
 #define SEXT82(x) ((short)(x))
-#define CONCAT83(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<24)|((ulonglong_00632D50)(b)&0xffffffULL)))
 #define SUB83(x,o) ((uint)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT83(x) ((uint)(x))
 #define SEXT83(x) ((int)(x))
-#define CONCAT84(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<32)|((ulonglong_00632D50)(b)&0xffffffffULL)))
 #define SUB84(x,o) ((uint)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT84(x) ((uint)(x))
 #define SEXT84(x) ((int)(x))
-#define CONCAT85(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<40)|((ulonglong_00632D50)(b)&0xffffffffffULL)))
 #define SUB85(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT85(x) ((ulonglong_00632D50)(x))
 #define SEXT85(x) ((longlong)(x))
-#define CONCAT86(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<48)|((ulonglong_00632D50)(b)&0xffffffffffffULL)))
 #define SUB86(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT86(x) ((ulonglong_00632D50)(x))
 #define SEXT86(x) ((longlong)(x))
-#define CONCAT87(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<56)|((ulonglong_00632D50)(b)&0xffffffffffffffULL)))
 #define SUB87(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT87(x) ((ulonglong_00632D50)(x))
 #define SEXT87(x) ((longlong)(x))
-#define CONCAT88(a,b) ((ulonglong_00632D50)(((ulonglong_00632D50)(a)<<64)|((ulonglong_00632D50)(b)&0xffffffffffffffffULL)))
 #define SUB88(x,o) ((ulonglong_00632D50)((ulonglong_00632D50)(x)>>(8*(o))))
 #define ZEXT88(x) ((ulonglong_00632D50)(x))
 #define SEXT88(x) ((longlong)(x))
@@ -306,39 +241,39 @@ typedef struct _iobuf_00632D50 FILE; typedef int BOOL; typedef struct _tiddata_0
 #define SCARRY8(a,b) (0)
 #define SBORROW8(a,b) (0)
 #define POPCOUNT(x) (0)
-void __fastcall FUN_0062fb90_00632D50(int param_1, int _edx, int *param_2);
-bool  FUN_0062fdb0_00632D50(undefined4 param_1, int *param_2, int param_3, int param_4, int param_5);
-void  FUN_006306d0_00632D50(float *param_1, int param_2, undefined4 param_3, int param_4, undefined4 param_5);
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */ void  FUN_00630f70_00632D50(undefined4 param_1, undefined4 param_2, undefined4 param_3, float *param_4, float *param_5, float *param_6, float *param_7, int param_8, undefined4 param_9, undefined4 param_10);
-void __fastcall FUN_006310f0_00632D50(uint *param_1, int _edx, uint param_2, undefined4 param_3, undefined4 param_4, uint param_5, char param_6);
-undefined4 *  FUN_00631200_00632D50(undefined4 *param_1, undefined4 *param_2, undefined4 *param_3);
-undefined4 *  FUN_00631260_00632D50(undefined4 *param_1, int param_2, undefined4 *param_3);
-void __fastcall FUN_006312c0_00632D50(int param_1, int _edx, undefined4 param_2);
-/* WARNING: Removing unreachable block (ram,0x00631740) */ /* WARNING: Removing unreachable block (ram,0x00631642) */ void __fastcall FUN_00631300_00632D50(int param_1, int _edx, int param_2);
-void __fastcall FUN_00632060_00632D50(int param_1, int _edx, int param_2, int *param_3);
-void __fastcall FUN_006323e0_00632D50(int *param_1, int _edx, undefined4 param_2, undefined4 *param_3, undefined4 param_4, uint param_5, char param_6);
-void __fastcall FUN_00632510_00632D50(int param_1, int _edx, undefined4 *param_2);
-undefined4 __fastcall FUN_00632580_00632D50(int param_1, int _edx, int param_2, uint *param_3, undefined4 param_4, int param_5);
-void __fastcall FUN_00632830_00632D50(int *param_1, int _edx, int *param_2, int param_3);
-void __fastcall FUN_00632ad0_00632D50(int *param_1, int _edx, int param_2, undefined4 param_3);
-undefined4 * __fastcall FUN_00632d50_00632D50(undefined4 *param_1, int _edx, undefined4 *param_2);
-int __fastcall FUN_00632ef0_00632D50(int param_1, int _edx, int param_2, int param_3, int param_4);
-undefined4 __fastcall FUN_00633030_00632D50(int param_1, int _edx, uint param_2);
-void __fastcall FUN_00633250_00632D50(int param_1, int _edx, int param_2);
-void  FUN_006335e0_00632D50(int *param_1, char *param_2, int param_3);
-void __fastcall FUN_006339b0_00632D50(int param_1, int _edx, undefined4 *param_2, uint *param_3);
-void __fastcall FUN_006340d0_00632D50(int param_1, int _edx, int param_2, int param_3, int param_4, undefined4 param_5, undefined4 param_6, int param_7);
-void  FUN_00634480_00632D50(undefined4 param_1, int param_2, undefined4 param_3);
-void __fastcall FUN_006345b0_00632D50(int param_1, int _edx, int *param_2, int param_3);
-void __fastcall FUN_00634820_00632D50(int param_1, int _edx, uint param_2, int param_3, int param_4);
-undefined4 __fastcall FUN_00634d70_00632D50(int param_1, int _edx, int *param_2, char param_3);
-bool __fastcall FUN_00635290_00632D50(int param_1, int _edx, int *param_2);
-void __fastcall FUN_006355c0_00632D50(uint *param_1);
-void  FUN_006359b0_00632D50(int param_1, int param_2, char param_3);
-int __fastcall FUN_00635cb0_00632D50(int param_1, int _edx, int param_2, undefined4 param_3);
-void __fastcall FUN_006360c0_00632D50(int param_1, int _edx, int param_2);
-undefined4 __fastcall FUN_00636360_00632D50(int param_1, int _edx, int *param_2, int param_3, int param_4, int *param_5, int *param_6, int *param_7, byte *param_8);
-void  FUN_00636690_00632D50(undefined4 param_1);
+void __fastcall FUN_0062fb90_00632D50(int arg1, int _edx, int *arg2);
+bool  FUN_0062fdb0_00632D50(undefined4 arg1, int *arg2, int arg3, int arg4, int arg5);
+void  FUN_006306d0_00632D50(float *arg1, int arg2, undefined4 arg3, int arg4, undefined4 arg5);
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */ void  FUN_00630f70_00632D50(undefined4 arg1, undefined4 arg2, undefined4 arg3, float *arg4, float *arg5, float *arg6, float *arg7, int arg8, undefined4 arg9, undefined4 arg10);
+void __fastcall FUN_006310f0_00632D50(uint *arg1, int _edx, uint arg2, undefined4 arg3, undefined4 arg4, uint arg5, char arg6);
+undefined4 *  FUN_00631200_00632D50(undefined4 *arg1, undefined4 *arg2, undefined4 *arg3);
+undefined4 *  FUN_00631260_00632D50(undefined4 *arg1, int arg2, undefined4 *arg3);
+void __fastcall FUN_006312c0_00632D50(int arg1, int _edx, undefined4 arg2);
+/* WARNING: Removing unreachable block (ram,0x00631740) */ /* WARNING: Removing unreachable block (ram,0x00631642) */ void __fastcall FUN_00631300_00632D50(int arg1, int _edx, int arg2);
+void __fastcall FUN_00632060_00632D50(int arg1, int _edx, int arg2, int *arg3);
+void __fastcall FUN_006323e0_00632D50(int *arg1, int _edx, undefined4 arg2, undefined4 *arg3, undefined4 arg4, uint arg5, char arg6);
+void __fastcall FUN_00632510_00632D50(int arg1, int _edx, undefined4 *arg2);
+undefined4 __fastcall FUN_00632580_00632D50(int arg1, int _edx, int arg2, uint *arg3, undefined4 arg4, int arg5);
+void __fastcall FUN_00632830_00632D50(int *arg1, int _edx, int *arg2, int arg3);
+void __fastcall FUN_00632ad0_00632D50(int *arg1, int _edx, int arg2, undefined4 arg3);
+undefined4 * __fastcall FUN_00632d50_00632D50(undefined4 *arg1, int _edx, undefined4 *arg2);
+int __fastcall FUN_00632ef0_00632D50(int arg1, int _edx, int arg2, int arg3, int arg4);
+undefined4 __fastcall FUN_00633030_00632D50(int arg1, int _edx, uint arg2);
+void __fastcall FUN_00633250_00632D50(int arg1, int _edx, int arg2);
+void  FUN_006335e0_00632D50(int *arg1, char *arg2, int arg3);
+void __fastcall FUN_006339b0_00632D50(int arg1, int _edx, undefined4 *arg2, uint *arg3);
+void __fastcall FUN_006340d0_00632D50(int arg1, int _edx, int arg2, int arg3, int arg4, undefined4 arg5, undefined4 arg6, int arg7);
+void  FUN_00634480_00632D50(undefined4 arg1, int arg2, undefined4 arg3);
+void __fastcall FUN_006345b0_00632D50(int arg1, int _edx, int *arg2, int arg3);
+void __fastcall FUN_00634820_00632D50(int arg1, int _edx, uint arg2, int arg3, int arg4);
+undefined4 __fastcall FUN_00634d70_00632D50(int arg1, int _edx, int *arg2, char arg3);
+bool __fastcall FUN_00635290_00632D50(int arg1, int _edx, int *arg2);
+void __fastcall FUN_006355c0_00632D50(uint *arg1);
+void  FUN_006359b0_00632D50(int arg1, int arg2, char arg3);
+int __fastcall FUN_00635cb0_00632D50(int arg1, int _edx, int arg2, undefined4 arg3);
+void __fastcall FUN_006360c0_00632D50(int arg1, int _edx, int arg2);
+undefined4 __fastcall FUN_00636360_00632D50(int arg1, int _edx, int *arg2, int arg3, int arg4, int *arg5, int *arg6, int *arg7, byte *arg8);
+void  FUN_00636690_00632D50(undefined4 arg1);
 uint FUN_00411870_00632D50(...);
 uint FUN_00413e30_00632D50(...);
 uint FUN_00413e60_00632D50(...);
@@ -457,78 +392,77 @@ struct V5_00632D50 { virtual int s0_00632D50(int,int,int,int,int); virtual int s
 #define VC5(o,n,a0,a1,a2,a3,a4) ((V5_00632D50*)(o))->s##n((int)(a0),(int)(a1),(int)(a2),(int)(a3),(int)(a4))
 
 #pragma code_seg(".text$00632D50")
-undefined4 * __fastcall FUN_00632d50_00632D50(undefined4 *param_1, int _edx, undefined4 *param_2)
+undefined4 * __fastcall FUN_00632d50_00632D50(undefined4 *arg1, int _edx, undefined4 *arg2)
 {
-    int *piVar1;
-    int *piVar2;
-    int *piVar3;
-    undefined4 *puVar4;
-    int iVar5;
-    int * c_38 = *(int * *)&param_2;
-    *param_1 = *c_38;
-    param_1[1] = c_38[1];
-    param_1[2] = c_38[2];
-    if ((int)(c_38 + 3) != (int)(param_1 + 3))
+    int *pi1;
+    int *pi2;
+    int *pi3;
+    undefined4 *pu4;
+    int i5;
+    int * c_38 = *(int * *)&arg2;
+    *arg1 = *c_38;
+    arg1[1] = c_38[1];
+    arg1[2] = c_38[2];
+    if ((int)(c_38 + 3) != (int)(arg1 + 3))
     {
-        piVar1 = (int *)(param_1 + 3);
-        piVar2 = (int *)*piVar1;
-        piVar3 = (int *)c_38[3];
-        if (piVar3 != piVar2)
+        pi1 = (int *)(arg1 + 3);
+        pi2 = (int *)*pi1;
+        pi3 = (int *)c_38[3];
+        if (pi3 != pi2)
         {
-            if (piVar3 != (int *)0x0)
+            if (pi3 != (int *)0x0)
             {
-                VC0_00632D50(piVar3,1);
+                VC0_00632D50(pi3,1);
             }
-            *piVar1 = (int)piVar3;
-            if (piVar2 != (int *)0x0)
+            *pi1 = (int)pi3;
+            if (pi2 != (int *)0x0)
             {
-                VC0_00632D50(piVar2,2);
+                VC0_00632D50(pi2,2);
             }
         }
     }
-    *(undefined1 *)(param_1 + 4) = *(undefined1 *)(c_38 + 4);
-    param_1[5] = c_38[5];
-    for (iVar5 = 0; iVar5 < 0xd; iVar5++)
+    *(undefined1 *)(arg1 + 4) = *(undefined1 *)(c_38 + 4);
+    arg1[5] = c_38[5];
+    for (i5 = 0; i5 < 0xd; i5++)
     {
-        param_1[6 + iVar5] = c_38[6 + iVar5];
+        arg1[6 + i5] = c_38[6 + i5];
     }
-    param_1[0x13] = c_38[0x13];
-    *(undefined1 *)(param_1 + 0x14) = *(undefined1 *)(c_38 + 0x14);
-    *(undefined1 *)((int)param_1 + 0x51) = *(undefined1 *)((int)c_38 + 0x51);
-    *(undefined1 *)((int)param_1 + 0x52) = *(undefined1 *)((int)c_38 + 0x52);
-    *(undefined1 *)((int)param_1 + 0x53) = *(undefined1 *)((int)c_38 + 0x53);
-    *(undefined1 *)(param_1 + 0x15) = *(undefined1 *)(c_38 + 0x15);
-    *(undefined1 *)((int)param_1 + 0x55) = *(undefined1 *)((int)c_38 + 0x55);
-    *(undefined1 *)((int)param_1 + 0x56) = *(undefined1 *)((int)c_38 + 0x56);
-    *(undefined1 *)((int)param_1 + 0x57) = *(undefined1 *)((int)c_38 + 0x57);
-    param_1[0x16] = c_38[0x16];
-    param_1[0x17] = c_38[0x17];
-    param_1[0x18] = c_38[0x18];
-    param_1[0x19] = c_38[0x19];
-    param_1[0x1a] = c_38[0x1a];
-    param_1[0x1b] = c_38[0x1b];
-    param_1[0x1c] = c_38[0x1c];
-    param_1[0x1d] = c_38[0x1d];
-    param_1[0x1e] = c_38[0x1e];
-    param_1[0x1f] = c_38[0x1f];
-    param_1[0x20] = c_38[0x20];
-    param_1[0x21] = c_38[0x21];
-    param_1[0x22] = c_38[0x22];
-    param_1[0x23] = c_38[0x23];
-    param_1[0x24] = c_38[0x24];
-    param_1[0x25] = c_38[0x25];
-    param_1[0x26] = c_38[0x26];
-    param_1[0x27] = c_38[0x27];
-    param_1[0x28] = c_38[0x28];
-    param_1[0x29] = c_38[0x29];
-    param_1[0x2a] = c_38[0x2a];
-    param_1[0x2b] = c_38[0x2b];
-    param_1[0x2c] = c_38[0x2c];
-    param_1[0x2d] = c_38[0x2d];
-    param_1[0x2e] = c_38[0x2e];
-    return param_1;
+    arg1[0x13] = c_38[0x13];
+    *(undefined1 *)(arg1 + 0x14) = *(undefined1 *)(c_38 + 0x14);
+    *(undefined1 *)((int)arg1 + 0x51) = *(undefined1 *)((int)c_38 + 0x51);
+    *(undefined1 *)((int)arg1 + 0x52) = *(undefined1 *)((int)c_38 + 0x52);
+    *(undefined1 *)((int)arg1 + 0x53) = *(undefined1 *)((int)c_38 + 0x53);
+    *(undefined1 *)(arg1 + 0x15) = *(undefined1 *)(c_38 + 0x15);
+    *(undefined1 *)((int)arg1 + 0x55) = *(undefined1 *)((int)c_38 + 0x55);
+    *(undefined1 *)((int)arg1 + 0x56) = *(undefined1 *)((int)c_38 + 0x56);
+    *(undefined1 *)((int)arg1 + 0x57) = *(undefined1 *)((int)c_38 + 0x57);
+    arg1[0x16] = c_38[0x16];
+    arg1[0x17] = c_38[0x17];
+    arg1[0x18] = c_38[0x18];
+    arg1[0x19] = c_38[0x19];
+    arg1[0x1a] = c_38[0x1a];
+    arg1[0x1b] = c_38[0x1b];
+    arg1[0x1c] = c_38[0x1c];
+    arg1[0x1d] = c_38[0x1d];
+    arg1[0x1e] = c_38[0x1e];
+    arg1[0x1f] = c_38[0x1f];
+    arg1[0x20] = c_38[0x20];
+    arg1[0x21] = c_38[0x21];
+    arg1[0x22] = c_38[0x22];
+    arg1[0x23] = c_38[0x23];
+    arg1[0x24] = c_38[0x24];
+    arg1[0x25] = c_38[0x25];
+    arg1[0x26] = c_38[0x26];
+    arg1[0x27] = c_38[0x27];
+    arg1[0x28] = c_38[0x28];
+    arg1[0x29] = c_38[0x29];
+    arg1[0x2a] = c_38[0x2a];
+    arg1[0x2b] = c_38[0x2b];
+    arg1[0x2c] = c_38[0x2c];
+    arg1[0x2d] = c_38[0x2d];
+    arg1[0x2e] = c_38[0x2e];
+    return arg1;
 }
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4NetworkCellInfo/PRM_00632D50_MKU.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4NetworkCellInfo/PRM_00632D50_MKU.cpp)

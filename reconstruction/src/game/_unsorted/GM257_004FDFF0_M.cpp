@@ -13,4 +13,3 @@ void G257_004FDFF0::F()
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/_unsorted/GM257_004FDFF0_M.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/_unsorted/GM257_004FDFF0_M.cpp)

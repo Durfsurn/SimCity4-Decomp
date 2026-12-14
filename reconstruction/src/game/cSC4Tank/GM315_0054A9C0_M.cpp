@@ -12,10 +12,10 @@ void __fastcall G315_Close_0054A9C0(G315_O_0054A9C0 *o)
             g = g315_mgr;
             g->Del(o->a->Get());
         }
-        int iVar1 = (int)o->a;
-        if (iVar1) {
+        int i1 = (int)o->a;
+        if (i1) {
             o->a = 0;
-            ((G315_VB_0054A9C0 *)(*(int *)(*(int *)(iVar1 + 4) + 4) + 4 + iVar1))->Release();
+            ((G315_VB_0054A9C0 *)(*(int *)(*(int *)(i1 + 4) + 4) + 4 + i1))->Release();
         }
     }
 }

@@ -1,4 +1,3 @@
-typedef unsigned int u32;
 struct A5B9CC0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void V8(int, int);
   char f4; char pad2[7]; char fc, fd; void F(); };
 struct B5E8BE0 { char p[0x2f]; unsigned char f2f; unsigned Get(); };

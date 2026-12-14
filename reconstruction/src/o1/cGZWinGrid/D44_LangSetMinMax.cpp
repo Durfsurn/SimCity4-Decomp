@@ -93,4 +93,3 @@ bool LangSet::f9A9ADA(unsigned key, int *outMin, int *outMax)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/o1/cGZWinGrid/D44_LangSetMinMax.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cGZWinGrid/D44_LangSetMinMax.cpp)

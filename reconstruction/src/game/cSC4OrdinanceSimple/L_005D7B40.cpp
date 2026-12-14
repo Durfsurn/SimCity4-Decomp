@@ -16,4 +16,3 @@ uint32_t cThing_005D7B40::Increment()
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4OrdinanceSimple/L_005D7B40.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4OrdinanceSimple/L_005D7B40.cpp)

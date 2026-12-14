@@ -1,5 +1,4 @@
 // MATCH 008DC560 cDX7Sub::Fn8DC560: transposes a 4x4 matrix into the object's matrix pointer (+0x18c), recomputes the camera, re-applies the viewport
-typedef unsigned int u32;
 #define FLD(t, o) (*(t *)((char *)this + (o)))
 
 struct cDX7Cam

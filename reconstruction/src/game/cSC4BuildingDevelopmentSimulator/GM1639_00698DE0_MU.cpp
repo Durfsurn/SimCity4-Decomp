@@ -191,4 +191,3 @@ L12Bldg_00698DE0* L12Sim_00698DE0::Create(int id, L12V3_00698DE0* pos, int rot)
 
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4BuildingDevelopmentSimulator/GM1639_00698DE0_MU.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4BuildingDevelopmentSimulator/GM1639_00698DE0_MU.cpp)

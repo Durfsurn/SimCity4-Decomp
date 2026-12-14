@@ -39,4 +39,3 @@ gm1277_TI_46C::gm1277_TI_46C() : i100(0)
 
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4DispatchVehicleView/GM1277_0046C5A0_M.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4DispatchVehicleView/GM1277_0046C5A0_M.cpp)

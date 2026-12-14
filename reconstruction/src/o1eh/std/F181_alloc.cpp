@@ -55,4 +55,3 @@ void __cdecl DeallocateBytes181(void *p, unsigned n)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/o1eh/std/F181_alloc.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1eh/std/F181_alloc.cpp)

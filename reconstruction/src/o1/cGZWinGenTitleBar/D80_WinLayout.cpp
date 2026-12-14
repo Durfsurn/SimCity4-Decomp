@@ -136,4 +136,3 @@ bool WinN::f99B285()
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/o1/cGZWinGenTitleBar/D80_WinLayout.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cGZWinGenTitleBar/D80_WinLayout.cpp)

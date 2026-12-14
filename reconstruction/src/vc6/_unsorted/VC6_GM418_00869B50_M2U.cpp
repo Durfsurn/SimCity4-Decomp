@@ -7,4 +7,3 @@ void G75_00869B50_00869B50(){ char c = DAT_00b508e4_00869B50; DAT_00b508e5_00869
 
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/vc6/_unsorted/VC6_GM418_00869B50_M2U.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/vc6/_unsorted/VC6_GM418_00869B50_M2U.cpp)

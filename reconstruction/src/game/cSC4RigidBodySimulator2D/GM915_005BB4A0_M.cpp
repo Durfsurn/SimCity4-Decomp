@@ -5,51 +5,51 @@ typedef unsigned int undefined4; typedef unsigned long long undefined8; typedef 
 typedef unsigned int uint32_t; typedef int int32_t;
 typedef int code(...); typedef double float10;
 int FUN_005baf30(...);
-void  FUN_005bb390(int param_1);
+void  FUN_005bb390(int arg1);
 int FUN_005bb3e0(...);
 int FUN_005bb420(...);
-void __fastcall FUN_005bb4a0(int param_1);
-undefined4 *  FUN_005bb530(undefined4 *param_1);
-undefined4 * __fastcall FUN_005bb590(int param_1, int _edx, uint *param_2);
+void __fastcall FUN_005bb4a0(int arg1);
+undefined4 *  FUN_005bb530(undefined4 *arg1);
+undefined4 * __fastcall FUN_005bb590(int arg1, int _edx, uint *arg2);
 int FUN_005bb5e0(...);
 int FUN_005bb6a0(...);
 int FUN_005bb810(...);
-int * __fastcall FUN_005bb950(int *param_1);
+int * __fastcall FUN_005bb950(int *arg1);
 int FUN_005bb9e0(...);
 int FUN_005bba40(...);
 int FUN_005bbc10(...);
 int FUN_005bbfd0(...);
 int FUN_005bc270(...);
 undefined4  FUN_005bc2a0();
-undefined4 __fastcall FUN_005bc2b0(int param_1, int _edx, int param_2, undefined4 *param_3);
+undefined4 __fastcall FUN_005bc2b0(int arg1, int _edx, int arg2, undefined4 *arg3);
 int FUN_005bc2e0(...);
 int FUN_005bc310(...);
 int FUN_005bc9d0(...);
 int FUN_005bca40(...);
-void __fastcall FUN_005bca60(int param_1, int _edx, int *param_2);
-undefined4 __fastcall FUN_005bcb80(undefined4 param_1, int _edx, byte param_2);
+void __fastcall FUN_005bca60(int arg1, int _edx, int *arg2);
+undefined4 __fastcall FUN_005bcb80(undefined4 arg1, int _edx, byte arg2);
 int FUN_005bcbb0(...);
 int FUN_005bd070(...);
 int FUN_005bd0f0(...);
 int FUN_005bd340(...);
 int FUN_005bd3c0(...);
 int FUN_005bd4d0(...);
-void __fastcall FUN_005bd540(int param_1, int _edx, int param_2);
-undefined4 __fastcall FUN_005bd580(int param_1);
-void __fastcall FUN_005bd5a0(int param_1, int _edx, int param_2, int param_3);
-int *  FUN_005bd670(int *param_1, int *param_2);
+void __fastcall FUN_005bd540(int arg1, int _edx, int arg2);
+undefined4 __fastcall FUN_005bd580(int arg1);
+void __fastcall FUN_005bd5a0(int arg1, int _edx, int arg2, int arg3);
+int *  FUN_005bd670(int *arg1, int *arg2);
 int FUN_005bd6e0(...);
 int FUN_005bd710(...);
-void __fastcall FUN_005bd910(int param_1, int _edx, int param_2);
-void __fastcall FUN_005bd9b0(int param_1);
+void __fastcall FUN_005bd910(int arg1, int _edx, int arg2);
+void __fastcall FUN_005bd9b0(int arg1);
 int FUN_005bda60(...);
-undefined4 *  FUN_005bda90(undefined4 *param_1, int param_2, undefined4 *param_3);
+undefined4 *  FUN_005bda90(undefined4 *arg1, int arg2, undefined4 *arg3);
 int FUN_005bdb00(...);
-undefined4 *  FUN_005bdd00(undefined4 *param_1, undefined4 *param_2, undefined4 *param_3);
-undefined4 *  FUN_005bdd70(int param_1, int param_2, undefined4 *param_3);
-void __fastcall FUN_005bddf0(int *param_1);
-void  FUN_005bde30(undefined4 *param_1, undefined4 *param_2, undefined4 *param_3);
-undefined4 *  FUN_005bde90(undefined4 *param_1, int param_2, undefined4 *param_3);
+undefined4 *  FUN_005bdd00(undefined4 *arg1, undefined4 *arg2, undefined4 *arg3);
+undefined4 *  FUN_005bdd70(int arg1, int arg2, undefined4 *arg3);
+void __fastcall FUN_005bddf0(int *arg1);
+void  FUN_005bde30(undefined4 *arg1, undefined4 *arg2, undefined4 *arg3);
+undefined4 *  FUN_005bde90(undefined4 *arg1, int arg2, undefined4 *arg3);
 int FUN_005bdf10(...);
 int FUN_005bdf60(...);
 int FUN_005be0d0(...);
@@ -61,29 +61,29 @@ int FUN_005be300(...);
 int FUN_005be340(...);
 int FUN_005be370(...);
 int FUN_005be430(...);
-void __fastcall FUN_005be4a0(int param_1);
-void __fastcall FUN_005be4e0(int param_1, int _edx, int param_2, int param_3);
-void __fastcall FUN_005be620(int *param_1, int _edx, float param_2);
+void __fastcall FUN_005be4a0(int arg1);
+void __fastcall FUN_005be4e0(int arg1, int _edx, int arg2, int arg3);
+void __fastcall FUN_005be620(int *arg1, int _edx, float arg2);
 int FUN_005be6d0(...);
-void __fastcall FUN_005be6f0(int param_1, int _edx, int *param_2);
+void __fastcall FUN_005be6f0(int arg1, int _edx, int *arg2);
 int FUN_005be740(...);
 int FUN_005be7f0(...);
-int __fastcall FUN_005be840(int *param_1);
-void __fastcall FUN_005be860(int param_1, int _edx, undefined4 param_2);
-void __fastcall FUN_005be880(int param_1, int _edx, undefined4 param_2);
-uint * __fastcall FUN_005be8a0(uint *param_1, int _edx, uint param_2);
+int __fastcall FUN_005be840(int *arg1);
+void __fastcall FUN_005be860(int arg1, int _edx, undefined4 arg2);
+void __fastcall FUN_005be880(int arg1, int _edx, undefined4 arg2);
+uint * __fastcall FUN_005be8a0(uint *arg1, int _edx, uint arg2);
 int FUN_005be920(...);
-void __fastcall FUN_005bea10(int param_1, int _edx, undefined4 param_2);
-void __fastcall FUN_005bea60(int param_1, int _edx, char *param_2);
-void __fastcall FUN_005beac0(int param_1, int _edx, char *param_2);
-void  FUN_005beb40(undefined4 *param_1, undefined4 *param_2, undefined4 *param_3);
-void  FUN_005beb70(undefined4 *param_1, int param_2, undefined4 *param_3);
-void __fastcall FUN_005beba0(int param_1, int _edx, int param_2);
-bool __fastcall FUN_005bfc90(int param_1, int _edx, uint param_2);
-void __fastcall FUN_005bfcd0(int param_1);
-void __fastcall FUN_005bfe60(int *param_1, int _edx, undefined4 *param_2, undefined4 *param_3, undefined4 param_4, uint param_5, char param_6);
-void  FUN_005bff50(int *param_1, int param_2, int param_3, undefined4 param_4);
-/* WARNING: Removing unreachable block (ram,0x005c012b) */ /* WARNING: Removing unreachable block (ram,0x005c0130) */ void __fastcall FUN_005bff80(int param_1, int _edx, undefined4 *param_2);
+void __fastcall FUN_005bea10(int arg1, int _edx, undefined4 arg2);
+void __fastcall FUN_005bea60(int arg1, int _edx, char *arg2);
+void __fastcall FUN_005beac0(int arg1, int _edx, char *arg2);
+void  FUN_005beb40(undefined4 *arg1, undefined4 *arg2, undefined4 *arg3);
+void  FUN_005beb70(undefined4 *arg1, int arg2, undefined4 *arg3);
+void __fastcall FUN_005beba0(int arg1, int _edx, int arg2);
+bool __fastcall FUN_005bfc90(int arg1, int _edx, uint arg2);
+void __fastcall FUN_005bfcd0(int arg1);
+void __fastcall FUN_005bfe60(int *arg1, int _edx, undefined4 *arg2, undefined4 *arg3, undefined4 arg4, uint arg5, char arg6);
+void  FUN_005bff50(int *arg1, int arg2, int arg3, undefined4 arg4);
+/* WARNING: Removing unreachable block (ram,0x005c012b) */ /* WARNING: Removing unreachable block (ram,0x005c0130) */ void __fastcall FUN_005bff80(int arg1, int _edx, undefined4 *arg2);
 int FUN_00408420(...);
 int FUN_00408a70(...);
 int FUN_00441a60(...);
@@ -165,31 +165,31 @@ extern undefined PTR_PTR_00a9ebe4;
 
 #pragma code_seg(".text$005BB4A0")
 struct S5BB4A0 { int pad0; undefined4 **b; undefined4 **e; int pad1; int cnt; };
-void __fastcall FUN_005bb4a0(S5BB4A0 *param_1)
+void __fastcall FUN_005bb4a0(S5BB4A0 *arg1)
 {
-  undefined4 *puVar1;
-  undefined4 *puVar2;
-  uint uVar3;
+  undefined4 *pu1;
+  undefined4 *pu2;
+  uint u3;
   
-  for (uVar3 = 0; uVar3 < (uint)(param_1->e - param_1->b); uVar3++) {
-      puVar2 = param_1->b[uVar3];
-      while (puVar2 != (undefined4 *)0x0) {
-        puVar1 = (undefined4 *)*puVar2;
-        if (puVar2[8] != 0) {
-          FUN_0090cf63(puVar2[8]);
+  for (u3 = 0; u3 < (uint)(arg1->e - arg1->b); u3++) {
+      pu2 = arg1->b[u3];
+      while (pu2 != (undefined4 *)0x0) {
+        pu1 = (undefined4 *)*pu2;
+        if (pu2[8] != 0) {
+          FUN_0090cf63(pu2[8]);
         }
-        if (puVar2[5] != 0) {
-          FUN_0090cf63(puVar2[5]);
+        if (pu2[5] != 0) {
+          FUN_0090cf63(pu2[5]);
         }
-        if (puVar2[2] != 0) {
-          FUN_0090cf63(puVar2[2]);
+        if (pu2[2] != 0) {
+          FUN_0090cf63(pu2[2]);
         }
-        FUN_0090cf63(puVar2);
-        puVar2 = puVar1;
+        FUN_0090cf63(pu2);
+        pu2 = pu1;
       }
-      param_1->b[uVar3] = 0;
+      arg1->b[u3] = 0;
   }
-  param_1->cnt = 0;
+  arg1->cnt = 0;
   return;
 }
 

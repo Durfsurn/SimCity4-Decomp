@@ -77,12 +77,12 @@ typedef unsigned char undefined; typedef unsigned char undefined1; typedef unsig
 typedef unsigned int undefined4; typedef unsigned long long undefined8; typedef unsigned long long ulonglong; typedef long long longlong;
 typedef unsigned int uint32_t; typedef int int32_t;
 typedef int code(...); typedef double float10;
-void  FUN_00544890(int param_1);
-undefined4 __fastcall FUN_005448d0(int *param_1, int _edx, int param_2);
-void __fastcall FUN_00544c40(int *param_1);
-char __fastcall FUN_00544da0(int *param_1);
+void  FUN_00544890(int arg1);
+undefined4 __fastcall FUN_005448d0(int *arg1, int _edx, int arg2);
+void __fastcall FUN_00544c40(int *arg1);
+char __fastcall FUN_00544da0(int *arg1);
 int FUN_00544f30(...);
-void  FUN_00545130(int param_1, int param_2);
+void  FUN_00545130(int arg1, int arg2);
 int FUN_00545160(...);
 int FUN_00545360(...);
 int FUN_00545500(...);
@@ -90,32 +90,32 @@ int FUN_00545690(...);
 int FUN_005457c0(...);
 int FUN_00545f20(...);
 float10  FUN_00546040();
-int __fastcall FUN_005460f0(int param_1, int _edx, byte param_2);
+int __fastcall FUN_005460f0(int arg1, int _edx, byte arg2);
 int FUN_00546150(...);
 int FUN_00546530(...);
 int FUN_00546860(...);
-int __fastcall FUN_00546960(int param_1, int _edx, byte param_2);
+int __fastcall FUN_00546960(int arg1, int _edx, byte arg2);
 int FUN_00546990(...);
-undefined4 __fastcall FUN_00546a10(int *param_1, int _edx, int param_2);
-char __fastcall FUN_00546bc0(int *param_1, int _edx, undefined4 param_2);
-void __fastcall FUN_00546cb0(int param_1, int _edx, undefined4 *param_2);
-void __fastcall FUN_00546cc0(int *param_1, int _edx, undefined4 param_2, undefined4 param_3);
-void  FUN_00546d20(undefined4 param_1);
-bool __fastcall FUN_00546db0(int param_1, int _edx, int *param_2);
+undefined4 __fastcall FUN_00546a10(int *arg1, int _edx, int arg2);
+char __fastcall FUN_00546bc0(int *arg1, int _edx, undefined4 arg2);
+void __fastcall FUN_00546cb0(int arg1, int _edx, undefined4 *arg2);
+void __fastcall FUN_00546cc0(int *arg1, int _edx, undefined4 arg2, undefined4 arg3);
+void  FUN_00546d20(undefined4 arg1);
+bool __fastcall FUN_00546db0(int arg1, int _edx, int *arg2);
 int FUN_00546ef0(...);
 int FUN_00547800(...);
-int __fastcall FUN_005478e0(int param_1, int _edx, byte param_2);
+int __fastcall FUN_005478e0(int arg1, int _edx, byte arg2);
 int FUN_00547930(...);
-void __fastcall FUN_005479f0(int *param_1, int _edx, undefined4 param_2, undefined4 param_3);
-void __fastcall FUN_00547ad0(int param_1, int _edx, int *param_2, char param_3);
-void __fastcall FUN_00547b50(int param_1, int _edx, int *param_2, char param_3);
-bool __fastcall FUN_00547bd0(int param_1, int _edx, int *param_2);
+void __fastcall FUN_005479f0(int *arg1, int _edx, undefined4 arg2, undefined4 arg3);
+void __fastcall FUN_00547ad0(int arg1, int _edx, int *arg2, char arg3);
+void __fastcall FUN_00547b50(int arg1, int _edx, int *arg2, char arg3);
+bool __fastcall FUN_00547bd0(int arg1, int _edx, int *arg2);
 int FUN_00547d90(...);
-undefined4 __fastcall FUN_00548dc0(int param_1, int _edx, int *param_2);
-void __fastcall FUN_00548f10(int param_1);
+undefined4 __fastcall FUN_00548dc0(int arg1, int _edx, int *arg2);
+void __fastcall FUN_00548f10(int arg1);
 int FUN_0054a2a0(...);
 int FUN_0054a500(...);
-void __fastcall FUN_0054a530(int param_1);
+void __fastcall FUN_0054a530(int arg1);
 int FUN_0054a5f0(...);
 int FUN_00407fa0(...);
 int FUN_00408480(...);
@@ -235,55 +235,55 @@ extern P544 G544_Rng;
 #define S16 S4 S4 S4 S4
 struct S544 { S16 S16 S16 S16 S16 S16 S16 S16 S16 S4 S4 S4 S1 S1 virtual void Call278(); };
 #pragma code_seg(".text$00544DA0")
-char __fastcall FUN_00544da0(int *param_1)
+char __fastcall FUN_00544da0(int *arg1)
 {
-    char cVar1;
-    byte bVar2;
-    char cVar3;
-    int *piVar4;
-    byte *pbVar5;
-    uint uVar6;
-    byte bVar7;
-    cVar1 = (char)VC0(param_1 + 1, 5);
-    if (cVar1 == '\0')
+    char c1;
+    byte b2;
+    char c3;
+    int *pi4;
+    byte *pb5;
+    uint u6;
+    byte b7;
+    c1 = (char)VC0(arg1 + 1, 5);
+    if (c1 == '\0')
     {
-        ((S544*)param_1)->Call278();
+        ((S544*)arg1)->Call278();
     }
-    cVar1 = ((P544*)param_1)->Init_0054d790();
-    if (cVar1 != '\0')
+    c1 = ((P544*)arg1)->Init_0054d790();
+    if (c1 != '\0')
     {
-        piVar4 = (int *)param_1[0x44];
-        if (piVar4 != (int *)param_1[0x45])
+        pi4 = (int *)arg1[0x44];
+        if (pi4 != (int *)arg1[0x45])
         {
             do
             {
-                if ((int *)0x0 != (int *)*piVar4)
+                if ((int *)0x0 != (int *)*pi4)
                 {
-                    VC1((int *)*piVar4,14,0x3c23d70a);
+                    VC1((int *)*pi4,14,0x3c23d70a);
                 }
-                piVar4 = piVar4 + 1;
+                pi4 = pi4 + 1;
             }
-            while (piVar4 != (int *)param_1[0x45]);
+            while (pi4 != (int *)arg1[0x45]);
         }
-        bVar7 = DAT_00b21d04;
-        bVar2 = DAT_00b21d05;
-        piVar4 = (int *)VC0(param_1 + 1, 6);
-        if ((piVar4 != (int *)0x0) &&
-       (piVar4 = (int *)VC1(piVar4,9,0xea958845), piVar4 != (int *)0x0))
+        b7 = DAT_00b21d04;
+        b2 = DAT_00b21d05;
+        pi4 = (int *)VC0(arg1 + 1, 6);
+        if ((pi4 != (int *)0x0) &&
+       (pi4 = (int *)VC1(pi4,9,0xea958845), pi4 != (int *)0x0))
         {
-            piVar4 = (int *)VC0(piVar4,5);
-            pbVar5 = (byte *)VC0(piVar4,95);
-            uVar6 = VC0(piVar4,4);
-            if (1 < uVar6)
+            pi4 = (int *)VC0(pi4,5);
+            pb5 = (byte *)VC0(pi4,95);
+            u6 = VC0(pi4,4);
+            if (1 < u6)
             {
-                bVar7 = *pbVar5;
-                bVar2 = pbVar5[1];
+                b7 = *pb5;
+                b2 = pb5[1];
             }
         }
-        cVar3 = G544_Rng.Rnd_00913a06(((uint)bVar2 - (uint)bVar7) + 1);
-        *(byte *)(param_1 + 0x9c) = cVar3 + bVar7;
+        c3 = G544_Rng.Rnd_00913a06(((uint)b2 - (uint)b7) + 1);
+        *(byte *)(arg1 + 0x9c) = c3 + b7;
     }
-    return cVar1;
+    return c1;
 }
 #pragma code_seg()
 

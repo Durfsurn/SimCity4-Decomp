@@ -573,4 +573,3 @@ unsigned long WinQ::Get8B09E0()
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cGZWinLuaScriptConsole/LuaDbg86_p.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cGZWinLuaScriptConsole/LuaDbg86_p.cpp)

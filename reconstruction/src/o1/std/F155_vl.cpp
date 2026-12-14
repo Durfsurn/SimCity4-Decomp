@@ -1,5 +1,4 @@
 // flags: o1
-typedef unsigned int u32;
 #include <vector>
 #include <list>
 template <class T> struct f155Al : std::allocator<T>

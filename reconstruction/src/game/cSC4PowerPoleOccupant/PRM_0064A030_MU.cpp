@@ -184,4 +184,3 @@ bool G306QI_0064A030_0064A030::F(unsigned id, void** out)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4PowerPoleOccupant/PRM_0064A030_MU.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4PowerPoleOccupant/PRM_0064A030_MU.cpp)

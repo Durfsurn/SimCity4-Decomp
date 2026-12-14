@@ -4,14 +4,14 @@ typedef unsigned char undefined; typedef unsigned char undefined1; typedef unsig
 typedef unsigned int undefined4; typedef unsigned long long undefined8; typedef unsigned long long ulonglong; typedef long long longlong;
 typedef unsigned int uint32_t; typedef int int32_t;
 typedef int code(...); typedef double float10;
-undefined4  FUN_004f04d0(int param_1, int *param_2);
+undefined4  FUN_004f04d0(int arg1, int *arg2);
 int FUN_004f0510(...);
 int FUN_004f0570(...);
-/* WARNING: Removing unreachable block (ram,0x004f0793) */ /* WARNING: Removing unreachable block (ram,0x004f07d1) */ /* WARNING: Removing unreachable block (ram,0x004f07e7) */ /* WARNING: Removing unreachable block (ram,0x004f07f5) */ /* WARNING: Removing unreachable block (ram,0x004f07f9) */ /* WARNING: Removing unreachable block (ram,0x004f07fe) */ /* WARNING: Removing unreachable block (ram,0x004f0805) */ /* WARNING: Removing unreachable block (ram,0x004f080c) */ /* WARNING: Removing unreachable block (ram,0x004f082e) */ /* WARNING: Removing unreachable block (ram,0x004f0868) */ /* WARNING: Removing unreachable block (ram,0x004f0871) */ /* WARNING: Removing unreachable block (ram,0x004f0875) */ /* WARNING: Removing unreachable block (ram,0x004f0813) */ undefined4 __fastcall FUN_004f0740(int param_1);
-void __fastcall FUN_004f08f0(int *param_1, int _edx, int param_2);
+/* WARNING: Removing unreachable block (ram,0x004f0793) */ /* WARNING: Removing unreachable block (ram,0x004f07d1) */ /* WARNING: Removing unreachable block (ram,0x004f07e7) */ /* WARNING: Removing unreachable block (ram,0x004f07f5) */ /* WARNING: Removing unreachable block (ram,0x004f07f9) */ /* WARNING: Removing unreachable block (ram,0x004f07fe) */ /* WARNING: Removing unreachable block (ram,0x004f0805) */ /* WARNING: Removing unreachable block (ram,0x004f080c) */ /* WARNING: Removing unreachable block (ram,0x004f082e) */ /* WARNING: Removing unreachable block (ram,0x004f0868) */ /* WARNING: Removing unreachable block (ram,0x004f0871) */ /* WARNING: Removing unreachable block (ram,0x004f0875) */ /* WARNING: Removing unreachable block (ram,0x004f0813) */ undefined4 __fastcall FUN_004f0740(int arg1);
+void __fastcall FUN_004f08f0(int *arg1, int _edx, int arg2);
 int FUN_004f0940(...);
 int FUN_004f0a30(...);
-undefined4 __fastcall FUN_004f0ac0(int param_1, int _edx, uint param_2);
+undefined4 __fastcall FUN_004f0ac0(int arg1, int _edx, uint arg2);
 int FUN_004f0b40(...);
 int FUN_004f0c20(...);
 int FUN_004f0d40(...);
@@ -30,19 +30,19 @@ int FUN_004f1930(...);
 int FUN_004f19e0(...);
 int FUN_004f1a50(...);
 int FUN_004f1e50(...);
-undefined *  FUN_004f1f70(int param_1);
-uint  FUN_004f1f90(int param_1, int param_2);
+undefined *  FUN_004f1f70(int arg1);
+uint  FUN_004f1f90(int arg1, int arg2);
 int FUN_004f2020(...);
-undefined1 __fastcall FUN_004f2140(int *param_1, int _edx, undefined4 param_2);
-void __fastcall FUN_004f21b0(int *param_1, int _edx, int *param_2);
-undefined4 __fastcall FUN_004f2210(int param_1);
-void __fastcall FUN_004f2230(int param_1);
+undefined1 __fastcall FUN_004f2140(int *arg1, int _edx, undefined4 arg2);
+void __fastcall FUN_004f21b0(int *arg1, int _edx, int *arg2);
+undefined4 __fastcall FUN_004f2210(int arg1);
+void __fastcall FUN_004f2230(int arg1);
 void  FUN_004f22c0();
-int  FUN_004f23d0(uint *param_1, undefined4 *param_2);
+int  FUN_004f23d0(uint *arg1, undefined4 *arg2);
 int FUN_004f2450(...);
 int FUN_004f2520(...);
 void  FUN_004f2580();
-int __fastcall FUN_004f26d0(int *param_1);
+int __fastcall FUN_004f26d0(int *arg1);
 int FUN_004f2720(...);
 int FUN_00430310(...);
 int FUN_0043aba0(...);
@@ -145,21 +145,21 @@ struct I4F22 { virtual void a0(); virtual void a1(); virtual void Release(); vir
 struct R4F22 { virtual void a0(); virtual void a1(); virtual void a2(); virtual bool Get(int *key, unsigned id, I4F22 **out, int a, int b); };
 void  FUN_004f22c0()
 {
-  I4F22 *piVar3;
-  int local_c [3];
-  int uVar2;
+  I4F22 *pi3;
+  int loc_c [3];
+  int u2;
 
-  local_c[0] = 0x6534284a;
-  local_c[1] = 0xca25875d;
-  local_c[2] = 0x6a359c5d;
-  if ((*(R4F22**)&DAT_00b43ca8)->Get(local_c,0xa52160f5,&piVar3,0,0)) {
-    uVar2 = piVar3->Get7();
-    FUN_005fd480(uVar2,0x4a7cb3ba,&DAT_00b21a3c);
-    FUN_005fd480(uVar2,0x4a7cb3bb,&DAT_00b21a40);
-    FUN_005fd480(uVar2,0x4a7cb3bc,&DAT_00b09884);
-    FUN_005fd480(uVar2,0x4a7cb3bd,&DAT_00b09888);
-    FUN_005fd480(uVar2,0x4a7cb3bf,&DAT_00b0988c);
-    piVar3->Release();
+  loc_c[0] = 0x6534284a;
+  loc_c[1] = 0xca25875d;
+  loc_c[2] = 0x6a359c5d;
+  if ((*(R4F22**)&DAT_00b43ca8)->Get(loc_c,0xa52160f5,&pi3,0,0)) {
+    u2 = pi3->Get7();
+    FUN_005fd480(u2,0x4a7cb3ba,&DAT_00b21a3c);
+    FUN_005fd480(u2,0x4a7cb3bb,&DAT_00b21a40);
+    FUN_005fd480(u2,0x4a7cb3bc,&DAT_00b09884);
+    FUN_005fd480(u2,0x4a7cb3bd,&DAT_00b09888);
+    FUN_005fd480(u2,0x4a7cb3bf,&DAT_00b0988c);
+    pi3->Release();
   }
   return;
 }

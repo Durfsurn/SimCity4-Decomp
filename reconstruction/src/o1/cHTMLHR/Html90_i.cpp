@@ -1,6 +1,5 @@
 // flags: o1
 // HTML item layout/draw slots (ids 0x16 and 0x05).
-typedef unsigned int u32;
 struct cRZRect
 {
 	cRZRect() {}

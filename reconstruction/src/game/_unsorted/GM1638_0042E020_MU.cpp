@@ -329,4 +329,3 @@ void Si42E_0042E020::SetOcc(Oc42E_0042E020 *o)
 
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/_unsorted/GM1638_0042E020_MU.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/_unsorted/GM1638_0042E020_MU.cpp)

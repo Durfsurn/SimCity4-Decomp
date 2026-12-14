@@ -51,4 +51,3 @@ void G108C_005EBCD0_005EBCD0::FinalRelease()
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/_unsorted/PRM_005EBCD0_MU.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/_unsorted/PRM_005EBCD0_MU.cpp)

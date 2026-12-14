@@ -540,4 +540,3 @@ bool __stdcall F8B0690(cSCLua *a, cVarMemV *b)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cGZLua5DebugInfo/D55_LuaVar.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cGZLua5DebugInfo/D55_LuaVar.cpp)

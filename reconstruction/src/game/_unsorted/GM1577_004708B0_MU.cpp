@@ -4,36 +4,36 @@ typedef unsigned char undefined; typedef unsigned char undefined1; typedef unsig
 typedef unsigned int undefined4; typedef unsigned long long undefined8; typedef unsigned long long ulonglong_004708B0; typedef long long longlong;
 typedef unsigned int uint32_t; typedef int int32_t;
 typedef int code(...); typedef double float10_004708B0;
-void __fastcall FUN_0046f8d0_004708B0(int *param_1);
-void __fastcall FUN_0046f910_004708B0(int *param_1, int _edx, int param_2, int param_3);
-void __fastcall FUN_0046f9d0_004708B0(int *param_1);
-undefined4  FUN_0046fab0_004708B0(undefined4 param_1);
+void __fastcall FUN_0046f8d0_004708B0(int *arg1);
+void __fastcall FUN_0046f910_004708B0(int *arg1, int _edx, int arg2, int arg3);
+void __fastcall FUN_0046f9d0_004708B0(int *arg1);
+undefined4  FUN_0046fab0_004708B0(undefined4 arg1);
 int FUN_0046fb10_004708B0(...);
-undefined1 __fastcall FUN_0046fd50_004708B0(int param_1);
-void __fastcall FUN_0046fdd0_004708B0(int param_1, int _edx, int param_2);
-uint __fastcall FUN_0046fe00_004708B0(int param_1, int _edx, uint param_2);
-void  FUN_0046fe80_004708B0(undefined4 *param_1, int param_2, undefined4 *param_3);
-void  FUN_0046fec0_004708B0(int param_1, int param_2, undefined4 *param_3);
-void __fastcall FUN_0046ffc0_004708B0(float *param_1, bool _edx, float *param_2);
-int * __fastcall FUN_00470010_004708B0(int *param_1, int _edx, int param_2, int param_3, int param_4, int param_5);
-uint __fastcall FUN_00470130_004708B0(int param_1, int _edx, int *param_2);
-void __fastcall FUN_00470250_004708B0(int param_1, int _edx, char param_2);
-undefined1 *  FUN_004702b0_004708B0(undefined1 *param_1, undefined1 *param_2, undefined1 *param_3);
-void  FUN_00470330_004708B0(char *param_1, char *param_2, int param_3);
-int  FUN_004703b0_004708B0(undefined4 *param_1, undefined4 *param_2, undefined4 *param_3);
-void  FUN_004703f0_004708B0(undefined4 *param_1, undefined4 *param_2, undefined4 *param_3);
-char *  FUN_00470430_004708B0(int param_1, int param_2, char *param_3);
-void  FUN_004706e0_004708B0(undefined4 *param_1, int param_2, undefined4 *param_3);
-void  FUN_004707d0_004708B0(undefined1 *param_1, int param_2);
-char *  FUN_004708b0_004708B0(int param_1, int param_2, char *param_3);
+undefined1 __fastcall FUN_0046fd50_004708B0(int arg1);
+void __fastcall FUN_0046fdd0_004708B0(int arg1, int _edx, int arg2);
+uint __fastcall FUN_0046fe00_004708B0(int arg1, int _edx, uint arg2);
+void  FUN_0046fe80_004708B0(undefined4 *arg1, int arg2, undefined4 *arg3);
+void  FUN_0046fec0_004708B0(int arg1, int arg2, undefined4 *arg3);
+void __fastcall FUN_0046ffc0_004708B0(float *arg1, bool _edx, float *arg2);
+int * __fastcall FUN_00470010_004708B0(int *arg1, int _edx, int arg2, int arg3, int arg4, int arg5);
+uint __fastcall FUN_00470130_004708B0(int arg1, int _edx, int *arg2);
+void __fastcall FUN_00470250_004708B0(int arg1, int _edx, char arg2);
+undefined1 *  FUN_004702b0_004708B0(undefined1 *arg1, undefined1 *arg2, undefined1 *arg3);
+void  FUN_00470330_004708B0(char *arg1, char *arg2, int arg3);
+int  FUN_004703b0_004708B0(undefined4 *arg1, undefined4 *arg2, undefined4 *arg3);
+void  FUN_004703f0_004708B0(undefined4 *arg1, undefined4 *arg2, undefined4 *arg3);
+char *  FUN_00470430_004708B0(int arg1, int arg2, char *arg3);
+void  FUN_004706e0_004708B0(undefined4 *arg1, int arg2, undefined4 *arg3);
+void  FUN_004707d0_004708B0(undefined1 *arg1, int arg2);
+char *  FUN_004708b0_004708B0(int arg1, int arg2, char *arg3);
 int FUN_00470b50_004708B0(...);
-void __fastcall FUN_00470bc0_004708B0(undefined1 *param_1);
+void __fastcall FUN_00470bc0_004708B0(undefined1 *arg1);
 int FUN_00470ca0_004708B0(...);
 int FUN_00470dc0_004708B0(...);
 int FUN_00470ec0_004708B0(...);
 int FUN_00471070_004708B0(...);
 int FUN_004710a0_004708B0(...);
-undefined4 __fastcall FUN_00471170_004708B0(int *param_1);
+undefined4 __fastcall FUN_00471170_004708B0(int *arg1);
 int FUN_004711c0_004708B0(...);
 int FUN_00471290_004708B0(...);
 int FUN_004712e0_004708B0(...);
@@ -87,127 +87,127 @@ extern undefined PTR_FUN_00a88460_004708B0;
 extern undefined PTR_PTR_00a88308_004708B0;
 
 #pragma code_seg(".text$004708B0")
-char *  FUN_004708b0_004708B0(int param_1, int param_2, char *param_3)
+char *  FUN_004708b0_004708B0(int arg1, int arg2, char *arg3)
 {
-    char *pcVar1;
+    char *pc1;
     {
-        undefined4 *puVar3;
-        char *pcVar2;
-        int iVar4;
-        iVar4 = (param_2 - param_1) / 0x38;
-        if (iVar4 >= 4)
+        undefined4 *pu3;
+        char *pc2;
+        int i4;
+        i4 = (arg2 - arg1) / 0x38;
+        if (i4 >= 4)
         {
-            unsigned iVar5;
-            iVar5 = (iVar4 - 4U >> 2) + 1;
-            pcVar2 = param_3 + -0x20;
-            puVar3 = (undefined4 *)(param_2 + -0x20);
-            param_3 = param_3 + iVar5 * -0xe0;
-            param_2 = param_2 + iVar5 * -0xe0;
-            iVar4 = iVar4 + iVar5 * -4;
+            unsigned i5;
+            i5 = (i4 - 4U >> 2) + 1;
+            pc2 = arg3 + -0x20;
+            pu3 = (undefined4 *)(arg2 + -0x20);
+            arg3 = arg3 + i5 * -0xe0;
+            arg2 = arg2 + i5 * -0xe0;
+            i4 = i4 + i5 * -4;
             do
             {
-                pcVar2[-0x18] = pcVar2[-0x18] + '\x01';
-                *(undefined4 *)(pcVar2 + -0x14) = puVar3[-5];
-                *(undefined4 *)(pcVar2 + -0x10) = puVar3[-4];
-                *(undefined4 *)(pcVar2 + -0xc) = puVar3[-3];
-                *(undefined4 *)(pcVar2 + -8) = puVar3[-2];
-                *(undefined4 *)(pcVar2 + -4) = puVar3[-1];
-                *(undefined4 *)pcVar2 = *puVar3;
-                *(undefined4 *)(pcVar2 + 4) = puVar3[1];
-                *(undefined4 *)(pcVar2 + 8) = puVar3[2];
-                *(undefined4 *)(pcVar2 + 0xc) = puVar3[3];
-                *(undefined4 *)(pcVar2 + 0x10) = puVar3[4];
-                *(undefined4 *)(pcVar2 + 0x14) = puVar3[5];
-                *(undefined4 *)(pcVar2 + 0x18) = puVar3[6];
+                pc2[-0x18] = pc2[-0x18] + '\x01';
+                *(undefined4 *)(pc2 + -0x14) = pu3[-5];
+                *(undefined4 *)(pc2 + -0x10) = pu3[-4];
+                *(undefined4 *)(pc2 + -0xc) = pu3[-3];
+                *(undefined4 *)(pc2 + -8) = pu3[-2];
+                *(undefined4 *)(pc2 + -4) = pu3[-1];
+                *(undefined4 *)pc2 = *pu3;
+                *(undefined4 *)(pc2 + 4) = pu3[1];
+                *(undefined4 *)(pc2 + 8) = pu3[2];
+                *(undefined4 *)(pc2 + 0xc) = pu3[3];
+                *(undefined4 *)(pc2 + 0x10) = pu3[4];
+                *(undefined4 *)(pc2 + 0x14) = pu3[5];
+                *(undefined4 *)(pc2 + 0x18) = pu3[6];
                 {
-                    *(undefined4 *)(pcVar2 + 0x1c) = puVar3[7];
+                    *(undefined4 *)(pc2 + 0x1c) = pu3[7];
                 }
-                pcVar2[-0x17] = *(char *)((int)puVar3 + -0x17);
-                pcVar2[-0x50] = pcVar2[-0x50] + '\x01';
-                *(undefined4 *)(pcVar2 + -0x4c) = puVar3[-0x13];
-                *(undefined4 *)(pcVar2 + -0x48) = puVar3[-0x12];
-                *(undefined4 *)(pcVar2 + -0x44) = puVar3[-0x11];
-                *(undefined4 *)(pcVar2 + -0x40) = puVar3[-0x10];
-                *(undefined4 *)(pcVar2 + -0x3c) = puVar3[-0xf];
-                *(undefined4 *)(pcVar2 + -0x38) = puVar3[-0xe];
-                *(undefined4 *)(pcVar2 + -0x34) = puVar3[-0xd];
-                *(undefined4 *)(pcVar2 + -0x30) = puVar3[-0xc];
-                *(undefined4 *)(pcVar2 + -0x2c) = puVar3[-0xb];
-                *(undefined4 *)(pcVar2 + -0x28) = puVar3[-10];
-                *(undefined4 *)(pcVar2 + -0x24) = puVar3[-9];
-                *(undefined4 *)(pcVar2 + -0x20) = puVar3[-8];
-                *(undefined4 *)(pcVar2 + -0x1c) = puVar3[-7];
-                pcVar2[-0x4f] = *(char *)((int)puVar3 + -0x4f);
-                pcVar2[-0x88] = pcVar2[-0x88] + '\x01';
-                *(undefined4 *)(pcVar2 + -0x84) = puVar3[-0x21];
-                *(undefined4 *)(pcVar2 + -0x80) = puVar3[-0x20];
-                *(undefined4 *)(pcVar2 + -0x7c) = puVar3[-0x1f];
-                *(undefined4 *)(pcVar2 + -0x78) = puVar3[-0x1e];
-                *(undefined4 *)(pcVar2 + -0x74) = puVar3[-0x1d];
-                *(undefined4 *)(pcVar2 + -0x70) = puVar3[-0x1c];
-                *(undefined4 *)(pcVar2 + -0x6c) = puVar3[-0x1b];
-                *(undefined4 *)(pcVar2 + -0x68) = puVar3[-0x1a];
-                *(undefined4 *)(pcVar2 + -100) = puVar3[-0x19];
-                *(undefined4 *)(pcVar2 + -0x60) = puVar3[-0x18];
-                *(undefined4 *)(pcVar2 + -0x5c) = puVar3[-0x17];
-                *(undefined4 *)(pcVar2 + -0x58) = puVar3[-0x16];
-                *(undefined4 *)(pcVar2 + -0x54) = puVar3[-0x15];
-                pcVar2[-0x87] = *(char *)((int)puVar3 + -0x87);
-                pcVar2[-0xc0] = pcVar2[-0xc0] + '\x01';
-                *(undefined4 *)(pcVar2 + -0xbc) = puVar3[-0x2f];
-                *(undefined4 *)(pcVar2 + -0xb8) = puVar3[-0x2e];
-                *(undefined4 *)(pcVar2 + -0xb4) = puVar3[-0x2d];
+                pc2[-0x17] = *(char *)((int)pu3 + -0x17);
+                pc2[-0x50] = pc2[-0x50] + '\x01';
+                *(undefined4 *)(pc2 + -0x4c) = pu3[-0x13];
+                *(undefined4 *)(pc2 + -0x48) = pu3[-0x12];
+                *(undefined4 *)(pc2 + -0x44) = pu3[-0x11];
+                *(undefined4 *)(pc2 + -0x40) = pu3[-0x10];
+                *(undefined4 *)(pc2 + -0x3c) = pu3[-0xf];
+                *(undefined4 *)(pc2 + -0x38) = pu3[-0xe];
+                *(undefined4 *)(pc2 + -0x34) = pu3[-0xd];
+                *(undefined4 *)(pc2 + -0x30) = pu3[-0xc];
+                *(undefined4 *)(pc2 + -0x2c) = pu3[-0xb];
+                *(undefined4 *)(pc2 + -0x28) = pu3[-10];
+                *(undefined4 *)(pc2 + -0x24) = pu3[-9];
+                *(undefined4 *)(pc2 + -0x20) = pu3[-8];
+                *(undefined4 *)(pc2 + -0x1c) = pu3[-7];
+                pc2[-0x4f] = *(char *)((int)pu3 + -0x4f);
+                pc2[-0x88] = pc2[-0x88] + '\x01';
+                *(undefined4 *)(pc2 + -0x84) = pu3[-0x21];
+                *(undefined4 *)(pc2 + -0x80) = pu3[-0x20];
+                *(undefined4 *)(pc2 + -0x7c) = pu3[-0x1f];
+                *(undefined4 *)(pc2 + -0x78) = pu3[-0x1e];
+                *(undefined4 *)(pc2 + -0x74) = pu3[-0x1d];
+                *(undefined4 *)(pc2 + -0x70) = pu3[-0x1c];
+                *(undefined4 *)(pc2 + -0x6c) = pu3[-0x1b];
+                *(undefined4 *)(pc2 + -0x68) = pu3[-0x1a];
+                *(undefined4 *)(pc2 + -100) = pu3[-0x19];
+                *(undefined4 *)(pc2 + -0x60) = pu3[-0x18];
+                *(undefined4 *)(pc2 + -0x5c) = pu3[-0x17];
+                *(undefined4 *)(pc2 + -0x58) = pu3[-0x16];
+                *(undefined4 *)(pc2 + -0x54) = pu3[-0x15];
+                pc2[-0x87] = *(char *)((int)pu3 + -0x87);
+                pc2[-0xc0] = pc2[-0xc0] + '\x01';
+                *(undefined4 *)(pc2 + -0xbc) = pu3[-0x2f];
+                *(undefined4 *)(pc2 + -0xb8) = pu3[-0x2e];
+                *(undefined4 *)(pc2 + -0xb4) = pu3[-0x2d];
                 {
-                    undefined4 * c_55 = puVar3;
-                    *(undefined4 *)(pcVar2 + -0xb0) = c_55[-0x2c];
+                    undefined4 * c_55 = pu3;
+                    *(undefined4 *)(pc2 + -0xb0) = c_55[-0x2c];
                 }
-                *(undefined4 *)(pcVar2 + -0xac) = puVar3[-0x2b];
-                *(undefined4 *)(pcVar2 + -0xa8) = puVar3[-0x2a];
-                *(undefined4 *)(pcVar2 + -0xa4) = puVar3[-0x29];
-                *(undefined4 *)(pcVar2 + -0xa0) = puVar3[-0x28];
-                *(undefined4 *)(pcVar2 + -0x9c) = puVar3[-0x27];
-                *(undefined4 *)(pcVar2 + -0x98) = puVar3[-0x26];
-                *(undefined4 *)(pcVar2 + -0x94) = puVar3[-0x25];
-                *(undefined4 *)(pcVar2 + -0x90) = puVar3[-0x24];
-                *(undefined4 *)(pcVar2 + -0x8c) = puVar3[-0x23];
-                pcVar2[-0xbf] = *(char *)((int)puVar3 + -0xbf);
-                puVar3 = puVar3 + -0x38;
-                pcVar2 = pcVar2 + -0xe0;
-                iVar5 = iVar5 + -1;
+                *(undefined4 *)(pc2 + -0xac) = pu3[-0x2b];
+                *(undefined4 *)(pc2 + -0xa8) = pu3[-0x2a];
+                *(undefined4 *)(pc2 + -0xa4) = pu3[-0x29];
+                *(undefined4 *)(pc2 + -0xa0) = pu3[-0x28];
+                *(undefined4 *)(pc2 + -0x9c) = pu3[-0x27];
+                *(undefined4 *)(pc2 + -0x98) = pu3[-0x26];
+                *(undefined4 *)(pc2 + -0x94) = pu3[-0x25];
+                *(undefined4 *)(pc2 + -0x90) = pu3[-0x24];
+                *(undefined4 *)(pc2 + -0x8c) = pu3[-0x23];
+                pc2[-0xbf] = *(char *)((int)pu3 + -0xbf);
+                pu3 = pu3 + -0x38;
+                pc2 = pc2 + -0xe0;
+                i5 = i5 + -1;
             }
-            while (iVar5 != 0);
+            while (i5 != 0);
         }
-        if (0 < iVar4)
+        if (0 < i4)
         {
-            pcVar2 = param_3 + 0x18;
-            puVar3 = (undefined4 *)(param_2 + 0x18);
+            pc2 = arg3 + 0x18;
+            pu3 = (undefined4 *)(arg2 + 0x18);
             do
             {
-                pcVar2 = pcVar2 + -0x38;
-                puVar3 = puVar3 + -0xe;
-                param_3 = param_3 + -0x38;
-                *param_3 = *param_3 + 1;
-                iVar4 = iVar4 + -1;
-                *(undefined4 *)(pcVar2 + -0x14) = puVar3[-5];
-                *(undefined4 *)(pcVar2 + -0x10) = puVar3[-4];
-                *(undefined4 *)(pcVar2 + -0xc) = puVar3[-3];
-                undefined4 * c_79 = puVar3;
-                *(undefined4 *)(pcVar2 + -8) = c_79[-2];
-                *(undefined4 *)(pcVar2 + -4) = puVar3[-1];
-                *(undefined4 *)pcVar2 = *puVar3;
-                *(undefined4 *)(pcVar2 + 4) = puVar3[1];
-                *(undefined4 *)(pcVar2 + 8) = puVar3[2];
-                *(undefined4 *)(pcVar2 + 0xc) = puVar3[3];
-                *(undefined4 *)(pcVar2 + 0x10) = puVar3[4];
-                *(undefined4 *)(pcVar2 + 0x14) = puVar3[5];
-                *(undefined4 *)(pcVar2 + 0x18) = puVar3[6];
-                *(undefined4 *)(pcVar2 + 0x1c) = puVar3[7];
-                pcVar2[-0x17] = *(char *)((int)puVar3 + -0x17);
+                pc2 = pc2 + -0x38;
+                pu3 = pu3 + -0xe;
+                arg3 = arg3 + -0x38;
+                *arg3 = *arg3 + 1;
+                i4 = i4 + -1;
+                *(undefined4 *)(pc2 + -0x14) = pu3[-5];
+                *(undefined4 *)(pc2 + -0x10) = pu3[-4];
+                *(undefined4 *)(pc2 + -0xc) = pu3[-3];
+                undefined4 * c_79 = pu3;
+                *(undefined4 *)(pc2 + -8) = c_79[-2];
+                *(undefined4 *)(pc2 + -4) = pu3[-1];
+                *(undefined4 *)pc2 = *pu3;
+                *(undefined4 *)(pc2 + 4) = pu3[1];
+                *(undefined4 *)(pc2 + 8) = pu3[2];
+                *(undefined4 *)(pc2 + 0xc) = pu3[3];
+                *(undefined4 *)(pc2 + 0x10) = pu3[4];
+                *(undefined4 *)(pc2 + 0x14) = pu3[5];
+                *(undefined4 *)(pc2 + 0x18) = pu3[6];
+                *(undefined4 *)(pc2 + 0x1c) = pu3[7];
+                pc2[-0x17] = *(char *)((int)pu3 + -0x17);
             }
-            while (iVar4 != 0);
+            while (i4 != 0);
         }
     }
-    return param_3;
+    return arg3;
 }
 #pragma code_seg()
 

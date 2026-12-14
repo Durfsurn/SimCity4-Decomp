@@ -48,4 +48,3 @@ void H_0056D6E0::Erase(N_0056D6E0 **pn)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/_unsorted/PRM_0056D6E0_M.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/_unsorted/PRM_0056D6E0_M.cpp)

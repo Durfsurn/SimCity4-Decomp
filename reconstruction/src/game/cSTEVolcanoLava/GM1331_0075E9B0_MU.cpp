@@ -20,12 +20,12 @@ struct D75_0075E9B0 : B75a_0075E9B0, B75b_0075E9B0 {
   V75_0075E9B0 vec;
 };
 #pragma code_seg(".text$0075E9B0")
-void __fastcall FUN_0075e9b0_0075E9B0(D75_0075E9B0* param_1)
+void __fastcall FUN_0075e9b0_0075E9B0(D75_0075E9B0* arg1)
 {
-  param_1->vec.~V75_0075E9B0();
-  param_1->m2.~M75b_0075E9B0();
-  param_1->m1.~M75a_0075E9B0();
-  ((B75b_0075E9B0*)param_1)->~B75b_0075E9B0();
+  arg1->vec.~V75_0075E9B0();
+  arg1->m2.~M75b_0075E9B0();
+  arg1->m1.~M75a_0075E9B0();
+  ((B75b_0075E9B0*)arg1)->~B75b_0075E9B0();
 }
 #pragma code_seg()
 

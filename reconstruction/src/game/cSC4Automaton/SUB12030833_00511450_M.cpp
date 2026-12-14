@@ -77,14 +77,14 @@ typedef unsigned char undefined; typedef unsigned char undefined1; typedef unsig
 typedef unsigned int undefined4; typedef unsigned long long undefined8; typedef unsigned long long ulonglong; typedef long long longlong;
 typedef unsigned int uint32_t; typedef int int32_t;
 typedef int code(...); typedef double float10;
-undefined4 __fastcall FUN_00510240(int param_1, int _edx, int param_2);
+undefined4 __fastcall FUN_00510240(int param_1, int _edx, int arg2);
 undefined4 __fastcall FUN_005102a0(int *param_1);
-bool __fastcall FUN_00510360(int param_1, int _edx, undefined4 *param_2);
+bool __fastcall FUN_00510360(int param_1, int _edx, undefined4 *arg2);
 void __fastcall FUN_00510410(int *param_1);
 void  FUN_00510450(int param_1);
-int  FUN_00510490(int param_1, int param_2, int param_3);
-void __cdecl FUN_005104f0(int *param_1, int _edx, int *param_2, int param_3, int param_4, uint *param_5, int param_6);
-int *  FUN_005105c0(int *param_1, int param_2, int *param_3);
+int  FUN_00510490(int param_1, int arg2, int arg3);
+void __cdecl FUN_005104f0(int *param_1, int _edx, int *arg2, int arg3, int arg4, uint *arg5, int arg6);
+int *  FUN_005105c0(int *param_1, int arg2, int *arg3);
 int FUN_00510650(...);
 void __fastcall FUN_00510c40(int *param_1);
 int FUN_00510c80(...);
@@ -93,13 +93,13 @@ void __fastcall FUN_00510de0(int param_1);
 int FUN_00510e50(...);
 int FUN_00510f10(...);
 int FUN_00510fa0(...);
-void  FUN_00511040(int *param_1, int *param_2);
-uint __fastcall FUN_00511450(int *param_1, int _edx, int param_2);
-int * __stdcall FUN_005117d0(int *param_1, int _edx, int *param_2);
+void  FUN_00511040(int *param_1, int *arg2);
+uint __fastcall FUN_00511450(int *param_1, int _edx, int arg2);
+int * __stdcall FUN_005117d0(int *param_1, int _edx, int *arg2);
 int FUN_00511900(...);
-int * __fastcall FUN_00511f00(int *param_1, int _edx, int *param_2);
+int * __fastcall FUN_00511f00(int *param_1, int _edx, int *arg2);
 int FUN_00512030(...);
-undefined4 * __fastcall FUN_005120e0(undefined4 *param_1, int _edx, undefined4 *param_2);
+undefined4 * __fastcall FUN_005120e0(undefined4 *param_1, int _edx, undefined4 *arg2);
 int FUN_005121a0(...);
 undefined4 * __fastcall FUN_00512260(undefined4 *param_1);
 int FUN_005125e0(...);
@@ -110,13 +110,13 @@ int FUN_00512b60(...);
 int FUN_005137d0(...);
 int FUN_00513810(...);
 int FUN_00513e60(...);
-int * __fastcall FUN_00513ff0(int *param_1, int _edx, int *param_2);
+int * __fastcall FUN_00513ff0(int *param_1, int _edx, int *arg2);
 float10 __fastcall FUN_00514c70(int param_1);
-undefined4 __fastcall FUN_00514d10(int *param_1, int _edx, uint param_2, int *param_3);
+undefined4 __fastcall FUN_00514d10(int *param_1, int _edx, uint arg2, int *arg3);
 void __fastcall FUN_00514e30(int *param_1);
 int FUN_00514f60(...);
 float * __fastcall FUN_00514fc0(float *param_1);
-float * __fastcall FUN_00515080(float *param_1, int _edx, float param_2);
+float * __fastcall FUN_00515080(float *param_1, int _edx, float arg2);
 int FUN_004089b0(...);
 int FUN_00408a70(...);
 int FUN_0040d5e0(...);
@@ -201,7 +201,7 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 
 
 struct TC_00913a46_4 { int FUN_00913a46(int,int,int,int); };
-struct TS_00511450 { bool FUN_00511450(int param_2); };
+struct TS_00511450 { bool FUN_00511450(int arg2); };
 #define param_1 ((int *)this)
 struct V3_1412 {
     float x, y, z;
@@ -226,9 +226,9 @@ struct State1412 {
 #define SF(o,T) (*(T*)((char*)p + (o)))
 #define TF(o,T) (*(T*)((char*)this + (o)))
 #pragma code_seg(".text$00511450")
-bool TS_00511450::FUN_00511450(int param_2)
+bool TS_00511450::FUN_00511450(int arg2)
 {
-    State1412* p = (State1412*)param_2;
+    State1412* p = (State1412*)arg2;
     if (p != 0)
     {
     p->v20 = param_1[0x21];

@@ -22,4 +22,3 @@ bool W383n_00562ED0::F()
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4ViewInputControlPlayerDrive/PRM_00562ED0_M.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4ViewInputControlPlayerDrive/PRM_00562ED0_M.cpp)

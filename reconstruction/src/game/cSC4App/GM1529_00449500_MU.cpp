@@ -4,42 +4,42 @@ typedef unsigned char undefined; typedef unsigned char undefined1; typedef unsig
 typedef unsigned int undefined4; typedef unsigned long long undefined8; typedef unsigned long long ulonglong_00449500; typedef long long longlong;
 typedef unsigned int uint32_t; typedef int int32_t;
 typedef int code(...); typedef double float10_00449500;
-undefined4 __fastcall FUN_00447e60_00449500(int *param_1, int _edx, uint param_2, int *param_3);
-void __fastcall FUN_00447ee0_00449500(int param_1, int _edx, char param_2);
-void __fastcall FUN_00447f40_00449500(int param_1, int _edx, int param_2, uint param_3);
-void __fastcall FUN_00447f70_00449500(int *param_1);
-void __fastcall FUN_00447f90_00449500(int param_1, int _edx, char param_2, undefined4 param_3);
-undefined4 __fastcall FUN_00448010_00449500(int param_1);
-void __fastcall FUN_004480b0_00449500(int param_1, int _edx, int *param_2);
+undefined4 __fastcall FUN_00447e60_00449500(int *arg1, int _edx, uint arg2, int *arg3);
+void __fastcall FUN_00447ee0_00449500(int arg1, int _edx, char arg2);
+void __fastcall FUN_00447f40_00449500(int arg1, int _edx, int arg2, uint arg3);
+void __fastcall FUN_00447f70_00449500(int *arg1);
+void __fastcall FUN_00447f90_00449500(int arg1, int _edx, char arg2, undefined4 arg3);
+undefined4 __fastcall FUN_00448010_00449500(int arg1);
+void __fastcall FUN_004480b0_00449500(int arg1, int _edx, int *arg2);
 int FUN_00448130_00449500(...);
 int FUN_00448170_00449500(...);
-int * __fastcall FUN_00448230_00449500(int *param_1);
+int * __fastcall FUN_00448230_00449500(int *arg1);
 int FUN_00448250_00449500(...);
 int FUN_00448340_00449500(...);
-bool __fastcall FUN_00448650_00449500(int param_1, int _edx, int *param_2);
-void __fastcall FUN_00448730_00449500(int *param_1);
+bool __fastcall FUN_00448650_00449500(int arg1, int _edx, int *arg2);
+void __fastcall FUN_00448730_00449500(int *arg1);
 int FUN_00448c70_00449500(...);
 int FUN_00448e30_00449500(...);
 int FUN_00448ff0_00449500(...);
-undefined1 * __fastcall FUN_00449010_00449500(undefined1 *param_1);
+undefined1 * __fastcall FUN_00449010_00449500(undefined1 *arg1);
 int FUN_00449070_00449500(...);
-undefined4 __fastcall FUN_00449250_00449500(int *param_1, int _edx, int param_2, int *param_3);
-void __fastcall FUN_004493b0_00449500(int param_1);
-int __stdcall FUN_00449500_00449500(int param_1);
-bool __fastcall FUN_00449550_00449500(int param_1);
+undefined4 __fastcall FUN_00449250_00449500(int *arg1, int _edx, int arg2, int *arg3);
+void __fastcall FUN_004493b0_00449500(int arg1);
+int __stdcall FUN_00449500_00449500(int arg1);
+bool __fastcall FUN_00449550_00449500(int arg1);
 int FUN_004495c0_00449500(...);
 int FUN_00449610_00449500(...);
-void  FUN_00449780_00449500(int *param_1, int *param_2, int *param_3, int *param_4);
-void  FUN_004497c0_00449500(undefined1 *param_1, undefined1 *param_2, undefined1 *param_3);
-undefined4 __fastcall FUN_004498c0_00449500(int param_1);
-void  FUN_004499d0_00449500(undefined4 param_1, undefined4 param_2);
-undefined4 * __fastcall FUN_0044a490_00449500(undefined4 *param_1, int _edx, undefined4 param_2);
+void  FUN_00449780_00449500(int *arg1, int *arg2, int *arg3, int *arg4);
+void  FUN_004497c0_00449500(undefined1 *arg1, undefined1 *arg2, undefined1 *arg3);
+undefined4 __fastcall FUN_004498c0_00449500(int arg1);
+void  FUN_004499d0_00449500(undefined4 arg1, undefined4 arg2);
+undefined4 * __fastcall FUN_0044a490_00449500(undefined4 *arg1, int _edx, undefined4 arg2);
 int FUN_0044a520_00449500(...);
-int __fastcall FUN_0044aa00_00449500(int *param_1, int _edx, undefined4 param_2, uint param_3);
+int __fastcall FUN_0044aa00_00449500(int *arg1, int _edx, undefined4 arg2, uint arg3);
 int FUN_0044aa50_00449500(...);
 int FUN_0044abe0_00449500(...);
-int __fastcall FUN_0044b490_00449500(int param_1);
-/* WARNING: Removing unreachable block (ram,0x0044b64b) */ undefined4 __fastcall FUN_0044b620_00449500(int param_1);
+int __fastcall FUN_0044b490_00449500(int arg1);
+/* WARNING: Removing unreachable block (ram,0x0044b64b) */ undefined4 __fastcall FUN_0044b620_00449500(int arg1);
 int FUN_0044b690_00449500(...);
 int FUN_0044b990_00449500(...);
 int FUN_0044bdb0_00449500(...);
@@ -166,9 +166,9 @@ extern undefined PTR_PTR_00a866a8_00449500;
 
 
 #pragma code_seg(".text$00449500")
-int __stdcall FUN_00449500_00449500(int param_1)
+int __stdcall FUN_00449500_00449500(int arg1)
 {
-  switch(param_1) {
+  switch(arg1) {
   case 2:
     return 8;
   case 3:

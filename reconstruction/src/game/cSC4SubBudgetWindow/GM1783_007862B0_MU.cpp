@@ -136,4 +136,3 @@ SubBudget_007862B0::SubBudget_007862B0() : m11c_007862B0(0), m120_007862B0(0), m
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4SubBudgetWindow/GM1783_007862B0_MU.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4SubBudgetWindow/GM1783_007862B0_MU.cpp)

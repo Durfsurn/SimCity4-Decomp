@@ -4,31 +4,31 @@ typedef unsigned char undefined; typedef unsigned char undefined1; typedef unsig
 typedef unsigned int undefined4; typedef unsigned long long undefined8; typedef unsigned long long ulonglong; typedef long long longlong;
 typedef unsigned int uint32_t; typedef int int32_t;
 typedef int code(...); typedef double float10;
-void __fastcall FUN_0058a420(int *param_1);
-int  FUN_0058a460(int param_1, int param_2, int param_3);
-undefined4 *  FUN_0058a4c0(undefined4 *param_1, int param_2, undefined4 *param_3);
-undefined4 *  FUN_0058a540(undefined4 *param_1, int param_2, undefined4 *param_3);
-undefined4 *  FUN_0058a5b0(undefined4 *param_1, int param_2, undefined4 *param_3);
-void __fastcall FUN_0058a630(int *param_1);
-int  FUN_0058a670(undefined4 *param_1);
-void __fastcall FUN_0058a700(int *param_1, int _edx, uint param_2, undefined4 param_3);
-void __fastcall FUN_0058a770(uint *param_1, int _edx, undefined4 param_2, undefined4 *param_3, undefined4 param_4, uint param_5, char param_6);
-void __fastcall FUN_0058a880(int *param_1);
-undefined4 * __fastcall FUN_0058a8c0(undefined4 *param_1, int _edx, undefined4 *param_2);
+void __fastcall FUN_0058a420(int *arg1);
+int  FUN_0058a460(int arg1, int arg2, int arg3);
+undefined4 *  FUN_0058a4c0(undefined4 *arg1, int arg2, undefined4 *arg3);
+undefined4 *  FUN_0058a540(undefined4 *arg1, int arg2, undefined4 *arg3);
+undefined4 *  FUN_0058a5b0(undefined4 *arg1, int arg2, undefined4 *arg3);
+void __fastcall FUN_0058a630(int *arg1);
+int  FUN_0058a670(undefined4 *arg1);
+void __fastcall FUN_0058a700(int *arg1, int _edx, uint arg2, undefined4 arg3);
+void __fastcall FUN_0058a770(uint *arg1, int _edx, undefined4 arg2, undefined4 *arg3, undefined4 arg4, uint arg5, char arg6);
+void __fastcall FUN_0058a880(int *arg1);
+undefined4 * __fastcall FUN_0058a8c0(undefined4 *arg1, int _edx, undefined4 *arg2);
 int FUN_0058a930(...);
 int FUN_0058a980(...);
 int FUN_0058ab10(...);
 int FUN_0058ac10(...);
 int FUN_0058ad50(...);
-void __fastcall FUN_0058adc0(int *param_1, int _edx, uint param_2, undefined4 param_3);
-void __fastcall FUN_0058ae30(int *param_1, int _edx, uint param_2, undefined4 param_3);
+void __fastcall FUN_0058adc0(int *arg1, int _edx, uint arg2, undefined4 arg3);
+void __fastcall FUN_0058ae30(int *arg1, int _edx, uint arg2, undefined4 arg3);
 int FUN_0058aea0(...);
 int FUN_0058af00(...);
 int FUN_0058aff0(...);
 int FUN_0058b050(...);
 int FUN_0058b180(...);
 int FUN_0058b300(...);
-void  FUN_0058b330(int param_1, int param_2);
+void  FUN_0058b330(int arg1, int arg2);
 int FUN_0058b3a0(...);
 int FUN_0058b4a0(...);
 int FUN_0058b500(...);
@@ -88,36 +88,36 @@ int FUN_009dd1d0(...);
 
 struct S408a70_58a540 { void FUN_00408a70(undefined4, undefined4, void*); };
 #pragma code_seg(".text$0058A540")
-undefined4 *  FUN_0058a540(undefined4 *param_1, int param_2, undefined4 *param_3)
+undefined4 *  FUN_0058a540(undefined4 *arg1, int arg2, undefined4 *arg3)
 {
-    int iVar1;
-    undefined4 *puVar2;
-    undefined4 *puVar3;
-    undefined4 *puVar4;
-    iVar1 = param_2 - (int)param_1 >> 4;
-    if (0 < iVar1)
+    int i1;
+    undefined4 *pu2;
+    undefined4 *pu3;
+    undefined4 *pu4;
+    i1 = arg2 - (int)arg1 >> 4;
+    if (0 < i1)
     {
-        puVar4 = param_3 + 1;
-        puVar3 = param_1 + 1;
-        puVar2 = param_3;
-        param_3 = (undefined4 *)iVar1;
+        pu4 = arg3 + 1;
+        pu3 = arg1 + 1;
+        pu2 = arg3;
+        arg3 = (undefined4 *)i1;
         do
         {
-            *puVar2 = *param_1;
-            if (puVar3 != puVar4)
+            *pu2 = *arg1;
+            if (pu3 != pu4)
             {
-                ((S408a70_58a540*)puVar4)->FUN_00408a70(*puVar3,puVar3[1],&param_3);
+                ((S408a70_58a540*)pu4)->FUN_00408a70(*pu3,pu3[1],&arg3);
             }
-            param_1 = param_1 + 4;
-            puVar3 = puVar3 + 4;
-            puVar2 = puVar2 + 4;
-            puVar4 = puVar4 + 4;
-            param_3 = (undefined4 *)((int)param_3 + -1);
+            arg1 = arg1 + 4;
+            pu3 = pu3 + 4;
+            pu2 = pu2 + 4;
+            pu4 = pu4 + 4;
+            arg3 = (undefined4 *)((int)arg3 + -1);
         }
-        while (param_3 != (undefined4 *)0x0);
-        return puVar2;
+        while (arg3 != (undefined4 *)0x0);
+        return pu2;
     }
-    return param_3;
+    return arg3;
 }
 #pragma code_seg()
 

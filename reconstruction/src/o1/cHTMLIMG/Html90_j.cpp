@@ -1,6 +1,5 @@
 // flags: o1
 // HTML image-like items: draw helper and Slot5 variants.
-typedef unsigned int u32;
 struct cRZRect
 {
 	cRZRect() {}

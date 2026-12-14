@@ -82,4 +82,3 @@ void Net981f_006F2330::Do(O981f_006F2330 *o)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4PropDeveloper/PRM_006F2330_MU.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4PropDeveloper/PRM_006F2330_MU.cpp)

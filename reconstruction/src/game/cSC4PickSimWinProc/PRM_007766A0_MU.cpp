@@ -82,4 +82,3 @@ void G175_T_007766A0_007766A0::F()
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4PickSimWinProc/PRM_007766A0_MU.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4PickSimWinProc/PRM_007766A0_MU.cpp)

@@ -1250,4 +1250,3 @@ cGZWinTextEdit::~cGZWinTextEdit()
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/o1/cTEElem/D19_TEElem.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cTEElem/D19_TEElem.cpp)

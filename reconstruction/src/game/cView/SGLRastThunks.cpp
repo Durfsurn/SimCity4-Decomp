@@ -1,7 +1,6 @@
 // Thunks of the software driver's view object (names inferred): wrappers that forward
 // their arguments to other virtual slots (some with a repeated pair) or to the full object.
 typedef unsigned char u8;
-typedef unsigned int u32;
 typedef int i32;
 
 struct cFullObj

@@ -153,4 +153,3 @@ bool Crime_006A05E0::Read(IS_006A05E0* s)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4CrimeSimulator/GM1783_006A05E0_MU.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4CrimeSimulator/GM1783_006A05E0_MU.cpp)

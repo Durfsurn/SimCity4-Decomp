@@ -77,54 +77,54 @@ int FUN_0080c8a0(...);
 undefined4  FUN_0080c8d0();
 int FUN_0080c8e0(...);
 int FUN_0080c920(...);
-int __fastcall FUN_0080c990(int param_1);
-undefined1 __fastcall FUN_0080c9d0(int param_1);
-undefined4 __fastcall FUN_0080c9f0(int *param_1, int _edx, undefined4 param_2);
+int __fastcall FUN_0080c990(int arg1);
+undefined1 __fastcall FUN_0080c9d0(int arg1);
+undefined4 __fastcall FUN_0080c9f0(int *arg1, int _edx, undefined4 arg2);
 undefined4  FUN_0080ca20();
-undefined4 __fastcall FUN_0080ca50(int param_1, int _edx, char param_2);
+undefined4 __fastcall FUN_0080ca50(int arg1, int _edx, char arg2);
 int FUN_0080cab0(...);
 void  FUN_0080cb00();
-bool __fastcall FUN_0080cb30(int param_1, int _edx, int *param_2);
+bool __fastcall FUN_0080cb30(int arg1, int _edx, int *arg2);
 int FUN_0080cc50(...);
 int FUN_0080cd50(...);
 int FUN_0080cdc0(...);
-undefined4 __fastcall FUN_0080d340(int *param_1, int _edx, uint param_2, int *param_3);
+undefined4 __fastcall FUN_0080d340(int *arg1, int _edx, uint arg2, int *arg3);
 undefined1  FUN_0080d3c0();
-undefined4 __fastcall FUN_0080d3e0(int *param_1, int _edx, undefined4 param_2);
-undefined4 __fastcall FUN_0080d410(int *param_1, int _edx, undefined4 param_2);
-undefined4 __fastcall FUN_0080d440(int *param_1, int _edx, undefined4 param_2);
-undefined4 __fastcall FUN_0080d470(int *param_1, int _edx, undefined4 param_2);
-undefined4 __fastcall FUN_0080d4a0(int *param_1, int _edx, undefined4 param_2);
-undefined4 __fastcall FUN_0080d4e0(int *param_1, int _edx, undefined4 param_2);
-undefined8 __fastcall FUN_0080d500(int param_1);
-undefined8 __fastcall FUN_0080d510(int param_1);
-int __fastcall FUN_0080d520(int *param_1);
+undefined4 __fastcall FUN_0080d3e0(int *arg1, int _edx, undefined4 arg2);
+undefined4 __fastcall FUN_0080d410(int *arg1, int _edx, undefined4 arg2);
+undefined4 __fastcall FUN_0080d440(int *arg1, int _edx, undefined4 arg2);
+undefined4 __fastcall FUN_0080d470(int *arg1, int _edx, undefined4 arg2);
+undefined4 __fastcall FUN_0080d4a0(int *arg1, int _edx, undefined4 arg2);
+undefined4 __fastcall FUN_0080d4e0(int *arg1, int _edx, undefined4 arg2);
+undefined8 __fastcall FUN_0080d500(int arg1);
+undefined8 __fastcall FUN_0080d510(int arg1);
+int __fastcall FUN_0080d520(int *arg1);
 int FUN_0080d690(...);
-bool __fastcall FUN_0080d780(int param_1, int _edx, int *param_2);
+bool __fastcall FUN_0080d780(int arg1, int _edx, int *arg2);
 int FUN_0080d840(...);
-int __fastcall FUN_0080dae0(int param_1);
-int __fastcall FUN_0080db40(int param_1, int _edx, int param_2, uint *param_3);
-int __fastcall FUN_0080dbe0(int param_1);
-int __fastcall FUN_0080dc40(int param_1, int _edx, int param_2, uint *param_3);
-int __fastcall FUN_0080dce0(int param_1, int _edx, int param_2, uint *param_3);
-int __fastcall FUN_0080dd70(int param_1, int _edx, undefined4 param_2, uint param_3);
-float10 __fastcall FUN_0080deb0(int param_1, int _edx, undefined4 param_2, uint param_3);
-void  FUN_0080dfc0(int param_1);
+int __fastcall FUN_0080dae0(int arg1);
+int __fastcall FUN_0080db40(int arg1, int _edx, int arg2, uint *arg3);
+int __fastcall FUN_0080dbe0(int arg1);
+int __fastcall FUN_0080dc40(int arg1, int _edx, int arg2, uint *arg3);
+int __fastcall FUN_0080dce0(int arg1, int _edx, int arg2, uint *arg3);
+int __fastcall FUN_0080dd70(int arg1, int _edx, undefined4 arg2, uint arg3);
+float10 __fastcall FUN_0080deb0(int arg1, int _edx, undefined4 arg2, uint arg3);
+void  FUN_0080dfc0(int arg1);
 int FUN_0080e000(...);
-void __fastcall FUN_0080e070(int *param_1, int _edx, int *param_2, uint *param_3);
-undefined4 __fastcall FUN_0080e130(int *param_1, int _edx, int *param_2);
+void __fastcall FUN_0080e070(int *arg1, int _edx, int *arg2, uint *arg3);
+undefined4 __fastcall FUN_0080e130(int *arg1, int _edx, int *arg2);
 int FUN_0080e1d0(...);
 undefined4  FUN_0080e230();
 int FUN_0080e240(...);
 int FUN_0080e250(...);
 int FUN_0080e260(...);
 int FUN_0080e270(...);
-void  FUN_0080e430(undefined4 param_1);
+void  FUN_0080e430(undefined4 arg1);
 int FUN_0080e4a0(...);
 int FUN_0080e4f0(...);
 int FUN_0080e6e0(...);
 int FUN_0080e740(...);
-uint * __fastcall FUN_0080e810(int *param_1, int _edx, uint *param_2);
+uint * __fastcall FUN_0080e810(int *arg1, int _edx, uint *arg2);
 unsigned FUN_0080e890(...);
 undefined4  FUN_0080ea20();
 int FUN_0080ea30(...);
@@ -201,18 +201,18 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 #define VC5(o,n,a0,a1,a2,a3,a4) ((V5*)(o))->s##n((int)(a0),(int)(a1),(int)(a2),(int)(a3),(int)(a4))
 
 #pragma code_seg(".text$0080DD70")
-int __fastcall FUN_0080dd70(int param_1, int _edx, undefined4 param_2, uint param_3)
+int __fastcall FUN_0080dd70(int arg1, int _edx, undefined4 arg2, uint arg3)
 {
     int sum = 0;
-    int end = *(int *)(param_1 + 0x30);
+    int end = *(int *)(arg1 + 0x30);
     int n = *(int *)(end + 8);
     while (n != end)
     {
         int *o = *(int **)(n + 0x14);
-        if (o != 0 && (char)VC0(o,18) != 0 && (o = (int *)VC0(o,16)) != 0 && (char)VC1(o,3,param_2) != 0)
+        if (o != 0 && (char)VC0(o,18) != 0 && (o = (int *)VC0(o,16)) != 0 && (char)VC1(o,3,arg2) != 0)
         {
             int v = 0;
-            int *p = (int *)VC0((int *)VC1(o,9,param_2),5);
+            int *p = (int *)VC0((int *)VC1(o,9,arg2),5);
             switch ((uint)VC0(p,3))
             {
                 case 6:
@@ -222,15 +222,15 @@ int __fastcall FUN_0080dd70(int param_1, int _edx, undefined4 param_2, uint para
                 v = VC0(p,74);
                 break;
                 case 0x8006:
-                if ((uint)VC0(p,4) > param_3)
+                if ((uint)VC0(p,4) > arg3)
                 {
-                    v = ((int *)VC0(p,103))[param_3];
+                    v = ((int *)VC0(p,103))[arg3];
                 }
                 break;
                 case 0x8007:
-                if ((uint)VC0(p,4) > param_3)
+                if ((uint)VC0(p,4) > arg3)
                 {
-                    v = ((int *)VC0(p,105))[param_3];
+                    v = ((int *)VC0(p,105))[arg3];
                 }
                 break;
             }

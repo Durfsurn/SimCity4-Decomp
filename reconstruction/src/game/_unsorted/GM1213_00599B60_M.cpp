@@ -62,4 +62,3 @@ void __stdcall FUN_00599b60(Src *s, Obj *o)
 
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/_unsorted/GM1213_00599B60_M.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/_unsorted/GM1213_00599B60_M.cpp)

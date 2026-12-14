@@ -1,12 +1,12 @@
 struct G188Sub_004789F0 { void Asg(const void*); };
 #pragma code_seg(".text$004789F0")
 char* F004789F0(char* p1, char* p2, char* p3){
-  int iVar1 = (p2 - p1) / 0x34;
-  if (0 < iVar1) {
+  int i1 = (p2 - p1) / 0x34;
+  if (0 < i1) {
     int *q4 = (int*)(p3 + 8);
     int *q3 = (int*)(p1 + 8);
     char *r = p3;
-    p3 = (char*)iVar1;
+    p3 = (char*)i1;
     do {
       *r = *p1;
       *((char*)q4 - 7) = *((char*)q3 - 7);

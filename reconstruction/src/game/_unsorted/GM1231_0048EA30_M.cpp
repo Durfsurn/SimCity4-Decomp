@@ -4,45 +4,45 @@ typedef unsigned char undefined; typedef unsigned char undefined1; typedef unsig
 typedef unsigned int undefined4; typedef unsigned long long undefined8; typedef unsigned long long ulonglong; typedef long long longlong;
 typedef unsigned int uint32_t; typedef int int32_t;
 typedef int code(...); typedef double float10;
-void __fastcall FUN_0048c960(int param_1);
-void __fastcall FUN_0048c970(int param_1);
-void  FUN_0048c980(undefined4 *param_1, int param_2, undefined4 *param_3);
+void __fastcall FUN_0048c960(int arg1);
+void __fastcall FUN_0048c970(int arg1);
+void  FUN_0048c980(undefined4 *arg1, int arg2, undefined4 *arg3);
 int FUN_0048ca10(...);
-/* WARNING: Type propagation algorithm not settling */ void __fastcall FUN_0048ca40(int param_1, int _edx, int *param_2, int param_3);
-void  FUN_0048cae0(undefined4 *param_1);
-/* WARNING: Removing unreachable block (ram,0x0048cbc2) */ /* WARNING: Removing unreachable block (ram,0x0048cbc3) */ /* WARNING: Removing unreachable block (ram,0x0048cbd6) */ void __fastcall FUN_0048cb40(int param_1, int _edx, int *param_2, int *param_3);
-void __fastcall FUN_0048cc30(int param_1);
+/* WARNING: Type propagation algorithm not settling */ void __fastcall FUN_0048ca40(int arg1, int _edx, int *arg2, int arg3);
+void  FUN_0048cae0(undefined4 *arg1);
+/* WARNING: Removing unreachable block (ram,0x0048cbc2) */ /* WARNING: Removing unreachable block (ram,0x0048cbc3) */ /* WARNING: Removing unreachable block (ram,0x0048cbd6) */ void __fastcall FUN_0048cb40(int arg1, int _edx, int *arg2, int *arg3);
+void __fastcall FUN_0048cc30(int arg1);
 int FUN_0048cde0(...);
 int FUN_0048d800(...);
-void __fastcall FUN_0048da50(int param_1, int _edx, undefined4 param_2);
-void  FUN_0048daa0(undefined4 param_1);
+void __fastcall FUN_0048da50(int arg1, int _edx, undefined4 arg2);
+void  FUN_0048daa0(undefined4 arg1);
 int FUN_0048dae0(...);
 int FUN_0048e2b0(...);
-undefined4 __fastcall FUN_0048e460(int param_1);
+undefined4 __fastcall FUN_0048e460(int arg1);
 int FUN_0048e900(...);
-int  FUN_0048ea00(uint param_1);
-int __stdcall FUN_0048ea30(uint param_1);
+int  FUN_0048ea00(uint arg1);
+int __stdcall FUN_0048ea30(uint arg1);
 int FUN_0048ea70(...);
 int FUN_0048eae0(...);
-/* WARNING: Type propagation algorithm not settling */ void __fastcall FUN_0048eb50(int param_1);
-void __fastcall FUN_0048ed20(int param_1, int _edx, int *param_2, undefined4 *param_3);
-int * __fastcall FUN_0048ee10(int *param_1, int _edx, int *param_2);
-uint * __fastcall FUN_0048ee50(uint *param_1, int _edx, uint param_2);
-void  FUN_0048eea0(int *param_1, int *param_2, int *param_3);
-void __fastcall FUN_0048eef0(undefined1 *param_1);
+/* WARNING: Type propagation algorithm not settling */ void __fastcall FUN_0048eb50(int arg1);
+void __fastcall FUN_0048ed20(int arg1, int _edx, int *arg2, undefined4 *arg3);
+int * __fastcall FUN_0048ee10(int *arg1, int _edx, int *arg2);
+uint * __fastcall FUN_0048ee50(uint *arg1, int _edx, uint arg2);
+void  FUN_0048eea0(int *arg1, int *arg2, int *arg3);
+void __fastcall FUN_0048eef0(undefined1 *arg1);
 int FUN_0048ef20(...);
-bool __fastcall FUN_0048ef60(int param_1, int _edx, int *param_2);
+bool __fastcall FUN_0048ef60(int arg1, int _edx, int *arg2);
 int FUN_0048f290(...);
-undefined4  FUN_0048f490(undefined4 *param_1);
+undefined4  FUN_0048f490(undefined4 *arg1);
 int FUN_0048f4d0(...);
-/* WARNING: Type propagation algorithm not settling */ bool  FUN_0048f5b0(int *param_1, undefined4 param_2, undefined4 param_3);
+/* WARNING: Type propagation algorithm not settling */ bool  FUN_0048f5b0(int *arg1, undefined4 arg2, undefined4 arg3);
 int FUN_0048f660(...);
 int FUN_0048fa40(...);
-undefined4  FUN_0048ffa0(int *param_1, int *param_2);
+undefined4  FUN_0048ffa0(int *arg1, int *arg2);
 int FUN_00490820(...);
-int *  FUN_00490a60(int *param_1, int *param_2, int *param_3);
-int *  FUN_00490ab0(int *param_1, int param_2, int *param_3);
-int *  FUN_00490b00(int *param_1, int param_2, int *param_3);
+int *  FUN_00490a60(int *arg1, int *arg2, int *arg3);
+int *  FUN_00490ab0(int *arg1, int arg2, int *arg3);
+int *  FUN_00490b00(int *arg1, int arg2, int *arg3);
 int FUN_00490b80(...);
 int FUN_00411870(...);
 int FUN_00413e60(...);
@@ -140,21 +140,21 @@ extern undefined PTR_FUN_00a8ed5c;
 
 
 #pragma code_seg(".text$0048EA30")
-int __stdcall FUN_0048ea30(uint param_1)
+int __stdcall FUN_0048ea30(uint arg1)
 {
-  int iVar1;
-  uint uVar2;
+  int i1;
+  uint u2;
   
-  if (param_1 != 0) {
-    uVar2 = 1;
-    iVar1 = 0;
+  if (arg1 != 0) {
+    u2 = 1;
+    i1 = 0;
     do {
-      if ((param_1 & uVar2) != 0) {
-        return iVar1;
+      if ((arg1 & u2) != 0) {
+        return i1;
       }
-      iVar1 = iVar1 + 1;
-      uVar2 = uVar2 << 1;
-    } while (iVar1 < 4);
+      i1 = i1 + 1;
+      u2 = u2 << 1;
+    } while (i1 < 4);
   }
   return 4;
 }

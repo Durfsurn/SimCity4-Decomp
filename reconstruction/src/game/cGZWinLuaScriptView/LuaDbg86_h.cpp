@@ -479,4 +479,3 @@ Obj23::Obj23(const Obj23 &o) : a(o.a), b(o.b), s(o.s), v(o.v) {}
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cGZWinLuaScriptView/LuaDbg86_h.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cGZWinLuaScriptView/LuaDbg86_h.cpp)

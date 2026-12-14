@@ -708,4 +708,3 @@ bool cDbgWinD3_008B5600::DoMessageD3(cGZMsgD3_008B5600 *m)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cGZWinLuaScriptView/PRM_008B5600_MU.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cGZWinLuaScriptView/PRM_008B5600_MU.cpp)

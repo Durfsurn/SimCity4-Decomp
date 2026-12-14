@@ -19,9 +19,9 @@ struct C81_0081DBC0 {
 extern undefined4 PTR_FUN_00a80810[];
 #pragma code_seg(".text$0081DBC0")
 C81_0081DBC0::C81_0081DBC0(int *src, const T3_0081DBC0 *p3) {
-  int iVar1;
-  if (src != 0) { iVar1 = (int)src + 4; } else { iVar1 = 0; }
-  s.M_004089b0(iVar1, 0, -1, (int *)&src);
+  int i1;
+  if (src != 0) { i1 = (int)src + 4; } else { i1 = 0; }
+  s.M_004089b0(i1, 0, -1, (int *)&src);
   vt = (int)PTR_FUN_00a80810;
   f10 = 0;
   t = *p3;

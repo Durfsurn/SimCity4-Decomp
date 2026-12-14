@@ -29,4 +29,3 @@ unsigned long *G198_V_00802C00::Insert(unsigned long *pos, const unsigned long *
 
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/_unsorted/GM198_00802C00_M.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/_unsorted/GM198_00802C00_M.cpp)

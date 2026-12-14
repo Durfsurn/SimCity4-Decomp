@@ -37,10 +37,10 @@ struct S_6A6_006A6DA0
 };
 void FUN_006a3470_006A6DA0(undefined4 *p, undefined4 v, S_6A6_006A6DA0 s);
 #pragma code_seg(".text$006A6DA0")
-void  FUN_006a6da0_006A6DA0(undefined4 *param_1, undefined4 *param_2, undefined4 *unused, S_6A6_006A6DA0 param_3)
+void  FUN_006a6da0_006A6DA0(undefined4 *arg1, undefined4 *arg2, undefined4 *unused, S_6A6_006A6DA0 arg3)
 {
-  for (; param_1 != param_2; param_1 = param_1 + 1) {
-    FUN_006a3470_006A6DA0(param_1,*param_1,param_3);
+  for (; arg1 != arg2; arg1 = arg1 + 1) {
+    FUN_006a3470_006A6DA0(arg1,*arg1,arg3);
   }
 }
 #pragma code_seg()

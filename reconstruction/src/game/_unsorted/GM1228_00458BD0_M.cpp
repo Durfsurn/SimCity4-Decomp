@@ -4,45 +4,45 @@ typedef unsigned char undefined; typedef unsigned char undefined1; typedef unsig
 typedef unsigned int undefined4; typedef unsigned long long undefined8; typedef unsigned long long ulonglong; typedef long long longlong;
 typedef unsigned int uint32_t; typedef int int32_t;
 typedef int code(...); typedef double float10;
-bool __fastcall FUN_004588f0(int param_1, int _edx, undefined4 param_2);
-undefined4  FUN_00458960(undefined4 param_1);
+bool __fastcall FUN_004588f0(int arg1, int _edx, undefined4 arg2);
+undefined4  FUN_00458960(undefined4 arg1);
 void  FUN_004589b0();
 void  FUN_00458a60();
-uint __fastcall FUN_00458a90(int param_1, int _edx, int *param_2);
-void __fastcall FUN_00458ba0(int param_1, int _edx, float *param_2);
-void __fastcall FUN_00458bd0(int param_1, int _edx, float *param_2);
-void __fastcall FUN_00458c30(int param_1, int _edx, undefined4 *param_2, undefined4 *param_3);
-void __fastcall FUN_00458c60(int param_1, int _edx, undefined4 *param_2, undefined4 *param_3);
-void __fastcall FUN_00458c90(int *param_1, int _edx, byte param_2);
+uint __fastcall FUN_00458a90(int arg1, int _edx, int *arg2);
+void __fastcall FUN_00458ba0(int arg1, int _edx, float *arg2);
+void __fastcall FUN_00458bd0(int arg1, int _edx, float *arg2);
+void __fastcall FUN_00458c30(int arg1, int _edx, undefined4 *arg2, undefined4 *arg3);
+void __fastcall FUN_00458c60(int arg1, int _edx, undefined4 *arg2, undefined4 *arg3);
+void __fastcall FUN_00458c90(int *arg1, int _edx, byte arg2);
 int FUN_00458d10(...);
-void __fastcall FUN_00458e60(int param_1, int _edx, int *param_2);
+void __fastcall FUN_00458e60(int arg1, int _edx, int *arg2);
 int FUN_00458e90(...);
 int FUN_00458f40(...);
 int FUN_00458f80(...);
-void __fastcall FUN_00459000(int *param_1);
+void __fastcall FUN_00459000(int *arg1);
 int FUN_00459050(...);
 int FUN_004590e0(...);
-void  FUN_00459170(int *param_1, int *param_2);
-void __fastcall FUN_004591e0(undefined4 *param_1);
+void  FUN_00459170(int *arg1, int *arg2);
+void __fastcall FUN_004591e0(undefined4 *arg1);
 int FUN_00459220(...);
 int FUN_00459250(...);
-undefined4  FUN_00459d80(int param_1);
+undefined4  FUN_00459d80(int arg1);
 int FUN_00459e80(...);
 undefined4  FUN_0045a560();
 int FUN_0045bb20(...);
-/* WARNING: Removing unreachable block (ram,0x0045c555) */ void __fastcall FUN_0045c530(int *param_1, int _edx, uint param_2, undefined4 param_3);
+/* WARNING: Removing unreachable block (ram,0x0045c555) */ void __fastcall FUN_0045c530(int *arg1, int _edx, uint arg2, undefined4 arg3);
 int FUN_0045c590(...);
 int FUN_0045c5b0(...);
 int FUN_0045d280(...);
-int __fastcall FUN_0045d2e0(int *param_1);
-undefined4  FUN_0045d310(undefined4 param_1, undefined4 param_2, undefined4 param_3, int *param_4);
+int __fastcall FUN_0045d2e0(int *arg1);
+undefined4  FUN_0045d310(undefined4 arg1, undefined4 arg2, undefined4 arg3, int *arg4);
 int FUN_0045d350(...);
-undefined4 __fastcall FUN_0045d380(int param_1, int _edx, int *param_2);
+undefined4 __fastcall FUN_0045d380(int arg1, int _edx, int *arg2);
 int FUN_0045d420(...);
-int __fastcall FUN_0045d460(int param_1, int _edx, uint *param_2);
+int __fastcall FUN_0045d460(int arg1, int _edx, uint *arg2);
 int FUN_0045d4f0(...);
-void __fastcall FUN_0045d5b0(int param_1);
-void __fastcall FUN_0045d650(int param_1, int _edx, undefined4 *param_2, undefined4 param_3);
+void __fastcall FUN_0045d5b0(int arg1);
+void __fastcall FUN_0045d650(int arg1, int _edx, undefined4 *arg2, undefined4 arg3);
 void  FUN_0045d9d0();
 int FUN_00458e00(...);
 int FUN_00459e40(...);
@@ -133,21 +133,21 @@ extern undefined PTR_PTR_00a87320;
 
 
 #pragma code_seg(".text$00458BD0")
-void __fastcall FUN_00458bd0(int param_1, int _edx, float *param_2)
+void __fastcall FUN_00458bd0(int arg1, int _edx, float *arg2)
 {
-  float fVar1;
-  float fVar2;
-  float fVar3;
+  float f1;
+  float f2;
+  float f3;
 
-  fVar2 = (*(float *)(param_1 + 0x44) - *(float *)(param_1 + 0x38)) * 0.5f;
-  fVar1 = *(float *)(param_1 + 0x48) - *(float *)(param_1 + 0x3c);
-  fVar3 = (*(float *)(param_1 + 0x4c) - *(float *)(param_1 + 0x40)) * 0.5f;
-  *(float *)(param_1 + 0x38) = *param_2 - fVar2;
-  *(float *)(param_1 + 0x44) = fVar2 + *param_2;
-  *(float *)(param_1 + 0x3c) = param_2[1];
-  *(float *)(param_1 + 0x48) = fVar1 + param_2[1];
-  *(float *)(param_1 + 0x40) = param_2[2] - fVar3;
-  *(float *)(param_1 + 0x4c) = fVar3 + param_2[2];
+  f2 = (*(float *)(arg1 + 0x44) - *(float *)(arg1 + 0x38)) * 0.5f;
+  f1 = *(float *)(arg1 + 0x48) - *(float *)(arg1 + 0x3c);
+  f3 = (*(float *)(arg1 + 0x4c) - *(float *)(arg1 + 0x40)) * 0.5f;
+  *(float *)(arg1 + 0x38) = *arg2 - f2;
+  *(float *)(arg1 + 0x44) = f2 + *arg2;
+  *(float *)(arg1 + 0x3c) = arg2[1];
+  *(float *)(arg1 + 0x48) = f1 + arg2[1];
+  *(float *)(arg1 + 0x40) = arg2[2] - f3;
+  *(float *)(arg1 + 0x4c) = f3 + arg2[2];
   return;
 }
 

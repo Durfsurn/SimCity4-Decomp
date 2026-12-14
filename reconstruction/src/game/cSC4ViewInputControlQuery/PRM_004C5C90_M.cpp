@@ -90,4 +90,3 @@ int G224I_S_004C5C90::F(G224I_O_004C5C90 *o, int a, int b, int *out)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4ViewInputControlQuery/PRM_004C5C90_M.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4ViewInputControlQuery/PRM_004C5C90_M.cpp)

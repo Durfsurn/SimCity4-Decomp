@@ -4,45 +4,45 @@ typedef unsigned char undefined; typedef unsigned char undefined1; typedef unsig
 typedef unsigned int undefined4; typedef unsigned long long undefined8; typedef unsigned long long ulonglong_00562A90; typedef long long longlong;
 typedef unsigned int uint32_t; typedef int int32_t;
 typedef int code(...); typedef double float10_00562A90;
-int __fastcall FUN_0055b2c0_00562A90(int param_1, int _edx, byte param_2);
+int __fastcall FUN_0055b2c0_00562A90(int arg1, int _edx, byte arg2);
 int FUN_0055b2f0_00562A90(...);
-undefined4  FUN_0055b3f0_00562A90(undefined4 param_1);
-undefined4 __fastcall FUN_0055b410_00562A90(int *param_1);
-undefined *  FUN_0055b440_00562A90(int param_1);
+undefined4  FUN_0055b3f0_00562A90(undefined4 arg1);
+undefined4 __fastcall FUN_0055b410_00562A90(int *arg1);
+undefined *  FUN_0055b440_00562A90(int arg1);
 int FUN_0055b460_00562A90(...);
-void __fastcall FUN_0055b600_00562A90(int *param_1, int _edx, undefined4 param_2, undefined4 param_3);
+void __fastcall FUN_0055b600_00562A90(int *arg1, int _edx, undefined4 arg2, undefined4 arg3);
 int FUN_0055b690_00562A90(...);
-void __fastcall FUN_0055b6d0_00562A90(int *param_1, int _edx, int param_2);
-uint __fastcall FUN_0055b750_00562A90(int *param_1);
+void __fastcall FUN_0055b6d0_00562A90(int *arg1, int _edx, int arg2);
+uint __fastcall FUN_0055b750_00562A90(int *arg1);
 void  FUN_0055b780_00562A90();
-void  FUN_0055b7c0_00562A90(undefined4 param_1);
-void  FUN_0055b970_00562A90(int param_1);
+void  FUN_0055b7c0_00562A90(undefined4 arg1);
+void  FUN_0055b970_00562A90(int arg1);
 int FUN_0055bb10_00562A90(...);
-undefined1 __fastcall FUN_0055bcf0_00562A90(int param_1, int _edx, int *param_2);
+undefined1 __fastcall FUN_0055bcf0_00562A90(int arg1, int _edx, int *arg2);
 int FUN_0055be00_00562A90(...);
-void __fastcall FUN_0055be70_00562A90(undefined4 param_1);
+void __fastcall FUN_0055be70_00562A90(undefined4 arg1);
 int FUN_0055bf70_00562A90(...);
 int FUN_0055c350_00562A90(...);
 int FUN_0055c8c0_00562A90(...);
-void  FUN_0055ca60_00562A90(int param_1, int param_2);
-void __fastcall FUN_0055ca90_00562A90(int *param_1, int _edx, undefined4 param_2);
+void  FUN_0055ca60_00562A90(int arg1, int arg2);
+void __fastcall FUN_0055ca90_00562A90(int *arg1, int _edx, undefined4 arg2);
 int FUN_0055cfd0_00562A90(...);
 int FUN_0055d210_00562A90(...);
 int FUN_0055d5a0_00562A90(...);
 int FUN_0055d9d0_00562A90(...);
-void __fastcall FUN_0055dbe0_00562A90(int *param_1, int _edx, char param_2, char param_3);
+void __fastcall FUN_0055dbe0_00562A90(int *arg1, int _edx, char arg2, char arg3);
 int FUN_0055f7b0_00562A90(...);
-int __fastcall FUN_0055f900_00562A90(int param_1);
-void __fastcall FUN_0055faf0_00562A90(int *param_1);
+int __fastcall FUN_0055f900_00562A90(int arg1);
+void __fastcall FUN_0055faf0_00562A90(int *arg1);
 int FUN_0055fb50_00562A90(...);
 int FUN_0055fe60_00562A90(...);
-void __fastcall FUN_00560250_00562A90(int param_1, int _edx, int *param_2);
+void __fastcall FUN_00560250_00562A90(int arg1, int _edx, int *arg2);
 int FUN_005602f0_00562A90(...);
-void __fastcall FUN_005614b0_00562A90(int param_1, int _edx, int *param_2);
+void __fastcall FUN_005614b0_00562A90(int arg1, int _edx, int *arg2);
 int FUN_00561d20_00562A90(...);
 int FUN_00562620_00562A90(...);
 int FUN_005628f0_00562A90(...);
-int __fastcall FUN_00562a90_00562A90(int param_1, int _edx, byte param_2);
+int __fastcall FUN_00562a90_00562A90(int arg1, int _edx, byte arg2);
 int FUN_00562ac0_00562A90(...);
 int FUN_004081d0_00562A90(...);
 int FUN_00408a70_00562A90(...);
@@ -188,13 +188,13 @@ extern undefined PTR_FUN_00a9d488_00562A90;
 struct Pool_00562A90_00562A90 { void Free_0055f600(int p); };
 extern Pool_00562A90_00562A90 g_pool_00b0a0f8_00562A90;
 #pragma code_seg(".text$00562A90")
-int __fastcall FUN_00562a90_00562A90(int param_1, int _edx, byte param_2)
+int __fastcall FUN_00562a90_00562A90(int arg1, int _edx, byte arg2)
 {
   FUN_00504e70_00562A90();
-  if (((param_2 & 1) != 0) && (param_1 != 0)) {
-    g_pool_00b0a0f8_00562A90.Free_0055f600(param_1);
+  if (((arg2 & 1) != 0) && (arg1 != 0)) {
+    g_pool_00b0a0f8_00562A90.Free_0055f600(arg1);
   }
-  return param_1;
+  return arg1;
 }
 
 

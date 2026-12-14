@@ -89,77 +89,77 @@ typedef unsigned int undefined4; typedef unsigned long long undefined8; typedef 
 typedef unsigned int uint32_t; typedef int int32_t;
 typedef int code(...); typedef double float10;
 int FUN_006c7280(...);
-void __fastcall FUN_006c7320(int param_1, int _edx, int *param_2);
-void __fastcall FUN_006c77d0(int *param_1, int _edx, int *param_2);
-int  FUN_006c7860(undefined4 param_1, int *param_2);
-undefined4 __fastcall FUN_006c7a70(int param_1, int _edx, undefined4 *param_2, int param_3);
-undefined4 __fastcall FUN_006c7c50(int *param_1, int _edx, undefined4 param_2, int param_3, int param_4, int param_5, int param_6);
-int * __fastcall FUN_006c7e50(int *param_1, int _edx, int *param_2, int param_3, int param_4, int param_5, int param_6, int param_7, int param_8, int param_9, int param_10);
+void __fastcall FUN_006c7320(int arg1, int _edx, int *arg2);
+void __fastcall FUN_006c77d0(int *arg1, int _edx, int *arg2);
+int  FUN_006c7860(undefined4 arg1, int *arg2);
+undefined4 __fastcall FUN_006c7a70(int arg1, int _edx, undefined4 *arg2, int arg3);
+undefined4 __fastcall FUN_006c7c50(int *arg1, int _edx, undefined4 arg2, int arg3, int arg4, int arg5, int arg6);
+int * __fastcall FUN_006c7e50(int *arg1, int _edx, int *arg2, int arg3, int arg4, int arg5, int arg6, int arg7, int arg8, int arg9, int arg10);
 int FUN_006c8080(...);
 int FUN_006c8650(...);
 int FUN_006c8810(...);
 int FUN_006c8c50(...);
 int FUN_006c8df0(...);
-void __fastcall FUN_006c90a0(int param_1, int _edx, int *param_2);
-unsigned char  FUN_006c9a40(int *param_1);
-void __fastcall FUN_006ca8a0(int *param_1, int _edx, int *param_2, int *param_3);
-undefined4 __fastcall FUN_006cae30(int param_1, int _edx, int *param_2, undefined4 param_3);
+void __fastcall FUN_006c90a0(int arg1, int _edx, int *arg2);
+unsigned char  FUN_006c9a40(int *arg1);
+void __fastcall FUN_006ca8a0(int *arg1, int _edx, int *arg2, int *arg3);
+undefined4 __fastcall FUN_006cae30(int arg1, int _edx, int *arg2, undefined4 arg3);
 int FUN_006cb260(...);
-short  FUN_006cb940(int *param_1);
-void __fastcall FUN_006cbd60(int param_1, int _edx, int param_2);
-void __fastcall FUN_006cbe50(int param_1, int _edx, int param_2);
+short  FUN_006cb940(int *arg1);
+void __fastcall FUN_006cbd60(int arg1, int _edx, int arg2);
+void __fastcall FUN_006cbe50(int arg1, int _edx, int arg2);
 int FUN_006cce30(...);
-void __fastcall FUN_006ccef0(int *param_1, int _edx, undefined4 param_2, int *param_3, int param_4, undefined4 param_5);
-void __fastcall FUN_006cd2b0(int *param_1, int _edx, undefined4 param_2, int *param_3);
+void __fastcall FUN_006ccef0(int *arg1, int _edx, undefined4 arg2, int *arg3, int arg4, undefined4 arg5);
+void __fastcall FUN_006cd2b0(int *arg1, int _edx, undefined4 arg2, int *arg3);
 int FUN_006cd770(...);
 undefined4  FUN_006cdef0();
-undefined4 __fastcall FUN_006cdf00(int *param_1, int _edx, uint param_2, int *param_3);
-bool __fastcall FUN_006cdf80(int *param_1, int _edx, undefined4 param_2, undefined4 param_3, undefined4 param_4);
+undefined4 __fastcall FUN_006cdf00(int *arg1, int _edx, uint arg2, int *arg3);
+bool __fastcall FUN_006cdf80(int *arg1, int _edx, undefined4 arg2, undefined4 arg3, undefined4 arg4);
 undefined4  FUN_006cdff0();
 int FUN_006ce000(...);
-int __fastcall FUN_006ce060(int param_1);
+int __fastcall FUN_006ce060(int arg1);
 undefined4  FUN_006ce080();
-void __fastcall FUN_006ce090(int param_1, int _edx, undefined4 param_2, undefined4 param_3);
-void __fastcall FUN_006ce0b0(int param_1, int _edx, undefined4 *param_2, undefined4 *param_3);
-void __fastcall FUN_006ce0d0(int param_1, int _edx, undefined4 param_2, undefined4 param_3);
-undefined8 __fastcall FUN_006ce110(int param_1);
-void  FUN_006ce120(int *param_1);
-void  FUN_006ce160(int *param_1);
-void  FUN_006ce1a0(int *param_1);
-void  FUN_006ce1e0(int *param_1);
-bool __fastcall FUN_006ce200(int param_1, int _edx, uint param_2);
-bool __fastcall FUN_006ce220(int param_1, int _edx, uint param_2);
+void __fastcall FUN_006ce090(int arg1, int _edx, undefined4 arg2, undefined4 arg3);
+void __fastcall FUN_006ce0b0(int arg1, int _edx, undefined4 *arg2, undefined4 *arg3);
+void __fastcall FUN_006ce0d0(int arg1, int _edx, undefined4 arg2, undefined4 arg3);
+undefined8 __fastcall FUN_006ce110(int arg1);
+void  FUN_006ce120(int *arg1);
+void  FUN_006ce160(int *arg1);
+void  FUN_006ce1a0(int *arg1);
+void  FUN_006ce1e0(int *arg1);
+bool __fastcall FUN_006ce200(int arg1, int _edx, uint arg2);
+bool __fastcall FUN_006ce220(int arg1, int _edx, uint arg2);
 int FUN_006ce260(...);
-int __fastcall FUN_006ce2c0(int param_1);
-bool __fastcall FUN_006ce400(int param_1, int _edx, int *param_2);
-void __fastcall FUN_006ce610(int *param_1);
-undefined4 __fastcall FUN_006ce640(int *param_1);
-bool  FUN_006ce6a0(int param_1, int param_2);
-int __fastcall FUN_006ce770(int *param_1);
-undefined4  FUN_006cede0(undefined4 param_1, undefined4 param_2, undefined4 param_3);
-undefined4  FUN_006cf030(undefined4 param_1, undefined4 param_2);
-bool __fastcall FUN_006cf080(int param_1, int _edx, int *param_2);
-undefined4 __fastcall FUN_006cf180(int param_1);
-void __fastcall FUN_006cf250(int param_1, int _edx, undefined4 param_2);
+int __fastcall FUN_006ce2c0(int arg1);
+bool __fastcall FUN_006ce400(int arg1, int _edx, int *arg2);
+void __fastcall FUN_006ce610(int *arg1);
+undefined4 __fastcall FUN_006ce640(int *arg1);
+bool  FUN_006ce6a0(int arg1, int arg2);
+int __fastcall FUN_006ce770(int *arg1);
+undefined4  FUN_006cede0(undefined4 arg1, undefined4 arg2, undefined4 arg3);
+undefined4  FUN_006cf030(undefined4 arg1, undefined4 arg2);
+bool __fastcall FUN_006cf080(int arg1, int _edx, int *arg2);
+undefined4 __fastcall FUN_006cf180(int arg1);
+void __fastcall FUN_006cf250(int arg1, int _edx, undefined4 arg2);
 int FUN_006cf270(...);
 int FUN_006cf2f0(...);
-undefined4 __fastcall FUN_006cf330(int param_1);
-void __fastcall FUN_006cf360(int *param_1);
+undefined4 __fastcall FUN_006cf330(int arg1);
+void __fastcall FUN_006cf360(int *arg1);
 int FUN_006cf3e0(...);
 int FUN_006cf660(...);
-int * __fastcall FUN_006cf6b0(int param_1, int _edx, int param_2, int param_3, int param_4);
-int * __fastcall FUN_006cf720(int param_1, int _edx, int param_2, int param_3);
-longlong __fastcall FUN_006cf860(int param_1);
-longlong __fastcall FUN_006cf8d0(int param_1);
+int * __fastcall FUN_006cf6b0(int arg1, int _edx, int arg2, int arg3, int arg4);
+int * __fastcall FUN_006cf720(int arg1, int _edx, int arg2, int arg3);
+longlong __fastcall FUN_006cf860(int arg1);
+longlong __fastcall FUN_006cf8d0(int arg1);
 int FUN_006cf940(...);
-void __fastcall FUN_006cf9c0(int *param_1);
-undefined4 __fastcall FUN_006cfa50(int *param_1, int _edx, uint param_2, char param_3);
+void __fastcall FUN_006cf9c0(int *arg1);
+undefined4 __fastcall FUN_006cfa50(int *arg1, int _edx, uint arg2, char arg3);
 int FUN_006cfac0(...);
-bool __fastcall FUN_006cfb60(int param_1, int _edx, int *param_2);
+bool __fastcall FUN_006cfb60(int arg1, int _edx, int *arg2);
 int FUN_006cfca0(...);
-void __fastcall FUN_006cfd30(int *param_1, int _edx, int *param_2);
-void __fastcall FUN_006cfd70(int param_1);
-void __fastcall FUN_006cff00(int param_1, int _edx, undefined4 *param_2);
+void __fastcall FUN_006cfd30(int *arg1, int _edx, int *arg2);
+void __fastcall FUN_006cfd70(int arg1);
+void __fastcall FUN_006cff00(int arg1, int _edx, undefined4 *arg2);
 int FUN_006cff30(...);
 int FUN_006d0010(...);
 int FUN_006d0100(...);
@@ -282,59 +282,59 @@ struct LD_6CAE30 {
     S2c6CAE30* p2c;
     void F98c0(int* occ, int a, unsigned int b);
     char F9780(int* occ, unsigned int a);
-    char TestWater(int* param_2, int a2, int param_3);
+    char TestWater(int* arg2, int a2, int arg3);
 };
 #pragma code_seg(".text$006CAE30")
-char LD_6CAE30::TestWater(int* param_2, int a2, int param_3)
+char LD_6CAE30::TestWater(int* arg2, int a2, int arg3)
 {
-    int* piVar6 = (int*)VC0(param_2, 3);
-    int* piVar7 = (int*)VC1(piVar6, 9, 0x8999b20b);
-    if (piVar7 == 0)
+    int* pi6 = (int*)VC0(arg2, 3);
+    int* pi7 = (int*)VC1(pi6, 9, 0x8999b20b);
+    if (pi7 == 0)
     {
-        VC3(piVar6, 13, 0x8999b20b, 0, 0);
-        piVar7 = (int*)VC1(piVar6, 9, 0x8999b20b);
+        VC3(pi6, 13, 0x8999b20b, 0, 0);
+        pi7 = (int*)VC1(pi6, 9, 0x8999b20b);
     }
-    piVar6 = (int*)VC0(piVar7, 5);
-    int iVar1 = *(int*)VC0(piVar6, 73);
-    bool bVar2 = false;
-    int iVar8 = VC0(param_2, 33);
-    if (iVar8 >= 2 && iVar8 <= 4)
+    pi6 = (int*)VC0(pi7, 5);
+    int i1 = *(int*)VC0(pi6, 73);
+    bool b2 = false;
+    int i8 = VC0(arg2, 33);
+    if (i8 >= 2 && i8 <= 4)
     {
-        int k46 = VC1(param_2, 46, 0);
+        int k46 = VC1(arg2, 46, 0);
         int* key = (int*)VC1(p18, 39, k46);
         if (*key != 0)
         {
             int* a = (int*)VC2(p18, 33, key[0], key[1]);
-            int* b = (int*)VC0(param_2, 9);
+            int* b = (int*)VC0(arg2, 9);
             if (a && b)
             {
                 if (((VB6CAE30*)b)->s11() > ((VB6CAE30*)a)->s20())
-                    bVar2 = true;
+                    b2 = true;
             }
         }
         else
-            bVar2 = true;
+            b2 = true;
     }
-    if (!(char)VC0(p18, 54) && !p2c->Test((int*)a2, param_3) && bVar2)
+    if (!(char)VC0(p18, 54) && !p2c->Test((int*)a2, arg3) && b2)
     {
-        unsigned int n = iVar1 + 1;
-        VC1(piVar6, 26, n);
-        F98c0(param_2, 0x1c430000, 5);
+        unsigned int n = i1 + 1;
+        VC1(pi6, 26, n);
+        F98c0(arg2, 0x1c430000, 5);
         if (n > 2)
             return 0;
     }
     else
     {
-    VC1(piVar6, 26, 0);
-    piVar6 = (int*)VC1(VC0(param_2, 3), 9, 0xc999c45e);
-    if (piVar6)
+    VC1(pi6, 26, 0);
+    pi6 = (int*)VC1(VC0(arg2, 3), 9, 0xc999c45e);
+    if (pi6)
     {
-        piVar6 = (int*)VC0(piVar6, 5);
-        int v = *(int*)VC0(piVar6, 73);
+        pi6 = (int*)VC0(pi6, 5);
+        int v = *(int*)VC0(pi6, 73);
         if (v == 5)
         {
-            F9780(param_2, v);
-            VC1(piVar6, 26, 0);
+            F9780(arg2, v);
+            VC1(pi6, 26, 0);
         }
     }
     }

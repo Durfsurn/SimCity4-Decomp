@@ -51,4 +51,3 @@ int C5_005684C0::F(unsigned i)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4Watercraft/PRM_005684C0_MU.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4Watercraft/PRM_005684C0_MU.cpp)

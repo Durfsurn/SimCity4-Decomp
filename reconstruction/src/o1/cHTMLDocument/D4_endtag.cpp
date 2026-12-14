@@ -210,4 +210,3 @@ void cHtmlParserView::EndTagX(const void *a, const void *b)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/o1/cHTMLDocument/D4_endtag.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/cHTMLDocument/D4_endtag.cpp)

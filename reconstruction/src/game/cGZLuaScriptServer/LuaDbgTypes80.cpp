@@ -604,4 +604,3 @@ cNew4c::cNew4c()
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cGZLuaScriptServer/LuaDbgTypes80.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cGZLuaScriptServer/LuaDbgTypes80.cpp)

@@ -57,7 +57,6 @@ protected:
 	uint32_t refCount;
 };
 
-typedef unsigned int u32;
 template <int K> struct LIF62 { bool operator()(const int &a, const int &b) const { return a < b; } };
 typedef std::pair<const int, cRZString> IntStrPair;
 typedef std::_Rb_tree<int, IntStrPair, std::_Select1st<IntStrPair>, LIF62<1>, std::allocator<IntStrPair> > IntStrTree1;

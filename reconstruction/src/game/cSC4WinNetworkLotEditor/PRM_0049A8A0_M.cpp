@@ -90,4 +90,3 @@ char Editor::DoSetNetworkTileUI()
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4WinNetworkLotEditor/PRM_0049A8A0_M.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4WinNetworkLotEditor/PRM_0049A8A0_M.cpp)

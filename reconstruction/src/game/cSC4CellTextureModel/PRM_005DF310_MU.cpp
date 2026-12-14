@@ -32,4 +32,3 @@ bool C111_005DF310_005DF310::Cov(unsigned x, unsigned y, bool *out)
 #pragma code_seg()
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4CellTextureModel/PRM_005DF310_MU.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4CellTextureModel/PRM_005DF310_MU.cpp)

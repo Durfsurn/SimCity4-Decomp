@@ -36,4 +36,3 @@ void *gm1255_X_64ABF0::Del(unsigned f)
 
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4PowerPoleOccupant/GM1255_0064ABF0_M.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4PowerPoleOccupant/GM1255_0064ABF0_M.cpp)

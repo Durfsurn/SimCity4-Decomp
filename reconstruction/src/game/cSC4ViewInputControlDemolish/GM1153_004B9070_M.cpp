@@ -92,4 +92,3 @@ C331 *C331::F()
 
 // submitted: ploppable-llama; model claude-opus-5-5
 // replaces: src/game/cSC4ViewInputControlDemolish/GM1153_004B9070_M.cpp
-// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/game/cSC4ViewInputControlDemolish/GM1153_004B9070_M.cpp)
