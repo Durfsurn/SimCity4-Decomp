@@ -1112,6 +1112,7 @@
 /INCLUDE:??_C@_07FLICCFO@jetbomb?$AA@
 /INCLUDE:??_C@_07FMDKBFIO@angular?$AA@
 /INCLUDE:??_C@_07FMPDKGBK@maxundo?$AA@
+/INCLUDE:??_C@_07FNFCBHIM@get_sim?$AA@
 /INCLUDE:??_C@_07FNGGFNGJ@Viernes?$AA@
 /INCLUDE:??_C@_07GANEHKOC@SGerman?$AA@
 /INCLUDE:??_C@_07GCCAFKDF@juillet?$AA@
@@ -1435,6 +1436,7 @@
 /INCLUDE:??_C@_09EEKGDCPH@?$DMunknown?$DO?$AA@
 /INCLUDE:??_C@_09EEMDDJBA@septembre?$AA@
 /INCLUDE:??_C@_09ELHEHMEM@_children?$AA@
+/INCLUDE:??_C@_09EMENNEB@get_count?$AA@
 /INCLUDE:??_C@_09EMFOAEBC@?$CFu?1?$CFu?1?$CF4u?$AA@
 /INCLUDE:??_C@_09EOBMNFKA@colorleft?$AA@
 /INCLUDE:??_C@_09FBDFLIJM@?f?$JI?$JP?f?$JM?$JP?d?$LI?$IA?$AA@
@@ -1552,6 +1554,7 @@
 /INCLUDE:??_C@_0BA@BLFPLMCO@ordinance_is_on?$AA@
 /INCLUDE:??_C@_0BA@BLILHCJA@cSC4ParkManager?$AA@
 /INCLUDE:??_C@_0BA@BLLLMJBI@hard_transition?$AA@
+/INCLUDE:??_C@_0BA@BNIMJJMK@GetCellAltitude?$AA@
 /INCLUDE:??_C@_0BA@BOAFBNFP@PitchChangeRate?$AA@
 /INCLUDE:??_C@_0BA@BOOHLAJI@GZWinMessageBox?$AA@
 /INCLUDE:??_C@_0BA@CEDHMLAK@?5?5?5?5?5?5RZString?5?$AA@
@@ -1560,6 +1563,7 @@
 /INCLUDE:??_C@_0BA@CKFFKPLB@CreateException?$AA@
 /INCLUDE:??_C@_0BA@CNAGGKCL@WaitForMessage2?$AA@
 /INCLUDE:??_C@_0BA@CPFCGCFN@backgroundcolor?$AA@
+/INCLUDE:??_C@_0BA@CPJKOLND@SetCellAltitude?$AA@
 /INCLUDE:??_C@_0BA@DONAMHEK@GetPathFileName?$AA@
 /INCLUDE:??_C@_0BA@DPJEKANK@iconcolumnwidth?$AA@
 /INCLUDE:??_C@_0BA@ECPBHNBJ@PitchMultiplier?$AA@
@@ -1743,6 +1747,7 @@
 /INCLUDE:??_C@_0BC@BDHGAJGO@SymGetSymFromAddr?$AA@
 /INCLUDE:??_C@_0BC@BEHCOFEL@g_expense_monthly?$AA@
 /INCLUDE:??_C@_0BC@BNILDPPO@g_rail_tile_count?$AA@
+/INCLUDE:??_C@_0BC@CBOOLFDM@ApplyTerrainBrush?$AA@
 /INCLUDE:??_C@_0BC@CCNLLMDD@g_tax_rate_cs_med?$AA@
 /INCLUDE:??_C@_0BC@CELFKFHO@SocketWindowClass?$AA@
 /INCLUDE:??_C@_0BC@CGAEDNBG@l_air_pollution_h?$AA@
@@ -2127,6 +2132,7 @@
 /INCLUDE:??_C@_0BH@IAOKECIM@items?5in?5a?5constructor?$AA@
 /INCLUDE:??_C@_0BH@IFDPGPAG@buttonfontcolorhilited?$AA@
 /INCLUDE:??_C@_0BH@IHGMGKDI@ga_elevated_congestion?$AA@
+/INCLUDE:??_C@_0BH@ILOAIBCD@cSC4PollutionSimulator?$AA@
 /INCLUDE:??_C@_0BH@JDANPNIG@success_aura_magnitude?$AA@
 /INCLUDE:??_C@_0BH@JPCDAMPJ@road_construction_dust?$AA@
 /INCLUDE:??_C@_0BH@KAHBHDEA@BaseBackwardTurnRadius?$AA@
@@ -2214,8 +2220,3 @@
 /INCLUDE:??_C@_0BJ@KPNNKBCP@?2VarFileInfo?2Translation?$AA@
 /INCLUDE:??_C@_0BJ@LFOOCJEN@g_monorail_station_count?$AA@
 /INCLUDE:??_C@_0BJ@LIELKFBI@CrashRunAgroundRollTotal?$AA@
-/INCLUDE:??_C@_0BJ@LMMBGAJA@g_water_burst_pipe_count?$AA@
-/INCLUDE:??_C@_0BJ@MIOBCDKH@Lot?5configuration?5saved?4?$AA@
-/INCLUDE:??_C@_0BJ@MPDIIEED@?5model?30x?$CF8x?50x?$CF8x?50x?$CF8x?$AA@
-/INCLUDE:??_C@_0BJ@NAFMMENP@l_power_plant_funding_pl?$AA@
-/INCLUDE:??_C@_0BJ@OGFECCBM@g_power_plant_count_coal?$AA@

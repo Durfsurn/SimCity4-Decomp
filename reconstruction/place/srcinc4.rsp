@@ -1,3 +1,17 @@
+/INCLUDE:?Release@cGZPersistIndexTable@@W3AEIXZ
+/INCLUDE:?Release@cGZPersistStringResource@@WBE@AEIXZ
+/INCLUDE:?Release@cGZWinB@@W3AEIXZ
+/INCLUDE:?Release@cGZWinDnDMgr@@W3AEIXZ
+/INCLUDE:?Release@cGZWinDnDMgr@@W7AEIXZ
+/INCLUDE:?Release@cGZWinDnDMgr@@WCE@AEIXZ
+/INCLUDE:?Release@cGZWinDnDMgr@@WM@AEIXZ
+/INCLUDE:?Release@cGZWinF2@@W3AEIXZ
+/INCLUDE:?Release@cGZWinFileBrowser@@W3AEIXZ
+/INCLUDE:?Release@cGZWinGrid@@W3AEIXZ
+/INCLUDE:?Release@cGZWinMsgBox@@WNI@AEIXZ
+/INCLUDE:?Release@cGZWinMsgBox@@WNM@AEIXZ
+/INCLUDE:?Release@cGZWinScrollbar@@WBCE@AEIXZ
+/INCLUDE:?Release@cGZWinSpinner@@WNI@AEIXZ
 /INCLUDE:?Release@cGZWinText@@WNI@AEIXZ
 /INCLUDE:?Release@cGfxDriverBase@@W3AEIXZ
 /INCLUDE:?Release@cGfxDriverBase@@WBM@AEIXZ
@@ -586,8 +600,3 @@
 /INCLUDE:?_M_pop_back_aux@?$deque@UcGZPersistResourceKey@@U?$f155PA@UcGZPersistResourceKey@@@@@_STL@@IAEXXZ
 /INCLUDE:?_M_pop_back_aux@?$deque@UcResInfo139@@V?$allocator@UcResInfo139@@@_STL@@@_STL@@IAEXXZ
 /INCLUDE:?_M_pop_back_aux@?$deque@V?$cRZAutoRefCount@VcIGZPersistSurveyorWriter@@@@V?$allocator@V?$cRZAutoRefCount@VcIGZPersistSurveyorWriter@@@@@_STL@@@_STL@@IAEXXZ
-/INCLUDE:?_M_pop_front_aux@?$deque@PAVcIGZPersistDBSegment@@V?$allocator@PAVcIGZPersistDBSegment@@@_STL@@@_STL@@IAEXXZ
-/INCLUDE:?_M_pop_front_aux@?$deque@UcGZPersistResourceKey@@U?$f155PA@UcGZPersistResourceKey@@@@@_STL@@IAEXXZ
-/INCLUDE:?_M_push_back_aux_v@?$deque@PAUB_006266E0@@V?$allocator@PAUB_006266E0@@@_STL@@@_STL@@IAEXABQAUB_006266E0@@@Z
-/INCLUDE:?_M_push_back_aux_v@?$deque@PAVcIGZPersistDBSegment@@V?$allocator@PAVcIGZPersistDBSegment@@@_STL@@@_STL@@IAEXABQAVcIGZPersistDBSegment@@@Z
-/INCLUDE:?_M_push_back_aux_v@?$deque@UE279_0080FF30@@V?$allocator@UE279_0080FF30@@@_STL@@@_STL@@IAEXABUE279_0080FF30@@@Z

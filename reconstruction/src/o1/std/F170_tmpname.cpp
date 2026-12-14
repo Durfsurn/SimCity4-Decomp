@@ -108,7 +108,7 @@ static __declspec(noinline) void TruncateName(cRZString &name, uint32_t maxBytes
 {
 	uint32_t i = 0;
 	uint32_t size = name.length();
-	const char *volatile data = name.c_str();
+	const char *data = name.c_str();
 	while (i < size)
 	{
 		uint32_t n = NextCharLenB(data + i, size - i, -2);
@@ -130,3 +130,6 @@ template<int N> struct cF170TmpAnchor
 	}
 };
 template struct cF170TmpAnchor<0>;
+// submitted: ploppable-llama; model claude-opus-5-5
+// replaces: src/o1/std/F170_tmpname.cpp
+// replaces-volatile: clean match of a source that uses volatile/__asm/_emit (src/o1/std/F170_tmpname.cpp)

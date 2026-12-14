@@ -77,11 +77,11 @@ struct Pref8 {
   char On(unsigned msg, void* data);
   void FUN_0076aab0();
 };
-#define AR ((AR8*)&msg)
 #pragma code_seg(".text$0076B110")
 char Pref8::On(unsigned msg, void* data)
 {
     SP8 sp;
+    AR8 ar;
     Top8* top;
     Mgr8b* mgr;
     long cur;
@@ -96,11 +96,11 @@ char Pref8::On(unsigned msg, void* data)
         case 0xea57da59:
         if (dlg)
         {
-            AR->p = 0;
+            ar.p = 0;
             top = win->Top();
-            if (top->GetChild(0x4a7f19f2, 0x8810, AR->FUN_004f20a0()))
+            if (top->GetChild(0x4a7f19f2, 0x8810, ar.FUN_004f20a0()))
             {
-                if (((Btn8*)AR->p)->Checked())
+                if (((Btn8*)ar.p)->Checked())
                 {
                     dlg[0xf08] = 1;
                 }
@@ -110,9 +110,9 @@ char Pref8::On(unsigned msg, void* data)
                 }
             }
             top = win->Top();
-            if (top->GetChild(0x4a7f19f3, 0x8810, AR->FUN_004f20a0()))
+            if (top->GetChild(0x4a7f19f3, 0x8810, ar.FUN_004f20a0()))
             {
-                void* c_59 = *(void* *)&AR->p;
+                void* c_59 = *(void* *)&ar.p;
                 if (((Btn8*)c_59)->Checked())
                 {
                     dlg[0xf09] = 1;
@@ -123,9 +123,9 @@ char Pref8::On(unsigned msg, void* data)
                 }
             }
             top = win->Top();
-            if (top->GetChild(0x4a7f19f4, 0x8810, AR->FUN_004f20a0()))
+            if (top->GetChild(0x4a7f19f4, 0x8810, ar.FUN_004f20a0()))
             {
-                if (((Btn8*)AR->p)->Checked())
+                if (((Btn8*)ar.p)->Checked())
                 {
                     dlg[0x4ec] = 1;
                 }
@@ -135,9 +135,9 @@ char Pref8::On(unsigned msg, void* data)
                 }
             }
             top = win->Top();
-            if (top->GetChild(0x4a7f19f5, 0x8810, AR->FUN_004f20a0()))
+            if (top->GetChild(0x4a7f19f5, 0x8810, ar.FUN_004f20a0()))
             {
-                if (((Btn8*)AR->p)->Checked())
+                if (((Btn8*)ar.p)->Checked())
                 {
                     dlg[0xf0b] = 1;
                 }
@@ -147,9 +147,9 @@ char Pref8::On(unsigned msg, void* data)
                 }
             }
             top = win->Top();
-            if (top->GetChild(0x4a7f19f6, 0x8810, AR->FUN_004f20a0()))
+            if (top->GetChild(0x4a7f19f6, 0x8810, ar.FUN_004f20a0()))
             {
-                if (((Btn8*)AR->p)->Checked())
+                if (((Btn8*)ar.p)->Checked())
                 {
                     dlg[0xf0a] = 1;
                 }
@@ -158,9 +158,9 @@ char Pref8::On(unsigned msg, void* data)
                     dlg[0xf0a] = 0;
                 }
             }
-            if (AR->p)
+            if (ar.p)
             {
-                ((Btn8*)AR->p)->Release();
+                ((Btn8*)ar.p)->Release();
             }
         }
         disp = DAT_00b43ccc;
@@ -173,12 +173,12 @@ char Pref8::On(unsigned msg, void* data)
         {
             m2 = 0;
         }
-        AR->FUN_004f20c0(m2);
-        m = (Msg8*)AR->p;
+        ar.FUN_004f20c0(m2);
+        m = (Msg8*)ar.p;
         m->SetID(0x231bbf91);
         disp->Send(m, 0);
-        AR->FUN_004f20c0(DAT_00b43c94);
-        m2 = (Msg8*)AR->p;
+        ar.FUN_004f20c0(DAT_00b43c94);
+        m2 = (Msg8*)ar.p;
         m2->Go();
         FUN_0076aab0();
         m2->Release();
@@ -248,3 +248,6 @@ char Pref8::On(unsigned msg, void* data)
 // submitted: dv4-a; model claude-opus-5-5
 // fixes-bug: volatile-free; reads the auto-ref pointer after the assign call as the asm does (draft read it before)
 // improves: 0076B110
+// submitted: ploppable-llama; model claude-opus-5-5
+// improves: 0076B110
+// cleaner: auto-ref is a real local (cl puts it in the dead msg parameter slot) instead of a cast of the parameter's address

@@ -1,0 +1,13 @@
+# COMDATs of src/game/cSTETerrain/SUB12131900_0074FEA0_MU.cpp placed at their original addresses (tools/check.py)
+S ??_C@_0M@OMLIPLMM@cSTETerrain?$AA@ .rdata$00AB41A8
+S ??_C@_0BC@CBOOLFDM@ApplyTerrainBrush?$AA@ .rdata$00AB41B4
+S ??_C@_0M@PLDNKMD@SetSeaLevel?$AA@ .rdata$00AB41C8
+S ??_C@_0M@KNAMEA@GetSeaLevel?$AA@ .rdata$00AB41D4
+S ??_C@_0BA@CPJKOLND@SetCellAltitude?$AA@ .rdata$00AB41E0
+S ??_C@_0BA@BNIMJJMK@GetCellAltitude?$AA@ .rdata$00AB41F0
+S ??_C@_0M@GPHIEMFB@SetAltitude?$AA@ .rdata$00AB4200
+S ??_C@_0M@GAGGJKNC@GetAltitude?$AA@ .rdata$00AB420C
+R __real@42800000
+R __real@41800000
+R __real@4f800000
+N __real@41800000 __real@41800000$00AB3B5C

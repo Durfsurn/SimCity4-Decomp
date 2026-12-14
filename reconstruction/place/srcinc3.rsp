@@ -1,3 +1,8 @@
+/INCLUDE:??_C@_0BJ@LMMBGAJA@g_water_burst_pipe_count?$AA@
+/INCLUDE:??_C@_0BJ@MIOBCDKH@Lot?5configuration?5saved?4?$AA@
+/INCLUDE:??_C@_0BJ@MPDIIEED@?5model?30x?$CF8x?50x?$CF8x?50x?$CF8x?$AA@
+/INCLUDE:??_C@_0BJ@NAFMMENP@l_power_plant_funding_pl?$AA@
+/INCLUDE:??_C@_0BJ@OGFECCBM@g_power_plant_count_coal?$AA@
 /INCLUDE:??_C@_0BJ@OGIGMHDD@highlightcolorforeground?$AA@
 /INCLUDE:??_C@_0BJ@OGKHMAAC@highlightcolorbackground?$AA@
 /INCLUDE:??_C@_0BJ@OIMPDGCD@g_small_airport_s2_count?$AA@
@@ -149,6 +154,7 @@
 /INCLUDE:??_C@_0CB@KCINAOOB@g_monorail_congestion_tile_count@
 /INCLUDE:??_C@_0CB@KFGNOOCI@drivenameforegroundcolordisabled@
 /INCLUDE:??_C@_0CB@KMILGHFI@g_rail_neighbor_connection_count@
+/INCLUDE:??_C@_0CB@LPFOPKPH@cSC4BuildingDevelopmentSimulator@
 /INCLUDE:??_C@_0CB@MHABCAG@g_waste_to_energy_capacity_daily@
 /INCLUDE:??_C@_0CB@MJNMNCLM@?5FACE?$DN?$CCStocletITC?5TT?$CC?5SIZE?$DN2?$DO?$DMB?$DO@
 /INCLUDE:??_C@_0CB@NNMNBDOJ@l_avenue_connection_congestion_h@
@@ -449,6 +455,7 @@
 /INCLUDE:??_C@_0M@FAECFOJ@rightbottom?$AA@
 /INCLUDE:??_C@_0M@FENFNPNI@fallownosel?$AA@
 /INCLUDE:??_C@_0M@FMCGIOJ@camera_zoom?$AA@
+/INCLUDE:??_C@_0M@GAGGJKNC@GetAltitude?$AA@
 /INCLUDE:??_C@_0M@GBMLFHIM@tool_button?$AA@
 /INCLUDE:??_C@_0M@GFBCAHPH@trend_value?$AA@
 /INCLUDE:??_C@_0M@GFNIAEOM@playerdrive?$AA@
@@ -457,6 +464,7 @@
 /INCLUDE:??_C@_0M@GHMCKDEF@btnclicksnd?$AA@
 /INCLUDE:??_C@_0M@GMHKECHE@fhlcelldata?$AA@
 /INCLUDE:??_C@_0M@GPGFPGEB@reward_guid?$AA@
+/INCLUDE:??_C@_0M@GPHIEMFB@SetAltitude?$AA@
 /INCLUDE:??_C@_0M@GPMGDOMF@itemcaption?$AA@
 /INCLUDE:??_C@_0M@GPOOGHPH@CreateFileW?$AA@
 /INCLUDE:??_C@_0M@HAMGHIAH@column2data?$AA@
@@ -491,6 +499,7 @@
 /INCLUDE:??_C@_0M@KGGOPAOC@camera_jump?$AA@
 /INCLUDE:??_C@_0M@KINPGJFG@New?5Zealand?$AA@
 /INCLUDE:??_C@_0M@KLLIJJEP@Help?5System?$AA@
+/INCLUDE:??_C@_0M@KNAMEA@GetSeaLevel?$AA@
 /INCLUDE:??_C@_0M@KOLHOMFC@SendMessage?$AA@
 /INCLUDE:??_C@_0M@KPAECFOD@sc4?3?1?1html?1?$AA@
 /INCLUDE:??_C@_0M@LDHNJJGJ@Bad?5integer?$AA@
@@ -524,12 +533,14 @@
 /INCLUDE:??_C@_0M@OHICFNCK@trend_count?$AA@
 /INCLUDE:??_C@_0M@OIHFAJFA@rightcenter?$AA@
 /INCLUDE:??_C@_0M@OINIJJGD@Philippines?$AA@
+/INCLUDE:??_C@_0M@OMLIPLMM@cSTETerrain?$AA@
 /INCLUDE:??_C@_0M@PDBFEMDO@is_tutorial?$AA@
 /INCLUDE:??_C@_0M@PGBJDOEH@g_num_parks?$AA@
 /INCLUDE:??_C@_0M@PGFCAKKJ@column1data?$AA@
 /INCLUDE:??_C@_0M@PGHEGOPB@Sexta?9feira?$AA@
 /INCLUDE:??_C@_0M@PJHCLKAJ@ThrottleMax?$AA@
 /INCLUDE:??_C@_0M@PKODFNFB@minmaxvalue?$AA@
+/INCLUDE:??_C@_0M@PLDNKMD@SetSeaLevel?$AA@
 /INCLUDE:??_C@_0M@PMKOPKPM@day?5of?5year?$AA@
 /INCLUDE:??_C@_0M@PPBDBBBK@GZWinOptGrp?$AA@
 /INCLUDE:??_C@_0N@BAADMEP@TakeOffSpeed?$AA@
@@ -740,6 +751,7 @@
 /INCLUDE:??_C@_0O@OBNIGOMM@IGZWinFolders?$AA@
 /INCLUDE:??_C@_0O@OFGKIGPL@FloraFamilies?$AA@
 /INCLUDE:??_C@_0O@OGADKKOF@kRenderDecals?$AA@
+/INCLUDE:??_C@_0O@OHKMDBEG@PlaceBuilding?$AA@
 /INCLUDE:??_C@_0O@OKLGLHIG@triggerondown?$AA@
 /INCLUDE:??_C@_0O@OMCHMPIF@automata_list?$AA@
 /INCLUDE:??_C@_0O@OMMMFPCB@GetFrameCount?$AA@
@@ -1888,17 +1900,3 @@
 /INCLUDE:?Release@cGZPersistDBSerialRecordBase@@W3AEIXZ
 /INCLUDE:?Release@cGZPersistDBSerialRecordBase@@WBM@AEIXZ
 /INCLUDE:?Release@cGZPersistDBSerialRecordBase@@WCM@AEIXZ
-/INCLUDE:?Release@cGZPersistIndexTable@@W3AEIXZ
-/INCLUDE:?Release@cGZPersistStringResource@@WBE@AEIXZ
-/INCLUDE:?Release@cGZWinB@@W3AEIXZ
-/INCLUDE:?Release@cGZWinDnDMgr@@W3AEIXZ
-/INCLUDE:?Release@cGZWinDnDMgr@@W7AEIXZ
-/INCLUDE:?Release@cGZWinDnDMgr@@WCE@AEIXZ
-/INCLUDE:?Release@cGZWinDnDMgr@@WM@AEIXZ
-/INCLUDE:?Release@cGZWinF2@@W3AEIXZ
-/INCLUDE:?Release@cGZWinFileBrowser@@W3AEIXZ
-/INCLUDE:?Release@cGZWinGrid@@W3AEIXZ
-/INCLUDE:?Release@cGZWinMsgBox@@WNI@AEIXZ
-/INCLUDE:?Release@cGZWinMsgBox@@WNM@AEIXZ
-/INCLUDE:?Release@cGZWinScrollbar@@WBCE@AEIXZ
-/INCLUDE:?Release@cGZWinSpinner@@WNI@AEIXZ
