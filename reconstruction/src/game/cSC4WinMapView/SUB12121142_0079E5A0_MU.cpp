@@ -31,9 +31,9 @@ struct ARC878_0079E5A0 {
     __forceinline void **pp() { if (p) { IW878_0079E5A0 *t = p; p = 0; t->Release(); } return (void **)&p; }
 };
 struct MV878_0079E5A0 : WB0878_0079E5A0, WB1878_0079E5A0 {
-    char pad[0x9a0 - 0xc];
+    char pad_0xc[0x9a0 - 0xc];
     long mode;
-    char pad2[0x9d8 - 0x9a4];
+    char pad_0x9a4[0x9d8 - 0x9a4];
     char flag;
     void FUN_007a04f0_0079E5A0(int);
     void FUN_007a5610_0079E5A0();

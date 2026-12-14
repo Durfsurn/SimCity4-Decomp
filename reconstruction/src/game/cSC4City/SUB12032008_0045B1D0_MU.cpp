@@ -44,9 +44,9 @@ extern cIGZCheatCodeManager_0045B1D0* g_cheatMgr0045B1D0_0045B1D0;
 void ClearSimGlobals0045B1D0_0045B1D0();
 struct cSC4CityBase0045B1D0_0045B1D0 { virtual void V0_0045B1D0(); };
 struct cSC4City0045B1D0_0045B1D0 : cSC4CityBase0045B1D0_0045B1D0, cIGZMessageTarget2_0045B1D0 {
-    char pad8[0x1c];
+    char pad_0xad8[0x1c];
     bool mbInitialized;
-    char pad25[0x120 - 0x25];
+    char pad_0x25[0x120 - 0x25];
     cISC4Simulator_0045B1D0* m_120;
     cISC4Simulator_0045B1D0* m_124;
     cISC4Simulator_0045B1D0* m_128;

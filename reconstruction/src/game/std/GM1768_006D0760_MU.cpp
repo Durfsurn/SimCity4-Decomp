@@ -120,7 +120,7 @@ typedef std::list<AR_0760_006D0760, A_0760_006D0760<AR_0760_006D0760> > L_0760_0
 void Clear_0760_006D0760(L_0760_006D0760 *l);
 struct Nd_0760_006D0760 { Nd_0760_006D0760 *next, *prev; U_0760_006D0760 *val; };
 struct T_0760_006D0760 {
-    char pad[0x20];
+    char pad_0xad[0x20];
     Nd_0760_006D0760 *list;
     void Collect(int id, L_0760_006D0760 *out);
 };

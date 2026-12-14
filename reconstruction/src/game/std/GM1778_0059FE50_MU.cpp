@@ -9,7 +9,7 @@ struct __declspec(novtable) G1778I_0059FE50_0059FE50 { virtual void q(); };
 struct G1778Arg_0059FE50_0059FE50 : G1778I_0059FE50_0059FE50, std::string { int rc; };
 unsigned __cdecl FUN_0067bc70_0059FE50(const G1778Arg_0059FE50_0059FE50 *a);
 struct G1778Tab_0059FE50_0059FE50 { unsigned &FUN_0059f980(const std::string &k); };
-struct G1778Obj_0059FE50_0059FE50 { char pad[0xb8]; G1778Tab_0059FE50_0059FE50 tab; };
+struct G1778Obj_0059FE50_0059FE50 { char pad_0xad[0xb8]; G1778Tab_0059FE50_0059FE50 tab; };
 #pragma code_seg(".text$0059FE50")
 void __stdcall F0059FE50_0059FE50(std::vector<G1778Arg_0059FE50_0059FE50> *args, G1778Obj_0059FE50_0059FE50 *o)
 {

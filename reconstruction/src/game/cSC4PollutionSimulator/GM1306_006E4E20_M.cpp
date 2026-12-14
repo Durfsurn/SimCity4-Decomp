@@ -399,17 +399,17 @@ struct gm1306E_Vec { void *p; int a, b; __forceinline ~gm1306E_Vec() { if (p) FU
 struct gm1306E_IL { void *p; ~gm1306E_IL(); };
 struct gm1306E_C : gm1306E_B0, gm1306E_B1, gm1306E_B2, gm1306E_B3
 {
-    char pad10[0x68 - 0x10];
+    char pad_0x10[0x68 - 0x10];
     gm1306E_IL l68, l6c, l70, l74;
-    char pad78[0x90 - 0x78];
+    char pad_0x78[0x90 - 0x78];
     gm1306E_Vec v90;
-    char pad9c[0xa8 - 0x9c];
+    char pad_0x9c[0xa8 - 0x9c];
     gm1306E_Vec va8, vb4, vc0, vcc;
     gm1306E_Ref rd8;
     gm1306E_Vec vdc;
-    char pade8[4];
+    char pad_0xade8[4];
     gm1306E_Vec vec;
-    char padf8[0x1f0 - 0xf8];
+    char pad_0xf8[0x1f0 - 0xf8];
     gm1306E_Vec v1f0;
     ~gm1306E_C();
 };

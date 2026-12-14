@@ -1,5 +1,5 @@
-struct G195C_005D7D50_005D7D50 { char pad[0x3b4]; unsigned v; };
-struct G195X_005D7D50_005D7D50 { char pad[0x18]; G195C_005D7D50_005D7D50 *p; };
+struct G195C_005D7D50_005D7D50 { char pad_0xad[0x3b4]; unsigned v; };
+struct G195X_005D7D50_005D7D50 { char pad_0xad[0x18]; G195C_005D7D50_005D7D50 *p; };
 struct G195G_005D7D50_005D7D50 {
 virtual void d0_005D7D50();
 virtual void d1_005D7D50();
@@ -48,7 +48,7 @@ virtual void d43_005D7D50();
 virtual G195X_005D7D50_005D7D50 *Get();
 };
 struct B0_5D7D50_005D7D50 { virtual void b0_005D7D50(); };
-struct B1_5D7D50_005D7D50 { virtual void c0_005D7D50(); virtual bool Init(); char pad[0x18]; };
+struct B1_5D7D50_005D7D50 { virtual void c0_005D7D50(); virtual bool Init(); char pad_0xad[0x18]; };
 struct B2_5D7D50_005D7D50 { virtual void e0_005D7D50(); int x; };
 struct G195Sv_005D7D50_005D7D50 {
 virtual void d0_005D7D50();
@@ -75,7 +75,7 @@ G195Sv_005D7D50_005D7D50 *__cdecl GetSrv_8793EC_005D7D50();
 G195Lg_005D7D50_005D7D50 *__cdecl G195Lg_00913BC3_005D7D50();
 struct G195M_005D7D50_005D7D50 : B0_5D7D50_005D7D50, B1_5D7D50_005D7D50, B2_5D7D50_005D7D50 {
     bool f28;
-    char pad29[0x3c - 0x29];
+    char pad_0x29[0x3c - 0x29];
     unsigned f3c;
     bool Init();
 };

@@ -21,7 +21,7 @@ public:
 	virtual uint32_t AddRef() = 0;
 	virtual uint32_t Release() = 0;
 };
-struct T920E0 { T920E0(); virtual bool QI(uint32_t, void **); virtual uint32_t AddRef(); virtual uint32_t Release(); char pad[0xdc - 4]; };
+struct T920E0 { T920E0(); virtual bool QI(uint32_t, void **); virtual uint32_t AddRef(); virtual uint32_t Release(); char pad_0x4[0xdc - 4]; };
 
 struct Obj
 {

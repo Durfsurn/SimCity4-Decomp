@@ -190,7 +190,7 @@ struct HoleFnD5
 {
 	void FnA();   // see the comments at each use
 };
-struct PDInlineD5 { void *vt; char pad[4]; };
+struct PDInlineD5 { void *vt; char pad_0xad[4]; };
 
 #pragma code_seg()
 

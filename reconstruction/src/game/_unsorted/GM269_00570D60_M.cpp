@@ -7,7 +7,7 @@ struct G269E_00570D60 {
     G269O_00570D60 *p;
     G269I_00570D60 in;
     char flag;
-    char pad[3];
+    char pad_0xad[3];
     G269E_00570D60 &operator=(const G269E_00570D60 &o)
     {
         if (&o != this) {

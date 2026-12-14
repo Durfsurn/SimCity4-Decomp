@@ -1,7 +1,7 @@
 //@@block 005125E0
 char* FUN_0090cf54_005125E0(int);
 extern char DAT_00a8298c, DAT_00a80784, DAT_00a81174, DAT_00a95880, DAT_00a95870, DAT_00a95858, DAT_00a95848_005125E0;
-struct AmRng_005125E0 { int p0; char pad[0x9c4]; void FUN_00913b74(int); };
+struct AmRng_005125E0 { int p0; char pad_0xad[0x9c4]; void FUN_00913b74(int); };
 struct P_005125E0_005125E0 { int v; P_005125E0_005125E0() : v(0) {} };
 struct AmHash_005125E0 {
     int f0, a, b, c; P_005125E0_005125E0 d;

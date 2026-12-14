@@ -76,13 +76,13 @@ struct RZD_4A6 : VtB_4A6, SStr_4A6 { };
 __forceinline SStr_4A6* AsStd_4A6(RZ_4A6* r) { return (RZD_4A6*)r; }
 __forceinline void AppendT_4A6(SStr_4A6& s, const Tmp_4A6& t, void* a) { s.appendR(t.b, t.e, a); }
 struct IObj_4A6 { virtual void q(); virtual void AddRef(); virtual void Release(); };
-struct SLBuf_4A6 { u32 m0; IObj_4A6* p; char pad[0x28]; SLBuf_4A6(RZ_4A6*, int, int); SLBuf_4A6(u32, u32, u32, int, int); ~SLBuf_4A6(); };
+struct SLBuf_4A6 { u32 m0; IObj_4A6* p; char pad_0xad[0x28]; SLBuf_4A6(RZ_4A6*, int, int); SLBuf_4A6(u32, u32, u32, int, int); ~SLBuf_4A6(); };
 struct IDir_4A6 { V4 V1 V1 virtual char* Data(); virtual int Len(); };
 struct IDirH_4A6 { V4 V1 virtual IDir_4A6* Get(); };
 struct IApp_4A6 { V16 V16 V1 V1 virtual IDirH_4A6* Dirs(); };
 extern IApp_4A6* g_b43c94_4A6; extern const char* g_b09564_4A6;
 bool FileExists_4A6(RZ_4A6*);
-struct Region_4A6 { char pad[0x20]; RZD_4A6 m20; void Parse(IObj_4A6*); void Load(); };
+struct Region_4A6 { char pad_0xad[0x20]; RZD_4A6 m20; void Parse(IObj_4A6*); void Load(); };
 #pragma code_seg(".text$004A6B00")
 void Region_4A6::Load()
 {

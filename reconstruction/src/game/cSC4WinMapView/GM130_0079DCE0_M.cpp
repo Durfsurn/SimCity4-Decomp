@@ -1,7 +1,7 @@
 struct G130B_0079DCE0 { bool QI_00998F83(unsigned iid, void **out); };
 struct G130W_0079DCE0 {
     virtual void v0(); virtual void AddRef();
-    char pad[4];
+    char pad_0xad[4];
     G130B_0079DCE0 b;
     bool QI_0079DCE0(unsigned iid, void **out);
 };

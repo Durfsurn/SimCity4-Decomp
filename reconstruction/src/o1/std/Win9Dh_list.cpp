@@ -37,9 +37,9 @@ public:
 	void Method76FB();     // 0x009D76FB
 
 protected:
-	char p00[0xDC];
+	char pad_0x0[0xDC];
 	ListH5 list;           // +0xDC
-	char p0E0[0xF4 - 0xE0];
+	char pad_0xe0[0xF4 - 0xE0];
 	uint8_t flagF4;        // +0xF4
 };
 

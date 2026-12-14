@@ -37,7 +37,7 @@ struct cSC4ViewInputControlDemolish_VT {        // vtable 00a901a0, 30 slots (Op
 void *__cdecl New_0090cf54(unsigned n);
 extern unsigned g331;
 struct B331 { void Init(); };
-struct N331 { char c; char p[3]; unsigned a, l, r; };
+struct N331 { char c; char pad_u1[3]; unsigned a, l, r; };
 struct C331 { C331 *F(); static N331 *Buy() { return (N331 *)New_0090cf54(0x14); } };
 struct R331 { unsigned a, b, c, d; void Init() { a = 0x80000000; b = 0x80000000; c = 0x80000000; d = 0x80000000; } };
 struct M331 { N331 *h; unsigned n;

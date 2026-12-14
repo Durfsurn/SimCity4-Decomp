@@ -12,7 +12,7 @@ struct g868k_Link_0052CAB0 { char b; bool DoURL(unsigned url, int z); };
 struct g868k_B0_0052CAB0 { V16 V16 V4 V1 virtual void Cancel37_0052CAB0(); int pad[3]; };
 struct g868k_Filter_0052CAB0 { virtual bool DoWinProcMessage(void* win, unsigned* msg); };
 struct g868k_Mgr_0052CAB0 : g868k_B0_0052CAB0, g868k_Filter_0052CAB0 {
-  char pad[0x9f4 - 0x14]; int m9e4; char pad2[0xa48 - 0x9f8]; int ma38;
+  char pad[0x9f4 - 0x14]; int m9e4; char pad_0x9f8[0xa48 - 0x9f8]; int ma38;
   void HandleJoyride_0052CAB0(void* win);
   void EndDialog_0052CAB0(void* win);
   bool Check();

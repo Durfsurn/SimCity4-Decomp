@@ -1,5 +1,5 @@
 //@@block 007ADFA0
-struct I { virtual void s0(); virtual void AddRef(); virtual void Release(); };
+struct I { virtual void vfn_0x0(); virtual void AddRef(); virtual void Release(); };
 struct AR {
 	I* p;
 	__forceinline void assign(const AR& o) {

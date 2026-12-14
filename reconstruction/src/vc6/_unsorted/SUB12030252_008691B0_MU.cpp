@@ -1,7 +1,7 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
 struct Bank_8691B0_008691B0 { int p0; short p4; unsigned short npatch; };
-struct Slot_8691B0_008691B0 { Bank_8691B0_008691B0* p; char used; char pad[3]; };
-struct Voice_8691B0_008691B0 { int handle; char pad4[0xa]; short bank; char pad10[0x80 - 0x10]; };
+struct Slot_8691B0_008691B0 { Bank_8691B0_008691B0* p; char used; char pad_0xad[3]; };
+struct Voice_8691B0_008691B0 { int handle; char pad_0xad4[0xa]; short bank; char pad_0x10[0x80 - 0x10]; };
 extern char DAT_00b50a78_008691B0;
 extern unsigned int DAT_00b50938_008691B0;
 extern short DAT_00b50a80_008691B0;

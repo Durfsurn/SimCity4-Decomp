@@ -16,9 +16,9 @@ struct M_004FA9E0_004FA9E0_004FA9E0 {
     virtual void v12_004FA9E0_004FA9E0(); virtual void v13_004FA9E0_004FA9E0(); virtual void v14_004FA9E0_004FA9E0(); virtual void v15_004FA9E0_004FA9E0(); virtual void v16_004FA9E0_004FA9E0(); virtual void v17_004FA9E0_004FA9E0();
     virtual void v18_004FA9E0_004FA9E0(); virtual void v19_004FA9E0_004FA9E0(); virtual void v20_004FA9E0_004FA9E0(); virtual void v21_004FA9E0_004FA9E0(); virtual void v22_004FA9E0_004FA9E0(); virtual void v23_004FA9E0_004FA9E0();
     virtual void Slot24();
-    char p0[0x34 - 4];
+    char pad_0x4[0x34 - 4];
     bool inited;
-    char p1[0x50 - 0x35];
+    char pad_0x35[0x50 - 0x35];
     char f50[0xa98 - 0x50];
     D_004FA9E0_004FA9E0_004FA9E0 *filter;
     void Init_005066B0_004FA9E0_004FA9E0();

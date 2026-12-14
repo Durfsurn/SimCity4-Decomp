@@ -3,9 +3,9 @@ struct G89A2_N_005263D0 { G89A2_N_005263D0 *next; G89A2_N_005263D0 *prev; G89A2_
 struct G89A2_G_005263D0 { void F0046efb0(void *, int); };
 struct G89A2_L_005263D0 { G89A2_N_005263D0 *head; void F00525ec0(); };
 struct G89A2_D_005263D0 {
-    char pad[0xa04];
+    char pad_0xad[0xa04];
     G89A2_L_005263D0 list;
-    char pad2[0xa2c - 0xa08];
+    char pad_0xa08[0xa2c - 0xa08];
     G89A2_G_005263D0 *g;
     void Clear();
 };

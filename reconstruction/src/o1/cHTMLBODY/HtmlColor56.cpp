@@ -98,21 +98,21 @@ class cHtmlColorItemA
 public:
 	void SetBgColor(const unsigned *c);         // 0x008FE5D1
 	void SetColor44(const cRZString &name);     // 0x008FE64E
-	char pad[0x2c];
+	char pad_0xad[0x2c];
 	unsigned *bg2c;
 };
 class cHtmlColorItemB
 {
 public:
 	void SetColor34(const cRZString &name);     // 0x008FE68F
-	char pad[0x34];
+	char pad_0xad[0x34];
 	unsigned color34;
 	bool flag38;
 };
 class cHtmlColorItemC
 {
 public:
-	char pad[0x44];
+	char pad_0xad[0x44];
 	unsigned color44;
 	bool flag48;
 };

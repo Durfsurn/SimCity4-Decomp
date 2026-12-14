@@ -17,9 +17,9 @@ struct Map_00686510 { Nn_00686510 *head; unsigned size; void Erase(Nn_00686510*)
 };
 struct Vec686_00686510 { char *b, *e, *c; ~Vec686_00686510() { char t; Destroy685D30_00686510(b, e, &t); if (b) Free90CF63b_00686510(b); } };
 struct I686_00686510 { virtual void i0_00686510() = 0; };
-struct B686_00686510 { virtual void b0_00686510(); char pad[0xe0]; ~B686_00686510(); };
+struct B686_00686510 { virtual void b0_00686510(); char pad_0xad[0xe0]; ~B686_00686510(); };
 struct W686_00686510 : I686_00686510, B686_00686510 {
-    Map_00686510 map; char pad2[0x100 - 0xf0]; Vec686_00686510 vec;
+    Map_00686510 map; char pad_0xf0[0x100 - 0xf0]; Vec686_00686510 vec;
     virtual void i0_00686510();
     ~W686_00686510();
 };

@@ -16,7 +16,7 @@ struct gm1276_C_5AC5B0 : gm1276_B_5AC5B0 {
 		gm1276_Sub_5AC5B0 s228;
 		gm1276_P268_5AC5B0 f268;
 	} m228;
-	char pad3[0x278 - 0x26c];
+	char pad_0x26c[0x278 - 0x26c];
 	gm1276_P278_5AC5B0 f278;
 	~gm1276_C_5AC5B0();
 };

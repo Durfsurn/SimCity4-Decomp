@@ -37,7 +37,7 @@ struct G133_005448D0 {
   virtual void d34();
   virtual void d35();
   virtual void F90(int a, float b);
-  char pad[0x40-4]; G133_005448D0V_005448D0 pos; char pad2[0x80-0x4c]; int f80; char pad3[0x254-0x84]; int f254;
+  char pad_0x4[0x40-4]; G133_005448D0V_005448D0 pos; char pad_0x4c[0x80-0x4c]; int f80; char pad_0x84[0x254-0x84]; int f254;
   bool Handle(const G133_005448D0V_005448D0 *v, int flag);
 };
 #pragma code_seg(".text$005448D0")

@@ -160,7 +160,7 @@ G269Q_G_00762680 *__cdecl G269Q_Get913C1A();
 struct G269Q_00762680 {
  virtual void v0();
  G269Q_Sub_00762680 sub;
- char pad[0xdc-8];
+ char pad_0x8[0xdc-8];
  G269Q_Img_00762680 *icon;
  void SetIcon(G269Q_Img_00762680 *p);
  static void Set(G269Q_Img_00762680 *&slot, G269Q_Img_00762680 *p) {

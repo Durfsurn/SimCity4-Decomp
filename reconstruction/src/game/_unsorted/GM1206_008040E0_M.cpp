@@ -15,7 +15,7 @@ void *FUN_00801b00(unsigned n);
 struct Q { int *p; int v; };
 struct L84 {
   virtual void s0(); virtual void AddRef(); virtual void Release();
-  char pad[0x1c]; Q *f20;
+  char pad_0xad[0x1c]; Q *f20;
   L84 *Ctor_00802950(int k);
   void SetModel(struct C84 *m);
 };

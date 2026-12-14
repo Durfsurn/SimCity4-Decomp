@@ -1,7 +1,7 @@
 struct IR { virtual void v0(); virtual void v1(); virtual void v2(); };
 struct Mgr { void Free_005e5620(void *p); };
 struct O {
-	void * volatile vt0; int f4; void * volatile f8, * volatile fc, * volatile f10; char p0[0xb8-0x14]; void * volatile fb8; char p1[0x2b8-0xbc]; void * volatile f2b8; int f2bc; IR *f2c0;
+	void * volatile vt0; int f4; void * volatile f8, * volatile fc, * volatile f10; char pad_0x14[0xb8-0x14]; void * volatile fb8; char pad_0xbc[0x2b8-0xbc]; void * volatile f2b8; int f2bc; IR *f2c0;
 	void Base_00429d90();
 	O *Dtor(unsigned char flags);
 };

@@ -1,8 +1,8 @@
-struct G152F_0046FD70 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4();
+struct G152F_0046FD70 { virtual void vfn_0x0(); virtual void a1(); virtual void vfn_0x8(); virtual void a3(); virtual void a4();
     virtual int M14(); };
 struct G152O_0046FD70 {
-    virtual bool QI(unsigned iid, void **out); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4();
-    virtual void a5(); virtual void a6(); virtual unsigned M1C(); };
+    virtual bool QI(unsigned iid, void **out); virtual void a1(); virtual void vfn_0x8(); virtual void a3(); virtual void a4();
+    virtual void vfn_0x14(); virtual void vfn_0x18(); virtual unsigned M1C(); };
 struct G152S_0046FD70 { virtual bool QI(unsigned iid, void **out); virtual void a1(); virtual void Release(); };
 struct G152X_0046FD70 { virtual bool QI(unsigned iid, void **out); virtual void a1(); virtual void Release(); virtual void a3(); virtual void a4();
     virtual int M14(); };

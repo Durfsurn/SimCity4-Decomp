@@ -1,6 +1,6 @@
 struct G76O_007B5DD0;
 struct G76W_007B5DD0 {
-	char pad[0xe4];
+	char pad_0xad[0xe4];
 	G76O_007B5DD0 *cur;
 	G76O_007B5DD0 *Find_007B3A80(int a, int b);
 	void Ref_007B5CA0(G76O_007B5DD0 *o);

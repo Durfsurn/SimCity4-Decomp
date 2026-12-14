@@ -28,7 +28,7 @@ template <class T, class U> inline bool operator!=(const g868g_A_006E1AF0<T> &, 
 struct g868g_Occ_006E1AF0 { virtual void a0_006E1AF0(); virtual void AddRef(); };
 struct g868g_Rng_006E1AF0 { double Uniform(double lo, double hi); };
 struct g868g_Msg_006E1AF0 { virtual void a0_006E1AF0(); virtual void AddRef(); virtual void Release(); V1 V1 virtual void SetType(unsigned t); V4 V1 V1 virtual void SetSrc(void* p); V16 V4 virtual void SetOcc(g868g_Occ_006E1AF0* o);
-    g868g_Msg_006E1AF0(); void *operator new(size_t n); char pad[0x28]; };
+    g868g_Msg_006E1AF0(); void *operator new(size_t n); char pad_0xad[0x28]; };
 struct g868g_Disp_006E1AF0 { V4 virtual void Post(g868g_Msg_006E1AF0* m, int z); };
 void __cdecl g868g_free_006E1AF0(void* p);
 struct g868g_Str_006E1AF0 { void* vt; char* s; char* f; char* e; int x10; g868g_Str_006E1AF0(const char* p); __forceinline ~g868g_Str_006E1AF0() { vt = (void*)0xa80810; if (s) g868g_free_006E1AF0(s); } };
@@ -41,8 +41,8 @@ typedef std::list<g868g_Occ_006E1AF0 *, g868g_A_006E1AF0<g868g_Occ_006E1AF0 *> >
 struct g868g_Pol_006E1AF0 {
   V16 V4 V4 V4 virtual int Pop_006E1AF0(g868g_Occ_006E1AF0* o);
   V4 virtual bool Valid(g868g_Occ_006E1AF0* o);
-  char pad[0x18 - 4]; g868g_Rng_006E1AF0 rng; char pad1[0x70 - 0x19]; g868g_Disp_006E1AF0* disp; char pad2[0xe0 - 0x74]; int crim;
-  char pad3[0x158 - 0xe4]; float lo; float hi; int x160; g868g_List_006E1AF0 jail;
+  char pad_0x4[0x18 - 4]; g868g_Rng_006E1AF0 rng; char pad_0x19[0x70 - 0x19]; g868g_Disp_006E1AF0* disp; char pad_0x74[0xe0 - 0x74]; int crim;
+  char pad_0xe4[0x158 - 0xe4]; float lo; float hi; int x160; g868g_List_006E1AF0 jail;
   void Recalc_006E1AF0();
   bool BeginJailbreak(g868g_Occ_006E1AF0* o);
 };

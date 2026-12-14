@@ -32,7 +32,7 @@ struct A1_Ctl_00425030 {
     int m4;
     void* m8;
     A1_Sim_00425030* mC;
-    char p10[0x7c];
+    char pad_0x10[0x7c];
     A1_Disp_00425030* m8C;
     void Update();
 };

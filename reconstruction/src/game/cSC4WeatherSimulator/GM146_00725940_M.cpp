@@ -23,8 +23,8 @@ struct G146Q_00725940 {
 struct G146S_00725940 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void Rem(void *p, unsigned id); };
 extern G146S_00725940 *DAT_00b43ccc;
 struct G146T_00725940 {
-    char pad0[8]; char buf[8]; char on; char pad1[0x1c - 0x11];
-    G146R_00725940 *o1c; G146Q_00725940 *o20; char pad2[4]; G146R_00725940 *o28;
+    char pad_0xad0[8]; char buf[8]; char on; char pad_0x11[0x1c - 0x11];
+    G146R_00725940 *o1c; G146Q_00725940 *o20; char pad_0xad2[4]; G146R_00725940 *o28;
     bool Shut();
 };
 #pragma code_seg(".text$00725940")

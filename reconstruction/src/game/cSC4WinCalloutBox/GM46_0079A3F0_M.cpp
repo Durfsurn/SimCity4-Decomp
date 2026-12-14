@@ -3,7 +3,7 @@ struct G46Z_0079A3F0_Item { virtual void v0(); virtual void v1(); virtual void v
 struct G46Z_0079A3F0_Ent { G46Z_0079A3F0_Item *p; };
 struct G46Z_0079A3F0_Pp { G46Z_0079A3F0_Item *p; };
 struct G46Z_0079A3F0 {
-  char pad[0xdc];
+  char pad_0xad[0xdc];
   G46Z_0079A3F0_Item **first, **last;
   G46Z_0079A3F0_Item *Find(int id);
 };

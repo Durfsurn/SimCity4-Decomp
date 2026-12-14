@@ -2,7 +2,7 @@ struct G193B_00579A60 { virtual void v0(); virtual void v1(); virtual void v2();
 struct G193E_00579A60 { int x; G193B_00579A60 b; };
 struct G193N_00579A60 { G193N_00579A60 *next; G193N_00579A60 *prev; G193E_00579A60 *val; };
 struct G193_00579A60 {
-	char pad[0xd8];
+	char pad_0xad[0xd8];
 	G193N_00579A60 *head;
 	int Count(int *p);
 };

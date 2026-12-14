@@ -1,5 +1,5 @@
 struct G41V3 { float x, y, z; };
-struct G41Cam { char p0[0x108]; float ox; char p1[0x114-0x10c]; float oy; float oz; char p3[0x464-0x11c]; float sx, sy, sz;
+struct G41Cam { char pad_u1[0x108]; float ox; char pad_0x10c[0x114-0x10c]; float oy; float oz; char pad_0x11c[0x464-0x11c]; float sx, sy, sz;
   void Next(G41V3 *v); void M(G41V3 *v); };
 #pragma code_seg(".text$007F79B0")
 void G41Cam::M(G41V3 *v) {

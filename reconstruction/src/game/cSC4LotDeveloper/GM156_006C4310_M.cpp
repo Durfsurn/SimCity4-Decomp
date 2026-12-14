@@ -8,7 +8,7 @@ struct G156_A_006C4310 {
     virtual float V31(int i);
 };
 struct G156_B_006C4310 {
-    char pad[0x3c];
+    char pad_0xad[0x3c];
     G156_A_006C4310 *obj;
     int stride;
     float F(int x, int y, bool flag);

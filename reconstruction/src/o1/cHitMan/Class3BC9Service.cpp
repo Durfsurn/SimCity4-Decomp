@@ -70,14 +70,14 @@ public:
 	unsigned Resolve(unsigned key);            // 0x0093A1A1
 	unsigned FromAddress(unsigned addr);       // 0x0093A1C0
 protected:
-	char pad[0x10];
+	char pad_0xad[0x10];
 	unsigned base;     // +0x14
 	unsigned size;     // +0x18
 	std::list<tKV> items;   // +0x1C
 };
 
 struct cLP { void PushBack(const tKV &); char d[0x1C]; };   // 0x006EC530
-struct cTarget { char pad[0x1C]; cLP list; void Add(unsigned a, unsigned b); };
+struct cTarget { char pad_0xad[0x1C]; cLP list; void Add(unsigned a, unsigned b); };
 struct cIObjQ : cIGZUnknown { virtual unsigned Slot3() = 0; virtual unsigned Slot4() = 0; virtual unsigned Slot5() = 0; virtual void Slot6(unsigned) = 0; };
 struct cISvcQ : Fill<13> { virtual bool Locate(unsigned key, cIObjQ **obj, unsigned *offset) = 0; };
 struct cSvcB48 { cSvcB48(); ~cSvcB48(); cISvcQ *p; };   // 0x004ED100 / 0x004ED130

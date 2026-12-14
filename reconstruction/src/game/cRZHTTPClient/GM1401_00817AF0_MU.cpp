@@ -4,7 +4,7 @@ struct G199S_00817AF0_00817AF0 { virtual void G199S_00817AF0_s0_00817AF0(); virt
 struct G199W_00817AF0_00817AF0 { virtual void G199W_00817AF0_s0_00817AF0(); virtual void G199W_00817AF0_s1_00817AF0(); virtual void G199W_00817AF0_s2_00817AF0(); virtual void G199W_00817AF0_s3_00817AF0(); virtual void G199W_00817AF0_s4_00817AF0(); virtual void G199W_00817AF0_s5_00817AF0(); virtual void G199W_00817AF0_s6_00817AF0(); virtual void G199W_00817AF0_s7_00817AF0(); virtual void G199W_00817AF0_s8_00817AF0(); virtual void G199W_00817AF0_s9_00817AF0(); virtual void G199W_00817AF0_s10_00817AF0(); virtual void G199W_00817AF0_s11_00817AF0(); virtual void G199W_00817AF0_s12_00817AF0(); virtual void G199W_00817AF0_s13_00817AF0(); virtual void G199W_00817AF0_s14_00817AF0(); virtual void G199W_00817AF0_s15_00817AF0(); virtual void Write(char *buf, unsigned n); };
 #pragma intrinsic(strlen)
 struct G199C_00817AF0_00817AF0 {
-  char pad[0x68]; char f68; char pad69[0x94 - 0x69]; G199W_00817AF0_00817AF0 *f94; char pad98[0xe8 - 0x98]; unsigned fe8;
+  char pad_0xad[0x68]; char f68; char pad_0x69[0x94 - 0x69]; G199W_00817AF0_00817AF0 *f94; char pad_0x98[0xe8 - 0x98]; unsigned fe8;
   void ReadLog_00817AF0(char *buf, unsigned len)
   {
       if (f68)

@@ -45,11 +45,11 @@ struct I8Host_00647000 { V1 V1 V1 virtual I8Win_00647000 *Win(); };
 struct I8Msg_00647000 { int type; unsigned int id; int p2; };
 struct I8Base_00647000 { void FUN_006468b0(int); };
 struct I8UI_00647000 {
-    char pad0[0x23];
+    char pad_0xad0[0x23];
     char m23;
-    char pad1[0x64 - 0x24];
+    char pad_0x24[0x64 - 0x24];
     float m64, m68, m6c;
-    char pad2[0x12c - 0x70];
+    char pad_0x70[0x12c - 0x70];
     I8Host_00647000 *host;
     char f(int, I8Msg_00647000 *);
 };

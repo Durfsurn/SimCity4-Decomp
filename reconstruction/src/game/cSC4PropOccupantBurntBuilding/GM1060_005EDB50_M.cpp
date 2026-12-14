@@ -8,7 +8,7 @@ struct Occ14;
 struct Mgr14 { V16 V4 V4 V1 V1 V1 virtual bool Has(Occ14*); virtual void Add(Occ14*); virtual void Remove(Occ14*); };
 extern Mgr14* g_mgr14;
 struct S14 {
-    char pad[0x2f]; unsigned char flags; char p30[0x34]; int* vbptr;
+    char pad_0xad[0x2f]; unsigned char flags; char pad_0x30[0x34]; int* vbptr;
     void Base_SetAllFlags(unsigned);
     void SetAllFlags(unsigned f);
 };

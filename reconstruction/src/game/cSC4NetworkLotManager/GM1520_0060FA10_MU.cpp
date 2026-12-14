@@ -18,7 +18,7 @@ struct HS_FA10_0060FA10
 };
 struct cSC4NetworkLotManager_FA10_0060FA10
 {
-    char pad[0x74];
+    char pad_0xad[0x74];
     HS_FA10_0060FA10 updates;
     void UpdateRoadsInCell_0060FA10(int x, int z);
     void ProcessUpdateList();

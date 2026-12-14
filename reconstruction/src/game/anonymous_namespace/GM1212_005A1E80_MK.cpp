@@ -9,7 +9,7 @@ struct Args { Tok* begin; };
 struct Str { char* b; char* e; char* cap; void FUN_00408420(char* f, char* l, char* al); };
 struct TexMap { char* head; char* FUN_005a12e0(Str* s); int* FUN_0059f980(Str* s); };
 struct Vec2 { int x, y; };
-struct Decal { char p0[0xac]; TexMap map; char p1[0x360 - 0xb0]; unsigned flags; int tex; char kind; char p2[0x3b8 - 0x369]; float rep; int ox; int oy; };
+struct Decal { char pad_u1[0xac]; TexMap map; char pad_0xb0[0x360 - 0xb0]; unsigned flags; int tex; char kind; char pad_0x369[0x3b8 - 0x369]; float rep; int ox; int oy; };
 char FUN_0067a7d0(IntVec* g, Args* a, const char* name, int n);
 char FUN_0067aaf0(Tok* t, int* tab, int n);
 float FUN_0067bba0(Tok* t);

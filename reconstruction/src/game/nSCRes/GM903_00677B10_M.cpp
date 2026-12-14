@@ -1,6 +1,6 @@
 //@@block 00677B10
 struct G321El { int a; const char* s; int c, d, e; };
-struct G321W { char pad[0x18]; const char* s; };
+struct G321W { char pad_0xad[0x18]; const char* s; };
 struct G321Vec { G321W* b; G321W* e; };
 struct G321E { char b[0x1c]; };
 struct G321B { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void Put(const char *s); };

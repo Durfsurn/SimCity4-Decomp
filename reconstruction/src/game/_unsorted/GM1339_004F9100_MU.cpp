@@ -1,9 +1,9 @@
 //@@block 004F9100
-struct T_004F9100_004F9100 { char p[0x50]; int f50; };
+struct T_004F9100_004F9100 { char pad_u1[0x50]; int f50; };
 struct LN_004F9100_004F9100 { LN_004F9100_004F9100 *next, *prev; T_004F9100_004F9100 *val; };
 void __cdecl Free_004F9100_90cf63_004F9100(void *);
 struct C_004F9100_004F9100 {
-    char p[0x4c];
+    char pad_u2[0x4c];
     LN_004F9100_004F9100 *head;
     void UpdatePosition_004F9050_004F9100();
     bool Remove(T_004F9100_004F9100 *v);

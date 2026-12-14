@@ -1,8 +1,8 @@
 //@@block 005E8510
 struct O { virtual void a0_005E8510(); virtual void a1_005E8510(); virtual void Rel(); virtual void a3_005E8510(); virtual void S4(int); };
-struct N { int color; N *parent; N *left; N *right; int key; char pad5E8510[0x10]; O *val; };
+struct N { int color; N *parent; N *left; N *right; int key; char pad_0xad5e8510[0x10]; O *val; };
 struct M { N *head; int count; void Erase(N *); };
-struct C { char pad[8]; M m; void Clear(); };
+struct C { char pad_0xad[8]; M m; void Clear(); };
 #pragma code_seg(".text$005E8510")
 void C::Clear()
 {

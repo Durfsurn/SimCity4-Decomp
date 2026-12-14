@@ -10,7 +10,7 @@ struct I3_006A0440 { virtual void f3_006A0440(); };
 struct Crime_006A0440 : I0_006A0440, I1_006A0440, I2_006A0440, I3_006A0440 {
     bool b10_006A0440, b11_006A0440; int f14; bool b18_006A0440, b19_006A0440, b1a_006A0440;
     GA_006A0440 ga; int f7c_006A0440, f80_006A0440, f84_006A0440, f88_006A0440;
-    float f8c_006A0440; char b90_006A0440; char p91[0x3b]; int fcc, fd0, fd4, fd8_006A0440;
+    float f8c_006A0440; char b90_006A0440; char pad_0x91[0x3b]; int fcc, fd0, fd4, fd8_006A0440;
     RC3_006A0440 c0; RC3_006A0440 a1[3]; RC3_006A0440 a2[3]; RC3_006A0440 c3; RC3_006A0440 c4; FP16_006A0440 f16c;
     Crime_006A0440();
     virtual void f0_006A0440(); virtual void f1(); virtual void f2(); virtual void f3_006A0440();

@@ -1,4 +1,4 @@
-struct G107B_005D1620 { virtual void v0(); virtual unsigned AddRef(); bool QIBase(unsigned id, void **out); };
+struct G107B_005D1620 { virtual void vfn_0x0(); virtual unsigned AddRef(); bool QIBase(unsigned id, void **out); };
 struct G107_005D1620 : G107B_005D1620 {
     bool QueryInterface(unsigned id, void **out);
 };

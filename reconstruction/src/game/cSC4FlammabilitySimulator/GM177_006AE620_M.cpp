@@ -22,11 +22,11 @@ struct G177_Lst_006AE620 {
     }
 };
 struct G177_F_006AE620 {
-    char pad[0x50];
+    char pad_0xad[0x50];
     int f50, f54;
     unsigned char f58;
     int f5c;
-    char pad2[0x74 - 0x60];
+    char pad_0x60[0x74 - 0x60];
     G177_Lst_006AE620 l;
     bool Write(G177_Strm_006AE620 *s);
 };

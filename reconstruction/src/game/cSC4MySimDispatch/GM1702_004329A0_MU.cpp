@@ -2,9 +2,9 @@ template<int N> struct Idx4329A0_004329A0 {};
 template<int N> struct Fill4329A0_004329A0 : Fill4329A0_004329A0<N-1> { virtual void f(Idx4329A0_004329A0<N>) = 0; };
 template<> struct Fill4329A0_004329A0<0> { };
 struct Sub4329A0_004329A0 : Fill4329A0_004329A0<18> { virtual char v48() = 0; };
-struct Obj4329A0_004329A0 { char pad[0xb8]; };
+struct Obj4329A0_004329A0 { char pad_0xad[0xb8]; };
 struct C4329A0_004329A0 {
-  char pad[0x48]; unsigned char fl48; char p49[0x11c - 0x49]; Obj4329A0_004329A0 *o11c;
+  char pad_0xad[0x48]; unsigned char fl48; char pad_0x49[0x11c - 0x49]; Obj4329A0_004329A0 *o11c;
   void F432900_004329A0(int *out, int mode); // 0x432900
   void F(int op, int *pcode, int *pval);
 };

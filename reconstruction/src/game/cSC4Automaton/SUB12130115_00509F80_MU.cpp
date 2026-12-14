@@ -5,7 +5,7 @@ struct Obj_509_00509F80 { virtual void s0_00509F80(); virtual void s1(); virtual
                  virtual bool IsBusy(); };
 void __cdecl Notify_5D99A0_00509F80(Obj_509_00509F80 *o, int v);
 struct Mgr_509_00509F80 {
-    char pad[0x28]; int x28;
+    char pad_0xad[0x28]; int x28;
     bool Accepts_00509F80(Obj_509_00509F80 *o);
     bool CanTake(Obj_509_00509F80 *o);
     bool CanTakeNotify(Obj_509_00509F80 *o);

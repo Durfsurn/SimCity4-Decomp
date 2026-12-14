@@ -23,7 +23,7 @@ uint32_t cFontLike::Descent()
 
 struct cSizeTiers
 {
-	char pad[0x38];
+	char pad_0xad[0x38];
 	uint32_t size;
 	int Tier16();
 	int Tier24();
@@ -51,9 +51,9 @@ int cSizeTiers::Tier24()
 
 struct cModeBuf
 {
-	char pad[0x4c];
+	char pad_0xad[0x4c];
 	int mode;
-	char pad2[0x104 - 0x50];
+	char pad_0x50[0x104 - 0x50];
 	char a[0x2c];
 	char b[1];
 	void *Pick();

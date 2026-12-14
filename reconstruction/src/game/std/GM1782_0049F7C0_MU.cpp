@@ -11,7 +11,7 @@ struct IObj_49_0049F7C0 { V4 V1 V1 virtual int f18(); V1 V1 V1 virtual void GetB
 struct Row_49_0049F7C0 { unsigned* b; unsigned* e; unsigned* c; };
 struct O_49_0049F7C0 {
     V4 V4 V4 V1 V1 V1 virtual void f3c_0049F7C0(float, float, int*, int*);
-    char pad[0x34];
+    char pad_0xad[0x34];
     Row_49_0049F7C0* m38;
     unsigned FUN_0049f7c0(IObj_49_0049F7C0* o, int* px, int* py);
 };

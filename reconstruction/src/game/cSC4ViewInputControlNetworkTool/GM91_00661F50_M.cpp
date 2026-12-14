@@ -3,7 +3,7 @@ struct G91H_00661F50 { virtual void p0(); virtual void p1(); virtual void p2(); 
 struct G91_00661F50 {
     virtual void q0(); virtual void q1(); virtual void q2(); virtual void q3(); virtual void q4(); virtual void q5(); virtual void q6(); virtual void q7();
     virtual void Set(int v);
-    char pad[0x40 - 4]; G91T_00661F50 *t; char pad2[0x4c - 0x44]; G91H_00661F50 *h; char pad3[0x54 - 0x50]; bool cap;
+    char pad_0x4[0x40 - 4]; G91T_00661F50 *t; char pad_0x44[0x4c - 0x44]; G91H_00661F50 *h; char pad_0x50[0x54 - 0x50]; bool cap;
     void Release_005FB150();
     bool MouseUp(int a, int b, unsigned c);
 };

@@ -1,7 +1,7 @@
 struct G63N_007A6220 { G63N_007A6220 *next; G63N_007A6220 *prev; int val; };
 void __cdecl G63F_0090CF63(void *p);
 struct G63O_007A6220 {
-	char pad[0x9c8]; G63N_007A6220 *head;
+	char pad_0xad[0x9c8]; G63N_007A6220 *head;
 	bool Upd_007A5610();
 	void F(int v);
 };

@@ -4,9 +4,9 @@
 #define V1 virtual void VP(vslot,__COUNTER__)();
 #define V4 V1 V1 V1 V1
 struct Q15_005B3CF0 { V4 V4 V1 V1 V1 virtual void A(char*); V1 V1 V1 virtual char* Next(); virtual void B(char*); };
-struct Src15_005B3CF0 { char pad[0x88]; float* val; };
+struct Src15_005B3CF0 { char pad_0xad[0x88]; float* val; };
 struct T15_005B3CF0 {
-    int x0; Q15_005B3CF0 q; char p8[0x10]; int last; char p1c[8]; Src15_005B3CF0* src; char p28[0x120 - 0x28];
+    int x0; Q15_005B3CF0 q; char pad_u1[0x10]; int last; char pad_0x1c[8]; Src15_005B3CF0* src; char pad_0x28[0x120 - 0x28];
     double acc; unsigned cnt; int p12c; double rate;
     void F(float dt);
 };

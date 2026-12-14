@@ -21,7 +21,7 @@ inline int RoundCell_0072A9F0(float v)
     return *(int *)&t - 0x4b400000;
 }
 struct Grid72_0072A9F0 {
-    char pad[0x24]; unsigned int w; unsigned int h; char pad2[4]; Terr72_0072A9F0 *terrain; char pad3[0x1c];
+    char pad_0xad[0x24]; unsigned int w; unsigned int h; char pad_0xad2[4]; Terr72_0072A9F0 *terrain; char pad_0xad3[0x1c];
     std::vector<std::vector<Occ72_0072A9F0 *> > cells;
     float GetHeight(float x, float z, bool *onOcc);
 };

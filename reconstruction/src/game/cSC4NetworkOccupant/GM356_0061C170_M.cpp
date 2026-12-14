@@ -4,8 +4,8 @@ struct B38_61_0061C170 { unsigned vp; int *vb; void D801810(); };
 void __cdecl Free61(void *);
 void __cdecl Del61(void *);
 struct D61_0061C170 {
-  unsigned v0; B4_61_0061C170 b4; unsigned v8; unsigned vc; char p10[0x10]; unsigned v20; char p24[0x14];
-  B38_61_0061C170 b38; char p40[0x114 - 0x40]; void *p114; void *p118; char p11c[0x140 - 0x11c]; R61_0061C170 *r140;
+  unsigned v0; B4_61_0061C170 b4; unsigned v8; unsigned vc; char pad_0x10[0x10]; unsigned v20; char pad_0x24[0x14];
+  B38_61_0061C170 b38; char pad_0x40[0x114 - 0x40]; void *p114; void *p118; char pad_0x11c[0x140 - 0x11c]; R61_0061C170 *r140;
   void F();
 };
 #pragma code_seg(".text$0061C170")

@@ -4,11 +4,11 @@ struct G174_RI_00728A40 {
 };
 struct G174_Rc_00728A40 { int l, t, r, b; };
 struct G174_WS_00728A40 {
-    char pad0[0x2c];
+    char pad_0xad0[0x2c];
     int r2c, r30;
-    char pad1[0x98 - 0x34];
+    char pad_0x34[0x98 - 0x34];
     G174_RI_00728A40 it;
-    char pad2[0xc8 - 0x98 - 1];
+    char pad_0xad2[0xc8 - 0x98 - 1];
     int cnt;
     void Cell(int a, int b);
     void Post(int m, void* o, int a, int b);

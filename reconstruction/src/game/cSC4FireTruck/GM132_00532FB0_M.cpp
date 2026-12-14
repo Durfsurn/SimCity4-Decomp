@@ -64,7 +64,7 @@ virtual G132X_Mgr_00532FB0 *GetMgr();
 extern G132X_Reg_00532FB0 *DAT_00b43cec;
 struct G132X_00532FB0 {
  virtual void v0();
- char pad[0x2d8-4];
+ char pad_0x4[0x2d8-4];
  G132X_R_00532FB0 *a; G132X_R_00532FB0 *b; G132X_R_00532FB0 *c;
  void Base0052F380();
  void Clean();

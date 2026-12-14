@@ -14,7 +14,7 @@ extern Fct876_004FF6E0* g_b43d1c_004FF6E0;
 __forceinline void Reset876_004FF6E0(Lgt876_004FF6E0** pp) { Lgt876_004FF6E0* t = *pp; if (t) { *pp = 0; t->Release(); } }
 __forceinline Lgt876_004FF6E0** Clear876_004FF6E0(Lgt876_004FF6E0** pp) { Lgt876_004FF6E0* t = *pp; if (t) { *pp = 0; t->Release(); } return pp; }
 struct Air876_004FF6E0 {
-    void* vt; Keys876_004FF6E0 k; char p[0x214 - 8]; Lgt876_004FF6E0* lt; char p2[0x224 - 0x218]; int n; bool on; char p3[3]; float spd; int cnt;
+    void* vt; Keys876_004FF6E0 k; char pad_0x8[0x214 - 8]; Lgt876_004FF6E0* lt; char pad_0x218[0x224 - 0x218]; int n; bool on; char pad_u1[3]; float spd; int cnt;
     char Base5056a0_004FF6E0(int cmd, bool d);
     char Drive(int cmd, bool d);
 };

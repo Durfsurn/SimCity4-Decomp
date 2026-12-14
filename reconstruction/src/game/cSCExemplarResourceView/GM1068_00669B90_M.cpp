@@ -10,7 +10,7 @@ struct G68a_Res { V1 V1 V1 virtual bool Get(void* key, unsigned iid, void** out,
 extern G68a_Res* DAT_00b43ca8;
 struct G68a_View {
     V64 V64 V16 V4 V4 V1 V1 V1 virtual void Update(bool);
-    char p0[0xe8 - 4]; int type; int pad; char key[0xc]; char pc; char fd;
+    char pad_0x4[0xe8 - 4]; int type; int pad; char key[0xc]; char pc; char fd;
     void Assign(int c);
 };
 #pragma code_seg(".text$00669B90")

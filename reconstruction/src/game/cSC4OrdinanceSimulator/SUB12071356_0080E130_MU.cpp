@@ -2,12 +2,12 @@
 #include <map>
 #include "gzcom.h"
 #include "cRZAutoRefCount.h"
-struct G220_Nd_0080E130_0080E130 { virtual void a0_0080E130(); virtual void a1_0080E130(); virtual void a2(); virtual void a3_0080E130(); virtual void a4_0080E130(); virtual void a5_0080E130(); virtual void a6_0080E130(); virtual void a7_0080E130(); virtual void a8(); virtual void a9_0080E130(); virtual void a10_0080E130(); virtual void a11_0080E130(); virtual void a12_0080E130(); virtual void a13_0080E130(); virtual void a14_0080E130(); virtual void a15_0080E130(); virtual void a16_0080E130();  virtual bool Q44(); virtual bool Q48(); };
-struct G220_Ob_0080E130_0080E130 { virtual void b0_0080E130(); virtual void b1_0080E130(); virtual void b2_0080E130(); virtual void b3_0080E130(); virtual void b4_0080E130(); virtual void b5_0080E130();  virtual unsigned Key(); };
+struct G220_Nd_0080E130_0080E130 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40();  virtual bool Q44(); virtual bool Q48(); };
+struct G220_Ob_0080E130_0080E130 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();  virtual unsigned Key(); };
 struct G220_Nv_0080E130_0080E130 : cIGZUnknown { virtual void c3_0080E130(); virtual void c4_0080E130(); virtual void c5_0080E130();  virtual unsigned Pr(); };
 typedef std::map<unsigned, cRZAutoRefCount<G220_Nv_0080E130_0080E130> > M_0080E130_0080E130;
 struct G220_T_0080E130_0080E130 { virtual void d0_0080E130(); virtual void d1_0080E130(); virtual void d2_0080E130(); virtual void d3_0080E130(); virtual void d4_0080E130(); virtual void d5_0080E130(); virtual void d6_0080E130(); virtual void d7_0080E130(); virtual void d8_0080E130(); virtual void d9_0080E130();  virtual void Rem_0080E130(unsigned a, int z); virtual void e11_0080E130(); virtual void e12_0080E130();  virtual void Add(unsigned a, int z);
-    char pad[0x30 - 4]; M_0080E130_0080E130 map;
+    char pad_0x4[0x30 - 4]; M_0080E130_0080E130 map;
     bool F(G220_Ob_0080E130_0080E130 *o); };
 #pragma code_seg(".text$0080E130")
 bool G220_T_0080E130_0080E130::F(G220_Ob_0080E130_0080E130 *o)

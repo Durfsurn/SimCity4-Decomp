@@ -5,9 +5,9 @@
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
 struct Dev { V16 V16 V4 V4 V4 virtual void fb0(int a); virtual void fb4(int a); V4 V1 virtual void fcc(int a); };
-struct S0c { char p[0x17c]; char b17c; };
-struct S38 { char p[0xc]; S0c *m0c; };
-struct DC { char p0[0x30]; Dev *dev; char p34[4]; S38 *m38; char p3c[0x80 - 0x3c]; unsigned flags; void Enable(bool on, int stage); };
+struct S0c { char pad_u1[0x17c]; char b17c; };
+struct S38 { char pad_u2[0xc]; S0c *m0c; };
+struct DC { char pad_u3[0x30]; Dev *dev; char pad_0x34[4]; S38 *m38; char pad_0x3c[0x80 - 0x3c]; unsigned flags; void Enable(bool on, int stage); };
 #pragma code_seg(".text$007D3EF0")
 void DC::Enable(bool on, int stage)
 {

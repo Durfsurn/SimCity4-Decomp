@@ -1,6 +1,6 @@
 struct P2_00605AC0 { int x, y; };
 struct G166T_Obj_00605AC0_00605AC0 {
-    char pad[0x3c]; P2_00605AC0 *pts;
+    char pad_0xad[0x3c]; P2_00605AC0 *pts;
     char Step(int *x, int *y, int *dx, int *dy, bool *sx, bool *sy, unsigned i);
 };
 #pragma code_seg(".text$00605AC0")

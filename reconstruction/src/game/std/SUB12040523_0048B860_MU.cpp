@@ -2,7 +2,7 @@
 #include <hash_set>
 #include <vector>
 typedef std::hash_set<unsigned long> HS_0048B860;
-struct Ob_0048B860 { char p[0x3c]; float f; };
+struct Ob_0048B860 { char pad_u1[0x3c]; float f; };
 #define VP_(a,b) a##b
 #define VP(a,b) VP_(a,b)
 #define V1 virtual void VP(vslot,__COUNTER__)();

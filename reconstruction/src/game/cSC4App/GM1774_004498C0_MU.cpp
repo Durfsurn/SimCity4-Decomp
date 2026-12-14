@@ -11,13 +11,13 @@ struct C4_4498_004498C0 { virtual void c0_004498C0(); int c4; };
 struct B_4498_004498C0 { virtual void b0_004498C0(); virtual void b1_004498C0(); virtual void b2_004498C0(); virtual void b3_004498C0(); virtual void b4_004498C0(); virtual void b5_004498C0(); virtual void b6_004498C0(); virtual void b7_004498C0(); virtual void b8_004498C0(); virtual void b9_004498C0(); virtual void b10_004498C0(); virtual void b11_004498C0(); virtual void b12_004498C0(); virtual void b13_004498C0(); virtual void B14_004498C0(); virtual void b15_004498C0(); virtual void b16_004498C0(); virtual void B17_004498C0(); char bp[0x1c]; };
 struct D_4498_004498C0 { virtual bool Shutdown(); };
 struct F_4498_004498C0 : A0_4498_004498C0, C4_4498_004498C0, B_4498_004498C0, D_4498_004498C0 {
-    char p0[0x1e8 - 0x30];
+    char pad_0x30[0x1e8 - 0x30];
     Reg_4498_004498C0 reg;              // 0x1e8
-    char p1[0x5d4 - 0x1e9];
+    char pad_0x1e9[0x5d4 - 0x1e9];
     Tm_4498_004498C0 t1;                // 0x5d4
-    char p2[0x600 - 0x5d5];
+    char pad_0x5d5[0x600 - 0x5d5];
     Tm_4498_004498C0 t2;                // 0x600
-    char p3[0x638 - 0x601];
+    char pad_0x601[0x638 - 0x601];
     R2_4498_004498C0 *ra;               // 0x638
     R2_4498_004498C0 *rb;               // 0x63c
     R2_4498_004498C0 *rc;               // 0x640

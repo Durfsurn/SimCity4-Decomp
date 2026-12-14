@@ -2,7 +2,7 @@ extern "C" void __cdecl free(void *);
 struct Pool505_005051C0 { virtual void v0_005051C0(); virtual void Free(void *p); };
 struct cSTLPool505_005051C0 {
     virtual void v0_005051C0(); virtual void Lock(); virtual void Unlock();
-    char pad[0x74 - 4];
+    char pad_0x4[0x74 - 4];
     Pool505_005051C0 *mPools[9];
     void Free(void *p);
 };

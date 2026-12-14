@@ -23,7 +23,7 @@ struct G147I_006A27E0 {
 	}
 };
 struct G147T_006A27E0 {
-	char pad[0x50];
+	char pad_0xad[0x50];
 	G147N_006A27E0 *hdr;
 	void Begin();
 };

@@ -4,12 +4,12 @@ struct G175_It_00526960 {
 	G175_N_00526960 *Adv();
 };
 struct G175_Map_00526960 {
-	char pad[4];
+	char pad_0xad[4];
 	G175_N_00526960 *Find(const unsigned short *k);
 	void Begin(G175_It_00526960 *it);
 };
 struct G175_T_00526960 {
-	char pad[0xaa8]; G175_Map_00526960 map;
+	char pad_0xad[0xaa8]; G175_Map_00526960 map;
 	bool F(const unsigned short *p, unsigned *out);
 };
 #pragma code_seg(".text$00526960")

@@ -1,5 +1,5 @@
 struct G67_007255C0 {
-	char pad[0x34]; float sx, sy;
+	char pad_0xad[0x34]; float sx, sy;
 	void F(float x, float y, int *cx, int *cy);
 };
 #pragma code_seg(".text$007255C0")

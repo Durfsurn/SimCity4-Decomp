@@ -2,9 +2,9 @@ typedef unsigned int u32_008DC6E0;
 typedef int i32_008DC6E0;
 struct sDX7Rect_008DC6E0 { i32_008DC6E0 l, t, r, b; };
 struct cDX7View_008DC6E0 {
-	char pad[0xb4];
+	char pad_0xad[0xb4];
 	i32_008DC6E0 x, y, w, h;
-	char pad2[0x198 - 0xc4];
+	char pad_0xc4[0x198 - 0xc4];
 	i32_008DC6E0 height;
 	sDX7Rect_008DC6E0 GetViewport();
 };

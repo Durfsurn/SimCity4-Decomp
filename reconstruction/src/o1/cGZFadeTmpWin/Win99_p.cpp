@@ -2,7 +2,6 @@
 // f36: cGZWin-derived window helper (0x99CBB0), stand-in structs.
 typedef unsigned int uint32_t;
 typedef unsigned char uint8_t;
-#define FLD(t, o) (*(t *)((char *)this + (o)))
 
 template <int N> struct Idx {};
 template <int N> struct Fill : Fill<N - 1> { virtual void f(Idx<N>) = 0; };
@@ -29,7 +28,7 @@ VS(95, void, ())
 VS(110, void, (int *, int *))
 
 struct Obj
-{
+{ char pad_0x0[0x64]; IQI * f_0x64; char pad_0x68[0x60]; uint32_t f_0xc8; 
 	bool f99CBB0(W *);
 	void f99CAAD(int, int);
 };
@@ -48,10 +47,10 @@ bool Obj::f99CBB0(W *w)
 		((VS10 *)this)->s10()->s14(this);
 		((VS54 *)this)->s54(((VS50 *)w)->s50());
 	}
-	uint32_t *f = &FLD(uint32_t, 0xc8);
+	uint32_t *f = &f_0xc8;
 	*f = (*f & 0xfffbffff) | 0x230021;
 	IQI *c = ((VS101 *)w)->s101();
-	FLD(IQI *, 0x64) = c;
+	f_0x64 = c;
 	if (c)
 		c->AddRef();
 	((VS95 *)this)->s95();

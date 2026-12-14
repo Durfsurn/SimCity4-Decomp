@@ -167,9 +167,9 @@ __forceinline int RB_00753210(float f) {
     if (f == (float)(r - 1)) r = r - 1;
     return r;
 }
-struct Arg1 { char pad[0x24]; char* cam; };
+struct Arg1 { char pad_0xad[0x24]; char* cam; };
 struct S8 {
-    char p0[0xbc]; int lo; unsigned hi; int hm; char p1[0xe0 - 0xc8]; unsigned mn; int mx;
+    char pad_u1[0xbc]; int lo; unsigned hi; int hm; char pad_0xc8[0xe0 - 0xc8]; unsigned mn; int mx;
     void F(Arg1* a);
 };
 #pragma code_seg(".text$00753210")

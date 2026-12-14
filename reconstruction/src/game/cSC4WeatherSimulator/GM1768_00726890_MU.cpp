@@ -12,8 +12,8 @@ struct G68b_Map_00726890 { V4 V4 V4 V1 V1 virtual float F38(int, int); };
 int FUN_007259b0_00726890(float);
 struct G68b_Sim_00726890 {
     V16 V4 V1 V1 V1 virtual float F5c_00726890(int, int, int);
-    char p0[0x28 - 4]; G68b_Map_00726890* m28; char p1[0x64 - 0x2c]; float m64; char p2[0x70 - 0x68]; float m70;
-    char p3[0x80 - 0x74]; std::vector<std::vector<bool> > m80; char p4[0xd0 - 0x8c]; float md0, md4, md8;
+    char pad_0x4[0x28 - 4]; G68b_Map_00726890* m28; char pad_0x2c[0x64 - 0x2c]; float m64; char pad_0x68[0x70 - 0x68]; float m70;
+    char pad_0x74[0x80 - 0x74]; std::vector<std::vector<bool> > m80; char pad_0x8c[0xd0 - 0x8c]; float md0, md4, md8;
     unsigned Write(int, int, int);
     void Simulate(int x, int y);
 };

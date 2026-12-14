@@ -1,6 +1,6 @@
 struct Pr_0043D170 { void F00429040(); };
 struct C_0043D170 {
-    char p[0x15c]; int f;
+    char pad_u1[0x15c]; int f;
     bool F0042ccf0(int a);
     bool M(int a);
 };

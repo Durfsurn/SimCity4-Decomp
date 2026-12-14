@@ -1,7 +1,7 @@
 //@@block 005346D0
 struct G3bQ_005346D0 { char p[0x60]; float f60; };
-struct G3bP_005346D0 { G3bQ_005346D0* q; char p0[0xc3]; float fc8; float fcc; float fd0; float fd4; char p1[0x34]; float f10c; char p2[0x38]; float thr; char p3[0x80]; int mode; };
-struct G3bE_005346D0 { char p[8]; float f8; char p1[0x1c]; float f28; float f2c; };
+struct G3bP_005346D0 { G3bQ_005346D0* q; char pad_u1[0xc3]; float fc8; float fcc; float fd0; float fd4; char pad_u2[0x34]; float f10c; char pad_u3[0x38]; float thr; char pad_u4[0x80]; int mode; };
+struct G3bE_005346D0 { char p[8]; float f8; char pad_u5[0x1c]; float f28; float f2c; };
 struct G3bH_005346D0 { char p[0x258]; G3bE_005346D0* eng; void CalculateEnginePower(G3bP_005346D0*, float); };
 #pragma code_seg(".text$005346D0")
 void G3bH_005346D0::CalculateEnginePower(G3bP_005346D0* p, float dt)

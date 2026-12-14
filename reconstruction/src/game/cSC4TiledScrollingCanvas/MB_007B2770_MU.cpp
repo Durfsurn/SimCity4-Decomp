@@ -11,7 +11,7 @@ struct G14m_Gfx_007B2770 { V4 V1 V1 virtual bool Begin(int); virtual void End(in
 struct G14m_Painter_007B2770 { V1 V1 V1 virtual void Paint(G14m_Surf_007B2770*, int, int); };
 struct G14m_Tile_007B2770 { G14m_Surf_007B2770* s; bool dirty; };
 struct G14m_Canvas_007B2770 {
-    char p0[0xc]; G14m_Tile_007B2770* tiles; char p10[8]; int ox, oy, sx, sy, cw, ch, cols, rows, w, h; G14m_Painter_007B2770* painter;
+    char pad_u1[0xc]; G14m_Tile_007B2770* tiles; char pad_0x10[8]; int ox, oy, sx, sy, cw, ch, cols, rows, w, h; G14m_Painter_007B2770* painter;
     bool Render(G14m_Gfx_007B2770* g, int x, int y);
 };
 #pragma code_seg(".text$007B2770")

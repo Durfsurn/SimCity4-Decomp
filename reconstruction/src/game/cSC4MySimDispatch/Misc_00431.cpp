@@ -47,7 +47,7 @@ void cUnk004316F0::Reset()
 // --- 00431AC0 ---------------------------------------------------------------
 struct cUnk00431AC0
 {
-	char pad[0x10];
+	char pad_0xad[0x10];
 	CRect m10;
 	CRect GetRect() const;
 };

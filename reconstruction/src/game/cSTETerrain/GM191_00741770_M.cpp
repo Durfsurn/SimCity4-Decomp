@@ -1,5 +1,5 @@
 struct G191_00741770 {
-    char pad[0x28]; unsigned w; unsigned h; char pad2[8]; unsigned stride; char pad3[0x6c - 0x3c]; char *cells;
+    char pad_0xad[0x28]; unsigned w; unsigned h; char pad_0xad2[8]; unsigned stride; char pad_0x3c[0x6c - 0x3c]; char *cells;
     int Get(unsigned x, unsigned y);
 };
 #pragma code_seg(".text$00741770")

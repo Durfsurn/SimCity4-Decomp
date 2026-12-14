@@ -9,7 +9,7 @@ struct tConvA : cIGZUnknown        // second family (ctor 0x0097D636)
 	virtual bool QueryInterface(uint32_t iid, void **out);
 	virtual uint32_t AddRef();
 	virtual uint32_t Release();
-	char pad[0x20 - 4];
+	char pad_0x4[0x20 - 4];
 };
 
 struct tConvB : cIGZUnknown        // third family (ctor 0x0097E1D5)
@@ -18,7 +18,7 @@ struct tConvB : cIGZUnknown        // third family (ctor 0x0097E1D5)
 	virtual bool QueryInterface(uint32_t iid, void **out);
 	virtual uint32_t AddRef();
 	virtual uint32_t Release();
-	char pad[0x20 - 4];
+	char pad_0x4[0x20 - 4];
 };
 
 struct tIf18b
@@ -31,7 +31,7 @@ struct tIf18b
 
 struct tConv3        // 0x20 bytes, same layout as the converter object
 {
-	char pad[0x18];
+	char pad_0xad[0x18];
 	tIf18b i18;
 	tConv3();                 // 0x0097E1D5
 	void Init();              // 0x009753B7
@@ -81,15 +81,15 @@ struct tWrap
 {
 	virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3();
 	virtual void S10();                       // +0x10
-	virtual void v5(); virtual void v6(); virtual void v7();
+	virtual void vfn_0x14(); virtual void v6(); virtual void v7();
 	virtual void S20();                       // +0x20
 	virtual void v9(); virtual void v10();
 	virtual void S2C(uint32_t a);             // +0x2C
 	virtual void v12(); virtual void v13(); virtual void v14();
 	virtual void S3C(uint32_t *p);            // +0x3C
-	char pad[0x14 - 4];
+	char pad_0x4[0x14 - 4];
 	uint8_t b14;
-	char pad2[0x44 - 0x15];
+	char pad_0x15[0x44 - 0x15];
 	bool flag44;
 	bool Fn2FE(uint32_t a, uint32_t b, uint32_t c);
 	bool Fn325();
@@ -97,8 +97,8 @@ struct tWrap
 
 struct tTarget
 {
-	virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4();
-	virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8();
+	virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void vfn_0x10();
+	virtual void vfn_0x14(); virtual void v6(); virtual void v7(); virtual void vfn_0x20();
 	virtual uint32_t S24(uint32_t a, uint32_t b);   // +0x24
 };
 

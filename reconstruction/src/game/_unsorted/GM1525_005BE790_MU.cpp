@@ -1,10 +1,10 @@
 //@@block 005BE790
 struct IS_5BE790_005BE790 {
-    virtual void s0_005BE790(); virtual void s1(); virtual void s2(); virtual void s3_005BE790(); virtual void s4_005BE790(); virtual void s5_005BE790(); virtual void s6_005BE790();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18();
     virtual bool GetUint16(unsigned short &v);
-    virtual void s8_005BE790();
+    virtual void vfn_0x20();
     virtual bool GetUint32(unsigned &v);
-    virtual void s10_005BE790(); virtual void s11_005BE790();
+    virtual void vfn_0x28(); virtual void vfn_0x2c();
     virtual bool GetFloat32(float &v);
 };
 struct C_5BE790_005BE790 {

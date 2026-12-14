@@ -3,7 +3,7 @@ struct G93Mgr_005252D0 { virtual void d0(); virtual void d1(); virtual void d2()
 extern G93Mgr_005252D0 *DAT_00b43dc4;
 void __cdecl F506850_93(int a, void *b);
 struct G93Sit_005252D0 {
-  char pad[4]; char b4[0xa48]; int f4c; char pad2[0xa98-0xa50]; char flag;
+  char pad_0xad[4]; char b4[0xa48]; int f4c; char pad_0xa50[0xa98-0xa50]; char flag;
   void Do(bool on);
 };
 #pragma code_seg(".text$005252D0")

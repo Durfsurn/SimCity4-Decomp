@@ -156,10 +156,10 @@ public:
 	bool FindEntry(cURL *u, sEntry94 **pp, sEntry94 *p);   // 0x008F6E9A
 
 	bool inited;
-	char pad5[3];
+	char pad_0xad5[3];
 	uint32_t refCount;        // +8
 	bool flagC;
-	char pad0d[0x10 - 0x0d];
+	char pad_0xd[0x10 - 0x0d];
 	int x10;
 	cRZCriticalSection cs;    // +0x14
 	std::vector<sEntry94> entries;   // +0x1C

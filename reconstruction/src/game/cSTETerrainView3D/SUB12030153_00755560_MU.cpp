@@ -12,7 +12,7 @@ struct DC_5560_00755560 {
     void DrawPrimsIndexed(int type, int start, int count);  // 007D29C0
 };
 struct TV_5560_00755560 {
-    char pad[0xa4]; long a4, a8;
+    char pad_0xad[0xa4]; long a4, a8;
     bool DrawOverlayWaterRect(Rect_5560_00755560 r, DC_5560_00755560 *dc);
 };
 #pragma code_seg(".text$00755560")

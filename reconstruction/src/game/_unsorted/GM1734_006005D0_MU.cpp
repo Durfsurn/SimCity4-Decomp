@@ -1,5 +1,5 @@
 struct A306_006005D0 { A306_006005D0() {} };
-struct G306B_006005D0_006005D0 { char pad[12]; long Init_004089B0(const G306B_006005D0_006005D0 *p, unsigned a, unsigned b, const A306_006005D0 &r); };
+struct G306B_006005D0_006005D0 { char pad_0xad[12]; long Init_004089B0(const G306B_006005D0_006005D0 *p, unsigned a, unsigned b, const A306_006005D0 &r); };
 struct G306W_006005D0_006005D0 { void *vt; };
 struct G306I_006005D0_006005D0 : G306W_006005D0_006005D0, G306B_006005D0_006005D0 { int rc; };
 extern void *PTR_00a80810_006005D0;

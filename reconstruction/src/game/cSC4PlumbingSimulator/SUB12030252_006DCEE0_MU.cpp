@@ -59,7 +59,7 @@ struct SzI_006DCEE0 { virtual void a0_006DCEE0(); virtual void a1_006DCEE0(); vi
 struct Qy_006DCEE0 { virtual void q0_006DCEE0(); virtual void q1_006DCEE0(); virtual void q2_006DCEE0(); virtual void q3_006DCEE0(); virtual void q4_006DCEE0(); virtual void q5_006DCEE0(); virtual void q6_006DCEE0(); virtual void q7_006DCEE0(); virtual void q8_006DCEE0(); virtual void q9_006DCEE0();
  virtual void q10_006DCEE0(); virtual void q11_006DCEE0(); virtual void q12_006DCEE0(); virtual void q13_006DCEE0(); virtual void q14_006DCEE0(); virtual void q15_006DCEE0(); virtual void q16_006DCEE0(); virtual void q17_006DCEE0();
  virtual void Query(int k, int a, OccList_006DCEE0 *l); };
-struct Me_006DCEE0 { char pad0[0x18]; SzI_006DCEE0 *sz; char pad1[0x28-0x1c]; Qy_006DCEE0 *q; char pad2[0x94-0x2c]; int a94; int a98;
+struct Me_006DCEE0 { char pad_0xad0[0x18]; SzI_006DCEE0 *sz; char pad_0x1c[0x28-0x1c]; Qy_006DCEE0 *q; char pad_0x2c[0x94-0x2c]; int a94; int a98;
   char Run_006DCEE0(int a, char b); };
 
 #pragma code_seg(".text$006DCEE0")

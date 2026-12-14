@@ -1,5 +1,5 @@
 //@@block 006152A0
-struct G370L_006152A0 { virtual void s0(); virtual void Lock(); virtual void Unlock(); };
+struct G370L_006152A0 { virtual void vfn_0x0(); virtual void Lock(); virtual void Unlock(); };
 struct G370P_006152A0 { void *Alloc_005b9fc0(int n); };
 extern char DAT_00b62698[];
 extern G370P_006152A0 DAT_00b626a0;

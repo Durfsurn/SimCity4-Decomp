@@ -11,7 +11,7 @@ struct G82W_00797F80 {
 };
 struct G82_00797F80 {
     int v0; G82W_00797F80 *dummy;
-    char pad[0xec]; G82S_00797F80 sub; char pad2[0x12c - 0xf4 - 4]; unsigned flags;
+    char pad_0xad[0xec]; G82S_00797F80 sub; char pad_0xad2[0x12c - 0xf4 - 4]; unsigned flags;
     void Set(int x);
 };
 #pragma code_seg(".text$00797F80")

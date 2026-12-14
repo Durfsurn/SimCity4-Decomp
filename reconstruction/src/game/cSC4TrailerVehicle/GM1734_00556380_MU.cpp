@@ -1,6 +1,6 @@
 #include <vector>
 struct G191_00556380_00556380_00556380 {
-	char pad[0x2b8];
+	char pad_0xad[0x2b8];
 	std::vector<unsigned long> v;
 	void AddType(unsigned long t);
 };

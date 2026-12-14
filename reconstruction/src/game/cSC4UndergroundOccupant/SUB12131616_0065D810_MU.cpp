@@ -37,21 +37,21 @@ struct cSC4UndergroundOccupant_0065D810 {
   V4
   virtual int GetId_0065D810();                  // 105
 
-  char pad004[0xf8];
+  char pad_0xad004[0xf8];
   unsigned type;                             // fc
-  char pad100[0x78];
+  char pad_0xad100[0x78];
   Tex_0065D810* t178;
-  char pad17c[0x34];
+  char pad_0xad17c[0x34];
   Tex_0065D810* t1b0;
-  char pad1b4[0x18];
+  char pad_0xad1b4[0x18];
   Tex_0065D810* t[6];                            // 1cc
   std::vector<Elem24_0065D810> v1;               // 1e4
   std::vector<Elem24_0065D810> v2;                               // 1f0
-  char pad1fc[0x47];
+  char pad_0xad1fc[0x47];
   Obj_0065D810* o244;
-  char pad248[0x1a];
+  char pad_0xad248[0x1a];
   char m262;
-  char pad263[9];
+  char pad_0xad263[9];
   Rec_0065D810* rec;                             // 26c
 
   unsigned char Piece_0065D810(int a, int b, std::vector<Elem24_0065D810>* v, int c, int d, int e, int f, unsigned char g, int h, int i, int j, int k);

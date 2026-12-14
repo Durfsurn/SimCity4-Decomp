@@ -9,7 +9,7 @@ extern "C" double __fastcall fabs(double);
 #pragma intrinsic(fabs)
 struct W_7be_007BEFF0 { V64 V4 V1 V1 V1 virtual bool IsVisible(); V16 V4 virtual void Invalidate(); };
 struct TB_7be_007BEFF0 {
-    void* vp; W_7be_007BEFF0 w; char pad[0xe4 - 8]; float me4, me8, mec;
+    void* vp; W_7be_007BEFF0 w; char pad_0x8[0xe4 - 8]; float me4, me8, mec;
     void Interp(float dt);
 };
 #pragma code_seg(".text$007BEFF0")

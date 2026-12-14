@@ -8,7 +8,7 @@ struct X2388p_0076B750 : X388p_0076B750 { D4(a) D4(b) D4(c) D1(d) virtual void S
 struct G388p_0076B750 { D4(a) D2(b) virtual void Rem(void *p, unsigned id); };
 extern G388p_0076B750 *DAT_00b43ccc;
 struct W388p_0076B750 {
-    char pad[0xc]; char init; char pad2[0x18 - 0xd];
+    char pad_0xad[0xc]; char init; char pad_0xd[0x18 - 0xd];
     X388p_0076B750 *p18; X388p_0076B750 *p1c; X2388p_0076B750 *p20; X388p_0076B750 *p24;
     bool F();
 };

@@ -1,6 +1,6 @@
 struct G113K_0072FE10 { virtual void k0(); virtual void k1(); virtual void k2(); virtual void k3(); virtual void k4(); virtual void k5(); virtual void k6(); virtual void k7(); virtual void k8(); virtual bool Do(int a, int b, int f, float *o); };
 struct G113S_0072FE10 {
-    char pad[0x44]; G113K_0072FE10 *f44; G113K_0072FE10 *f48; char pad2[0x99 - 0x4c]; char f99;
+    char pad_0xad[0x44]; G113K_0072FE10 *f44; G113K_0072FE10 *f48; char pad_0x4c[0x99 - 0x4c]; char f99;
     int Chk(int a, int b, unsigned f);
     bool M(int a, int b, unsigned f);
 };

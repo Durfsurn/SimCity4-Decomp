@@ -4,7 +4,7 @@ void __cdecl gm1270_Del5e5620(void *p);
 struct gm1270_Cam7CC
 {
     virtual ~gm1270_Cam7CC() {}
-    char pad[0x148];
+    char pad_0xad[0x148];
     std::string s;
     gm1270_Cam7CC *del(unsigned char fl);
 };

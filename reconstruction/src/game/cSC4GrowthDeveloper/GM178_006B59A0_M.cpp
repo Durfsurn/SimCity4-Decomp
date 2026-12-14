@@ -85,7 +85,7 @@ struct G178_C_006B59A0 {
 	int vptr_;
 	char f4[8];
 	char fC;
-	char padD[7];
+	char pad_0xadd[7];
 	G178_R_006B59A0 *m14;
 	G178_L_006B59A0 *m18;
 	G178_R_006B59A0 *m1C;
@@ -95,11 +95,11 @@ struct G178_C_006B59A0 {
 	G178_R_006B59A0 *m2C;
 	G178_R_006B59A0 *m30;
 	G178_R_006B59A0 *m34;
-	char pad38[16];
+	char pad_0xad38[16];
 	G178_B_006B59A0 *m48;
 	G178_B_006B59A0 *m4C;
 	G178_B_006B59A0 **m50;
-	char pad54[8];
+	char pad_0xad54[8];
 	G178_B_006B59A0 *m5C;
 	G178_B_006B59A0 *m60;
 	G178_B_006B59A0 *m64;
@@ -113,9 +113,9 @@ struct G178_C_006B59A0 {
 	G178_B_006B59A0 *m84;
 	G178_B_006B59A0 *m88;
 	G178_B_006B59A0 *m8C;
-	char pad90[76];
+	char pad_0xad90[76];
 	void *mDC;
-	char padE0[44];
+	char pad_0xade0[44];
 	G178_T_006B59A0 *m10C;
 	G178_T_006B59A0 *m110;
 	G178_T_006B59A0 *m114;

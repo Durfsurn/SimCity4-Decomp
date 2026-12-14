@@ -6,7 +6,7 @@ struct G74P_Vec_00636070 {
 	G74P_Node_00636070*& at(unsigned i) { return begin[i]; }
 };
 struct G74P_Tool_00636070 {
-	char pad[0xa8];
+	char pad_0xad[0xa8];
 	G74P_Vec_00636070 b;
 	bool IsCellBeingSmoothed(unsigned x, unsigned y);
 };

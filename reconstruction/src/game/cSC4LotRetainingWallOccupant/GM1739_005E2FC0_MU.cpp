@@ -58,9 +58,9 @@ struct cISC4LotRetainingWallOccupant_VT_005E2FC0 {        // interface of cSC4Lo
     virtual int GetRetainingWallType_005E2FC0();   // +0x2c
 };
 // ---- end generated types ----
-struct O { virtual int s0_005E2FC0(); virtual int s1(); virtual int s2(); virtual int s3(); virtual int s4_005E2FC0(); virtual int s5_005E2FC0(); virtual int s6_005E2FC0(); virtual int s7_005E2FC0(); virtual int s8_005E2FC0(); virtual int s9_005E2FC0(); virtual int s10_005E2FC0(); virtual int s11_005E2FC0(); virtual int s12_005E2FC0(); virtual int s13_005E2FC0(); virtual int s14_005E2FC0(); virtual int s15_005E2FC0(); virtual int s16_005E2FC0(); virtual int s17_005E2FC0(); virtual int s18_005E2FC0(); virtual int s19_005E2FC0(); virtual int s20_005E2FC0(); virtual int s21_005E2FC0(); virtual int s22_005E2FC0(); virtual int s23_005E2FC0(); virtual int s24_005E2FC0(); virtual int s25_005E2FC0(); virtual int s26_005E2FC0(); virtual int s27_005E2FC0(); virtual int s28_005E2FC0(); virtual int s29_005E2FC0(); virtual int s30_005E2FC0(); };
+struct O { virtual int vfn_0x0(); virtual int vfn_0x4(); virtual int vfn_0x8(); virtual int s3(); virtual int vfn_0x10(); virtual int vfn_0x14(); virtual int vfn_0x18(); virtual int vfn_0x1c(); virtual int vfn_0x20(); virtual int vfn_0x24(); virtual int vfn_0x28(); virtual int vfn_0x2c(); virtual int vfn_0x30(); virtual int vfn_0x34(); virtual int vfn_0x38(); virtual int vfn_0x3c(); virtual int vfn_0x40(); virtual int vfn_0x44(); virtual int vfn_0x48(); virtual int vfn_0x4c(); virtual int vfn_0x50(); virtual int vfn_0x54(); virtual int vfn_0x58(); virtual int vfn_0x5c(); virtual int vfn_0x60(); virtual int vfn_0x64(); virtual int vfn_0x68(); virtual int vfn_0x6c(); virtual int vfn_0x70(); virtual int vfn_0x74(); virtual int vfn_0x78(); };
 struct U { virtual bool QI(unsigned id, void** out); virtual void AddRef(); virtual void Release(); virtual O* s3(); };
-struct L { virtual int s0_005E2FC0(); virtual int s1(); virtual int s2(); virtual int s3(); virtual void Enum(U** arr, unsigned* n); };
+struct L { virtual int vfn_0x0(); virtual int vfn_0x4(); virtual int vfn_0x8(); virtual int s3(); virtual void Enum(U** arr, unsigned* n); };
 #pragma code_seg(".text$005E2FC0")
 struct QR_2FC0_005E2FC0 { U *p; QR_2FC0_005E2FC0() : p(0) {} ~QR_2FC0_005E2FC0() { if (p) p->Release(); } };
 inline U *Get_2FC0_005E2FC0(U *src) { QR_2FC0_005E2FC0 q; src->QI(0xa9e2831e, (void**)&q.p); U *c = q.p; if (c) c->AddRef(); return c; }
@@ -78,7 +78,7 @@ bool __cdecl FUN_005e2fc0_005E2FC0(L* p, int val, O** out)
             *out = o;
             if (*((char*)o + 0x78) == val)
             {
-                o->s1();
+                o->vfn_0x4();
                 c->Release();
                 return true;
             }

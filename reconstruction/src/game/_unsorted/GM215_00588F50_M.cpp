@@ -5,9 +5,9 @@ struct G215_Map_00588F50 { char* Find(G215_Str_00588F50* k); };
 struct G215_Out_00588F50 { void Set(void* d); };
 void __cdecl G215_Xform_00586ac0(char* f, char* l, char* o, int fn);
 struct G215_Sh_00588F50 {
- char pad0[0x84]; G215_Map_00588F50 map;
- char pad1[0x98 - 0x84 - 1]; char* arr;
- char pad2[0x10c - 0x98 - 4]; G215_Str_00588F50 key;
+ char pad_0xad0[0x84]; G215_Map_00588F50 map;
+ char pad_0xad1[0x98 - 0x84 - 1]; char* arr;
+ char pad_0xad2[0x10c - 0x98 - 4]; G215_Str_00588F50 key;
  bool Get(const char* name, G215_Out_00588F50* out);
 };
 #pragma code_seg(".text$00588F50")

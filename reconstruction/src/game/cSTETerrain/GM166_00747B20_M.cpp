@@ -2,7 +2,7 @@ extern int DAT_00b4e1c0; extern unsigned DAT_00b4e1c8; extern int DAT_00b4e1c4;
 extern int DAT_00b0d5ec; extern unsigned DAT_00b0d5a0; extern int DAT_00b0d5a4;
 extern int DAT_00b0d594;
 struct G166J_Ter_00747B20 {
-    char pad[0x40];
+    char pad_0xad[0x40];
     int arr[4];
     void Step_00746AD0(int *a, int p);
     void Fin_00746F40(int q);

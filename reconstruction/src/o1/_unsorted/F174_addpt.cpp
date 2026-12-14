@@ -15,7 +15,7 @@ struct InputStream {
 	void *nonRamID;                 // +8
 	unsigned char byteBuf;          // +0xC
 	unsigned char cache[512];       // +0xD
-	unsigned char pad20D[3];
+	unsigned char pad_0xad20d[3];
 	unsigned long cacheRemaining;   // +0x210
 	unsigned long cacheCount;       // +0x214
 	unsigned long cachePos;         // +0x218
@@ -38,11 +38,11 @@ int PRIVATE_Refill(InputStream *in);
 
 struct GlyphP {
 	tsiMemObject *mem;     // +0
-	char p4[4];
+	char pad_u1[4];
 	int maxPts;            // +8
-	char pc[0x38 - 0xc];
+	char pad_0xc[0x38 - 0xc];
 	short nPts;            // +0x38
-	char p3a[0x44 - 0x3a];
+	char pad_0x3a[0x44 - 0x3a];
 	short *x;              // +0x44
 	short *y;              // +0x48
 	unsigned char *on;     // +0x4c

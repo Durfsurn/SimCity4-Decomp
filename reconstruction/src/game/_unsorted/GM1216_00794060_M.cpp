@@ -2,7 +2,7 @@
 struct R00794060 { virtual void v0(); virtual void AddRef(); virtual void Release(); };
 extern R00794060 *G00B43CC4;
 struct Obj00794060 {
-    void *volatile vt0; char pad1[0xd4]; void *volatile vd8; int pdc; void *volatile ve0; int volatile ve4; R00794060 *volatile r;
+    void *volatile vt0; char pad_0xad1[0xd4]; void *volatile vd8; int pdc; void *volatile ve0; int volatile ve4; R00794060 *volatile r;
     Obj00794060 *Ctor();
 };
 void __fastcall FUN_0099d938(Obj00794060 *);

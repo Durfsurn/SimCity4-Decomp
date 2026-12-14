@@ -7,7 +7,7 @@ struct I_59E_0059EBE0 { int x; };
 struct VecI_59E_0059EBE0 { I_59E_0059EBE0 *b, *e, *c; };
 extern RC_59E_0059EBE0 *DAT_00b43cc4_0059EBE0;
 struct Full_59E_0059EBE0 {
-    char p0[0x10]; RC_59E_0059EBE0 *ref; char p14[0x418 - 0x14];
+    char pad_u1[0x10]; RC_59E_0059EBE0 *ref; char pad_0x14[0x418 - 0x14];
     Map_59E_0059EBE0 map; int pad420; VecP_59E_0059EBE0 vp; VecI_59E_0059EBE0 vi; int pad43c[3];
     void Base_006793b0();
 };

@@ -3,14 +3,14 @@ template<int N> struct Fill_472AB0_00472AB0 : Fill_472AB0_00472AB0<N-1> { virtua
 template<> struct Fill_472AB0_00472AB0<0> { virtual void f(Idx_472AB0_00472AB0<0>) = 0; };
 struct Mgr_472AB0_00472AB0 : Fill_472AB0_00472AB0<6> { virtual int Get(int id) = 0; };
 struct Own_472AB0_00472AB0 : Fill_472AB0_00472AB0<13> { virtual void Set(int p) = 0; };
-struct Obj_472AB0_00472AB0 { char pad[0x38]; float rx; char pad2[8]; float ry; };
+struct Obj_472AB0_00472AB0 { char pad_0xad[0x38]; float rx; char pad_0xad2[8]; float ry; };
 extern Mgr_472AB0_00472AB0 *g_mgr_472AB0_00472AB0; // 0xB43D80
 struct S_472AB0_00472AB0 {
-    char pad[0x34];
+    char pad_0xad[0x34];
     int id;
     int pad38;
     float x, y, z;
-    char pad48[8];
+    char pad_0xad48[8];
     Obj_472AB0_00472AB0 *obj;
     void GetBox(float *lo, float *hi);
 };

@@ -1,4 +1,4 @@
-struct G187I_0050BB90 { virtual void v0(); virtual void v1(); virtual void Release(); };
+struct G187I_0050BB90 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
 void G187Free_0090CF63(void*);
 struct G187Ptr_0050BB90 { G187I_0050BB90* p; void Rel() { if (p) p->Release(); } };
 struct G187N_0050BB90 { G187N_0050BB90* next; G187N_0050BB90* prev; G187Ptr_0050BB90 val; };
@@ -9,7 +9,7 @@ struct G187It_0050BB90 {
     bool operator!=(const G187It_0050BB90& o) const { return n != o.n; }
 };
 struct G187M_0050BB90 {
-    char pad[0x188];
+    char pad_0xad[0x188];
     G187N_0050BB90* head;
     G187It_0050BB90 Find(G187I_0050BB90* v) {
         G187N_0050BB90* h = head;

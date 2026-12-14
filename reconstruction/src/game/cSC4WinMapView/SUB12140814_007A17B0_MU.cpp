@@ -33,9 +33,9 @@ struct A1View_007A17B0 {
     int p0;
     char sub[0x134];
     A1Lis_007A17B0 *lis;
-    char p13c[8];
+    char pad_0x13c[8];
     int mode;
-    char p148[0x9bc - 0x148];
+    char pad_0x148[0x9bc - 0x148];
     A1Vec_007A17B0 v;
     void FUN_007a17b0();
 };

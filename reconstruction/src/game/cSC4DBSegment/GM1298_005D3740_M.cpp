@@ -26,7 +26,7 @@ class cGZDBSegmentPackedFile_3740 : public I1_3740, public I2_3740
 {
 public:
     cGZDBSegmentPackedFile_3740();
-    char pad[0x1c8 - 8];
+    char pad_0x8[0x1c8 - 8];
 };
 struct S0_3740 { virtual void s0(); };
 struct S1_3740 { virtual void t0(); };
@@ -34,7 +34,7 @@ class cSC4COMSerializer_3740 : public S0_3740, public S1_3740, public cIGZUnknow
 {
 public:
     cSC4COMSerializer_3740();
-    char pad[0x44 - 0xc];
+    char pad_0xc[0x44 - 0xc];
 };
 void *__cdecl FUN_005e55e0(unsigned n);
 extern cIGZUnknown_3740 *DAT_00b43ccc;

@@ -3,7 +3,7 @@ struct G120K_005FEBC0 { unsigned k; int z; };
 struct G120V_005FEBC0 { unsigned *b, *e; void Erase_005FEAD0(unsigned *it); };
 unsigned *__cdecl G120_LB_005FE940(unsigned *first, unsigned *last, G120K_005FEBC0 *v, unsigned a, int c);
 struct G120_005FEBC0 {
-    char pad[8];
+    char pad_0xad[8];
     G120V_005FEBC0 v;
     bool M(unsigned a, unsigned key);
 };

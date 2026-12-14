@@ -1,7 +1,7 @@
 extern const float DAT_00a81054;
 extern const float DAT_00a81228;
 struct G120_007F6620 {
-    char pad[0x20];
+    char pad_0xad[0x20];
     float w, h;
     void M(float *p);
 };

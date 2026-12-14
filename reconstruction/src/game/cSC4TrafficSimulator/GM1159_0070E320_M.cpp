@@ -106,11 +106,11 @@ typedef unsigned short u16;
 struct Pt { short x, y; u8 a, b, p6, c; u16 lane; };
 struct Reader { int d[6]; void FUN_006d64b0(void*); char FUN_006d6510(Pt*); };
 struct Traffic {
-    char p0[0x58];
+    char pad_u1[0x58];
     char* cells;
-    char p5c[0x130];
+    char pad_0x5c[0x130];
     int minX, minY, maxX, maxY;
-    char p19c[0x608];
+    char pad_0x19c[0x608];
     int mode;
     char ConfirmRoute(void*);
 };

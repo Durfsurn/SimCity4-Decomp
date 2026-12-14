@@ -23,9 +23,9 @@ void __cdecl G158a_005D99A0(G158S_00547BD0 *s, int v);
 void __cdecl G158b_005D9FD0(G158S_00547BD0 *s, unsigned char v);
 void __cdecl G158c_005DA580(G158S_00547BD0 *s, const void *v);
 struct G158_00547BD0 {
-    char pad[0x268];
-    int f268; unsigned f26c; unsigned char f270; char pad2[0x27];
-    int f298; unsigned char f29c; char pad3[3];
+    char pad_0xad[0x268];
+    int f268; unsigned f26c; unsigned char f270; char pad_0xad2[0x27];
+    int f298; unsigned char f29c; char pad_0xad3[3];
     char f2a0[12]; unsigned f2ac; char f2b0[4];
     bool Sub544650(G158S_00547BD0 *s);
     bool F(G158S_00547BD0 *s);

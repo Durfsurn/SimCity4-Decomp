@@ -14,9 +14,9 @@ struct A443_00544300 { V4 V1 V1 virtual X443_00544300 *f18(); };
 struct P443_00544300 { V1 V1 V1 virtual A443_00544300 *f0c(); };
 struct S443_00544300 {
     V16 V16 V16 V16 V4 V1 V1 virtual void f118_00544300(int, A443_00544300 *, int, int, int, int);
-    char pad[0x38];
+    char pad_0xad[0x38];
     unsigned f3c;
-    char pad2[8];
+    char pad_0xad2[8];
     unsigned f48;
     bool F(P443_00544300 *p);
 };

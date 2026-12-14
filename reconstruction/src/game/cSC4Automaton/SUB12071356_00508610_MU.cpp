@@ -16,8 +16,8 @@ struct Mgr_861_00508610 { V16 V4 V4 virtual void Notify(B4_861_00508610*, int); 
 extern Mgr_861_00508610* DAT_00b43d0c_00508610;
 struct B0_861_00508610 { V64 V4 V1 V1 virtual void s118_00508610(int); virtual void s11c_00508610(int); V16 V4 V4 V4 V1 V1 virtual void s198_00508610(int, int); };
 struct C_861_00508610 : B0_861_00508610 {
-  B4_861_00508610 m4; char p8[0x33 - 8]; unsigned char flags; char p34[0x110 - 0x34];
-  std::vector<E_861_00508610*> elems; char p11c[0x170 - 0x11c]; M170_861_00508610 m170; char p174[0x1c0 - 0x174]; float t1c0;
+  B4_861_00508610 m4; char pad_0x8[0x33 - 8]; unsigned char flags; char pad_0x34[0x110 - 0x34];
+  std::vector<E_861_00508610*> elems; char pad_0x11c[0x170 - 0x11c]; M170_861_00508610 m170; char pad_0x174[0x1c0 - 0x174]; float t1c0;
   void F(char a, char b);
 };
 #pragma code_seg(".text$00508610")

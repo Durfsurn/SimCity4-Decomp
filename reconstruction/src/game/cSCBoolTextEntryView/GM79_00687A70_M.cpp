@@ -1,4 +1,4 @@
-struct Sv79_00687A70 { virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4(); virtual void s5(); virtual void s6(); virtual unsigned Len(); };
+struct Sv79_00687A70 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual unsigned Len(); };
 struct Ss79_00687A70 : Sv79_00687A70 { char *p; void Fix(); };
 int __cdecl IsA79_009EF56A(int c);
 int __cdecl Up79_009F0CB6(int c);

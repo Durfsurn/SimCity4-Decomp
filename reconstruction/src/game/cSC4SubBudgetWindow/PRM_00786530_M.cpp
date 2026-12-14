@@ -22,7 +22,7 @@ struct BSub {
     char FUN_0077a1a0();
 };
 struct BBudget {
-    char pad[0x1c]; BSub* sub; char pad2[8]; int f28;
+    char pad_0xad[0x1c]; BSub* sub; char pad_0xad2[8]; int f28;
     void DoIndividualBudgetWindow(int);
 };
 #pragma code_seg(".text$00786530")

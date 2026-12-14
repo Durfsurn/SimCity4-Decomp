@@ -153,7 +153,7 @@ extern undefined PTR_FUN_00ab13c0;
 extern undefined PTR_PTR_00a80784;
 extern undefined PTR_PTR_00a81174;
 struct cSC4GrowthDeveloper_gm1289 {
-    char pad0[0x124];
+    char pad_0xad0[0x124];
     std::vector<int> v124;
     std::vector<int> v130;
     void GetSubjectiveThresholds(int i, int *lo, int *hi);

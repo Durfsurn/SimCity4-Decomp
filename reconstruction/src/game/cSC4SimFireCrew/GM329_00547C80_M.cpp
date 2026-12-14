@@ -4,7 +4,7 @@ Ob00547C80_00547C80 *__cdecl F5d9730(St00547C80_00547C80 *s, unsigned k, Ob00547
 void __cdecl F5d9fa0(St00547C80_00547C80 *s, void *p);
 void __cdecl F5da550(St00547C80_00547C80 *s, void *p);
 struct C00547C80_00547C80 {
-    char pad[0x268]; Ob00547C80_00547C80 *o; unsigned f26c; char f270[0x28]; char f298[4]; char f29c[4]; char f2a0[12]; char f2ac[4]; char f2b0[4];
+    char pad_0xad[0x268]; Ob00547C80_00547C80 *o; unsigned f26c; char f270[0x28]; char f298[4]; char f29c[4]; char f2a0[12]; char f2ac[4]; char f2b0[4];
     bool Base_005446C0(St00547C80_00547C80 *s);
     bool F(St00547C80_00547C80 *s);
 };

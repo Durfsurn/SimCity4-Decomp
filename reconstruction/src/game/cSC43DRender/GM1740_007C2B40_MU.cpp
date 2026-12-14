@@ -101,7 +101,7 @@ struct G171_O_007C2B40_007C2B40 { virtual void v0_007C2B40(); virtual void v1_00
   virtual void v11_007C2B40(); virtual void v12_007C2B40();
   virtual int Flags();
   virtual void v14_007C2B40(); virtual unsigned char *Get3c(void *out); };
-struct G171_F_007C2B40_007C2B40 { char pad[6]; union { unsigned short w; struct { unsigned short x0:6, b6:1, x7:1, b8:1, b9:1, b10:1, b11:1, b12:1, b13:1, x14:2; } s; }; };
+struct G171_F_007C2B40_007C2B40 { char pad_0xad[6]; union { unsigned short w; struct { unsigned short x0:6, b6:1, x7:1, b8:1, b9:1, b10:1, b11:1, b12:1, b13:1, x14:2; } s; }; };
 struct G171_R_007C2B40_007C2B40 {
   void Upd(G171_O_007C2B40_007C2B40 *o, G171_F_007C2B40_007C2B40 *f);
 };

@@ -20,7 +20,7 @@ struct Oc {
   D4(h) D1(i) D1(j)
   virtual void v48(List *l);
 };
-struct C { char pad[0x68]; Oc *o68; void F006BC630(int a1, int a2); };
+struct C { char pad_0xad[0x68]; Oc *o68; void F006BC630(int a1, int a2); };
 #pragma code_seg(".text$006BC630")
 void C::F006BC630(int a1, int a2)
 {

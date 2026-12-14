@@ -2,7 +2,7 @@ struct G91A_0076EF40 { virtual void v0(); virtual void AddRef(); virtual void Re
 struct G91N_0076EF40 { G91N_0076EF40 *next; G91N_0076EF40 *prev; G91A_0076EF40 *val; };
 void __cdecl G91Free_0090CF63(void *n);
 struct G91_0076EF40 {
-    char pad[0x38]; G91N_0076EF40 *head;
+    char pad_0xad[0x38]; G91N_0076EF40 *head;
     void Remove(G91A_0076EF40 *p);
 };
 #pragma code_seg(".text$0076EF40")

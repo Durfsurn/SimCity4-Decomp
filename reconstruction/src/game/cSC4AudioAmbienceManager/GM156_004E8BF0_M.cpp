@@ -59,7 +59,7 @@ struct G156P_004E8BF0 {
     virtual void Post(unsigned a, int b, int c, int d, int e);
 };
 struct G156T_004E8BF0 : G156A_004E8BF0, G156B_004E8BF0 {
-    char pad[0x20 - 8];
+    char pad_0x8[0x20 - 8];
     G156P_004E8BF0 *p;
     bool F(G156Q_004E8BF0 *o, int n);
 };

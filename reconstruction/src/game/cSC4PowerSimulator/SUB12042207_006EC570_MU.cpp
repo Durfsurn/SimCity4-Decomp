@@ -10,18 +10,18 @@ extern float DAT_00b4a5b0_006EC570;
 class Pow_006EC570 {
 public:
     V16 V16 V16 virtual int GetX_006EC570();
-    char pad4[0x34];
+    char pad_0xad4[0x34];
     int month;
     int cap;
     int used;
-    char pad44[0x20];
+    char pad_0xad44[0x20];
     float ratio;
-    char pad68[0x28];
+    char pad_0xad68[0x28];
     Hist_006EC570 h[12];
     int tot[10];
-    char pad298[0x14];
+    char pad_0xad298[0x14];
     float f2ac;
-    char pad2b0[0x88];
+    char pad_0xad2b0[0x88];
     bool a338;
     bool a339;
     int *T() { return tot; }

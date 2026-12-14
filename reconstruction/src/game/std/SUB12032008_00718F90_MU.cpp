@@ -13,7 +13,7 @@ struct Rg_00718F90 {
         return false;
     }
 };
-struct Cell_00718F90 { char p[6]; char kind; char q[5]; unsigned short v[4]; Cell_00718F90* next; };
+struct Cell_00718F90 { char pad_u1[6]; char kind; char q[5]; unsigned short v[4]; Cell_00718F90* next; };
 struct HNode_00718F90 { HNode_00718F90* next; unsigned val; };
 struct UHashSet_00718F90;
 
@@ -51,7 +51,7 @@ inline UHashIt_00718F90 HBegin_00718F90(UHashSet_00718F90* h) {
 }
 struct Grid_00718F90 { Cell_00718F90** col; };
 struct SM_00718F90 {
-    char p0[0x7c]; std::vector<std::vector<Cell_00718F90*> > cells; char p88[0x18c - 0x88];
+    char pad_u2[0x7c]; std::vector<std::vector<Cell_00718F90*> > cells; char pad_0x88[0x18c - 0x88];
     int minX, minZ, maxX, maxZ;
     void Collect(Rg_00718F90* r, std::vector<unsigned>* out);
 };

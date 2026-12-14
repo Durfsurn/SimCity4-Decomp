@@ -19,7 +19,7 @@ struct gm1253_H_P0 { virtual void p0(); int x4; };
 struct gm1253_H_P8 { virtual void p8(); };
 struct gm1253_H_PC { virtual void pc(); };
 struct gm1253_H_B : gm1253_H_P0, gm1253_H_P8, gm1253_H_PC {
-    char pad10[0x24 - 0x10];
+    char pad_0x10[0x24 - 0x10];
     gm1253_H_B();
 };
 struct gm1253_H_D : gm1253_H_B {

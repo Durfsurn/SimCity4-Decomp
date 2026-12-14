@@ -20,8 +20,8 @@ void lib1_A24BD0(Tbl *t)
 }
 int lib1_A2DEA0(unsigned char *p, int n, int e);
 struct Pt { int x, y, c, d; };
-struct Ctx { char pad[0x2a78]; int n; Pt pts[32]; };
-struct Ent2 { char pad[0x34]; unsigned char *data; char pad2[0x58 - 0x38]; };
+struct Ctx { char pad_0xad[0x2a78]; int n; Pt pts[32]; };
+struct Ent2 { char pad_0xad[0x34]; unsigned char *data; char pad_0x38[0x58 - 0x38]; };
 #pragma code_seg(".text$00A28E00")
 void lib1_A28E00(Ent2 *t, int idx, Ctx *c, int e)
 {

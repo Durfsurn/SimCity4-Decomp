@@ -8,7 +8,7 @@
 struct X54_00544E80 { V4 V4 V1 V1 V1 virtual int s11(); virtual int s12(); V1 V1 virtual void s15(int); };
 struct S54_00544E80 {
     V4 V4 V4 V1 virtual void s13_00544E80(int); V64 V4 V1 virtual void s83_00544E80(int);
-    char pad[0x110 - 4]; X54_00544E80** vb; X54_00544E80** ve; char pad2[0x270 - 0x118]; unsigned char c270;
+    char pad_0x4[0x110 - 4]; X54_00544E80** vb; X54_00544E80** ve; char pad_0x118[0x270 - 0x118]; unsigned char c270;
     char F(int a, int b);
 };
 #pragma code_seg(".text$00544E80")

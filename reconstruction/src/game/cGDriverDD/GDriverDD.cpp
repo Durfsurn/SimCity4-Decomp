@@ -433,7 +433,7 @@ public:
 	virtual void q38();
 	virtual void q39();
 	virtual ~cObj4c();   // slot 40
-	char pad[0x4c - 4];
+	char pad_0x4[0x4c - 4];
 };
 
 class cGDriverDD

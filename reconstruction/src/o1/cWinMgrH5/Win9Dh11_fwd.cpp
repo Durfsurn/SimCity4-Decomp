@@ -123,7 +123,7 @@ public:
 	uint32_t Fwd9DA98D();            // 0x009DA98D
 protected:
 	void Sub9DB72D(uint32_t v);      // 0x009DB72D
-	char p000[0x1D4];
+	char pad_0x0[0x1D4];
 	uint32_t server1D4;              // +0x1D4
 };
 

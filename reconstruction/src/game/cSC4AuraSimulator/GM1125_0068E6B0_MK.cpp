@@ -79,7 +79,7 @@ struct Eff {
 	virtual void Set6c(int);
 };
 struct RawA {
-	int v0; int v4; char b8; int c; int id; int p14; int x18; char p1c[0x1c]; int x38; int x3c; int x40;
+	int v0; int v4; char b8; int c; int id; int p14; int x18; char pad_0x1c[0x1c]; int x38; int x3c; int x40;
 	static void* __cdecl operator new(uint);
 	__forceinline RawA() {
 		*(volatile int*)&v4 = 0xa80784; v0 = 0xa87950; v4 = 0xa87934;
@@ -87,7 +87,7 @@ struct RawA {
 	}
 };
 struct RawB {
-	int v0; int v4; char b8; int c; int id; int p14; int x18; char p1c[0x1c]; int x38; int x3c; int x40;
+	int v0; int v4; char b8; int c; int id; int p14; int x18; char pad_0x1c[0x1c]; int x38; int x3c; int x40;
 	static void* __cdecl operator new(uint);
 	__forceinline RawB() {
 		*(volatile int*)&v4 = 0xa80784; v0 = 0xa879e0; v4 = 0xa879c4;
@@ -114,12 +114,12 @@ struct Aura {
 	int p0;
 	char m4[8];
 	char mc;
-	char pd[0x23];
+	char pad_u1[0x23];
 	Ref* m30; MsgServ* m34; Ref* m38; int m3c;
 	Eff* m40; Eff* m44; Eff* m48; Eff* m4c; Eff* m50; Eff* m54; Eff* m58;
-	char p5c[0xc];
+	char pad_0x5c[0xc];
 	Eff* m68; Eff* m6c; int m70; int p74; int m78;
-	char p7c[0x60];
+	char pad_0x7c[0x60];
 	IntVec mdc;
 	void ReadTunables();
 	bool Init();

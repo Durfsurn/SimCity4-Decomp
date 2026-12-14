@@ -124,7 +124,7 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 struct P9AE0 { int x, y; };
 struct T9AE0 { int *head; int size; void Erase(int); };
 struct D9AE0 {
-    void *vt; char pad4[0x40]; char picked; char pad45[3]; int r48[4]; P9AE0 r58; P9AE0 r60; char pad68[0x14]; T9AE0 t;
+    void *vt; char pad_0xad4[0x40]; char picked; char pad_0xad45[3]; int r48[4]; P9AE0 r58; P9AE0 r60; char pad_0xad68[0x14]; T9AE0 t;
     char DoCellPick(int, int, P9AE0 *);
     char SetCapture();
     char DoLotPick(int, int, int *);

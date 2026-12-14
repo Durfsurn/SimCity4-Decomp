@@ -7,10 +7,10 @@ struct ByteVector_004E2120 {
     unsigned char& operator[](unsigned i) { return _M_start[i]; }
 };
 struct cIGZFile {
-    virtual void v0_004E2120(); virtual void v1_004E2120(); virtual void v2_004E2120(); virtual void v3();
-    virtual void v4(); virtual void v5_004E2120(); virtual void v6_004E2120();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
+    virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18();
     virtual unsigned GetSize();
-    virtual void v8_004E2120(); virtual void v9_004E2120(); virtual void v10_004E2120(); virtual void v11_004E2120(); virtual void v12_004E2120(); virtual void v13_004E2120();
+    virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34();
     virtual bool Read(void* buf, unsigned size);
 };
 extern "C" __declspec(dllimport) void __stdcall ImpBegin_004E2120();
@@ -18,7 +18,7 @@ extern "C" __declspec(dllimport) int __cdecl ImpLoad_004E2120(void* buf);
 void Lock_00864d10_004E2120();
 void Unlock_00864d30_004E2120();
 struct G183_C_004E2120_004E2120 {
-    char pad[0x12c];
+    char pad_0xad[0x12c];
     ByteVector_004E2120 mBuffer;
     unsigned char F(cIGZFile* f);
 };

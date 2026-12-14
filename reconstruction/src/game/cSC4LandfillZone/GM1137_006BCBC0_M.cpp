@@ -25,7 +25,7 @@ struct Bits6BC {
 extern char DAT_00b0d2b8;
 __forceinline const float &mn6BC(const float &a, const float &b) { return a < b ? b : a; }
 struct Zone6BC {
-    char pad0[0xc]; Bits6BC *bits; char pad10[0x60 - 0x10]; Ter6BC *ter; int p64; Mgr6BC *mgr;
+    char pad_0xad0[0xc]; Bits6BC *bits; char pad_0x10[0x60 - 0x10]; Ter6BC *ter; int p64; Mgr6BC *mgr;
     void DezoneCell_006bcaa0(int, int, int, int);
     void HandleCellTerrainChange(int x, int z);
 };

@@ -116,7 +116,7 @@ struct P_00473FB0_00473FB0 {
     bool operator==(const P_00473FB0_00473FB0 &o) const { return p == o.p; }
 };
 struct C_00473FB0_00473FB0 {
-    char pad[0x3c];
+    char pad_0xad[0x3c];
     std::list<P_00473FB0_00473FB0> l;
     bool Remove(I_00473FB0_00473FB0 *x);
 };

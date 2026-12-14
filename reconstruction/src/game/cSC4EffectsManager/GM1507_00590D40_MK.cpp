@@ -407,7 +407,7 @@ struct g88C {
     virtual int AddRef(); virtual int Release(); virtual void s9(); virtual void s10(); virtual void s11(); virtual void s12();
     virtual void Setup(void* owner);
     g88CB sub;
-    char pad[0x280 - 8];
+    char pad_0x8[0x280 - 8];
     g88C();
 };
 template <class T> struct ARef0D40 {
@@ -419,11 +419,11 @@ template <class T> struct ARef0D40 {
     operator T*() const { return p; }
 };
 struct Pool0D40 {
-    char pad[0xc30];
+    char pad_0xad[0xc30];
     std::vector<ARef0D40<g88C> > objs;
     std::vector<unsigned long> used;
     std::vector<unsigned long> freeIdx;
-    char pad2[0xca0 - 0xc54];
+    char pad_0xc54[0xca0 - 0xc54];
     int owner;
     g88C* Alloc();
 };

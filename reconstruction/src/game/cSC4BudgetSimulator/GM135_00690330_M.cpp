@@ -3,7 +3,7 @@ struct G135A_00690330 : G135R_00690330 { G135A_00690330 *Ctor_007638E0(); };
 struct G135B_00690330 : G135R_00690330 { G135B_00690330 *Ctor_00764030(); };
 void *__cdecl G135G_005E55E0(unsigned n);
 struct G135C_00690330 {
-	char pad[0x850];
+	char pad_0xad[0x850];
 	bool flag;
 	unsigned long F();
 };

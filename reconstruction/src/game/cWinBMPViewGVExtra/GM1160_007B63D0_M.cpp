@@ -174,7 +174,7 @@ struct A5Win {
     V4 V1 V1 V1 virtual int Style(int a, int b);
     V64 V16 virtual void Notify(int a, unsigned id, int c);
     V4 V1 V1 virtual void S25c(int a); virtual void S260(unsigned char a); virtual void S264(int a); virtual void S268(int a);
-    char p4[0x4c - 4]; int f4c; char p50[0x140 - 0x50]; unsigned char f140; unsigned char f141; char p142[2];
+    char pad_0x4[0x4c - 4]; int f4c; char pad_0x50[0x140 - 0x50]; unsigned char f140; unsigned char f141; char pad_0x142[2];
     int r1[4]; int r2[4];
     bool SetSizeInOut(unsigned char b);
 };

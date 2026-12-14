@@ -21,7 +21,7 @@ struct Inner4F_004F0A30 {
 };
 struct ON4F_004F0A30 { ON4F_004F0A30 *next; ON4F_004F0A30 *prev; Inner4F_004F0A30 *val; };
 struct G24L_004F0A30 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     ON4F_004F0A30 *head;
     int count;
     void Fn();

@@ -59,7 +59,7 @@ struct G173_004AA200 {
     virtual void A(int i, double d);
     virtual void v56();
     virtual void B(int i, double d);
-    char pad[0x18c - 4];
+    char pad_0x4[0x18c - 4];
     G173_N_004AA200 *l1, *l2;
     void Fn004aa0e0(int v);
     bool Do();

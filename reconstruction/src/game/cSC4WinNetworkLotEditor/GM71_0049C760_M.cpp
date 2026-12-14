@@ -1,6 +1,6 @@
-struct G71_A_0049C760 { char pad[0x28]; int f28; };
+struct G71_A_0049C760 { char pad_0xad[0x28]; int f28; };
 struct G71_0049C760 {
-	char pad[0x1ec]; G71_A_0049C760 *p;
+	char pad_0xad[0x1ec]; G71_A_0049C760 *p;
 	bool M_483B20();
 	void M_49C3A0();
 	bool Do();

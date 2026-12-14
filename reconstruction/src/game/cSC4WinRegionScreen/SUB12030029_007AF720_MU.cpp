@@ -169,14 +169,14 @@ struct S743_007AF720 { int a[5]; void Ctor(); unsigned char Dtor(); };
 struct Var743_007AF720 { int a[5]; Var743_007AF720* Ctor(S743_007AF720*); unsigned char Dtor(); };
 struct Inner743_007AF720 { V4 V4 V1 virtual char Bool(); V4 V4 V4 V1 V1 virtual int Int(); V16 V4 V4 V4 V1 V1 virtual void Str(S743_007AF720*); };
 struct Args743_007AF720 { V4 V1 virtual Inner743_007AF720* Get(int); virtual Inner743_007AF720* Get6(int); virtual void Set(int, Var743_007AF720*); V1 V1 virtual void SetRes(int); virtual bool Eq(int, const char*, int); };
-struct View743_007AF720 { char p[0xfc]; float fc; float f100; float f104; };
+struct View743_007AF720 { char pad_u1[0xfc]; float fc; float f100; float f104; };
 struct RView743_007AF720 { void ClearSelection(); };
 struct App743_007AF720 { V4 V4 V1 V1 V1 virtual void SetX(bool); };
-struct GZ743_007AF720 { char p[0xf0a]; unsigned char f; };
+struct GZ743_007AF720 { char pad_u2[0xf0a]; unsigned char f; };
 extern "C" App743_007AF720* DAT_00b43c94_007AF720;
 extern "C" GZ743_007AF720* DAT_00b43cd8_007AF720;
 struct Screen743_007AF720 {
-  char p0[0xe0]; RView743_007AF720* rv; char pE4[0x174 - 0xe4]; View743_007AF720* view;
+  char pad_u3[0xe0]; RView743_007AF720* rv; char pad_0xe4[0x174 - 0xe4]; View743_007AF720* view;
   char ProcessCommand(unsigned, Args743_007AF720*, Args743_007AF720*);
   char LoadRegion_007AF720(S743_007AF720*);
   char LaunchCity_007AF720(S743_007AF720*, int, S743_007AF720*, bool);

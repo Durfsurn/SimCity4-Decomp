@@ -1,11 +1,11 @@
 struct G181_0050C660_V_0050C660 { void Free_00614380(void* p, int n); };
 void FUN_00800ec0(void* p, int n);
 struct G181_0050C660 {
-  char pad[8];
+  char pad_0xad[8];
   void* f8;
-  char padc[4];
+  char pad_0xadc[4];
   G181_0050C660_V_0050C660 f10;
-  char pad2[0x1b];
+  char pad_0xad2[0x1b];
   unsigned short f2c;
   unsigned Release();
 };

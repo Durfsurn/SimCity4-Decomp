@@ -1,10 +1,10 @@
 struct G186Sub_004F57B0 { virtual void v0(); virtual void AddRef(); virtual void Rel(); };
 struct G186E_004F57B0 { int a, b, c; };
 struct G186L2_004F57B0 { G186L2_004F57B0 *next; G186L2_004F57B0 *prev; G186E_004F57B0 *e; };
-struct G186Rec_004F57B0 { char p[0x18]; unsigned key; G186L2_004F57B0 *lst; int f20; char q[0x30 - 0x24]; int f30; };
+struct G186Rec_004F57B0 { char pad_u1[0x18]; unsigned key; G186L2_004F57B0 *lst; int f20; char q[0x30 - 0x24]; int f30; };
 struct G186Nd_004F57B0 { G186Nd_004F57B0 *next; G186Nd_004F57B0 *prev; G186Rec_004F57B0 *rec; };
 struct G186M_004F57B0 {
-    char pad[0x44]; G186Sub_004F57B0 sub; char pad2[0x54 - 0x48]; G186Nd_004F57B0 *head;
+    char pad_0xad[0x44]; G186Sub_004F57B0 sub; char pad_0x48[0x54 - 0x48]; G186Nd_004F57B0 *head;
     bool Find(unsigned key, G186E_004F57B0 *dst, int *cnt, int *extra);
 };
 #pragma code_seg(".text$004F57B0")

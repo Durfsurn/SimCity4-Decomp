@@ -420,7 +420,7 @@ struct List_0057CD70 {
 };
 struct I8_0057CD70 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void Done(); };
 struct PipeBurst_0057CD70 {
-    char pad0[8]; I8_0057CD70 i8; char pad1[0x28 - 0xc]; List_0057CD70 leaks; int pad2[2]; List_0057CD70 waits;
+    char pad_0xad0[8]; I8_0057CD70 i8; char pad_0xc[0x28 - 0xc]; List_0057CD70 leaks; int pad2[2]; List_0057CD70 waits;
     void TickLeaksInWait();
     void BurstPipe(int x, int z);
     void DoAnimationTick(unsigned dt);

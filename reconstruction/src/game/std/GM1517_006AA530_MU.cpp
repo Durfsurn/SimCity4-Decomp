@@ -185,7 +185,7 @@ struct Sim_A530_006AA530 : Fill_A530_006AA530<11> {
     virtual __int64 Pending_006AA530() = 0;
     virtual void g15_006AA530(); virtual void g16_006AA530(); virtual void g17_006AA530(); virtual void g18_006AA530(); virtual void g19_006AA530(); virtual void g20_006AA530(); virtual void g21_006AA530(); virtual void g22_006AA530(); virtual void g23_006AA530(); virtual void g24_006AA530();
     virtual void Detach_006AA530(Holder_A530_006AA530 *, int, int, unsigned long) = 0;
-    char pad[0x58 - 4];
+    char pad_0x4[0x58 - 4];
     S_A530_006AA530 holders;
     void Remove(Holder_A530_006AA530 *h, unsigned long id);
 };

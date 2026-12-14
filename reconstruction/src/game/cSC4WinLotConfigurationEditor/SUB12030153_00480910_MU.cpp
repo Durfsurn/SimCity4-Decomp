@@ -48,7 +48,7 @@ struct Win646_00480910 {
     V16 V16 V4 V1 virtual void Focus(void*);
     V1 V1 V1 virtual unsigned DoModal(Dlg646_00480910*);
 };
-struct Cfg646_00480910 { char pad[0x9c]; ULVec_00480910 walls; };
+struct Cfg646_00480910 { char pad_0xad[0x9c]; ULVec_00480910 walls; };
 extern void* g_parent646_00480910;
 extern Mgr646_00480910* g_mgr646_00480910;
 extern G2646_00480910* g_g2646_00480910;
@@ -58,9 +58,9 @@ unsigned long __cdecl Atou646_00480910(const char*);
 struct Ed646_00480910 {
     V64 V16 V4 V4 V4 virtual void Refresh_00480910();
     Win646_00480910* win;
-    char pad0[0x12c - 8];
+    char pad_0x8[0x12c - 8];
     bool dirty;
-    char pad1[0x190 - 0x12d];
+    char pad_0x12d[0x190 - 0x12d];
     Cfg646_00480910* cfg;
     void GetName_00480910(unsigned long, RZStr_00480910*, Mgr646_00480910*);
     void SetTitle_00480910();

@@ -1,4 +1,4 @@
-struct G22Sm { virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4(); virtual void s5(); virtual void s6(); virtual void s7(); virtual void s8(); virtual void Cnt(int n); virtual void u0(); virtual void u1(); virtual void Put(int v); };
+struct G22Sm { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void Cnt(int n); virtual void u0(); virtual void u1(); virtual void Put(int v); };
 struct G22Vec { int *b; int *e; };
 #pragma code_seg(".text$005DAD50")
 G22Sm &__cdecl G22Out(G22Sm &s, G22Vec &v)

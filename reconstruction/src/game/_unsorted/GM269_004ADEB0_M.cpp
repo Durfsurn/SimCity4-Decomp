@@ -1,7 +1,7 @@
 struct G269X_004ADEB0 { virtual bool QI(unsigned iid, void **out); virtual void a1(); virtual void Release(); virtual void a3(); virtual void a4();
     virtual void a5(); virtual void a6(); virtual void a7(); virtual void a8(); virtual bool Has(int); };
 struct G269O_004ADEB0 {
-    virtual bool QI(unsigned iid, void **out); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4();
+    virtual bool QI(unsigned iid, void **out); virtual void a1(); virtual void vfn_0x8(); virtual void a3(); virtual void a4();
     virtual void a5(); virtual void a6(); virtual unsigned Type(); };
 struct G269_004ADEB0 { bool Chk(G269O_004ADEB0 *o); };
 #pragma code_seg(".text$004ADEB0")

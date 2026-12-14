@@ -1,6 +1,6 @@
 struct TPt_00740BB0 { float x, z; };
 struct cSTETerrain_00740BB0 {
-    char pad[0x28]; unsigned cellsX; unsigned cellsZ;
+    char pad_0xad[0x28]; unsigned cellsX; unsigned cellsZ;
     void ComputeSpans(TPt_00740BB0* pts, int* lo, int* hi, int* minZ, int* maxZ);
 };
 extern float kInvCell_00740BB0;

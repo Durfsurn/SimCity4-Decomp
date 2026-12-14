@@ -8,19 +8,19 @@
 struct Img72D { V1 virtual void AddRef(); V16 V4 V1 virtual void Set(int); };
 struct Wcm72D { V16 V16 virtual int Get(unsigned); };
 struct Sub72D { V4 virtual void Set(Img72D *); };
-struct Win72D { V64 V64 V16 V4 V4 V1 V1 V1 virtual void Clear(); char pad[0xd4]; Sub72D sub; };
+struct Win72D { V64 V64 V16 V4 V4 V1 V1 V1 virtual void Clear(); char pad_0xad[0xd4]; Sub72D sub; };
 struct Str72D { void *vt; char *b, *e, *eos; int n; };
 struct W48_72D { V16 V16 V16 virtual void Get(Str72D *, int); };
 struct W4_72D { V4 virtual void Get(Str72D *); };
-struct Buf72D { int a; Img72D *p; char pad[0x28]; void ctor_00602b70(unsigned, unsigned, unsigned, int, int); void dtor_00602be0(); };
+struct Buf72D { int a; Img72D *p; char pad_0xad[0x28]; void ctor_00602b70(unsigned, unsigned, unsigned, int, int); void dtor_00602be0(); };
 struct Er72D { void erase_004425c0(int, int); };
 Wcm72D *FUN_00913c72();
 void *__cdecl FUN_0090cf54(unsigned);
 void __cdecl FUN_0090cf63(void *);
 extern void *PTR_FUN_00a80810;
 struct Alb72D {
-    char p0[0x10]; Img72D *img; char p14[0xc]; Win72D *win; int p24; W48_72D *w28; W4_72D *w2c; W48_72D *w30;
-    char p34[0x7c - 0x34]; Er72D path;
+    char pad_u1[0x10]; Img72D *img; char pad_0x14[0xc]; Win72D *win; int p24; W48_72D *w28; W4_72D *w2c; W48_72D *w30;
+    char pad_0x34[0x7c - 0x34]; Er72D path;
     void set_to_no_image_file(char flag);
 };
 #pragma code_seg(".text$007B72D0")

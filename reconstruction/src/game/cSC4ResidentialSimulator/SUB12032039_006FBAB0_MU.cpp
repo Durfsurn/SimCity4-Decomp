@@ -26,21 +26,21 @@ bool GetPropertyPoints_006FBAB0(cISCPropertyHolder_006FBAB0*, uint, void*);
 extern cIGZPersistResourceManager_006FBAB0* gResMgr006FBAB0_006FBAB0;
 struct cSC4ResSim_006FBAB0
 {
-    char p0[0xd4];
+    char pad_u1[0xd4];
     float md4, md8, mdc; int me0; float me4;
     cSC4ResponseCurve_006FBAB0 mCurveE8, mCurveF8, mCurve108;
-    bool m118; char p119[3]; int m11c; char p120[8];
+    bool m118; char pad_0x119[3]; int m11c; char pad_0x120[8];
     float m128, m12c; int m130;
     float m134, m138, m13c; int m140; float m144;
     cSC4ResponseCurve_006FBAB0 mCurve148, mCurve158, mCurve168;
-    bool m178; char p179[3]; int m17c; char p180[8];
+    bool m178; char pad_0x179[3]; int m17c; char pad_0x180[8];
     float m188, m18c; int m190;
-    char p194[0x264 - 0x194];
+    char pad_0x194[0x264 - 0x194];
     cSC4ResponseCurve_006FBAB0 mCurves264[9];
     int m2f4, m2f8;
     char m2fc[0xc];
     char m308[0xc];
-    char p314[8];
+    char pad_0x314[8];
     float m31c, m320, m324;
     void ReadTunables();
 };

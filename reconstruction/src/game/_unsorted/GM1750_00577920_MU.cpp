@@ -2,7 +2,7 @@
 struct IUnk_577920_00577920 { virtual int QI_00577920(unsigned, void**); virtual unsigned AddRef(); virtual unsigned Release(); };
 struct E_577920_00577920 { IUnk_577920_00577920 *p; int a; int b; int c; int d; };
 struct C_577920_00577920 {
-    char pad[0xc4];
+    char pad_0xad[0xc4];
     std::vector<E_577920_00577920> v;
     bool Get(int i, IUnk_577920_00577920 **out, int *a, int *b);
 };

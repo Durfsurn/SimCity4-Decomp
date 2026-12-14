@@ -9,17 +9,17 @@ struct LNode { LNode *next; LNode *prev; void *data; };
 struct LHdr { LNode *next; };
 struct TNode
 {
-	char pad0[8];
+	char pad_0xad0[8];
 	TNode *left8;
-	char pad1[0x24 - 0xc];
+	char pad_0xc[0x24 - 0xc];
 	LHdr *items;        // +0x24
-	char pad2[0x2c - 0x28];
+	char pad_0x28[0x2c - 0x28];
 	char *name;         // +0x2c
-	char pad3[0x3c - 0x30];
+	char pad_0x30[0x3c - 0x30];
 	uint32_t val3c;     // +0x3c
 	uint32_t val40;     // +0x40
 };
-struct THdr { char pad[8]; TNode *first; };
+struct THdr { char pad_0xad[8]; TNode *first; };
 struct sNameRec { char name[0x80]; uint32_t a; uint32_t b; };   // 0x88 bytes
 
 void *NextNodeD(void *node);   // 0x0040D4C0
@@ -41,7 +41,7 @@ public:
 	uint32_t CopyItems(void **out, uint32_t max);          // 0x00893ECB
 	uint32_t RemoveItem(cItemI *item);                     // 0x00893F22
 
-	char pad[0x40];
+	char pad_0xad[0x40];
 	THdr *tree;     // +0x40
 	uint32_t count; // +0x44
 };

@@ -19,7 +19,7 @@ struct TerrainView3D20 {
     void DrawSubsetInDraw(Rect20 r, int a);
 };
 struct OverlayMgr20 {
-    char pad0[0x15]; char b15; char b16; char pad17[0x8c - 0x17];
+    char pad_0xad0[0x15]; char b15; char b16; char pad_0x17[0x8c - 0x17];
     TerrainView3D20* view; int f90; int vb;
     void DrawRect(int a, const Rect20* r);
 };

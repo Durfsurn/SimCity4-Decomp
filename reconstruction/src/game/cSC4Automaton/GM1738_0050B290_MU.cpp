@@ -11,9 +11,9 @@ struct C_50B_0050B290 : Fill_50B_0050B290<52> {
     virtual void g54_0050B290();
     virtual void g55_0050B290();
     virtual E_50B_0050B290 *Top_0050B290();
-    char pad[0x98 - 4];
+    char pad_0x4[0x98 - 4];
     cRZAutoRefCount<W_50B_0050B290> m98;
-    char pad2[0xb4 - 0x9c];
+    char pad_0x9c[0xb4 - 0x9c];
     std::vector<E_50B_0050B290 *> v;
     bool Remove(W_50B_0050B290 *p);
 };

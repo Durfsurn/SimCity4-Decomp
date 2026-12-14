@@ -1,7 +1,7 @@
 struct G95O_006AD2A0 { virtual void d0_0(); virtual void d0_1(); virtual void Rel(); };
 struct G95S_006AD2A0 { virtual void d0_0(); virtual void d0_1(); virtual void d0_2(); virtual void d0_3(); virtual void d0_4(); virtual void d0_5(); virtual void d0_6(); virtual void GetW(unsigned short *o); virtual void d8_0(); virtual void d8_1(); virtual void d8_2(); virtual void d8_3(); virtual void d8_4(); virtual void d8_5(); virtual void d8_6(); virtual void d8_7(); virtual void d8_8(); virtual void d8_9(); virtual bool Err(); };
 struct G95_006AD2A0 {
-    char pad[0xb8]; char dirty; char pad1[7]; G95O_006AD2A0 *obj;
+    char pad_0xad[0xb8]; char dirty; char pad_0xad1[7]; G95O_006AD2A0 *obj;
     void Base(G95S_006AD2A0 *s);
     bool Read(G95S_006AD2A0 *s);
 };

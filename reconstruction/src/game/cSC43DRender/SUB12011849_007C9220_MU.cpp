@@ -5,7 +5,7 @@
 #define V16 V4 V4 V4 V4
 inline void* __cdecl operator new(unsigned int, void* p) throw() { return p; }
 struct G994_Tag_007C9220 {};
-struct G994_Model_007C9220 { int m0; short m4; unsigned char f6; char pad[0x15]; int bb; };
+struct G994_Model_007C9220 { int m0; short m4; unsigned char f6; char pad_0xad[0x15]; int bb; };
 struct G994_Occ_007C9220 { V1 virtual void AddRef(); virtual void Release(); V1 V1 virtual G994_Model_007C9220* GetModel(); };
 struct G994_Q16_007C9220 { int a[4]; };
 struct G994_Item_007C9220 { char d[0x30]; G994_Item_007C9220(G994_Occ_007C9220*, int, int, G994_Q16_007C9220*, void*); G994_Item_007C9220(const G994_Item_007C9220&); };
@@ -20,7 +20,7 @@ struct G994_Queue_007C9220 {
 };
 struct G994_R3D_007C9220 {
     V16 V4 V4 V4 virtual void Remove28_007C9220(G994_Occ_007C9220*);
-    char pad[0x1c0]; G994_Queue_007C9220 q;
+    char pad_0xad[0x1c0]; G994_Queue_007C9220 q;
     void DoFullViewUpdate_007C9220(int); bool MoveGridElement_007C9220(G994_Model_007C9220*, G994_Occ_007C9220*);
     bool Add(G994_Occ_007C9220*);
 };

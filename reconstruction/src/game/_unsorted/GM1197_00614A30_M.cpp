@@ -6,8 +6,8 @@ extern char PTR_FUN_00aa7c70[];
 struct G1197_Inst802950 { void *Ctor_00802950(int); };
 struct G1197_Proc803060 { void *Ctor_00803060(); };
 struct G1197_C614A30 {
-    void *vt; char p04[0x20 - 4]; int *vbt; char p24[0x9c - 0x24];
-    G1197_Proc803060 proc; char pa0[0xe0 - 0x9d]; void *e0;
+    void *vt; char pad_0x4[0x20 - 4]; int *vbt; char pad_0x24[0x9c - 0x24];
+    G1197_Proc803060 proc; char pad_0x9d[0xe0 - 0x9d]; void *e0;
     G1197_C614A30 *Ctor(int most);
 };
 #pragma code_seg(".text$00614A30")

@@ -14,7 +14,7 @@ public:
     cIStream* mpStream;
     int mA;
     int mB;
-    char pad[0x3d - 0x14];
+    char pad_0x14[0x3d - 0x14];
     bool mOpen;
     bool Open(cIGZUnknown* src);
     virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4(); virtual void s5(); virtual void s6(); virtual void s7();

@@ -7,13 +7,13 @@ struct G145A_0073BA10 {
     void Init(int n);
 };
 struct G145_0073BA10 {
-    char pad[0x24];
+    char pad_0xad[0x24];
     G145A_0073BA10 arr;
-    char pad2[0x38 - 0x28];
+    char pad_0x28[0x38 - 0x28];
     unsigned char b38, b39, b3a, b3b, b3c, b3d, b3e, b3f;
-    char pad3[0x44 - 0x40];
+    char pad_0x40[0x44 - 0x40];
     unsigned char b44, b45, b46, b47, b48, b49, b4a, b4b;
-    char pad4[0x50 - 0x4c];
+    char pad_0x4c[0x50 - 0x4c];
     unsigned char b50, b51, b52, b53, b54, b55;
     void InitDrawStates();
 };

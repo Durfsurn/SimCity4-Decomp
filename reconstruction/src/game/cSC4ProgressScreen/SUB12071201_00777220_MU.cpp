@@ -13,7 +13,7 @@ struct IFont_00777220 { V16 V16 V16 virtual int s48(const char*, int); V1 V1 vir
 struct SL_00777220 {
     void** vt;
     char* p;
-    char pad[0x18];
+    char pad_0xad[0x18];
     void FUN_00603580(uint, uint, int);
     int FUN_0090e4b6();
     unsigned int FUN_009d7e63();
@@ -23,13 +23,13 @@ extern "C" IGL_00777220* DAT_00b43ca4_00777220;
 extern "C" void FUN_0090cf63_00777220(void*);
 extern "C" void* PTR_FUN_00a80810_00777220;
 struct cProg_00777220 {
-    char p00[0xc];
+    char pad_0x0[0xc];
     ITex_00777220* m0c;
-    char p10[8];
+    char pad_0x10[8];
     IFont_00777220* m18;
-    char p1c[0x4c];
+    char pad_0x1c[0x4c];
     int m68;
-    char p6c[8];
+    char pad_0x6c[8];
     int m74;
     char m78[0x10];
     int m88;

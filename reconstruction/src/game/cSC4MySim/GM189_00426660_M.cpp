@@ -7,7 +7,7 @@ bool FUN_005fd5b0(void *holder, unsigned id, G189K_00426660 *k);
 bool FUN_005fd450(void *holder, unsigned id, int *v);
 struct G189D_00426660 { bool SetKey_00434FF0(int a, G189K_00426660 *k, int b); };
 struct G189M_00426660 {
-    char pad[0x150]; int d150; G189D_00426660 *disp; char pad2[0x194 - 0x158]; G189K_00426660 key;
+    char pad_0xad[0x150]; int d150; G189D_00426660 *disp; char pad_0x158[0x194 - 0x158]; G189K_00426660 key;
     bool F(G189E_00426660 *e);
 };
 #pragma code_seg(".text$00426660")

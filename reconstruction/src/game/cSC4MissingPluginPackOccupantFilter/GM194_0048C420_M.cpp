@@ -15,7 +15,7 @@ struct G194O_0048C420 {
 };
 void __cdecl FUN_00496670(G194O_0048C420 *o, int *a, int *b);
 struct G194_0048C420 {
-    char pad[0xc]; int f0c; int f10;
+    char pad_0xad[0xc]; int f0c; int f10;
     unsigned F_0048c300(G194O_0048C420 *o, int a, int b, int c, int d, int e);
     unsigned M(G194O_0048C420 *o);
 };

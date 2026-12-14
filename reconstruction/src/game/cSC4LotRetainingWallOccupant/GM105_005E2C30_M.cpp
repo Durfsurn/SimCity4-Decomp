@@ -1,5 +1,5 @@
 struct G105_Rt_005E2C30 {
-	char pad[0x50];
+	char pad_0xad[0x50];
 	float x, y, z, hx, hy, hz;
 	void GetBoundingBox(float* mn, float* mx);
 };

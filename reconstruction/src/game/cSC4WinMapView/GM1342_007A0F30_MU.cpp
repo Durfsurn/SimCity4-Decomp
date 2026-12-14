@@ -171,9 +171,9 @@ struct View_007A0F30_0079E540 {
     virtual void s0_0079E540(); virtual void s1(); virtual void s2(); virtual void s3_0079E540(int m);
     int m4;
     Sub8_007A0F30_0079E540 sub8;
-    char padC[0x50 - 0xc];
+    char pad_0xc[0x50 - 0xc];
     Win_007A0F30_0079E540 *w50;
-    char pad54[0x9a0 - 0x54];
+    char pad_0x54[0x9a0 - 0x54];
     int m9a0;
     int m9a4;
     int m9a8;

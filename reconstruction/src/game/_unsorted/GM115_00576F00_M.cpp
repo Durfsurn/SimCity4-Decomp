@@ -1,5 +1,5 @@
 struct G115B_00576F00 {
-	virtual void v0();
+	virtual void vfn_0x0();
 	virtual void AddRef();
 	bool QI_009457c6(unsigned id, void **out);
 };

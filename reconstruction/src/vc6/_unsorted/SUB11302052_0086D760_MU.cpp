@@ -1,5 +1,5 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
-struct MssDriver_0086D760_0086D760 { char pad[0xbc]; int handle; char pad2[0xe0 - 0xc0]; void (__cdecl *fn)(int, int); char pad3[0x104 - 0xe4]; };
+struct MssDriver_0086D760_0086D760 { char pad_0xad[0xbc]; int handle; char pad_0xc0[0xe0 - 0xc0]; void (__cdecl *fn)(int, int); char pad_0xe4[0x104 - 0xe4]; };
 extern MssDriver_0086D760_0086D760 *DAT_00b50900_0086D760_0086D760;
 #pragma code_seg(".text$0086D760")
 unsigned int __cdecl FUN_0086d760_0086D760(int idx, unsigned int arg)

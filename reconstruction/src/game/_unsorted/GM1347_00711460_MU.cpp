@@ -3,7 +3,7 @@ struct Nd_711460_00711460 { Nd_711460_00711460 *next; unsigned k; int v; };
 extern int DAT_00ab31d0_00711460;
 struct It_711460_00711460 { Nd_711460_00711460 *c; It_711460_00711460(Nd_711460_00711460 *n) : c(n) {} };
 struct T_711460_00711460 {
-    char pad[0x17c];
+    char pad_0xad[0x17c];
     Nd_711460_00711460 **bb; Nd_711460_00711460 **be;
     static It_711460_00711460 Look_00711460(Nd_711460_00711460 *f, unsigned key) { Nd_711460_00711460 *q = f; for (; q; q = q->next) if (q->k == key) break; return It_711460_00711460(q); }
     int *Get(unsigned char a, unsigned char b, unsigned char c, char d);

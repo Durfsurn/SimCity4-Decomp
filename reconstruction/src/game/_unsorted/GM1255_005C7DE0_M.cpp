@@ -1,5 +1,5 @@
 //@@block 005C7DE0
-struct G161N_005C7DE0 { char pad0[4]; G161N_005C7DE0 *parent, *left, *right; char val[1]; };
+struct G161N_005C7DE0 { char pad_0xad0[4]; G161N_005C7DE0 *parent, *left, *right; char val[1]; };
 struct G161_005C7DE0 {
 	void F004df900(void *out, void *val);
 	void InsertRange(G161N_005C7DE0 *first, G161N_005C7DE0 *last);

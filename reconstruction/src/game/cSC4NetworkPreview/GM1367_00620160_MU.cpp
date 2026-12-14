@@ -27,7 +27,7 @@ struct It873_00620160 {
     TN873_00620160* operator->() const { return _M_node; }
 };
 struct NP873_00620160 {
-    char pad[0x10]; TN873_00620160* m10; char pad2[8]; TN873_00620160* m1c; char pad3[8];
+    char pad_0xad[0x10]; TN873_00620160* m10; char pad_0xad2[8]; TN873_00620160* m1c; char pad_0xad3[8];
     char rs1[2][8]; char rs2[2][8]; char comb[8];
     void DrawCells(DC873_00620160* dc);
 };

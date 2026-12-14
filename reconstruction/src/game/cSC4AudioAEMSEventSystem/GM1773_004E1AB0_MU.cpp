@@ -20,7 +20,7 @@ int SNDSYS_restore_004E1AB0();
 struct B0_1AB0_004E1AB0 { virtual void b0_004E1AB0(); int x; };
 struct B8_1AB0_004E1AB0 { virtual void b8_004E1AB0(); };
 struct BC_1AB0_004E1AB0 { virtual bool Shutdown(); };
-struct AEMS1AB0_004E1AB0 : B0_1AB0_004E1AB0, B8_1AB0_004E1AB0, BC_1AB0_004E1AB0 { char pad[0x18]; std::vector<unsigned> v1; std::vector<unsigned> v2;
+struct AEMS1AB0_004E1AB0 : B0_1AB0_004E1AB0, B8_1AB0_004E1AB0, BC_1AB0_004E1AB0 { char pad_0xad[0x18]; std::vector<unsigned> v1; std::vector<unsigned> v2;
     void StopAllSounds(); void RemoveAllBanks(); bool Shutdown(); };
 #pragma code_seg(".text$004E1AB0")
 bool AEMS1AB0_004E1AB0::Shutdown()

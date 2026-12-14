@@ -80,7 +80,7 @@ struct cSC4Airplane_00a94ab0_VT_004FC910 {        // vtable 00a94ab0, 34 slots (
 #define V64 V16 V16 V16 V16
 struct DP_E_004FC910 { float v[18]; };
 struct Grp_E_004FC910 { DP_E_004FC910* GetDriveParams(); };
-struct Tmpl_E_004FC910 { char pad[0xc]; Grp_E_004FC910* grp; char pad2[0x50]; DP_E_004FC910* dp; };
+struct Tmpl_E_004FC910 { char pad_0xad[0xc]; Grp_E_004FC910* grp; char pad_0xad2[0x50]; DP_E_004FC910* dp; };
 struct Air_E_004FC910 { V64 V1 V1 V1 virtual Tmpl_E_004FC910* GetTemplate_004FC910(); void Load(); };
 #define FM_004FC910(o) (*(float*)((char*)this + (o)))
 #pragma code_seg(".text$004FC910")

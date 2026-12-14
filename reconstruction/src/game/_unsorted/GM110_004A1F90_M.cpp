@@ -11,11 +11,11 @@ struct G110I_004A1F90 {
     virtual void v36(); virtual void v37(); virtual void v38(); virtual void v39();
     virtual bool SA0(int a, int b, int c, void *d, int e);
 };
-struct G110X_004A1F90 { char pad[0xc]; int f; };
+struct G110X_004A1F90 { char pad_0xad[0xc]; int f; };
 struct G110_004A1F90 {
-    char pad[0x14];
+    char pad_0xad[0x14];
     G110I_004A1F90 *p;
-    char pad2[4];
+    char pad_0xad2[4];
     G110X_004A1F90 *q;
     bool M(int a, int b);
 };

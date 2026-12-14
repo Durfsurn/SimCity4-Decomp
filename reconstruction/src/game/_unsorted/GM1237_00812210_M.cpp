@@ -13,7 +13,7 @@ struct P { virtual void a0(); virtual void a1(); virtual void a2(); virtual void
 struct Ctor { M *Ctor_009134d6(); };
 void *__cdecl New_009133da(unsigned n);
 struct O {
-	char pad[0x10]; P *p;
+	char pad_0xad[0x10]; P *p;
 	void Notify(unsigned a, unsigned b);
 };
 #pragma code_seg(".text$00812210")

@@ -3,7 +3,7 @@ void __cdecl Del_005E5620(void *p);
 struct E_00678FF0 { void D(); };
 struct Sub_00678FF0 { void M(); };
 struct S_00678FF0 {
-    char pad[0x6c]; Sub_00678FF0 s; char pad2[0x80 - 0x6d]; E_00678FF0 **st; E_00678FF0 **fin;
+    char pad_0xad[0x6c]; Sub_00678FF0 s; char pad_0x6d[0x80 - 0x6d]; E_00678FF0 **st; E_00678FF0 **fin;
     void F();
 };
 #pragma code_seg(".text$00678FF0")

@@ -28,7 +28,7 @@ struct G127_TB_006208D0 {
     }
 };
 struct G127_NP_006208D0 {
-    char pad[0x10];
+    char pad_0xad[0x10];
     G127_TA_006208D0 a;
     int pad1;
     G127_TB_006208D0 b;

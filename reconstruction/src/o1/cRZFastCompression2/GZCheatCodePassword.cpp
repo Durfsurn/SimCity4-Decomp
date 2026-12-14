@@ -28,7 +28,7 @@ public:
 	virtual bool GetCheatCodePassword(unsigned char *buf, unsigned int *len);   // 25
 	virtual bool SetCheatCodePassword(unsigned char *buf, unsigned int len);    // 26
 	virtual bool v27();
-	char pad4[0x4c - 4];
+	char pad_0x4[0x4c - 4];
 	unsigned char *password;   // +0x4c
 	unsigned int passwordLen;  // +0x50
 	bool enabled;              // +0x54

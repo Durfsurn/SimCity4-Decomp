@@ -6,7 +6,7 @@ struct G113S_0081D0F0 {
     ~G113S_0081D0F0() { a = DAT_00a80810; }
 };
 struct G113N_0081D0F0 {
-    char pad[8]; G113N_0081D0F0 *left; G113N_0081D0F0 *right;
+    char pad_0xad[8]; G113N_0081D0F0 *left; G113N_0081D0F0 *right;
     G113S_0081D0F0 k; G113S_0081D0F0 v;
 };
 struct G113T_0081D0F0 {

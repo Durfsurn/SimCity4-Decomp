@@ -1,5 +1,5 @@
 struct G96Tm_005DBD40 { int sec, min, hour, mday, mon, year, wday, yday, isdst; };
-struct G96Rnd_005DBD40 { char pad[24]; G96Rnd_005DBD40(int seed); unsigned U32(); };
+struct G96Rnd_005DBD40 { char pad_0xad[24]; G96Rnd_005DBD40(int seed); unsigned U32(); };
 long G96time_005DBD40(long *t);
 long G96mktime_005DBD40(G96Tm_005DBD40 *t);
 extern long DAT_00b18ba8;

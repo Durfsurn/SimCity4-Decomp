@@ -1,4 +1,4 @@
-struct G106I_00752700 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void Pick(int,int,int,int,int); };
+struct G106I_00752700 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void Pick(int,int,int,int,int); };
 struct G106T_00752700 {
 	int pad[3];
 	void Pick(int a, int b, int c, int d);

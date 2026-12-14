@@ -44,10 +44,10 @@ struct ODeque86 {
     }
 };
 struct LotDev86 {
-    char pad0[0x64];
+    char pad_0xad0[0x64];
     ODeque86 mDeque;
     DIt86 mIter;
-    char pad1[0xa8 - 0x9c];
+    char pad_0x9c[0xa8 - 0x9c];
     bool mFlag;
     void DoOccupantInserted(Unk86* msg);
 };

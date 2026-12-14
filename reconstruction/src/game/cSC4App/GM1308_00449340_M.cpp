@@ -282,7 +282,7 @@ class cRZMessage2Standard : public cIGZUnknown
 public:
 	cRZMessage2Standard();                    // 0x009134D6
 	static void *operator new(unsigned int size);   // 0x009133DA
-	char pad[0x2c - 4];
+	char pad_0x4[0x2c - 4];
 	virtual bool QueryInterface(uint32_t iid, void **outPtr);
 	virtual uint32_t AddRef();
 	virtual uint32_t Release();
@@ -472,7 +472,7 @@ public:
 class cIGZMessageTarget : public cIGZUnknown { public: virtual bool DoMessage(cGZMessage &msg) = 0; };
 class cIGZMessageTarget2 : public cIGZUnknown { public: virtual bool DoMessage(class cIGZMessage2 *msg) = 0; };
 class cIGZWinMessageTarget : public cIGZUnknown { public: virtual bool DoMessage(cIGZWin *win, cGZMessage &msg) = 0; };
-class cGZAppBase { public: virtual ~cGZAppBase(); char pad[0x1c + 0x14 - 4]; };
+class cGZAppBase { public: virtual ~cGZAppBase(); char pad_0xad[0x1c + 0x14 - 4]; };
 
 // Field offsets in the cISC4App-override functions are relative to the cISC4App subobject
 // (full object + 0xC); the compiler adjusts them: AT is written in that frame.

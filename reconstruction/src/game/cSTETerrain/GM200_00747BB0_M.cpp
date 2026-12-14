@@ -1,5 +1,5 @@
 #define Q10(n) virtual void n##0(); virtual void n##1(); virtual void n##2(); virtual void n##3(); virtual void n##4(); virtual void n##5(); virtual void n##6(); virtual void n##7(); virtual void n##8(); virtual void n##9();
-struct G200N_00747BB0 { int c0; G200N_00747BB0 *parent, *left, *right; int pad[1]; int f14; char pad2[0x74 - 0x18]; int f74; int f78; };
+struct G200N_00747BB0 { int c0; G200N_00747BB0 *parent, *left, *right; int pad[1]; int f14; char pad_0x18[0x74 - 0x18]; int f74; int f78; };
 struct G200T_00747BB0 {
     G200N_00747BB0 *header; unsigned count;
     void Erase_00743990(G200N_00747BB0 *n);
@@ -26,7 +26,7 @@ struct G200_00747BB0 {
     Q10(a) Q10(b) Q10(c) Q10(d) Q10(e) Q10(f) Q10(g) Q10(h) virtual void i0(); virtual void i1(); virtual void i2(); virtual void i3(); virtual void i4(); virtual void i5(); virtual void i6(); virtual void i7();
     virtual void Hook();
     char pad[0x20]; G200W_00747BB0 *w;
-    char pad2[0x1d4 - 0x28]; G200T_00747BB0 tree;
+    char pad_0x28[0x1d4 - 0x28]; G200T_00747BB0 tree;
     void EndBrushScrub(unsigned p1, unsigned p2);
 };
 #pragma code_seg(".text$00747BB0")

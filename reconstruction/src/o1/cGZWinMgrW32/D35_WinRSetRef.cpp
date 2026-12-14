@@ -3,7 +3,6 @@
 typedef unsigned int uint32_t;
 typedef unsigned char uint8_t;
 typedef unsigned short uint16_t;
-#define FLD(t, o) (*(t *)((char *)this + (o)))
 #define VF(t, o) (*(volatile t *)((char *)this + (o)))
 #define AT(t, p, o) (*(t *)((char *)(p) + (o)))
 
@@ -71,25 +70,25 @@ struct F151 : cF172Str
 
 struct RefHZ { void *p; void Assign(void *np); };   // 0x005447B0
 struct RefI { void *p; RefI(const RefHZ &o); ~RefI() { if (p) vcall<8, void>(p); } };   // 0x004E4BB0
-struct WinR { bool SetRef(void *np); };
+struct WinR { char pad_0x0[0x2c]; char f_0x2c; char pad_0x2d[0x3]; int f_0x30; char pad_0x34[0x1a0]; void * f_0x1d4;  bool SetRef(void *np); };
 #pragma code_seg(".text$009DAB04")
 bool WinR::SetRef(void *np)
 {
 	RefHZ *r = (RefHZ *)((char *)this + 0x40);
 	if (r->p != np)
 	{
-		if (FLD(char, 0x2c))
+		if (f_0x2c)
 		{
 			vcall<0x94, void>(this, 0);
-			vcall<0x78, void>(this, FLD(int, 0x30));
+			vcall<0x78, void>(this, f_0x30);
 		}
 		{
 			RefI tmp(*r);
 			r->Assign(np);
 		}
-		if (FLD(char, 0x2c) && r->p)
+		if (f_0x2c && r->p)
 		{
-			void *volatile *pp = (void *volatile *)&FLD(void *, 0x1d4);
+			void *volatile *pp = (void *volatile *)&f_0x1d4;
 			if (*pp)
 			{
 				R4 rc;

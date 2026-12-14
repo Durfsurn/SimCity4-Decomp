@@ -1,21 +1,21 @@
 struct G31M { void Clr(); };
 void __cdecl free(void *);
-struct G31H { void F(); };
+struct G31H { char pad_0x0[0x88]; void* f_0x88; char pad_0x8c[0x8]; void* f_0x94; char pad_0x98[0x8]; void* f_0xa0; char pad_0xa4[0x8]; void* f_0xac; char pad_0xb0[0x8]; void* f_0xb8; char pad_0xbc[0x8]; void* f_0xc4; char pad_0xc8[0x40]; void* f_0x108; char pad_0x10c[0x20]; void* f_0x12c; char pad_0x130[0x30]; void* f_0x160; char pad_0x164[0x40]; void* f_0x1a4; char pad_0x1a8[0x10]; void* f_0x1b8; char pad_0x1bc[0x24]; void* f_0x1e0; char pad_0x1e4[0x10]; void* f_0x1f4;  void F(); };
 #pragma code_seg(".text$0059ECB0")
 void G31H::F() {
-  if (*(void**)((char*)this + 0x1f4)) free(*(void**)((char*)this + 0x1f4));
-  if (*(void**)((char*)this + 0x1e0)) free(*(void**)((char*)this + 0x1e0));
+  if (f_0x1f4) free(f_0x1f4);
+  if (f_0x1e0) free(f_0x1e0);
   ((G31M*)((char*)this + 0x1cc))->Clr();
-  if (*(void**)((char*)this + 0x1b8)) free(*(void**)((char*)this + 0x1b8));
-  if (*(void**)((char*)this + 0x1a4)) free(*(void**)((char*)this + 0x1a4));
-  if (*(void**)((char*)this + 0x160)) free(*(void**)((char*)this + 0x160));
-  if (*(void**)((char*)this + 0x12c)) free(*(void**)((char*)this + 0x12c));
-  if (*(void**)((char*)this + 0x108)) free(*(void**)((char*)this + 0x108));
-  if (*(void**)((char*)this + 0xc4)) free(*(void**)((char*)this + 0xc4));
-  if (*(void**)((char*)this + 0xb8)) free(*(void**)((char*)this + 0xb8));
-  if (*(void**)((char*)this + 0xac)) free(*(void**)((char*)this + 0xac));
-  if (*(void**)((char*)this + 0xa0)) free(*(void**)((char*)this + 0xa0));
-  if (*(void**)((char*)this + 0x94)) free(*(void**)((char*)this + 0x94));
-  if (*(void**)((char*)this + 0x88)) free(*(void**)((char*)this + 0x88));
+  if (f_0x1b8) free(f_0x1b8);
+  if (f_0x1a4) free(f_0x1a4);
+  if (f_0x160) free(f_0x160);
+  if (f_0x12c) free(f_0x12c);
+  if (f_0x108) free(f_0x108);
+  if (f_0xc4) free(f_0xc4);
+  if (f_0xb8) free(f_0xb8);
+  if (f_0xac) free(f_0xac);
+  if (f_0xa0) free(f_0xa0);
+  if (f_0x94) free(f_0x94);
+  if (f_0x88) free(f_0x88);
 }
 #pragma code_seg()

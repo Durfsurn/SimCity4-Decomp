@@ -3,8 +3,8 @@ struct G69C_004C4C50 { virtual void v0(); virtual void v1(); virtual void v2(); 
 struct G69B_004C4C50 { virtual void v0(); virtual void v1(); virtual void v2(); virtual G69C_004C4C50 *Get(); };
 struct G69E_004C4C50 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void Clr(); };
 struct G69_004C4C50 {
-	char p0[0x1c]; G69A_004C4C50 *a; char p1[0x44-0x20]; G69B_004C4C50 *b; char p2[0x50-0x48]; G69E_004C4C50 e; 
-	char p3[0x89-0x50-4]; bool flag;
+	char pad_u1[0x1c]; G69A_004C4C50 *a; char pad_0x20[0x44-0x20]; G69B_004C4C50 *b; char pad_0x48[0x50-0x48]; G69E_004C4C50 e; 
+	char pad_u2[0x89-0x50-4]; bool flag;
 	bool Clear(int, int, int);
 };
 #pragma code_seg(".text$004C4C50")

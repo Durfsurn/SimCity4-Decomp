@@ -24,8 +24,8 @@ struct G1002j_Car_0055A8B0 {
     V4 V4 V4 virtual void SetFlags(int, int); V16 V1 V1 virtual void SetLeader(G1002j_Car_0055A8B0*);
     V1 V1 virtual void S52(int, int, float, int, int, int, int); V4 V1 V1 virtual int S59_0055A8B0();
     V64 V4 V4 virtual void Set210(int, int, int, int); V16 V16 V1 V1 V1 V4 V1 V1 virtual G1002j_Fac_0055A8B0* GetFactory_0055A8B0();
-    char p0[0x54]; G1002j_V3_0055A8B0 f58; char p1[0x84 - 0x64]; int f84; char p2[8]; unsigned char f90;
-    char p3[0x2bc - 0x91]; G1002j_V3_0055A8B0 pos; int f2c8; int type; G1002j_Vec_0055A8B0 cars; G1002j_V3_0055A8B0 hitch; int f2e8; int f2ec;
+    char pad_u1[0x54]; G1002j_V3_0055A8B0 f58; char pad_0x64[0x84 - 0x64]; int f84; char pad_u2[8]; unsigned char f90;
+    char pad_0x91[0x2bc - 0x91]; G1002j_V3_0055A8B0 pos; int f2c8; int type; G1002j_Vec_0055A8B0 cars; G1002j_V3_0055A8B0 hitch; int f2e8; int f2ec;
     bool AddCarAtEnd();
 };
 struct G1002j_Ref_0055A8B0 {

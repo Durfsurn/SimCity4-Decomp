@@ -3,17 +3,17 @@
 extern "C" double __cdecl pow(double, double);
 #pragma intrinsic(pow)
 struct IMsg_007CDE60 {
-    virtual void v0_007CDE60(); virtual void AddRef(); virtual void Release(); virtual void v3(); virtual void v4();
+    virtual void vfn_0x0(); virtual void AddRef(); virtual void Release(); virtual void vfn_0xc(); virtual void vfn_0x10();
     virtual void SetType(int t);
-    virtual void v6_007CDE60(); virtual void v7_007CDE60(); virtual void v8_007CDE60(); virtual void v9_007CDE60(); virtual void v10_007CDE60(); virtual void v11_007CDE60();
+    virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c();
     virtual void SetA(void* p);
-    virtual void v13_007CDE60(); virtual void v14_007CDE60(); virtual void v15_007CDE60(); virtual void v16_007CDE60();
+    virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40();
     virtual void SetB(void* p);
 };
 struct Msg_007CDE60 { IMsg_007CDE60* FUN_009134d6(); };
-struct IDisp_007CDE60 { virtual void v0_007CDE60(); virtual void v1_007CDE60(); virtual void v2_007CDE60(); virtual void Send(IMsg_007CDE60* m); };
+struct IDisp_007CDE60 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void Send(IMsg_007CDE60* m); };
 struct DispPtr_007CDE60 { IDisp_007CDE60* p; DispPtr_007CDE60(IDisp_007CDE60* q) : p(q) {} DispPtr_007CDE60() {} void FUN_004495c0(); };
-struct ISvc_007CDE60 { virtual void v0_007CDE60(); virtual void v1_007CDE60(); virtual void v2_007CDE60(); virtual void v3(); virtual void v4(); virtual void Get(int a, int b, DispPtr_007CDE60* o); };
+struct ISvc_007CDE60 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void Get(int a, int b, DispPtr_007CDE60* o); };
 ISvc_007CDE60* __cdecl FUN_008793ec_007CDE60();
 Msg_007CDE60* __cdecl FUN_009133da_007CDE60(int n);
 struct VU_007CDE60 { void FUN_007f83f0(void* c); };

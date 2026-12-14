@@ -28,12 +28,12 @@ struct gm1253_G_List {
 };
 struct gm1253_G_T {
     gm1253_G_Str str;
-    char pad18[0x24 - 0x18];
+    char pad_0x18[0x24 - 0x18];
     gm1253_G_Curve curve;
     std::vector<int> v38;
     std::list<int> l44;
     std::list<int> l48;
-    char pad4c[0x60 - 0x4c];
+    char pad_0x4c[0x60 - 0x4c];
     std::vector<int> v60;
     std::vector<int> v6c;
     virtual void t0();

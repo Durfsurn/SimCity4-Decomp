@@ -8,7 +8,7 @@
 #define V64 V16 V16 V16 V16
 #define FLD_004209D0(T,p,o) (*(T*)((char*)(p)+(o)))
 #define GV_004209D0(T,a) (*(T*)(a))
-struct DC_004209D0 { char pad[0x3c]; void *cam; void FUN_007d5230(); void FUN_007d3d80(void *); void FUN_007d4480(int); };
+struct DC_004209D0 { char pad_0xad[0x3c]; void *cam; void FUN_007d5230(); void FUN_007d3d80(void *); void FUN_007d4480(int); };
 struct Cam_004209D0 { void FUN_007ff150(float, float); };
 struct IG_004209D0 { V8 V1 V1 virtual DC_004209D0 *s10(); V16 V16 V8 V4 V1 V1 V1 virtual void s58(); virtual void s59(); };
 struct IR_004209D0 { V8 V1 V1 V1 virtual void s11(int); V1 virtual void s13(double); V1 V1 V1 virtual void s17(int); V16 V16 V16 V8 virtual void s74(int, int, int, int); virtual void s75(); };

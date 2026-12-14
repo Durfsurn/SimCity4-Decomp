@@ -7,7 +7,6 @@ typedef unsigned int uint32_t;
 typedef unsigned char uint8_t;
 typedef unsigned short uint16_t;
 #define FLD(t, o) (*(t *)((char *)this + (o)))
-#define VF(t, o) (*(t *)((char *)this + (o)))
 #define AT(t, p, o) (*(t *)((char *)(p) + (o)))
 
 template <int N> struct Idx {};
@@ -56,7 +55,7 @@ struct SubF
 	void F91DD53();   // 0x0091DD53
 };
 struct SvcBase
-{
+{ unsigned f_0x0; unsigned f_0x4; unsigned f_0x8; char pad_0xc[0x20]; char f_0x2c; char pad_0x2d[0x3]; int f_0x30; int f_0x34; int f_0x38; int f_0x3c; int f_0x40; char pad_0x44[0x14]; int f_0x58; char pad_0x5c[0x108]; int f_0x164; int f_0x168; int f_0x16c; int f_0x170; int f_0x174; int f_0x178; int f_0x17c; char f_0x180; char pad_0x181[0x7]; char f_0x188; char pad_0x189[0x3]; int f_0x18c; char pad_0x190[0x4]; int f_0x194; char pad_0x198[0x10]; char f_0x1a8; char f_0x1a9; char f_0x1aa; char f_0x1ab; char f_0x1ac; char f_0x1ad; char f_0x1ae; 
 	void Dtor9DC172();
 	SvcBase *Ctor9DC5E8();
 	void CtorSvc(unsigned id, int a, int b);   // 0x0091DDCF
@@ -76,44 +75,44 @@ struct SvcBase
 SvcBase *SvcBase::Ctor9DC5E8()
 {
 	char tmp;
-	FLD(unsigned, 0) = 0xae47e8;
+	f_0x0 = 0xae47e8;
 	((SvcBase *)((char *)this + 4))->CtorSvc(0xa417445e, 0x1312d0, 0x4c4b41);
-	FLD(unsigned, 0) = 0xae4910;
-	FLD(unsigned, 4) = 0xae48d8;
-	FLD(unsigned, 8) = 0xae48c0;
+	f_0x0 = 0xae4910;
+	f_0x4 = 0xae48d8;
+	f_0x8 = 0xae48c0;
 	((SvcBase *)((char *)this + 0x20))->Fn9DBADD(&tmp);
 	((SvcBase *)((char *)this + 0x24))->Fn930B91();
-	FLD(char, 0x2c) = 0;
-	FLD(int, 0x30) = 0;
-	FLD(int, 0x34) = 0;
-	FLD(int, 0x38) = 0;
-	FLD(int, 0x3c) = 0;
-	{ int *p = &FLD(int, 0x40); *p = 0; }
+	f_0x2c = 0;
+	f_0x30 = 0;
+	f_0x34 = 0;
+	f_0x38 = 0;
+	f_0x3c = 0;
+	{ int *p = &f_0x40; *p = 0; }
 	((SvcBase *)((char *)this + 0x44))->Fn969AD5();
-	FLD(int, 0x58) = 0;
+	f_0x58 = 0;
 	((SvcBase *)((char *)this + 0x5c))->Fn891C2F();
-	FLD(int, 0x164) = 0;
-	FLD(int, 0x168) = 0;
-	FLD(int, 0x16c) = 0;
-	FLD(int, 0x170) = 0;
-	FLD(int, 0x174) = 0;
-	FLD(int, 0x178) = 0;
-	FLD(int, 0x17c) = 0;
-	FLD(char, 0x180) = 1;
+	f_0x164 = 0;
+	f_0x168 = 0;
+	f_0x16c = 0;
+	f_0x170 = 0;
+	f_0x174 = 0;
+	f_0x178 = 0;
+	f_0x17c = 0;
+	f_0x180 = 1;
 	((SvcBase *)((char *)this + 0x184))->Init4F5A00(&tmp);
-	FLD(char, 0x188) = 0;
-	FLD(int, 0x18c) = 0;
+	f_0x188 = 0;
+	f_0x18c = 0;
 	((SvcBase *)((char *)this + 0x190))->Init4F5A00(&tmp);
-	FLD(int, 0x194) = 1;
+	f_0x194 = 1;
 	((SvcBase *)((char *)this + 0x198))->Fn92E6C9();
 	((SvcBase *)((char *)this + 0x1a4))->Fn93F7EB(&tmp);
-	FLD(char, 0x1a9) = 0;
-	FLD(char, 0x1ad) = 0;
-	FLD(char, 0x1a8) = 1;
-	FLD(char, 0x1aa) = 1;
-	FLD(char, 0x1ab) = 1;
-	FLD(char, 0x1ac) = 1;
-	FLD(char, 0x1ae) = 1;
+	f_0x1a9 = 0;
+	f_0x1ad = 0;
+	f_0x1a8 = 1;
+	f_0x1aa = 1;
+	f_0x1ab = 1;
+	f_0x1ac = 1;
+	f_0x1ae = 1;
 	return this;
 }
 
@@ -129,7 +128,7 @@ struct RbX
 
 
 struct StrmX
-{
+{ unsigned f_0x0; unsigned f_0x4; unsigned f_0x8; char pad_0xc[0x1b0]; unsigned f_0x1bc; void * f_0x1c0; unsigned f_0x1c4; void * f_0x1c8; unsigned f_0x1cc; void * f_0x1d0; int f_0x1d4; int f_0x1d8; 
 	void Dtor9DAE38();
 	StrmX *Ctor9DAE9F();
 	void F9DA7A1();   // 0x009DA7A1
@@ -142,18 +141,18 @@ struct StrmX
 StrmX *StrmX::Ctor9DAE9F()
 {
 	F9DC5E8();
-	FLD(unsigned, 0) = 0xae46e8;
-	FLD(unsigned, 4) = 0xae46b4;
-	FLD(unsigned, 8) = 0xae469c;
+	f_0x0 = 0xae46e8;
+	f_0x4 = 0xae46b4;
+	f_0x8 = 0xae469c;
 	((RbX *)((char *)this + 0x1b0))->Ctor9DAE81();
-	FLD(unsigned, 0x1bc) = 0xae466c;
-	FLD(unsigned, 0x1c4) = 0xae467c;
-	FLD(unsigned, 0x1cc) = 0xae468c;
-	{ int *p = &FLD(int, 0x1d4); *p = 0; }
-	{ int *p = &FLD(int, 0x1d8); *p = 0; }
-	FLD(void *, 0x1c0) = this;
-	FLD(void *, 0x1c8) = this;
-	FLD(void *, 0x1d0) = this;
+	f_0x1bc = 0xae466c;
+	f_0x1c4 = 0xae467c;
+	f_0x1cc = 0xae468c;
+	{ int *p = &f_0x1d4; *p = 0; }
+	{ int *p = &f_0x1d8; *p = 0; }
+	f_0x1c0 = this;
+	f_0x1c8 = this;
+	f_0x1d0 = this;
 	return this;
 }
 

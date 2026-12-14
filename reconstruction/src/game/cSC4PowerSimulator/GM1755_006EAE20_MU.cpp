@@ -4,7 +4,7 @@ template<> struct Fill<0> { virtual void f(Idx_006EAE20<0>) = 0; };
 struct G142R_006EAE20_006EAE20 { unsigned x0, y0, x1, y1; };
 struct G142Map_006EAE20_006EAE20 : Fill<92> { virtual unsigned W() = 0; virtual unsigned H() = 0; };
 struct G142_006EAE20_006EAE20 {
-    char pad[0x18]; G142Map_006EAE20_006EAE20 *map; char pad2[0x2b0 - 0x1c]; unsigned margin;
+    char pad_0xad[0x18]; G142Map_006EAE20_006EAE20 *map; char pad_0x1c[0x2b0 - 0x1c]; unsigned margin;
     void Expand(G142R_006EAE20_006EAE20 *r);
 };
 #pragma code_seg(".text$006EAE20")

@@ -44,13 +44,13 @@ struct cSC4Vehicle_00a9d3e4_VT_0055EA20 {        // vtable 00a9d3e4, 6 slots (Op
 extern "C" double __cdecl fabs(double);
 #pragma intrinsic(fabs)
 extern float g4b_m1_0055EA20;
-struct G4b_P_0055EA20 { char p0[8]; float f8; float fc; char p10[0x18 - 0x10]; float f18; float f1c; };
-struct G4b_O_0055EA20 { char p0[0x28]; float f28; float f2c; char p30[0x7c - 0x30]; float f7c; float f80; char p84[0x228 - 0x84]; char b228; };
+struct G4b_P_0055EA20 { char pad_u1[8]; float f8; float fc; char pad_0x10[0x18 - 0x10]; float f18; float f1c; };
+struct G4b_O_0055EA20 { char pad_u2[0x28]; float f28; float f2c; char pad_0x30[0x7c - 0x30]; float f7c; float f80; char pad_0x84[0x228 - 0x84]; char b228; };
 struct G4b_Tw_0055EA20 { float start, target, t, dur; float GetCurrent(); };
 struct G4b_Sub_0055EA20 { V16 V4 V1 V1 virtual bool Has(int); };
 struct G4b_This_0055EA20 {
     V1
-    G4b_Sub_0055EA20 sub; char p8[0x5c - 8]; float f5c; char p60[0x1a0 - 0x60]; G4b_Tw_0055EA20 tw;
+    G4b_Sub_0055EA20 sub; char pad_0x8[0x5c - 8]; float f5c; char pad_0x60[0x1a0 - 0x60]; G4b_Tw_0055EA20 tw;
     float Update(G4b_O_0055EA20* o, G4b_P_0055EA20* p, char a, char b, float dt);
 };
 #pragma code_seg(".text$0055EA20")

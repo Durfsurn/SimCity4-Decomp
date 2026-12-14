@@ -40,9 +40,9 @@ struct M18_4BEDD0_004BEDD0 { V4 V4 V4 V1 V1 virtual bool f14(unsigned, K_4BEDD0_
 char FUN_005fd390_004BEDD0(void *, unsigned, bool *);
 void FUN_0090cf63_004BEDD0(void *);
 struct S_4BEDD0_004BEDD0 {
-    char p0[0xc];
+    char pad_u1[0xc];
     char off;
-    char p1[3];
+    char pad_u2[3];
     M10_4BEDD0_004BEDD0 *m10;
     M14_4BEDD0_004BEDD0 *m14;
     M18_4BEDD0_004BEDD0 *m18;

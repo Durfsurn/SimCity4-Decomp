@@ -23,13 +23,13 @@ public:
 	uint32_t Pass15(uint32_t a, uint32_t b);   // 0x009795CC
 	uint32_t Pass17(uint32_t a, uint32_t b);   // 0x009795FE
 private:
-	char pad00[0x44];
+	char pad_0xad00[0x44];
 	unsigned char flag44;      // +0x44
-	char pad45[3];
+	char pad_0xad45[3];
 	h13RdIfaceA_009795FE obj48;         // +0x48
-	char pad4C[0x7C];
-	char padC8[4];
-	char padCC[0x7C];
+	char pad_0xad4c[0x7C];
+	char pad_0xadc8[4];
+	char pad_0xadcc[0x7C];
 	uint32_t state148;         // +0x148
 };
 
@@ -39,11 +39,11 @@ public:
 	bool Check12(uint32_t a);      // 0x00979648
 	bool Check11(uint32_t a);      // 0x00979670
 private:
-	char pad00[0x40];
+	char pad_0xad00[0x40];
 	unsigned char flag40;      // +0x40
-	char pad41[3];
+	char pad_0xad41[3];
 	h13RdIfaceA_009795FE obj44;         // +0x44
-	char pad48[0xFC];
+	char pad_0xad48[0xFC];
 	uint32_t state144;         // +0x144
 };
 

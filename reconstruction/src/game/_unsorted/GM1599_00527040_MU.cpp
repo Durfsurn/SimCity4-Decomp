@@ -109,7 +109,7 @@ struct Strm_527_00527040 { V4 V1 V1 V1 virtual void s7(unsigned short); V1 virtu
 typedef std::hash_map<unsigned long, unsigned short> HSet_527_00527040;
 int __cdecl Out_005d9fd0_00527040(Strm_527_00527040 *s, unsigned char b);
 struct Mgr_527_00527040 {
-    char p[0x9e4]; unsigned char b9e4; char q[0xa28 - 0x9e5]; HSet_527_00527040 set;
+    char pad_u1[0x9e4]; unsigned char b9e4; char q[0xa28 - 0x9e5]; HSet_527_00527040 set;
     bool Write(Strm_527_00527040 *s);
 };
 #pragma code_seg(".text$00527040")

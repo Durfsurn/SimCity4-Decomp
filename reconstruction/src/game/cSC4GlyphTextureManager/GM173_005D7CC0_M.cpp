@@ -12,7 +12,7 @@ struct G173_K_005D7CC0 {
     virtual void v10();
     virtual void v11();
     virtual int Cmp(G173_K_005D7CC0 *o, int f);
-    char pad[0x14 - 4];
+    char pad_0x4[0x14 - 4];
     unsigned f14;
     bool Less(G173_K_005D7CC0 *o) {
         int c = Cmp(o, 1);

@@ -1,5 +1,5 @@
 struct G179_Q_005F2A90 {
-    char pad[0xc]; float scale;
+    char pad_0xad[0xc]; float scale;
     void Set(const float* in, int* out);
 };
 #pragma code_seg(".text$005F2A90")

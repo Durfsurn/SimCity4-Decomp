@@ -49,13 +49,13 @@ void __cdecl FUN_0090cf63(void*);
 void __cdecl FUN_009dd1d0(const char*);
 char* __cdecl FUN_009eeb70(char*, char*, uint);
 struct Proc {
-    char p0[0x10];
+    char pad_u1[0x10];
     Host* m10;
-    char p14[8];
+    char pad_0x14[8];
     ISim* m1c[5];
-    char p30[4];
+    char pad_0x30[4];
     Mgr* m34;
-    char p38[0x14];
+    char pad_0x38[0x14];
     uint m4c;
     void GetCurrentSims();
 };

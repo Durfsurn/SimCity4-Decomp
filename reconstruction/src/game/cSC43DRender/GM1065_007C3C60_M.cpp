@@ -5,14 +5,14 @@
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
-struct In2_7c3 { char pad[0x31c]; char b31c; };
-struct In1_7c3 { char pad[0xc]; In2_7c3* mc; };
+struct In2_7c3 { char pad_0xad[0x31c]; char b31c; };
+struct In1_7c3 { char pad_0xad[0xc]; In2_7c3* mc; };
 struct Cam_7c3 { void SetSubview(float, float, float, float); };
 struct R_7c3 { V64 V4 V4 V1 V1 virtual void SetViewport(int, int, int, int); };
 extern R_7c3* DAT_00b4e1ec;
 struct D_7c3 {
-    char pad[0x48]; In1_7c3* m48; char pad2[0x6c - 0x4c]; int m6c;
-    char pad3[0x88 - 0x70]; Cam_7c3* m88; char pad4[0xd8 - 0x8c]; Cam_7c3* md8; int mdc;
+    char pad_0xad[0x48]; In1_7c3* m48; char pad_0x4c[0x6c - 0x4c]; int m6c;
+    char pad_0x70[0x88 - 0x70]; Cam_7c3* m88; char pad_0x8c[0xd8 - 0x8c]; Cam_7c3* md8; int mdc;
     void SetClipRect(const int* r);
 };
 #pragma code_seg(".text$007C3C60")

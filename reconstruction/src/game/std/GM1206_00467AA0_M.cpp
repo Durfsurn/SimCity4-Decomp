@@ -13,7 +13,7 @@ struct Node { Node *next, *prev; Rf *obj; };
 struct Lst { Node *head; };
 struct Src : Fill<49> { virtual void Fn(Lst *l) = 0; };
 struct Flt : Fill<3> { virtual bool Test(Rf *o) = 0; };
-struct Own { char pad[0x1c]; Flt *flt; void F(Src *src, Lst *list); };
+struct Own { char pad_0xad[0x1c]; Flt *flt; void F(Src *src, Lst *list); };
 #pragma code_seg(".text$00467AA0")
 void Own::F(Src *src, Lst *list)
 {

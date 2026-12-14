@@ -25,11 +25,11 @@ extern "C" void RdA_005CE770(Stream_005CE770* s, void* p);
 extern "C" void RdB_005CE770(Stream_005CE770* s, void* p);
 extern "C" bool RdC_005CE770(Stream_005CE770* s, void* p);
 extern "C" void RdD_005CE770(Stream_005CE770* s, void* p);
-struct KV_005CE770 { char a; char b; char pad[2]; unsigned p; };
+struct KV_005CE770 { char a; char b; char pad_0xad[2]; unsigned p; };
 struct CO_005CE770 {
     bool Read(Stream_005CE770* s);
     bool BaseRead_005CE770(Stream_005CE770* s);
-    char p0[0x5c];
+    char pad_u1[0x5c];
     IUnk_005CE770* m5c;
     IUnk_005CE770* m60;
     char m64[0x9c - 0x64];
@@ -37,7 +37,7 @@ struct CO_005CE770 {
     char mb4[0x18];
     bool mcc;
     bool mcd;
-    char p1[0xfc - 0xce];
+    char pad_0xce[0xfc - 0xce];
     char mfc[0x118 - 0xfc];
     unsigned char m118;
     std::list<unsigned long> m11c;

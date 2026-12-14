@@ -7,7 +7,7 @@ struct Sw227_00533FA0 {
     virtual void F18(int a);
     virtual void F1c(int a);
 };
-struct St227_00533FA0 { int f0; int f4; char pad[0x1cc - 8]; int f1cc; };
+struct St227_00533FA0 { int f0; int f4; char pad_0x8[0x1cc - 8]; int f1cc; };
 struct He227_00533FA0 {
     virtual void v0();
     virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9();
@@ -21,9 +21,9 @@ struct He227_00533FA0 {
     virtual void v60(); virtual void v61(); virtual void v62(); virtual void v63(); virtual void v64(); virtual void v65(); virtual void v66(); virtual void v67(); virtual void v68(); virtual void v69();
     virtual void v70(); virtual void v71(); virtual void v72(); virtual void v73(); virtual void v74(); virtual void v75(); virtual void v76();
     virtual void F134(bool b);
-    char pad[0x44 - 4]; int f44;
-    char pad2[0x1e8 - 0x48]; bool f1e8; char pad3[0x1fc - 0x1e9]; int f1fc;
-    char pad4[0x254 - 0x200]; St227_00533FA0* st;
+    char pad_0x4[0x44 - 4]; int f44;
+    char pad_0x48[0x1e8 - 0x48]; bool f1e8; char pad_0x1e9[0x1fc - 0x1e9]; int f1fc;
+    char pad_0x200[0x254 - 0x200]; St227_00533FA0* st;
     void OnTake();
 };
 Sv227_00533FA0* __cdecl G227_00602640();

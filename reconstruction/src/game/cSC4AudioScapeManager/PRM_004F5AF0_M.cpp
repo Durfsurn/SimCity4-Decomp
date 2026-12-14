@@ -7,9 +7,9 @@ extern G_004F5AF0 *DAT_00b21aec;
 void __cdecl Free_0090CF63(void *p);
 void __cdecl Rel_005E5620(E_004F5AF0 *e);
 struct S_004F5AF0 {
-    char pad[0x28];
+    char pad_0xad[0x28];
     N_004F5AF0 *head;
-    char pad2[0x34 - 0x2c];
+    char pad_0x2c[0x34 - 0x2c];
     int count;
     unsigned char Chk(E_004F5AF0 *x);
     bool F(E_004F5AF0 *x);

@@ -6,7 +6,7 @@
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
 struct Lot10 { V16 V4 V1 V1 virtual void s22(char*, char*); virtual int s23(); virtual void s24(int); V1 V1 V1 virtual bool s28(); V1 virtual void s30(); };
-struct Dev10 { char p[0x5d]; bool b5d; void F(Lot10* lot); };
+struct Dev10 { char pad_u1[0x5d]; bool b5d; void F(Lot10* lot); };
 #pragma code_seg(".text$006C4910")
 void Dev10::F(Lot10* lot)
 {

@@ -1,5 +1,5 @@
 //@@block 0081DC10
-struct G1271_S81D { char pad[12]; void Init_004089B0(G1271_S81D *p, unsigned a, unsigned b, void *r); };
+struct G1271_S81D { char pad_0xad[12]; void Init_004089B0(G1271_S81D *p, unsigned a, unsigned b, void *r); };
 struct G1271_W81D { void *vt; };
 struct G1271_R81D { int a, b, c; };
 struct G1271_C81D : G1271_W81D, G1271_S81D { int f10; G1271_R81D r; };

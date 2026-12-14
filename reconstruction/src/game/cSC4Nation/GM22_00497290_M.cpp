@@ -1,5 +1,5 @@
-struct G22Msg { virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual unsigned Id(); };
-struct G22NP { virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4(); virtual void s5(); virtual void s6(); virtual void s7(); virtual void s8(); virtual void s9(); virtual void s10(); virtual void s11(); virtual void s12(); virtual void s13(); virtual void Go(); };
+struct G22Msg { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual unsigned Id(); };
+struct G22NP { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void Go(); };
 struct G22Na { bool Msg(G22Msg *m); };
 #pragma code_seg(".text$00497290")
 bool G22Na::Msg(G22Msg *m)

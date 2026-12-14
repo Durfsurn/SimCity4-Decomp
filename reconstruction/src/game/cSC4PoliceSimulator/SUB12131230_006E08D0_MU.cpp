@@ -9,9 +9,9 @@ struct StationInfo_006E08D0 { int a[4]; long funding; int b[2]; SC4Percentage_00
 struct cISC4Occupant_006E08D0 { V4 V1 V1 virtual cISCPropertyHolder_006E08D0* AsPropertyHolder(); };
 struct cISC4Mgr_006E08D0 { V16 V16 V16 V1 V1 V1 virtual bool Lookup(cISCPropertyHolder_006E08D0* ph, unsigned long type, StationInfo_006E08D0* r); };
 struct cSC4PoliceSimulator_006E08D0 {
-    char pad0[0x74];
+    char pad_0xad0[0x74];
     cISC4Mgr_006E08D0 *f74;
-    char pad1[0x38];
+    char pad_0xad1[0x38];
     unsigned long fb0;
     bool GetStationFunding(cISC4Occupant_006E08D0 *occ, long *funding, SC4Percentage_006E08D0 *pct) const;
 };

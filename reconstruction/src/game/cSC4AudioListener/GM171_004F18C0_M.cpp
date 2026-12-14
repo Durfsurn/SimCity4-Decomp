@@ -1,7 +1,7 @@
 struct G171_V_004F18C0 { float f[5]; };
 extern float DAT_00b21a20[5];
 struct G171_L_004F18C0 {
-  char p0[0x3c]; G171_V_004F18C0 *a; char p1[8]; G171_V_004F18C0 *b; char p2[0x6c - 0x4c]; float s;
+  char pad_u1[0x3c]; G171_V_004F18C0 *a; char pad_u2[8]; G171_V_004F18C0 *b; char pad_0x4c[0x6c - 0x4c]; float s;
   void Calc();
 };
 #pragma code_seg(".text$004F18C0")

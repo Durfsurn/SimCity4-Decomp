@@ -1,17 +1,17 @@
 struct G141B_00524A50 {
-    virtual int V0();
-    virtual int V1();
-    virtual int V2();
-    virtual int V3();
-    virtual int V4();
-    virtual int V5();
-    virtual int V6();
+    virtual int vfn_0x0();
+    virtual int vfn_0x4();
+    virtual int vfn_0x8();
+    virtual int vfn_0xc();
+    virtual int vfn_0x10();
+    virtual int vfn_0x14();
+    virtual int vfn_0x18();
     virtual int Get();
 };
 struct G141A_00524A50 {
-    virtual int V0();
-    virtual int V1();
-    virtual int V2();
+    virtual int vfn_0x0();
+    virtual int vfn_0x4();
+    virtual int vfn_0x8();
     virtual G141B_00524A50* Get();
 };
 struct G141Tr_00524A50 {

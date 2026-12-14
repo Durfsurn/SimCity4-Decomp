@@ -148,7 +148,7 @@ extern Mgr6C1_006C1430* DAT_00b43d68_006C1430;
 struct Lot6C1_006C1430
 {
     V16 V16 V4 V4 V4 V1 V1 virtual int Slot46(int a); V4 V4 V4 V1 V1 V1 virtual void Slot62(Map6C1_006C1430* m);
-    char p4[0x7e];
+    char pad_u1[0x7e];
     unsigned char b82;
     void FUN_006c1430();
 };

@@ -27,10 +27,10 @@ struct Tex5E_005E27C0;
 struct V5E_005E27C0 { float x, y, z; unsigned int c; float u, v; };
 extern char DAT_00b230b4_005E27C0[];
 struct DC5E_005E27C0 {
-    char pad[0x14];
+    char pad_0xad[0x14];
     int zoom;
     int rot;
-    char pad1c[0x44 - 0x1c];
+    char pad_0x1c[0x44 - 0x1c];
     int f44;
     void FUN_007d2d20();
     void FUN_007d4530(void *state);
@@ -39,13 +39,13 @@ struct DC5E_005E27C0 {
 };
 struct A5E_005E27C0 {
     virtual void a0_005E27C0();
-    char pad4[0x64 - 4];
+    char pad_0x4[0x64 - 4];
     unsigned char zoom;
     unsigned char rot;
     bool visible;
-    char pad67[0x78 - 0x67];
+    char pad_0x67[0x78 - 0x67];
     signed char face;
-    char pad79[0x98 - 0x79];
+    char pad_0x79[0x98 - 0x79];
     Tex5E_005E27C0 ***tex;
     std::vector<V5E_005E27C0> verts;
     int pada8;

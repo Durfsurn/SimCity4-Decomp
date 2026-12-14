@@ -57,7 +57,7 @@ struct List881 { void* h; int remove(Ent881* const& v); };
 struct Fac881 {
   virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6();
   virtual void Bound(Bnd881* b, void* x);
-  char p[0x3c - 4]; HMap881 map; List881 lst; int m54, m58, m5c, m60; char p2[0x7c - 0x64]; RM881* rm;
+  char pad_0x4[0x3c - 4]; HMap881 map; List881 lst; int m54, m58, m5c, m60; char pad_0x64[0x7c - 0x64]; RM881* rm;
   Ent881* GetFreeBinding(void*);
   Ent881* CreateNewBinding(void*);
   bool Get(Res881* key, Bnd881** out);

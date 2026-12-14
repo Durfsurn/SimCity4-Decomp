@@ -84,13 +84,13 @@ struct Msg509 {
     Msg509();
     V1 virtual void AddRef(); virtual void Release(); V1 V1 virtual void SetType(unsigned);
     V4 V1 virtual void S2c(I509*); V4 virtual void S40(int); V16 virtual void S84(int);
-    char pad[0x28];
+    char pad_0xad[0x28];
 };
 struct D509 { V4 virtual void Send(Msg509*, int); };
 extern D509* DAT_00b43ccc;
 void* FUN_004ecd60();
 int FUN_004f7bb0();
-struct A509 { V4 V1 virtual int Id(); char pad[0x88]; int m8c; bool StartSFX(I509* s); };
+struct A509 { V4 V1 virtual int Id(); char pad_0xad[0x88]; int m8c; bool StartSFX(I509* s); };
 struct P509 { I509* p; P509() : p(0) {} ~P509() { if (p) p->Release(); } };
 #pragma code_seg(".text$00509950")
 bool A509::StartSFX(I509* s)

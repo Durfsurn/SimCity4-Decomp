@@ -1,9 +1,9 @@
-struct G105_R_005B2440 { virtual void v0(); virtual void v1(); virtual void Release(); };
+struct G105_R_005B2440 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
 struct G105_O_005B2440 { void Clear_005b1c80(); };
 struct G105_P_005B2440 {
-	char pad[0x20];
+	char pad_0xad[0x20];
 	G105_O_005B2440* o;
-	char pad2[0x1e8 - 0x24];
+	char pad_0x24[0x1e8 - 0x24];
 	G105_R_005B2440* r1;
 	G105_R_005B2440* r2;
 	bool Base_005b9cc0();

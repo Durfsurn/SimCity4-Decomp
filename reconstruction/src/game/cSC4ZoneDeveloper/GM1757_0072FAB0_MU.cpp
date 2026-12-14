@@ -88,7 +88,7 @@ Fw_0072FAB0* FUN_008793ec_0072FAB0();
 extern Alloc* DAT_00b207e4_0072FAB0;
 struct TS_0072FAB0_0072FAB0 {
     V4 V4 virtual char has(int, int, int); virtual char g(int, int);
-    Sec_0072FAB0 s; char p8[0x28]; Grid_0072FAB0* grid;
+    Sec_0072FAB0 s; char pad_u1[0x28]; Grid_0072FAB0* grid;
     void FUN_0072fab0(int x, int z, int* lvl, int* cnt);
 };
 #pragma code_seg(".text$0072FAB0")

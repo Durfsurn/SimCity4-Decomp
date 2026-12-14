@@ -14,7 +14,7 @@ struct G195_Arg_0057EB80_0057EB80 { int z; };
 struct G195_A_0057EB80_0057EB80 { virtual void d0_0057EB80(); virtual void d1_0057EB80(); virtual void d2_0057EB80(); virtual void d3_0057EB80(); virtual void d4_0057EB80(); virtual void d5_0057EB80(); virtual void Notify(void *p, int v); };
 struct G195_C_0057EB80_0057EB80 { virtual void d0_0057EB80(); virtual void d1_0057EB80(); virtual void Release(); virtual void d3_0057EB80(); virtual void d4_0057EB80(); virtual void d5_0057EB80(); virtual void d6_0057EB80(); virtual void d7_0057EB80(); virtual void d8_0057EB80(); virtual void Stop(); virtual void d10_0057EB80(); virtual void d11_0057EB80(); virtual void d12_0057EB80(); virtual void d13_0057EB80(); virtual void Setp(void *p); };
 struct G195_D2_0057EB80_0057EB80 { virtual void d0_0057EB80(); virtual void d1_0057EB80(); virtual void d2_0057EB80(); virtual void d3_0057EB80(); virtual void d4_0057EB80(); virtual void d5_0057EB80(); virtual void d6_0057EB80(); virtual void d7_0057EB80(); virtual void d8_0057EB80(); virtual void Off(void *p); };
-struct G195_D_0057EB80_0057EB80 { virtual void v0_0057EB80(); virtual void v1_0057EB80(); virtual void Release(); char pad[4]; G195_D2_0057EB80_0057EB80 sub; };
+struct G195_D_0057EB80_0057EB80 { virtual void v0_0057EB80(); virtual void v1_0057EB80(); virtual void Release(); char pad_0xad[4]; G195_D2_0057EB80_0057EB80 sub; };
 G195_A_0057EB80_0057EB80 *G195_Get_00602600_0057EB80();
 struct G1329B0_0057EB80_0057EB80 { virtual void a0_0057EB80(); int m4; };
 struct G1329B8_0057EB80_0057EB80 { virtual bool Shutdown(); };

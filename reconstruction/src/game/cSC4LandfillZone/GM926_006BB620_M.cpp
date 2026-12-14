@@ -13,7 +13,7 @@ extern Terr* DAT_00b43cf4;
 extern Base* DAT_00b43d9c;
 extern Base* DAT_00b43d1c;
 struct Zone {
-    void* vt; char p4[4]; char inited; char p9[3]; int* mC; char p10[0x28]; float m38; char p3c[0x18];
+    void* vt; char pad_u1[4]; char inited; char pad_u2[3]; int* mC; char pad_0x10[0x28]; float m38; char pad_0x3c[0x18];
     Base* m54; Base* m58; City* m5c; Terr* m60; Base* m64; Base* m68; Base* m6c;
     void InitZoneEffects();
     bool Init();

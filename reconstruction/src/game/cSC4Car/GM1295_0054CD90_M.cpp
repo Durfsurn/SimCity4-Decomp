@@ -12,7 +12,7 @@ struct cSC4ModelRegEffects { cSC4ModelRegEffects(); char d[4]; };
 struct CarProc { int n; cS3DModelProcessor p; CarProc() : n(0) {} };
 struct CarFx { int e; cSC4ModelRegEffects fx; CarFx() : e(0) {} };
 struct cSC4Car : cSC4Vehicle {
-    CarProc p2b8; CarProc p2fc; char pad340[0x18]; char f358, f359; int f35c, f360; CarFx fx364;
+    CarProc p2b8; CarProc p2fc; char pad_0xad340[0x18]; char f358, f359; int f35c, f360; CarFx fx364;
     cSC4Car();
     virtual void v0(); virtual void v4(); virtual void v8(); virtual void vc(); virtual void v20(); virtual void v38();
 };

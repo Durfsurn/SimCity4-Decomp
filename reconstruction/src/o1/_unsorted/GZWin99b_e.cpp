@@ -13,7 +13,7 @@ public:
 
 struct WinList
 {
-	char pad[0x74];
+	char pad_0xad[0x74];
 	std::list<cIGZWinL *> children;
 	bool f9977F2(cIGZWinL *w);
 };

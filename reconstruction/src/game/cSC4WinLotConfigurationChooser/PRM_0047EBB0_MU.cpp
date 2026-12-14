@@ -183,10 +183,10 @@ struct Lst_0047EBB0 {
     V16 V1 V1 virtual void Sort(int, int, int, int);
 };
 struct Win {
-    char p0[0x12c];
+    char pad_u1[0x12c];
     Lst_0047EBB0* m12c;
     Src_0047EBB0* m130;
-    char p1[0x18];
+    char pad_u2[0x18];
     int m14c, m150;
     void F();
 };

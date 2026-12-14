@@ -1,5 +1,5 @@
 struct G170Q_A_0057F6C0 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual void a5(); virtual void a6(); virtual void a7(); virtual void a8(); virtual void a9(); virtual void a10(); virtual void a11(); virtual void a12(); virtual void a13(); virtual void Set(int v); };
-struct G170Q_B_0057F6C0 { virtual void b0(); virtual void b1(); virtual void b2(); virtual void b3(); virtual void b4(); virtual void b5(); virtual void b6(); virtual void b7(); virtual void Cmd(int v); };
+struct G170Q_B_0057F6C0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void Cmd(int v); };
 struct G170Q_Obj_0057F6C0 { virtual void o0(); virtual void o1(); virtual void Release(); virtual void o3(); virtual unsigned Type(); virtual void o5(); virtual void o6(); virtual void o7(); virtual void o8(); virtual void *Owner(); virtual void o10(); virtual void o11(); virtual void o12(); virtual void o13(); virtual int Val(); };
 struct G170Q_Msg_0057F6C0 { virtual bool QI(unsigned id, G170Q_Obj_0057F6C0 **out); };
 struct G170Q_T_0057F6C0 {

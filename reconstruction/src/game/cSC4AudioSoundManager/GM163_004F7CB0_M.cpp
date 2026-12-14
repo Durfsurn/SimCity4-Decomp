@@ -6,7 +6,7 @@ struct G163_Q_004F7CB0 {
     virtual bool Query(unsigned a, unsigned b, G163_R_004F7CB0 **out, unsigned c, int d, int e, int f);
 };
 struct G163_S_004F7CB0 {
-    char pad[0x5c];
+    char pad_0xad[0x5c];
     G163_Q_004F7CB0 *q;
     bool SetMasterVolume(unsigned vol);
 };

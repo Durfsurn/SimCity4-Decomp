@@ -209,13 +209,13 @@ public:
 class cSC4PropOccupantTerrainDecal_E4B0_005EE4B0 : public cSC4Occupant_E4B0_005EE4B0
 {
 public:
-    char p10[0x58 - 0x10];
+    char pad_0x10[0x58 - 0x10];
     AutoPtr_E4B0_005EE4B0<Blk_E4B0_005EE4B0> m58;
-    char p5c[0x6c - 0x5c];
+    char pad_0x5c[0x6c - 0x5c];
     int m6c;
-    char p70[0x78 - 0x70];
+    char pad_0x70[0x78 - 0x70];
     int m78;
-    char p7c[0x99 - 0x7c];
+    char pad_0x7c[0x99 - 0x7c];
     bool m99;
     bool m9a;
     char p9b;

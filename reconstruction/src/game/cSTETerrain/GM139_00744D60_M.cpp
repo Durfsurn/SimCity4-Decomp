@@ -1,7 +1,7 @@
-struct G139B_00744D60 { char pad[0x18]; char *base; };
+struct G139B_00744D60 { char pad_0xad[0x18]; char *base; };
 struct G139R_00744D60 { int x0, y0, x1, y1; };
 struct G139V_00744D60 {
-    char pad[0x24]; G139B_00744D60 *f24; char pad2[0x38 - 0x28]; int stride; char pad3[0xe0 - 0x3c]; char *fe0;
+    char pad_0xad[0x24]; G139B_00744D60 *f24; char pad_0x28[0x38 - 0x28]; int stride; char pad_0x3c[0xe0 - 0x3c]; char *fe0;
     void F00744D60(G139R_00744D60 *r);
 };
 #pragma code_seg(".text$00744D60")

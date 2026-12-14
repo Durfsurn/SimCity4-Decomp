@@ -1,7 +1,7 @@
 //@@block 0075D680
 __forceinline int QFloor_0075D680(float f) { float t = (f - 0.5f) + 12582912.0f; int i = *(int*)&t - 0x4b400000; int c = i + 1; if (f == (float)c) i = c; return i; }
 __forceinline int QCeil_0075D680(float f) { float t = (0.5f + f) + 12582912.0f; int i = *(int*)&t - 0x4b400000; int c = i - 1; if (f == (float)c) i = c; return i; }
-struct QObj_0075D680 { char pad[0x24]; char* cam; };
+struct QObj_0075D680 { char pad_0xad[0x24]; char* cam; };
 #pragma code_seg(".text$0075D680")
 void __stdcall GetViewLoadRect_0075D680_0075D680(QObj_0075D680* o, int* out)
 {

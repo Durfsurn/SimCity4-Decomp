@@ -46,7 +46,7 @@ struct PathItem_005096B0
     int m0;
     int id;
     PathRoute_005096B0 *route;
-    char pad[0x24 - 0xc];
+    char pad_0xc[0x24 - 0xc];
     PathSeg_005096B0 *seg;
 };
 class PathFinder_005096B0

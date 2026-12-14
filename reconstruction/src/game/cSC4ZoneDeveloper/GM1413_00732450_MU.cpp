@@ -419,7 +419,7 @@ struct ZOcc_00732450 {
     Z4 Z4 Z1 Z1 virtual void GetCell(ZCell_00732450*);
 };
 struct ZDev_00732450 {
-    char p0[0x44];
+    char pad_u1[0x44];
     ZTool_00732450* m44;
     ZTool_00732450* m48;
     ZNet_00732450* GetNet_00732450(int, int, int);

@@ -107,7 +107,7 @@ class cItemB : public cHtmlItem
 {
 public:
 	virtual int HitTest(cHtmlItem **hit, int x, int y);   // 0x9085E0
-	char pad[0x30];
+	char pad_0xad[0x30];
 	sRectF90 *rb, *re;
 };
 #pragma code_seg(".text$009085E0")

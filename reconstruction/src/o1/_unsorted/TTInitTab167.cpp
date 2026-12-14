@@ -95,9 +95,9 @@ void HA6D837();
 
 struct Ctx
 {
-	char pad[0x8c];
+	char pad_0xad[0x8c];
 	Fn *tab;
-	char pad2[0x30];
+	char pad_0xad2[0x30];
 	int *p0;
 	short *p1;
 };

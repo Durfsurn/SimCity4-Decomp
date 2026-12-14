@@ -4,7 +4,7 @@ void __cdecl F_0081da90_0081DC60(int *s);
 struct G1338S_81DC_0081DC60 {
     int vt;
     bool f4;
-    char pad[0x18 - 5];
+    char pad_0x5[0x18 - 5];
     int s0;
     int s1;
     bool D();

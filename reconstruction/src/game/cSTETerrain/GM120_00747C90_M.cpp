@@ -2,7 +2,7 @@ struct G120It_00747C90 { float *node; };
 struct G120Map_00747C90 { void *head; void find_00497520(G120It_00747C90 *out, const unsigned *k); };
 extern char DAT_00b4bd58[];
 struct G120_00747C90 {
-    char pad[0xbc];
+    char pad_0xad[0xbc];
     int idx;
     long long M(unsigned key);
 };

@@ -20,14 +20,14 @@ struct AppCmd_00451C30 {
     V16 virtual const char* Arg(int i);
     const char* operator[](int i) { return Arg(i); }
     int argc();
-    char pad[0x38];
+    char pad_0xad[0x38];
 };
 struct AppMsg_00451C30 {
     V1 virtual void AddRef(); virtual void Release(); V1 V1
     virtual void SetType(unsigned); V4 V1 virtual void SetX(int);
     AppMsg_00451C30();
     void* operator new(unsigned n);
-    char pad[0x28];
+    char pad_0xad[0x28];
 };
 struct AppRef_00451C30 {
     AppMsg_00451C30* p;
@@ -35,14 +35,14 @@ struct AppRef_00451C30 {
     operator AppMsg_00451C30*() const { return p; }
 };
 struct AppSrv_00451C30 { V4 virtual void Post(AppMsg_00451C30*, int); };
-struct AppWatcher_00451C30 { char pad[0x2c]; bool GetWatchedDirectory(AppStr_00451C30&); };
+struct AppWatcher_00451C30 { char pad_0xad[0x2c]; bool GetWatchedDirectory(AppStr_00451C30&); };
 struct AppSub_00451C30 { V4 V4 V1 V1 virtual void A(int, int); V4 V1 V1 V1 virtual void B(bool); };
 extern AppSrv_00451C30* DAT_00b43ccc_00451C30;
 extern "C" bool FUN_00418a40_00451C30(const StrBase_00451C30&, const char*);
 extern "C" void FUN_005fa520_00451C30(const char*, void*);
 struct cSC4App_00451C30 {
-    char pad0[0xc]; AppSub_00451C30 sub; char pad10[0x1e8 - 0x10]; char m1e8[0x5d0 - 0x1e8];
-    bool b5d0; char pad5d1[3]; AppWatcher_00451C30 w1; AppWatcher_00451C30 w2;
+    char pad_0xad0[0xc]; AppSub_00451C30 sub; char pad_0x10[0x1e8 - 0x10]; char m1e8[0x5d0 - 0x1e8];
+    bool b5d0; char pad_0xad5d1[3]; AppWatcher_00451C30 w1; AppWatcher_00451C30 w2;
     int AddCodePlugins_00451C30(AppStr_00451C30&);
     bool DoMessage(int* m);
 };

@@ -19,7 +19,7 @@ struct City879_00430360 { V64 V16 V1 virtual Rng879_00430360* f81(); };
 struct Ptr879_00430360 { Snd879_00430360* p; unsigned char Dtor(); };
 FW879_00430360* __stdcall FUN_008793ec_00430360();
 extern City879_00430360* g879_city_00430360;
-struct Balloon879_00430360 { char pad[0x14]; W879_00430360* x14; X879_00430360* x18; char pad2[0x55 - 0x1c]; char x55; void Start(); };
+struct Balloon879_00430360 { char pad_0xad[0x14]; W879_00430360* x14; X879_00430360* x18; char pad_0x1c[0x55 - 0x1c]; char x55; void Start(); };
 #pragma code_seg(".text$00430360")
 void Balloon879_00430360::Start()
 {

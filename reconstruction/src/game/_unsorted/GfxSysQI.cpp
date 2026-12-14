@@ -1,7 +1,6 @@
 // f13: batch h, /O2 part (0x992150 ...): gfx-system QI users.
 typedef unsigned int uint32_t;
 typedef unsigned char uint8_t;
-#define FLD(t, o) (*(t *)((char *)this + (o)))
 
 template <int N> struct Idx {};
 template <int N> struct Fill : Fill<N - 1> { virtual void f(Idx<N>) = 0; };
@@ -44,7 +43,7 @@ struct M : Fill<21>
 };
 
 struct Obj
-{
+{ char pad_0x0[0xc4]; M * f_0xc4; char pad_0xc8[0x8]; float f_0xd0; char pad_0xd4[0x1]; uint8_t f_0xd5; uint8_t f_0xd6; uint8_t f_0xd7; 
 	void fn992150();
 	void fn9921D0();
 };
@@ -56,15 +55,15 @@ void Obj::fn992150()
 	IPmPtr p;
 	if (RZGetGfxSys()->QI(0xc47b747c, (void **)&p))
 	{
-		if (FLD(uint8_t, 0xd5))
+		if (f_0xd5)
 		{
 			p.p->s12();
-			FLD(uint8_t, 0xd5) = 0;
+			f_0xd5 = 0;
 		}
-		if (FLD(uint8_t, 0xd7))
+		if (f_0xd7)
 		{
 			p.p->s16();
-			FLD(uint8_t, 0xd7) = 0;
+			f_0xd7 = 0;
 		}
 	}
 }
@@ -73,23 +72,23 @@ void Obj::fn992150()
 void Obj::fn9921D0()
 {
 	IPmPtr p;
-	FLD(uint8_t, 0xd6) = 1;
+	f_0xd6 = 1;
 	if (RZGetGfxSys()->QI(0xc47b747c, (void **)&p))
 	{
 		p.p->s12();
 		bool b = p.p->s19();
-		FLD(uint8_t, 0xd6) = b;
+		f_0xd6 = b;
 		if (!b)
-			FLD(float, 0xd0) = p.p->s20();
+			f_0xd0 = p.p->s20();
 	}
-	M *m = FLD(M *, 0xc4);
+	M *m = f_0xc4;
 	m->s45(4);
-	FLD(M *, 0xc4)->s44(0);
-	FLD(M *, 0xc4)->s22(4, 0.5f);
-	FLD(M *, 0xc4)->s45(5);
-	FLD(M *, 0xc4)->s45(1);
-	FLD(M *, 0xc4)->s21(4, 5);
-	FLD(M *, 0xc4)->s40(0);
-	FLD(M *, 0xc4)->s42();
+	f_0xc4->s44(0);
+	f_0xc4->s22(4, 0.5f);
+	f_0xc4->s45(5);
+	f_0xc4->s45(1);
+	f_0xc4->s21(4, 5);
+	f_0xc4->s40(0);
+	f_0xc4->s42();
 }
 #pragma code_seg()

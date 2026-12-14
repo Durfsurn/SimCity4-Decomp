@@ -1,11 +1,11 @@
 struct G128I_0057CF90 { virtual bool QI(unsigned iid, void **out); };
-struct G128R_0057CF90 { virtual void v0(); virtual void AddRef(); virtual void Release(); };
+struct G128R_0057CF90 { virtual void vfn_0x0(); virtual void AddRef(); virtual void Release(); };
 struct G128D_0057CF90 : G128R_0057CF90 {
   char pad[4];
   bool Init_0057C880(void *x);
   G128D_0057CF90 *Ctor_0057CED0();
 };
-struct G128S_0057CF90 { int pad; char p2[4]; int a; };
+struct G128S_0057CF90 { int pad; char pad_u1[4]; int a; };
 void *__cdecl Alloc_005E55E0(unsigned n);
 struct G128M_0057CF90 {
   void *Create(G128I_0057CF90 *src);

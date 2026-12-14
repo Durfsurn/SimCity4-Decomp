@@ -43,7 +43,7 @@ struct cSC4AudioAEMSEventSystem_00a93284_VT {        // vtable 00a93284, 4 slots
 // ---- end generated types ----
 //@@block 004E1EA0
 #include <vector>
-struct Obj { virtual void s0(); virtual void AddRef(); virtual void Release(); };
+struct Obj { virtual void vfn_0x0(); virtual void AddRef(); virtual void Release(); };
 struct Key { unsigned a, b, c; };
 struct Res : Obj { virtual void s3(); virtual void s4(); virtual void s5(); virtual void s6(); virtual Obj* Props(); };
 struct Mgr : Obj { virtual char Get(Key*, unsigned, void*, int, int); };
@@ -70,7 +70,7 @@ __forceinline int* copy_(int* first, int* last, int* dest)
     return (int*)((char*)dest + n);
 }
 struct Sys {
-    char p0[0x110]; unsigned a; int b; int c; Curve curve; char p1[0x144 - 0x11c - sizeof(Curve)]; IVec vec;
+    char pad_u1[0x110]; unsigned a; int b; int c; Curve curve; char pad_u2[0x144 - 0x11c - sizeof(Curve)]; IVec vec;
     bool f();
 };
 #pragma code_seg(".text$004E1EA0")

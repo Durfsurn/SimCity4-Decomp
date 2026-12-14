@@ -11,10 +11,10 @@ struct B6E9 {
 };
 struct C6E9 {
     void *vt0, *vt4, *vt8;
-    char pad0c[0x44 - 0x0c];
+    char pad_0xc[0x44 - 0x0c];
     L6E9 list44;
     B6E9 buf48;
-    char pad4c[0x54 - 0x4c];
+    char pad_0x4c[0x54 - 0x4c];
     B6E9 buf54;
     C6E9 *Dtor_006E9F00(unsigned char flags);
 };

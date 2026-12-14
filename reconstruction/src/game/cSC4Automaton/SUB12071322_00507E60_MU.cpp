@@ -24,11 +24,11 @@ extern Mgr7E_00507E60* g_mgr7E_00507E60;   // 0xB43DD0
 struct Obj7E_00507E60 {
     virtual void o0_00507E60();
     Sub7E_00507E60 sub;
-    char pad8[0x2b];
+    char pad_0xad8[0x2b];
     unsigned char flags;
-    char pad34[0x110 - 0x34];
+    char pad_0x34[0x110 - 0x34];
     std::vector<Elem7E_00507E60*> elems;
-    char pad11c[0x170 - 0x11c];
+    char pad_0x11c[0x170 - 0x11c];
     char f170[4];
     bool SetShown(unsigned char show);
 };

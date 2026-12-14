@@ -16,7 +16,7 @@ struct G185S_0043D520 {
 };
 extern G185S_0043D520 *DAT_00b43dc4;
 struct G185_0043D520 {
-    char pad[0x2b8];
+    char pad_0xad[0x2b8];
     bool M();
 };
 #pragma code_seg(".text$0043D520")

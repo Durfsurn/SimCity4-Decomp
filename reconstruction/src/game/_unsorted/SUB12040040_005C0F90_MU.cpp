@@ -14,9 +14,9 @@ public:
     virtual ~ZRS_005C0F90_005C0F90() {}
     unsigned refCount;
 };
-struct Ctl_005C0F90 { bool m0; char p0[0xb]; bool m0c; char p1[0xb]; void* h18; void* h1c; };
+struct Ctl_005C0F90 { bool m0; char pad_u1[0xb]; bool m0c; char pad_u2[0xb]; void* h18; void* h1c; };
 struct Pipe_005C0F90 {
-    char p0[0x14]; unsigned m14; unsigned m18; char p1[0xc]; Ctl_005C0F90* m28;
+    char pad_u3[0x14]; unsigned m14; unsigned m18; char pad_u4[0xc]; Ctl_005C0F90* m28;
     void Pump();
 };
 extern "C" {

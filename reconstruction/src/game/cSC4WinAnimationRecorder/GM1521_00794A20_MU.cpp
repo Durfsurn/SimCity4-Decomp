@@ -155,8 +155,8 @@ struct cSC4WinAnimationRecorder_VT_00794A20 {        // vtable 00ab6010, 151 slo
 };
 // ---- end generated types ----
 #include <vector>
-struct O79_00794A20 { virtual void v0_00794A20(); virtual void v1_00794A20(); virtual void Release(); };
-struct C79_00794A20 { char pad[0x1e4]; std::vector<O79_00794A20*> bm; bool F(); };
+struct O79_00794A20 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
+struct C79_00794A20 { char pad_0xad[0x1e4]; std::vector<O79_00794A20*> bm; bool F(); };
 #pragma code_seg(".text$00794A20")
 bool C79_00794A20::F()
 {

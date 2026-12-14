@@ -4,7 +4,7 @@
 #include <set>
 struct L419_00419EB0 : std::less<unsigned int> {};
 struct G_C_00419EB0_00419EB0 {
-    char pad[0x68];
+    char pad_0xad[0x68];
     std::map<unsigned int, std::set<unsigned int>, L419_00419EB0 > m;
     bool F(unsigned k1, unsigned k2);
 };

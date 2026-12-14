@@ -14,7 +14,7 @@ struct G122I_007E5840 {
 	virtual bool Pick(int a, int b, int *c, int d, int e);
 };
 struct G122_007E5840 {
-	char pad[0xf4]; G122I_007E5840 *tgt;
+	char pad_0xad[0xf4]; G122I_007E5840 *tgt;
 	bool Pick(int a, int b, int *c, int d);
 };
 #pragma code_seg(".text$007E5840")

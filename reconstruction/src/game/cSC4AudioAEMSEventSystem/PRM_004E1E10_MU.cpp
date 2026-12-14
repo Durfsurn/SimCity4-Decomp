@@ -1,6 +1,6 @@
 //@@block 004E1E10
 struct K15_004E1E10 { int a; unsigned b; unsigned c; };
-struct Sys15_004E1E10 { char pad[0x26]; int* vb; int* ve; void StopAll(); bool Load(K15_004E1E10* k); };
+struct Sys15_004E1E10 { char pad_0xad[0x26]; int* vb; int* ve; void StopAll(); bool Load(K15_004E1E10* k); };
 bool __cdecl FUN_005fd480_004E1E10(int a, int b, unsigned* v);
 struct Sub15_004E1E10 { void F(int a, int b); };
 #pragma code_seg(".text$004E1E10")

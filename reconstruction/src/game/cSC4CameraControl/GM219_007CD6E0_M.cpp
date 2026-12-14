@@ -26,9 +26,9 @@ void *__cdecl G219Heap_009133da(int n);
 struct G219H_007CD6E0 { void Fn_007f83f0(void *t); };
 extern G219H_007CD6E0 *DAT_00b43dd8;
 struct G219W_007CD6E0 {
-    char pad0[0xc - 0]; void *p0c; char pad1[0xf0 - 0x10]; float mag;
-    char pad2[0x100 - 0xf4]; int c100[4]; int c110[4];
-    char pad3[0x14c - 0x120]; int a14c, a150;
+    char pad_0x0[0xc - 0]; void *p0c; char pad_0x10[0xf0 - 0x10]; float mag;
+    char pad_0xf4[0x100 - 0xf4]; int c100[4]; int c110[4];
+    char pad_0x120[0x14c - 0x120]; int a14c, a150;
     void A_007cbe40(); void B_007cc290(); void C_007ccc60();
     void F(float f);
 };

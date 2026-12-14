@@ -38,11 +38,11 @@ class cGZCanvasW32Key
 public:
 	void OnKeyDown(HWND hwnd, uint32_t vk, int repeat, uint32_t flags);
 	void OnKeyUp(HWND hwnd, uint32_t vk, int repeat, uint32_t flags);
-	char pad[0x60];
+	char pad_0xad[0x60];
 	int inputDisabled;   // +0x60
-	char pad64[0xa0 - 0x64];
+	char pad_0x64[0xa0 - 0x64];
 	cKeyEventQueue *queue;   // +0xa0
-	char padA4[8];
+	char pad_0xada4[8];
 	cKeyEventFactory *factory;   // +0xac
 };
 

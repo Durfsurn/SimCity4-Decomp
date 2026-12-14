@@ -27,18 +27,18 @@ struct Vec6FE_006FE840 {
 };
 struct C6FE840_006FE840 {
     void *vt0; void *vt4; void *vt8;
-    char p0c[0x58 - 0x0c];
+    char pad_0xc[0x58 - 0x0c];
     Buf6FE_006FE840 m58;
     Buf6FE_006FE840 m64;
-    char p70[0xe8 - 0x70];
+    char pad_0x70[0xe8 - 0x70];
     Buf6FE16_006FE840 me8;
     Buf6FE16_006FE840 mf8;
     Buf6FE16_006FE840 m108;
-    char p118[0x148 - 0x118];
+    char pad_0x118[0x148 - 0x118];
     Buf6FE16_006FE840 m148;
     Buf6FE16_006FE840 m158;
     Buf6FE16_006FE840 m168;
-    char p178[0x194 - 0x178];
+    char pad_0x178[0x194 - 0x178];
     List6FE_006FE840 m194;
     List6FE_006FE840 m198;
     Ref6FE_006FE840 m19c;
@@ -47,12 +47,12 @@ struct C6FE840_006FE840 {
     Vec6FE_006FE840 m1a8;
     Vec6FE_006FE840 m1b4;
     Ref6FE_006FE840 m1c0;
-    char p1c4[0x264 - 0x1c4];
+    char pad_0x1c4[0x264 - 0x1c4];
     Buf6FE16_006FE840 arr[9];
-    char p2f4[8];
+    char pad_0x2f4[8];
     Buf6FE_006FE840 m2fc;
     Buf6FE_006FE840 m308;
-    char p314[0x390 - 0x314];
+    char pad_0x314[0x390 - 0x314];
     Buf6FE16_006FE840 m390;
     Buf6FE16_006FE840 m3a0;
     Buf6FE16_006FE840 m3b0;

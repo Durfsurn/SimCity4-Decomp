@@ -7,10 +7,10 @@ namespace nSGLDX7
 
 struct sDevStateEntry
 {
-	char pad00[0xC];
+	char pad_0xad00[0xC];
 	uint32_t field0C;    // +0x0C
 	uint32_t field10;    // +0x10
-	char pad14[0x1C];
+	char pad_0xad14[0x1C];
 };
 
 class cDevState
@@ -24,7 +24,7 @@ public:
 	uint32_t GetField10(uint32_t index); // 0x00889780
 	uint32_t GetField0C(uint32_t index); // 0x008897A0
 private:
-	char pad04[0x2C];
+	char pad_0xad04[0x2C];
 	uint32_t unknown30;                  // +0x30
 	sDevStateEntry *entries;             // +0x34
 };

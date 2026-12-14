@@ -50,8 +50,8 @@ struct Xf833e_00535970 {
 struct HELI_DATA833d_00535970 {
     int m0[4]; int m10_00535970, m14_00535970, m18_00535970, m1c_00535970;
     Xf833d_00535970 a; Xf833e_00535970 b;
-    char pad90[0x40]; Vec3_833d_00535970 vd0; char paddc[8]; Vec3_833d_00535970 ve4; Vec3_833d_00535970 vf0;
-    char padfc[0x5c]; Vec3_833d_00535970 v158; char pad164[0x1c]; Vec3_833d_00535970 v180, v18c, v198;
+    char pad_0xad90[0x40]; Vec3_833d_00535970 vd0; char pad_0xaddc[8]; Vec3_833d_00535970 ve4; Vec3_833d_00535970 vf0;
+    char pad_0xadfc[0x5c]; Vec3_833d_00535970 v158; char pad_0xad164[0x1c]; Vec3_833d_00535970 v180, v18c, v198;
     HELI_DATA833d_00535970();
 };
 #pragma code_seg(".text$00535970")

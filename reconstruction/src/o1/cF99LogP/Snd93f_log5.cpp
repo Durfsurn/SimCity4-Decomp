@@ -32,11 +32,11 @@ struct cF99LogP
 	void Log3(u32 a, u32 b, const char *msg);             // 0x00934A6E (bound by address)
 	bool Shutdown();                                      // 0x00935228 (slot 9)
 
-	unsigned char pad[0x28];
+	unsigned char pad_0xad[0x28];
 	cF99ListB list28;
-	unsigned char pad2c[0x3C - 0x2C];
+	unsigned char pad_0x2c[0x3C - 0x2C];
 	bool inited;                                          // +0x3C
-	unsigned char pad3d[3];
+	unsigned char pad_0xad3d[3];
 	cF99StrSet *set40;
 	cF99StrSet *set44;
 	unsigned char lockObj[8];                             // +0x48

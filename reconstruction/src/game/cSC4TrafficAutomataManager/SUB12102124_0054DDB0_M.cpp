@@ -16,7 +16,7 @@ struct TS_0054DDB0 {
     V16(a) V16(b) V16(c) V16(d) V16(e) V4(f) virtual void g0(); virtual void g1(); virtual void g2();
     virtual float GetScale(cIOcc* occ, unsigned type);   // +0x15c
     virtual void GetMatrixOther(cIOcc* occ, unsigned a, float b, float* out);   // +0x160
-    char pad[0xa88 - 4];
+    char pad_0x4[0xa88 - 4];
     cHeightSource* heights;   // +0xa88
     int pad2;
     int defaultKind;          // +0xa90

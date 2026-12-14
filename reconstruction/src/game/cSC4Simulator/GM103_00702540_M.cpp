@@ -9,9 +9,9 @@ struct G103T_00702540 {
 	virtual void s7();
 	virtual void s8();
 	virtual void V24();
-	char pad[0x38 - 4];
+	char pad_0x4[0x38 - 4];
 	int pauseCount;
-	char pad2[0x44 - 0x3c];
+	char pad_0x3c[0x44 - 0x3c];
 	char flag;
 	void Send_007020E0(unsigned msg, int a, int b, int c);
 	void EmergencyPause();

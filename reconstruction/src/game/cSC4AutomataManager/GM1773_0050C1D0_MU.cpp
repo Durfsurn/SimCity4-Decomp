@@ -2,19 +2,19 @@
 // cSC4AutomataManager::ChooseExemplarByCrimeType (rewrite)
 #include <vector>
 #include <map>
-struct AutoInfo50C_0050C1D0 { char pad0[0xc]; unsigned int flags; char pad10[0x28]; int crimeType; char pad3c[0x30]; };
+struct AutoInfo50C_0050C1D0 { char pad_0xad0[0xc]; unsigned int flags; char pad_0xad10[0x28]; int crimeType; char pad_0xad3c[0x30]; };
 struct Rnd50C_0050C1D0 { unsigned int RandomUint32Uniform(unsigned int); };
 typedef std::vector<unsigned int> IdVec50C_0050C1D0;
 typedef std::map<unsigned int, IdVec50C_0050C1D0> IdMap50C_0050C1D0;
 class AutoMgr50C_0050C1D0 {
 public:
-    char pad0[0x50];
+    char pad_0xad0[0x50];
     Rnd50C_0050C1D0 rnd;
-    char pad54[0xa18 - 0x54];
+    char pad_0x54[0xa18 - 0x54];
     AutoInfo50C_0050C1D0* infos;
-    char pada1c[0xa24 - 0xa1c];
+    char pad_0xa1c[0xa24 - 0xa1c];
     IdMap50C_0050C1D0 byType;
-    char pada30[0xa44 - 0xa30];
+    char pad_0xa30[0xa44 - 0xa30];
     unsigned int defaultType;
     AutoInfo50C_0050C1D0* ChooseExemplarByCrimeType(unsigned int type, int crimeType, int bit);
 };

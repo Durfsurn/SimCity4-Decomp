@@ -35,7 +35,7 @@ static __declspec(noinline) void FUN_0067c380_0067C380(int a, S67_0067C380* s, i
 struct O67_0067C380 { V1 virtual void AddRef(); virtual void Release(); };
 struct W67_0067C380 {
     V4 V4 V1 V1 V1 virtual void Fill(S67_0067C380*); V1 V1 V1 virtual void Changed(int);
-    char pad4[0x2c];
+    char pad_0xad4[0x2c];
     O67_0067C380* m30;
     void Set(O67_0067C380* o, bool notify);
 };
@@ -63,7 +63,7 @@ void W67_0067C380::Set(O67_0067C380* o, bool notify)
 #pragma code_seg()
 struct W67_0067C510 {
     V4 V4 V1 V1 V1 virtual void Fill(S67_0067C380*); V1 V1 V1 virtual void Changed(int);
-    char pad4[0x2c];
+    char pad_0xad4[0x2c];
     O67_0067C380* m30;
     void SetCohort(O67_0067C380* o, bool notify);
 };

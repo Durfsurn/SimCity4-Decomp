@@ -22,7 +22,7 @@ struct G200I_00625580 {
     }
 };
 struct G200_00625580 {
-    char pad[0x1f0]; G200S_00625580 *sub; char pad2[0x228 - 0x1f4]; G200T_00625580 tree;
+    char pad_0xad[0x1f0]; G200S_00625580 *sub; char pad_0x1f4[0x228 - 0x1f4]; G200T_00625580 tree;
     void Clear();
 };
 #pragma code_seg(".text$00625580")

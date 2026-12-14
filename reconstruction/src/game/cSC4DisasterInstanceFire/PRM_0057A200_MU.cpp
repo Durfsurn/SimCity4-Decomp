@@ -24,7 +24,7 @@ struct Base_A200_0057A200 { virtual void v0_0057A200(); int pad[2]; };
 struct cSC4DisasterInstanceFire_0057A200 : Base_A200_0057A200, Listener_A200_0057A200 {
     char pad[0xe0 - 0x10];
     std::list<AutoRef_A200_0057A200<cSC4Fire_A200_0057A200> > fires;
-    char pad2[0xf0 - 0xe4];
+    char pad_0xe4[0xf0 - 0xe4];
     std::set<unsigned long> cells;
     void SendIgnitionMessage_0057A200(IFire_A200_0057A200 *, bool);
     bool KillAllFires();

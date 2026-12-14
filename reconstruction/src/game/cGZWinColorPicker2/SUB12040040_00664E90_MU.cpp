@@ -3,9 +3,9 @@ extern "C" double floor(double);
 #pragma intrinsic(floor)
 struct R4_00664E90 { int t, l, r, b; int W() const { return b - l; } int H() const { return r - t; } };
 struct G174_CP_00664E90_00664E90 {
-    char pad0[0xa8];
+    char pad_0xad0[0xa8];
     R4_00664E90 rc;
-    char pad1[0xf4 - 0xb8];
+    char pad_0xb8[0xf4 - 0xb8];
     float f4, f8, fc, f100;
     int i104, i108, i10c, i110;
     void F();

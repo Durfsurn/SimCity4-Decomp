@@ -10,10 +10,10 @@ extern G153Srv_0048A5E0 *DAT_00b43ccc;
 struct G153_0048A5E0;
 void __cdecl F0048a540_153(G153_0048A5E0 *t);
 struct G153_0048A5E0 {
-    char pad[4];
+    char pad_0xad[4];
     char sub4[8];
     char f0c;
-    char pad2[7];
+    char pad_0xad2[7];
     G153I_0048A5E0 *f14;
     G153I_0048A5E0 *f18;
     G153I_0048A5E0 *f1c;

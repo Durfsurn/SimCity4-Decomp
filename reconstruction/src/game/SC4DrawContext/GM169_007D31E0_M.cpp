@@ -4,8 +4,8 @@ struct G169B_007D31E0 { virtual void v0(); virtual void v1(); virtual void v2();
 struct G169V_007D31E0 { float x, y, z; };
 extern float DAT_00b4e324;
 struct G169_007D31E0 {
-    char pad[0x30]; G169B_007D31E0 *b30; char pad1[0x44 - 0x34]; G169A_007D31E0 *a44; char pad2[0x94 - 0x48];
-    float c94, c98, c9c; char pad3[0x1f8 - 0xa0]; char f1f8;
+    char pad_0xad[0x30]; G169B_007D31E0 *b30; char pad_0x34[0x44 - 0x34]; G169A_007D31E0 *a44; char pad_0x48[0x94 - 0x48];
+    float c94, c98, c9c; char pad_0xa0[0x1f8 - 0xa0]; char f1f8;
     void F(int idx, G169V_007D31E0 *mul);
 };
 #pragma code_seg(".text$007D31E0")

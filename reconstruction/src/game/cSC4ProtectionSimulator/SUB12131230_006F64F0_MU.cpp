@@ -17,7 +17,7 @@ inline It_6F64_006F64F0 find_6F64_006F64F0(It_6F64_006F64F0 f, It_6F64_006F64F0 
 struct L_6F64_006F64F0 { N_6F64_006F64F0 *head; It_6F64_006F64F0 begin() { return It_6F64_006F64F0(head->next); } It_6F64_006F64F0 end() { return It_6F64_006F64F0(head); } It_6F64_006F64F0 erase(It_6F64_006F64F0); };
 struct cSC4ProtectionSimulator_64F0_006F64F0 {
     V4 V4 V1 V1 V1 V1 V1 V1 virtual void GetPos_006F64F0(cISC4Occupant_64F0_006F64F0 *, Vec_6F64_006F64F0 *);
-    char p4[0x6c - 4]; MG_6F64_006F64F0 *mg; char p70[0x80 - 0x70]; L_6F64_006F64F0 lst; char p84[0xa8 - 0x84]; int a8;
+    char pad_0x4[0x6c - 4]; MG_6F64_006F64F0 *mg; char pad_0x70[0x80 - 0x70]; L_6F64_006F64F0 lst; char pad_0x84[0xa8 - 0x84]; int a8;
     void UpdateBothGridsByPosition_006F64F0(float, float, float);
     void DoOccupantRemoved(cISC4Occupant_64F0_006F64F0 *o);
 };

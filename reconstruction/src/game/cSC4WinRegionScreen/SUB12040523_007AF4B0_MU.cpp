@@ -42,12 +42,12 @@ struct App_7AF4B0_007AF4B0 {
     virtual Region_7AF4B0_007AF4B0 *GetRegion();
 };
 extern App_7AF4B0_007AF4B0 *g_app_7AF4B0_007AF4B0;
-struct Entry_7AF4B0_007AF4B0 { char p0[8]; int x; int y; char p10[8]; unsigned char sizeLog; char p19[0x80 - 0x19]; };
+struct Entry_7AF4B0_007AF4B0 { char pad_u1[8]; int x; int y; char pad_0x10[8]; unsigned char sizeLog; char pad_0x19[0x80 - 0x19]; };
 struct Screen_7AF4B0_007AF4B0 {
-    char p0[0x118];
+    char pad_u2[0x118];
     Entry_7AF4B0_007AF4B0 *entriesBegin;
     Entry_7AF4B0_007AF4B0 *entriesEnd;
-    char p120[0x1a4 - 0x120];
+    char pad_0x120[0x1a4 - 0x120];
     int regionId;
     CityRef_7AF4B0_007AF4B0 *LoadCity_007AF4B0(Entry_7AF4B0_007AF4B0 *e, int a);
     bool Launch_007AF4B0(CityRef_7AF4B0_007AF4B0 *c);

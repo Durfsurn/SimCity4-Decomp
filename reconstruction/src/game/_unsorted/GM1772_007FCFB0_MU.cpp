@@ -7,7 +7,7 @@ struct S_007FCFB0_007FCFB0 {
     D8_007FCFB0(a) D4_007FCFB0(b) D1_007FCFB0(c)
     virtual void v13_007FCFB0();
     virtual void v14_007FCFB0(float);
-    char pad[0x9c];
+    char pad_0xad[0x9c];
     float speed; float pos; bool p4; signed char dir; char loop;
     long F(float dt);
 };

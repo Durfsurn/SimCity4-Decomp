@@ -4,16 +4,16 @@ extern char DAT_00aa9450, PTR_PTR_00aa1f38, PTR_FUN_00aa9308, PTR_FUN_00aa9280, 
 struct G1180_Base61 { void Ctor61(int md); };
 struct G1180_Tunnel {
     void* vp0; void* vp4; void* vp8; void* vpc;
-    char p10[0x10];
+    char pad_0x10[0x10];
     void* vp20;
-    char p24[0x14];
+    char pad_0x24[0x14];
     void* vp38;
     int* vbp;
-    char p40[0x13c - 0x40];
+    char pad_0x40[0x13c - 0x40];
     unsigned f13c;
-    char p140[0x1d0 - 0x140];
+    char pad_0x140[0x1d0 - 0x140];
     int f1d0;
-    char p1d4[0x1dc - 0x1d4];
+    char pad_0x1d4[0x1dc - 0x1d4];
     void* f1dc;
     G1180_Tunnel* Ctor(int md);
 };

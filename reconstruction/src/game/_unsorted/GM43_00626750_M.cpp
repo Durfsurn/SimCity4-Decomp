@@ -1,5 +1,5 @@
 struct G43S3 { int a; void Cp(const G43S3 *o); };
-struct G43T3 { int a, b, c, d; char e; char pad[3]; int f, g, h, i, j, k, l, m, n, n2, n3; char o; char pad2[3]; G43S3 s; G43T3 *Assign(const G43T3 *p); };
+struct G43T3 { int a, b, c, d; char e; char pad_0xad[3]; int f, g, h, i, j, k, l, m, n, n2, n3; char o; char pad_0xad2[3]; G43S3 s; G43T3 *Assign(const G43T3 *p); };
 #pragma code_seg(".text$00626750")
 G43T3 *G43T3::Assign(const G43T3 *p)
 {

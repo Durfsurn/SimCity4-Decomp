@@ -188,7 +188,7 @@ extern undefined PTR_PTR_00a9e0e4_005759B0;
 extern unsigned G_b0a1a8_005759B0;
 struct Quake_59B0_005759B0
 {
-    char pad[0x24];
+    char pad_0xad[0x24];
     float strength;
     char p28[0x3c - 0x28];
     unsigned elapsed;

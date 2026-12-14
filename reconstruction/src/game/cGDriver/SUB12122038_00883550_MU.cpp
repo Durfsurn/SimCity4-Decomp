@@ -284,55 +284,55 @@ protected:
 	void SetRS_00883550(uint32_t state, uint32_t value) { long hr = dev->SetRenderState(state, value); if (hr) lastError = MapHR_00883550(hr); }
 	cTexMgr_00883550 * texMgr;   // +0xC
 	cDevState_00883550 * devState;   // +0x10
-	char pad14[0xD8];
+	char pad_0xad14[0xD8];
 	uint32_t caps;   // +0xEC
-	char padF0[0x10];
+	char pad_0xadf0[0x10];
 	sModeEntry_00883550 * videoModes;   // +0x100
-	char pad104[0xC];
+	char pad_0xad104[0xC];
 	uint32_t lastError;   // +0x110
 	uint32_t curStage;   // +0x114
 	uint32_t stageCount;   // +0x118
 	sStage_00883550 * stages;   // +0x11C
-	char pad120[0x8];
+	char pad_0xad120[0x8];
 	bool stagesDirty;   // +0x128
-	char pad129[0x3];
+	char pad_0xad129[0x3];
 	uint32_t unknown12C;   // +0x12C
 	bool flag130;   // +0x130
-	char pad131[0x3];
+	char pad_0xad131[0x3];
 	uint32_t pixelStoreAlign;   // +0x134
-	char pad138[0xC];
+	char pad_0xad138[0xC];
 	float matrix[16];   // +0x144
 	uint32_t clearColor;   // +0x184
 	float clearDepth;   // +0x188
 	uint32_t clearStencil;   // +0x18C
-	char pad190[0x20];
+	char pad_0xad190[0x20];
 	uint32_t vertexFormat;   // +0x1B0
 	uint32_t vertexStride;   // +0x1B4
 	uint32_t vertexFormatSize;   // +0x1B8
-	char pad1BC[0x4];
+	char pad_0xad1bc[0x4];
 	bool arraysDirty;   // +0x1C0
-	char pad1C1[0x3];
+	char pad_0xad1c1[0x3];
 	const void * vertexPointer;   // +0x1C4
 	uint32_t modeCount;   // +0x1C8
-	char pad1CC[0x8];
+	char pad_0xad1cc[0x8];
 	sGDMode mode;   // +0x1D4
 	uint32_t matrixMode;   // +0x208
-	char pad20C[0x4];
+	char pad_0xad20c[0x4];
 	void * ptr210;   // +0x210
-	char pad214[0x4];
+	char pad_0xad214[0x4];
 	IDirect3DDevice7_00883550 * dev;   // +0x218
 	IDirect3DDevice7_00883550 * dev21C;   // +0x21C
-	char pad220[0xC];
+	char pad_0xad220[0xC];
 	D3DVIEWPORT7_00883550 viewport;   // +0x22C
-	char pad244[0x11];
+	char pad_0xad244[0x11];
 	bool notReady;   // +0x255
 	bool initialised;   // +0x256
 	bool texturesEnabled;   // +0x257
-	char pad258[0x28];
+	char pad_0xad258[0x28];
 	D3DMATERIAL7_00883550 material;   // +0x280
-	char pad2C4[0xC];
+	char pad_0xad2c4[0xC];
 	bool lightingOn;   // +0x2D0
-	char pad2D1[0x1];
+	char pad_0xad2d1[0x1];
 	bool vertexColorAmbient;   // +0x2D2
 	bool vertexColorDiffuse;   // +0x2D3
 };

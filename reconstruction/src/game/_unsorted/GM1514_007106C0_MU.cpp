@@ -103,7 +103,7 @@ struct cISC4TrafficSimulator_VT_007106C0 {        // interface of cSC4TrafficSim
 //@@block 007106C0
 #include <vector>
 char FUN_005ff510_007106C0(void*, unsigned, void*);
-struct PP_7106_007106C0 { virtual void a0_007106C0(); virtual void a1_007106C0(); virtual void a2(); virtual void* F3(); };
+struct PP_7106_007106C0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void* vfn_0xc(); };
 struct E_7106_007106C0 { int a[3]; unsigned v[4]; };
 struct T_7106_007106C0 { char p[0x70]; std::vector<E_7106_007106C0> items; unsigned F(PP_7106_007106C0* p, int k); };
 #pragma code_seg(".text$007106C0")
@@ -112,7 +112,7 @@ unsigned T_7106_007106C0::F(PP_7106_007106C0* p, int k)
     if (k > 3)
         return 0;
     std::vector<unsigned long> ids;
-    if (!FUN_005ff510_007106C0(p->F3(), 0x2a4f9c74, &ids))
+    if (!FUN_005ff510_007106C0(p->vfn_0xc(), 0x2a4f9c74, &ids))
         return 0;
     unsigned best = 0;
     int n = ids.size();

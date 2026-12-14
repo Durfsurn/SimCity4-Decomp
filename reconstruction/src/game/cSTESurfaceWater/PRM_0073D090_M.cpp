@@ -5,10 +5,10 @@ struct G334L_0073D090 { int v; int a; G334S_0073D090 *b; unsigned short w;
   void Dtor_005D9D50(); };
 void __cdecl FUN_005da580(G334S_0073D090 *b, void *p);
 struct G334T_0073D090 {
-  char pad[0x14]; char *o14; char *p18;
+  char pad_0xad[0x14]; char *o14; char *p18;
   bool Fn_0073D090(unsigned s);
 };
-struct G334O_0073D090 { char pad[0x5c]; unsigned count; };
+struct G334O_0073D090 { char pad_0xad[0x5c]; unsigned count; };
 #pragma code_seg(".text$0073D090")
 bool G334T_0073D090::Fn_0073D090(unsigned s)
 {

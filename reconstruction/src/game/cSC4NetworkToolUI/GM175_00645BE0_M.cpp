@@ -12,7 +12,7 @@ struct G175_O_00645BE0 {
 	virtual void Get(G175_V_00645BE0 *v);
 };
 struct G175_T_00645BE0 {
-	char pad[0x14]; G175_O_00645BE0 *o;
+	char pad_0xad[0x14]; G175_O_00645BE0 *o;
 	unsigned F();
 };
 #pragma code_seg(".text$00645BE0")

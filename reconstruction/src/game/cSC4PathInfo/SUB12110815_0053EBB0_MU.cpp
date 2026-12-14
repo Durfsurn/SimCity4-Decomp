@@ -16,14 +16,14 @@ struct It__0053EBB0
     void operator++() { N__0053EBB0 *n = cur->next; cur = n ? n : skip(cur); }
 };
 struct H__0053EBB0 { void Begin_004B0390(It__0053EBB0 *); };
-struct CB__0053EBB0 { virtual void v00_0053EBB0(); virtual void v01_0053EBB0(); virtual void v02_0053EBB0(); virtual void v03_0053EBB0(); virtual void v04_0053EBB0(); virtual void v05_0053EBB0(); virtual void v06_0053EBB0(); virtual void v07_0053EBB0(); virtual void v08_0053EBB0(); virtual void v09_0053EBB0();
- virtual void v10_0053EBB0(); virtual void v11_0053EBB0(); virtual void v12_0053EBB0(); virtual void v13_0053EBB0(); virtual void v14_0053EBB0(); virtual void v15_0053EBB0(); virtual void v16_0053EBB0(); virtual void v17_0053EBB0(); virtual void v18_0053EBB0(); virtual void v19_0053EBB0();
- virtual void v20_0053EBB0(); virtual void v21_0053EBB0(); virtual void v22_0053EBB0(); virtual void v23_0053EBB0(); virtual void v24_0053EBB0(); virtual void v25_0053EBB0(); virtual void v26_0053EBB0(); virtual void v27_0053EBB0(); virtual void v28_0053EBB0(); virtual void v29_0053EBB0();
- virtual void v30_0053EBB0(); virtual void v31_0053EBB0(); virtual void v32_0053EBB0(); virtual void v33_0053EBB0(); virtual void v34_0053EBB0(); virtual void v35_0053EBB0(); virtual void v36_0053EBB0(); virtual void v37_0053EBB0(); virtual void v38_0053EBB0(); virtual void v39_0053EBB0();
- virtual void v40_0053EBB0(); virtual void v41_0053EBB0(); virtual void v42_0053EBB0(); virtual void v43_0053EBB0(); virtual void v44_0053EBB0(); virtual void v45_0053EBB0(); virtual void v46_0053EBB0(); virtual void v47_0053EBB0(); virtual void v48_0053EBB0(); virtual void v49_0053EBB0();
- virtual void v50_0053EBB0(); virtual void v51_0053EBB0(); virtual void v52_0053EBB0(); virtual void v53_0053EBB0();
+struct CB__0053EBB0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24();
+ virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44(); virtual void vfn_0x48(); virtual void vfn_0x4c();
+ virtual void vfn_0x50(); virtual void vfn_0x54(); virtual void vfn_0x58(); virtual void vfn_0x5c(); virtual void vfn_0x60(); virtual void vfn_0x64(); virtual void vfn_0x68(); virtual void vfn_0x6c(); virtual void vfn_0x70(); virtual void vfn_0x74();
+ virtual void vfn_0x78(); virtual void vfn_0x7c(); virtual void vfn_0x80(); virtual void vfn_0x84(); virtual void vfn_0x88(); virtual void vfn_0x8c(); virtual void vfn_0x90(); virtual void vfn_0x94(); virtual void vfn_0x98(); virtual void vfn_0x9c();
+ virtual void vfn_0xa0(); virtual void vfn_0xa4(); virtual void vfn_0xa8(); virtual void vfn_0xac(); virtual void vfn_0xb0(); virtual void vfn_0xb4(); virtual void vfn_0xb8(); virtual void vfn_0xbc(); virtual void vfn_0xc0(); virtual void vfn_0xc4();
+ virtual void vfn_0xc8(); virtual void vfn_0xcc(); virtual void vfn_0xd0(); virtual void vfn_0xd4();
  virtual void F(unsigned a, unsigned b, unsigned c); };
-struct M__0053EBB0 { char pad[0x1c]; H__0053EBB0 h; void Visit(CB__0053EBB0 *cb); };
+struct M__0053EBB0 { char pad_0xad[0x1c]; H__0053EBB0 h; void Visit(CB__0053EBB0 *cb); };
 #pragma code_seg(".text$0053EBB0")
 void M__0053EBB0::Visit(CB__0053EBB0 *cb)
 {

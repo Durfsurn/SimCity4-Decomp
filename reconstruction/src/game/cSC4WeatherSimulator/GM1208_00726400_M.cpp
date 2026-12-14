@@ -74,7 +74,7 @@ struct cIClimate { V16 V4 V1 virtual void GetRange(unsigned char *lo, unsigned c
 struct cIXw { V16 V16 V1 V1 V1 virtual cIClimate *Get(); };
 extern cIXw *DAT_00b43c94;
 struct cSC4WeatherSimulator {
-    char pad[0x2c]; int h; int w; char pad34[0xe8 - 0x34]; Row *rows; char padec[0x148 - 0xec]; cIRng rng;
+    char pad_0xad[0x2c]; int h; int w; char pad_0x34[0xe8 - 0x34]; Row *rows; char pad_0xec[0x148 - 0xec]; cIRng rng;
     void GenerateMoistureVariation();
 };
 #pragma code_seg(".text$00726400")

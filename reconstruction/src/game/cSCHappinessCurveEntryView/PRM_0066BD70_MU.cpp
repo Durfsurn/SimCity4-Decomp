@@ -2,22 +2,22 @@
 struct N66BD70_0066BD70 { int color; N66BD70_0066BD70 *parent, *left, *right; short key; float val; };
 void *__cdecl G284Alloc_0090CF54_006D8940_0066BD70(unsigned int);
 void __cdecl RZSTLFree_0066BD70(void *);
-struct Tgt66BD70_0066BD70 { virtual void v0_0066BD70(); };
+struct Tgt66BD70_0066BD70 { virtual void vfn_0x0(); };
 struct V66BD70_0066BD70 {
-    virtual void s0_0066BD70(); virtual void s1(); virtual void s2(); virtual void s3_0066BD70(); virtual void s4_0066BD70(); virtual void s5_0066BD70(); virtual void s6_0066BD70(); virtual void s7_0066BD70(); virtual void s8_0066BD70(); virtual void s9_0066BD70();
-    virtual void s10_0066BD70(); virtual void s11_0066BD70(); virtual void s12_0066BD70(); virtual void s13_0066BD70(); virtual void s14_0066BD70(); virtual void s15_0066BD70(); virtual void s16_0066BD70(); virtual void s17_0066BD70(); virtual void s18_0066BD70(); virtual void s19_0066BD70();
-    virtual void s20_0066BD70(); virtual void s21_0066BD70(); virtual void s22_0066BD70(); virtual void s23_0066BD70(); virtual void s24_0066BD70(); virtual void s25_0066BD70(); virtual void s26_0066BD70(); virtual void s27_0066BD70(); virtual void s28_0066BD70(); virtual void s29_0066BD70();
-    virtual void s30_0066BD70(); virtual void s31_0066BD70(); virtual void s32_0066BD70(); virtual void s33_0066BD70(); virtual void s34_0066BD70(); virtual void s35_0066BD70(); virtual void s36_0066BD70(); virtual void s37_0066BD70(); virtual void s38_0066BD70(); virtual void s39_0066BD70();
-    virtual void s40_0066BD70(); virtual void s41_0066BD70(); virtual void s42_0066BD70(); virtual void s43_0066BD70(); virtual void s44_0066BD70(); virtual void s45_0066BD70(); virtual void s46_0066BD70(); virtual void s47_0066BD70(); virtual void s48_0066BD70(); virtual void s49_0066BD70();
-    virtual void s50_0066BD70(); virtual void s51_0066BD70(); virtual void s52_0066BD70(); virtual void s53_0066BD70(); virtual void s54_0066BD70(); virtual void s55_0066BD70(); virtual void s56_0066BD70(); virtual void s57_0066BD70(); virtual void s58_0066BD70(); virtual void s59_0066BD70();
-    virtual void s60_0066BD70(); virtual void s61_0066BD70(); virtual void s62_0066BD70(); virtual void s63_0066BD70(); virtual void s64_0066BD70(); virtual void s65_0066BD70(); virtual void s66_0066BD70(); virtual void s67_0066BD70(); virtual void s68_0066BD70(); virtual void s69_0066BD70();
-    virtual void s70_0066BD70(); virtual void s71_0066BD70(); virtual void s72_0066BD70(); virtual void s73_0066BD70(); virtual void s74_0066BD70(); virtual void s75_0066BD70(); virtual void s76_0066BD70(); virtual void s77_0066BD70(); virtual void s78_0066BD70(); virtual void s79_0066BD70();
-    virtual void s80_0066BD70(); virtual void s81_0066BD70(); virtual void s82_0066BD70(); virtual void s83_0066BD70(); virtual void s84_0066BD70(); virtual void s85_0066BD70(); virtual void s86_0066BD70(); virtual void s87_0066BD70(); virtual void s88_0066BD70(); virtual void s89_0066BD70();
-    virtual void s90_0066BD70(); virtual void s91_0066BD70(); virtual void s92_0066BD70(); virtual void s93_0066BD70(); virtual void s94_0066BD70(); virtual void s95_0066BD70(); virtual void s96_0066BD70(); virtual void s97_0066BD70(); virtual void s98_0066BD70(); virtual void s99_0066BD70();
-    virtual void s100_0066BD70(); virtual void s101_0066BD70(); virtual void SetPoints(int *pts, int n);
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24();
+    virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44(); virtual void vfn_0x48(); virtual void vfn_0x4c();
+    virtual void vfn_0x50(); virtual void vfn_0x54(); virtual void vfn_0x58(); virtual void vfn_0x5c(); virtual void vfn_0x60(); virtual void vfn_0x64(); virtual void vfn_0x68(); virtual void vfn_0x6c(); virtual void vfn_0x70(); virtual void vfn_0x74();
+    virtual void vfn_0x78(); virtual void vfn_0x7c(); virtual void vfn_0x80(); virtual void vfn_0x84(); virtual void vfn_0x88(); virtual void vfn_0x8c(); virtual void vfn_0x90(); virtual void vfn_0x94(); virtual void vfn_0x98(); virtual void vfn_0x9c();
+    virtual void vfn_0xa0(); virtual void vfn_0xa4(); virtual void vfn_0xa8(); virtual void vfn_0xac(); virtual void vfn_0xb0(); virtual void vfn_0xb4(); virtual void vfn_0xb8(); virtual void vfn_0xbc(); virtual void vfn_0xc0(); virtual void vfn_0xc4();
+    virtual void vfn_0xc8(); virtual void vfn_0xcc(); virtual void vfn_0xd0(); virtual void vfn_0xd4(); virtual void vfn_0xd8(); virtual void vfn_0xdc(); virtual void vfn_0xe0(); virtual void vfn_0xe4(); virtual void vfn_0xe8(); virtual void vfn_0xec();
+    virtual void vfn_0xf0(); virtual void vfn_0xf4(); virtual void vfn_0xf8(); virtual void vfn_0xfc(); virtual void vfn_0x100(); virtual void vfn_0x104(); virtual void vfn_0x108(); virtual void vfn_0x10c(); virtual void vfn_0x110(); virtual void vfn_0x114();
+    virtual void vfn_0x118(); virtual void vfn_0x11c(); virtual void vfn_0x120(); virtual void vfn_0x124(); virtual void vfn_0x128(); virtual void vfn_0x12c(); virtual void vfn_0x130(); virtual void vfn_0x134(); virtual void vfn_0x138(); virtual void vfn_0x13c();
+    virtual void vfn_0x140(); virtual void vfn_0x144(); virtual void vfn_0x148(); virtual void vfn_0x14c(); virtual void vfn_0x150(); virtual void vfn_0x154(); virtual void vfn_0x158(); virtual void vfn_0x15c(); virtual void vfn_0x160(); virtual void vfn_0x164();
+    virtual void vfn_0x168(); virtual void vfn_0x16c(); virtual void vfn_0x170(); virtual void vfn_0x174(); virtual void vfn_0x178(); virtual void vfn_0x17c(); virtual void vfn_0x180(); virtual void vfn_0x184(); virtual void vfn_0x188(); virtual void vfn_0x18c();
+    virtual void vfn_0x190(); virtual void vfn_0x194(); virtual void SetPoints(int *pts, int n);
 };
 struct HCV66BD70_0066BD70 {
-    char pad[0x2c];
+    char pad_0xad[0x2c];
     N66BD70_0066BD70 *hdr;
     unsigned int count;
     void GetValue(V66BD70_0066BD70 *dst);

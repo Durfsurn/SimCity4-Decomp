@@ -1,5 +1,5 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
-struct E83_0086E240_0086E240 { int p; char flag; char pad[3]; };
+struct E83_0086E240_0086E240 { int p; char flag; char pad_0xad[3]; };
 extern int DAT_00b50938_0086E240;
 extern E83_0086E240_0086E240 *DAT_00b50ae8_0086E240;
 #pragma code_seg(".text$0086E240")

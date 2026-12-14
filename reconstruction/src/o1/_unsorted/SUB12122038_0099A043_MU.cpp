@@ -11,12 +11,12 @@ struct cIGZDrawer_99A043_0099A043 {
 };
 struct cTextRange_99A043_0099A043 { int a; int start; int end; int data() const { return start; } int size() const { return end - start; } };
 struct cGZWinGenTitleBar_99A043_0099A043 {
-	char pad0[0x24];
+	char pad_0xad0[0x24];
 	int x;              // +0x24
 	int y;              // +0x28
-	char pad2c[0x68 - 0x2c];
+	char pad_0x2c[0x68 - 0x2c];
 	int ctx;            // +0x68
-	char pad6c[0xf4 - 0x6c];
+	char pad_0x6c[0xf4 - 0x6c];
 	uint8_t f4, flags;  // +0xf4
 	uint8_t f6, f7;
 	cIGZDrawer_99A043_0099A043 *drawer;  // +0xf8

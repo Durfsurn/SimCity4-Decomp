@@ -446,7 +446,7 @@ struct Mgr4020_006C4020 {
     virtual void AddFoundation(unsigned int id, int a, V3c4020_006C4020 *pos, float w, float d, int orient, float h);
 };
 struct LD4020_006C4020 {
-    char p0[0x18]; Mgr4020_006C4020 *f18; char p1[0xdc - 0x1c]; unsigned int fdc;
+    char pad_u1[0x18]; Mgr4020_006C4020 *f18; char pad_0x1c[0xdc - 0x1c]; unsigned int fdc;
     void AddBuildingFoundation(Occ4020_006C4020 *occ, unsigned int id);
 };
 #pragma code_seg(".text$006C4020")

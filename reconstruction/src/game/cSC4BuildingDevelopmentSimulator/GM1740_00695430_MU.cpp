@@ -413,7 +413,7 @@ struct I19h_00695430 { Q16 Q2 Q1 virtual char f(int, int); };
 struct I5h_00695430 { Q4 Q1 virtual int f(int, int); };
 struct I6hb_00695430 { Q4 Q2 virtual unsigned char f(int, int); };
 struct I33h_00695430 { Q32 Q1 virtual int f(); };
-struct BI842_00695430 { int type; W_prmw_00695430<int> x4; int x8; int xc; unsigned char lo, hi; char p12[9]; int x1c; int x20; };
+struct BI842_00695430 { int type; W_prmw_00695430<int> x4; int x8; int xc; unsigned char lo, hi; char pad_0x12[9]; int x1c; int x20; };
 char __cdecl FUN_00695390_00695430(int, int);
 struct BD842_00695430 { char F(BI842_00695430 *p, int *res); };
 #pragma code_seg(".text$00695430")

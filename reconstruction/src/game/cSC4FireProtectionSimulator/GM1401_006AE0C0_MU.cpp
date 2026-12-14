@@ -196,7 +196,7 @@ struct Prim_006AE0C0_006AE0C0 {
 };
 struct ProtSim_006AE0C0_006AE0C0 {
     virtual void DoMonthlySimulation();
-    char pad[0x80 - 4]; OList_006AE0C0_006AE0C0 occs;
+    char pad_0x4[0x80 - 4]; OList_006AE0C0_006AE0C0 occs;
     void UpdateUnadjustedProtectionGrid_006AE0C0();
 };
 struct Fire_006AE0C0_006AE0C0 : Prim_006AE0C0_006AE0C0, ProtSim_006AE0C0_006AE0C0 {

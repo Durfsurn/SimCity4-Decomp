@@ -32,7 +32,7 @@ void *RZSTLAlloc(unsigned int);   // 0x0090CF54
 void RZSTLFree(void *);   // 0x0090CF63
 struct Msg { uint32_t id; void *p; void *q; int r; };
 struct ListNode { ListNode *next; ListNode *prev; void *val; };
-struct RbNode { char pad[8]; RbNode *left; char pad2[0xc]; int key; };
+struct RbNode { char pad_0xad[8]; RbNode *left; char pad_0xad2[0xc]; int key; };
 
 struct Grid
 {

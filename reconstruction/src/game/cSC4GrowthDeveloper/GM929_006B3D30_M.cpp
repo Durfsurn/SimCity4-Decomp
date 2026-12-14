@@ -168,7 +168,7 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 
 struct G929_Rc { int x1, y1, x2, y2;
     G929_Rc() {} G929_Rc(int a, int b, int c, int d) : x1(a), y1(b), x2(c), y2(d) {} };
-struct G929_RO { char pad[0x10]; G929_Rc r; };
+struct G929_RO { char pad_0xad[0x10]; G929_Rc r; };
 #pragma code_seg(".text$006B3D30")
 void __fastcall FUN_006b3d30(int arg1, int _edx, unsigned char arg2)
 {

@@ -1,6 +1,6 @@
 //@@block 007DC9F0
 struct Xform_007DC9F0 {
-    bool f0; bool f1; char pad[2]; float m[3][3]; float t[3]; float w;
+    bool f0; bool f1; char pad_0xad[2]; float m[3][3]; float t[3]; float w;
     __forceinline Xform_007DC9F0() {
         m[0][0] = 1.0f; m[1][0] = 0; m[2][0] = 0;
         m[0][1] = 0; m[1][1] = 1.0f; m[2][1] = 0;
@@ -9,10 +9,10 @@ struct Xform_007DC9F0 {
         f1 = false; f0 = false;
     }
 };
-struct Inner43c_007DC9F0 { char pad[0x43c]; bool m43c; };
-struct Inner38_007DC9F0 { char pad[0xc]; Inner43c_007DC9F0* mc; };
+struct Inner43c_007DC9F0 { char pad_0xad[0x43c]; bool m43c; };
+struct Inner38_007DC9F0 { char pad_0xad[0xc]; Inner43c_007DC9F0* mc; };
 struct SC4DrawContext_007DC9F0 {
-    char pad0[0x38]; Inner38_007DC9F0* m38; char pad3c[0xbc - 0x3c]; int mbc;
+    char pad_0xad0[0x38]; Inner38_007DC9F0* m38; char pad_0x3c[0xbc - 0x3c]; int mbc;
     void SetDepthOffset(int o);
     void ResetModelViewTransform();
     void SetRenderState(void* s);
@@ -23,8 +23,8 @@ struct SC4DrawContext_007DC9F0 {
     void SetBlendFunc(int a, int b);
 };
 struct SC4MarkedCellView_007DC9F0 {
-    char pad0[0x10]; int m10; int m14; char pad18[0x14]; char m2c[4]; int m30; int m34; char pad38[4];
-    char m3c[8]; bool m44; char pad45[3]; char m48[4];
+    char pad_0xad0[0x10]; int m10; int m14; char pad_0xad18[0x14]; char m2c[4]; int m30; int m34; char pad_0xad38[4];
+    char m3c[8]; bool m44; char pad_0xad45[3]; char m48[4];
     void DrawCells_007DC9F0(SC4DrawContext_007DC9F0* dc, void* cells);
     bool Update(SC4DrawContext_007DC9F0* dc);
 };

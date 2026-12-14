@@ -2,7 +2,7 @@ struct G103D_Obj_0051CF60 { int a[4]; int val; };
 struct G103D_Map0051CF60_0051CF60 { G103D_Obj_0051CF60 *Find51c9f0(void *k); };
 struct G103D_Key_0051CF60 { int a; };
 struct G103D_0051CF60 {
-	char pad[0x60];
+	char pad_0xad[0x60];
 	G103D_Map0051CF60_0051CF60 map;
 	G103D_Obj_0051CF60 *GetAutomataGroup(G103D_Key_0051CF60 *k);
 };

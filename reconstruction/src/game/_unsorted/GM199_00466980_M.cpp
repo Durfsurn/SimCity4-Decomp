@@ -2,7 +2,7 @@ struct G199R_00466980 { virtual void d0(); virtual void d1(); virtual void Relea
 struct G199V_00466980 { virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void Rem(void *t, unsigned id); };
 extern G199V_00466980 *DAT_00b43ccc;
 struct G199D_00466980 {
-  void *vp; char pad4[0xc]; char f10; char pad11[0xb]; G199R_00466980 *f1c, *f20, *f24, *f28, *f2c;
+  void *vp; char pad_0xad4[0xc]; char f10; char pad_0xad11[0xb]; G199R_00466980 *f1c, *f20, *f24, *f28, *f2c;
   bool Shutdown();
 };
 #pragma code_seg(".text$00466980")

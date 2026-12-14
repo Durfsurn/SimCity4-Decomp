@@ -10,7 +10,7 @@ struct HN58_0058BFF0 { HN58_0058BFF0* next; char key[0xc]; int val; };
 struct H58_0058BFF0 { char d[0x14]; HN58_0058BFF0* find(const Str58_0058BFF0& k); int& operator[](const Str58_0058BFF0& k); };
 struct VR58_0058BFF0 { Rec58_0058BFF0* b; Rec58_0058BFF0* e; Rec58_0058BFF0* c; void resize(unsigned n, const Rec58_0058BFF0& v); unsigned size() const { return e - b; } };
 char* __cdecl transform58_0058BFF0(char* f, char* l, char* d, int (__cdecl* fn)(int));
-struct C58_0058BFF0 { char pad[0xa4]; H58_0058BFF0 map; VR58_0058BFF0 recs; char pad2[0x10c - 0xc4]; Str58_0058BFF0 name; void Set(const char* s, Rec58_0058BFF0* r); };
+struct C58_0058BFF0 { char pad_0xad[0xa4]; H58_0058BFF0 map; VR58_0058BFF0 recs; char pad_0xc4[0x10c - 0xc4]; Str58_0058BFF0 name; void Set(const char* s, Rec58_0058BFF0* r); };
 #pragma code_seg(".text$0058BFF0")
 void C58_0058BFF0::Set(const char* s, Rec58_0058BFF0* r)
 {

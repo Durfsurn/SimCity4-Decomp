@@ -17,13 +17,13 @@ struct IOcc_0070EC40 { V4 V4 V4 V1 V1 virtual void s14(Rect_0070EC40 *); };
 struct IGrid_0070EC40 { V4 V1 V1 virtual IOcc_0070EC40 *s6(int, int, int); };
 extern IGrid_0070EC40 *DAT_00b43d08_0070EC40;
 struct Trip_0070EC40 {
-    char p0[8]; IPath_0070EC40 *m8; IPath_0070EC40 *mc; IRS_0070EC40 *m10; char p14[0x45 - 0x14]; char m45; char p46[7]; char m4d;
-    char p4e[2]; int m50; int m54;
+    char pad_u1[8]; IPath_0070EC40 *m8; IPath_0070EC40 *mc; IRS_0070EC40 *m10; char pad_0x14[0x45 - 0x14]; char m45; char pad_0x46[7]; char m4d;
+    char pad_0x4e[2]; int m50; int m54;
 };
-struct TInfo_0070EC40 { char p0[0x18]; int m18; unsigned char m1c, m1d, m1e; char m1f; short x20, z22; };
+struct TInfo_0070EC40 { char pad_u2[0x18]; int m18; unsigned char m1c, m1d, m1e; char m1f; short x20, z22; };
 struct Sim_0070EC40 {
-    char p0[0x18c]; int m18c, m190, m194, m198; char p19c[0xc54 - 0x19c]; int mc54;
-    char pc58[0xc78 - 0xc58]; char mc78[0x24]; char mc9c[0x24]; char mcc0[4];
+    char pad_u3[0x18c]; int m18c, m190, m194, m198; char pad_0x19c[0xc54 - 0x19c]; int mc54;
+    char pad_0xc58[0xc78 - 0xc58]; char mc78[0x24]; char mc9c[0x24]; char mcc0[4];
     void SetupTrip(Trip_0070EC40 *, TInfo_0070EC40 *);
 };
 #pragma code_seg(".text$0070EC40")

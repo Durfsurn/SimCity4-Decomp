@@ -10,7 +10,7 @@ struct cRZString_008233D0_008233D0 : public std::string {
 #include <stdio.h>
 #include <string.h>
 struct cRZURL_008233D0_008233D0 {
-    char f0; bool mbParsed; char pad[2];
+    char f0; bool mbParsed; char pad_0xad[2];
     int mType;
     cRZString_008233D0_008233D0 mURL;
     cRZString_008233D0_008233D0 mScheme;

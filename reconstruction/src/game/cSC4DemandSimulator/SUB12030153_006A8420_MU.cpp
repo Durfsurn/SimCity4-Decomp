@@ -19,7 +19,7 @@ struct G696V_006A8420 { unsigned id; float x; float y; };
 typedef std::list<G696V_006A8420> G696List_006A8420;
 extern std::map<unsigned, G696List_006A8420> DAT_00b49008_006A8420;
 struct G696Dm_006A8420 {
-    char p0[0x50]; std::map<unsigned, int> m50;
+    char pad_u1[0x50]; std::map<unsigned, int> m50;
     void FUN_006A8420(unsigned key, G696Oj_006A8420 *obj);
 };
 #pragma code_seg(".text$006A8420")

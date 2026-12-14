@@ -6,7 +6,7 @@ struct IU3_006478A0 { VS1 virtual void AddRef(); };
 struct TNC_006478A0 { int v; TNC_006478A0* FUN_00620dd0(const TNC_006478A0*); };
 struct Q4_006478A0 { int v[4]; };
 struct Q8_006478A0 { int v[8]; };
-struct NCI_006478A0 { int a, b, c; IU3_006478A0* p; char f10; char pad[3]; int f14; TNC_006478A0 n[13]; TNC_006478A0 n2; char b0, b1, b2, b3, b4, b5, b6, b7; Q4_006478A0 r58; Q8_006478A0 r68; Q8_006478A0 r88; Q4_006478A0 ra8; int b8; NCI_006478A0* FUN_006478a0(const NCI_006478A0*); };
+struct NCI_006478A0 { int a, b, c; IU3_006478A0* p; char f10; char pad_0xad[3]; int f14; TNC_006478A0 n[13]; TNC_006478A0 n2; char b0, b1, b2, b3, b4, b5, b6, b7; Q4_006478A0 r58; Q8_006478A0 r68; Q8_006478A0 r88; Q4_006478A0 ra8; int b8; NCI_006478A0* FUN_006478a0(const NCI_006478A0*); };
 #pragma code_seg(".text$006478A0")
 NCI_006478A0* NCI_006478A0::FUN_006478a0(const NCI_006478A0* o)
 {

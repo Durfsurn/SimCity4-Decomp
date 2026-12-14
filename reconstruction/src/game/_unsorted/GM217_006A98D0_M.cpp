@@ -82,7 +82,7 @@ extern G217Srv_006A98D0 *DAT_00b43ccc;
 extern G217Mg_006A98D0 *DAT_00b43d64;
 void *__cdecl GlobalHeapAlloc_009133da(int n);
 struct G217D_006A98D0 {
-    char pad[0x10]; int f10;
+    char pad_0xad[0x10]; int f10;
     void M(unsigned id, int b);
 };
 #pragma code_seg(".text$006A98D0")

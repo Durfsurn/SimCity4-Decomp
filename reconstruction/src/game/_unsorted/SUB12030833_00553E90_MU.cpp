@@ -1,5 +1,5 @@
 #include <list>
-struct IRef_00553E90 { virtual void v0_00553E90(); virtual int AddRef(); virtual int Release(); };
+struct IRef_00553E90 { virtual void vfn_0x0(); virtual int AddRef(); virtual int Release(); };
 struct RefPtr_00553E90 {
     IRef_00553E90* p;
     RefPtr_00553E90() : p(0) {}
@@ -19,11 +19,11 @@ struct Item_00553E90 {
     Item_00553E90(const Item_00553E90& o);   // 0x0054ED10
 };
 struct Strm_00553E90 {
-    virtual void v0_00553E90(); virtual void v1_00553E90(); virtual void v2_00553E90(); virtual void v3(); virtual void v4(); virtual void v5_00553E90(); virtual void v6_00553E90();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18();
     virtual bool ReadUint16(unsigned short*);
     virtual bool ReadUint32(void*);
     virtual bool ReadSint32(void*);
-    virtual void v10_00553E90(); virtual void v11_00553E90(); virtual void v12_00553E90(); virtual void v13_00553E90(); virtual void v14_00553E90(); virtual void v15_00553E90(); virtual void v16_00553E90(); virtual void v17_00553E90();
+    virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44();
     virtual bool GetError();
 };
 bool __cdecl ReadGZSerializable_00553E90(Strm_00553E90*, unsigned long, IRef_00553E90**, int);   // 0x005D9730

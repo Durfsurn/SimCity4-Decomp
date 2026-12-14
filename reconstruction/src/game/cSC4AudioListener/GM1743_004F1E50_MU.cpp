@@ -1,19 +1,19 @@
-struct G174_Obj_004F1E50_004F1E50 { virtual void o0_004F1E50(); virtual void o1(); virtual void Release(); };
+struct G174_Obj_004F1E50_004F1E50 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
 struct G174_Rf_004F1E50_004F1E50 {
     G174_Obj_004F1E50_004F1E50* p;
     G174_Obj_004F1E50_004F1E50** Addr_004F20A0();
 };
 struct G174_H_004F1E50_004F1E50 {
-    virtual void a0_004F1E50(); virtual void a1_004F1E50(); virtual void a2(); virtual void a3_004F1E50(); virtual void a4_004F1E50(); virtual void a5_004F1E50(); virtual void a6_004F1E50(); virtual void a7_004F1E50(); virtual void a8(); virtual void a9_004F1E50(); virtual void a10_004F1E50(); virtual void a11_004F1E50();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c();
     virtual void Use(G174_Obj_004F1E50_004F1E50* o);
     virtual void Get(unsigned a, unsigned b, G174_Obj_004F1E50_004F1E50** out, int c, int d, int e, int f);
 };
 struct G174_Msg_004F1E50_004F1E50 {
-    virtual void a0_004F1E50(); virtual void a1_004F1E50(); virtual void a2(); virtual void a3_004F1E50();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
     virtual unsigned Type();
 };
 struct G174_L_004F1E50_004F1E50 {
-    char pad[0x74];
+    char pad_0xad[0x74];
     G174_H_004F1E50_004F1E50* h;
     void A();
     void B();

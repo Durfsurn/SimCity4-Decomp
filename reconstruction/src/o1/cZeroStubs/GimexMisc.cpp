@@ -98,7 +98,7 @@ struct GimexInfo
 	unsigned field14;
 	unsigned field18;
 	unsigned field1C;
-	char pad20[0x7C - 0x20];
+	char pad_0x20[0x7C - 0x20];
 	char author[0x20];       // +0x7C
 	char version2[8];        // +0x9C
 	char name1[8];           // +0xA4
@@ -229,7 +229,7 @@ public:
 	void Free(void *p);           // 0x00505190
 	void *Realloc(void *oldPtr, unsigned newSize);   // 0x0090CEA3
 private:
-	char pad[0x6C];
+	char pad_0xad[0x6C];
 	cPoolBlockSource *sources[9];   // +0x6C
 };
 

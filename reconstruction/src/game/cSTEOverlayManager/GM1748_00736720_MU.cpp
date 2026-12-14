@@ -5,9 +5,9 @@ struct K1319g4_00736720 { int pad; unsigned lo : 6; unsigned b6 : 1; unsigned hi
 struct V1319g_00736720 {
 	char pad[0x98];
 	K1319g4_00736720* c;
-	char pad2[0xac - 0x9c];
+	char pad_0x9c[0xac - 0x9c];
 	K1319g1_00736720* a;
-	char pad3[0xc0 - 0xb0];
+	char pad_0xb0[0xc0 - 0xb0];
 	K1319g2_00736720* b;
 	int Test(int id);
 };

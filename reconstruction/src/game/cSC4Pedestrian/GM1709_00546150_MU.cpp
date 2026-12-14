@@ -20,7 +20,7 @@ struct V3_546_00546150 {
 extern const float DAT_00b228dc_00546150;
 struct Ped54_00546150 {
     V64 V16 V16 V4 V4 V1 virtual void Slot105_00546150();
-    char pad[0xa0];
+    char pad_0xad[0xa0];
     V3_546_00546150 vel;
     bool FUN_00545d60_00546150(V3_546_00546150* d, char a);
     bool FUN_00546150(int a);

@@ -93,7 +93,7 @@ void FUN_005dc400(void*, Str*, int, Str*);
 char FUN_0091a2f9(Str*, Str*, int);
 char FUN_0091a1a6(Str*);
 struct Rg {
-    char pad[0x40]; Node* head;
+    char pad_0xad[0x40]; Node* head;
     void FUN_004a51c0();
 };
 #pragma code_seg(".text$004A51C0")

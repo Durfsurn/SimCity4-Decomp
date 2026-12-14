@@ -112,7 +112,7 @@ struct Out_5290F0_005290F0 { void *vt; Vec_5290F0_005290F0 v; int z; };
 struct SV_5290F0_005290F0 { D4_005290F0(a) D4_005290F0(b) D4_005290F0(c) D1_005290F0(d0) virtual void V13(unsigned); };
 struct Q_5290F0_005290F0 { D1_005290F0(a0) D1_005290F0(a1) virtual void Release(); D4_005290F0(b) D4_005290F0(c) D1_005290F0(d) virtual unsigned V12(); };
 struct P_5290F0_005290F0 { virtual bool V0(unsigned, Q_5290F0_005290F0 **); };
-struct T_5290F0_005290F0 { char pad[0xa50]; P_5290F0_005290F0 *p; Out_5290F0_005290F0 *F(Out_5290F0_005290F0 *out); };
+struct T_5290F0_005290F0 { char pad_0xad[0xa50]; P_5290F0_005290F0 *p; Out_5290F0_005290F0 *F(Out_5290F0_005290F0 *out); };
 #pragma code_seg(".text$005290F0")
 Out_5290F0_005290F0 *T_5290F0_005290F0::F(Out_5290F0_005290F0 *out)
 {

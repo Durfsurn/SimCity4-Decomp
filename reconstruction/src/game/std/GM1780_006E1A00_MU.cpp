@@ -49,7 +49,7 @@ struct Q6E_T_006E1A00 {
     virtual bool f10();
     W4 W1 W1
     virtual bool f17_006E1A00(Q6E_O_006E1A00 *);
-    char pad[0x88 - 4];
+    char pad_0x4[0x88 - 4];
     LO_006E1A00 lst;
     int F(LO_006E1A00 *out);
 };

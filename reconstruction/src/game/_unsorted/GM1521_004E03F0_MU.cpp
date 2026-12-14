@@ -9,7 +9,7 @@ struct Owner4E_004E03F0 {
     int f4;
     int f8;
     Lock4E_004E03F0 lock;
-    char pad[0x30];
+    char pad_0xad[0x30];
     Node4E_004E03F0 *list;
     bool idle;
     void FUN_004dfbe0();
@@ -25,9 +25,9 @@ struct Run4E_004E03F0 {
     int vt;
     int f4;
     Lock4E_004E03F0 lock;
-    char pad[0x30];
+    char pad_0xad[0x30];
     Node4E_004E03F0 *list;
-    char pad2[0x40];
+    char pad_0xad2[0x40];
     bool running;
     bool active;
     int Run(void *arg);

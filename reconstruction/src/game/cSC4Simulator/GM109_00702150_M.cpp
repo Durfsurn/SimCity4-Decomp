@@ -26,7 +26,7 @@ struct G109D_00702150 {
 
 };
 struct G109C_00702150 {
-    char p0[0xf0]; G109D_00702150 dt;
+    char pad_u1[0xf0]; G109D_00702150 dt;
     void F(int *a, int *b, int *c, int *d, int *e);
 };
 #pragma code_seg(".text$00702150")

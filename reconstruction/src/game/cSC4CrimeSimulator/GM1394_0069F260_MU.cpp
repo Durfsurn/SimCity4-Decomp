@@ -15,7 +15,7 @@ struct G69_0069F260 {
     V4 V1 virtual void ToCell(float, float, int*, int*); V4 virtual int S60();
 };
 void FUN_005e3d80_0069F260(int, int, int, int, int, float, float, int);
-struct T69_0069F260 { char pad[0x60]; G69_0069F260* m60; void DoOccupantChanged(O69_0069F260* occ, bool add); };
+struct T69_0069F260 { char pad_0xad[0x60]; G69_0069F260* m60; void DoOccupantChanged(O69_0069F260* occ, bool add); };
 #pragma code_seg(".text$0069F260")
 void T69_0069F260::DoOccupantChanged(O69_0069F260* occ, bool add)
 {

@@ -2,7 +2,7 @@ struct G46W_005F1160_Obj {
   virtual void v0(); virtual void AddRef(); virtual void Release();
 };
 struct G46W_005F1160 {
-  char pad[0x1c0];
+  char pad_0xad[0x1c0];
   G46W_005F1160_Obj *p;
   void Set(G46W_005F1160_Obj *n);
 };

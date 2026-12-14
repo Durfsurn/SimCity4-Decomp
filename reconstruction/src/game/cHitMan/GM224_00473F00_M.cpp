@@ -6,7 +6,7 @@ struct G224E_N_00473F00 { int col; G224E_N_00473F00 *parent; G224E_N_00473F00 *l
     if (n->right) { n = n->right; while (n->left) n = n->left; } \
     else { G224E_N_00473F00 *y = n->parent; while (n == y->right) { n = y; y = y->parent; } if (n->right != y) n = y; } }
 struct G224E_S_00473F00 {
-    char pad[0x24]; G224E_N_00473F00 *h1; char pad2[0x30-0x28]; G224E_N_00473F00 *h2;
+    char pad[0x24]; G224E_N_00473F00 *h1; char pad_0x28[0x30-0x28]; G224E_N_00473F00 *h2;
     bool Has(int k);
 };
 #pragma code_seg(".text$00473F00")

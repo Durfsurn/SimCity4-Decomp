@@ -19,7 +19,7 @@ struct G127_Mgr_004A20C0 {
     virtual bool v50(G127_Obj_004A20C0 *o, int a);
 };
 struct G127_PM_004A20C0 {
-    char pad[0x14];
+    char pad_0xad[0x14];
     G127_Mgr_004A20C0 *mgr;
     void Sub(G127_Obj_004A20C0 *o, int a);
     bool AddLotProp(int unused, G127_Obj_004A20C0 *o);

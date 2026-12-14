@@ -22,7 +22,7 @@ virtual void d19(){}
 virtual void d20(){}
 virtual void s21(int *, int *);
 };
-struct G_0072B410{ char p[0x24]; int w, h; char q[0x24]; int **rows; };
+struct G_0072B410{ char pad_u1[0x24]; int w, h; char q[0x24]; int **rows; };
 #pragma code_seg(".text$0072B410")
 It_0072B410 * __fastcall FUN_0072b410(G_0072B410 *self, int _edx, int x, int y, char chk)
 {

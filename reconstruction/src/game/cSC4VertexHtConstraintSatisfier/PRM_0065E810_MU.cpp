@@ -3,7 +3,7 @@ struct N383q_0065E810 { N383q_0065E810 *color; N383q_0065E810 *parent; N383q_006
 struct M383q_0065E810 { N383q_0065E810 *head; };
 struct LN383q_0065E810 { LN383q_0065E810 *next; LN383q_0065E810 *prev; M383q_0065E810 *val; };
 static N383q_0065E810 *Fin_0065E810(N383q_0065E810 *y, N383q_0065E810 *hd, int key) { return (y == hd || key < y->key) ? hd : y; }
-struct W383q_0065E810 { char pad[0x3c]; LN383q_0065E810 *head; M383q_0065E810 *Find(int key); };
+struct W383q_0065E810 { char pad_0xad[0x3c]; LN383q_0065E810 *head; M383q_0065E810 *Find(int key); };
 #pragma code_seg(".text$0065E810")
 M383q_0065E810 *W383q_0065E810::Find(int key)
 {

@@ -46,12 +46,12 @@ struct StdS_007D18E0 {
 struct Pr_007D18E0 { char* b; char* e; };
 struct Log_007D18E0 { V1 V1 V1 virtual void f3(int, int, int); virtual char f4(); virtual void f5(); V16 V4 V1 V1 virtual void f28(void*); };
 struct Cfg_007D18E0 {
-    char p0[0x28];
+    char pad_u1[0x28];
     char* m28;
-    char p2c[0x18];
+    char pad_0x2c[0x18];
     char m44[4];
     StdS_007D18E0 m48;
-    char p54[0x18];
+    char pad_0x54[0x18];
     char m6c[4];
     void FUN_007cef40_007D18E0();
     void FUN_007d10b0_007D18E0();

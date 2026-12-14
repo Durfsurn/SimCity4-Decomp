@@ -4,9 +4,9 @@ struct G76P_007985F0 {
 	bool Ne(const G76P_007985F0 &o) const { return x != o.x || y != o.y; }
 };
 struct G76W_007985F0 {
-	char pad[0xec];
+	char pad_0xad[0xec];
 	G76P_007985F0 pt;
-	char pad2[0x12c-0xf4];
+	char pad_0xf4[0x12c-0xf4];
 	unsigned flags;
 	void Set(const G76P_007985F0 *p);
 };

@@ -14,7 +14,7 @@ struct FxM_006BB1D0 { V4 V1 V1 V1 virtual char f7(const char*, Fx_006BB1D0**); }
 struct City_006BB1D0 { V64 V16 V16 V1 virtual void f97(int, int, float*, float*); };
 struct Terr_006BB1D0 { V4 V4 V4 V1 virtual float f13(float, float); };
 extern char DAT_00b490b8[], DAT_00b490cc_006BB1D0[];
-struct Zone_006BB1D0 { char p0[0xc]; int* m0c; char p10[0x2c]; int m3c; int m40; int m44; Eff_006BB1D0* m48; Eff_006BB1D0* m4c; Fx_006BB1D0* m50; EffM_006BB1D0* m54; FxM_006BB1D0* m58; City_006BB1D0* m5c; Terr_006BB1D0* m60;
+struct Zone_006BB1D0 { char pad_u1[0xc]; int* m0c; char pad_0x10[0x2c]; int m3c; int m40; int m44; Eff_006BB1D0* m48; Eff_006BB1D0* m4c; Fx_006BB1D0* m50; EffM_006BB1D0* m54; FxM_006BB1D0* m58; City_006BB1D0* m5c; Terr_006BB1D0* m60;
   char First(int*); void InitZoneEffects(); };
 template <class T> inline T *W_addr_006BB1D0(T &r) { return &r; }
 #pragma code_seg(".text$006BB1D0")

@@ -6,7 +6,7 @@ struct gm1254_Str682 : gm1254_IStr682, std::string {
     gm1254_Str682() : f10(0) {}
     void i0();
 };
-struct gm1254_W682 { virtual void w0(); char pad[0xe8 - 4]; gm1254_W682(); };
+struct gm1254_W682 { virtual void w0(); char pad_0x4[0xe8 - 4]; gm1254_W682(); };
 struct gm1254_K682 { int a, b, c; gm1254_K682(const gm1254_K682 &o) : a(o.a), b(o.b), c(o.c) {} };
 struct gm1254_C682 : gm1254_W682 {
     char be8;

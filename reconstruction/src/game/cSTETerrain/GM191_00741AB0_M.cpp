@@ -1,11 +1,11 @@
 struct G191_00741AB0 {
-	char pad[0x28];
+	char pad_0xad[0x28];
 	unsigned w, h;
-	char pad2[0x38-0x30];
+	char pad_0x30[0x38-0x30];
 	unsigned stride, h2;
-	char pad3[0x6c-0x40];
+	char pad_0x40[0x6c-0x40];
 	unsigned char *cells;
-	char pad4[0x7c-0x70];
+	char pad_0x70[0x7c-0x70];
 	float thr;
 	bool OddE(unsigned x, unsigned y);
 	bool OddO(unsigned x, unsigned y);

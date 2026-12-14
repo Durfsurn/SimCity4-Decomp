@@ -5,7 +5,7 @@ struct P_00584050 { V1(p0) V1(p1) virtual void Release(); V1(p3) V1(p4) virtual 
 struct Svc_00584050 { V1(s0) V1(s1) V1(s2) virtual bool Get(void *id, unsigned k, P_00584050 **out, int x, int y); };
 extern Svc_00584050 *DAT_00b43ca8;
 struct S_00584050 {
-	char pad[0x8c];
+	char pad_0xad[0x8c];
 	R_00584050 *m;
 	void F(void *a);
 };

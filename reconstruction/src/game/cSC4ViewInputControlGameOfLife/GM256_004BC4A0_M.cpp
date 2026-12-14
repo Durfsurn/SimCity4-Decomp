@@ -1,6 +1,6 @@
 struct E_004BC4A0 { int a, b; };
 struct C_004BC4A0 {
-	char pad[0x10]; E_004BC4A0 *first, *fin;
+	char pad_0xad[0x10]; E_004BC4A0 *first, *fin;
 	void M();
 	void N();
 };

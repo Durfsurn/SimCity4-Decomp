@@ -9,7 +9,7 @@ struct Zone {
 	short *orusX;         // +0x10
 	short *orusY;         // +0x14
 	unsigned char *flags; // +0x18
-	char pad1c[0xc];
+	char pad_0xad1c[0xc];
 	unsigned char *touch; // +0x28
 };
 struct Exec;
@@ -36,7 +36,7 @@ struct Exec {
 	short roundState;     // +0x3c
 	short loop;           // +0x3e
 	short fdotp;          // +0x40
-	char pad42[2];
+	char pad_0xad42[2];
 	MoveFn move;          // +0x44
 	ProjFn project;       // +0x48
 	ProjFn dualProject;   // +0x4c

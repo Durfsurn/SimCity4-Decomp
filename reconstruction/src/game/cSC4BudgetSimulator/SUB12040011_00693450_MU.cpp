@@ -5,7 +5,6 @@
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
-#define M(T,o) (*(T*)((char*)this+(o)))
 struct StrB_00693450 { char* p; char* e; char* c; const char* c_str() const { return p; } };
 struct __declspec(novtable) StrI_00693450 { virtual void q(); };
 struct Str_00693450 : StrI_00693450, StrB_00693450 { };
@@ -17,7 +16,7 @@ struct Sim_00693450 {
   void FUN_00690450(); void FUN_00690490(); void FUN_0068fe10(); void FUN_00692510(); void FUN_006900f0();
 };
 struct CmdV_00693450 { V16 virtual Str_00693450& arg(int); };
-struct Cmd_00693450 { void* vt; char pad[0x38]; Cmd_00693450(char*); int FUN_00913e8a(); ~Cmd_00693450(); };
+struct Cmd_00693450 { void* vt; char pad_0xad[0x38]; Cmd_00693450(char*); int FUN_00913e8a(); ~Cmd_00693450(); };
 __int64 FUN_0090fc6f_00693450(const char*);
 struct City_00693450 { V16 V4 V1 V1 virtual char f58(); V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V1 V16 V4 V4 virtual float f164(); virtual float f168(); };
 extern City_00693450* DAT_00b43cec_00693450;
@@ -27,7 +26,7 @@ struct Dis_00693450 { V4 V1 V1 virtual int f18(int, int); };
 struct Dm_00693450 { V4 V1 V1 V1 virtual Dis_00693450* f1c(unsigned); };
 extern Dm_00693450* DAT_00b43d3c_00693450;
 extern float DAT_00a94d54_00693450;
-struct BS_00693450 { char DoMessage(Msg_00693450* m); };
+struct BS_00693450 { char pad_0x0[0x4c]; int f_0x4c; char pad_0x50[0x7fc]; char f_0x84c;  char DoMessage(Msg_00693450* m); };
 #pragma code_seg(".text$00693450")
 char BS_00693450::DoMessage(Msg_00693450* m)
 {
@@ -37,11 +36,11 @@ char BS_00693450::DoMessage(Msg_00693450* m)
         switch (m->d9())
         {
             case 0xc92230ee:
-            M(char,0x84c) = 0;
+            f_0x84c = 0;
             ((Sim_00693450*)((char*)this - 4))->f60();
             return 1;
             case 0x892230f2:
-            M(char,0x84c) = 1;
+            f_0x84c = 1;
             ((Sim_00693450*)((char*)this - 4))->f60();
             return 1;
         }
@@ -62,8 +61,8 @@ char BS_00693450::DoMessage(Msg_00693450* m)
                 if (DAT_00b43cec_00693450->f58())
                 {
                     ((Sim_00693450*)((char*)this - 4))->f1c(10000, 0);
-                    ++M(int,0x4c);
-                    if (DAT_00b47b78_00693450.U() < 1.0f - 1.0f / ((float)M(int,0x4c) * 0.2f + 1.0f))
+                    ++f_0x4c;
+                    if (DAT_00b47b78_00693450.U() < 1.0f - 1.0f / ((float)f_0x4c * 0.2f + 1.0f))
                     {
                         Dis_00693450* d = DAT_00b43d3c_00693450->f1c(0x42963812);
                         if (d)
@@ -74,7 +73,7 @@ char BS_00693450::DoMessage(Msg_00693450* m)
                             float y = (float)(DAT_00b47b78_00693450.U() * h * 0.25 + 3.0f * (h * 0.125f));
                             if (d->f18((int)x, (int)y))
                             {
-                                M(int,0x4c) = 0;
+                                f_0x4c = 0;
                             }
                         }
                     }

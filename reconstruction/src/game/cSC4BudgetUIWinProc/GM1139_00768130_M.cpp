@@ -31,7 +31,6 @@ struct cSC4BudgetUIWinProc_00ab4a40_VT {        // vtable 00ab4a40, 10 slots (Op
 #define V1 virtual void VP(vslot,__COUNTER__)();
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
-#define F(T,o) (*(T*)((char*)this+(o)))
 extern void* DAT_00a80810;
 void* __cdecl FUN_0090cf54(unsigned);
 void __cdecl FUN_0090cf63(void*);
@@ -66,7 +65,7 @@ extern TS* DAT_00b43cec;
 extern S5C* DAT_00b43d5c;
 extern SE0* DAT_00b43ce0;
 extern SC4* DAT_00b43dc4;
-struct Bud {
+struct Bud { char pad_0x0[0x10]; W* f_0x10; Tax* f_0x14; char pad_0x18[0x138]; float f_0x150; 
     void DisplayTaxes();
     void FUN_00764d50(unsigned, unsigned, void*);
     void FUN_00766d00(); void FUN_00764850(); void FUN_00767990();
@@ -99,21 +98,21 @@ void Bud::DisplayTaxes()
     *p = 0;
     s.vt = &DAT_00a80810;
     s.x = 0;
-    top = F(W*,0x10)->Up()->Top();
+    top = f_0x10->Up()->Top();
     win = top->Find(0xaa3ac002);
-    if (F(Tax*,0x14) == 0) {
+    if (f_0x14 == 0) {
         nw = DAT_00b43cec->Get();
-        od = F(Tax*,0x14);
+        od = f_0x14;
         if (nw != od) {
             if (nw != 0)
                 nw->AddRef();
-            F(Tax*,0x14) = nw;
+            f_0x14 = nw;
             if (od != 0)
                 od->Release();
         }
     }
     i = 0;
-    cur = &F(float,0x150);
+    cur = &f_0x150;
     do {
         if (A != 0) {
             W* o = A;
@@ -121,7 +120,7 @@ void Bud::DisplayTaxes()
             o->Release();
         }
         if (win->Get(i + 0x200, 0x612ce0c3, &A)) {
-            u = F(Tax*,0x14)->Rate(i) * 10.0f + 12582912.0f;
+            u = f_0x14->Rate(i) * 10.0f + 12582912.0f;
             pct = *(int*)&u + 0xb4c00000;
             *cur = (float)pct;
             A->SetVal(pct);
@@ -151,7 +150,7 @@ void Bud::DisplayTaxes()
     FUN_00913c46()->B(win);
     if (top->Find(0xaa3ac002)->Hit(1)) {
         FUN_00764850();
-        t2 = F(W*,0x10)->Up()->Top()->Find(0xaa3ac002);
+        t2 = f_0x10->Up()->Top()->Find(0xaa3ac002);
         t2->SetFlag(1, 0);
         FUN_00913c46()->Add(0xf, t2, 0);
         DAT_00b43d5c->B();

@@ -1,10 +1,10 @@
 struct G195_Key_004A42A0 { unsigned a, b, c; };
 struct G195_Ex_004A42A0 {
-    virtual void v0(); virtual void v1(); virtual void Release(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18();
     virtual void* GetHolder();
 };
 struct G195_RM_004A42A0 {
-    virtual void v0(); virtual void v1(); virtual void v2();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8();
     virtual bool Get(G195_Key_004A42A0* k, unsigned type, G195_Ex_004A42A0** out, int a, int b);
 };
 struct G195_PM_004A42A0 {

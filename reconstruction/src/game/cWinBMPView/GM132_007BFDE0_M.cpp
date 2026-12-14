@@ -52,9 +52,9 @@ virtual void V8(int a, int b);
 struct G132Z_007BFDE0 {
  virtual void v0();
  G132Z_Par_007BFDE0 *par;
- char pad[0xfc-8];
+ char pad_0x8[0xfc-8];
  G132Z_Sub_007BFDE0 sub;
- char pad2[0x130-0x100];
+ char pad_0x100[0x130-0x100];
  int f130, f134; unsigned f138, f13c;
  bool F0099BE0A();
  bool F0099CCF0(G132Z_Msg_007BFDE0 *m);

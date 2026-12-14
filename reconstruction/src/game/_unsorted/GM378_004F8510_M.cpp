@@ -1,9 +1,9 @@
-struct Ob8_004F8510 { int ref; int key; char p[0x28]; int f30; };
+struct Ob8_004F8510 { int ref; int key; char pad_u1[0x28]; int f30; };
 struct Nd_004F8510 { Nd_004F8510 *next; Nd_004F8510 *prev; Ob8_004F8510 *val; };
 struct C8_004F8510 {
-  char p[0x18];
+  char pad_u2[0x18];
   int f18;
-  char p1[0x2c];
+  char pad_u3[0x2c];
   Nd_004F8510 *head;
   bool FUN_004f8510(int key, Ob8_004F8510 **out, int *cnt);
 };

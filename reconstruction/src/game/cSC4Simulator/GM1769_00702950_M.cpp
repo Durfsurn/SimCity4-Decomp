@@ -523,8 +523,8 @@ struct K70_Sub { int x; void Shut(); };
 extern void* g70_3cac;
 extern void* g70_3cb0;
 void* __cdecl k70_sysserv();
-struct K70_T { void* vt; int f4; K70_Sub s8; char pad1[0x24 - 0xc]; int f24[2]; char f2c; char pad2[0x3c - 0x2d]; int f3c;
-    char pad3[0xe8 - 0x40]; K70_Dst date; void* ff8; char Shutdown(); };
+struct K70_T { void* vt; int f4; K70_Sub s8; char pad_0xc[0x24 - 0xc]; int f24[2]; char f2c; char pad_0x2d[0x3c - 0x2d]; int f3c;
+    char pad_0x40[0xe8 - 0x40]; K70_Dst date; void* ff8; char Shutdown(); };
 #pragma code_seg(".text$00702950")
 char K70_T::Shutdown()
 {

@@ -6,7 +6,7 @@
 #define V16 V4 V4 V4 V4
 #endif
 struct G995l_Xf_007D2D20 {
-    unsigned char serial; unsigned char flags; char pad[2]; float m[13];
+    unsigned char serial; unsigned char flags; char pad_0xad[2]; float m[13];
     __forceinline G995l_Xf_007D2D20 &operator=(const G995l_Xf_007D2D20 &o) {
         m[0] = o.m[0]; m[1] = o.m[1]; m[2] = o.m[2]; m[3] = o.m[3]; m[4] = o.m[4]; m[5] = o.m[5];
         m[6] = o.m[6]; m[7] = o.m[7]; m[8] = o.m[8]; m[9] = o.m[9]; m[10] = o.m[10]; m[11] = o.m[11]; m[12] = o.m[12];
@@ -17,13 +17,13 @@ struct G995l_Xf_007D2D20 {
 struct G995l_Cam_007D2D20 { G995l_Xf_007D2D20* ViewXform(); };
 struct G995l_Dev_007D2D20 { V16 V16 V4 V4 V1 virtual void SetModelView(float*); };
 struct G995l_DC_007D2D20 {
-    char pad0[0x30];
+    char pad_0xad0[0x30];
     G995l_Dev_007D2D20 *mDev;      // 0x30
-    char pad34[8];
+    char pad_0xad34[8];
     G995l_Cam_007D2D20 *mCam;      // 0x3c
-    char pad40[0x138 - 0x40];
+    char pad_0x40[0x138 - 0x40];
     bool mValid;          // 0x138
-    char pad139[0x174 - 0x139];
+    char pad_0x139[0x174 - 0x139];
     G995l_Xf_007D2D20 mXf;         // 0x174
     float mMat[16];       // 0x1ac
     void ResetModelViewTransform();

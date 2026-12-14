@@ -4,9 +4,9 @@ struct IH { virtual void q0(); virtual void q1(); };
 struct Hook : RC, IH {
 	int field; Hook(); };
 struct Hk { Hk(); };
-struct W { char pad[0x330]; unsigned char sc; char p2[7]; unsigned char f; char p3[0xe]; unsigned f1, f2; };
+struct W { char pad_0xad[0x330]; unsigned char sc; char pad_u1[7]; unsigned char f; char pad_u2[0xe]; unsigned f1, f2; };
 struct V3 {
-	char pad[0x328]; float a; float b; unsigned char on; char pp[8]; unsigned char z;
+	char pad_0xad[0x328]; float a; float b; unsigned char on; char pp[8]; unsigned char z;
 	void DoBegin(); void DoEnd();
 	void SetScrolling(bool s, float x, float y);
 };

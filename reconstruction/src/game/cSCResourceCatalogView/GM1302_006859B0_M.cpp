@@ -29,7 +29,7 @@ struct Par78 { V4 V4 V4 virtual int S12(); };
 struct SLBuf78 {
     int f0;
     Par78* f4;
-    char pad[0x28];
+    char pad_0xad[0x28];
     SLBuf78(int, int, int, int, int);
     ~SLBuf78();
 };

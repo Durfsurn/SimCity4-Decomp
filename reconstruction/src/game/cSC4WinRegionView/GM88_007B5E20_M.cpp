@@ -1,5 +1,5 @@
 struct G88A_007B5E20 {
-    char pad[0xf0]; int f0; int f4; char pad2[8]; int *beg; int *end;
+    char pad_0xad[0xf0]; int f0; int f4; char pad_0xad2[8]; int *beg; int *end;
     void Upd_007B59B0(int v);
     void Set(int a, int b);
 };

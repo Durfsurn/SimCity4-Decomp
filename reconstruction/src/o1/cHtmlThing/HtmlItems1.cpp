@@ -9,9 +9,9 @@
 class cRZString
 {
 public:
-	char pad0[4];
+	char pad_0xad0[4];
 	std::string str;
-	char pad1[0x14 - 4 - sizeof(std::string)];
+	char pad_0xad1[0x14 - 4 - sizeof(std::string)];
 	cRZString *Assign(const cRZString &other);   // 0x00424380
 };
 

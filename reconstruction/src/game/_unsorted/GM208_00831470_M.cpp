@@ -1,5 +1,5 @@
 struct G208S24_00831470 { int a[6]; };
-struct G208S32_00831470 { int a[4]; int k; int b; int c; unsigned char t; char p[3]; };
+struct G208S32_00831470 { int a[4]; int k; int b; int c; unsigned char t; char pad_u1[3]; };
 typedef void (__cdecl *G208F_00831470)(int,int,G208S24_00831470,G208S24_00831470,G208S32_00831470);
 extern G208F_00831470* DAT_00ac1b44[];
 #pragma code_seg(".text$00831470")

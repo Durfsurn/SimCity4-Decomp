@@ -68,7 +68,7 @@ struct Dlg745 {
     V1 V1 virtual void f55(int, int, int, int);
     V1 V1 V1 V16 V16 V4 V4 V1 V1 V1 virtual void f100(int);
     V4 V1 virtual void f106(int); V1 virtual int f108(int, int, int);
-    Own745 *f4; char pad[0xd0]; Mem745 d8; char pad2[0x30]; int f10c; Win745 *f110;
+    Own745 *f4; char pad_0xad[0xd0]; Mem745 d8; char pad_0xad2[0x30]; int f10c; Win745 *f110;
     char FUN_0099bc31();
     void FUN_009c21c5();
     void FUN_0099ba3e();

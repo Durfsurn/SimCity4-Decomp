@@ -5,7 +5,7 @@ public:
     virtual void v14(); virtual void v15(); virtual void v16(); virtual void v17(); virtual void v18(); virtual void v19(); virtual void v20();
     virtual void v21(); virtual void v22(); virtual void v23(); virtual void v24(); virtual void v25();
     virtual void Close();
-    char pad[0x3d - 4];
+    char pad_0x4[0x3d - 4];
     bool m3d;
     bool m3e;
     void Reset();

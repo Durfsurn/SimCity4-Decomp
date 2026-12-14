@@ -31,7 +31,7 @@ void *RZSTLAlloc_009A9A89(unsigned int);   // 0x0090CF54
 void RZSTLFree_009A9A89(void *);   // 0x0090CF63
 struct Msg_009A9A89 { uint32_t id; void *p; void *q; int r; };
 struct ListNode_009A9A89 { ListNode_009A9A89 *next; ListNode_009A9A89 *prev; void *val; };
-struct RbNode_009A9A89 { char pad[8]; RbNode_009A9A89 *left; char pad2[0xc]; int key; };
+struct RbNode_009A9A89 { char pad_0xad[8]; RbNode_009A9A89 *left; char pad_0xad2[0xc]; int key; };
 
 struct Grid_009A9A89
 {

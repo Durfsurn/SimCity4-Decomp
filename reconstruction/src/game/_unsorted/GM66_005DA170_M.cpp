@@ -1,5 +1,5 @@
 struct G66F_1_005DA170 { void* H(void* a); };
-struct G66F_0_005DA170 { virtual void a0();virtual void a1();virtual void a2();virtual void a3();virtual void a4();virtual void a5();virtual void a6();virtual void a7();virtual void a8();
+struct G66F_0_005DA170 { virtual void vfn_0x0();virtual void vfn_0x4();virtual void vfn_0x8();virtual void vfn_0xc();virtual void vfn_0x10();virtual void vfn_0x14();virtual void vfn_0x18();virtual void vfn_0x1c();virtual void vfn_0x20();
  virtual void Fn(void** p); };
 #pragma code_seg(".text$005DA170")
 G66F_0_005DA170* __cdecl gm66_005DA170(G66F_0_005DA170* p, G66F_1_005DA170* b) {

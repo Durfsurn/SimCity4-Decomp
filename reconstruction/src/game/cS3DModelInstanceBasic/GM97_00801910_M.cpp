@@ -1,11 +1,11 @@
 typedef unsigned short u16;
 struct G97R_00801910 { virtual void v0(); virtual unsigned AddRef(); virtual unsigned Release(); };
 struct G97Base_00801910 { virtual void *Del(unsigned f); };
-struct G97_0048C940_00801910 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4();
+struct G97_0048C940_00801910 { virtual void v0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10();
   virtual unsigned AddRef(); bool QI(unsigned id, void **out); };
-struct G97_005D8130_00801910 { char p[4]; u16 w, h; void GetSize(unsigned *out); };
-struct G97_005E2A80_00801910 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4();
-  virtual bool V5(); char pad[0x38-4]; G97R_00801910 *r; bool Shut(); void F5e8980(); };
+struct G97_005D8130_00801910 { char pad_u1[4]; u16 w, h; void GetSize(unsigned *out); };
+struct G97_005E2A80_00801910 { virtual void v0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10();
+  virtual bool vfn_0x14(); char pad_0x4[0x38-4]; G97R_00801910 *r; bool Shut(); void F5e8980(); };
 struct G97_00801910 { unsigned Rel(); };
 #pragma code_seg(".text$00801910")
 unsigned G97_00801910::Rel()

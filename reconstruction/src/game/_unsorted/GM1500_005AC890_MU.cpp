@@ -47,10 +47,10 @@ __forceinline Ref_5AC890_005AC890<Y_5AC890_005AC890> GetY_5AC890_005AC890(Model_
 }
 struct Holder_5AC890_005AC890 {
     void SetModel(Model_5AC890_005AC890 *m);
-    char pad0[0x220];
+    char pad_0xad0[0x220];
     Ref_5AC890_005AC890<Model_5AC890_005AC890> model;
     Ref_5AC890_005AC890<Y_5AC890_005AC890> y;
-    char pad228[0x274 - 0x228];
+    char pad_0x228[0x274 - 0x228];
     float size;
 };
 #pragma code_seg(".text$005AC890")

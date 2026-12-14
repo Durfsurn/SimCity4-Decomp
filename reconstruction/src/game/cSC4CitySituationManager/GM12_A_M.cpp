@@ -1,6 +1,6 @@
 extern signed char DAT_00b50a78;
 extern char DAT_00abd414[];
-struct gm12V { char pad[0x7e]; unsigned char facing; bool OnMouseDownR(int, int, unsigned); unsigned GetFacing(); };
+struct gm12V { char pad_0xad[0x7e]; unsigned char facing; bool OnMouseDownR(int, int, unsigned); unsigned GetFacing(); };
 #pragma code_seg(".text$005BE2E0")
 bool gm12V::OnMouseDownR(int, int, unsigned) { return false; }
 #pragma code_seg(".text$006C2090")

@@ -4,12 +4,12 @@ struct G115Z_004CC0B0 { virtual void c0(); virtual void c1(); virtual void c2();
 struct G115U_004CC0B0 { virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void d6(); virtual void d7(); virtual void d8(); virtual void d9(); virtual void d10(); virtual void d11(); virtual void d12(); virtual void d13(); virtual void d14(); virtual void d15(); virtual void d16();  virtual void Slot17(int a, int b); };
 struct G115W_004CC0B0 { virtual void e0(); virtual void e1(); virtual void e2(); virtual void e3(); virtual void e4(); virtual void e5(); virtual void e6();  virtual void Slot7(); };
 struct G115C_004CC0B0 {
-	char p0[0x1c]; G115Z_004CC0B0 *z;
-	char p1[0x2c - 0x20]; G115U_004CC0B0 *u;
-	char p2[0x40 - 0x30]; int f40;
+	char pad_u1[0x1c]; G115Z_004CC0B0 *z;
+	char pad_0x20[0x2c - 0x20]; G115U_004CC0B0 *u;
+	char pad_0x30[0x40 - 0x30]; int f40;
 	G115Y_004CC0B0 *y;
-	char p3[0x50 - 0x48]; G115W_004CC0B0 w;
-	char p4[0x88 - 0x54]; char flag;
+	char pad_0x48[0x50 - 0x48]; G115W_004CC0B0 w;
+	char pad_0x54[0x88 - 0x54]; char flag;
 	bool OnMouseExit();
 	void Fn_004CACC0(int a);
 };

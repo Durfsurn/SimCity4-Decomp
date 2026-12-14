@@ -10,7 +10,7 @@ void *__cdecl Memmove_009eeb70_00483AA0(void *d, const void *s, unsigned n);
 typedef std::vector<unsigned long> Vec383j_00483AA0;
 struct W383j_00483AA0 {
     D32_00483AA0(va) D32_00483AA0(vb) D16_00483AA0(vc) D4_00483AA0(vd) D1_00483AA0(ve) virtual void Sel_00483AA0(int a, int b);
-    char pad1[0x154 - 4]; unsigned f154; char pad2[0x19c - 0x158]; int state; Vec383j_00483AA0 vec;
+    char pad_0x4[0x154 - 4]; unsigned f154; char pad_0x158[0x19c - 0x158]; int state; Vec383j_00483AA0 vec;
     bool Chk_004838c0_00483AA0(Vec383j_00483AA0 *v, int z);
     void F();
 };

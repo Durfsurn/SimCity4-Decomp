@@ -8,9 +8,9 @@ struct gm1214_W99 { void FUN_0099b6a5(); };
 struct gm1214_B47C990
 {
     void *vt0;
-    char pad04[0xd4];
+    char pad_0xad04[0xd4];
     void *vtd8;
-    char pad0dc[0x128 - 0xdc];
+    char pad_0xdc[0x128 - 0xdc];
     __forceinline gm1214_B47C990()
     {
         ((gm1214_W99 *)this)->FUN_0099b6a5();

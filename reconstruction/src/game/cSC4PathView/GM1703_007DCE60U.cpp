@@ -16,7 +16,7 @@ struct V3_007DCE60 {
     void Normalize2_007DCE60() { *this = *this * (1.0f / Length()); }
 };
 struct P7D_007DCE60 {
-    char pad[0x10];
+    char pad_0xad[0x10];
     float w;
     void F(V3_007DCE60 *a, V3_007DCE60 *b, V3_007DCE60 *o1, V3_007DCE60 *o2);
 };

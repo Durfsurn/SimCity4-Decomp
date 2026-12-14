@@ -58,8 +58,8 @@ extern G200Rm_00494800 *DAT_00b43ca8;
 extern G200Rp_00494800 *DAT_00b43cc4;
 extern int DAT_00b216fc;
 struct G200_00494800 {
-    char pad[8]; bool inited; char pad1[7]; G200Rm_00494800 *rm; G200Obj_00494800 *o14; int f18;
-    char pad2[0x58 - 0x1c]; void *f58; char pad3[0xc4 - 0x5c]; int c4, c8, cc;
+    char pad_0xad[8]; bool inited; char pad_0xad1[7]; G200Rm_00494800 *rm; G200Obj_00494800 *o14; int f18;
+    char pad_0x1c[0x58 - 0x1c]; void *f58; char pad_0x5c[0xc4 - 0x5c]; int c4, c8, cc;
     void Filters_00493EF0();
     void Load_0048EB50();
     bool Init();

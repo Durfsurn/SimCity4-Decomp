@@ -24,7 +24,7 @@ struct Src69_0069FB00 {
 };
 extern Src69_0069FB00* g_pSim69_0069FB00;
 struct Crime69_0069FB00 {
-    unsigned char pad[0x9c];
+    unsigned char pad_0xad[0x9c];
     int hist[3][4];
     void DoCensus();
 };

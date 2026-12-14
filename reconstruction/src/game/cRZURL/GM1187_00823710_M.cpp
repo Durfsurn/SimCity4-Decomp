@@ -2,7 +2,7 @@
 struct G310_I { int p; int a; int b; void Init_004089B0(int s, int off, int n, char *al); };
 struct G310_S { void *vt; G310_I str; int z; };
 struct G310_U {
-    char f0; char ok; char pad[2];
+    char f0; char ok; char pad_0xad[2];
     int type;
     char data[0x10];
     int gf[40];

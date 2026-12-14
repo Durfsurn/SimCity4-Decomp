@@ -85,7 +85,7 @@ struct cISC4Occupant_VT {        // interface of cSC4Occupant, 34 slots (OpenSC4
 struct S5E8B10 {
   D4(a) D4(b) D4(c) virtual void d1(); virtual void d2(); virtual void d3();
   virtual void V15(unsigned a, int b);
-  char pad[0x2b];
+  char pad_0xad[0x2b];
   unsigned char flags;
   void F(char vis, char notify);
 };

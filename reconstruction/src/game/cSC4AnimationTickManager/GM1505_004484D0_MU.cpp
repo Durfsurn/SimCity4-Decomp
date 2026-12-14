@@ -14,12 +14,12 @@ struct Srv448_004484D0 { P4_004484D0(a) virtual void Remove(Svc448_004484D0*); P
 Srv448_004484D0* __cdecl GetSrv448_004484D0();
 struct Timer448_004484D0 { void Reset(); };
 struct C448_004484D0 {
-    char p0[0xc];
+    char pad_u1[0xc];
     Svc448_004484D0 mc;
-    bool m2c; char p2d[3];
+    bool m2c; char pad_0x2d[3];
     Dev448_004484D0* m30; int p34;
-    Timer448_004484D0 m38; char p39[0x84 - 0x39];
-    int m84; int p88; bool m8c; char p8d[0xb0 - 0x8d];
+    Timer448_004484D0 m38; char pad_0x39[0x84 - 0x39];
+    int m84; int p88; bool m8c; char pad_0x8d[0xb0 - 0x8d];
     std::list<std::pair<int, Obj448_004484D0*> > mb0;
     Set448_004484D0 mb4;
     Set448_004484D0 mc8[4];

@@ -24,14 +24,14 @@ struct Tree_7E5_007E5030 {
 struct D_7E5_007E5030 {
     void *vt0;
     int *vb;
-    char p8[0x90 - 8];
+    char pad_0x8[0x90 - 8];
     VecEl_7E5_007E5030 els;
     Vec_7E5_007E5030 v9c;
     Tree_7E5_007E5030 tree;
     Ref_7E5_007E5030 ref;
-    char pc0[0xcc - 0xc0];
+    char pad_0xc0[0xcc - 0xc0];
     Str_7E5_007E5030 s1;
-    char pd4[0xe0 - 0xd4];
+    char pad_0xd4[0xe0 - 0xd4];
     Str_7E5_007E5030 s2;
     void BaseDtor_007E5030();
     void Dtor();

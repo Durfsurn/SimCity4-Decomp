@@ -158,7 +158,7 @@ struct FS397a { D4(a) D4(b) D4(c) D4(d) D4(e) D1(f1) D1(f2) virtual float g(unsi
 struct WS397a { D4(a) D4(b) D4(c) virtual unsigned w(); virtual unsigned h(); D4(e) D4(f) virtual float g(unsigned, unsigned); };
 struct T397a {
     D4(a) D4(b) D4(c) D4(d) virtual int cnt();
-    char pad0[0x44]; US397a *a1; US397a *a2; US397a *a3; char pad1[0x28]; WS397a *w; FS397a *b2; FS397a *b3;
+    char pad_0xad0[0x44]; US397a *a1; US397a *a2; US397a *a3; char pad_0xad1[0x28]; WS397a *w; FS397a *b2; FS397a *b3;
     float F();
 };
 #pragma code_seg(".text$006F7720")

@@ -10,8 +10,8 @@ struct IEff_005EE580 { V1 V1 virtual void Release(); V4 V4 V4 virtual void Stop(
 struct ISub_005EE580 { V4 virtual void Add(); virtual bool Ok(); };
 struct PropOcc_005EE580 { bool PlaceInOccupantManager(int a); };
 struct Decal_005EE580 {
-    char p0[0x33]; W_prmw_005EE580<unsigned char> b33; char p34[0x64 - 0x34]; int i64; char p68[0x80 - 0x68];
-    float f80, f84, f88, f8c; char b90; char p91[3]; IEff_005EE580 *p94;
+    char pad_u1[0x33]; W_prmw_005EE580<unsigned char> b33; char pad_0x34[0x64 - 0x34]; int i64; char pad_0x68[0x80 - 0x68];
+    float f80, f84, f88, f8c; char b90; char pad_0x91[3]; IEff_005EE580 *p94;
     bool DoMessage(IMsg_005EE580 *m);
 };
 #pragma code_seg(".text$005EE580")

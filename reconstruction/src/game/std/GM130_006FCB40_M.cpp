@@ -3,9 +3,9 @@ struct G130N_006FCB40 {
     G130N_006FCB40 *next, *prev;
     int pad0;
     void *p0c;
-    char pad[0x24 - 0x10];
+    char pad_0x10[0x24 - 0x10];
     void *p24;
-    char pad2[0x34 - 0x28];
+    char pad_0x28[0x34 - 0x28];
     G130L_006FCB40 *inner;
 };
 void __cdecl G130Free_0090CF63(void *p);

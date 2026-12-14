@@ -36,7 +36,7 @@ extern I* g_b43cb8_00607190;
 extern Disp_00607190* g_b43ccc_00607190;
 struct CC {
 	V4 V1 V1 virtual void S6_00607190();
-	int f04; float f08; int f0c; int f10; char f14; char p15[3]; I* f18; int f1c; int f20, f24, f28; LN_00607190* f2c; VA607_00607190 va; VB607_00607190 vb; VC607_00607190 vc;
+	int f04; float f08; int f0c; int f10; char f14; char pad_0x15[3]; I* f18; int f1c; int f20, f24, f28; LN_00607190* f2c; VA607_00607190 va; VB607_00607190 vb; VC607_00607190 vc;
 	bool Init(int a0, float a1, float a2, int a3, int a4, int a5);
 };
 #pragma code_seg(".text$00607190")

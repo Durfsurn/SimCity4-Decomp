@@ -80,13 +80,13 @@ struct cSC4Airplane_00a94ab0_VT {        // vtable 00a94ab0, 34 slots (OpenSC4 A
 #define D32(n) D16(n##a) D16(n##b)
 struct QF { float f[0x24]; };
 struct RF { QF *Get_0046b4a0(); };
-struct PF { char pad[0xc]; RF *r; char pad2[0x64 - 0x10]; QF *q; };
+struct PF { char pad_0xad[0xc]; RF *r; char pad_0x10[0x64 - 0x10]; QF *q; };
 struct Plane {
     D32(pa) D32(pb) D2(pc) D1(pd)
     virtual PF *Get();
-    char p[0x258 - 4];
+    char pad_0x4[0x258 - 4];
     float g258;
-    char p2[0x300 - 0x25c];
+    char pad_0x25c[0x300 - 0x25c];
     float h[12];
     void Load();
 };

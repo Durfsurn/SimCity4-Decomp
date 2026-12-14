@@ -21,8 +21,8 @@ struct Air504_00504980 {
     V1 virtual void s109_00504980(float);
     V16 V1 V1 virtual void s128_00504980();
     Sub504_00504980 sub;
-    char p1[0x1e8 - 8]; char f1e8; char p2[3]; int i1ec; char p3[0x1fc - 0x1f0]; float f1fc;
-    char p4[0x228 - 0x200]; char f228; char p5[3]; float f22c;
+    char pad_0x8[0x1e8 - 8]; char f1e8; char pad_u1[3]; int i1ec; char pad_0x1f0[0x1fc - 0x1f0]; float f1fc;
+    char pad_0x200[0x228 - 0x200]; char f228; char pad_u2[3]; float f22c;
     void PG_00504980(float);
     void UP_00504980(float);
     char F(int a, float dt);

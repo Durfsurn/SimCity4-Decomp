@@ -17,9 +17,9 @@ struct Sys581 { V16 V16 V4 V4 V4 V1 V1 V1 virtual Mgr581* GetMgr(); };
 extern Sys581* g_b43cec;
 struct Snd581 { V16 V4 V1 virtual void Stop(Rel581* x, int a, int b); };
 extern Snd581* g_b43d0c;
-struct Info581 { char pad[0xc]; void* name; char pad2[8]; char active; };
+struct Info581 { char pad_0xad[0xc]; void* name; char pad_0xad2[8]; char active; };
 struct Obj581 {
-    char pad[0xc]; Info581* info; char pad2[0xc]; char on; char pad3[7]; Rel581* f24; Rel581* f28;
+    char pad_0xad[0xc]; Info581* info; char pad_0xad2[0xc]; char on; char pad_0xad3[7]; Rel581* f24; Rel581* f28;
     void Stop(int a);
 };
 #pragma code_seg(".text$00581120")

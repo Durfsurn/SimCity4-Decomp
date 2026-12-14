@@ -10,7 +10,7 @@ struct Msg_007770B0 { V4 virtual uint GetType(); };
 struct RefObj_007770B0 { V1 V1 virtual void Release(); };
 struct AutoRef_007770B0 { RefObj_007770B0* p; void FUN_005447b0(int); };
 struct RZStr_007770B0 { void* vt; char* b; char* e; char* c; int x; };
-struct SLBuf_007770B0 { int a; int b; int c; char pad[0x24]; void FUN_00602b70(uint, uint, uint, int, int); void FUN_00602be0(); };
+struct SLBuf_007770B0 { int a; int b; int c; char pad_0xad[0x24]; void FUN_00602b70(uint, uint, uint, int, int); void FUN_00602be0(); };
 struct Ent_007770B0 { uint a; uint b; };
 struct Obj18_007770B0 { V16 V1 V1 virtual int s18(); };
 struct Svc94_007770B0 { V16 V16 V1 V1 V1 virtual Obj18_007770B0* s35(); };
@@ -21,7 +21,7 @@ extern Ent_007770B0 DAT_00ab52a4[][3];
 extern void* PTR_FUN_00a80810_007770B0;
 void* __cdecl FUN_0090cf54_007770B0(uint);
 void __cdecl FUN_0090cf63_007770B0(void*);
-struct Prog_007770B0 { char pad[0x10]; AutoRef_007770B0 r10; AutoRef_007770B0 r14; char FUN_007770b0(Msg_007770B0* m); };
+struct Prog_007770B0 { char pad_0xad[0x10]; AutoRef_007770B0 r10; AutoRef_007770B0 r14; char FUN_007770b0(Msg_007770B0* m); };
 char __cdecl FUN_005dda40_007770B0(RZStr_007770B0*, AutoRef_007770B0*, AutoRef_007770B0*, int, int);
 #pragma code_seg(".text$007770B0")
 char Prog_007770B0::FUN_007770b0(Msg_007770B0* m)

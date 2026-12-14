@@ -10,7 +10,7 @@ struct G163_N_006DA6A0 {
 struct G163_S_006DA6A0 {
     virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); 
     virtual unsigned Watered(float a, float b);
-    char pad[0x34 - 4];
+    char pad_0x4[0x34 - 4];
     G163_N_006DA6A0 *net;
     unsigned IsBuildingWatered(G163_P_006DA6A0 *o);
 };

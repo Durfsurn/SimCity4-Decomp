@@ -135,7 +135,7 @@ struct G170D_Ped_0054D790 {
   virtual void p132();
   virtual void p133();
   virtual void On218();
-  G170D_Sub_0054D790 sub; char pad[0x3c-4-4]; unsigned char f3c;
+  G170D_Sub_0054D790 sub; char pad_0xad[0x3c-4-4]; unsigned char f3c;
   bool Chk5101d0();
   bool F0054D790();
 };

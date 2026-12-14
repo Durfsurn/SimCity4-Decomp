@@ -1,4 +1,4 @@
-struct E238_005E56D0 { E238_005E56D0 *next; char pad[28]; };
+struct E238_005E56D0 { E238_005E56D0 *next; char pad_0xad[28]; };
 struct P238_005E56D0 { int a; int b; E238_005E56D0 *head; int cnt; E238_005E56D0 e[127]; };
 P238_005E56D0 *__cdecl Get238_0090D8E0_005E56D0(int n);
 #pragma code_seg(".text$005E56D0")

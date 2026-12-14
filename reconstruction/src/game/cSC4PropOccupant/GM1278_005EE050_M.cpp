@@ -3,12 +3,12 @@ struct G1278_I0EE0 { virtual void i0(); };
 struct G1278_I1EE0 { virtual void i1(); };
 struct G1278_AEE0 { virtual void a0(); };
 struct G1278_BEE0 { virtual void b0(); };
-struct G1278_CEE0 { virtual void c0(); char pad[0x10]; };
+struct G1278_CEE0 { virtual void c0(); char pad_0xad[0x10]; };
 struct G1278_DEE0 { virtual void d0(); };
 struct G1278_OccEE0 : G1278_AEE0, G1278_BEE0, G1278_CEE0, G1278_DEE0 {
     int pad20;
     unsigned id;
-    char pad28[12];
+    char pad_0xad28[12];
     G1278_OccEE0();
 };
 struct G1278_PropEE0 : G1278_I0EE0, G1278_I1EE0, G1278_OccEE0 {

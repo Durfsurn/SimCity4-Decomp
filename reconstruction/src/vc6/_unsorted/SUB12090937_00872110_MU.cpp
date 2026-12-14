@@ -3,7 +3,7 @@ class MssSrc_00872110 {
 public:
 	void (*mix)(void);
 	int f04, f08, f0c;
-	char pad10[0x98 - 0x10];
+	char pad_0x10[0x98 - 0x10];
 	int f98, f9c, fa0;
 	int Start(int a, int b, int c);
 };

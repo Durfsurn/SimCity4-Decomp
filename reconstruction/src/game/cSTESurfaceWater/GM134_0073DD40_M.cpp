@@ -4,7 +4,7 @@ struct G134S_0073DD40 { virtual bool QI(unsigned id, void **o); virtual void v1(
 void __cdecl G134_Wr_005D99A0(G134S_0073DD40 *s, void *p);
 struct G134P_0073DD40 { void B_0073D090(unsigned x); };
 struct G134C_0073DD40 {
-    char pad[0x10];
+    char pad_0xad[0x10];
     char *f10;
     void F(G134S_0073DD40 *s);
 };

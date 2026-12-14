@@ -17,7 +17,7 @@ struct Tmp_006AC3F0_006AC3F0 {
     ~Tmp_006AC3F0_006AC3F0() { vt = (void *)0xa80810; if (mem) Del_0090CF63_006AC3F0(mem); }
 };
 struct S_006AC3F0_006AC3F0 {
-    char pad[0x18]; V_006AC3F0_006AC3F0 vec; char pad2[0x28 - 0x20]; int f28; int f2c;
+    char pad[0x18]; V_006AC3F0_006AC3F0 vec; char pad_0x20[0x28 - 0x20]; int f28; int f2c;
     void F(int a, int b);
 };
 #pragma code_seg(".text$006AC3F0")

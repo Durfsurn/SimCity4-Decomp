@@ -1,5 +1,5 @@
 struct G126V_0059CBB0 { float *data; void Fn_464130(int n, int *v); };
-struct G126O_0059CBB0 { char p0[0xf0]; unsigned f0; char p1[0x178 - 0xf4]; G126V_0059CBB0 vec; };
+struct G126O_0059CBB0 { char pad_u1[0xf0]; unsigned f0; char pad_0xf4[0x178 - 0xf4]; G126V_0059CBB0 vec; };
 extern int *DAT_00b22d2c;
 void G126F_0067a660(void *g, char **a, int n);
 float G126F_0067bba0(char *p);

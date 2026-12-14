@@ -12,7 +12,7 @@ inline float Lerp_00585B00(float a, float b, float t) { return a + (b - a) * t; 
 inline float Lerp2_00585B00(float a, float b, float t) { return (b - a) * t + a; }
 struct KAMap_00585B00 {
     V4 V1 V1 V1 virtual float Get(int a, int x, int z);
-    char p4[0x34 - 4]; float scale;
+    char pad_0x4[0x34 - 4]; float scale;
     float Sample(int a, float x, float z);
 };
 #pragma code_seg(".text$00585B00")

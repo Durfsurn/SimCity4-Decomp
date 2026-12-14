@@ -20,7 +20,7 @@ struct WcBuckets_0056CEC0 {
     WcNode_0056CEC0 *const &operator[](unsigned i) const { return *(begin() + i); }
 };
 struct WcMgr_0056CEC0 {
-    char pad[0xa90];
+    char pad_0xad[0xa90];
     WcBuckets_0056CEC0 bk;
     __forceinline WcNode_0056CEC0 *Find(WcObj_0056CEC0 *k) const {
         WcNode_0056CEC0 *f;

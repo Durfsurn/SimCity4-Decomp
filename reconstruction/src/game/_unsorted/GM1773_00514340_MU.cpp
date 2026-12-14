@@ -43,7 +43,7 @@ struct cS3DModelProcessor_00514340 {
   bool SetModel(void *);
 };
 struct Crew54_00514340 : B0_51_00514340, B4_51_00514340 {
-  char pad[0xc0 - 8]; std::vector<Key54_00514340> keys; cRZAutoRefCount<Model54_00514340> model; cS3DModelProcessor_00514340 proc; Holder54_00514340 *holder;
+  char pad_0x8[0xc0 - 8]; std::vector<Key54_00514340> keys; cRZAutoRefCount<Model54_00514340> model; cS3DModelProcessor_00514340 proc; Holder54_00514340 *holder;
   void SetupModel();
 };
 #pragma code_seg(".text$00514340")

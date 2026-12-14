@@ -14,7 +14,7 @@ struct Nd { Nd *next, *prev; U *val; };
 struct L { Nd *h; void Dtor_00413e60(); };
 struct Q { V16(qa) V4(qb) V1(qc) virtual void Take(int x); V16(qd) V1(qe0) V1(qe1) V1(qe2) virtual bool Find(L *l, int *a, int *b, unsigned id, int n); };
 struct S_006BC930 {
-	char pad[0x68];
+	char pad_0xad[0x68];
 	Q *q;
 	void F(int a, int b);
 };

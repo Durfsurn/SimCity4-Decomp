@@ -11,7 +11,7 @@ struct G26b_V3_0058EC40 { float x, y, z;
 struct G26b_Mgr_0058EC40 { V4 V1 V1 V1 virtual void SetPos(G26b_V3_0058EC40*, float); virtual void Done(); };
 extern G26b_Mgr_0058EC40* g26b_mgr_0058EC40;
 __forceinline int G26b_Rnd_0058EC40(float f) { float t = (f - 0.5f) + 12582912.0f; int r = *(int*)&t - 0x4b400000; if (f == (float)(r + 1)) r = r + 1; return r; }
-struct G26b_T_0058EC40 { char p[0xd6c]; G26b_V3_0058EC40* pb; G26b_V3_0058EC40* pe; int p74; float* fb; float* fe; char p80[8]; float t; float rate; void Tick(float dt); };
+struct G26b_T_0058EC40 { char pad_u1[0xd6c]; G26b_V3_0058EC40* pb; G26b_V3_0058EC40* pe; int p74; float* fb; float* fe; char pad_0x80[8]; float t; float rate; void Tick(float dt); };
 #pragma code_seg(".text$0058EC40")
 void G26b_T_0058EC40::Tick(float dt)
 {

@@ -6,10 +6,10 @@ virtual void Exit();
 struct G195P_007E96E0_007E96E0 { void A_007E6C60(); void B_007E9090(int x, int y); };
 typedef std::vector<G195E_007E96E0_007E96E0 *> V195_007E96E0;
 struct G195T_007E96E0_007E96E0 {
-    char pad[0x128];
+    char pad_0xad[0x128];
     V195_007E96E0 v1;
     V195_007E96E0 v2;
-    char pad3[0x344 - 0x134 - 12];
+    char pad_0xad3[0x344 - 0x134 - 12];
     int f344, f348;
     bool Exit(int a);
 };

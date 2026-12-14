@@ -135,7 +135,7 @@ struct Buf785_005DF640 {
     __forceinline Buf785_005DF640() { cap = -1; heap = 0; }
     Q785_005DF640 **Get(unsigned);
     __forceinline ~Buf785_005DF640() { if (cap != -1 && heap) FUN_005e5620_005DF640(heap); } int _pad_prm[2]; };
-struct Sv785_005DF640 { char pad[0x14]; int m14; };
+struct Sv785_005DF640 { char pad_0xad[0x14]; int m14; };
 struct Mgr785_005DF640 {
     V4 V4 V1 V1
     virtual Sv785_005DF640 *S10();
@@ -151,9 +151,9 @@ extern Sim785_005DF640 *DAT_00b43dc4_005DF640;
 struct W785_005DF640 {
     W_prmw_005DF640<int> m0;
     Inner785_005DF640 s4;
-    char pad[0x33 - 8];
+    char pad_0x8[0x33 - 8];
     W_prmw_005DF640<unsigned char> m33;
-    char pad2[0x54 - 0x34];
+    char pad_0x34[0x54 - 0x34];
     W_prmw_005DF640<unsigned> m54;
     void F(char flag);
 };

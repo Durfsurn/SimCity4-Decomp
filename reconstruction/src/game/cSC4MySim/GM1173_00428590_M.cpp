@@ -553,15 +553,15 @@ struct VEff
 
 extern VEff *gEffectsMgr;      // 0x00B43DC4
 
-struct Rec10 { char pad[0x10]; char b10; char pad2[0x2b]; int m3c; };
-struct Rec3c { char pad[0x3c]; int m3c; void Fn434670(); };
+struct Rec10 { char pad_0xad[0x10]; char b10; char pad_0xad2[0x2b]; int m3c; };
+struct Rec3c { char pad_0xad[0x3c]; int m3c; void Fn434670(); };
 
 // command tools created by the MySim (ChangeHouse, ChangeJob, Dispatch)
 struct M;
 struct cToolBase : cIGZUnknown { virtual bool QueryInterface(uint32_t, void **); virtual uint32_t AddRef(); virtual uint32_t Release(); };
-struct cTool1 : cToolBase { char pad[0x90 - 4]; cTool1(M *owner); virtual bool Init(); };
-struct cTool2 : cToolBase { char pad[0x4c - 4]; cTool2(); bool Init(M *owner); };
-struct cTool3 : cToolBase { char pad[0x4c - 4]; cTool3(); bool Init(M *owner); };
+struct cTool1 : cToolBase { char pad_0x4[0x90 - 4]; cTool1(M *owner); virtual bool Init(); };
+struct cTool2 : cToolBase { char pad_0x4[0x4c - 4]; cTool2(); bool Init(M *owner); };
+struct cTool3 : cToolBase { char pad_0x4[0x4c - 4]; cTool3(); bool Init(M *owner); };
 extern cRZAutoRefCount<cIGZUnknown> gActiveTool;   // 0x00B20E0C
 
 template <class T> struct ARC2
@@ -628,7 +628,7 @@ struct IMSS
 
 struct M : MV
 {
-	char pad[0x2b8 - 4];
+	char pad_0x4[0x2b8 - 4];
 	M();
 	bool Fn426CE0();
 	void Fn426DF0(uint32_t id);

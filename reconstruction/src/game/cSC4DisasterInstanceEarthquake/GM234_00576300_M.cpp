@@ -7,8 +7,8 @@ struct G234Pri_00576300 : G234B0_00576300, G234B2_00576300 { void Call_00576280(
 extern G234Svc_00576300* DAT_00b43cb8;
 G234Mg_00576300* __cdecl G234_Mgr_00602600();
 struct G234_00576300 {
-	char p0[8]; bool inited; char p1[7]; G234Rf_00576300* f10; G234Rf_00576300* f14; G234Rf_00576300* f18;
-	char p2[0x104 - 0x1c]; G234Rf_00576300* f104; G234Rf_00576300* f108;
+	char pad_u1[8]; bool inited; char pad_u2[7]; G234Rf_00576300* f10; G234Rf_00576300* f14; G234Rf_00576300* f18;
+	char pad_0x1c[0x104 - 0x1c]; G234Rf_00576300* f104; G234Rf_00576300* f108;
 	bool Do();
 };
 #pragma code_seg(".text$00576300")

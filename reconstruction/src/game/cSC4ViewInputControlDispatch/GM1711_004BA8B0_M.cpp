@@ -69,7 +69,7 @@ int FUN_0090cf54(...);
 void __cdecl FUN_0090cf63(void *p);
 int FUN_009136b1(...);
 int FUN_00913a5c(...);
-struct A20 { void *vt; char *p; char pad[0x18]; void Ctor_00603580(int,int,int); int Fn_009D7E63(); };
+struct A20 { void *vt; char *p; char pad_0xad[0x18]; void Ctor_00603580(int,int,int); int Fn_009D7E63(); };
 int FUN_009eef04(...);
 int FUN_00a6d837(...);
 extern undefined DAT_00b21800;

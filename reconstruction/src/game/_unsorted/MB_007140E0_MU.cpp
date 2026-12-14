@@ -43,9 +43,9 @@ struct F9Map_007140E0 {
 extern int DAT_00ab3174_007140E0[];
 extern float DAT_00b4b110[9][13];
 struct F9Sim_007140E0 {
-    char p0[0x14];
+    char pad_u1[0x14];
     F9Grid_007140E0 *grid;                        // 14
-    char p18[0xc8 - 0x18];
+    char pad_0x18[0xc8 - 0x18];
     F9Map_007140E0 map;                           // c8
     void Update(F9A_007140E0 *a, bool add);
 };

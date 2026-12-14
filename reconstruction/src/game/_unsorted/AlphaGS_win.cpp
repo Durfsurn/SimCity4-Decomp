@@ -39,17 +39,17 @@ public:
 	virtual void V31(); virtual void V32(); virtual void V33(); virtual void V34(); virtual void V35(); virtual void V36();
 	virtual void V37(); virtual void V38(); virtual void V39();
 	virtual void Slot40(bool arg);
-	char pad[8 - 4];
+	char pad_0x4[8 - 4];
 	WRect area;   // +8
-	char pad18[0x2c - 0x18];
+	char pad_0x18[0x2c - 0x18];
 	uint32_t count2c;
-	char pad30[0x38 - 0x30];
+	char pad_0x30[0x38 - 0x30];
 	unsigned short counter38;
-	char pad3a[0x44 - 0x3a];
+	char pad_0x3a[0x44 - 0x3a];
 	uint32_t flags44;
-	char pad48[0x50 - 0x48];
+	char pad_0x48[0x50 - 0x48];
 	bool flag50;
-	char pad51[0x64 - 0x51];
+	char pad_0x51[0x64 - 0x51];
 	WRect rect64;   // +0x64
 };
 

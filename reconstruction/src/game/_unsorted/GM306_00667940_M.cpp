@@ -4,7 +4,7 @@ struct G306X_00667940 { virtual void s0(); virtual void s1(); virtual void s2();
   virtual int s5(void *a, unsigned b); };
 struct G306R_00667940 { G306X_00667940 *p; ~G306R_00667940(); };
 G306M_00667940 *__cdecl F8793EC();
-struct G306P_00667940 { char pad[0x28]; };
+struct G306P_00667940 { char pad_0xad[0x28]; };
 struct G306S_00667940 { int x; };
 struct G306T_00667940 : G306P_00667940, G306S_00667940 {
   bool Reg_00667940(); };

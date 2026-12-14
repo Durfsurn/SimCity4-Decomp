@@ -11,7 +11,7 @@ struct Y981l_007644B0 { V16 V16 V1 V1 virtual X981l_007644B0 *Find(int id); };
 struct S14_981l_007644B0 { V1 V1 V1 virtual Y981l_007644B0 *Get(); };
 struct S18_981l_007644B0 { V16 V16 V4 virtual float Rate(int t); V1 virtual __int64 Amount(int t); };
 struct W981l_007644B0 {
-    char p0[0x14]; S14_981l_007644B0 *m14; S18_981l_007644B0 *m18;
+    char pad_u1[0x14]; S14_981l_007644B0 *m14; S18_981l_007644B0 *m18;
     void SetVal(int id, __int64 v);
     void Update_007644B0();
     void Do(int type);

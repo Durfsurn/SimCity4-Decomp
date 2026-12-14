@@ -17,7 +17,7 @@ struct Tri_0068CC50_0068CC50 { long a, b, c; };
 class Obj_0068CC50_0068CC50 {
 public:
     bool Write(St_0068CC50_0068CC50* s);
-    char pad[0x38];
+    char pad_0xad[0x38];
     U_0068CC50_0068CC50* m38;
     int pad3c;
     U_0068CC50_0068CC50* m40;
@@ -27,12 +27,12 @@ public:
     U_0068CC50_0068CC50* m50;
     std::map<unsigned long, U_0068CC50_0068CC50*> m54;
     U_0068CC50_0068CC50* m60;
-    char pad64[0x14];
+    char pad_0xad64[0x14];
     long m78;
     long m7c;
-    char pad80[0xc8 - 0x80];
+    char pad_0x80[0xc8 - 0x80];
     std::list<Tri_0068CC50_0068CC50> mc8;
-    char padcc[0x140 - 0xcc];
+    char pad_0xcc[0x140 - 0xcc];
     long m140;
     long m144;
     unsigned short m148;

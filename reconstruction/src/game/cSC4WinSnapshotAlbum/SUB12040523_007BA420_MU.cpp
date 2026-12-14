@@ -11,7 +11,7 @@ public:
 };
 std::string Concat_7BA420_007BA420(const std::string *a, const std::string *b);
 struct Snap_7BA420_007BA420 {
-    char p[0x40]; RZS_7BA420_007BA420 a; char p2[0x60 - 0x54]; RZS_7BA420_007BA420 b;
+    char pad_u1[0x40]; RZS_7BA420_007BA420 a; char pad_0x54[0x60 - 0x54]; RZS_7BA420_007BA420 b;
     bool GetNewTempFileName_007BA420(RZS_7BA420_007BA420 *path, RZS_7BA420_007BA420 *name);
     bool F(RZS_7BA420_007BA420 *out);
 };

@@ -12,7 +12,7 @@ typedef void *(__cdecl *G97F_Fn)(u32, void *);
 bool __cdecl G97F_5ff510(void *a);
 struct G97F_Obj_00456AB0 { G97F_Obj0_00456AB0 *vt; };
 struct G97F_Notify_00456AB0 { void F752af0(u32 x, u32 z); };
-struct G97F_007418F0_00456AB0 { char p0[0x28]; u32 w; u32 h; char p1[0x38-0x30]; u32 stride; char p2[0x6c-0x3c]; unsigned char *cells; char p3[0xe8-0x70]; G97F_Notify_00456AB0 *n; unsigned char on;
+struct G97F_007418F0_00456AB0 { char pad_u1[0x28]; u32 w; u32 h; char pad_0x30[0x38-0x30]; u32 stride; char pad_0x3c[0x6c-0x3c]; unsigned char *cells; char pad_0x70[0xe8-0x70]; G97F_Notify_00456AB0 *n; unsigned char on;
   void Hide(u32 x, u32 z, bool hide); };
 #pragma code_seg(".text$00456AB0")
 void G97F_00456AB0::Erase(G97F_N456AB0_00456AB0 **out, G97F_N456AB0_00456AB0 *it)

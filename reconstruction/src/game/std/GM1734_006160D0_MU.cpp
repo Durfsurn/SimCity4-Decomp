@@ -2,7 +2,7 @@ struct G181_006160D0_V_006160D0_006160D0 { short* eos; void Free_00614380(void* 
 void FUN_00800ec0_006160D0(void* p, int n);
 struct G181_006160D0_006160D0 {
   short* f8;
-  char padc[4];
+  char pad_0xadc[4];
   G181_006160D0_V_006160D0_006160D0 f10;
   unsigned short f2c;
   unsigned Release();

@@ -23,18 +23,18 @@ struct G1519Ob_00607890_00607890 {
 };
 struct G1519Eff_00607890_00607890;
 struct G1519Cr_00607890_00607890 {
-    char pad[8];
+    char pad_0xad[8];
     G1519Ob_00607890_00607890 *lead;
     G1519Eff_00607890_00607890 *effect;
-    char pad10[0x1c - 0x10];
+    char pad_0x10[0x1c - 0x10];
     std::list<G1519Ob_00607890_00607890 *> vehicles;
-    char pad20[0x38 - 0x20];
+    char pad_0x20[0x38 - 0x20];
     bool b38;
-    char pad39[3];
+    char pad_0xad39[3];
     int m3c;
 };
 struct G1519NCC_00607890_00607890 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     int m18;
     G1519Eff_00607890_00607890 *CreateParticles_00607890(G1519Ob_00607890_00607890 *o);
     void CreateAutomata_00607890(G1519Cr_00607890_00607890 *c);

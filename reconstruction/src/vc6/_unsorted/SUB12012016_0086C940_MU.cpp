@@ -9,7 +9,7 @@ struct IKsPropertySet_0086C940 {
     virtual long __stdcall Get(const GUID&, ULONG, void*, ULONG, void*, ULONG, ULONG*) = 0;
     virtual long __stdcall Set(const GUID&, ULONG, void*, ULONG, void*, ULONG) = 0;
 };
-struct DSSample_0086C940 { char pad[0x44]; IKsPropertySet_0086C940* eax; };
+struct DSSample_0086C940 { char pad_0xad[0x44]; IKsPropertySet_0086C940* eax; };
 #pragma code_seg(".text$0086C940")
 extern "C" void SetEAXProp_0086C940(DSSample_0086C940* s, int level)
 {

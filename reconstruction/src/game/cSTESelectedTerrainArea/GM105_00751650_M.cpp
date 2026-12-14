@@ -6,11 +6,11 @@ struct G105_E_00751650 {
 struct G105_A_00751650 { void Touch_0045d460(int* idx); };
 struct G105_B_00751650 { G105_E_00751650* At_00751540(int* idx); };
 struct G105_S_00751650 {
-	char pad[0x8c];
+	char pad_0xad[0x8c];
 	G105_B_00751650 b;
-	char pad2[0xa0 - 0x8c - 1];
+	char pad_0xad2[0xa0 - 0x8c - 1];
 	G105_A_00751650 a;
-	char pad3[0xc0 - 0xa0 - 1];
+	char pad_0xad3[0xc0 - 0xa0 - 1];
 	int stride;
 	void AddTexturedSelection(int x, int y, const G105_E_00751650* e);
 };

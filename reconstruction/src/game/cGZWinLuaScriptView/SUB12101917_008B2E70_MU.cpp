@@ -46,7 +46,7 @@ template <> struct Fill<0> {};
 
 struct cGZMessage { uint32_t type, data1, data2, data3; };
 
-struct lua_State_008B2E70 { char pad0[0x10]; void *l_G; char pad1[0x2e - 0x14]; unsigned short nCcalls; };
+struct lua_State_008B2E70 { char pad_0xad0[0x10]; void *l_G; char pad_0x14[0x2e - 0x14]; unsigned short nCcalls; };
 struct lua_Debug_008B2E70 { int event; const char *name; const char *namewhat; const char *what; const char *source; int currentline; char rest[0x60 - 0x18]; };
 extern "C" {
 int lua_getstack_008B2E70(lua_State_008B2E70 *L, int level, lua_Debug_008B2E70 *ar);
@@ -55,7 +55,7 @@ int lua_yield_008B2E70(lua_State_008B2E70 *L, int nresults);
 }
 typedef int (*lua_CFunction)(lua_State_008B2E70 *L);
 
-struct sDbgCtx_008B2E70 { char pad[0x49]; char flag; char pad2[2]; int line; };
+struct sDbgCtx_008B2E70 { char pad_0xad[0x49]; char flag; char pad_0xad2[2]; int line; };
 
 // cSCLua_008B2E70 slots (see LuaThreads.cpp)
 class cSCLua_008B2E70 : public Fill<4>
@@ -494,7 +494,7 @@ void F8B28B0_008B2E70(cRZString *s);   // 0x008B28B0 (cdecl)
 struct cDbgWinD3_008B2E70 : W3_008B2E70
 {
 	cIX4_008B2E70 *f04;
-	char pad08[0x128 - 8];
+	char pad_0x8[0x128 - 8];
 	void *vt128;
 	cIMgrD3_008B2E70 *mgr;             // 12c
 	cRZAutoRefCount<cIObj130_008B2E70> src;   // 130
@@ -505,7 +505,7 @@ struct cDbgWinD3_008B2E70 : W3_008B2E70
 	cSub14c_008B2E70 s14c;             // 14c
 	L22_008B2E70 bps;                  // 150
 	int f154, f158, f15c;
-	bool b160, b161; char pad162[2];
+	bool b160, b161; char pad_0xad162[2];
 	int f164;
 
 	cFrameD3_008B2E70 *fr() { return (cFrameD3_008B2E70 *)&level; }
@@ -575,7 +575,7 @@ SL_008B2E70(cIUnkWin, 0x2c, void, (void *p))
 SL_008B2E70(cIMgrFind, 0x1c, int, (void *a, void *b))
 SL_008B2E70(cIMgrSel, 0x24, void, (int idx))
 
-struct sInfoX_008B2E70 { cIKey_008B2E70 *f0; char pad4[0x40 - 4]; int f40; char pad44[4]; char f48; char pad49[3]; int f4c; L20_008B2E70 l50; };
+struct sInfoX_008B2E70 { cIKey_008B2E70 *f0; char pad_0x4[0x40 - 4]; int f40; char pad_0xad44[4]; char f48; char pad_0xad49[3]; int f4c; L20_008B2E70 l50; };
 struct cSvcUnreg_008B2E70 : Fill<6> { virtual void Reg_008B2E70(void *p, uint32_t id) = 0; };   // +0x18
 
 struct cDbgWinX_008B2E70 : cDbgWinD3_008B2E70
@@ -624,7 +624,7 @@ SL_008B2E70(cIWinSlot40, 0x40, void, (int a))
 struct cIWinF_008B2E70 : Pad_008B2E70<0x14 / 4 - 3, W0_008B2E70> { virtual void m(); };
 SL_008B2E70(cIMgrSlot2c5, 0x2c, cIWinSlot2c *, (const cRZString &name, int a, int b, int c, int d))
 SL_008B2E70(cIThisSlot38, 0x38, void, (void *p))
-struct cLB9ABC95_008B2E70 { cLB9ABC95_008B2E70(uint32_t id); virtual bool qi_008B2E70(uint32_t, void **); virtual uint32_t AddRef(); virtual uint32_t Release(); char pad[0x2e4]; };   // 0x009ABC95
+struct cLB9ABC95_008B2E70 { cLB9ABC95_008B2E70(uint32_t id); virtual bool qi_008B2E70(uint32_t, void **); virtual uint32_t AddRef(); virtual uint32_t Release(); char pad_0xad[0x2e4]; };   // 0x009ABC95
 cIMgrD3_008B2E70 *Get913D22_008B2E70();   // 0x00913D22
 struct cDbgWinY_008B2E70 : cDbgWinD3_008B2E70
 {

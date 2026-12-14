@@ -13,11 +13,11 @@ public:
 struct cSC4View_7AC830_007AC830 { void SetScrollPos(int x, int y); };
 struct cClouds_7AC830_007AC830 { void SetOffset(const int* pt); };
 struct cIGZWin_7AC830_007AC830 {
-    virtual void v00_007AC830(); virtual void v04_007AC830(); virtual void v08_007AC830(); virtual void v0c_007AC830(); virtual void v10_007AC830(); virtual void v14_007AC830(); virtual void v18_007AC830(); virtual void v1c_007AC830();
+    virtual void vfn_0x0(); virtual void v04_007AC830(); virtual void v08_007AC830(); virtual void v0c_007AC830(); virtual void v10_007AC830(); virtual void v14_007AC830(); virtual void v18_007AC830(); virtual void v1c_007AC830();
     virtual void v20_007AC830(); virtual void Draw();
 };
 struct cRenderer_7AC830_007AC830 {
-    virtual void v00_007AC830(); virtual void v04_007AC830(); virtual void v08_007AC830(); virtual void v0c_007AC830(); virtual void v10_007AC830(); virtual void v14_007AC830(); virtual void v18_007AC830(); virtual void v1c_007AC830();
+    virtual void vfn_0x0(); virtual void v04_007AC830(); virtual void v08_007AC830(); virtual void v0c_007AC830(); virtual void v10_007AC830(); virtual void v14_007AC830(); virtual void v18_007AC830(); virtual void v1c_007AC830();
     virtual void v20_007AC830(); virtual void v24_007AC830(); virtual void v28_007AC830(); virtual void v2c_007AC830(); virtual void v30_007AC830(); virtual void v34_007AC830(); virtual void v38_007AC830(); virtual void v3c_007AC830();
     virtual void v40_007AC830(); virtual void v44_007AC830(); virtual void v48_007AC830(); virtual void v4c_007AC830(); virtual void v50_007AC830(); virtual void v54_007AC830(); virtual void v58_007AC830(); virtual void v5c_007AC830();
     virtual void v60_007AC830(); virtual void v64_007AC830(); virtual void v68_007AC830(); virtual void v6c_007AC830(); virtual void v70_007AC830(); virtual void v74_007AC830(); virtual void v78_007AC830(); virtual void v7c_007AC830();
@@ -25,14 +25,14 @@ struct cRenderer_7AC830_007AC830 {
     virtual void va0_007AC830(); virtual void va4_007AC830(); virtual void va8_007AC830(); virtual void vac_007AC830(); virtual void vb0_007AC830();
     virtual void GetSize(int* w, int* h);
 };
-struct cCamera_7AC830_007AC830 { char p[0x98]; float x; float z; };
+struct cCamera_7AC830_007AC830 { char pad_u1[0x98]; float x; float z; };
 struct Point_7AC830_007AC830 { int x, y; };
 struct Rect_7AC830_007AC830 { Point_7AC830_007AC830 tl, br; };
 __forceinline float fabsf_7AC830_007AC830(float x) { return (float)fabs(x); }
 __forceinline int FastRound_7AC830_007AC830(float f) { float t = f + 12582912.0f; return *(int*)&t - 0x4b400000; }
 class cSC4WinRegion_7AC830_007AC830 {
 public:
-    virtual void v00_007AC830(); virtual void v04_007AC830(); virtual void v08_007AC830(); virtual void v0c_007AC830(); virtual void v10_007AC830(); virtual void v14_007AC830(); virtual void v18_007AC830(); virtual void v1c_007AC830();
+    virtual void vfn_0x0(); virtual void v04_007AC830(); virtual void v08_007AC830(); virtual void v0c_007AC830(); virtual void v10_007AC830(); virtual void v14_007AC830(); virtual void v18_007AC830(); virtual void v1c_007AC830();
     virtual void v20_007AC830(); virtual void v24_007AC830(); virtual void v28_007AC830(); virtual void v2c_007AC830(); virtual void v30_007AC830(); virtual void v34_007AC830(); virtual void v38_007AC830(); virtual void v3c_007AC830();
     virtual void v40_007AC830(); virtual void v44_007AC830(); virtual void v48_007AC830(); virtual void v4c_007AC830(); virtual void v50_007AC830(); virtual void v54_007AC830(); virtual void v58_007AC830(); virtual void v5c_007AC830();
     virtual void v60_007AC830(); virtual void v64_007AC830(); virtual void v68_007AC830(); virtual void v6c_007AC830(); virtual void v70_007AC830(); virtual void v74_007AC830(); virtual void v78_007AC830(); virtual void v7c_007AC830();
@@ -43,22 +43,22 @@ public:
     virtual void v100_007AC830(); virtual void v104_007AC830(); virtual void v108_007AC830(); virtual void v10c_007AC830(); virtual void InvalidateRect_007AC830(unsigned long flags, int r);
     bool UpdateRendererPosition_007AC830();
     bool GZPaint();
-    char p4[0xdc];
+    char pad_u2[0xdc];
     cSC4View_7AC830_007AC830* mView;
     cClouds_7AC830_007AC830* mClouds;
-    char pe8[0x70];
+    char pad_0xe8[0x70];
     cIGZWin_7AC830_007AC830* mChild;
-    char p15c[8];
+    char pad_0x15c[8];
     cCamera_7AC830_007AC830* mCamera;
     cRenderer_7AC830_007AC830* mRenderer;
-    char p16c[0xc];
+    char pad_0x16c[0xc];
     float mX;
     float mZ;
     Rect_7AC830_007AC830 mBounds;
-    char p190[0x28];
+    char pad_0x190[0x28];
     cRZTimer_7AC830_007AC830 mTimer;
     int mInvalidateCount;
-    char p1ec[8];
+    char pad_0x1ec[8];
     float mTargetX;
     float mTargetZ;
     bool mScrolling;

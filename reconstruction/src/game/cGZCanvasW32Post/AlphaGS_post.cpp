@@ -40,9 +40,9 @@ public:
 	void Post98C630(HWND hwnd, uint32_t state, HWND other, int minimized);
 	void Post98C690();
 	void OnPaint(HWND hwnd, HDC hdc);
-	char pad[0x36];
+	char pad_0xad[0x36];
 	bool flag36;
-	char pad37[0xa0 - 0x37];
+	char pad_0x37[0xa0 - 0x37];
 	cEventQueue1 *queue;   // +0xa0
 	cEventFactory1 *factory;   // +0xa4
 };

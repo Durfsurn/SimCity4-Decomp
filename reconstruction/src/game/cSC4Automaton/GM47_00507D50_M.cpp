@@ -1,5 +1,5 @@
 struct G47R_00507D50 { virtual void v0(); virtual void AddRef(); virtual void Release(); };
-struct G47O_00507D50 { char pad[176]; G47R_00507D50 *p; void Set(G47R_00507D50 *n); };
+struct G47O_00507D50 { char pad_0xad[176]; G47R_00507D50 *p; void Set(G47R_00507D50 *n); };
 #pragma code_seg(".text$00507D50")
 void G47O_00507D50::Set(G47R_00507D50 *n)
 {

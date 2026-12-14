@@ -7,7 +7,7 @@
 struct Svc6b40_00516B40 { V1 V1 virtual void Release(); V16 V16 V4 V4 V1 V1 V1 virtual bool Has(int); };
 struct Fw6b40_00516B40 { virtual bool QI(unsigned, void**); V1 virtual void Release(); };
 extern Fw6b40_00516B40* DAT_00b43dc8_00516B40;
-struct X6b40_00516B40 { char pad[0x44]; std::list<int> l44; std::list<int> l48; };
+struct X6b40_00516B40 { char pad_0xad[0x44]; std::list<int> l44; std::list<int> l48; };
 struct C6b40_00516B40 { V16 V1 V1 virtual void f18_00516B40(bool); int p4[3]; X6b40_00516B40* m10; void CheckEffectTriggers(); };
 #pragma code_seg(".text$00516B40")
 void C6b40_00516B40::CheckEffectTriggers()

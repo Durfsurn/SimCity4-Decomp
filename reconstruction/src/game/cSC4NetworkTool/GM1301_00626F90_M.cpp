@@ -10,11 +10,11 @@ struct RCD_626 { int d[4]; RCD_626& operator=(const RCD_626&); };
 struct Cache_626 { void Clear(); int d[4]; };
 struct cSC4NetworkTool {
     V4 V4 V4 V1 virtual void s34(); V1 V1 virtual void s40(); virtual void s44();
-    char pad[0x18]; Cache_626 cache;
-    char pad1[0x60 - 0x2c]; std::vector<P8_626> v60;
-    char pad2[0xf0 - 0x6c]; std::vector<RCD_626> vf0;
-    char pad3[0x118 - 0xfc]; std::vector<P8_626> v118;
-    char pad4[0x1f4 - 0x124]; std::vector<unsigned> v1f4;
+    char pad_0xad[0x18]; Cache_626 cache;
+    char pad_0x2c[0x60 - 0x2c]; std::vector<P8_626> v60;
+    char pad_0x6c[0xf0 - 0x6c]; std::vector<RCD_626> vf0;
+    char pad_0xfc[0x118 - 0xfc]; std::vector<P8_626> v118;
+    char pad_0x124[0x1f4 - 0x124]; std::vector<unsigned> v1f4;
     int m200; float m204;
     void Reset();
 };

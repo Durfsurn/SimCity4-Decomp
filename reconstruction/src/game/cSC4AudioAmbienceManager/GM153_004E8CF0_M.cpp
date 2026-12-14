@@ -14,9 +14,9 @@ struct G153Obj_004E8CF0 {
 };
 struct G153Node_004E8CF0 { G153Node_004E8CF0 *next, *prev; G153Obj_004E8CF0 *obj; };
 struct G153_004E8CF0 {
-    char pad[0x2c];
+    char pad_0xad[0x2c];
     G153Node_004E8CF0 *head;
-    char pad2[0xb0 - 0x30];
+    char pad_0x30[0xb0 - 0x30];
     int fb0;
     bool HandleAutomatonMessage(G153Msg_004E8CF0 *m);
 };

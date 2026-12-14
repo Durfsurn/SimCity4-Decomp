@@ -35,13 +35,13 @@ class cItemF2
 public:
 	int32_t id;                  // +0
 	int32_t f04;
-	char pad08[0x14];            // +8 (text)
+	char pad_0xad08[0x14];            // +8 (text)
 	int32_t f1C;
 	void *obj;                   // +0x20
 	int32_t f24, f28, f2C, f30;
 	int32_t f34, f38, f3C, f40;
 	bool b44, b45, b46, b47, b48, b49, b4A, b4B;
-	char pad4C[0x34];
+	char pad_0xad4c[0x34];
 	cItemF2 *parent;             // +0x80
 	std::list<cItemF2 *> kids;   // +0x84
 	int32_t kidCount;            // +0x88
@@ -54,7 +54,7 @@ public:
 
 protected:
 	void *vptr;
-	char pad004[0xD4];
+	char pad_0xad004[0xD4];
 	uint32_t f0DC;
 };
 

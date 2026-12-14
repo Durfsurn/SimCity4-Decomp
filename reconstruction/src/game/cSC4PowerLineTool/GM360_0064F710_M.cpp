@@ -1,7 +1,7 @@
 struct S_64F710_0064F710 { char d[12]; void A(const S_64F710_0064F710 *o); };
 struct Q_64F710_0064F710 { int a, b, c; };
 struct T_64F710_0064F710 {
-    int a, b, c, d, e; char f, g; char pad[2]; S_64F710_0064F710 s; Q_64F710_0064F710 q;
+    int a, b, c, d, e; char f, g; char pad_0xad[2]; S_64F710_0064F710 s; Q_64F710_0064F710 q;
     T_64F710_0064F710 *Op(const T_64F710_0064F710 *o);
 };
 #pragma code_seg(".text$0064F710")

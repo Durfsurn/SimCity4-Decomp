@@ -1,7 +1,7 @@
 struct G141P_0063B130 { int x, y; };
-struct G141R_0063B130 { char pad[0x4c]; G141P_0063B130* b; G141P_0063B130* e; };
+struct G141R_0063B130 { char pad_0xad[0x4c]; G141P_0063B130* b; G141P_0063B130* e; };
 struct G141M_0063B130 { G141R_0063B130& Get(unsigned* k); };
-struct G141C_0063B130 { char pad[0x52]; char flag; };
+struct G141C_0063B130 { char pad_0xad[0x52]; char flag; };
 struct G141A_0063B130 { unsigned k; int dx, dy; };
 extern G141M_0063B130 DAT_00b452b0;
 struct G141T_0063B130 {

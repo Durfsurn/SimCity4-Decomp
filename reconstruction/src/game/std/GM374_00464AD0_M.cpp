@@ -9,7 +9,7 @@ extern const double K00A80990;
 struct E00464AD0_00464AD0 { char b[12]; void Set(int x, double *d); };
 struct Vec00464AD0_00464AD0 { E00464AD0_00464AD0 *begin; void Init(int n); };
 struct T00464AD0_00464AD0 {
-    char pad[0x18]; int w; int lg; int cx; int cy; float f28; float f2c; float f30; float f34; Vec00464AD0_00464AD0 v;
+    char pad_0xad[0x18]; int w; int lg; int cx; int cy; float f28; float f2c; float f30; float f34; Vec00464AD0_00464AD0 v;
     void F(int nw);
 };
 #pragma code_seg(".text$00464AD0")

@@ -11,10 +11,10 @@ struct gm1253_A_B {
 };
 struct gm1253_A_C {
     void *vt0, *vt4, *vt8;
-    char pad0c[0x18 - 0x0c];
+    char pad_0xc[0x18 - 0x0c];
     gm1253_A_L l18;
     gm1253_A_L l1c;
-    char pad20[0x38 - 0x20];
+    char pad_0x20[0x38 - 0x20];
     gm1253_A_B b38;
     gm1253_A_C *Dtor_006D5860(unsigned char flags);
 };

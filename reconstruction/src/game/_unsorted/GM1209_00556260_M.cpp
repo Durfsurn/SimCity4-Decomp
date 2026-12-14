@@ -128,7 +128,7 @@ extern undefined PTR_FUN_00a9c8b0;
 extern undefined PTR_FUN_00a9c938;
 
 #pragma code_seg(".text$00556260")
-struct C556260 { char pad[0x2c4]; int b; int e; char F5059c0(int x); char F(int x); };
+struct C556260 { char pad_0xad[0x2c4]; int b; int e; char F5059c0(int x); char F(int x); };
 char C556260::F(int x)
 {
     int *en = (int *)e;

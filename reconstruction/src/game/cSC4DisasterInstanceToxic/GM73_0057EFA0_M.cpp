@@ -1,4 +1,4 @@
-struct G73M_0057EFA0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3();  virtual unsigned Id(); };
+struct G73M_0057EFA0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();  virtual unsigned Id(); };
 struct G73P_0057EFA0 { void M_0057EE40(); };
 struct G73S_0057EFA0 { bool F(G73M_0057EFA0 *m); };
 #pragma code_seg(".text$0057EFA0")

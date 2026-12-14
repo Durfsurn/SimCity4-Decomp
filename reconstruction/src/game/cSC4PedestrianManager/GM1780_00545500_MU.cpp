@@ -3,13 +3,13 @@ struct E845l_00545500 { unsigned a; float b; E845l_00545500(unsigned x, float y)
 typedef std::list<E845l_00545500> L845l_00545500;
 struct Ped845l_00545500 {
     void *vt0, *vt1, *vt2, *vt3;
-    char pad0[0xa40 - 0x10];
+    char pad_0x10[0xa40 - 0x10];
     int a40, a44; unsigned a48;
-    char pad1[0xa8c - 0xa4c];
+    char pad_0xa4c[0xa8c - 0xa4c];
     int a8c, a90;
     L845l_00545500 l;
     L845l_00545500::iterator it;
-    char pad2[0xaa4 - 0xa9c];
+    char pad_0xa9c[0xaa4 - 0xa9c];
     float aa4;
     void *Base_00554360_00545500(); Ped845l_00545500 *Ctor();
 };

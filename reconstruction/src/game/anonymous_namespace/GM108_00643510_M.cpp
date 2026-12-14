@@ -3,13 +3,13 @@ struct G108M_00643510 { int pad; void *root; void Clear(); };
 struct G108S_00643510 { void Dtor(); };
 void G108Del_00643510(void *p);
 struct G108C_00643510 {
-    char pad0[0x24];
+    char pad_0xad0[0x24];
     void *buf;
     int pad1[2];
     G108El_00643510 *begin, *end;
     int pad2;
     G108M_00643510 m;
-    char pad3[0x50 - 0x44];
+    char pad_0x44[0x50 - 0x44];
     G108S_00643510 s;
     void Base();
     ~G108C_00643510();

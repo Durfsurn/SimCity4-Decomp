@@ -8,7 +8,7 @@ struct G152U_00764AD0 { D4(a) D4(b) virtual void a0(); virtual void a1(); virtua
     virtual G152V_00764AD0 *Get(); };
 struct G152T_00764AD0 { virtual void a0(); virtual void a1(); virtual void a2(); virtual G152U_00764AD0 *Get(); };
 struct G152S_00764AD0 {
-    char pad[0x10]; G152T_00764AD0 *t; char pad2[0x19d-0x14]; char f19d;
+    char pad_0xad[0x10]; G152T_00764AD0 *t; char pad_0x14[0x19d-0x14]; char f19d;
     void Fn();
 };
 #pragma code_seg(".text$00764AD0")

@@ -3,7 +3,7 @@
 extern void *PTR_00a80810[];
 struct gm1255_Vc_4D7F00 { void *vp; std::string s; int d;
   gm1255_Vc_4D7F00() { vp = PTR_00a80810; d = 0; } };
-struct gm1255_A_4D7F00 { gm1255_A_4D7F00(); virtual void a0(); char pad[0x24]; };
+struct gm1255_A_4D7F00 { gm1255_A_4D7F00(); virtual void a0(); char pad_0xad[0x24]; };
 struct gm1255_B_4D7F00 { virtual void b0(); };
 struct gm1255_C_4D7F00 : gm1255_A_4D7F00, gm1255_B_4D7F00 {
   int f2c, f30;

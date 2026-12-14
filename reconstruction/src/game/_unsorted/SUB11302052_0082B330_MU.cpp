@@ -19,7 +19,7 @@ struct IRenderer_0082B330 {
     virtual void End();                                 // +0xa0
 };
 struct C82B330_0082B330 {
-    char pad[0x10]; IRenderer_0082B330 *mRenderer;
+    char pad_0xad[0x10]; IRenderer_0082B330 *mRenderer;
     int Prepare_0082B330(unsigned a);
     bool Render(unsigned a, int target);
 };

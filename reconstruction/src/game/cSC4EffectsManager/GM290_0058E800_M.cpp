@@ -4,7 +4,7 @@ struct G290X_0058E800 { virtual void v0(); virtual void v1(); virtual void v2();
 G290X_0058E800 *FUN_00602160();
 struct G290S_0058E800;
 void __fastcall FUN_0058dd30(G290S_0058E800 *);
-struct G290S_0058E800 { char pad[0xdbc]; int f_dbc; int f_dc0; };
+struct G290S_0058E800 { char pad_0xad[0xdbc]; int f_dbc; int f_dc0; };
 #pragma code_seg(".text$0058E800")
 void __fastcall FUN_0058e800(G290S_0058E800 *self, int _edx, char flag)
 {

@@ -103,8 +103,8 @@ extern int G4_00b22bdc;
 int __cdecl F_005e55e0(int);
 int __cdecl F_005e5620(int);
 int __cdecl F_0090cf63(int);
-struct R_2_0 { virtual void p0(); virtual void p1(); virtual int f(); };
-struct R_5_0 { virtual void p0(); virtual void p1(); virtual void p2(); virtual void p3(); virtual void p4(); virtual int f(); };
+struct R_2_0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual int f(); };
+struct R_5_0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual int f(); };
 struct T_00413fe0 { int m(); };
 struct T_004638b0 { int m(); };
 struct T_00473ec0 { int m(); };
@@ -144,13 +144,13 @@ struct T_0097538e { int m(); };
 struct T_0097564d { int m(); };
 struct T_0099e1a2 { int m(); };
 struct T_00a6d837 { int m(); };
-struct V_0057C120 { int m(int a0); };
+struct V_0057C120 { char pad_0x0[0x8]; int f_0x8; int f_0xc;  int m(int a0); };
 #pragma code_seg(".text$0057C120")
 int V_0057C120::m(int a0)
 {
     *(int*)this = (int)&VT_00a9e69c;
-    *(int*)((char*)this + 8) = (int)&VT_00a9e66c;
-    *(int*)((char*)this + 12) = (int)&VT_00a9e65c;
+    f_0x8 = (int)&VT_00a9e66c;
+    f_0xc = (int)&VT_00a9e65c;
     int r1 = ((T_005781e0*)this)->m();
     if ((a0 & 1)) {
         int r2 = F_005e5620((int)this);
@@ -158,16 +158,16 @@ int V_0057C120::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_0057C2E0 { int m(int a0); };
+struct V_0057C2E0 { char pad_0x0[0x4]; int f_0x4; char pad_0x8[0x4]; int f_0xc;  int m(int a0); };
 #pragma code_seg(".text$0057C2E0")
 int V_0057C2E0::m(int a0)
 {
-    int r1 = *(int*)((char*)this + 12);
+    int r1 = f_0xc;
     *(int*)this = (int)&VT_00a9e640;
-    *(int*)((char*)this + 4) = (int)&VT_00a9e628;
-    if ((*(int*)((char*)this + 12))) {
+    f_0x4 = (int)&VT_00a9e628;
+    if ((f_0xc)) {
         int r2 = ((R_2_0*)r1)->f();
-        *(int*)((char*)this + 12) = 0;
+        f_0xc = 0;
     }
     int r3 = ((T_005e95c0*)this)->m();
     if ((a0 & 1)) {
@@ -176,14 +176,14 @@ int V_0057C2E0::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_0057EC40 { int m(int a0); };
+struct V_0057EC40 { char pad_0x0[0x8]; int f_0x8; int f_0xc; char pad_0x10[0x14]; int f_0x24;  int m(int a0); };
 #pragma code_seg(".text$0057EC40")
 int V_0057EC40::m(int a0)
 {
     *(int*)this = (int)&VT_00a9e8cc;
-    *(int*)((char*)this + 8) = (int)&VT_00a9e89c;
-    *(int*)((char*)this + 12) = (int)&VT_00a9e88c;
-    *(int*)((char*)this + 36) = (int)&VT_00a9e874;
+    f_0x8 = (int)&VT_00a9e89c;
+    f_0xc = (int)&VT_00a9e88c;
+    f_0x24 = (int)&VT_00a9e874;
     int r1 = ((T_005781e0*)this)->m();
     if ((a0 & 1)) {
         int r2 = F_005e5620((int)this);
@@ -191,14 +191,14 @@ int V_0057EC40::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_0057F030 { int m(int a0); };
+struct V_0057F030 { char pad_0x0[0x8]; int f_0x8; int f_0xc; unsigned char f_0x10;  int m(int a0); };
 #pragma code_seg(".text$0057F030")
 int V_0057F030::m(int a0)
 {
     *(int*)this = (int)&VT_00a9e940;
-    *(int*)((char*)this + 8) = (int)&VT_00a9e920;
-    *(int*)((char*)this + 12) = (int)&VT_00a9e910;
-    if ((unsigned char)(*(unsigned char*)((char*)this + 16))) {
+    f_0x8 = (int)&VT_00a9e920;
+    f_0xc = (int)&VT_00a9e910;
+    if ((unsigned char)(f_0x10)) {
         int r2 = ((T_0057eb80*)((char*)this + 8))->m();
     }
     int r3 = ((T_005650a0*)((char*)this + 60))->m();
@@ -210,14 +210,14 @@ int V_0057F030::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_0057F680 { int m(int a0); };
+struct V_0057F680 { char pad_0x0[0x8]; int f_0x8; int f_0xc; char pad_0x10[0x14]; int f_0x24;  int m(int a0); };
 #pragma code_seg(".text$0057F680")
 int V_0057F680::m(int a0)
 {
     *(int*)this = (int)&VT_00a9e9c4;
-    *(int*)((char*)this + 8) = (int)&VT_00a9e994;
-    *(int*)((char*)this + 12) = (int)&VT_00a9e984;
-    *(int*)((char*)this + 36) = (int)&VT_00a9e96c;
+    f_0x8 = (int)&VT_00a9e994;
+    f_0xc = (int)&VT_00a9e984;
+    f_0x24 = (int)&VT_00a9e96c;
     int r1 = ((T_005781e0*)this)->m();
     if ((a0 & 1)) {
         int r2 = F_005e5620((int)this);
@@ -225,31 +225,31 @@ int V_0057F680::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_00580C20 { int m(); };
+struct V_00580C20 { char pad_0x0[0x4]; int f_0x4; int f_0x8; char pad_0xc[0x10]; int f_0x1c; char pad_0x20[0x14]; int f_0x34; int f_0x38; int f_0x3c;  int m(); };
 #pragma code_seg(".text$00580C20")
 int V_00580C20::m()
 {
     int r1 = ((T_005e9220*)this)->m();
     *(int*)this = (int)&VT_00a9ecd8;
-    *(int*)((char*)this + 4) = (int)&VT_00a9ecbc;
-    *(int*)((char*)this + 8) = (int)&VT_00a9ec58;
-    *(int*)((char*)this + 28) = (int)&VT_00a9ec40;
-    *(int*)((char*)this + 52) = (G4_00b22bdc);
-    *(int*)((char*)this + 56) = (G4_00b22bdc);
-    *(int*)((char*)this + 60) = (G4_00b22bdc);
+    f_0x4 = (int)&VT_00a9ecbc;
+    f_0x8 = (int)&VT_00a9ec58;
+    f_0x1c = (int)&VT_00a9ec40;
+    f_0x34 = (G4_00b22bdc);
+    f_0x38 = (G4_00b22bdc);
+    f_0x3c = (G4_00b22bdc);
     return (int)this;
 }
 #pragma code_seg()
-struct V_00586940 { int m(int a0); };
+struct V_00586940 { char pad_0x0[0x4]; int f_0x4; char pad_0x8[0x4]; int f_0xc;  int m(int a0); };
 #pragma code_seg(".text$00586940")
 int V_00586940::m(int a0)
 {
     *(int*)this = (int)&VT_00a9f008;
-    *(int*)((char*)this + 4) = (int)&VT_00a9eff0;
+    f_0x4 = (int)&VT_00a9eff0;
     int r1 = ((T_008011f0*)((char*)this + 76))->m();
     int r2 = ((T_004638b0*)((char*)this + 20))->m();
-    if ((*(int*)((char*)this + 12))) {
-        int r4 = ((R_2_0*)(*(int*)((char*)this + 12)))->f();
+    if ((f_0xc)) {
+        int r4 = ((R_2_0*)(f_0xc))->f();
     }
     int r5 = ((T_0090d990*)((char*)this + 4))->m();
     if ((a0 & 1)) {
@@ -283,19 +283,19 @@ int V_005B9F50::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_005BDB00 { int m(int a0); };
+struct V_005BDB00 { char pad_0x0[0x4]; int f_0x4; char pad_0x8[0x4]; int f_0xc; char pad_0x10[0x88]; int f_0x98;  int m(int a0); };
 #pragma code_seg(".text$005BDB00")
 int V_005BDB00::m(int a0)
 {
     *(int*)this = (int)&VT_00aa1078;
-    *(int*)((char*)this + 4) = (int)&VT_00aa1064;
+    f_0x4 = (int)&VT_00aa1064;
     int r1 = ((T_005bd910*)this)->m(1);
     int r2 = ((T_006c6e90*)((char*)this + 156))->m();
-    if ((*(int*)((char*)this + 152))) {
-        int r4 = ((R_2_0*)(*(int*)((char*)this + 152)))->f();
+    if ((f_0x98)) {
+        int r4 = ((R_2_0*)(f_0x98))->f();
     }
-    if ((*(int*)((char*)this + 12))) {
-        int r6 = ((R_5_0*)(*(int*)((char*)this + 12)))->f();
+    if ((f_0xc)) {
+        int r6 = ((R_5_0*)(f_0xc))->f();
     }
     int r7 = ((T_0090d964*)((char*)this + 4))->m();
     if ((a0 & 1)) {
@@ -304,12 +304,12 @@ int V_005BDB00::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_005BE0D0 { int m(int a0); };
+struct V_005BE0D0 { char pad_0x0[0x4]; int f_0x4;  int m(int a0); };
 #pragma code_seg(".text$005BE0D0")
 int V_005BE0D0::m(int a0)
 {
     *(int*)this = (int)&VT_00aa10b0;
-    *(int*)((char*)this + 4) = (int)&VT_00aa109c;
+    f_0x4 = (int)&VT_00aa109c;
     int r1 = ((T_005bddf0*)((char*)this + 12))->m();
     int r2 = ((T_0090d964*)((char*)this + 4))->m();
     if ((a0 & 1)) {
@@ -318,31 +318,31 @@ int V_005BE0D0::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_005C0F40 { void m(); };
+struct V_005C0F40 { char pad_0x0[0x4]; int f_0x4; char pad_0x8[0x20]; int f_0x28;  void m(); };
 #pragma code_seg(".text$005C0F40")
 void V_005C0F40::m()
 {
     int r1 = ((T_005c0dc0*)this)->m();
-    int r2 = *(int*)((char*)this + 40);
-    if ((*(int*)((char*)this + 40))) {
-        int r3 = ((T_00930b02*)(void*)(int)((char*)(*(int*)((char*)this + 40)) + 16))->m();
+    int r2 = f_0x28;
+    if ((f_0x28)) {
+        int r3 = ((T_00930b02*)(void*)(int)((char*)(f_0x28) + 16))->m();
         int r4 = ((T_00920811*)(void*)(int)((char*)r2 + 4))->m();
         int r5 = F_005e5620(r2);
     }
-    *(int*)((char*)this + 40) = 0;
+    f_0x28 = 0;
     *(int*)this = (int)&VT_00a80810;
-    if ((*(int*)((char*)this + 4))) {
-        int r7 = F_0090cf63((*(int*)((char*)this + 4)));
+    if ((f_0x4)) {
+        int r7 = F_0090cf63((f_0x4));
     }
 }
 #pragma code_seg()
-struct V_005C5090 { int m(); };
+struct V_005C5090 { char pad_0x0[0x4]; int f_0x4; unsigned char f_0x8;  int m(); };
 #pragma code_seg(".text$005C5090")
 int V_005C5090::m()
 {
     *(int*)this = (int)&VT_00aa1648;
-    *(int*)((char*)this + 4) = 0;
-    *(unsigned char*)((char*)this + 8) = 0;
+    f_0x4 = 0;
+    f_0x8 = 0;
     int r1 = ((T_00913603*)((char*)this + 12))->m();
     *(int*)this = (int)&VT_00aa1afc;
     int r2 = ((T_0091360f*)((char*)this + 12))->m(0xCBADE58E);
@@ -367,17 +367,17 @@ int V_005C5110::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_005D9A60 { int m(int a0); };
+struct V_005D9A60 { char pad_0x0[0x4]; int f_0x4; int f_0x8;  int m(int a0); };
 #pragma code_seg(".text$005D9A60")
 int V_005D9A60::m(int a0)
 {
     *(int*)this = (int)&VT_00aa2af4;
     int r1 = ((T_005d9430*)this)->m();
-    if ((*(int*)((char*)this + 4))) {
-        int r3 = ((R_2_0*)(*(int*)((char*)this + 4)))->f();
+    if ((f_0x4)) {
+        int r3 = ((R_2_0*)(f_0x4))->f();
     }
-    if ((*(int*)((char*)this + 8))) {
-        int r5 = ((R_2_0*)(*(int*)((char*)this + 8)))->f();
+    if ((f_0x8)) {
+        int r5 = ((R_2_0*)(f_0x8))->f();
     }
     if ((a0 & 1)) {
         int r6 = F_005e5620((int)this);
@@ -385,17 +385,17 @@ int V_005D9A60::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_005D9B60 { int m(int a0); };
+struct V_005D9B60 { char pad_0x0[0x4]; int f_0x4; int f_0x8;  int m(int a0); };
 #pragma code_seg(".text$005D9B60")
 int V_005D9B60::m(int a0)
 {
     *(int*)this = (int)&VT_00aa2b00;
     int r1 = ((T_005d9430*)this)->m();
-    if ((*(int*)((char*)this + 4))) {
-        int r3 = ((R_2_0*)(*(int*)((char*)this + 4)))->f();
+    if ((f_0x4)) {
+        int r3 = ((R_2_0*)(f_0x4))->f();
     }
-    if ((*(int*)((char*)this + 8))) {
-        int r5 = ((R_2_0*)(*(int*)((char*)this + 8)))->f();
+    if ((f_0x8)) {
+        int r5 = ((R_2_0*)(f_0x8))->f();
     }
     if ((a0 & 1)) {
         int r6 = F_005e5620((int)this);
@@ -403,46 +403,46 @@ int V_005D9B60::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_005EC370 { int m(); };
+struct V_005EC370 { char pad_0x0[0x4]; short f_0x4; short f_0x6; int f_0x8; int f_0xc; int f_0x10; int f_0x14; int f_0x18; int f_0x1c; int f_0x20; int f_0x24; int f_0x28; int f_0x2c;  int m(); };
 #pragma code_seg(".text$005EC370")
 int V_005EC370::m()
 {
     *(int*)this = (int)&VT_00aa4468;
-    *(short*)((char*)this + 4) = 0;
-    *(short*)((char*)this + 6) = 0;
-    *(int*)((char*)this + 8) = 0;
-    *(int*)((char*)this + 12) = 0;
-    *(int*)((char*)this + 16) = 0;
-    *(int*)((char*)this + 20) = 0;
-    *(int*)((char*)this + 24) = 0;
-    *(int*)((char*)this + 28) = 0;
-    *(int*)((char*)this + 32) = 0;
-    *(int*)((char*)this + 36) = 0;
-    *(int*)((char*)this + 40) = 0;
-    *(int*)((char*)this + 44) = 1;
+    f_0x4 = 0;
+    f_0x6 = 0;
+    f_0x8 = 0;
+    f_0xc = 0;
+    f_0x10 = 0;
+    f_0x14 = 0;
+    f_0x18 = 0;
+    f_0x1c = 0;
+    f_0x20 = 0;
+    f_0x24 = 0;
+    f_0x28 = 0;
+    f_0x2c = 1;
     return (int)this;
 }
 #pragma code_seg()
-struct V_005EC690 { int m(); };
+struct V_005EC690 { char pad_0x0[0x4]; int f_0x4; int f_0x8; int f_0xc; int f_0x10; int f_0x14; int f_0x18; int f_0x1c; int f_0x20; int f_0x24; int f_0x28; int f_0x2c; int f_0x30; int f_0x34; int f_0x38; int f_0x3c;  int m(); };
 #pragma code_seg(".text$005EC690")
 int V_005EC690::m()
 {
     *(int*)this = (int)&VT_00aa44ac;
-    *(int*)((char*)this + 4) = 6;
-    *(int*)((char*)this + 8) = 4;
-    *(int*)((char*)this + 12) = 0;
-    *(int*)((char*)this + 16) = 0xA;
-    *(int*)((char*)this + 20) = 0;
-    *(int*)((char*)this + 24) = 0;
-    *(int*)((char*)this + 28) = 0;
-    *(int*)((char*)this + 32) = 0;
-    *(int*)((char*)this + 36) = 0;
-    *(int*)((char*)this + 40) = 0;
-    *(int*)((char*)this + 44) = 0;
-    *(int*)((char*)this + 48) = 0;
-    *(int*)((char*)this + 52) = 0;
-    *(int*)((char*)this + 56) = 0;
-    *(int*)((char*)this + 60) = 0;
+    f_0x4 = 6;
+    f_0x8 = 4;
+    f_0xc = 0;
+    f_0x10 = 0xA;
+    f_0x14 = 0;
+    f_0x18 = 0;
+    f_0x1c = 0;
+    f_0x20 = 0;
+    f_0x24 = 0;
+    f_0x28 = 0;
+    f_0x2c = 0;
+    f_0x30 = 0;
+    f_0x34 = 0;
+    f_0x38 = 0;
+    f_0x3c = 0;
     return (int)this;
 }
 #pragma code_seg()
@@ -459,55 +459,55 @@ int V_005ECE10::m()
     return 0;
 }
 #pragma code_seg()
-struct V_005FB320 { int m(); };
+struct V_005FB320 { char pad_0x0[0x4]; unsigned char f_0x4; char pad_0x5[0x3]; int f_0x8; char pad_0xc[0x8]; int f_0x14; int f_0x18; int f_0x1c;  int m(); };
 #pragma code_seg(".text$005FB320")
 int V_005FB320::m()
 {
     *(int*)this = (int)&VT_00aa6658;
-    *(unsigned char*)((char*)this + 4) = 0;
-    *(int*)((char*)this + 8) = 0;
-    *(int*)((char*)this + 20) = 0;
-    *(int*)((char*)this + 24) = 0;
-    *(int*)((char*)this + 28) = 0;
+    f_0x4 = 0;
+    f_0x8 = 0;
+    f_0x14 = 0;
+    f_0x18 = 0;
+    f_0x1c = 0;
     return (int)this;
 }
 #pragma code_seg()
-struct V_005FD690 { int m(); };
+struct V_005FD690 { char pad_0x0[0x4]; int f_0x4; int f_0x8;  int m(); };
 #pragma code_seg(".text$005FD690")
 int V_005FD690::m()
 {
-    int r1 = *(int*)((char*)this + 4);
+    int r1 = f_0x4;
     *(int*)this = (int)&VT_00aa6c44;
     int r2 = ((T_0090d056*)this)->m(r1);
-    int r4 = ((T_0090d056*)this)->m((*(int*)((char*)this + 8)));
+    int r4 = ((T_0090d056*)this)->m((f_0x8));
     return r4;
 }
 #pragma code_seg()
-struct V_005FDE50 { int m(int a0); };
+struct V_005FDE50 { char pad_0x0[0x4]; int f_0x4; char pad_0x8[0x10]; int f_0x18;  int m(int a0); };
 #pragma code_seg(".text$005FDE50")
 int V_005FDE50::m(int a0)
 {
     *(int*)this = (int)&VT_00aa6c54;
     int r1 = ((T_009166d4*)((char*)this + 4))->m();
-    *(int*)((char*)this + 4) = (int)&VT_00aa6788;
-    *(int*)((char*)this + 24) = a0;
+    f_0x4 = (int)&VT_00aa6788;
+    f_0x18 = a0;
     *(int*)this = (int)&VT_00aa6988;
     return (int)this;
 }
 #pragma code_seg()
-struct V_00602CC0 { void m(); };
+struct V_00602CC0 { char pad_0x0[0x4]; int f_0x4; char pad_0x8[0xc]; int f_0x14; int f_0x18;  void m(); };
 #pragma code_seg(".text$00602CC0")
 void V_00602CC0::m()
 {
-    int r1 = *(int*)((char*)this + 4);
+    int r1 = f_0x4;
     *(int*)this = (int)&VT_00aa6e54;
-    if ((*(int*)((char*)this + 4))) {
+    if ((f_0x4)) {
         int r2 = ((R_2_0*)r1)->f();
-        *(int*)((char*)this + 4) = 0;
+        f_0x4 = 0;
     }
-    *(int*)((char*)this + 20) = (int)&VT_00a80810;
-    if ((*(int*)((char*)this + 24))) {
-        int r4 = F_0090cf63((*(int*)((char*)this + 24)));
+    f_0x14 = (int)&VT_00a80810;
+    if ((f_0x18)) {
+        int r4 = F_0090cf63((f_0x18));
     }
 }
 #pragma code_seg()
@@ -543,24 +543,24 @@ int V_006105C0::m()
     return 0;
 }
 #pragma code_seg()
-struct V_00653D60 { int m(); };
+struct V_00653D60 { char pad_0x0[0x4]; int f_0x4; char pad_0x8[0x388]; unsigned char f_0x390;  int m(); };
 #pragma code_seg(".text$00653D60")
 int V_00653D60::m()
 {
     int r1 = ((T_00657fd0*)this)->m(7);
     *(int*)this = (int)&VT_00aaa5c0;
-    *(int*)((char*)this + 4) = (int)&VT_00aaa5ac;
-    *(unsigned char*)((char*)this + 912) = 0;
+    f_0x4 = (int)&VT_00aaa5ac;
+    f_0x390 = 0;
     return (int)this;
 }
 #pragma code_seg()
-struct V_006583B0 { int m(int a0); };
+struct V_006583B0 { char pad_0x0[0x8]; int f_0x8; int f_0xc;  int m(int a0); };
 #pragma code_seg(".text$006583B0")
 int V_006583B0::m(int a0)
 {
     *(int*)this = (int)&VT_00aaaac4;
-    *(int*)((char*)this + 8) = (int)&VT_00aaaaac;
-    *(int*)((char*)this + 12) = (int)&VT_00aaaa9c;
+    f_0x8 = (int)&VT_00aaaaac;
+    f_0xc = (int)&VT_00aaaa9c;
     int r1 = ((T_005650a0*)((char*)this + 16))->m();
     int r2 = ((T_0090d964*)this)->m();
     if ((a0 & 1)) {
@@ -569,11 +569,11 @@ int V_006583B0::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_00662780 { int m(int a0); };
+struct V_00662780 { char pad_0x0[0xd8]; int f_0xd8;  int m(int a0); };
 #pragma code_seg(".text$00662780")
 int V_00662780::m(int a0)
 {
-    int r1 = *(int*)((char*)this + 216);
+    int r1 = f_0xd8;
     *(int*)this = (int)&VT_00aab0f8;
     int r2 = ((R_2_0*)r1)->f();
     int r3 = ((T_0099e1a2*)this)->m();
@@ -583,15 +583,15 @@ int V_00662780::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_006645F0 { int m(); };
+struct V_006645F0 { char pad_0x0[0x4]; int f_0x4; int f_0x8;  int m(); };
 #pragma code_seg(".text$006645F0")
 int V_006645F0::m()
 {
     *(int*)this = (int)&VT_00aace34;
     int r1 = ((T_00686450*)((char*)this + 4))->m();
     *(int*)this = (int)&VT_00aad0d8;
-    *(int*)((char*)this + 4) = (int)&VT_00aad0b4;
-    *(int*)((char*)this + 8) = (int)&VT_00aace58;
+    f_0x4 = (int)&VT_00aad0b4;
+    f_0x8 = (int)&VT_00aace58;
     int r2 = ((T_009166d4*)((char*)this + 280))->m();
     return (int)this;
 }
@@ -613,13 +613,13 @@ int V_00664750::m()
     return 0;
 }
 #pragma code_seg()
-struct V_006648A0 { int m(int a0); };
+struct V_006648A0 { char pad_0x0[0xd8]; int f_0xd8; char pad_0xdc[0x24]; int f_0x100;  int m(int a0); };
 #pragma code_seg(".text$006648A0")
 int V_006648A0::m(int a0)
 {
     *(int*)this = (int)&VT_00aad130;
-    *(int*)((char*)this + 216) = (int)&VT_00aad10c;
-    *(int*)((char*)this + 256) = (int)&VT_00aad0fc;
+    f_0xd8 = (int)&VT_00aad10c;
+    f_0x100 = (int)&VT_00aad0fc;
     int r1 = ((T_006647a0*)((char*)this + 260))->m();
     int r2 = ((T_00663fe0*)this)->m();
     if ((a0 & 1)) {
@@ -640,12 +640,12 @@ int V_00668B70::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_00669520 { int m(int a0); };
+struct V_00669520 { char pad_0x0[0xe4]; int f_0xe4;  int m(int a0); };
 #pragma code_seg(".text$00669520")
 int V_00669520::m(int a0)
 {
     *(int*)this = (int)&VT_00aadab8;
-    *(int*)((char*)this + 228) = (int)&VT_00aada9c;
+    f_0xe4 = (int)&VT_00aada9c;
     int r1 = ((T_00675af0*)this)->m();
     if ((a0 & 1)) {
         int r2 = F_005e5620((int)this);
@@ -653,17 +653,17 @@ int V_00669520::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_0067D940 { int m(int a0); };
+struct V_0067D940 { char pad_0x0[0x4]; int f_0x4; char pad_0x8[0x14]; int f_0x1c; char pad_0x20[0x10]; int f_0x30;  int m(int a0); };
 #pragma code_seg(".text$0067D940")
 int V_0067D940::m(int a0)
 {
-    int r1 = *(int*)((char*)this + 48);
+    int r1 = f_0x30;
     *(int*)this = (int)&VT_00aaeff8;
-    *(int*)((char*)this + 4) = (int)&VT_00aaefc4;
-    *(int*)((char*)this + 28) = (int)&VT_00aaef60;
-    if ((*(int*)((char*)this + 48))) {
+    f_0x4 = (int)&VT_00aaefc4;
+    f_0x1c = (int)&VT_00aaef60;
+    if ((f_0x30)) {
         int r2 = ((R_2_0*)r1)->f();
-        *(int*)((char*)this + 48) = 0;
+        f_0x30 = 0;
     }
     int r3 = ((T_005ff0c0*)((char*)this + 52))->m();
     int r4 = ((T_005ff150*)((char*)this + 28))->m();
@@ -674,17 +674,17 @@ int V_0067D940::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_0067D9A0 { int m(int a0); };
+struct V_0067D9A0 { char pad_0x0[0x4]; int f_0x4; char pad_0x8[0x14]; int f_0x1c; char pad_0x20[0x10]; int f_0x30;  int m(int a0); };
 #pragma code_seg(".text$0067D9A0")
 int V_0067D9A0::m(int a0)
 {
-    int r1 = *(int*)((char*)this + 48);
+    int r1 = f_0x30;
     *(int*)this = (int)&VT_00aaf0d0;
-    *(int*)((char*)this + 4) = (int)&VT_00aaf09c;
-    *(int*)((char*)this + 28) = (int)&VT_00aaf038;
-    if ((*(int*)((char*)this + 48))) {
+    f_0x4 = (int)&VT_00aaf09c;
+    f_0x1c = (int)&VT_00aaf038;
+    if ((f_0x30)) {
         int r2 = ((R_2_0*)r1)->f();
-        *(int*)((char*)this + 48) = 0;
+        f_0x30 = 0;
     }
     int r3 = ((T_005ff0c0*)((char*)this + 52))->m();
     int r4 = ((T_005ff150*)((char*)this + 28))->m();
@@ -695,32 +695,32 @@ int V_0067D9A0::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_0068B4C0 { int m(); };
+struct V_0068B4C0 { char pad_0x0[0x4]; int f_0x4; int f_0x8; int f_0xc; char pad_0x10[0x8]; int f_0x18; char pad_0x1c[0x18]; int f_0x34; int f_0x38; int f_0x3c; int f_0x40; int f_0x44;  int m(); };
 #pragma code_seg(".text$0068B4C0")
 int V_0068B4C0::m()
 {
     *(int*)this = (int)&VT_00ab0750;
     int r1 = ((T_006e9c60*)((char*)this + 4))->m();
-    *(int*)((char*)this + 4) = (int)&VT_00ab06c8;
+    f_0x4 = (int)&VT_00ab06c8;
     *(int*)this = (int)&VT_00ab0714;
-    *(int*)((char*)this + 8) = (int)&VT_00ab06b4;
-    *(int*)((char*)this + 12) = (int)&VT_00ab069c;
-    *(int*)((char*)this + 52) = 0;
-    *(int*)((char*)this + 56) = 0xB;
-    *(int*)((char*)this + 24) = 0xCA270E9D;
-    *(int*)((char*)this + 60) = 0x6A3E9032;
-    *(int*)((char*)this + 64) = 0x6A4119F0;
-    *(int*)((char*)this + 68) = 0x1508;
+    f_0x8 = (int)&VT_00ab06b4;
+    f_0xc = (int)&VT_00ab069c;
+    f_0x34 = 0;
+    f_0x38 = 0xB;
+    f_0x18 = 0xCA270E9D;
+    f_0x3c = 0x6A3E9032;
+    f_0x40 = 0x6A4119F0;
+    f_0x44 = 0x1508;
     return (int)this;
 }
 #pragma code_seg()
-struct V_006ACE60 { int m(int a0); };
+struct V_006ACE60 { char pad_0x0[0x4]; int f_0x4; int f_0x8;  int m(int a0); };
 #pragma code_seg(".text$006ACE60")
 int V_006ACE60::m(int a0)
 {
     *(int*)this = (int)&VT_00ab1008;
-    *(int*)((char*)this + 4) = (int)&VT_00ab0ff8;
-    *(int*)((char*)this + 8) = (int)&VT_00ab0fe0;
+    f_0x4 = (int)&VT_00ab0ff8;
+    f_0x8 = (int)&VT_00ab0fe0;
     int r1 = ((T_00413fe0*)((char*)this + 28))->m();
     if ((a0 & 1)) {
         int r2 = F_005e5620((int)this);
@@ -728,36 +728,36 @@ int V_006ACE60::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_006AEAF0 { void m(); };
+struct V_006AEAF0 { char pad_0x0[0x4]; int f_0x4; int f_0x8; char pad_0xc[0x24]; int f_0x30; char pad_0x34[0x3c]; int f_0x70;  void m(); };
 #pragma code_seg(".text$006AEAF0")
 void V_006AEAF0::m()
 {
-    int r1 = *(int*)((char*)this + 48);
+    int r1 = f_0x30;
     *(int*)this = (int)&VT_00ab128c;
-    *(int*)((char*)this + 4) = (int)&VT_00ab127c;
-    *(int*)((char*)this + 8) = (int)&VT_00ab1264;
-    if ((*(int*)((char*)this + 48))) {
+    f_0x4 = (int)&VT_00ab127c;
+    f_0x8 = (int)&VT_00ab1264;
+    if ((f_0x30)) {
         if ((*(int*)((char*)r1 + 24))) {
             int r3 = F_0090cf63((*(int*)((char*)r1 + 24)));
         }
         int r4 = F_005e5620(r1);
     }
     int r5 = ((T_005650a0*)((char*)this + 124))->m();
-    if ((*(int*)((char*)this + 112))) {
-        int r7 = F_0090cf63((*(int*)((char*)this + 112)));
+    if ((f_0x70)) {
+        int r7 = F_0090cf63((f_0x70));
     }
 }
 #pragma code_seg()
-struct V_006B1990 { int m(int a0); };
+struct V_006B1990 { char pad_0x0[0x4]; int f_0x4; int f_0x8; char pad_0xc[0x60]; int f_0x6c;  int m(int a0); };
 #pragma code_seg(".text$006B1990")
 int V_006B1990::m(int a0)
 {
     *(int*)this = (int)&VT_00ab13c0;
-    *(int*)((char*)this + 4) = (int)&VT_00ab13ac;
-    *(int*)((char*)this + 8) = (int)&VT_00ab1394;
+    f_0x4 = (int)&VT_00ab13ac;
+    f_0x8 = (int)&VT_00ab1394;
     int r1 = ((T_00413fe0*)((char*)this + 164))->m();
-    if ((*(int*)((char*)this + 108))) {
-        int r3 = F_0090cf63((*(int*)((char*)this + 108)));
+    if ((f_0x6c)) {
+        int r3 = F_0090cf63((f_0x6c));
     }
     if ((a0 & 1)) {
         int r4 = F_005e5620((int)this);
@@ -765,52 +765,52 @@ int V_006B1990::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_006BBB60 { int m(); };
+struct V_006BBB60 { char pad_0x0[0x4]; int f_0x4; unsigned char f_0x8; char pad_0x9[0x3]; int f_0xc; int f_0x10; int f_0x14; int f_0x18; int f_0x1c; int f_0x20; int f_0x24; unsigned char f_0x28; unsigned char f_0x29; char pad_0x2a[0x2]; int f_0x2c; unsigned char f_0x30; char pad_0x31[0x3]; int f_0x34; int f_0x38; int f_0x3c; int f_0x40; int f_0x44; int f_0x48; int f_0x4c; int f_0x50; int f_0x54; int f_0x58; int f_0x5c; int f_0x60; int f_0x64; int f_0x68; int f_0x6c;  int m(); };
 #pragma code_seg(".text$006BBB60")
 int V_006BBB60::m()
 {
     *(int*)this = (int)&VT_00ab1610;
-    *(int*)((char*)this + 4) = 0;
-    *(unsigned char*)((char*)this + 8) = 0;
-    *(int*)((char*)this + 12) = 0;
-    *(int*)((char*)this + 16) = 0;
-    *(int*)((char*)this + 20) = 0;
-    *(int*)((char*)this + 24) = 0;
-    *(int*)((char*)this + 28) = 0;
-    *(int*)((char*)this + 32) = 0;
-    *(int*)((char*)this + 36) = 0;
-    *(unsigned char*)((char*)this + 40) = 0;
-    *(unsigned char*)((char*)this + 41) = 0;
-    *(int*)((char*)this + 44) = 0;
-    *(unsigned char*)((char*)this + 48) = 1;
-    *(int*)((char*)this + 52) = 0;
-    *(int*)((char*)this + 56) = 0;
-    *(int*)((char*)this + 60) = 0;
-    *(int*)((char*)this + 64) = 0;
-    *(int*)((char*)this + 68) = 0;
-    *(int*)((char*)this + 72) = 0;
-    *(int*)((char*)this + 76) = 0;
-    *(int*)((char*)this + 80) = 0;
-    *(int*)((char*)this + 84) = 0;
-    *(int*)((char*)this + 88) = 0;
-    *(int*)((char*)this + 92) = 0;
-    *(int*)((char*)this + 96) = 0;
-    *(int*)((char*)this + 100) = 0;
-    *(int*)((char*)this + 104) = 0;
-    *(int*)((char*)this + 108) = 0;
+    f_0x4 = 0;
+    f_0x8 = 0;
+    f_0xc = 0;
+    f_0x10 = 0;
+    f_0x14 = 0;
+    f_0x18 = 0;
+    f_0x1c = 0;
+    f_0x20 = 0;
+    f_0x24 = 0;
+    f_0x28 = 0;
+    f_0x29 = 0;
+    f_0x2c = 0;
+    f_0x30 = 1;
+    f_0x34 = 0;
+    f_0x38 = 0;
+    f_0x3c = 0;
+    f_0x40 = 0;
+    f_0x44 = 0;
+    f_0x48 = 0;
+    f_0x4c = 0;
+    f_0x50 = 0;
+    f_0x54 = 0;
+    f_0x58 = 0;
+    f_0x5c = 0;
+    f_0x60 = 0;
+    f_0x64 = 0;
+    f_0x68 = 0;
+    f_0x6c = 0;
     return (int)this;
 }
 #pragma code_seg()
-struct V_006C0ED0 { int m(int a0); };
+struct V_006C0ED0 { char pad_0x0[0x4]; int f_0x4; int f_0x8; char pad_0xc[0x10]; int f_0x1c;  int m(int a0); };
 #pragma code_seg(".text$006C0ED0")
 int V_006C0ED0::m(int a0)
 {
     *(int*)this = (int)&VT_00ab18dc;
-    *(int*)((char*)this + 4) = (int)&VT_00ab18c4;
-    *(int*)((char*)this + 8) = (int)&VT_00ab1860;
+    f_0x4 = (int)&VT_00ab18c4;
+    f_0x8 = (int)&VT_00ab1860;
     int r1 = ((T_00473ec0*)((char*)this + 28))->m();
-    if ((*(int*)((char*)this + 28))) {
-        int r3 = F_0090cf63((*(int*)((char*)this + 28)));
+    if ((f_0x1c)) {
+        int r3 = F_0090cf63((f_0x1c));
     }
     int r4 = ((T_005ff150*)((char*)this + 8))->m();
     if ((a0 & 1)) {
@@ -819,17 +819,17 @@ int V_006C0ED0::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_006D4BB0 { int m(int a0); };
+struct V_006D4BB0 { char pad_0x0[0x4]; int f_0x4; int f_0x8; char pad_0xc[0x10]; int f_0x1c; char pad_0x20[0x1c]; int f_0x3c;  int m(int a0); };
 #pragma code_seg(".text$006D4BB0")
 int V_006D4BB0::m(int a0)
 {
     *(int*)this = (int)&VT_00ab2034;
-    *(int*)((char*)this + 4) = (int)&VT_00ab201c;
-    *(int*)((char*)this + 8) = (int)&VT_00ab1fb8;
-    *(int*)((char*)this + 28) = (int)&VT_00ab1fa0;
+    f_0x4 = (int)&VT_00ab201c;
+    f_0x8 = (int)&VT_00ab1fb8;
+    f_0x1c = (int)&VT_00ab1fa0;
     int r1 = ((T_006c0ff0*)((char*)this + 60))->m();
-    if ((*(int*)((char*)this + 60))) {
-        int r3 = F_0090cf63((*(int*)((char*)this + 60)));
+    if ((f_0x3c)) {
+        int r3 = F_0090cf63((f_0x3c));
     }
     int r4 = ((T_005ff150*)((char*)this + 8))->m();
     if ((a0 & 1)) {
@@ -838,13 +838,13 @@ int V_006D4BB0::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_006DFFD0 { int m(int a0); };
+struct V_006DFFD0 { char pad_0x0[0x4]; int f_0x4; int f_0x8;  int m(int a0); };
 #pragma code_seg(".text$006DFFD0")
 int V_006DFFD0::m(int a0)
 {
     *(int*)this = (int)&VT_00ab22d0;
-    *(int*)((char*)this + 4) = (int)&VT_00ab22bc;
-    *(int*)((char*)this + 8) = (int)&VT_00ab22a4;
+    f_0x4 = (int)&VT_00ab22bc;
+    f_0x8 = (int)&VT_00ab22a4;
     int r1 = ((T_00413fe0*)((char*)this + 28))->m();
     if ((a0 & 1)) {
         int r2 = F_005e5620((int)this);
@@ -852,34 +852,34 @@ int V_006DFFD0::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_006E90E0 { int m(); };
+struct V_006E90E0 { char pad_0x0[0x4]; int f_0x4; int f_0x8; unsigned char f_0xc; char pad_0xd[0x1]; short f_0xe; short f_0x10; char pad_0x12[0x2]; int f_0x14; unsigned char f_0x18; unsigned char f_0x19; char pad_0x1a[0x2]; int f_0x1c; int f_0x20; int f_0x24;  int m(); };
 #pragma code_seg(".text$006E90E0")
 int V_006E90E0::m()
 {
     *(int*)this = (int)&VT_00ab2760;
-    *(int*)((char*)this + 4) = 0;
-    *(int*)((char*)this + 8) = 0;
-    *(unsigned char*)((char*)this + 12) = 0;
-    *(short*)((char*)this + 14) = 0;
-    *(short*)((char*)this + 16) = 0;
-    *(int*)((char*)this + 20) = (G4_00b0d418);
-    *(unsigned char*)((char*)this + 24) = 0;
-    *(unsigned char*)((char*)this + 25) = 0;
-    *(int*)((char*)this + 28) = 0;
-    *(int*)((char*)this + 32) = 0;
-    *(int*)((char*)this + 36) = 0;
+    f_0x4 = 0;
+    f_0x8 = 0;
+    f_0xc = 0;
+    f_0xe = 0;
+    f_0x10 = 0;
+    f_0x14 = (G4_00b0d418);
+    f_0x18 = 0;
+    f_0x19 = 0;
+    f_0x1c = 0;
+    f_0x20 = 0;
+    f_0x24 = 0;
     return (int)this;
 }
 #pragma code_seg()
-struct V_006E9180 { int m(int a0); };
+struct V_006E9180 { char pad_0x0[0x20]; int f_0x20;  int m(int a0); };
 #pragma code_seg(".text$006E9180")
 int V_006E9180::m(int a0)
 {
-    int r1 = *(int*)((char*)this + 32);
+    int r1 = f_0x20;
     *(int*)this = (int)&VT_00ab2760;
-    if ((*(int*)((char*)this + 32))) {
+    if ((f_0x20)) {
         int r2 = ((R_2_0*)r1)->f();
-        *(int*)((char*)this + 32) = 0;
+        f_0x20 = 0;
     }
     if ((a0 & 1)) {
         int r3 = F_005e5620((int)this);
@@ -887,14 +887,14 @@ int V_006E9180::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_006EA3B0 { int m(int a0); };
+struct V_006EA3B0 { char pad_0x0[0x14]; int f_0x14;  int m(int a0); };
 #pragma code_seg(".text$006EA3B0")
 int V_006EA3B0::m(int a0)
 {
     *(int*)this = (int)&VT_00ab27dc;
     int r1 = ((T_004638b0*)((char*)this + 36))->m();
-    if ((*(int*)((char*)this + 20))) {
-        int r3 = F_0090cf63((*(int*)((char*)this + 20)));
+    if ((f_0x14)) {
+        int r3 = F_0090cf63((f_0x14));
     }
     if ((a0 & 1)) {
         int r4 = F_005e5620((int)this);
@@ -902,29 +902,29 @@ int V_006EA3B0::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_006F65D0 { void m(); };
+struct V_006F65D0 { char pad_0x0[0x4]; int f_0x4; int f_0x8; char pad_0xc[0x40]; int f_0x4c;  void m(); };
 #pragma code_seg(".text$006F65D0")
 void V_006F65D0::m()
 {
     *(int*)this = (int)&VT_00ab2b10;
-    *(int*)((char*)this + 4) = (int)&VT_00ab2adc;
-    *(int*)((char*)this + 8) = (int)&VT_00ab2ac4;
+    f_0x4 = (int)&VT_00ab2adc;
+    f_0x8 = (int)&VT_00ab2ac4;
     int r1 = ((T_00413fe0*)((char*)this + 128))->m();
-    if ((*(int*)((char*)this + 76))) {
-        int r3 = F_0090cf63((*(int*)((char*)this + 76)));
+    if ((f_0x4c)) {
+        int r3 = F_0090cf63((f_0x4c));
     }
 }
 #pragma code_seg()
-struct V_006F6A00 { int m(int a0); };
+struct V_006F6A00 { char pad_0x0[0x4]; int f_0x4; int f_0x8; char pad_0xc[0x40]; int f_0x4c;  int m(int a0); };
 #pragma code_seg(".text$006F6A00")
 int V_006F6A00::m(int a0)
 {
     *(int*)this = (int)&VT_00ab2b10;
-    *(int*)((char*)this + 4) = (int)&VT_00ab2adc;
-    *(int*)((char*)this + 8) = (int)&VT_00ab2ac4;
+    f_0x4 = (int)&VT_00ab2adc;
+    f_0x8 = (int)&VT_00ab2ac4;
     int r1 = ((T_00413fe0*)((char*)this + 128))->m();
-    if ((*(int*)((char*)this + 76))) {
-        int r3 = F_0090cf63((*(int*)((char*)this + 76)));
+    if ((f_0x4c)) {
+        int r3 = F_0090cf63((f_0x4c));
     }
     if ((a0 & 1)) {
         int r4 = F_005e5620((int)this);
@@ -932,25 +932,25 @@ int V_006F6A00::m(int a0)
     return (int)this;
 }
 #pragma code_seg()
-struct V_00769790 { int m(int a0); };
+struct V_00769790 { char pad_0x0[0xc]; int f_0xc; int f_0x10; int f_0x14;  int m(int a0); };
 #pragma code_seg(".text$00769790")
 int V_00769790::m(int a0)
 {
     *(int*)this = (int)&VT_00ab4a78;
     int r1 = ((T_007695f0*)this)->m();
-    int r2 = *(int*)((char*)this + 12);
-    if ((*(int*)((char*)this + 12))) {
-        *(int*)((char*)this + 12) = 0;
+    int r2 = f_0xc;
+    if ((f_0xc)) {
+        f_0xc = 0;
         int r3 = ((R_2_0*)r2)->f();
     }
-    if ((*(int*)((char*)this + 20))) {
-        int r5 = ((R_2_0*)(*(int*)((char*)this + 20)))->f();
+    if ((f_0x14)) {
+        int r5 = ((R_2_0*)(f_0x14))->f();
     }
-    if ((*(int*)((char*)this + 16))) {
-        int r7 = ((R_2_0*)(*(int*)((char*)this + 16)))->f();
+    if ((f_0x10)) {
+        int r7 = ((R_2_0*)(f_0x10))->f();
     }
-    if ((*(int*)((char*)this + 12))) {
-        int r9 = ((R_2_0*)(*(int*)((char*)this + 12)))->f();
+    if ((f_0xc)) {
+        int r9 = ((R_2_0*)(f_0xc))->f();
     }
     if ((a0 & 1)) {
         int r10 = F_005e5620((int)this);

@@ -99,7 +99,7 @@ inline int FloorInt_207_006B02E0(float d)
     return r;
 }
 struct G207F_006B02E0 {
-    char pad[0x20]; G207V_006B02E0 *o; char pad2[0x7c]; float scale;
+    char pad_0xad[0x20]; G207V_006B02E0 *o; char pad_0xad2[0x7c]; float scale;
     static inline const int &Mn_006B02E0(const int &a, const int &b) { return b < a ? b : a; }
     static inline const int &Mx_006B02E0(const int &a, const int &b) { return a < b ? b : a; }
     int Idx(float x, float y, bool up);

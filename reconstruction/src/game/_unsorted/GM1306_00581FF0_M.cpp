@@ -106,7 +106,7 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 
 struct gm1306S_I { virtual void v0(); virtual void v1(); virtual void Release(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11(); virtual void v12(); virtual void v13(); virtual void v14(); virtual void Stop(int); };
 struct gm1306S_T {
-    int pad0[2]; bool on; char pad9[0x70 - 9]; int h; char pad74[0x120 - 0x74]; gm1306S_I *o;
+    int pad0[2]; bool on; char pad_0x9[0x70 - 9]; int h; char pad_0x74[0x120 - 0x74]; gm1306S_I *o;
     void Shutdown(int);
 };
 #pragma code_seg(".text$00581FF0")

@@ -119,7 +119,7 @@ extern ViewU_005EEC00* g_b43dd8_005EEC00;
 struct Burnt_005EEC00 { int Draw(Ctx_005EEC00* ctx, char flag); };
 struct VBase0_005EEC00 { int a; };
 struct VD0_005EEC00 : virtual VBase0_005EEC00 { };
-struct VPad0_005EEC00 { char p[0x6c]; };
+struct VPad0_005EEC00 { char pad_u1[0x6c]; };
 struct VFull_005EEC00 : VPad0_005EEC00, VD0_005EEC00 { };
 #pragma code_seg(".text$005EEC00")
 int Burnt_005EEC00::Draw(Ctx_005EEC00* ctx, char flag)

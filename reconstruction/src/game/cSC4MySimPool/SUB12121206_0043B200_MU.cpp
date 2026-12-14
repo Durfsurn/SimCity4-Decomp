@@ -5,7 +5,7 @@ struct cStr_0043B200 {
     void assign(const char* f, const char* l, const cAlloc_0043B200& a);
     bool IsNot(const cStr_0043B200* o) const { return o != this; }
 };
-struct cIGZString { virtual void q0_0043B200(); };
+struct cIGZString { virtual void vfn_0x0(); };
 struct cRZString : cIGZString {
     cStr_0043B200 s; unsigned rc;
     cRZString(const char* t);
@@ -17,7 +17,7 @@ bool __cdecl StrEqual_0043B200(const cRZString* a, const cRZString* b);
 void __cdecl ExpandPath_0043B200(cRZString* in, int n, cRZString* out);
 bool __cdecl PathExists_0043B200(const cRZString* s);
 struct cPathHolder_0043B200 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     cRZString path;
     bool Check();
 };

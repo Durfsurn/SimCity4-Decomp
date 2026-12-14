@@ -11,7 +11,7 @@ struct O_7A93E0 { V4 V4 V4 virtual float f12(); V1 virtual float f14(); virtual 
 struct M_7A93E0 { V4 V1 V1 virtual O_7A93E0 *get(int, int); };
 extern M_7A93E0 *DAT_00b43d74;
 struct S_7A93E0 {
-    char p0[0xe0];
+    char pad_u1[0xe0];
     int ids[16];
     int n;
     int a;

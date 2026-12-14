@@ -10,7 +10,7 @@ struct Str_004D7FC0 { void *vt; char *b, *e, *c; int z; };
 struct Ob_004D7FC0 { virtual void v0(); virtual void V1(); virtual void V2(); virtual int V3(); virtual void v4(); virtual void V5(Str_004D7FC0 *); virtual void V6(int); };
 struct Gl_004D7FC0 { D16(a) D8(b) D4(c) D1(d0) virtual void V29(int); };
 extern Gl_004D7FC0 *DAT_00b43d10;
-struct W_004D7FC0 { char pad[0x30]; Ob_004D7FC0 *cur; void F(Ob_004D7FC0 *n); };
+struct W_004D7FC0 { char pad_0xad[0x30]; Ob_004D7FC0 *cur; void F(Ob_004D7FC0 *n); };
 #pragma code_seg(".text$004D7FC0")
 void W_004D7FC0::F(Ob_004D7FC0 *n)
 {

@@ -1,12 +1,12 @@
 struct G141Img_007C2570 {
-    virtual int Q0();
+    virtual int vfn_0x0();
     virtual int AddRef();
     virtual int Release();
     virtual int V3(); virtual int V4(); virtual int V5(); virtual int V6(); virtual int V7();
     virtual bool Snap(void* a, G141Img_007C2570* b, int c);
 };
 struct G141Obj_007C2570 {
-    virtual int Q0();
+    virtual int vfn_0x0();
     virtual int AddRef();
     virtual int Release();
     virtual int V3(); virtual int V4(); virtual int V5(); virtual int V6(); virtual int V7();

@@ -2,7 +2,7 @@ struct G81R_0048C180 { virtual void Q(); virtual void AddRef(); virtual void Rel
 struct G81S_0048C180 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual int Reg(void *p, unsigned id); };
 extern G81S_0048C180 *DAT_00b43ccc;
 struct G81_0048C180 {
-	char pad[8]; char sub[4]; bool on; char p1[3]; G81R_0048C180 *r;
+	char pad_0xad[8]; char sub[4]; bool on; char pad_u1[3]; G81R_0048C180 *r;
 	bool Shutdown();
 };
 #pragma code_seg(".text$0048C180")

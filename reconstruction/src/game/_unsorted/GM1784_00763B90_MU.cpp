@@ -11,9 +11,9 @@ struct A76_00763B90 { V16 V16 V1 V1 virtual B76_00763B90 *f88(int a); };
 struct M10_00763B90 { V1 V1 V1 virtual A76_00763B90 *f0c(); };
 struct O76_00763B90 { V4 V4 V4 V1 V1 virtual __int64 f38(); };
 struct M14_00763B90 { V16 V4 V4 V4 virtual O76_00763B90 *f70(int id); };
-struct Ent76_00763B90 { int m0; int key; int m8; int mc; unsigned m10; int m14; __int64 m18; char b20; char pad[7]; };
+struct Ent76_00763B90 { int m0; int key; int m8; int mc; unsigned m10; int m14; __int64 m18; char b20; char pad_0xad[7]; };
 extern Ent76_00763B90 DAT_00b0d8b8_00763B90[7];
-struct C76_00763B90 { char p0[0x10]; M10_00763B90 *m10; M14_00763B90 *m14; void Set(int id, __int64 v); void Upd_00763B90(); void OnMsg(int k); };
+struct C76_00763B90 { char pad_u1[0x10]; M10_00763B90 *m10; M14_00763B90 *m14; void Set(int id, __int64 v); void Upd_00763B90(); void OnMsg(int k); };
 __forceinline Ent76_00763B90 *Find76_00763B90(int k)
 {
     for (int i = 0; i < 7; i++)

@@ -9,7 +9,7 @@ struct G154_O_006E9070 {
 };
 struct G154_Dst_006E9070 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void Add(G154_O_006E9070 *o); };
 struct G154_Cls_006E9070 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     G154_Dst_006E9070 *dst;
     void F(int a, int b);
 };

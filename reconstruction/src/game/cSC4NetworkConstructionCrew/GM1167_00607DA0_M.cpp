@@ -24,19 +24,19 @@ struct It845n {
     int f0;
     int f4;
     V845n *f8;
-    char p[0x1c - 0xc];
+    char pad_0xc[0x1c - 0xc];
     LN845n *l1c;
-    char p2[0x3c - 0x20];
+    char pad_0x20[0x3c - 0x20];
     char s3c[0x1c];
     V845n *f58;
     char s5c[0x1c];
     V845n *f78;
-    char p3[0x80 - 0x7c];
+    char pad_0x7c[0x80 - 0x7c];
 };
 struct Crew845n {
-    char p[0x2c];
+    char pad_u1[0x2c];
     LN845n *l2c;
-    char p2[0x48 - 0x30];
+    char pad_0x30[0x48 - 0x30];
     It845n *b48;
     It845n *e4c;
     void DestroyVehicle_00605800(void *);

@@ -1,9 +1,9 @@
 //@@block 0045ED00
 struct G281R_0045ED00_0045ED00 { __int64 *row; int a, b; };
 struct G281_0045ED00_0045ED00 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     int shift;
-    char pad2[0x38 - 0x20];
+    char pad_0x20[0x38 - 0x20];
     G281R_0045ED00_0045ED00 *rows;
     __int64 F(int x, int y, int w, int h);
 };

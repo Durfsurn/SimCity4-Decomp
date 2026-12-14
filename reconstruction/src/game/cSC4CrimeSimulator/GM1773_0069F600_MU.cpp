@@ -11,7 +11,7 @@ void __cdecl FUN_005d99a0_0069F600(St_69F_0069F600 *s, unsigned v);
 void __cdecl FUN_005dab70_0069F600(St_69F_0069F600 *s, void *p);
 void __cdecl FUN_005da0a0_0069F600(St_69F_0069F600 *s, void *p);
 struct Sim_69F_0069F600 {
-    char pad[0xc]; char f0c[0x50 - 0xc];
+    char pad_0xad[0xc]; char f0c[0x50 - 0xc];
     unsigned f50, f54; long f58, f5c; float f60;
     std::vector<Ev_69F_0069F600 *> ev;
     long f70; unsigned long f74, f78, f7c; float f80;

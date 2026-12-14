@@ -1,6 +1,6 @@
 struct G135R_00741E30 { int l, t, r, b; };
 struct G135C_00741E30 {
-	char pad[0x28];
+	char pad_0xad[0x28];
 	int w, h;
 	void F(G135R_00741E30 *rc, int n);
 };

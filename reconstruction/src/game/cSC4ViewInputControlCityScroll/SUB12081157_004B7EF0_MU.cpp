@@ -51,8 +51,8 @@ struct G1002h_Cam_004B7EF0 { V16 V16 V1 virtual void Scroll(bool, float, float);
 struct G1002h_Ctl_004B7EF0 {
     V4 V4 virtual void SetCursor(unsigned);
     V4 V4 V1 V1 virtual bool Base(int, int, unsigned);
-    char p0[0x10 - 4]; W_prmw_004B7EF0<long> cursor; char p1[8]; G1002h_Cam_004B7EF0* cam; char p2[8];
-    int cx, cz; float sx, sz; W_prmw_004B7EF0<unsigned char> moved; char p3[6]; unsigned lo, hi;
+    char pad_0x4[0x10 - 4]; W_prmw_004B7EF0<long> cursor; char pad_u1[8]; G1002h_Cam_004B7EF0* cam; char pad_u2[8];
+    int cx, cz; float sx, sz; W_prmw_004B7EF0<unsigned char> moved; char pad_u3[6]; unsigned lo, hi;
     unsigned char OnMouseMove(int x, int z, unsigned keys);
 };
 #pragma code_seg(".text$004B7EF0")

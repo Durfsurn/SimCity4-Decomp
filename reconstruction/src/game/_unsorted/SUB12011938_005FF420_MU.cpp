@@ -10,7 +10,7 @@ struct cIGZPersistResourceManager_005FF420 { V1 V1 V1
 extern cIGZPersistResourceManager_005FF420 *g_resMgr_00B43CA8_005FF420;
 struct IGZIStream_005FF420 { V4 V1 V1 V1 virtual bool GetUint16(unsigned short&); V1 virtual bool GetUint32(unsigned long&); V4 V4 virtual bool GetError(); };
 struct AutoRef_005447B0_005FF420 { cIGZUnknown *p; AutoRef_005447B0_005FF420& operator=(cIGZUnknown *o); };
-struct cSCPropertyHolder_005FF420 { char pad[0x18]; bool Read(IGZIStream_005FF420*); };
+struct cSCPropertyHolder_005FF420 { char pad_0xad[0x18]; bool Read(IGZIStream_005FF420*); };
 struct PropHolderRes_005FF420_005FF420 : cSCPropertyHolder_005FF420 {
     AutoRef_005447B0_005FF420 res;
     bool Read(IGZIStream_005FF420 *s);

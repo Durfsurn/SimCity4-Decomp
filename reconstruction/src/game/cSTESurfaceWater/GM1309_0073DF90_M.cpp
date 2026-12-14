@@ -385,14 +385,14 @@ struct RP_0073DF90 { R_0073DF90 *p; __forceinline ~RP_0073DF90() { if (p) p->Rel
 struct FP_0073DF90 { void *p; __forceinline ~FP_0073DF90() { if (p) Free_0073DF90(p); } };
 struct C_0073DF90 {
     void *vp0, *vp4, *vp8;
-    char pad0c[0x14 - 0xc];
+    char pad_0xc[0x14 - 0xc];
     RP_0073DF90 r14;
     FP_0073DF90 p18;
-    char pad1c[0x24 - 0x1c];
+    char pad_0x1c[0x24 - 0x1c];
     FP_0073DF90 p24;
-    char pad28[0x30 - 0x28];
+    char pad_0x28[0x30 - 0x28];
     L5650a0_0073DF90 l30;
-    char pad31[0x40 - 0x31];
+    char pad_0x31[0x40 - 0x31];
     FP_0073DF90 p40;
     ~C_0073DF90();
 };

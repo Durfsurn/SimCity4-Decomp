@@ -13,7 +13,7 @@ struct G134T_0068FE80 {
     virtual void S10(G134O_0068FE80 *o, int f);
 };
 struct G134C_0068FE80 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     G134T_0068FE80 *t;
     void F(int a);
 };

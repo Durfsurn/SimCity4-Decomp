@@ -1,10 +1,10 @@
 struct G149Mod_00654030 { bool QI801940(unsigned id, void** out); };
 struct G149Occ_00654030 {
-    virtual void v0(); virtual void AddRef();
+    virtual void vfn_0x0(); virtual void AddRef();
     bool QI5e89c0(unsigned id, void** out);
 };
 struct G149Und_00654030 : G149Occ_00654030 {
-    char pad[0x68 - 4];
+    char pad_0x4[0x68 - 4];
     G149Mod_00654030 mod;
     bool QueryInterface(unsigned id, void** out);
 };

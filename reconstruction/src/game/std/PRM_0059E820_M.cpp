@@ -383,7 +383,7 @@ struct Info_E820 { unsigned id; Str_E820 name; Info_E820() : id(0) {} ~Info_E820
 extern std::vector<unsigned> g_idx_E820;
 void __cdecl FindNonSwitchIndices_E820(std::vector<unsigned> *out, const std::vector<RZ_E820> &args, int n);
 unsigned __cdecl ParseUint_E820(const RZ_E820 &s);
-struct Tgt_E820 { char pad[0x90]; void *sink; };
+struct Tgt_E820 { char pad_0xad[0x90]; void *sink; };
 #pragma code_seg(".text$0059E820")
 void __stdcall Cmd_E820(const std::vector<RZ_E820> &args, Tgt_E820 *t)
 {

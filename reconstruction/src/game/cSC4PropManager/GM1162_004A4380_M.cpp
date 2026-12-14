@@ -120,7 +120,7 @@ extern void* g879_vt2[];
 void* __cdecl FUN_005e55e0(unsigned);
 void __cdecl FUN_004a2a30();
 struct PM879 {
-    void* vt; char x4[8]; char inited; char pad[4];
+    void* vt; char x4[8]; char inited; char pad_0xad[4];
     RC879* x14; RC879* x18; RC879* x1c; RC879* x20; int x24;
     void LoadAll();
     bool Init();

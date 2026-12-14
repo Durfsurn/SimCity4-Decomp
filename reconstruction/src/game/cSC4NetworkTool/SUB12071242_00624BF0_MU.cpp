@@ -3,8 +3,8 @@ struct Pt62_00624BF0 { int x; int z; };
 struct Seg62_00624BF0 { unsigned first; unsigned last; int c; };
 struct Pr62_00624BF0 { void Erase(Pt62_00624BF0*); void Add(Pt62_00624BF0*, unsigned, int, float, int); };
 struct T62_00624BF0 {
-    char p0[0x54]; Seg62_00624BF0* m54; char p58[8]; Pt62_00624BF0* m60; char p64[0xc]; int m70; int m74; int m78;
-    char p7c[0x1f0 - 0x7c]; Pr62_00624BF0* m1f0; char p1f4[0x35c - 0x1f4]; int m35c;
+    char pad_u1[0x54]; Seg62_00624BF0* m54; char pad_0x58[8]; Pt62_00624BF0* m60; char pad_0x64[0xc]; int m70; int m74; int m78;
+    char pad_0x7c[0x1f0 - 0x7c]; Pr62_00624BF0* m1f0; char pad_0x1f4[0x35c - 0x1f4]; int m35c;
     void SetTerrainHilight(int a);
 };
 #pragma code_seg(".text$00624BF0")

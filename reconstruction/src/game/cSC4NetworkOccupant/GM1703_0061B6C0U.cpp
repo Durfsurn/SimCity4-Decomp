@@ -6,7 +6,7 @@ struct V3_0061B6C0 {
     V3_0061B6C0& operator=(const V3_0061B6C0& o) { x = o.x; y = o.y; z = o.z; return *this; }
 };
 struct W_0061B6C0_0061B6C0 {
-    char pad[0x9c]; float f9c, fa0, fa4; char p1[0x10]; float fb8; char p2[0x14]; float fd0; char p3[0x14]; float fe8;
+    char pad_0xad[0x9c]; float f9c, fa0, fa4; char pad_u1[0x10]; float fb8; char pad_u2[0x14]; float fd0; char pad_u3[0x14]; float fe8;
     void F(float* o, float px, float pz);
 };
 #pragma code_seg(".text$0061B6C0")

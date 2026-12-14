@@ -18,7 +18,7 @@ struct G1724Msg_007EB8A0_007EB8A0 : cIGZUnknown {
 struct G1724MsgImpl_007EB8A0_007EB8A0 : G1724Msg_007EB8A0_007EB8A0 {
 	G1724MsgImpl_007EB8A0_007EB8A0(); // 0x009134D6
 	static void *operator new(unsigned int n); // 0x009133DA (framework copy of operator new)
-	char pad[0x2c - 4];
+	char pad_0x4[0x2c - 4];
 	virtual bool QueryInterface(uint32_t riid, void **ppvObj);
 	virtual uint32_t AddRef();
 	virtual uint32_t Release();
@@ -29,7 +29,7 @@ struct G1724MsgImpl_007EB8A0_007EB8A0 : G1724Msg_007EB8A0_007EB8A0 {
 struct G1724MS_007EB8A0_007EB8A0 : cIGZUnknown { virtual bool Post(G1724Msg_007EB8A0_007EB8A0 *m) = 0; };
 extern G1724MS_007EB8A0_007EB8A0 *gG1724MS_007EB8A0_007EB8A0; // 0x00B43CCC
 struct G1724_007EB8A0_007EB8A0 {
-	char pad[0x428];
+	char pad_0xad[0x428];
 	G1724H_007EB8A0_007EB8A0 triggers;
 	void Retract(unsigned long id);
 };

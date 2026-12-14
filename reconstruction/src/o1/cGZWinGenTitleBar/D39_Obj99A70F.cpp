@@ -2,7 +2,6 @@
 // f36: BaseShutdown of the 0xADC678 window class (0x99A804).
 typedef unsigned int uint32_t;
 typedef unsigned char uint8_t;
-#define FLD(t, o) (*(t *)((char *)this + (o)))
 
 template <int N> struct Idx {};
 template <int N> struct Fill : Fill<N - 1> { virtual void f(Idx<N>) = 0; };
@@ -42,7 +41,7 @@ struct VSc : Fill<14> { virtual bool s14(void *) = 0; };
 struct VSd : Fill<86> { virtual void s86(int) = 0; };
 struct VSe : Fill<5> { virtual void s5(int, int) = 0; };
 struct Obj
-{
+{ char pad_0x0[0x48]; int f_0x48; 
 	bool f99A70F(int, int, int, IQI **);
 	bool f99A804();
 	bool IsInitD();
@@ -68,7 +67,7 @@ bool Obj::f99A70F(int a, int b, int c, IQI **out)
 			(*out)->Release();
 			return false;
 		}
-		((VSd *)o)->s86(FLD(int, 0x48));
+		((VSd *)o)->s86(f_0x48);
 		((VSe *)*out)->s5(4, 0);
 		return true;
 	}

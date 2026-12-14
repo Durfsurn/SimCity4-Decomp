@@ -32,22 +32,22 @@ struct Loc_00433EB0 {
     }
 };
 struct Disp_00433EB0 {
-    char p0[8];
+    char pad_u1[8];
     char listener[8];
     char m10;
-    char p11[0x23];
+    char pad_0x11[0x23];
     int m34;
-    char p38[8];
+    char pad_0x38[8];
     int m40, m44, m48;
-    char p4c[0x10];
+    char pad_0x4c[0x10];
     Loc_00433EB0 m5c;
     Loc_00433EB0 m84;
-    char pac[0x28];
+    char pad_0xac[0x28];
     Loc_00433EB0 md4;
-    char pfc[0x24];
+    char pad_0xfc[0x24];
     ARef_00433EB0 m120;
     Ref_00433EB0* m124;
-    char p128[0x60];
+    char pad_0x128[0x60];
     char m188;
     void FUN_00431a30_00433EB0(unsigned, int, int, int);
     void FUN_00432ee0_00433EB0();

@@ -5,7 +5,7 @@ struct g1344_O_6AC_006AC4F0 { int x; };
 struct g1344_U_6AC_006AC4F0 {
     virtual void v0_006AC4F0(); virtual void v1_006AC4F0(); virtual void v2_006AC4F0(); virtual void v3();
     virtual void v4(); virtual void v5_006AC4F0(); virtual void v6_006AC4F0(); virtual void v7_006AC4F0(int a, int b);
-    char pad[0x1c]; int f20, f24; char c28;
+    char pad_0xad[0x1c]; int f20, f24; char c28;
     void Set(g1344_O_6AC_006AC4F0 *o);
 };
 #pragma code_seg(".text$006AC4F0")

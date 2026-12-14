@@ -1,7 +1,7 @@
 struct G60_N_00741180 { void F_00752AF0(unsigned y, unsigned x); };
 struct G60_00741180 {
-	char pad0[0x28]; unsigned w; unsigned h; char pad1[8]; unsigned stride; char pad2[0x30]; unsigned short *cells_; 
-	char pad3[0x78]; G60_N_00741180 *nt; unsigned char nf;
+	char pad_0xad0[0x28]; unsigned w; unsigned h; char pad_0xad1[8]; unsigned stride; char pad_0xad2[0x30]; unsigned short *cells_; 
+	char pad_0xad3[0x78]; G60_N_00741180 *nt; unsigned char nf;
 	void M(unsigned x, unsigned y, bool set);
 };
 #pragma code_seg(".text$00741180")

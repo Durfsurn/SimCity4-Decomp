@@ -3,7 +3,7 @@ struct R131_005EC050 { virtual void v0(); virtual void v1(); virtual void v2(); 
  virtual void Remove(int id); };
 extern R131_005EC050 *DAT_00b43dd0;
 struct P131_005EC050 {
-  char pad[6]; short n; int id; int *ids;
+  char pad_0xad[6]; short n; int id; int *ids;
   void F();
 };
 #pragma code_seg(".text$005EC050")

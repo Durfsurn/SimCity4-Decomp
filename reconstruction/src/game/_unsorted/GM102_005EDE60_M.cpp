@@ -1,8 +1,8 @@
-struct G102A_005EDE60I_005EDE60 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11(); virtual void v12(); virtual void v13(); virtual void v14(); virtual void v15(); virtual void v16(); virtual void v17(); virtual bool Act(bool b); };
+struct G102A_005EDE60I_005EDE60 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44(); virtual bool Act(bool b); };
 struct G102A_005EDE60 {
-    char pad[0x6c];
+    char pad_0xad[0x6c];
     G102A_005EDE60I_005EDE60* ctl;
-    char pad2[0x84-0x70];
+    char pad_0x70[0x84-0x70];
     bool active;
     bool Activate(bool b);
 };

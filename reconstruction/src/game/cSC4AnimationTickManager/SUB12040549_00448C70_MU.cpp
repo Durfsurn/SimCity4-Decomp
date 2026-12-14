@@ -18,9 +18,9 @@ struct Item_448C70_00448C70 {
 struct ATM_448C70_00448C70 {
     virtual void v0_00448C70(); virtual void v1_00448C70(); virtual void v2_00448C70(); virtual void v3(); virtual void v4(); virtual void v5_00448C70();
     virtual bool AddTickableObject_00448C70(Tgt_448C70_00448C70 *, unsigned);
-    char p4[0x29];
+    char pad_u1[0x29];
     bool mInTick;
-    char p2e[0x82];
+    char pad_0x2e[0x82];
     std::list<Item_448C70_00448C70, Al_448C70_00448C70<Item_448C70_00448C70> > mPending;
     Set_448C70_00448C70 mAll;
     Set_448C70_00448C70 mSets[4];

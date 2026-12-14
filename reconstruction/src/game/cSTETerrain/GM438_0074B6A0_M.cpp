@@ -377,8 +377,8 @@ struct V_0074b6a0_0074B6A0 {
   virtual int v5(); virtual int v6(); virtual int *s7(); virtual int v8(); virtual int s9(uint);
 };
 struct RM_0074b6a0_0074B6A0 {
-  virtual int v0(); virtual int v1(); virtual int v2();
-  virtual char s3(int *, uint, V_0074b6a0_0074B6A0 **, int, int);
+  virtual int v0(); virtual int v1(); virtual int vfn_0x8();
+  virtual char vfn_0xc(int *, uint, V_0074b6a0_0074B6A0 **, int, int);
 };
 struct TC_005f4620_1_0074B6A0 { void FUN_005f4620(int); };
 #define F_0074B6A0(x) (*(float *)&(x))
@@ -395,7 +395,7 @@ void FUN_0074b6a0()
   loc_c[0] = 0x6534284a;
   loc_c[1] = 0x88cd66e9;
   loc_c[2] = 1;
-  c1 = (*(RM_0074b6a0_0074B6A0 **)&DAT_00b43ca8)->s3(loc_c,0xa52160f5,&iface,0,0);
+  c1 = (*(RM_0074b6a0_0074B6A0 **)&DAT_00b43ca8)->vfn_0xc(loc_c,0xa52160f5,&iface,0,0);
   if (c1 != '\0') {
     pi2 = iface->s7();
     FUN_005ff510(pi2,0x89a312c2,&DAT_00b4bc90);

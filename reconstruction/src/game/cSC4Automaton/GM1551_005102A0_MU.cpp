@@ -227,7 +227,7 @@ struct Ref_5102_005102A0 {
     operator T_5102_005102A0 *() const { return p; }
     T_5102_005102A0 *operator->() const { return p; }
 };
-struct O_5102_005102A0 { char pad[0x28]; Ref_5102_005102A0 m28; char b2c; int i30; };
+struct O_5102_005102A0 { char pad_0xad[0x28]; Ref_5102_005102A0 m28; char b2c; int i30; };
 struct Au_5102_005102A0 {
     D5102x16_005102A0(a) D5102x16_005102A0(b) D5102x16_005102A0(c) D5102x4_005102A0(d)
     virtual bool Can(int a, int b, int c, int d, int e, int f, int g);

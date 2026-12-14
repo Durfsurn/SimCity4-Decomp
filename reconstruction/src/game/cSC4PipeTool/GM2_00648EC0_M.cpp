@@ -3,7 +3,7 @@ struct cNetTool2 { virtual void b1(); };
 struct cSC4UndergroundNetworkTool : cNetTool1, cNetTool2
 {
 	cSC4UndergroundNetworkTool(int kind);
-	char pad[0x388];
+	char pad_0xad[0x388];
 	char flag;
 };
 struct cSC4PipeTool : cSC4UndergroundNetworkTool

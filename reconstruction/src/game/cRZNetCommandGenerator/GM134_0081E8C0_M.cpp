@@ -3,12 +3,12 @@ struct G134Rel_0081E8C0 { virtual void v0(); virtual void v1(); virtual void Rel
 struct G134Mgr_0081E8C0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5();
     virtual void S18(void *p, unsigned id); };
 struct G134C_0081E8C0 {
-    char pad0[4];
+    char pad_0xad0[4];
     char f4[4];
     char f8;
-    char pad1[7];
+    char pad_0xad1[7];
     G134Sub_0081E8C0 sub;
-    char pad2[0x74];
+    char pad_0xad2[0x74];
     G134Mgr_0081E8C0 *m88;
     bool F();
 };

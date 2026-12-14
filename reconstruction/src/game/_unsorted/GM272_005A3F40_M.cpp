@@ -2,7 +2,7 @@ struct G272_O_005A3F40 { virtual void d0(); virtual void AddRef(); virtual void 
 struct G272_Q_005A3F40 { virtual bool QI(unsigned id, G272_O_005A3F40 **out); };
 struct G272_T_005A3F40 { virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5();
     virtual bool V1c(G272_O_005A3F40 *o); };
-struct G272_A_005A3F40 { char pad[0x11c]; G272_T_005A3F40 *tt; };
+struct G272_A_005A3F40 { char pad_0xad[0x11c]; G272_T_005A3F40 *tt; };
 struct G272_S_005A3F40 { virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual unsigned Type(); };
 struct G272_B_005A3F40 {
     bool Read(G272_S_005A3F40 *a, G272_Q_005A3F40 *q);

@@ -4,7 +4,7 @@ extern const float DAT_00ab7e10;
 extern const double DAT_00a80ab0;
 extern const double DAT_00ab3ad0;
 struct G128C_007A98E0 {
-  char pad[0xf8]; float f0, f1, f2, f3, f4, f5; unsigned char b0, b1; char p2[0x128 - 0x112]; G128R_007A98E0 rng;
+  char pad_0xad[0xf8]; float f0, f1, f2, f3, f4, f5; unsigned char b0, b1; char pad_0x112[0x128 - 0x112]; G128R_007A98E0 rng;
   void Init(G128O_007A98E0 *o);
 };
 #pragma code_seg(".text$007A98E0")

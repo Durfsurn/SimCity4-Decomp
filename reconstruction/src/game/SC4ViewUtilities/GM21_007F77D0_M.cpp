@@ -1,4 +1,4 @@
-struct G21Pj { char p0[0x3c]; float ox, oy, oz; char p1[0x108-0x48]; float f108; char p10c[0x114-0x10c]; float f114; float f118; char p11c[0x448-0x11c]; float c1, c2, c3, c4; float f458; float f45c; float f460; void Proj(float *p); void F(float *v); void G(float *p); };
+struct G21Pj { char pad_u1[0x3c]; float ox, oy, oz; char pad_0x48[0x108-0x48]; float f108; char pad_0x10c[0x114-0x10c]; float f114; float f118; char pad_0x11c[0x448-0x11c]; float c1, c2, c3, c4; float f458; float f45c; float f460; void Proj(float *p); void F(float *v); void G(float *p); };
 #pragma code_seg(".text$007F77D0")
 void G21Pj::Proj(float *p)
 {

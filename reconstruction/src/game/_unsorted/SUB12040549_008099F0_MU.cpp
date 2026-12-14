@@ -9,12 +9,12 @@ struct D_809_008099F0;
 struct R_809_008099F0 { V1 V1 virtual void Release(); virtual D_809_008099F0* Get(); };
 struct K_809_008099F0 { unsigned t, g, i; K_809_008099F0(){} K_809_008099F0(unsigned a, unsigned b, unsigned c) { t = a; g = b; i = c; } };
 struct RM_809_008099F0 { V4 virtual bool Load(K_809_008099F0*, unsigned, R_809_008099F0**, int, int); };
-struct Ent_809_008099F0 { unsigned f0; char p4[8]; unsigned f0c; unsigned f10; };
+struct Ent_809_008099F0 { unsigned f0; char pad_u1[8]; unsigned f0c; unsigned f10; };
 struct Key_809_008099F0 { int a; unsigned k; bool operator==(const Key_809_008099F0& o) const { return k == o.k; } };
 struct Hf_809_008099F0 { unsigned operator()(const Key_809_008099F0& x) const { return x.k; } };
 typedef std::hash_map<Key_809_008099F0, Ent_809_008099F0*, Hf_809_008099F0> HM_809_008099F0;
 struct Sb_809_008099F0 { V4 V1 V1 V1 virtual void Set(unsigned, D_809_008099F0*); };
-struct X_809_008099F0 { char p0[0x18]; HM_809_008099F0 m18; char p19[0x58 - 0x18 - sizeof(HM_809_008099F0)]; RM_809_008099F0* m58; bool DoMessage(M_809_008099F0*); };
+struct X_809_008099F0 { char pad_u2[0x18]; HM_809_008099F0 m18; char pad_0x19[0x58 - 0x18 - sizeof(HM_809_008099F0)]; RM_809_008099F0* m58; bool DoMessage(M_809_008099F0*); };
 #pragma code_seg(".text$008099F0")
 bool X_809_008099F0::DoMessage(M_809_008099F0* m)
 {

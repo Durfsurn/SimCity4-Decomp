@@ -13,8 +13,8 @@ struct HM_0058EFE0_00493700 {
     It_0058EFE0_00493700 find(const unsigned &k) const { return It_0058EFE0_00493700(ht._M_find(k), &ht); }
     It_0058EFE0_00493700 end() const { return It_0058EFE0_00493700(0, &ht); }
 };
-struct G103C_00493700_00493700 { char pad[0xc]; HM_0058EFE0_00493700 m; bool IsOccupantTypeIncluded(unsigned k); };
-struct C_0069E5B0_00493700 { char pad[0x18]; HM_0058EFE0_00493700 m; bool F(unsigned k); };
+struct G103C_00493700_00493700 { char pad_0xad[0xc]; HM_0058EFE0_00493700 m; bool IsOccupantTypeIncluded(unsigned k); };
+struct C_0069E5B0_00493700 { char pad_0xad[0x18]; HM_0058EFE0_00493700 m; bool F(unsigned k); };
 
 #pragma code_seg(".text$00493700")
 bool G103C_00493700_00493700::IsOccupantTypeIncluded(unsigned k)

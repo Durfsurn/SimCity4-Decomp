@@ -1,16 +1,16 @@
 struct G141S_006C0370 {
-    virtual int V0(); virtual int V1(); virtual int V2(); virtual int V3(); virtual int V4(); virtual int V5(); virtual int V6();
+    virtual int vfn_0x0(); virtual int vfn_0x4(); virtual int vfn_0x8(); virtual int vfn_0xc(); virtual int vfn_0x10(); virtual int vfn_0x14(); virtual int vfn_0x18();
     virtual void W1(int);
-    virtual int V8();
+    virtual int vfn_0x20();
     virtual void W2(unsigned);
-    virtual int V10(); virtual int V11(); virtual int V12(); virtual int V13(); virtual int V14(); virtual int V15(); virtual int V16();
-    virtual int V17();
+    virtual int vfn_0x28(); virtual int vfn_0x2c(); virtual int vfn_0x30(); virtual int vfn_0x34(); virtual int vfn_0x38(); virtual int vfn_0x3c(); virtual int vfn_0x40();
+    virtual int vfn_0x44();
     virtual char Ok();
 };
 struct G141N_006C0370 { G141N_006C0370* next; G141N_006C0370* prev; int val; };
 void G141WrItem_006C0370(G141S_006C0370* s, int v);
 struct G141BU_006C0370 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     G141N_006C0370* head;
     char Write(G141S_006C0370* s);
 };

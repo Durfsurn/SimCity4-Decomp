@@ -1,11 +1,11 @@
 struct G172Cam_0047B700 { void Go(float* v); };
-struct G172R_0047B700 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual void a5(); virtual void a6(); virtual void a7(); virtual void a8(); virtual void a9(); virtual void a10(); virtual void a11(); virtual void a12(); virtual void a13(); virtual void a14(); virtual void a15(); virtual G172Cam_0047B700* GetCam(); };
-struct G172T_0047B700 { virtual void b0(); virtual void b1(); virtual void b2(); virtual void b3(); virtual void b4(); virtual void b5(); virtual void b6(); virtual void b7(); virtual void b8(); virtual void b9(); virtual void b10(); virtual void b11(); virtual void b12(); virtual void b13(); virtual float H(int x, int y); };
-struct G172D_0047B700 { char p[0x20]; unsigned char w; unsigned char h; };
+struct G172R_0047B700 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual G172Cam_0047B700* GetCam(); };
+struct G172T_0047B700 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual float H(int x, int y); };
+struct G172D_0047B700 { char pad_u1[0x20]; unsigned char w; unsigned char h; };
 extern G172R_0047B700* DAT_00b43dd0;
 extern G172T_0047B700* DAT_00b43cf4;
 struct G172E_0047B700 {
-    char p[0x190]; G172D_0047B700* d;
+    char pad_u2[0x190]; G172D_0047B700* d;
     void F();
 };
 #pragma code_seg(".text$0047B700")

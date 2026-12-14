@@ -14,7 +14,7 @@ struct MsgSrvPtr {
     void Drop();
 };
 struct Stream { V4 V4 virtual void Stop(int a, int b); };
-struct Clock { char pad[0x28]; int f28; int f2c; };
+struct Clock { char pad_0xad[0x28]; int f28; int f2c; };
 struct RmMsg {
     V1 virtual void AddRef();
     virtual void Release();
@@ -31,12 +31,12 @@ extern Clock* DAT_00b43dd8;
 extern App* DAT_00b43cec;
 extern Sender* DAT_00b43ccc;
 struct AudioEv {
-    char pad0[8];
+    char pad_0xad0[8];
     int m08;
-    char pad0c[8];
+    char pad_0xad0c[8];
     int m14;
     Stream* m18;
-    char pad1c[8];
+    char pad_0xad1c[8];
     int m24;
     int m28;
     char Handle(Msg* m);

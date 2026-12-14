@@ -23,7 +23,7 @@ struct G200R_005E2B40 { virtual void v0(); virtual void v1(); virtual void Relea
 void __cdecl G200V_005DA550(G200St_005E2B40 *s, void *v);
 void __cdecl G200W_005D9730(G200St_005E2B40 *s, unsigned id, void *pp, int f);
 struct G200_005E2B40 {
-    char pad0[0x30]; int f30; G200R_005E2B40 *p34; unsigned f38; unsigned f3c[4]; char v4c[12]; char v58[12];
+    char pad_0xad0[0x30]; int f30; G200R_005E2B40 *p34; unsigned f38; unsigned f3c[4]; char v4c[12]; char v58[12];
     bool ReadOcc_005E8D60(G200St_005E2B40 *s);
     bool Read(G200St_005E2B40 *s);
 };

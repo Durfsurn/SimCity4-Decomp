@@ -1,4 +1,4 @@
-struct G140C_Spr_007FB3B0 { char pad[0x20]; unsigned char flags; unsigned char val; int SetHighlight_007FB3B0(unsigned v); };
+struct G140C_Spr_007FB3B0 { char pad_0xad[0x20]; unsigned char flags; unsigned char val; int SetHighlight_007FB3B0(unsigned v); };
 #pragma code_seg(".text$007FB3B0")
 int G140C_Spr_007FB3B0::SetHighlight_007FB3B0(unsigned v)
 {

@@ -1,5 +1,5 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
-struct S86E_0086E3C0 { int h; char pad[0x3a - 4]; unsigned char n; char pad3b; void *arr[8]; };
+struct S86E_0086E3C0 { int h; char pad_0x4[0x3a - 4]; unsigned char n; char pad3b; void *arr[8]; };
 extern unsigned char g_on_00b50a78_0086E3C0;
 extern S86E_0086E3C0 *g_tbl_00b52d9c_0086E3C0[];
 extern "C" void FUN_00867cd0_0086E3C0(int h);

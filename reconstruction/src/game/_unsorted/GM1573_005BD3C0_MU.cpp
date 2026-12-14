@@ -21,9 +21,9 @@ struct Msg5B_005BD3C0 {
     Msg5B_005BD3C0 *Ctor();
 };
 struct Mgr5B_005BD3C0 { V4 virtual void F10(Msg5B_005BD3C0 *, int); };
-struct Cfg5B_005BD3C0 { char p0[0x14]; unsigned x14; char p18[0xc]; unsigned x24; unsigned x28; unsigned x2c; int x30; int x34; unsigned x38; };
+struct Cfg5B_005BD3C0 { char pad_u1[0x14]; unsigned x14; char pad_0x18[0xc]; unsigned x24; unsigned x28; unsigned x2c; int x30; int x34; unsigned x38; };
 struct E5B_005BD3C0 {
-    char p0[0xc]; Cfg5B_005BD3C0 *cfg; char p10[0xc]; W_prmw_005BD3C0<int> x1c; int x20; char p24[8]; unsigned x2c; char p30[0x28]; W_prmw_005BD3C0<int> x58;
+    char pad_u2[0xc]; Cfg5B_005BD3C0 *cfg; char pad_0x10[0xc]; W_prmw_005BD3C0<int> x1c; int x20; char pad_0x24[8]; unsigned x2c; char pad_0x30[0x28]; W_prmw_005BD3C0<int> x58;
     void Burn(); void Demolish(); void F80(); void FDD0(); void FD00();
 };
 extern App5B_005BD3C0 *DAT_00b43cec_005BD3C0;

@@ -372,7 +372,7 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 #define VC5(o,n,a0,a1,a2,a3,a4) ((V5*)(o))->s##n((int)(a0),(int)(a1),(int)(a2),(int)(a3),(int)(a4))
 
 #pragma code_seg(".text$00509440")
-struct O_509440 { char pad[0x110]; int **b; int **e; bool Run(int a); bool empty() const { return b == e; } };
+struct O_509440 { char pad_0xad[0x110]; int **b; int **e; bool Run(int a); bool empty() const { return b == e; } };
 bool O_509440::Run(int a)
 {
 	int **p = b;

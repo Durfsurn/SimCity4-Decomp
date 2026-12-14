@@ -1,4 +1,4 @@
-struct G127_In_007CE870 { char pad[0x24]; void Apply(int v); };
+struct G127_In_007CE870 { char pad_0xad[0x24]; void Apply(int v); };
 struct G127_Vec_007CE870 {
     G127_In_007CE870 *b;
     G127_In_007CE870 *e;
@@ -16,9 +16,9 @@ struct G127_OV_007CE870 {
     G127_Grp_007CE870 &at(unsigned i) { return gb[i]; }
 };
 struct G127_M_007CE870 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     G127_OV_007CE870 ov;
-    char pad2[0x40 - 0x20];
+    char pad_0x20[0x40 - 0x20];
     int cur;
     void ApplyOptionGroupSetting(unsigned g, unsigned s);
 };

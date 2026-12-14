@@ -55,7 +55,7 @@ struct R412_006F4E10 { int c, d, e, f; bool Bad() const { return c > 0 || d > 0 
 struct D412t_006F4E10 {
     char pad[0x14];
     signed char state;
-    char pad2[3];
+    char pad_0xad2[3];
     Sub412t_006F4E10 s;
     void H(int a, int b);
     void F(int);

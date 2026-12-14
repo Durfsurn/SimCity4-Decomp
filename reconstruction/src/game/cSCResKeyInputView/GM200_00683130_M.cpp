@@ -181,7 +181,7 @@ struct G200_00683130 {
     virtual void u32();
     virtual void u33();
     virtual G200Q_00683130 *V88(unsigned id);
-    char pad[0xe8 - 4]; char f_e8; char pad1[0xf4 - 0xe9]; unsigned f_f4; char pad2[0x10c - 0xf8]; G200Sp_00683130 *spin;
+    char pad_0x4[0xe8 - 4]; char f_e8; char pad_0xe9[0xf4 - 0xe9]; unsigned f_f4; char pad_0xf8[0x10c - 0xf8]; G200Sp_00683130 *spin;
     bool Base_0099CCF0(G200Msg_00683130 *m);
     bool Spin_00682590(G200Mg_00683130 *a, unsigned b);
     void SetFile_006823D0();

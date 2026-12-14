@@ -2,9 +2,9 @@ struct IUnk_007C7070 { virtual bool QI_007C7070(unsigned, void**); virtual unsig
 struct IShutdown_007C7070 : IUnk_007C7070 { virtual void s3_007C7070(); virtual void Shutdown(); };
 struct Dib_007C7070 : IUnk_007C7070 { bool Init(); };                        // 00648F00
 struct MsgServ_007C7070 { virtual bool QI_007C7070(unsigned, void**); virtual unsigned AddRef(); virtual unsigned Release();
-    virtual void s3_007C7070(); virtual void s4_007C7070(); virtual void s5_007C7070();
+    virtual void s3_007C7070(); virtual void vfn_0x10(); virtual void vfn_0x14();
     virtual bool UnregisterNotification(void* target, unsigned id); };
-struct Item_007C7070 { char pad[0x18]; IUnk_007C7070* obj; };
+struct Item_007C7070 { char pad_0xad[0x18]; IUnk_007C7070* obj; };
 struct ItemSet_007C7070 {
     int count;
     void Get(Item_007C7070** out, int* n);                          // 005F34B0
@@ -25,25 +25,25 @@ struct Renderer_007C7070 {
     void* vt;
     char target[8];
     bool active;
-    char pad0d[7];
+    char pad_0xad0d[7];
     IUnk_007C7070* f14;
     IUnk_007C7070* f18;
-    char pad1c[0x44 - 0x1c];
+    char pad_0x1c[0x44 - 0x1c];
     int f44;
     IUnk_007C7070* f48;
-    char pad4c[4];
+    char pad_0xad4c[4];
     IUnk_007C7070* f50;
     int f54;
-    char pad58[0x88 - 0x58];
+    char pad_0x58[0x88 - 0x58];
     IUnk_007C7070* f88;
     IUnk_007C7070* f8c;
-    char pad90[0xd8 - 0x90];
+    char pad_0x90[0xd8 - 0x90];
     Dib_007C7070* dib;
-    char paddc[0x118 - 0xdc];
+    char pad_0xdc[0x118 - 0xdc];
     IShutdown_007C7070* f118;
     Sub11c_007C7070* f11c;
     ItemSet_007C7070* items;
-    char pad124[0x188 - 0x124];
+    char pad_0x124[0x188 - 0x124];
     Slot_007C7070* s188;
     Slot_007C7070* s18c;
     Slot_007C7070* s190;

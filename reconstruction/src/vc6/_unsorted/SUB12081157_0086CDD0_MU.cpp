@@ -1,6 +1,6 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
-struct Dr8_0086CDD0 { char p[0x104]; };
-struct Grp_0086CDD0 { unsigned char n; char p0[3]; short idx[6]; unsigned short val[6]; };
+struct Dr8_0086CDD0 { char pad_u1[0x104]; };
+struct Grp_0086CDD0 { unsigned char n; char pad_u2[3]; short idx[6]; unsigned short val[6]; };
 extern Dr8_0086CDD0 *g_b50900_0086CDD0;
 void G92M_869880_0086CDD0(unsigned v, Dr8_0086CDD0 *d);
 void F_867b50_0086CDD0(int i);

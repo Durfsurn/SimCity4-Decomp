@@ -8,7 +8,7 @@ struct G197G_004F25F0 { char c[4]; void Ctor_005f9320(int a, int b, int c, int d
 G197Sv_004F25F0 *FUN_008793ec();
 extern G197B_004F25F0 *DAT_00b43ce0;
 struct G197W_004F25F0 {
-    char pad[4]; G197O_004F25F0 *o;
+    char pad_0xad[4]; G197O_004F25F0 *o;
     void End_004F2480();
     bool Run();
 };

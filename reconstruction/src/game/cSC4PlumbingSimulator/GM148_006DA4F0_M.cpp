@@ -1,6 +1,6 @@
 struct G148_S_006DA4F0 {
-    virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3();
-    virtual void a4(); virtual void a5(); virtual void a6(); virtual void a7();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
+    virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c();
     virtual void W32(int v); virtual void W32b(int v);
 };
 struct G148_D_006DA4F0 { int f[12]; };

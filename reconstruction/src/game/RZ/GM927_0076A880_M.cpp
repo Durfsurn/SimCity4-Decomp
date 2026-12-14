@@ -11,7 +11,7 @@ struct Dlg818 { V1 V1 V1 virtual Fac818* Get(); };
 struct Main818 { V16 V16 V4 virtual int Cur(); virtual void SetCur(int); };
 Main818* FUN_00913c46();
 struct Est818 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     Dlg818* d;
     char FUN_0076a530();
     void FUN_0076a430(int);

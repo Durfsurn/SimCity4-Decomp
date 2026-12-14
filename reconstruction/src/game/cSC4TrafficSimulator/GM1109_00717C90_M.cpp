@@ -108,14 +108,14 @@ struct G161S_00717C90 {
 extern G161S_00717C90 *DAT_00b43d5c;
 extern const double DAT_00a80990;
 struct G161_00717C90 {
-	char pad0[0x1c0];
+	char pad_0xad0[0x1c0];
 	int A1c0[3], B1cc[3], C1d8[3];
-	char pad1e4[0x6ec - 0x1e4];
+	char pad_0x1e4[0x6ec - 0x1e4];
 	int f6ec, f6f0, f6f4, f6f8;
-	char pad6fc[0x790 - 0x6fc];
+	char pad_0x6fc[0x790 - 0x6fc];
 	double d790, d798;
 	int f7a0;
-	char pad7a4[0x950 - 0x7a4];
+	char pad_0x7a4[0x950 - 0x7a4];
 	unsigned f950;
 	void F00714e60();
 	bool WorkOnStartRecalc(int unused);

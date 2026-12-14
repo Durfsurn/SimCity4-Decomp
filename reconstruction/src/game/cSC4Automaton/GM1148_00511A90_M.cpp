@@ -110,7 +110,7 @@ __forceinline int FastFloor(float x) {
 struct Aut {
     V16 V4 V4 V4 V1 V1 V1
     virtual char Flag(uint);
-    char pad[0x3c];
+    char pad_0xad[0x3c];
     float x; float y; float z;
     RZStr* FUN_00511a90();
 };

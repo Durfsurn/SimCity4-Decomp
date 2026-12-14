@@ -13,14 +13,14 @@ struct Z547_005479F0 {
     D16_005479F0(a) D4_005479F0(b)  D4_005479F0(d) virtual void e0_005479F0(); virtual void e1_005479F0();
     virtual int s26();
 };
-struct G547_005479F0 { char pad[0x54]; V3_5479_005479F0 pos; };
+struct G547_005479F0 { char pad_0xad[0x54]; V3_5479_005479F0 pos; };
 extern G547_005479F0* g_p547_005479F0;
 struct C547_005479F0 {
     D16_005479F0(a)
     virtual void s16_005479F0(int, V3_5479_005479F0*);
     D16_005479F0(b) D16_005479F0(c) D16_005479F0(d) D4_005479F0(e) virtual void f0_005479F0(); virtual void f1(); virtual void f2();
     virtual void s72_005479F0(int, int);
-    char p0[0x270 - 4]; Z547_005479F0* z;
+    char pad_0x4[0x270 - 4]; Z547_005479F0* z;
     void m509660_005479F0(int, int);
     void F(int a, int b);
 };

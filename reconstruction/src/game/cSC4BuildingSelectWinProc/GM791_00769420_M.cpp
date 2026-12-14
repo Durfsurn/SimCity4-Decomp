@@ -29,7 +29,7 @@ struct W {
 };
 void FUN_009afe1c(W* a, W* b);
 struct BSel {
-    char pad[8];
+    char pad_0xad[8];
     char inited;
     W* win;
     W* c10;

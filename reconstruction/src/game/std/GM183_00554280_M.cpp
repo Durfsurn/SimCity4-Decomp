@@ -1,5 +1,5 @@
 struct G183_R_00554280 { virtual void v0(); virtual void v1(); virtual void Release(); };
-struct G183_E_00554280 { G183_R_00554280 *p; char pad[8]; };
+struct G183_E_00554280 { G183_R_00554280 *p; char pad_0xad[8]; };
 void __cdecl FUN_0090cf63(void *p);
 struct G183_It_00554280 { G183_E_00554280 *cur, *first, *last; G183_E_00554280 **node; };
 struct G183_D_00554280 {

@@ -1,5 +1,5 @@
 #include <vector>
-struct N_006D88B0_006D88B0 { char p0[0xc]; float cost; char p1[0x20 - 0x10]; unsigned idx; };
+struct N_006D88B0_006D88B0 { char pad_u1[0xc]; float cost; char pad_0x10[0x20 - 0x10]; unsigned idx; };
 struct Q_006D88B0_006D88B0 { std::vector<N_006D88B0_006D88B0 *> v; unsigned count; unsigned cap; void Push(N_006D88B0_006D88B0 *n); };
 #pragma code_seg(".text$006D88B0")
 void Q_006D88B0_006D88B0::Push(N_006D88B0_006D88B0 *n)

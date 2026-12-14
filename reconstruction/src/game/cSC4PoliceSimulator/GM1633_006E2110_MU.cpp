@@ -181,10 +181,10 @@ char FUN_005fdac0_006E2110(PHolder_006E2110*, unsigned, float*);
 char FUN_005fd450_006E2110(PHolder_006E2110*, unsigned, int*);
 extern PRes_006E2110* DAT_00b43ca8_006E2110;
 struct PSim_006E2110 {
-    char p0[0x34];
+    char pad_u1[0x34];
     int m34;
     int m38;
-    char p3c[0xfc - 0x3c];
+    char pad_0x3c[0xfc - 0x3c];
     float mfc;
     PCurve_006E2110 m100;
     PCurve_006E2110 m110;

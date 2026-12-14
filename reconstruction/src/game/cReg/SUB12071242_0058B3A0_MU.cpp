@@ -10,7 +10,7 @@ struct HMap_0058B3A0 { HNode_0058B3A0 *find(const SStr_0058B3A0 &k); int &operat
 struct EVec_0058B3A0 { Elem_0058B3A0 *s; Elem_0058B3A0 *f; Elem_0058B3A0 *e; int size() const { return f - s; } void resize(unsigned n, const Elem_0058B3A0 &v); };
 extern char *FUN_00586ac0_0058B3A0(char *b, char *e, char *o, int (__cdecl *fn)(int));
 struct cReg_0058B3A0 {
-    char pad[0x84]; HMap_0058B3A0 index; char p88[0x98 - 0x88]; EVec_0058B3A0 vec; char pa4[0x10c - 0xa4]; SStr_0058B3A0 name;
+    char pad_0xad[0x84]; HMap_0058B3A0 index; char pad_0x88[0x98 - 0x88]; EVec_0058B3A0 vec; char pad_0xa4[0x10c - 0xa4]; SStr_0058B3A0 name;
     void Add(const char *nm, const Elem_0058B3A0 *d);
 };
 #pragma code_seg(".text$0058B3A0")

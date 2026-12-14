@@ -7,7 +7,7 @@ struct G168W_004E0CB0 {
 };
 struct G168_004E0CB0 {
     virtual void v0(); virtual void b1(); virtual void b2(); virtual void b3(); virtual void b4(); virtual void b5(); virtual void b6(); virtual void b7(); virtual void b8(); virtual void b9(); virtual void b10(); virtual void b11(); virtual void b12(); virtual void b13(); virtual void SetW(G168W_004E0CB0 *w);
-    char pad[0xe8];
+    char pad_0xad[0xe8];
     G168W_004E0CB0 *w;
     void F0099c9df(G168W_004E0CB0 *p);
     bool F();

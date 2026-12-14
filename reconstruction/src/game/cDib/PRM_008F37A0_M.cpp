@@ -47,9 +47,9 @@ struct sDevMode_008F37A0
 	char name[0x24];
 	uint16_t dmSize, dmDriverExtra;
 	uint32_t dmFields;
-	char pad[0x68 - 0x2c];
+	char pad_0x2c[0x68 - 0x2c];
 	uint32_t bpp, pelsW, pelsH;
-	char pad2[0x28];
+	char pad_0xad2[0x28];
 };
 struct sSurf_008F37A0
 {
@@ -129,7 +129,7 @@ public:
 	int h;
 	bool modeChanged;
 	bool ddLoaded;
-	char pad2E[0x2];
+	char pad_0xad2e[0x2];
 	void* hmod;
 	void* hdd;
 	void* pOpen;

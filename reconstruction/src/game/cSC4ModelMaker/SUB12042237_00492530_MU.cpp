@@ -51,22 +51,22 @@ struct Occ7b_00492530 { V1 V1 virtual void Release(); V16 virtual Model7b_004925
 typedef std::list<Occ7b_00492530 *, GzAlloc_00492530<Occ7b_00492530 *> > OccList_00492530;
 struct Pt7b_00492530 { int x, y; };
 struct Rect7b_00492530 { Pt7b_00492530 a, b; };
-class cFileVersionInfo_00492530 { public: cFileVersionInfo_00492530(); virtual ~cFileVersionInfo_00492530(); bool GetPhysicalMemoryMB(u32_00492530 *total, u32_00492530 *avail); char pad[0x1c]; };
+class cFileVersionInfo_00492530 { public: cFileVersionInfo_00492530(); virtual ~cFileVersionInfo_00492530(); bool GetPhysicalMemoryMB(u32_00492530 *total, u32_00492530 *avail); char pad_0xad[0x1c]; };
 struct Grid7b_00492530 { V16 V16 V4 V4 virtual void Query(OccList_00492530*, Pt7b_00492530*, Pt7b_00492530*, int, int); };
 struct Sub7b_00492530 { V16 V16 V4 V4 V1 V1 V1 virtual void Update(); };
 struct Maker7b_00492530 {
-    char pad0[0x10];
+    char pad_0xad0[0x10];
     Sub7b_00492530* m10;
-    char pad14[0x54 - 0x14];
+    char pad_0x14[0x54 - 0x14];
     Grid7b_00492530* m54;
     int pad58;
     int m5c;
-    char pad60[0x8c - 0x60];
+    char pad_0x60[0x8c - 0x60];
     int m8c;
-    char pad90[0xb0 - 0x90];
+    char pad_0x90[0xb0 - 0x90];
     int mb0;
     int mb4;
-    char padb8[0xc2 - 0xb8];
+    char pad_0xb8[0xc2 - 0xb8];
     char fc2;
     void Exclude(int*, Rect7b_00492530*);
     void Unload();

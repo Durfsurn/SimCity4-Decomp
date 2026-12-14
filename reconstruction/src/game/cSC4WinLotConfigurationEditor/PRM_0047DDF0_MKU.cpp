@@ -34,7 +34,7 @@ struct Ed_0047DDF0;
 struct M4_0047DDF0 { V16 V16 V4 V1 virtual void s37(Ed_0047DDF0*); V1 V1 V1 virtual int s41(Win*); };
 struct Ed_0047DDF0 {
     V64 V64 V16 V4 V4 V4 V1 V1 V1 virtual void Refresh_0047DDF0();
-    M4_0047DDF0* m4; char p0[0x190 - 8]; Range* range; char p1[0x1e0 - 0x194]; W_prmw_0047DDF0<int> slope;
+    M4_0047DDF0* m4; char pad_0x8[0x190 - 8]; Range* range; char pad_0x194[0x1e0 - 0x194]; W_prmw_0047DDF0<int> slope;
     int FUN_0047d610_0047DDF0(Str_0047DDF0*, int);
     void FUN_0047bba0_0047DDF0();
     void FUN_0047ddf0();

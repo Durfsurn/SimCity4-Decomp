@@ -12,7 +12,7 @@ struct g868e_View_00644FD0 { V4 virtual g868e_ViewPort_00644FD0* GetViewPort(); 
 struct g868e_Grid_00644FD0 { V4 V1 V1 virtual float CellSize(); virtual int Width(); virtual int Height(); };
 extern g868e_Grid_00644FD0* g868e_grid_00644FD0;
 struct g868e_Tool_00644FD0 {
-  char pad[0x14]; g868e_Src_00644FD0* src; int pad18; g868e_View_00644FD0* view;
+  char pad_0xad[0x14]; g868e_Src_00644FD0* src; int pad18; g868e_View_00644FD0* view;
   bool UpdateAnchorPoint(int sx, int sy, int* cell, float* outH, bool clamp, float planeH, float minH, float maxH);
 };
 #pragma code_seg(".text$00644FD0")

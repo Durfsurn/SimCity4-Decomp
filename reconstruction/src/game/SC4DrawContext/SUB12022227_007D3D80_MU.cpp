@@ -2,8 +2,8 @@ struct G231Dev_007D3D80_007D3D80 { virtual void v0_007D3D80(); virtual void v1_0
 struct G231Cam_007D3D80_007D3D80 { float m[16]; G231Cam_007D3D80_007D3D80 *GetM_007FFEF0(); };
 
 struct G231_007D3D80_007D3D80 {
-  char pad0[0x30]; G231Dev_007D3D80_007D3D80 *dev; char pad34[8]; G231Cam_007D3D80_007D3D80 *cam;
-  char pad40[0x138 - 0x40]; char flag;
+  char pad_0xad0[0x30]; G231Dev_007D3D80_007D3D80 *dev; char pad_0xad34[8]; G231Cam_007D3D80_007D3D80 *cam;
+  char pad_0x40[0x138 - 0x40]; char flag;
   void Upd_007D2D20_007D3D80();
   void SetCamera(G231Cam_007D3D80_007D3D80 *c);
 };

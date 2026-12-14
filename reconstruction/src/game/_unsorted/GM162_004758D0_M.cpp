@@ -1,7 +1,7 @@
 struct G162B_004758D0 { int a; };
 struct G162A_004758D0 { virtual void v0(); };
 struct G162Self_004758D0 : G162A_004758D0, G162B_004758D0 {
-    char pad[0x18 - 8]; bool f18;
+    char pad_0x8[0x18 - 8]; bool f18;
     bool Shutdown();
 };
 struct G162Srv_004758D0 {

@@ -6,15 +6,15 @@
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
 struct Tween55_0055C600 { float GetCurrent(); };
-struct Params55_0055C600 { char p0[8]; float f08; char p0c[2]; float f10; float f14; char p18[8]; float f20; float f24; float f28; float f2c; float f30; };
+struct Params55_0055C600 { char pad_u1[8]; float f08; char pad_0xc[2]; float f10; float f14; char pad_0x18[8]; float f20; float f24; float f28; float f2c; float f30; };
 struct Tmpl55_0055C600 { Params55_0055C600 *GetPlayerDriveParams(); };
-struct Occ55_0055C600 { char p0[0xc]; Tmpl55_0055C600 *tmpl; char p10[0x54]; Params55_0055C600 *params; };
-struct Cmd55_0055C600 { char p0[0x28]; float f28; char p2c[0x30]; float f5c; char p60[0x1c]; float f7c; float f80; float f84; float f88; };
+struct Occ55_0055C600 { char pad_u2[0xc]; Tmpl55_0055C600 *tmpl; char pad_0x10[0x54]; Params55_0055C600 *params; };
+struct Cmd55_0055C600 { char pad_u3[0x28]; float f28; char pad_0x2c[0x30]; float f5c; char pad_0x60[0x1c]; float f7c; float f80; float f84; float f88; };
 struct Auto55_0055C600 { char TranslatePlayerDriveCommands(Cmd55_0055C600 *c, float dt); };
 struct Veh55_0055C600 {
     V16 V4 V4 V4 V1 V1 V1 virtual char HasFlag_0055C600(int);
     V16 V16 V1 V1 V1 virtual Occ55_0055C600 *GetOcc_0055C600();
-    char p4[0x90]; float f94; char p98[0x108]; Tween55_0055C600 tw;
+    char pad_u4[0x90]; float f94; char pad_0x98[0x108]; Tween55_0055C600 tw;
     char TranslatePlayerDriveCommands(Cmd55_0055C600 *c, float dt);
 };
 extern const float DAT_00b0a0f4_0055C600;

@@ -17,7 +17,7 @@ struct C5335_005335F0 : Fill<24> {
     virtual void s34_005335F0(); virtual void s35_005335F0(); virtual void s36_005335F0(); virtual void s37_005335F0();
     virtual void s38_005335F0(); virtual void s39_005335F0(); virtual void s3A_005335F0();
     virtual int GetKind_005335F0();        // 0xec
-    char pad[0x2e0 - 4];
+    char pad_0x4[0x2e0 - 4];
     int m2e0;
     void GetA_005335F0(int *a, int *b);    // 0x533410
     void GetB(int *a, int *b);    // 0x532ae0

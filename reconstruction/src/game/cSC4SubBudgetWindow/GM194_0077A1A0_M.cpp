@@ -156,7 +156,7 @@ extern G194S_0077A1A0 *DAT_00b43cec;
 extern G194D_0077A1A0 *DAT_00b43d5c;
 struct G194E_0077A1A0 { int a; G194X_0077A1A0 *x; };
 struct G194_0077A1A0 {
-    char pad[0xc]; int *f0c; char pad0[0x20-0x10]; int f20; char pad1[0x68 - 0x24];
+    char pad_0xad[0xc]; int *f0c; char pad_0x10[0x20-0x10]; int f20; char pad_0x24[0x68 - 0x24];
     G194E_0077A1A0 *b68, *e6c;
     unsigned Count() { return e6c - b68; }
     G194X_0077A1A0 *Get(unsigned i) { return (*(G194E_0077A1A0 *volatile *)&b68)[i].x; }

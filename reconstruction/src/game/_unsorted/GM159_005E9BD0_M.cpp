@@ -1,5 +1,5 @@
 struct G159_O_005E9BD0 { virtual bool QI(unsigned iid, void** out); virtual int AddRef(); virtual int Release(); };
-struct G159_I_005E9BD0 { virtual int v0(); virtual int v1(); virtual int v2(); virtual int v3(); virtual int v4(); virtual int v5(); virtual int v6(); virtual int v7(); virtual int v8(); virtual int v9(); virtual int v10(); virtual int v11();  virtual unsigned Mask(); virtual int a13(); virtual int a14(); };
+struct G159_I_005E9BD0 { virtual int vfn_0x0(); virtual int vfn_0x4(); virtual int vfn_0x8(); virtual int vfn_0xc(); virtual int vfn_0x10(); virtual int vfn_0x14(); virtual int vfn_0x18(); virtual int vfn_0x1c(); virtual int vfn_0x20(); virtual int vfn_0x24(); virtual int vfn_0x28(); virtual int vfn_0x2c();  virtual unsigned Mask(); virtual int vfn_0x34(); virtual int vfn_0x38(); };
 struct G159_Q_005E9BD0 { virtual bool QI(unsigned iid, void** out); virtual int AddRef(); virtual int Release(); };
 struct G159_F_005E9BD0 {
     int pad[3]; unsigned f0c;

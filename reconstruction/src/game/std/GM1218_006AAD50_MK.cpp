@@ -38,7 +38,7 @@ __forceinline TN1* inc1(TN1* n)
     }
     return n;
 }
-struct C1 { char pad[0x4c]; TN1* hdr; unsigned cnt; void F(std::vector<O1*>* v); };
+struct C1 { char pad_0xad[0x4c]; TN1* hdr; unsigned cnt; void F(std::vector<O1*>* v); };
 #pragma code_seg(".text$006AAD50")
 void C1::F(std::vector<O1*>* v)
 {

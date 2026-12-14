@@ -5,7 +5,7 @@ struct G_004ED2A0 {
     virtual unsigned Get(int id, int a);
 };
 struct G1_004ED2A0 {
-    virtual void s0_004ED2A0(); virtual void s1(); virtual void s2(); virtual void s3_004ED2A0();
+    virtual void s0_004ED2A0(); virtual void s1(); virtual void s2(); virtual void vfn_0xc();
     virtual unsigned Get1(int id);
 };
 struct Dd_004ED2A0 {
@@ -15,7 +15,7 @@ struct Dd_004ED2A0 {
 struct X { int Calc(); };
 extern float DAT_00a823a4, DAT_00b21a30, DAT_00a8d45c_004ED2A0;
 struct T {
-    char pad[0x24]; X *x;
+    char pad_0xad[0x24]; X *x;
     void F(G_004ED2A0 *src, G_004ED2A0 *dst);
 };
 #pragma code_seg(".text$004ED2A0")

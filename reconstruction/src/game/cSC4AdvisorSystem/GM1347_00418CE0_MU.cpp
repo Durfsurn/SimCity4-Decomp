@@ -12,7 +12,7 @@ struct d26Rc_00418CE0 { virtual void f0_00418CE0(); virtual void AddRef(); virtu
 struct d26Nn_00418CE0 { char color; d26Nn_00418CE0 *parent, *left, *right; };
 struct d26NnI_00418CE0 : d26Nn_00418CE0 { int key; };                 // 0x14 bytes
 struct d26NnR_00418CE0 : d26Nn_00418CE0 { int key; d26Rc_00418CE0 *val; };     // 0x18 bytes
-struct d26Hld_00418CE0 { char pad[0x74]; d26Rc_00418CE0 **vb, **ve; int pad2[1]; int *arr;
+struct d26Hld_00418CE0 { char pad_0xad[0x74]; d26Rc_00418CE0 **vb, **ve; int pad2[1]; int *arr;
     d26Rc_00418CE0 *Top_418C10_00418CE0(); int At_418C30_00418CE0(int i); d26Rc_00418CE0 *Pop_418CE0(); };
 struct d26MapR_00418CE0 {
     d26NnR_00418CE0 *h; int count;
@@ -23,7 +23,7 @@ struct d26MapR_00418CE0 {
 struct d26ElemV_00418CE0 { d26Rc_00418CE0 *p; int a, b, c; };
 
 struct d26Ptr_418CE0_00418CE0 { d26Rc_00418CE0 *p; ~d26Ptr_418CE0_00418CE0() { if (p) p->Release(); } };
-struct d26Hld_418CE0_00418CE0 { char pad[0x74]; std::vector<d26Ptr_418CE0_00418CE0> v; d26Rc_00418CE0 *Pop_418CE0(); };
+struct d26Hld_418CE0_00418CE0 { char pad_0xad[0x74]; std::vector<d26Ptr_418CE0_00418CE0> v; d26Rc_00418CE0 *Pop_418CE0(); };
 #pragma code_seg(".text$00418CE0")
 d26Rc_00418CE0 *d26Hld_418CE0_00418CE0::Pop_418CE0()
 {

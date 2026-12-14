@@ -20,7 +20,7 @@ struct G1002e_Pair_005CE580 { G1002e_Item_005CE580 k; G1002e_Auto_005CE580* p; }
 struct G1002e_Node_005CE580 { G1002e_Node_005CE580* next; G1002e_Node_005CE580* prev; G1002e_Pair_005CE580 v; };
 void* __cdecl G1002e_new_005CE580(unsigned);
 struct G1002e_Occ_005CE580 {
-    char p0[0x194]; G1002e_Node_005CE580* list;
+    char pad_u1[0x194]; G1002e_Node_005CE580* list;
     void RemoveRectangle_005CE580(float*, float*);
     void CreateAutomata(float* r, unsigned char kind, unsigned inst);
 };

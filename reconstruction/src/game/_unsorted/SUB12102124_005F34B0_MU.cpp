@@ -1,9 +1,9 @@
 #include <vector>
 
-struct Obj6_005F34B0 { char p[6]; unsigned short flags; };
+struct Obj6_005F34B0 { char pad_u1[6]; unsigned short flags; };
 struct Cell6_005F34B0 { std::vector<Obj6_005F34B0*> objs; int pad; };
 struct GridX_005F34B0 {
-    char p[0x10];
+    char pad_u2[0x10];
     int n;
     std::vector<Cell6_005F34B0>* rows;
     void Collect(Obj6_005F34B0** out, int* count);

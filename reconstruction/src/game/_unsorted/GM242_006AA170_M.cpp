@@ -1,4 +1,4 @@
-struct V006AA170_006AA170 { unsigned key; char pad8[4]; int f8; int f12; };
+struct V006AA170_006AA170 { unsigned key; char pad_0xad8[4]; int f8; int f12; };
 struct N006AA170_006AA170 { int color; N006AA170_006AA170* parent; N006AA170_006AA170* left; N006AA170_006AA170* right; V006AA170_006AA170 val; };
 void* __cdecl G242_Alloc_0090CF54(unsigned n);
 void __cdecl G242_Rebal_0040D5E0(N006AA170_006AA170* z, N006AA170_006AA170** root);

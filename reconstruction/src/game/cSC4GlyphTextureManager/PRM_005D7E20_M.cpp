@@ -1,9 +1,9 @@
 //@@block 005D7E20
 struct Tex_5D7E { void Release(); };
-struct Obj_5D7E { virtual void a0(); virtual void a1(); virtual void Release(); };
+struct Obj_5D7E { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
 struct N_5D7E { N_5D7E* next; N_5D7E* prev; Tex_5D7E* tex; Obj_5D7E* obj; int size; char flag; };
 void FUN_0090cf63(void*);
-struct C_5D7E { char p[0x34]; N_5D7E* head; int lim; int cur; unsigned last; int count; char F(unsigned t); };
+struct C_5D7E { char pad_u1[0x34]; N_5D7E* head; int lim; int cur; unsigned last; int count; char F(unsigned t); };
 #pragma code_seg(".text$005D7E20")
 char C_5D7E::F(unsigned t)
 {

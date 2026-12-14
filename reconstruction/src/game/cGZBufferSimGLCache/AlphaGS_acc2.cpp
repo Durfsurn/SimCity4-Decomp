@@ -19,12 +19,12 @@ public:
 	bool CheckChanged990D90();
 	void SetDirty990DC0();
 	bool Differs990EA0();
-	char pad[0x10];
+	char pad_0xad[0x10];
 	DisplayIf *display;   // +0x10
 	uint32_t *begin, *end;   // +0x14, +0x18
-	char pad1c[0x5c - 0x1c];
+	char pad_0x1c[0x5c - 0x1c];
 	bool dirty;   // +0x5c
-	char pad5d[3];
+	char pad_0xad5d[3];
 	uint32_t last;   // +0x60
 };
 

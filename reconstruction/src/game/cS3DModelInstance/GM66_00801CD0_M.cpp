@@ -1,12 +1,12 @@
 struct G66C_I_00801CD0 {
-    virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3();
-    virtual void v4(); virtual void v5(); virtual void v6();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
+    virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18();
     virtual void Fn(void* a);
 };
 struct G66C_00801CD0 {
-    char pad[0x28];
+    char pad_0xad[0x28];
     G66C_I_00801CD0* o;
-    char pad2[0x64 - 0x2c];
+    char pad_0x2c[0x64 - 0x2c];
     char b64[0x9a - 0x64];
     char flag;
     void F();

@@ -5,7 +5,7 @@ struct Dev_0082B390 {
   virtual void l0_0082B390(); virtual void l1_0082B390();
   virtual bool Lock(Desc_0082B390 *d, bool b);
 };
-struct C { char p0[0x10]; Dev_0082B390 *d; unsigned GetPixel(int x, int y); };
+struct C { char pad_u1[0x10]; Dev_0082B390 *d; unsigned GetPixel(int x, int y); };
 #pragma code_seg(".text$0082B390")
 unsigned C::GetPixel(int x, int y)
 {

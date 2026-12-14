@@ -2,7 +2,7 @@ struct G197O_0072C200 { bool Chk_00466610(int x, int y); };
 struct G197Z_0072C200 {
     virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void d6(); virtual void d7(); virtual void d8();
     virtual bool V24(int x, int y);
-    char pad[0x28 - 4]; int w; int h; char pad2[0x99 - 0x30]; char f99; char pad3[0xa4 - 0x9a]; G197O_0072C200 *o;
+    char pad_0x4[0x28 - 4]; int w; int h; char pad_0x30[0x99 - 0x30]; char f99; char pad_0x9a[0xa4 - 0x9a]; G197O_0072C200 *o;
     bool A_0072A040(int x, int y);
     bool B_0072A010(int x, int y);
     bool C_0072C050(int x, int y);

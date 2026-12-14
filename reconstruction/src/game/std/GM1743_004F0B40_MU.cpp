@@ -3,7 +3,7 @@ struct V3_2_004F0B40 { float x, m, y; };
 struct Item2_004F0B40 { int a, b, n; V3_2_004F0B40 v; };
 typedef std::list<Item2_004F0B40*> IL2_004F0B40;
 typedef std::list<V3_2_004F0B40> VL2_004F0B40;
-struct C2_004F0B40 { char pad[0x1c]; IL2_004F0B40 items; void F(float* r, VL2_004F0B40* out, int* cnt, int* sum, bool flag); };
+struct C2_004F0B40 { char pad_0xad[0x1c]; IL2_004F0B40 items; void F(float* r, VL2_004F0B40* out, int* cnt, int* sum, bool flag); };
 #pragma code_seg(".text$004F0B40")
 void C2_004F0B40::F(float* r, VL2_004F0B40* out, int* cnt, int* sum, bool flag)
 {

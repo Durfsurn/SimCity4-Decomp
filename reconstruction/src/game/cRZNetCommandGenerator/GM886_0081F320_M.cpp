@@ -26,7 +26,7 @@ struct IListenSock {
     V1 virtual bool Accept(cRZNetStreamSocket* s, bool* got);
 };
 struct cRZNetCommandGenerator {
-    char pad0[0x10]; char sock[4];
+    char pad_0xad0[0x10]; char sock[4];
     bool ReadCommandInput(cRZNetStreamSocket* s, CStr* cmd, int* n);
     void ExecuteCommand(CStr* in, CStr* out);
     bool WriteCommandOutput(cRZNetStreamSocket* s, CStr* in, CStr* out, int n);

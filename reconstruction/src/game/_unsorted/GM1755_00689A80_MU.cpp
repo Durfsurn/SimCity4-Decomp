@@ -177,7 +177,7 @@ struct Svc_00689A80 { V4 V1 virtual void Get(unsigned,unsigned,void*); };
 extern "C" Svc_00689A80* FUN_008793ec_00689A80();
 struct SvP_00689A80 { bool FUN_004495c0(); };
 struct Arg { V64 V4 V4 virtual int f72(); };
-struct Self { V4 V4 V4 V1 V1 virtual void f14(DC_00689A80*); V16 V4 V4 V1 V1 virtual int f41_00689A80(int); char p[0xec]; int af0,af4,af8,afc; struct VV_00689A80 { int* b; int* e; unsigned size() const { return e - b; } int &operator[](unsigned i) { return b[i]; } } v; void FUN_00689a80(Ctx_00689A80** w,Arg* o); };
+struct Self { V4 V4 V4 V1 V1 virtual void f14(DC_00689A80*); V16 V4 V4 V1 V1 virtual int f41_00689A80(int); char pad_u1[0xec]; int af0,af4,af8,afc; struct VV_00689A80 { int* b; int* e; unsigned size() const { return e - b; } int &operator[](unsigned i) { return b[i]; } } v; void FUN_00689a80(Ctx_00689A80** w,Arg* o); };
 #pragma code_seg(".text$00689A80")
 void Self::FUN_00689a80(Ctx_00689A80** w0,Arg* o)
 {

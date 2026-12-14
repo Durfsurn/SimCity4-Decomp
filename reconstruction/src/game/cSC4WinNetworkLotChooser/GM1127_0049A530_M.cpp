@@ -200,10 +200,10 @@ struct ListCtl {
     V16 V1 V1 virtual void Sort(int, int, int, int);
 };
 struct Chooser {
-    char pad[0x128];
+    char pad_0xad[0x128];
     Prov* prov;
     ListCtl* list;
-    char pad130[0x10];
+    char pad_0xad130[0x10];
     int a140; int a144;
     void FUN_0049a530();
 };

@@ -108,9 +108,9 @@ struct sObj13
 	virtual void v5();
 	virtual void v6();
 	virtual int v7(int a, int x, int y);
-	char pad[9 - 4];
+	char pad_0x4[9 - 4];
 	bool b9;
-	char padA[2];
+	char pad_0xada[2];
 	cRZRect4 rect;   // +0xC
 };
 struct cIfM148
@@ -281,14 +281,14 @@ public:
 	bool F57D(int a, int b, int c);   // 0x008FA57D
 	void F6F3(bool a, bool b);   // 0x008FA6F3
 
-	char pad4[0x24 - 4];
+	char pad_0x4[0x24 - 4];
 	int i24, i28;
-	char pad2c[0x70 - 0x2c];
+	char pad_0x2c[0x70 - 0x2c];
 	cIfObj *m70;
-	char pad74[0xa8 - 0x74];
+	char pad_0x74[0xa8 - 0x74];
 	uint32_t flagsA8;
 	cRZRect4 rectAC;
-	char padBC[0xd4 - 0xbc];
+	char pad_0xbc[0xd4 - 0xbc];
 	cIfScroll *md4;
 	cIfScroll *md8;
 	cRZRect4 rectDC;
@@ -296,14 +296,14 @@ public:
 	cRZRect4 rectFC;
 	char pad_10c[0x148 - 0x10c];
 	cIfM148 *m148;
-	char pad14c[0x1a4 - 0x14c];
+	char pad_0x14c[0x1a4 - 0x14c];
 	cIfScroll *m1a4;
 	cIfScroll *m1a8;
-	char pad1ac[0x208 - 0x1ac];
+	char pad_0x1ac[0x208 - 0x1ac];
 	cStrHolder h208;
-	char pad20c[0x2c8 - 0x209];
+	char pad_0x209[0x2c8 - 0x209];
 	cStrHolder h2c8;
-	char pad2cc[0x388 - 0x2c9];
+	char pad_0x2c9[0x388 - 0x2c9];
 	cIfScroll *m388;
 	uint32_t m38c;
 };

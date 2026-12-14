@@ -17,11 +17,11 @@ char FUN_005d7360_007F7F60(const V3f_007F7F60*, const V3f_007F7F60*, const V4f_0
 void FUN_005d79d0_007F7F60(const P2f_007F7F60*, int, const P2f_007F7F60*, int, P2f_007F7F60*, int, int*);
 void FUN_005d6ba0_007F7F60(const P2f_007F7F60*, int, V3f_007F7F60*, V3f_007F7F60*);
 struct VU7F_007F7F60 {
-    char pad[0x20];
+    char pad_0xad[0x20];
     float m20, m24;
-    char pad2[0xa8 - 0x28];
+    char pad_0x28[0xa8 - 0x28];
     V3f_007F7F60 near_[12];
-    char pad3[0x26c - 0xa8 - 12 * 12];
+    char pad_0xad3[0x26c - 0xa8 - 12 * 12];
     V3f_007F7F60 far_[12];
     void GetFrustumAABBCityClipped(bool, V3f_007F7F60&, V3f_007F7F60&);
 };

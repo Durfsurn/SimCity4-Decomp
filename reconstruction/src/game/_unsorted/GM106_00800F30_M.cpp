@@ -1,5 +1,5 @@
 struct G106B_00800F30 {
-	char pad[0x24];
+	char pad_0xad[0x24];
 	float r, g, b, a;
 	G106B_00800F30* SetColour(const float* c);
 };

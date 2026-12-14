@@ -2,7 +2,7 @@
 struct PV_006E1520_006E1520 { int* p; int b; int c; };
 extern "C" char __cdecl FUN_005ff510_006E1520(void *props, unsigned int key, void *out);
 extern "C" void __cdecl FUN_0090cf63_006E1520(void *p);
-struct PO_006E1520_006E1520 { virtual void v0_006E1520(); virtual void v1_006E1520(); virtual void v2_006E1520(); virtual void v3(); virtual void v4(); virtual void v5_006E1520(); virtual void* GetProps(); };
+struct PO_006E1520_006E1520 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void* GetProps(); };
 struct PH_006E1520_006E1520 { int Get(PO_006E1520_006E1520* o); };
 #pragma code_seg(".text$006E1520")
 int PH_006E1520_006E1520::Get(PO_006E1520_006E1520* o)

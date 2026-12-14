@@ -7,7 +7,7 @@ struct cSC4TileEvaluator_63D360_0063D360 {
 };
 cSC4TileEvaluator_63D360_0063D360 * __fastcall FUN_00622a90_0063D360(void *p);
 struct cSC4NetworkTypeInfo_63D360_0063D360 {
-    char pad[0x24];
+    char pad_0xad[0x24];
     std::vector<unsigned long> v;
     void LoadEvaluator(unsigned int t, unsigned int g, int unused);
 };

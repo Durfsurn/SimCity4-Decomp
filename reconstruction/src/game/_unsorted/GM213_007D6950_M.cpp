@@ -1,9 +1,9 @@
 struct G213_007D6950 {
-	char pad0[0x148];
+	char pad_0xad0[0x148];
 	float scale;
-	char pad1[0x198 - 0x14c];
+	char pad_0x14c[0x198 - 0x14c];
 	float *data;
-	char pad2[0x1c8 - 0x19c];
+	char pad_0x19c[0x1c8 - 0x19c];
 	int sx, sz, off;
 	float F(const float *p);
 };

@@ -13,7 +13,7 @@ struct Str_1AA0_00601AA0 : StrB_1AA0_00601AA0 {
 struct S_1AA0_00601AA0 { int pre; std::string s; int post; __forceinline S_1AA0_00601AA0(const char *p, unsigned n) : s(p, n) {} };
 struct Ret_1AA0_00601AA0 { int k; std::string v; };
 struct M_1AA0_00601AA0 { Ret_1AA0_00601AA0 *Get(const Str_1AA0_00601AA0 *k); };
-struct C_1AA0_00601AA0 { char pad[8]; M_1AA0_00601AA0 m; void Set(O_1AA0_00601AA0 *a, O_1AA0_00601AA0 *b); };
+struct C_1AA0_00601AA0 { char pad_0xad[8]; M_1AA0_00601AA0 m; void Set(O_1AA0_00601AA0 *a, O_1AA0_00601AA0 *b); };
 #pragma code_seg(".text$00601AA0")
 void C_1AA0_00601AA0::Set(O_1AA0_00601AA0 *a, O_1AA0_00601AA0 *b)
 {

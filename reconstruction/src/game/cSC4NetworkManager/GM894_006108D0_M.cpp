@@ -7,7 +7,7 @@ struct cSC4NetToolC {
 };
 cSC4NetToolC* FUN_005e55e0(unsigned);
 struct cSC4NetMgrC {
-    char pad[0x88]; cSC4NetToolC* tools[13];
+    char pad_0xad[0x88]; cSC4NetToolC* tools[13];
     cSC4NetToolC* FUN_006108d0(unsigned idx, char create);
 };
 #pragma code_seg(".text$006108D0")

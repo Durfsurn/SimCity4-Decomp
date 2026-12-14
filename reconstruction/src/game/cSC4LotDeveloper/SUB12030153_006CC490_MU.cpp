@@ -52,16 +52,16 @@ struct Dev_006CC490 {
     virtual bool s54_006CC490(Occ_006CC490*, Prop_006CC490*, int, int, int);
     V1 V1 V1
     virtual void s58_006CC490(T*, Prop_006CC490*);
-    char p0[0x14];
+    char pad_u1[0x14];
     M18_006CC490* m18;
-    char p1[0xc];
+    char pad_u2[0xc];
     M28_006CC490* m28;
-    char p2[0xa8];
+    char pad_u3[0xa8];
     float d4;
-    char p3[8];
+    char pad_u4[8];
     char e0;
     char e1;
-    char p4[6];
+    char pad_u5[6];
     int e8;
     void PickUnitToJoin_006CC490(Occ_006CC490*);
     char RemoveLotProp_006CC490(Occ_006CC490*, int);

@@ -1,7 +1,7 @@
 //@@block 00657FD0
 #include <list>
 struct gm1256_P0_657FD0 { virtual void a0(); };
-struct gm1256_P4_657FD0 { virtual void b0(); char pad[0x368 - 8]; };
+struct gm1256_P4_657FD0 { virtual void b0(); char pad_0x8[0x368 - 8]; };
 struct gm1256_B_657FD0 : gm1256_P0_657FD0, gm1256_P4_657FD0 { gm1256_B_657FD0(int a); };
 struct gm1256_T_657FD0 : gm1256_B_657FD0 {
     char b368;

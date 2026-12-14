@@ -22,7 +22,7 @@ struct Pool_004F6620_004F6620 { void Release(unsigned blk); void Compact(unsigne
 extern Pool_004F6620_004F6620 g_pool_004F6620_004F6620;
 struct V_004F6620_004F6620 {
     void* link;
-    char pad[0x20];
+    char pad_0xad[0x20];
     Lst_004F6620_004F6620 l24;
     Lst_004F6620_004F6620 l28;
     bool A();
@@ -42,14 +42,14 @@ struct V_004F6620_004F6620 {
     }
 };
 struct PN_004F6620_004F6620 { PN_004F6620_004F6620* next; PN_004F6620_004F6620* prev; V_004F6620_004F6620* val; };
-struct G_004F6620_004F6620 { char pad[0x1c]; PN_004F6620_004F6620* lst; int cnt; unsigned flags; };
+struct G_004F6620_004F6620 { char pad_0xad[0x1c]; PN_004F6620_004F6620* lst; int cnt; unsigned flags; };
 struct GN_004F6620_004F6620 { GN_004F6620_004F6620* next; GN_004F6620_004F6620* prev; G_004F6620_004F6620* val; };
 struct Lk_004F6620_004F6620 { virtual void s0_004F6620(); virtual void Lock(); virtual void Unlock(); };
 struct Gd_004F6620_004F6620 { int z; Lk_004F6620_004F6620 *l; Gd_004F6620_004F6620(Lk_004F6620_004F6620 *x) : l(x) { l->Lock(); } ~Gd_004F6620_004F6620() { l->Unlock(); } };
 struct O_004F6620_004F6620 {
-    char pad[0xc]; int fc; char pad2[0x44 - 0x10];
+    char pad_0xad[0xc]; int fc; char pad_0x10[0x44 - 0x10];
     Lk_004F6620_004F6620 lk;
-    char pad3[0x54 - 0x48];
+    char pad_0x48[0x54 - 0x48];
     GN_004F6620_004F6620* groups;
     bool F(unsigned mask, bool flag);
 };

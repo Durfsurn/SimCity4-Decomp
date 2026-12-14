@@ -1,6 +1,6 @@
 struct V3_0080B020_0080B020 { int a, b, c; };
 struct S_0080B020_0080B020 {
-    char pad[0x10];
+    char pad_0xad[0x10];
     int stride;
     char *base;
     void F(int *idx, int *out);

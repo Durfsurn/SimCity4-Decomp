@@ -13,7 +13,7 @@ struct Foot845f_005299C0 { V4 V4 V4 V1 V1 virtual void GetBounds(Rect845f_005299
 struct Occm845f_005299C0 { V4 V4 V4 V1 V1 virtual Foot845f_005299C0 *Get(O845f_005299C0 *); };
 struct City845f_005299C0 { V16 V16 V4 V1 V1 virtual int GetGroup(); V1 V1 V1 virtual int GetA(); virtual unsigned GetLim(); };
 struct Pt845f_005299C0 { unsigned short x, z; };
-struct HS845f_005299C0 { char pad[0x10]; int count; void Resize_00526510(int); void Insert_005260c0(void *, Pt845f_005299C0 *); };
+struct HS845f_005299C0 { char pad_0xad[0x10]; int count; void Resize_00526510(int); void Insert_005260c0(void *, Pt845f_005299C0 *); };
 struct Sit845f_005299C0 {
     O845f_005299C0 *FindOccupantByGroup_00528360_005299C0(int);
     void AddCellsToCoverage_00528140_005299C0(Rect845f_005299C0 *, unsigned, int);

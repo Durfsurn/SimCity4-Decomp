@@ -21,7 +21,7 @@ struct G998_Bud_006AB940 {
 struct G998_Msg_006AB940 {
     V1 virtual void AddRef(); virtual void Release(); V1 V1 virtual void SetType(unsigned);
     V16 V4 V4 V1 V1 V1 virtual void SetP(void*);
-    char pad[0x28];
+    char pad_0xad[0x28];
     G998_Msg_006AB940();
     static void* operator new(unsigned int);
 };
@@ -32,7 +32,7 @@ extern float g998_b49030_006AB940;
 int __cdecl G998_R_006AB940(float);
 struct G998_DB_006AB940 {
     V4 V4 V1 V1 virtual float* GetP_006AB940(); V1 V1 V1 virtual __int64 GetTot_006AB940();
-    char p0[0x30]; float m34; float m38; char p1[0x58 - 0x3c]; G998_Set_006AB940 m58;
+    char pad_u1[0x30]; float m34; float m38; char pad_0x3c[0x58 - 0x3c]; G998_Set_006AB940 m58;
     void Recalc_006AB940(int);
     void SetFundingPercentage_006AB940(float*, int, int);
     void SetFunding(G998_H_006AB940* h, float* pct, unsigned id);

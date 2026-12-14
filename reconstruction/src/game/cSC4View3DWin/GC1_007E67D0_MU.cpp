@@ -9,7 +9,7 @@ struct Obj_007E67D0 {
 #include <vector>
 struct AR_007E67D0 { Obj_007E67D0 *p; AR_007E67D0(Obj_007E67D0 *o) : p(o) { if (p) p->AddRef(); } ~AR_007E67D0() { if (p) p->Release(); } Obj_007E67D0 *operator->() const { return p; } };
 struct T67D0_007E67D0 {
-    char p[0x11c]; W_prmw_007E67D0<unsigned> m11c; char p2[0x14]; std::vector<Obj_007E67D0*> v134; std::vector<Obj_007E67D0*> v140;
+    char p[0x11c]; W_prmw_007E67D0<unsigned> m11c; char pad_u1[0x14]; std::vector<Obj_007E67D0*> v134; std::vector<Obj_007E67D0*> v140;
     bool Run(int a, int b);
 };
 #pragma code_seg(".text$007E67D0")

@@ -2,7 +2,7 @@ struct B365t_0080EEA0 { bool QI99(unsigned id, void **out); };
 struct T365t_0080EEA0 {
     virtual void v0_0080EEA0();
     virtual void AddRef();
-    char pad[0xd8 - 4 - 0];
+    char pad_0xad[0xd8 - 4 - 0];
     int *vb;
     bool QI(unsigned id, void **out);
 };

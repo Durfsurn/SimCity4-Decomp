@@ -54,16 +54,16 @@ struct G146B_004BDCE0 {
 extern float DAT_00b21834;
 struct G146P_004BDCE0 { int x, y; };
 struct G146V_004BDCE0 {
-    char pad0[0x1c - 0];
+    char pad_0x0[0x1c - 0];
     G146A_004BDCE0 *a;
-    char pad1[4];
+    char pad_0xad1[4];
     unsigned char f24;
-    char pad2[0x2c - 0x25];
+    char pad_0x25[0x2c - 0x25];
     G146B_004BDCE0 *b;
     unsigned char f30;
-    char pad3[3];
+    char pad_0xad3[3];
     G146P_004BDCE0 cur, start;
-    char pad4[0x54 - 0x44];
+    char pad_0x44[0x54 - 0x44];
     float scale;
     void Upd();
     bool Down(int p2, int p3, int p4);

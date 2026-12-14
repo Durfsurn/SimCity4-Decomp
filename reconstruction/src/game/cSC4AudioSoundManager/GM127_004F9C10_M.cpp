@@ -29,14 +29,14 @@ struct G127_Sub_004F9C10 {
 };
 extern G127_G_004F9C10 *DAT_00b43d5c;
 struct G127_T_004F9C10 {
-    char pad[0xc];
+    char pad_0xad[0xc];
     G127_Sub_004F9C10 *sub;
-    char pad2[0x2c - 0x10];
+    char pad_0x10[0x2c - 0x10];
     unsigned flags;
     bool Test(int bit) { return ((flags >> bit) & 1) != 0; }
-    char pad3[0x3c - 0x30];
+    char pad_0x30[0x3c - 0x30];
     int cnt;
-    char pad4[0x50 - 0x40];
+    char pad_0x40[0x50 - 0x40];
     int p50;
     void Start_004f8130(int a);
     void Stop_004f9750();

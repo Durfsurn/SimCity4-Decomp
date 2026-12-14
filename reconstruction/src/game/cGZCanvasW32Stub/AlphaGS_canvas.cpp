@@ -45,10 +45,10 @@ public:
 	uint32_t Release98B830();
 	uint32_t Stop98B850();
 	uint32_t Get98B600();
-	char pad0c[0x14 - 0xc];
+	char pad_0xc[0x14 - 0xc];
 	cRZSystemService sys14;
 	SubObj18 sub18;
-	char pad1c[0x30 - 0x1c];
+	char pad_0x1c[0x30 - 0x1c];
 	uint32_t refCount;
 	char flag34;
 };
@@ -163,7 +163,7 @@ class CanvasMsgTarget
 {
 public:
 	bool DoMessage(cIGZMessage2Stub *msg);
-	char pad[0x2c];
+	char pad_0xad[0x2c];
 	int pair2c, pair30;
 };
 
@@ -181,14 +181,14 @@ public:
 
 	virtual void S0(); virtual void S1(); virtual void S2(); virtual void S3();
 	virtual bool InitArea(int *rect);   // slot 4
-	char pad04[0x38 - 4];
+	char pad_0x4[0x38 - 4];
 	char *caption;   // +0x38
-	char pad3c[0x48 - 0x3c];
+	char pad_0x3c[0x48 - 0x3c];
 	HWND hwnd;   // +0x48
 	int left, top, right, bottom;   // +0x4c
 	int lastCursor;   // +0x5c
 	int count60, count64;
-	char pad68[0xa0 - 0x68];
+	char pad_0x68[0xa0 - 0x68];
 	cEventSinkStub *sink;   // +0xa0
 };
 

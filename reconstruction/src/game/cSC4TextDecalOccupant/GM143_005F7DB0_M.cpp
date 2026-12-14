@@ -13,7 +13,7 @@ struct G143W_005F7DB0 {
 void __cdecl G143A_005DA520(G143W_005F7DB0 *s, void *p);
 void __cdecl G143B_005DA580(G143W_005F7DB0 *s, void *p);
 struct G143_005F7DB0 {
-    char pad[0x5c]; char f5c[0x14]; int f70; char pad2[0x80 - 0x74]; int f80; char f84[8]; char f8c[0xc]; int f98; unsigned char f9c;
+    char pad_0xad[0x5c]; char f5c[0x14]; int f70; char pad_0x74[0x80 - 0x74]; int f80; char f84[8]; char f8c[0xc]; int f98; unsigned char f9c;
     char Base_005ECE90(G143W_005F7DB0 *s);
     bool F(G143W_005F7DB0 *s);
 };

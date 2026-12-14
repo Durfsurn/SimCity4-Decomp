@@ -24,7 +24,7 @@ Fw_00689C70* GetFw_00689C70();
 struct Serv_00689C70 { Tex_00689C70* p; __forceinline Serv_00689C70() { p = 0; Fw_00689C70* f = GetFw_00689C70(); if (f) f->Get(0xc416025c, 0x73283c, &p); } ~Serv_00689C70(); };
 void GetPropStr_00689C70(int, Variant_00689C70*, Str_00689C70*);
 struct View_00689C70 { V4 V4 V4 V1 V1 virtual void f14(Combo_00689C70*); V16 V4 V4 V1 V1 virtual int f41_00689C70(int);
-  char pad4[0xec]; int mf0; long mf4; int mf8; int mfc; std::vector<char> mv;
+  char pad_0xad4[0xec]; int mf0; long mf4; int mf8; int mfc; std::vector<char> mv;
   void Fill(Combo_00689C70**, Cur_00689C70*); };
 #pragma code_seg(".text$00689C70")
 void View_00689C70::Fill(Combo_00689C70** out, Cur_00689C70* cur)

@@ -16,12 +16,12 @@ struct cSC4WinSnapshotAlbum_VT {        // vtable 00ab9e54, 6 slots (OpenSC4 ABI
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
 struct ImgDAE { V1 virtual void AddRef(); };
-struct WinDAE { V16 V4 V1 V1 V1 virtual void Show(); char pad[0x13c]; char busy; };
+struct WinDAE { V16 V4 V1 V1 V1 virtual void Show(); char pad_0xad[0x13c]; char busy; };
 struct XDAE { V16 V16 V16 V4 V4 V4 V1 V1 V1 virtual unsigned Id(); };
 struct ListDAE { V1 V1 V1 virtual XDAE *Get(); V4 V4 virtual int Cur(); };
-struct BufDAE { int a; ImgDAE *p; char pad[0x28]; void ctor_00602b70(unsigned, unsigned, unsigned, int, int); void dtor_00602be0(); };
+struct BufDAE { int a; ImgDAE *p; char pad_0xad[0x28]; void ctor_00602b70(unsigned, unsigned, unsigned, int, int); void dtor_00602be0(); };
 struct AlbDAE {
-    char p0[0x18]; ImgDAE *img; int p1c; WinDAE *win; ListDAE *list; char p28[0x78 - 0x28]; int file;
+    char pad_u1[0x18]; ImgDAE *img; int p1c; WinDAE *win; ListDAE *list; char pad_0x28[0x78 - 0x28]; int file;
     char SetCurrentFile_007ba9d0(void *, int);
     char end_dialog_007b6510(void *, unsigned);
     char on_button_activated_007bcfc0(void *, int);

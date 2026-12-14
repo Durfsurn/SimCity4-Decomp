@@ -1,7 +1,7 @@
 struct G138K_0073AD80 { int a, b; };
 struct G138E_0073AD80 { int pad; G138K_0073AD80 k; char rest[0x30 - 12]; };
 struct G138_0073AD80 {
-	char p0[0x15]; char flag; char p1[0xac - 0x16]; G138E_0073AD80 *ents;
+	char pad_u1[0x15]; char flag; char pad_0x16[0xac - 0x16]; G138E_0073AD80 *ents;
 	void F0073a1b0(G138E_0073AD80 *e, bool b);
 	void MoveDecal(unsigned id, G138K_0073AD80 *k);
 };

@@ -113,7 +113,7 @@ struct Deal6CF_006CF3E0 {
   virtual void SetFlag(int f, int on);       // 0x94
   Deal6CF_006CF3E0 *FUN_006cf270();
   bool FUN_006cf3e0(Deal6CF_006CF3E0 **out, int flag);
-  char pad[0x24 - 4];
+  char pad_0x4[0x24 - 4];
   int fromX, fromY;    // +0x24
   int toX, toY;        // +0x2c
 };

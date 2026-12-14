@@ -379,7 +379,7 @@ struct V5_0051B3E0 { virtual int s0_0051B3E0(int,int,int,int,int); virtual int s
 struct IM_0051B3E0_0051B3E0 { virtual void s0_0051B3E0(); virtual void s1(); virtual void s2(); virtual void s3_0051B3E0(); virtual void s4(unsigned); virtual void s5_0051B3E0(); virtual void s6(void *, unsigned); };
 struct IR_0051B3E0_0051B3E0 { virtual void s0_0051B3E0(); virtual void s1(); virtual void Release(); };
 struct C_0051B3E0_0051B3E0 {
-  int f0; int f4; int f8[2]; bool b10; char p11[7]; IR_0051B3E0_0051B3E0 *p18; char p1c[0x28]; IR_0051B3E0_0051B3E0 *p44;
+  int f0; int f4; int f8[2]; bool b10; char pad_0x11[7]; IR_0051B3E0_0051B3E0 *p18; char pad_0x1c[0x28]; IR_0051B3E0_0051B3E0 *p44;
   bool Shutdown(); void F51a6f0_0051B3E0(); void F51ac10_0051B3E0();
 };
 #pragma code_seg(".text$0051B3E0")

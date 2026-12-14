@@ -18,7 +18,7 @@ void ReadMat3_005DA930(cIGZIStream_005DA930& s, M3_005DA930& m);
 struct DecalInfo_005DA930 {
     unsigned char count;
     unsigned char flags;
-    char pad[2];
+    char pad_0xad[2];
     M3_005DA930 m;
     V3_005DA930 v;
     float f;

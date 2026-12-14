@@ -8,7 +8,7 @@ struct C_00660810 {
     C_00660810();
     virtual void v0();
     char b4;
-    char pad[0x14 - 5];
+    char pad_0x5[0x14 - 5];
     std::hash_map<unsigned long, std::vector<void *> > h1, h2;
     std::list<int> p3c;
     std::list<N12_00660810> p40;

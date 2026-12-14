@@ -175,8 +175,8 @@ struct SV_009BD278
 	virtual void g27_009BD278();
 	virtual void v70_009BD278(int);
 };
-struct sDims_009BD278 { char pad[0x14]; int w14, h18; };
-struct sObjR_009BD278 { char pad[9]; bool b9; char pad2[2]; int l, t, r, b; };
+struct sDims_009BD278 { char pad_0xad[0x14]; int w14, h18; };
+struct sObjR_009BD278 { char pad_0xad[9]; bool b9; char pad_0xad2[2]; int l, t, r, b; };
 struct IfM148_009BD278
 {
 	virtual void g0_009BD278();
@@ -478,7 +478,7 @@ struct IfFw2_009BD278
 	virtual void g7_009BD278();
 	virtual void v20_009BD278(void*);
 };
-struct sOut_009BD278 { char pad[4]; int kind; };
+struct sOut_009BD278 { char pad_0xad[4]; int kind; };
 struct cIGZFramework
 {
 	virtual void g0_009BD278();
@@ -508,7 +508,7 @@ struct IfOut_009BD278
 	virtual void v8_009BD278(void *);
 	virtual void v9_009BD278(void *);
 	int kind;
-	char pad[0x20];
+	char pad_0xad[0x20];
 	int f28, f2c;
 };
 struct IfSub_009BD278
@@ -543,38 +543,38 @@ struct IfSub_009BD278
 struct sMsg_009BD278 { uint32_t id; void *w; int x, y; };
 struct cHWlow_009BD278
 {
-	char pad4[0x20];
+	char pad_0xad4[0x20];
 	cRZRect rc24;
-	char pad34[0x14];
+	char pad_0xad34[0x14];
 	IfX48_009BD278* m48;
-	char pad4C[0x5C];
+	char pad_0xad4c[0x5C];
 	int fa8;
 	int fac;
 	int fb0;
 	int fb4;
-	char padB8[0x20];
+	char pad_0xadb8[0x20];
 };
 struct cHWm_009BD278
 {
 	int fe0;
-	char padE4[0x8];
+	char pad_0xade4[0x8];
 	cRZRect rcEC;
 	RectU_009BD278 rc;
-	char pad10C[0x10];
+	char pad_0xad10c[0x10];
 	int i11c;
-	char pad120[0x28];
+	char pad_0xad120[0x28];
 	IfM148_009BD278* m148;
 	char cs14c[8];
-	char pad154[0x10];
+	char pad_0xad154[0x10];
 	int m164;
 	int m168;
-	char pad16C[0x14];
+	char pad_0xad16c[0x14];
 	uint32_t flags;
 	int ins0;
 	int ins1;
 	int ins2;
 	int ins3;
-	char pad194[0x10];
+	char pad_0xad194[0x10];
 	IfScroll_009BD278* m1a4;
 	IfScroll_009BD278* m1a8;
 	SP_009BD278 m1ac;
@@ -585,11 +585,11 @@ struct cHWm_009BD278
 struct cPre_009BD278 : cPreV_009BD278, cHWlow_009BD278 {};
 struct cSlow_009BD278
 {
-	char pad4[0x20];
+	char pad_0xad4[0x20];
 	cRZRect rc24;
-	char pad34[0x3C];
+	char pad_0xad34[0x3C];
 	IfM148_009BD278* m70;
-	char pad74[0x58];
+	char pad_0xad74[0x58];
 	IfScroll_009BD278* mcc;
 	IfScroll_009BD278* md0;
 	SP_009BD278 md4;
@@ -641,11 +641,11 @@ struct cHW_009BD278 : cPre_009BD278, cSubA_009BD278, cSubB_009BD278, cHWm_009BD2
 
 struct cSlowB_009BD278
 {
-	char pad4[0x20];
+	char pad_0xad4[0x20];
 	cRZRect rc24;
-	char pad34[0x3C];
+	char pad_0xad34[0x3C];
 	IfM148_009BD278* m70;
-	char pad74[0x88];
+	char pad_0xad74[0x88];
 	IfScroll_009BD278* mcc;
 	IfScroll_009BD278* md0;
 	SP_009BD278 md4;

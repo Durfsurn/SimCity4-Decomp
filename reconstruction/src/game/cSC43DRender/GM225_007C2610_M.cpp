@@ -1,8 +1,8 @@
 struct G225O_007C2610 {
-    virtual void V0();
+    virtual void vfn_0x0();
     virtual void AddRef();
     virtual void Release();
-    virtual void V3(); virtual void V4(); virtual void V5(); virtual void V6(); virtual void V7(); virtual void V8();
+    virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20();
     virtual int GetA();
     virtual int GetB();
 };
@@ -10,7 +10,7 @@ extern int DAT_00b4e1ec;
 void __cdecl FUN_00604690(int a, int b);
 char __cdecl FUN_006046d0(G225O_007C2610* o, int a, int* out, int, int, int, int);
 struct G225_007C2610 {
-    char pad[0x50];
+    char pad_0xad[0x50];
     G225O_007C2610* o50;
     int f54, f58, f5c;
     char f60;

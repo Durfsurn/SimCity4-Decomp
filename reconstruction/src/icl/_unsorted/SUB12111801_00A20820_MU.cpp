@@ -6,7 +6,7 @@ void lib_A1F530_00A20820(int w8, int h8, int w, int h, int a, int b, unsigned ch
 void lib_A1F3B0_00A20820(int w, int h, int a, int b, unsigned char *buf);
 int __stdcall lib_A63EE0_00A20820(unsigned char *dst, unsigned char *src, int n, int *mode);
 int __stdcall lib_A5B5E0_00A20820(unsigned char *dst, unsigned char *src, int n, int *mode);
-struct S5_00A20820 { char pad[0x10]; int w; int h; char pad2[0x42c - 0x18]; int f42c; char pad3[8]; int f438; };
+struct S5_00A20820 { char pad_0xad[0x10]; int w; int h; char pad_0x18[0x42c - 0x18]; int f42c; char pad_0xad3[8]; int f438; };
 #pragma code_seg(".text$00A20820")
 unsigned int lib_A20820_00A20820(S5_00A20820 *s, int a, int b, unsigned char *dst, int fmt, int strip)
 {

@@ -62,7 +62,7 @@ struct F28_830_004681A0 { V16 V4 V1 virtual void s21(Occ830_004681A0 *, int, int
 extern MS830_004681A0 *DAT_00b43ccc_004681A0;
 extern OM830_004681A0 *DAT_00b43d8c_004681A0;
 extern LS830_004681A0 *DAT_00b43d0c_004681A0;
-struct Cls830_004681A0 { char pad[0x28]; F28_830_004681A0 *f28; void FUN_004681a0(std::set<Occ830_004681A0 *> *set); };
+struct Cls830_004681A0 { char pad_0xad[0x28]; F28_830_004681A0 *f28; void FUN_004681a0(std::set<Occ830_004681A0 *> *set); };
 #pragma code_seg(".text$004681A0")
 void Cls830_004681A0::FUN_004681a0(std::set<Occ830_004681A0 *> *set)
 {

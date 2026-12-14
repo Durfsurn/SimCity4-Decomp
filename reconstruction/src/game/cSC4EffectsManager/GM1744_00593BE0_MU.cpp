@@ -82,9 +82,9 @@ struct cISC4EffectsManagerDraw_VT_00593BE0 {        // interface of cSC4EffectsM
 };
 // ---- end generated types ----
 union G235U_00593BE0_00593BE0 { float f; int i; };
-struct G235Svc_00593BE0_00593BE0 { char pad[0x1d4]; float v1d4; };
-struct G235Svc2_00593BE0_00593BE0 { char pad[0x24]; G235Svc_00593BE0_00593BE0 *p; };
-struct G235Svc3_00593BE0_00593BE0 { char pad[0x150]; float v150; };
+struct G235Svc_00593BE0_00593BE0 { char pad_0xad[0x1d4]; float v1d4; };
+struct G235Svc2_00593BE0_00593BE0 { char pad_0xad[0x24]; G235Svc_00593BE0_00593BE0 *p; };
+struct G235Svc3_00593BE0_00593BE0 { char pad_0xad[0x150]; float v150; };
 extern G235Svc2_00593BE0_00593BE0 *DAT_00b43cc4_00593BE0;
 extern G235Svc3_00593BE0_00593BE0 *DAT_00b43dd8_00593BE0;
 struct Crv_593_00593BE0 {
@@ -112,8 +112,8 @@ struct Crv_593_00593BE0 {
     }
 };
 struct G235_00593BE0_00593BE0 {
-    char pad[0xc80]; int c80, c84, c88, c8c; char pad1[0xcb4 - 0xc90];
-    Crv_593_00593BE0 crv; char pad2[0xcd0 - 0xcbc];
+    char pad_0xad[0xc80]; int c80, c84, c88, c8c; char pad_0xc90[0xcb4 - 0xc90];
+    Crv_593_00593BE0 crv; char pad_0xcbc[0xcd0 - 0xcbc];
     float c_d0, c_d4;
     void F_00593b90_00593BE0();
     static const int &Max(const int &x, const int &y) { return (x < y) ? y : x; }

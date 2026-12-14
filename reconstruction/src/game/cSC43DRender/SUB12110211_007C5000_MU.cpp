@@ -170,9 +170,9 @@ struct G225_007C5000_007C5000_007C5000 {
     virtual void V59_007C5000_007C5000(){}
     virtual void V60_007C5000_007C5000(){}
     virtual bool Cb_007C5000_007C5000(G225V_007C5000_007C5000_007C5000*, G225V_007C5000_007C5000_007C5000*, int, int, int);
-    char pad[0x82];
+    char pad_0xad[0x82];
     Cam_007C5000_007C5000_007C5000* f88;
-    char pad2[0x198 - 0x8c];
+    char pad_0x8c[0x198 - 0x8c];
     int f198;
     unsigned char Pick(int px, int py, int a, int b, int c);
 };

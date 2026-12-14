@@ -1,9 +1,9 @@
 template <class T> struct W_prmw_0049CD90 { T v; W_prmw_0049CD90() {} W_prmw_0049CD90(T x) : v(x) {} operator T &() { return v; } operator const T &() const { return v; } W_prmw_0049CD90 &operator=(T x) { v = x; return *this; } };
 struct G148_L_0049CD90_0049CD90 {  virtual void d1_0049CD90(); virtual void d2_0049CD90(); virtual void d3_0049CD90(); virtual void d4_0049CD90(); virtual void d5_0049CD90(); virtual void d6_0049CD90(); virtual void d7_0049CD90(); virtual void d8_0049CD90(); virtual void d9_0049CD90(); virtual void d10_0049CD90(); virtual void Msg(unsigned id, void* who); };
 struct G148_C_0049CD90_0049CD90 {
-    char p0[0x44]; W_prmw_0049CD90<int> f44;
-    char p1[0x7c-0x48]; W_prmw_0049CD90<int> f7c; int f80, f84, f88, f8c;
-    char p2[0x98-0x90]; G148_L_0049CD90_0049CD90* f98;
+    char pad_u1[0x44]; W_prmw_0049CD90<int> f44;
+    char pad_0x48[0x7c-0x48]; W_prmw_0049CD90<int> f7c; int f80, f84, f88, f8c;
+    char pad_0x90[0x98-0x90]; G148_L_0049CD90_0049CD90* f98;
     void F();
 };
 int Fn_0049CC60_0049CD90(const char*, float*, float, bool, G148_L_0049CD90_0049CD90**);

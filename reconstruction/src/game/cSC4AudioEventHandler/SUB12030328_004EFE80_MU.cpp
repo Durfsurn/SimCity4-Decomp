@@ -38,9 +38,9 @@ struct Disp_004EFE80 { V1 virtual void AddRef(); virtual void Release(); V1 V1 v
 struct Disp2_004EFE80 { V4 V1 virtual void f14(void* h, unsigned id); };
 struct Reg_004EFE80 { V16 V16 V4 V1 V1 virtual char* f98(); };
 struct R_004EFE80 {
-    int p0; int v4; int v8; int vc; char p10[0x14];
+    int p0; int v4; int v8; int vc; char pad_0x10[0x14];
     unsigned bit0 : 1;
-    char p28[0x3e]; char b66;
+    char pad_0x28[0x3e]; char b66;
 };
 struct ARef_004EFE80 { void* p; void* FUN_005447b0(void* n); };
 extern Disp_004EFE80* DAT_00b43cc8_004EFE80;

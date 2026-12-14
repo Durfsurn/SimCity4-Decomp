@@ -11,7 +11,7 @@ struct Str_007EAB60 { void *vt; char *b, *e, *c; int z; };
 struct Gv_007EAB60 { D8(a) D4(b) virtual void V12(Str_007EAB60 *); };
 extern Gv_007EAB60 *Glob_00B43CEC;
 void __cdecl Fn_009AFD9D(int a, int b, Str_007EAB60 *s);
-struct T_007EAB60 { char pad[0x18c]; int f; void F(); };
+struct T_007EAB60 { char pad_0xad[0x18c]; int f; void F(); };
 #pragma code_seg(".text$007EAB60")
 void T_007EAB60::F()
 {

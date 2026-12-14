@@ -28,8 +28,8 @@ __forceinline Crew990_00607920* CopyCrew990_00607920(Crew990_00607920* f, Crew99
   return r;
 }
 struct NCC990_00607920 {
-  char pad0[0x14]; bool m14; bool m15; char pad16[2]; Rel990_00607920* m18;
-  char pad1c[0x2c - 0x1c]; LN2_00607920* list2c;
+  char pad_0xad0[0x14]; bool m14; bool m15; char pad_0xad16[2]; Rel990_00607920* m18;
+  char pad_0x1c[0x2c - 0x1c]; LN2_00607920* list2c;
   std::vector<E12_00607920> v12;
   std::vector<E8_00607920> v8;
   Crew990_00607920* vcb; Crew990_00607920* vcf; Crew990_00607920* vce;

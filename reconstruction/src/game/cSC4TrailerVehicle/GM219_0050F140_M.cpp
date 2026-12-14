@@ -1,7 +1,7 @@
 struct G219R_0050F140 { float Q_00913a46(double a, double b); };
 extern char DAT_00b21d78[];
 struct G219T_0050F140 {
-    char pad0[0xc]; G219T_0050F140* next; int id; char pad1[0x44]; float lo, hi;
+    char pad_0xad0[0xc]; G219T_0050F140* next; int id; char pad_0xad1[0x44]; float lo, hi;
     float Hi_00505300();
 };
 struct G219C_0050F140 {
@@ -42,9 +42,9 @@ struct G219C_0050F140 {
     virtual void v34();
     virtual void v35();
     virtual void Set(float f, int c);
-    char pad[0x80 - 4];
+    char pad_0x4[0x80 - 4];
     float base;
-    char pad2[0x1c4 - 0x84];
+    char pad_0x84[0x1c4 - 0x84];
     int grp;
     void D_0050d870();
     void D_0050d580();

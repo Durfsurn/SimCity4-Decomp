@@ -32,7 +32,7 @@ struct Heli_53C6E0_0053C6E0 : Air_53C6E0_0053C6E0 {
     Z_53C6E0_0053C6E0 m254, m258;
     C_53C6E0_0053C6E0 m25c;
     float m260, m264, m268;
-    char pad26c[4];
+    char pad_0xad26c[4];
     short m270;
     int m274;
     Heli_53C6E0_0053C6E0();

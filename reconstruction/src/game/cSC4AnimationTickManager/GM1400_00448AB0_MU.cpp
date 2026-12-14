@@ -9,7 +9,7 @@ struct S8ab0_00448AB0 { V4 V1 V1 V1 virtual bool R16(unsigned short*); V1 virtua
 struct Res8ab0_00448AB0 { void* cur; void* ht; bool ok; };
 struct H8ab0_00448AB0 { int a, b, c, d; unsigned n; void Resize(unsigned); void* Insert(Res8ab0_00448AB0* out, void** v); };
 bool __cdecl FUN_005d9730_00448AB0(S8ab0_00448AB0*, unsigned, void**, int);
-struct C8ab0_00448AB0 { char pad[0xc0]; H8ab0_00448AB0 h[1]; bool Load(S8ab0_00448AB0* s); };
+struct C8ab0_00448AB0 { char pad_0xad[0xc0]; H8ab0_00448AB0 h[1]; bool Load(S8ab0_00448AB0* s); };
 #pragma code_seg(".text$00448AB0")
 bool C8ab0_00448AB0::Load(S8ab0_00448AB0* s)
 {

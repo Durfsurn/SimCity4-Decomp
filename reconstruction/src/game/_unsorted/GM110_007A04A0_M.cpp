@@ -2,12 +2,12 @@ struct G110O_007A04A0 { virtual void v0(); virtual void v1(); virtual void Rel()
 struct G110R_007A04A0 { G110O_007A04A0 *p; void Clear() { if (p) p->Rel(); } };
 void __cdecl G110_free_90CF63(void *p);
 struct G110_007A04A0 {
-    char pad[0xc];
+    char pad_0xad[0xc];
     void *f0c;
-    char pad2[4];
+    char pad_0xad2[4];
     void *f14;
     void *f18;
-    char pad3[8];
+    char pad_0xad3[8];
     G110R_007A04A0 f24;
     G110R_007A04A0 f28;
     void M();

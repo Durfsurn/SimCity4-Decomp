@@ -4,8 +4,8 @@ struct G115X_00547AD0 {
 	virtual void SetVal(int v);
 };
 struct G115C_00547AD0 {
-	char p0[0x278]; char mode;
-	char p1[0x290 - 0x279]; G115X_00547AD0 *ref;
+	char pad_u1[0x278]; char mode;
+	char pad_0x279[0x290 - 0x279]; G115X_00547AD0 *ref;
 	void SetRef(G115X_00547AD0 *r, bool flag);
 };
 #pragma code_seg(".text$00547AD0")

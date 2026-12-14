@@ -67,7 +67,7 @@ struct G370A_0068BB30_0068BB30 {
     virtual int v24();
 };
 struct G370C_0068BB30_0068BB30 {
-    char pad[0x4c]; G370A_0068BB30_0068BB30 *a;
+    char pad_0xad[0x4c]; G370A_0068BB30_0068BB30 *a;
     void F(float x, float y, float z, float w);
 };
 #pragma code_seg(".text$0068BB30")

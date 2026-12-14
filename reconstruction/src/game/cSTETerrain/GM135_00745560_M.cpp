@@ -6,11 +6,11 @@ struct G135O_00745560 {
 	bool Ok_005D9670();
 	void Dtor_005D9D50();
 };
-struct G135E_00745560 { int v; char pad[0x20]; };
+struct G135E_00745560 { int v; char pad_0xad[0x20]; };
 struct G135C_00745560 {
-	char pad[0x5c];
+	char pad_0xad[0x5c];
 	unsigned n;
-	char pad2[0x0c];
+	char pad_0xad2[0x0c];
 	G135E_00745560 *arr;
 	bool F(int x);
 };

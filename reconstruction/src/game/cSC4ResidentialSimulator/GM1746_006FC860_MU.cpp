@@ -12,7 +12,7 @@ extern float DAT_00b4af90_006FC860;
 struct P2_6FC_006FC860 { float a, b; P2_6FC_006FC860() {} P2_6FC_006FC860(const P2_6FC_006FC860 &o) : a(o.a), b(o.b) {} };
 typedef std::vector<P2_6FC_006FC860> VP2_6FC_006FC860;
 struct Curve_6FC_006FC860 {
-    void *a; char pad[12];
+    void *a; char pad_0xad[12];
     ~Curve_6FC_006FC860() { if (a) FUN_0090cf63_006FC860(a); }
     void FUN_007d0410();
     void FUN_005f4480(VP2_6FC_006FC860 *);

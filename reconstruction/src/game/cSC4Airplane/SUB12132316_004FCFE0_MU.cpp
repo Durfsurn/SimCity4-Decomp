@@ -9,13 +9,13 @@ extern V3_004FCFE0 g_v3_b09904_004FCFE0;
 extern void* const vt_a94b38_004FCFE0[]; extern void* const vt_a94ab0_004FCFE0[]; extern void* const vt_a94a94_004FCFE0[]; extern void* const vt_a94a30_004FCFE0[]; extern void* const vt_a94a1c_004FCFE0[]; extern void* const vt_a94a0c_004FCFE0[];
 struct cSC4Aircraft_004FCFE0 {
     const void* vt0; const void* vt4; const void* vt8; const void* vtc;
-    char p10[0x10];
+    char pad_0x10[0x10];
     const void* vt20;
-    char p24[0x14];
+    char pad_0x24[0x14];
     const void* vt38;
-    char p3c[0x1c];
+    char pad_0x3c[0x1c];
     V3_004FCFE0 pos58;
-    char p64[0x1ec - 0x64];
+    char pad_0x64[0x1ec - 0x64];
     cSC4Aircraft_004FCFE0();
 };
 struct cSC4Airplane_004FCFE0 : cSC4Aircraft_004FCFE0 {
@@ -28,7 +28,7 @@ struct cSC4Airplane_004FCFE0 : cSC4Aircraft_004FCFE0 {
     int f22c_004FCFE0;
     int f230_004FCFE0;
     int f234_004FCFE0, f238_004FCFE0, f23c_004FCFE0, f240_004FCFE0, f244_004FCFE0, f248_004FCFE0;
-    char p24c[0x2a8 - 0x24c];
+    char pad_0x24c[0x2a8 - 0x24c];
     int f2a8_004FCFE0, f2ac_004FCFE0;
     V3_004FCFE0 v2b0;
     V3_004FCFE0 arr[4];

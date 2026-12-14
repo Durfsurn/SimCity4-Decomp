@@ -1,5 +1,5 @@
 //@@block 006F6900
-struct gm1322_R_6F6900_006F6900 { gm1322_R_6F6900_006F6900(int seed); char pad[0x18]; };
+struct gm1322_R_6F6900_006F6900 { gm1322_R_6F6900_006F6900(int seed); char pad_0xad[0x18]; };
 struct gm1322_N_6F6900_006F6900 { gm1322_N_6F6900_006F6900 *a; gm1322_N_6F6900_006F6900 *b; void *v; };
 struct gm1322_L_6F6900_006F6900 {
   gm1322_N_6F6900_006F6900 *node;

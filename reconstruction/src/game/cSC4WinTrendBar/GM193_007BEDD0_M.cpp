@@ -12,7 +12,7 @@ struct G193B_007BEDD0 {
 	bool Init();
 };
 struct G193D_007BEDD0 : G193A_007BEDD0, G193B_007BEDD0 {
-	char pad[0xd8 - 4];
+	char pad_0x4[0xd8 - 4];
 	int f;
 };
 void FUN_00913c72();

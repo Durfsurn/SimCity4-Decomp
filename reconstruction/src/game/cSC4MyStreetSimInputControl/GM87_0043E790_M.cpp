@@ -1,8 +1,8 @@
 struct G87_Ref_0043E790 { virtual void v0(); virtual void AddRef_0043E790(); virtual void Release_0043E790(); };
-struct G87_Arg_0043E790 { char pad[0x2b8]; G87_Ref_0043E790 r; };
+struct G87_Arg_0043E790 { char pad_0xad[0x2b8]; G87_Ref_0043E790 r; };
 struct G87_C_0043E790 {
 	virtual void a(); virtual void b(); virtual void c(); virtual bool Chk_0043E790();
-	char pad[0x24];
+	char pad_0xad[0x24];
 	G87_Ref_0043E790 *held;
 	bool Init_0043E790(G87_Arg_0043E790 *a);
 };

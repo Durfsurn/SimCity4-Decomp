@@ -3,7 +3,7 @@ struct Pool_005FDEF0 { int pad[2]; int *fr; int cnt; };
 struct PA_005FDEF0 { int pad0; Pool_005FDEF0 *p; int *Alloc(); };
 extern PA_005FDEF0 DAT_00b0a9e8_005FDEF0;
 struct Sub_005FDEF0 { void Init(); };
-struct Obj_005FDEF0 { virtual void v0_005FDEF0(); virtual void AddRef(); virtual void Rel(); virtual void v3(); virtual void v4(); virtual void v5_005FDEF0(); virtual void v6_005FDEF0(); virtual void S1c(int); int *sub; int pad[4]; W_prmw_005FDEF0<int> val; };
+struct Obj_005FDEF0 { virtual void vfn_0x0(); virtual void AddRef(); virtual void Rel(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void S1c(int); int *sub; int pad[4]; W_prmw_005FDEF0<int> val; };
 template <int N> struct Idx_005FDEF0 {};
 template <int N> struct Fill : Fill<N - 1> { virtual void f(Idx_005FDEF0<N>) = 0; };
 template <> struct Fill<0> {};

@@ -131,7 +131,7 @@ struct Pt_006ADDA0 { float x, y; };
 struct PVec_006ADDA0 { Pt_006ADDA0* b; Pt_006ADDA0* e; Pt_006ADDA0* c; void Insert(Pt_006ADDA0* pos, const Pt_006ADDA0* v, char* tag, int a, int d); };
 struct Key3_006ADDA0 { uint a, b, c;  };
 struct Curve_006ADDA0 {
-    char pad[0x10];
+    char pad_0xad[0x10];
     void Set(PVec_006ADDA0* v);
     char Load(Key3_006ADDA0* k, uint id);
 };
@@ -143,9 +143,9 @@ void PropF_006ADDA0(Props_006ADDA0* p, uint id, float* out);
 void PropF2_006ADDA0(Props_006ADDA0* p, uint id, float* out);
 void PropI_006ADDA0(Props_006ADDA0* p, uint id, int* out);
 struct Fire_006ADDA0 {
-    char p0[0x34];
+    char pad_u1[0x34];
     int m34, m38;
-    char p1[0xd4 - 0x3c];
+    char pad_0x3c[0xd4 - 0x3c];
     Curve_006ADDA0 a;
     float e4, e8, ec;
     Curve_006ADDA0 b;

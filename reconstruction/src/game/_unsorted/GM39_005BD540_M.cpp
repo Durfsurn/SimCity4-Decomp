@@ -1,6 +1,6 @@
 struct G39M_005bd540 { int a; int b; };
-struct G39L_005bd540 { char pad[0xc]; G39M_005bd540 m; };
-struct G39P_005bd540 { char pad[0xc]; G39L_005bd540 *l; bool f10; bool f11; char p2[2]; int a, b, c; void F(int x); };
+struct G39L_005bd540 { char pad_0xad[0xc]; G39M_005bd540 m; };
+struct G39P_005bd540 { char pad_0xad[0xc]; G39L_005bd540 *l; bool f10; bool f11; char pad_u1[2]; int a, b, c; void F(int x); };
 #pragma code_seg(".text$005BD540")
 void G39P_005bd540::F(int x) {
   G39M_005bd540 *m = &l->m;

@@ -12,12 +12,12 @@ extern Notif_005F4E90* g_b43dd0_005F4E90;
 struct B1_005F4E90 { virtual void b1_005F4E90(); int p1[2]; };
 struct B2_005F4E90 {
     V4 V4 V1 virtual void SetPos(V3_005F4E90* p); V16 V4 V1 V1 virtual bool Test(int f);
-    char pad[0x64 - 4];
+    char pad_0x4[0x64 - 4];
     void Translate_005F4E90(V3_005F4E90* p);
 };
 struct Occ_005F4E90 : B1_005F4E90, B2_005F4E90, virtual VB_005F4E90 {
-    char p2[0xb4 - 0x74]; unsigned char ba8; unsigned char ba9;
-    char p3[0xdc - 0xb6]; V3_005F4E90 pos; char p4[0x104 - 0xe8]; V3_005F4E90 c[6];
+    char pad_0x74[0xb4 - 0x74]; unsigned char ba8; unsigned char ba9;
+    char pad_0xb6[0xdc - 0xb6]; V3_005F4E90 pos; char pad_0xe8[0x104 - 0xe8]; V3_005F4E90 c[6];
     void SetPos(V3_005F4E90* p);
 };
 #pragma code_seg(".text$005F4E90")

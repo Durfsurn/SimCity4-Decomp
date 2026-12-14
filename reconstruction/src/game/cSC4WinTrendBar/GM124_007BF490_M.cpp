@@ -21,7 +21,7 @@ struct G124L_007BF490 { int a, b, c, d; void Ctor_00912e7b(unsigned x); void Dto
 struct G124P_007BF490 { void F7bf3c0(float f); void F7beff0(float f); };
 struct G124_007BF490 {
     int vptr; unsigned id;
-    char pad[0xdc - 8];
+    char pad_0x8[0xdc - 8];
     G124P_007BF490 sub;
     bool Do(G124Msg_007BF490 *m);
 };

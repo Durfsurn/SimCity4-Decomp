@@ -17,17 +17,17 @@ struct Sit { V4 virtual int s4(); V4 V4 V1 V1 virtual char s15(int); V4 V4 V4 V1
 struct Af8 { V64 V4 virtual void s68(); };
 struct CSM {
 	V4 V4 V4 V1 virtual float s13();
-	char p0[0x20];
+	char pad_u1[0x20];
 	F24* f24;
-	char p1[0x9f4 - 0x28];
+	char pad_0x28[0x9f4 - 0x28];
 	Sit* sit;
-	char p2[0xa48 - 0x9f8];
+	char pad_0x9f8[0xa48 - 0x9f8];
 	int a48, a4c, a50;
-	char p3[0xa8c - 0xa54];
+	char pad_0xa54[0xa8c - 0xa54];
 	float a8c;
-	char p4[0xae4 - 0xa90];
+	char pad_0xa90[0xae4 - 0xa90];
 	int ae4;
-	char p5[0xaf8 - 0xae8];
+	char pad_0xae8[0xaf8 - 0xae8];
 	Af8* af8;
 	int FUN_0052bd30(float);
 	int FUN_00529b80(float);

@@ -3,7 +3,7 @@ struct G196N_00418D10 { int color; G196N_00418D10 *parent; G196N_00418D10 *left;
 struct G196St_00418D10 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual void a5(); virtual void a6(); virtual void V1c(int a); virtual void V20(unsigned a); virtual void a9(); virtual void a10(); virtual void a11(); virtual void a12(); virtual void a13(); virtual void a14(); virtual void a15(); virtual void a16(); virtual void a17(); virtual bool V48(); };
 void FUN_005d99a0(G196St_00418D10 *s, G196O_00418D10 *o);
 struct G196A_00418D10 {
-    char pad[0x3c]; G196N_00418D10 *head; unsigned v40;
+    char pad_0xad[0x3c]; G196N_00418D10 *head; unsigned v40;
     bool Write(G196St_00418D10 *s);
 };
 #pragma code_seg(".text$00418D10")

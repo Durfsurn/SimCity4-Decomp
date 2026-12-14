@@ -1,6 +1,6 @@
 struct G85E_007DCD00 { int a, b; };
 struct G85_007DCD00 {
-	char pad[0x10]; G85E_007DCD00 *first, *fin;
+	char pad_0xad[0x10]; G85E_007DCD00 *first, *fin;
 	void M();
 };
 #pragma code_seg(".text$007DCD00")

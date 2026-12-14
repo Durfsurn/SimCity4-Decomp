@@ -21,11 +21,11 @@ struct Ref_591_00591000 {
     ~Ref_591_00591000() { p->Release(); }
 };
 struct Pool_591_00591000 {
-    char pad0[0xc0c];
+    char pad_0xad0[0xc0c];
     std::vector<Ref_591_00591000> objs;
     std::vector<unsigned long> used;
     std::vector<unsigned long> freeList;
-    char pad1[0xca0 - 0xc30];
+    char pad_0xc30[0xca0 - 0xc30];
     int owner;
     Obj_591_00591000* Get();
 };

@@ -23,7 +23,7 @@ struct DV_0046F120_0046F120 : Pre_0046F120_0046F120 {
     int f14, f18_0046F120, f1c_0046F120, f20, f24, f28, f2c_0046F120, f30, f34, f38, f3c_0046F120, f40, f44_0046F120;
     std::map<int, T110_0046F120_0046F120> m;   // 0x48
     std::set<int> s;                  // 0x54
-    char gap[0x7c - 0x60];
+    char pad_0x60[0x7c - 0x60];
     int z7[7];   // 0x7c
     int f98_0046F120;
     std::list<T14_0046F120_0046F120> l;        // 0x9c

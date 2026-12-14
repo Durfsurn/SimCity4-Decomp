@@ -73,7 +73,7 @@ struct IResMgr_0057E3D0 { V1 V1 V1 virtual bool Get(const void* key, u32_0057E3D
 extern IResMgr_0057E3D0* DAT_00b43ca8_0057E3D0;
 struct Key { u32_0057E3D0 a, b, c; };
 struct cSC4DisasterInstanceRiot_0057E3D0 {
-    char pad[0x4c];
+    char pad_0xad[0x4c];
     int m4c, m50, m54;
     std::vector<unsigned long> m58;
     Curve_0057E3D0 m64;

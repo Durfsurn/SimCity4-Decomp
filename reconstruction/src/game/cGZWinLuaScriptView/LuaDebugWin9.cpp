@@ -9,7 +9,7 @@ template <> struct Fill<0> {};
 
 struct cGZMessage { uint32_t type, data1, data2, data3; };
 
-struct lua_State { char pad0[0x10]; void *l_G; char pad1[0x2e - 0x14]; unsigned short nCcalls; };
+struct lua_State { char pad_0xad0[0x10]; void *l_G; char pad_0x14[0x2e - 0x14]; unsigned short nCcalls; };
 struct lua_Debug { int event; const char *name; const char *namewhat; const char *what; const char *source; int currentline; char rest[0x60 - 0x18]; };
 extern "C" {
 int lua_getstack(lua_State *L, int level, lua_Debug *ar);
@@ -18,7 +18,7 @@ int lua_yield(lua_State *L, int nresults);
 }
 typedef int (*lua_CFunction)(lua_State *L);
 
-struct sDbgCtx { char pad[0x49]; char flag; char pad2[2]; int line; };
+struct sDbgCtx { char pad_0xad[0x49]; char flag; char pad_0xad2[2]; int line; };
 
 // cSCLua slots (see LuaThreads.cpp)
 class cSCLua : public Fill<4>
@@ -314,16 +314,16 @@ struct cItem
 	virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4();
 	virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8();
 	virtual bool s9(uint32_t, int);
-	char pad[0x38 - 4 - 0x1c + 0x1c - 0x1c + 0x1c];
+	char pad_0xad[0x38 - 4 - 0x1c + 0x1c - 0x1c + 0x1c];
 	uint32_t f1c_dummy;
 };
 struct cItem2 : cItem {};
 struct Node { Node *next, *prev; cItem data; };
-struct Node2 { Node2 *next, *prev; char dpad[0x14]; uint32_t f1c; char pad2[0x44 - 0x20 - 8 + 8 - 8 + 0]; };
+struct Node2 { Node2 *next, *prev; char dpad[0x14]; uint32_t f1c; char pad_0xad2[0x44 - 0x20 - 8 + 8 - 8 + 0]; };
 struct cI30
 {
 	virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3();
-	virtual void s4(void *, int);
+	virtual void vfn_0x10(void *, int);
 	virtual void v5(); virtual void v6();
 	virtual void s7();
 	virtual void v8();
@@ -369,7 +369,7 @@ void Obj10::fn8AFED0()
 	FLD(cI30 *, 0x130)->s7();
 	int i = 0;
 	for (Node *n = FLD(Node *, 0x150)->next; n != FLD(Node *, 0x150); n = n->next)
-		FLD(cI30 *, 0x130)->s4((char *)n + 0x1c, i++);
+		FLD(cI30 *, 0x130)->vfn_0x10((char *)n + 0x1c, i++);
 }
 
 #pragma code_seg(".text$008AFF20")

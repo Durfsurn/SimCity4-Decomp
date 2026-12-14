@@ -22,9 +22,9 @@ struct SvcUser
 	uint16_t *p0;
 	int f4;
 	int f8;
-	char pad0c[0x14 - 0xc];
+	char pad_0xc[0x14 - 0xc];
 	Span16 span;
-	char pad1c[4];
+	char pad_0xad1c[4];
 	int f20;
 };
 

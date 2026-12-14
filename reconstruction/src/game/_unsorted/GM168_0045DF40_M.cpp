@@ -1,6 +1,6 @@
 struct Row168_0045DF40 { unsigned char *p; int a, b; };
 struct G168_0045DF40 {
-    char pad[0x38];
+    char pad_0xad[0x38];
     Row168_0045DF40 *rows;
     int F(int x, int y, int w, int h);
     unsigned char Get(int i,int j){ return rows[i].p[j]; }

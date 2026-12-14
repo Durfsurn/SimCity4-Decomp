@@ -1,6 +1,6 @@
 //@@block 004FA2F0
 struct IUnk_004FA2F0 { virtual bool QueryInterface(unsigned, void**); virtual unsigned AddRef(); virtual unsigned Release(); };
-struct IFw_004FA2F0 { virtual void v0_004FA2F0(); virtual void v1_004FA2F0(); virtual void v2_004FA2F0(); virtual void v3(); virtual void v4(); virtual bool GetSystemService(unsigned, unsigned, void*); };
+struct IFw_004FA2F0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual bool GetSystemService(unsigned, unsigned, void*); };
 IFw_004FA2F0* RZGetFramework();
 struct IMgr_004FA2F0 : IUnk_004FA2F0 {
     virtual void v03_004FA2F0(); virtual void v04_004FA2F0(); virtual void v05_004FA2F0(); virtual void v06_004FA2F0(); virtual void v07_004FA2F0();
@@ -14,7 +14,7 @@ struct Ref2_004FA2F0 { IUnk_004FA2F0* p; void Release(); };      // 0x4edf00
 struct Ref3_004FA2F0 { IMsg_004FA2F0* p; void Release(); };      // 0x4495c0
 struct Opt_004FA2F0 { int pad; bool set; int val; };
 struct IApp_004FA2F0 {
-    virtual void v00_004FA2F0(); virtual void v01_004FA2F0(); virtual void v02_004FA2F0(); virtual void v03_004FA2F0(); virtual void v04_004FA2F0(); virtual void v05_004FA2F0(); virtual void v06_004FA2F0(); virtual void v07_004FA2F0();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void v03_004FA2F0(); virtual void v04_004FA2F0(); virtual void v05_004FA2F0(); virtual void v06_004FA2F0(); virtual void v07_004FA2F0();
     virtual void v08_004FA2F0(); virtual void v09_004FA2F0(); virtual void v0a_004FA2F0(); virtual void v0b_004FA2F0(); virtual void v0c_004FA2F0(); virtual void v0d_004FA2F0(); virtual void v0e_004FA2F0(); virtual void v0f_004FA2F0();
     virtual void v10_004FA2F0(); virtual void v11_004FA2F0(); virtual void v12_004FA2F0(); virtual void v13_004FA2F0(); virtual void v14_004FA2F0(); virtual void v15_004FA2F0(); virtual void v16_004FA2F0(); virtual void v17_004FA2F0();
     virtual void v18_004FA2F0(); virtual void v19_004FA2F0(); virtual void v1a_004FA2F0(); virtual void v1b_004FA2F0(); virtual void v1c_004FA2F0(); virtual void v1d_004FA2F0(); virtual void v1e_004FA2F0(); virtual void v1f_004FA2F0();
@@ -35,7 +35,7 @@ struct SndMgr_004FA2F0 {
     char m4[8];
     char mc[8];
     int m14;
-    char p18[0x5c - 0x18];
+    char pad_0x18[0x5c - 0x18];
     IMgr_004FA2F0* m5c;
     IUnk_004FA2F0* m60;
     void F4f9250_004FA2F0();

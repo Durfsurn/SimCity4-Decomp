@@ -3,7 +3,7 @@
 struct Less_0065FDB0_0065FDB0 { bool operator()(int a, int b) const { return a < b; } };
 typedef std::set<int, Less_0065FDB0_0065FDB0> ISet_0065FDB0;
 struct A16Sat_0065FDB0 {
-    char p0[0x3c]; std::list<ISet_0065FDB0*> sets;
+    char pad_u1[0x3c]; std::list<ISet_0065FDB0*> sets;
     bool Mark(int v, int f);
     ISet_0065FDB0* Find(int v);
     void Merge_0065FDB0(ISet_0065FDB0* a, ISet_0065FDB0* b);

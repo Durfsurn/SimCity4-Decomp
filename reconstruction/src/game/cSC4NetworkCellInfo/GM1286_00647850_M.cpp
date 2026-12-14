@@ -8,7 +8,7 @@ public:
 	int f18[13];
 	int f4c;
 	bool f50;
-	char pad51[0xb8 - 0x51];
+	char pad_0x51[0xb8 - 0x51];
 	int fb8;
 };
 #pragma code_seg(".text$00647850")

@@ -12,7 +12,7 @@ struct IData_004EE300 : IUnk_004EE300 { V4 V1 virtual char s8(); virtual int s9(
 struct ISnd_004EE300 : IUnk_004EE300 { V4 V4 V1 virtual void s12(IUnk_004EE300 *); virtual void s13(uint, uint, void **, uint, IUnk_004EE300 *, int, int); };
 struct WPtr_004EE300 { IUnk_004EE300 *p; void FUN_004f20c0(IUnk_004EE300 *); void **FUN_004f20a0(); };
 #define rel(p) do { IUnk_004EE300 *rp_ = (p); if (rp_) rp_->Release(); } while (0)
-struct H { char p0[0x14]; ISnd_004EE300 *m14; unsigned char HandleMsg(IMsg_004EE300 *); };
+struct H { char pad_u1[0x14]; ISnd_004EE300 *m14; unsigned char HandleMsg(IMsg_004EE300 *); };
 #pragma code_seg(".text$004EE300")
 unsigned char H::HandleMsg(IMsg_004EE300 *msg)
 {

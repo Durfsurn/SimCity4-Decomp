@@ -12,10 +12,10 @@ struct R_4B4000 { V1 V1 virtual void Release(); };
 A_4B4000 *FUN_00602600();
 extern A_4B4000 *DAT_00b43ccc;
 struct S_4B4000 {
-    char p0[8];
+    char pad_u1[8];
     char key[8];
     bool on;
-    char p1[0xa44 - 0x11];
+    char pad_0x11[0xa44 - 0x11];
     int x44;
     R_4B4000 *x48;
     R_4B4000 *x4c;

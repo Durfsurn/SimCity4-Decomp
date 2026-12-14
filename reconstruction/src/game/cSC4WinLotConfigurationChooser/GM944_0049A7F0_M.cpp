@@ -161,7 +161,7 @@ void *__cdecl G196_New_0090CF54(unsigned n);
 void __cdecl FUN_0090cf63(void *p);
 int __cdecl FUN_0090fcef(const char *s);
 extern char DAT_00a80810[];
-struct G196C_0049A7F0 { char pad[0x12c]; G196W_0049A7F0 *w; int Get(); };
+struct G196C_0049A7F0 { char pad_0xad[0x12c]; G196W_0049A7F0 *w; int Get(); };
 #pragma code_seg(".text$0049A7F0")
 int G196C_0049A7F0::Get()
 {

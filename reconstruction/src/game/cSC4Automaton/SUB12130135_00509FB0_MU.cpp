@@ -8,7 +8,7 @@ struct VB_509FB0_00509FB0 { virtual void f(); };
 struct D_509FB0_00509FB0 : virtual VB_509FB0_00509FB0 { virtual void g(); };
 void __cdecl WriteObj_5D99A0_00509FB0(OS_509FB0_00509FB0 *s, VB_509FB0_00509FB0 *v);
 void __cdecl WriteBool_5D9FD0_00509FB0(OS_509FB0_00509FB0 *s, bool b);
-struct Base_509FB0_00509FB0 { char pad[0x28]; bool BaseWrite_00509FB0(OS_509FB0_00509FB0 *s); };
+struct Base_509FB0_00509FB0 { char pad_0xad[0x28]; bool BaseWrite_00509FB0(OS_509FB0_00509FB0 *s); };
 struct Ref_509FB0_00509FB0 { D_509FB0_00509FB0 *p; operator D_509FB0_00509FB0 *() const { return p; } };
 struct W509FB0_00509FB0 : Base_509FB0_00509FB0 { Ref_509FB0_00509FB0 obj; bool flag; char p2d; short x2e; unsigned short id; bool Write(OS_509FB0_00509FB0 *s); };
 #pragma code_seg(".text$00509FB0")

@@ -22,10 +22,10 @@ extern IClock_007BF670 *g_clock_007BF670;
 struct TB843_007BF670 {
     int vt;
     IView_007BF670 view;
-    char pad[0xe0 - 8];
+    char pad_0x8[0xe0 - 8];
     unsigned id;
     float rate;
-    char pad2[0xf8 - 0xe8];
+    char pad_0xe8[0xf8 - 0xe8];
     Curve_007BF670 curve;
     void Update_007BF670(float v);
     void Set(unsigned id, float a2, float a3_007BF670);

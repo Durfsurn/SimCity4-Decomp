@@ -1,8 +1,8 @@
 extern const float DAT_00a81054;
 struct G103M_00518350 {
-	char pad[0x50];
+	char pad_0xad[0x50];
 	float f50, f54;
-	char pad2[0x30];
+	char pad_0xad2[0x30];
 	unsigned d88, d8c;
 	int IsExpired();
 };

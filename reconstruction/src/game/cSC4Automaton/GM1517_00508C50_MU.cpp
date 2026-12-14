@@ -424,7 +424,7 @@ struct V5_00508C50 { virtual int s0_00508C50(int,int,int,int,int); virtual int s
 template <int N> struct Idx_8C50_00508C50 {};
 template <int N> struct Fill_8C50_00508C50 : Fill_8C50_00508C50<N - 1> { virtual void f(Idx_8C50_00508C50<N>) = 0; };
 template <> struct Fill_8C50_00508C50<0> {};
-struct Data_8C50_00508C50 { char pad[0x7c]; float t[13]; char pad2[0x26c - 0xb0]; int a; int b; };
+struct Data_8C50_00508C50 { char pad_0xad[0x7c]; float t[13]; char pad_0xb0[0x26c - 0xb0]; int a; int b; };
 struct Net_8C50_00508C50 : Fill_8C50_00508C50<17> { virtual void Notify(int, int, int *, int *) = 0; };
 struct Auto_8C50_00508C50 : Fill_8C50_00508C50<31> {
     virtual bool IsDone_00508C50(int) = 0;
@@ -442,7 +442,7 @@ struct Auto_8C50_00508C50 : Fill_8C50_00508C50<31> {
     virtual void h112_00508C50(); virtual void h113_00508C50(); virtual void h114_00508C50(); virtual void h115_00508C50(); virtual void h116_00508C50(); virtual void h117_00508C50(); virtual void h118_00508C50(); virtual void h119_00508C50();
     virtual void h120_00508C50();
     virtual void Drive_00508C50(Data_8C50_00508C50 *, float) = 0;
-    char pad[0x3c]; int m40; int pad44; int m48;
+    char pad_0xad[0x3c]; int m40; int pad44; int m48;
     bool DoPlayerDriveTick(float dt);
 };
 #pragma code_seg(".text$00508C50")

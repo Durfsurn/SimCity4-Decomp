@@ -7,7 +7,7 @@
 #define V64 V16 V16 V16 V16
 #include <vector>
 struct Rf818_0050EF50 { V1 virtual void AddRef(); };
-struct N818_0050EF50 { int v; int a; Rf818_0050EF50* b; int idx; unsigned c; char d; char p15[3]; int f; int e; int p20; int g; };
+struct N818_0050EF50 { int v; int a; Rf818_0050EF50* b; int idx; unsigned c; char d; char pad_0x15[3]; int f; int e; int p20; int g; };
 typedef std::vector<N818_0050EF50*> VEC_0050EF50;
 #define ELT_0050EF50(n) n
 struct T818_0050EF50 {
@@ -15,7 +15,7 @@ struct T818_0050EF50 {
     V1 V1 V1 V1 virtual N818_0050EF50* Cur_0050EF50();
     V16 V4 V4 V4 V4 V1 V1 V1 V1 V1 virtual N818_0050EF50* New(int);
     V4 V4 V4 V1 V1 V1 virtual void Push_0050EF50(N818_0050EF50*); virtual void Pop_0050EF50(N818_0050EF50*);
-    char pad[0xb4 - 4];
+    char pad_0x4[0xb4 - 4];
     VEC_0050EF50 v;
     bool Fn(int a, Rf818_0050EF50* b, int c, char d, int e, int f, int g);
 };

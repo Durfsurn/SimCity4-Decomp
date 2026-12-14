@@ -1,19 +1,19 @@
-struct G155G_0074A390 { char pad[0x4ec]; bool flag; };
+struct G155G_0074A390 { char pad_0xad[0x4ec]; bool flag; };
 extern G155G_0074A390 *DAT_00b43cd8;
 extern int DAT_00b0d698, DAT_00b0d69c, DAT_00b0d6a0, DAT_00b0d6a4;
 void __cdecl G155F_00743400(unsigned id, void *p);
 void __cdecl G155F_00743380(unsigned id, int a, int b, int c, int d);
 struct G155_0074A390 {
-    char pad[4];
+    char pad_0xad[4];
     char sub[0x40 - 4];
-    char pad1[0xa8 - 0x40];
+    char pad_0x40[0xa8 - 0x40];
     unsigned a8;
     int ac, b0, b4, b8;
-    char pad2[0xd4 - 0xbc];
+    char pad_0xbc[0xd4 - 0xbc];
     bool d4;
-    char pad3[3];
+    char pad_0xad3[3];
     int d8;
-    char pad4[0xe8 - 0xdc];
+    char pad_0xdc[0xe8 - 0xdc];
     int e8;
     void F7467f0();
     void F749af0(int dt);

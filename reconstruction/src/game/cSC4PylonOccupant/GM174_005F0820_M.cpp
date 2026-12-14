@@ -3,7 +3,7 @@ struct G174_B2_005F0820 { bool QI(unsigned id, void** out); };
 struct G174_QI_005F0820 {
     virtual void v0();
     virtual void AddRef();
-    char pad[0x8 - 4];
+    char pad_0x4[0x8 - 4];
     bool F(unsigned id, void** out);
 };
 #pragma code_seg(".text$005F0820")

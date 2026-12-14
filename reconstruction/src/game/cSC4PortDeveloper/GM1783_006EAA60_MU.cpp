@@ -43,7 +43,7 @@ extern void *const VT_Item_00ab2760_006EAA60[];
 struct Item_006EAA60 { int vt; int f4; int f8; char fc; char pd; short fe; short f10; short p12; int f14; char f18; char f19; short p1a; int f1c, f20, f24; };
 struct LN_006EAA60 { LN_006EAA60* next; LN_006EAA60* prev; Item_006EAA60* val; };
 struct PBase_006EAA60 { void readTunableVars(); };
-struct PD_006EAA60 { int f0; char f04; char p5[7]; char f0c[0x20]; int f2c; char p30[0xc]; std::list<Item_006EAA60*> f3c; int* f40; bool Read(Strm_006EAA60* s); };
+struct PD_006EAA60 { int f0; char f04; char pad_u1[7]; char f0c[0x20]; int f2c; char pad_0x30[0xc]; std::list<Item_006EAA60*> f3c; int* f40; bool Read(Strm_006EAA60* s); };
 #pragma code_seg(".text$006EAA60")
 bool PD_006EAA60::Read(Strm_006EAA60* s)
 {

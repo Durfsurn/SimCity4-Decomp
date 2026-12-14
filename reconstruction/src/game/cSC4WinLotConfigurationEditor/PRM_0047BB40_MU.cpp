@@ -1,7 +1,7 @@
 struct C47BB40_0047BB40;
-struct Sub47BB40_0047BB40 { char pad[0x20]; unsigned char x; unsigned char y; };
+struct Sub47BB40_0047BB40 { char pad_0xad[0x20]; unsigned char x; unsigned char y; };
 struct C47BB40_0047BB40 {
-    char pad[0x190];
+    char pad_0xad[0x190];
     Sub47BB40_0047BB40 *s;
     void G_0047BB40(int, float *);
     void F(int a);

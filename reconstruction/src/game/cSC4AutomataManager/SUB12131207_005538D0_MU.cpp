@@ -1,7 +1,7 @@
 #include <vector>
-struct Obj_553_005538D0 { virtual void f0_005538D0(); virtual void AddRef(); };
+struct Obj_553_005538D0 { virtual void vfn_0x0(); virtual void AddRef(); };
 struct Rec_553_005538D0 { int a; Obj_553_005538D0* p; int c; char d; char e; unsigned int f; int g; int h; };
-struct Mgr_553_005538D0 { char pad[0xaa8]; std::vector<Rec_553_005538D0> v; bool Add(int a, Obj_553_005538D0* p, int c, char d, char e, unsigned int f); };
+struct Mgr_553_005538D0 { char pad_0xad[0xaa8]; std::vector<Rec_553_005538D0> v; bool Add(int a, Obj_553_005538D0* p, int c, char d, char e, unsigned int f); };
 #pragma code_seg(".text$005538D0")
 bool Mgr_553_005538D0::Add(int a, Obj_553_005538D0* p, int c, char d, char e, unsigned int f)
 {

@@ -290,7 +290,7 @@ class cRZMessage2Standard : public cIGZUnknown
 public:
 	cRZMessage2Standard();                    // 0x009134D6
 	static void *operator new(unsigned int size);   // 0x009133DA
-	char pad[0x2c - 4];
+	char pad_0x4[0x2c - 4];
 	virtual bool QueryInterface(uint32_t iid, void **outPtr);
 	virtual uint32_t AddRef();
 	virtual uint32_t Release();

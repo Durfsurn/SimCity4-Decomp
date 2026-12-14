@@ -1,6 +1,6 @@
 struct G42Ob { void D(); };
 struct G42Sl { G42Ob *p; int r[4]; };
-struct G42Rec { char pad[0x34]; };
+struct G42Rec { char pad_0xad[0x34]; };
 void __cdecl G42Destroy(G42Rec *first, G42Rec *last);
 #pragma code_seg(".text$008021F0")
 void __cdecl G42Destroy(G42Rec *first, G42Rec *last)

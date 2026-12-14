@@ -3,7 +3,7 @@
 #include <hash_map>
 extern "C" int __cdecl tolower(int);
 char *__cdecl G72_00586AC0_0058AB10(char *f, char *l, char *o, int (__cdecl *fn)(int));
-struct G58_D_0058AB10 { virtual void v0_0058AB10(); virtual void Release(); virtual void AddRef(); G58_D_0058AB10(); void Set(const G58_D_0058AB10&); char pad[0x3c]; };
+struct G58_D_0058AB10 { virtual void v0_0058AB10(); virtual void Release(); virtual void AddRef(); G58_D_0058AB10(); void Set(const G58_D_0058AB10&); char pad_0xad[0x3c]; };
 struct G58_Ref_0058AB10 {
     G58_D_0058AB10* p;
     G58_Ref_0058AB10(G58_D_0058AB10* q) : p(q) { if (p) p->AddRef(); }
@@ -14,10 +14,10 @@ struct G58_Ref_0058AB10 {
 };
 struct G58_Hash_0058AB10 { size_t operator()(const std::string& s) const; };
 struct G58_Mgr_0058AB10 {
-    char p0[0x44];
+    char pad_u1[0x44];
     std::hash_map<std::string, int, G58_Hash_0058AB10> map;   // +0x44
     std::vector<G58_Ref_0058AB10> vec;                         // +0x58
-    char p1[0x10c - 0x64];
+    char pad_0x64[0x10c - 0x64];
     std::string str;                                  // +0x10c
     void Add(const char* name, const G58_D_0058AB10& d);
 };

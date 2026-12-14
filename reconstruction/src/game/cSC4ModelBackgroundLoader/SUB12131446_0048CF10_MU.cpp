@@ -18,7 +18,7 @@ bool __cdecl GetPropIntVec2_0048CF10(Props_0048CF10 *p, uint id, std::vector<int
 bool __cdecl GetPropUint_0048CF10(Props_0048CF10 *p, uint id, uint *out);
 bool __cdecl GetPropFloat_0048CF10(Props_0048CF10 *p, uint id, float *out);
 struct BgLoader_0048CF10 {
-    char p0[0xf0];
+    char pad_u1[0xf0];
     bool mEnabled;
     Curve_0048CF10 c0f4, c104, c114, c124, c134, c144, c154;
     std::vector<int> m164, m170;

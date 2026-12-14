@@ -28,11 +28,11 @@ struct HSet81_00626000 { int d[4]; HIt81_00626000 begin(); };
 struct Pt81_00626000 { int a, b; };
 struct Cell81_00626000 {
     Pt81_00626000 pos;
-    char pad0[0x56 - 8];
+    char pad_0x8[0x56 - 8];
     bool b56;
     char pad1;
     float h[4];
-    char pad2[0x40];
+    char pad_0xad2[0x40];
     int ids[4];
     int m_b8;
 };
@@ -40,7 +40,7 @@ struct Preview81_00626000 { void AdjustCellHeights(const Pt81_00626000&, float*,
 struct Tool81_00626000 {
     V64 V4 V4 V1
     virtual float GetHeight(int);
-    char pad0[0xa4 - 4];
+    char pad_0x4[0xa4 - 4];
     std::hash_set<int> mSet;
     char pad1[0x1f0 - 0xa4 - sizeof(std::hash_set<int>)];
     Preview81_00626000* mPreview;

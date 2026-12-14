@@ -105,7 +105,7 @@ struct G94C_007680D0 {
   virtual void d32();
   virtual void d33();
   virtual void d34();
-  virtual G94D_007680D0* m35(unsigned);
+  virtual G94D_007680D0* vfn_0x8c(unsigned);
 };
 struct G94B_007680D0 {
   virtual void d0();
@@ -119,7 +119,7 @@ struct G94B_007680D0 {
   virtual void d8();
   virtual void d9();
   virtual void d10();
-  virtual G94C_007680D0* m11();
+  virtual G94C_007680D0* vfn_0x2c();
 };
 struct G94A_007680D0 {
   virtual void d0();
@@ -157,11 +157,11 @@ struct G94S_007680D0 {
 };
 G94N_007680D0 *G94Get_007680D0();
 extern G94S_007680D0 *DAT_00b43d5c;
-struct G94W_007680D0 { char p[0x10]; G94A_007680D0 *a; void Tail(); void Remove(); };
+struct G94W_007680D0 { char pad_u1[0x10]; G94A_007680D0 *a; void Tail(); void Remove(); };
 #pragma code_seg(".text$007680D0")
 void G94W_007680D0::Remove()
 {
-    G94D_007680D0 *d = a->m3()->m11()->m35(0xaa3ac002);
+    G94D_007680D0 *d = a->m3()->vfn_0x2c()->vfn_0x8c(0xaa3ac002);
     d->m68(1, 0);
     G94Get_007680D0()->m9(0xf, d, 0);
     DAT_00b43d5c->m13();

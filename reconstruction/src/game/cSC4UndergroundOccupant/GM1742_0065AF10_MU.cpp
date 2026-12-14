@@ -344,15 +344,15 @@ struct G192A_0065AF10_0065AF10 {
   virtual void v100_0065AF10();
   virtual void v101_0065AF10();
   virtual int V102_0065AF10();
-  char pad00[0x33-4]; unsigned char f33; char pad01[0x3c-0x34];
+  char pad_0x4[0x33-4]; unsigned char f33; char pad_0x34[0x3c-0x34];
 };
 struct G192V_0065AF10_0065AF10 { int x; };
 struct G192T_0065AF10_0065AF10 : G192A_0065AF10_0065AF10, virtual G192V_0065AF10_0065AF10 {
-  char pad02[0x124-0x40]; char f124[0xc]; char f130[0x23c-0x130];
+  char pad_0x40[0x124-0x40]; char f124[0xc]; char f130[0x23c-0x130];
   int f23c, f240;
-  char pad1[0x260 - 0x244];
+  char pad_0x244[0x260 - 0x244];
   char f260, f261;
-  char pad2[2];
+  char pad_0xad2[2];
   int f264;
   void Update(bool flag);
 };

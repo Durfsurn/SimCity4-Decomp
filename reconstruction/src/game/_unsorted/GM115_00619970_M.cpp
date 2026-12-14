@@ -10,7 +10,7 @@ virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virt
 virtual G115P_00619970 *Query(unsigned id);
 };
 struct G115O_00619970 {
-char pad[0xc];
+char pad_0xad[0xc];
 G115S_00619970 sub;
 bool GetComplexPieceOrigin(int *x, int *z);
 };

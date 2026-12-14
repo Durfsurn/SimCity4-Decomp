@@ -402,7 +402,7 @@ struct I2_42F { virtual void c0(); };
 struct M_42F { char p[0x1c]; ~M_42F(); };
 struct RP_42F { V0 *p; ~RP_42F() { if (p != 0) { p->s2(); } } };
 struct D_42F : I0_42F, I1_42F, I2_42F {
-  char pad[8]; M_42F m14; RP_42F f30; RP_42F f34;
+  char pad_0xad[8]; M_42F m14; RP_42F f30; RP_42F f34;
   virtual void a0(); virtual void b0(); virtual void c0();
   ~D_42F() {}
 };

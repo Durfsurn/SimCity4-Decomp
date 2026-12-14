@@ -1,7 +1,7 @@
 //@@block 007D0DC0
 extern "C" void FUN_0090cf63_007D0DC0(void *);
 extern char PTR_FUN_00abb34c, PTR_FUN_00abb36c, PTR_FUN_00a80810_007D0DC0;
-struct E7C_007D0DC0 { char pad[0x7c]; ~E7C_007D0DC0(); };
+struct E7C_007D0DC0 { char pad_0xad[0x7c]; ~E7C_007D0DC0(); };
 struct E18_007D0DC0 { int x; };
 struct Tag7_007D0DC0 { Tag7_007D0DC0() {} };
 void FUN_007d07a0_007D0DC0(E18_007D0DC0 *, E18_007D0DC0 *, const Tag7_007D0DC0 &);

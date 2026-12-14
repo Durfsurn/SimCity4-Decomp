@@ -20,7 +20,7 @@ void __cdecl EnterPlayerDriveView859(P859*, void*);
 struct Ref859 { char d[0x28]; bool Eq(void* o); };
 struct Disp437_859 {
   V4 V1 V1 virtual bool vf6();
-  char p4[4]; char m8[0x2c]; int m34; char p38[8]; int m40; char p44[4]; unsigned m48; char p4c[0x10];
+  char pad_u1[4]; char m8[0x2c]; int m34; char pad_0x38[8]; int m40; char pad_0x44[4]; unsigned m48; char pad_0x4c[0x10];
   Ref859 m5c; char m84[0x50]; char md4[0x44]; Q859* m118;
   int notify(unsigned, unsigned, unsigned, int);
   bool GoTo(void*);

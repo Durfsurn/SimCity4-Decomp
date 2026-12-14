@@ -15,10 +15,10 @@ public:
 	void SetShift(float v);                     // 0x008999CE
 	uint32_t Convert(const void *src, uint32_t n, sU16Vec *out);   // 0x00899A15
 
-	char pad[0x54];
+	char pad_0xad[0x54];
 	float scale;    // +0x54
 	float shift;    // +0x58
-	char pad2[0x7c - 0x5c];
+	char pad_0x5c[0x7c - 0x5c];
 	int encoding;   // +0x7C
 };
 

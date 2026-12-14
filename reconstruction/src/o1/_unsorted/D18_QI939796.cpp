@@ -5,7 +5,7 @@ struct d18QIBase {
 	virtual unsigned AddRef();
 	virtual unsigned Release();
 	int refs;                  // +4
-	char pad[0x10];            // up to the secondary interface at +0x18
+	char pad_0xad[0x10];            // up to the secondary interface at +0x18
 };
 struct d18QI : public d18QIBase {
 	virtual bool QueryInterface(unsigned iid, void **out);   // 0x939796

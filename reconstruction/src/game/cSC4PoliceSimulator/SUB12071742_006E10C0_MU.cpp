@@ -11,7 +11,7 @@ extern Pct18_006E10C0 DAT_00b49b64_006E10C0;
 struct C18_006E10C0 {
     V16 V16 V1 virtual bool Has_006E10C0(void*);
     V1 V1 virtual void Get36_006E10C0(float*);
-    char p[0xdc - 4]; int cnt; char p2[0x148 - 0xe0]; Curve18_006E10C0 curve; char p3[0x164 - 0x149]; std::list<void*> lst;
+    char pad_0x4[0xdc - 4]; int cnt; char pad_0xe0[0x148 - 0xe0]; Curve18_006E10C0 curve; char pad_0x149[0x164 - 0x149]; std::list<void*> lst;
     Pct18_006E10C0 F(void* o);
 };
 #pragma code_seg(".text$006E10C0")

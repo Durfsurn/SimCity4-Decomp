@@ -39,15 +39,15 @@ struct IStream_80E8B0_0080E8B0 {
 bool __cdecl SC4ReadGZSerializable_80E8B0_0080E8B0(IStream_80E8B0_0080E8B0 *s, unsigned long clsid, void *out, int flag);
 struct Win_80E8B0_0080E8B0 {
     bool Read(IStream_80E8B0_0080E8B0 *s);
-    char pad0[5];
+    char pad_0xad0[5];
     bool loaded;
-    char pad6[0x10 - 6];
+    char pad_0x6[0x10 - 6];
     long a;
-    char pad14[4];
+    char pad_0xad14[4];
     long b;
-    char pad1c[4];
+    char pad_0xad1c[4];
     long c;
-    char pad24[4];
+    char pad_0xad24[4];
     std::map<unsigned long, Ref_80E8B0_0080E8B0> views;
 };
 #pragma code_seg(".text$0080E8B0")

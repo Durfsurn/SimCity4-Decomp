@@ -8,7 +8,7 @@ struct RStr_00600D30 { void* vptr; std::string s; int ref; RStr_00600D30 &operat
 void TokCallback_00600D30();
 struct Tok_00600D30 {
   V4 V1 V1 virtual void Reg_00600D30(RStr_00600D30*, void (*)(), Tok_00600D30*);
-  char pad[0x2c]; RStr_00600D30 m30; RStr_00600D30 m44; RStr_00600D30 m58; RStr_00600D30 m6c; RStr_00600D30 m80;
+  char pad_0xad[0x2c]; RStr_00600D30 m30; RStr_00600D30 m44; RStr_00600D30 m58; RStr_00600D30 m6c; RStr_00600D30 m80;
   char Init();
 };
 #pragma code_seg(".text$00600D30")

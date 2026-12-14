@@ -1,9 +1,9 @@
 struct G171_E_005B84C0 { void *p; int a, b; float f; };
 struct G171_V_005B84C0 { G171_E_005B84C0 *b, *e; };
-struct G171_O_005B84C0 { char pad[0x1cc]; G171_V_005B84C0 v; };
+struct G171_O_005B84C0 { char pad_0xad[0x1cc]; G171_V_005B84C0 v; };
 extern const float DAT_00a81054;
 struct G171_T_005B84C0 {
-  char pad[0x24]; G171_O_005B84C0 *o;
+  char pad_0xad[0x24]; G171_O_005B84C0 *o;
   void Call(void *p, char *m);
   void Run(char *m);
 };

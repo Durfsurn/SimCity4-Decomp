@@ -3,7 +3,7 @@ struct Vtx_65CF_0065CFF0 { float x, y, z; unsigned char r, g, b, a; float u, v; 
 struct VVec_65CF_0065CFF0 { Vtx_65CF_0065CFF0 *s, *f, *e; void push_back(const Vtx_65CF_0065CFF0 &x); };   // 00627100
 struct Occ_65CF_0065CFF0
 {
-    char pad[0x9c];
+    char pad_0xad[0x9c];
     Vtx_65CF_0065CFF0 verts[(0x24c - 0x9c) / 0x18];
     float h[8];
 

@@ -70,7 +70,7 @@ struct Str {
 };
 struct Lua { V64 V4 V4 virtual char IsTable(int); };
 struct TableRef {
-  Lua* lua; Str name; int idx; char atEnd; char pad[3];
+  Lua* lua; Str name; int idx; char atEnd; char pad_0xad[3];
   void FUN_005fb9c0(Lua*, int);
   char FUN_005fb730();
   char FUN_005fb770();
@@ -86,13 +86,13 @@ struct KeyEffect {
 };
 struct Pair { unsigned char key; KeyEffect val; };
 struct HashT {
-  char pad[0x10]; int n;
+  char pad_0xad[0x10]; int n;
   void FUN_0051ce70(int);
   unsigned FUN_00520520(void*, Pair*);
 };
-struct Table { char pad[0x70]; HashT h; };
+struct Table { char pad_0xad[0x70]; HashT h; };
 struct Script {
-  char pad[0x18]; Lua* lua;
+  char pad_0xad[0x18]; Lua* lua;
   char FUN_00521800(int idx, Table* out);
 };
 #pragma code_seg(".text$00521800")

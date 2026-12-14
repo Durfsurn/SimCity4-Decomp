@@ -1,13 +1,13 @@
 struct G230A_Stream_005D9DB0 {
-    virtual void v0(); virtual void v1(); virtual int Release();
-    virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual int Release();
+    virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18();
     virtual void SetShort(unsigned x);
-    virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11(); virtual void v12();
-    virtual void v13(); virtual void v14(); virtual void v15(); virtual void v16(); virtual void v17();
+    virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30();
+    virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44();
     virtual bool IsOpen();
 };
 struct G230A_Seg_005D9DB0 {
-    virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c();
     virtual bool Open(unsigned* key, G230A_Stream_005D9DB0** out, int one);
     virtual void Close(G230A_Stream_005D9DB0* s);
 };

@@ -4,17 +4,17 @@ struct Svc_006E9770 {
     virtual Lot_006E9770 *GetLot(int x, int y, int f);
 };
 extern Svc_006E9770 *DAT_00b43d08;
-struct Tbl_006E9770 { char pad[0x14]; char *ents; };
+struct Tbl_006E9770 { char pad_0xad[0x14]; char *ents; };
 struct PL_006E9770 {
     int pad0; int idx; Tbl_006E9770 *t; char dirty; char pad1; short x; short y;
-    char pad2[0x20 - 0x12]; Lot_006E9770 *lot;
+    char pad_0x12[0x20 - 0x12]; Lot_006E9770 *lot;
 };
 struct Nd_006E9770 { Nd_006E9770 *next; Nd_006E9770 *prev; PL_006E9770 *pl; };
 struct D_006E9770 {
     virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5();
     virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11();
     virtual unsigned V12(PL_006E9770 *p);
-    char pad[0x44 - 4]; Nd_006E9770 *head;
+    char pad_0x4[0x44 - 4]; Nd_006E9770 *head;
     bool F(Lot_006E9770 *want, unsigned *a, unsigned *b);
 };
 #pragma code_seg(".text$006E9770")

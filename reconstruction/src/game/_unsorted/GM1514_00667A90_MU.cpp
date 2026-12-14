@@ -6,9 +6,9 @@ struct Res_7A90_00667A90 { V1_00667A90(r0) V1_00667A90(r1) V1_00667A90(r2) V1_00
 struct A_7A90_00667A90 { V1_00667A90(a0) V1_00667A90(a1) V1_00667A90(a2) V1_00667A90(a3) V1_00667A90(a4) V1_00667A90(a5) virtual Res_7A90_00667A90 *Get(); virtual void Set(Res_7A90_00667A90 *r, bool b); };
 struct B_7A90_00667A90 { V1_00667A90(a0) V1_00667A90(a1) V1_00667A90(a2) V1_00667A90(a3) V1_00667A90(a4) V1_00667A90(a5) V1_00667A90(a6) V1_00667A90(a7) V1_00667A90(a8) virtual Res_7A90_00667A90 *Get(); virtual void Set(Res_7A90_00667A90 *r, bool b); };
 struct T_7A90_00667A90 {
-    char p[0x2c];
+    char pad_u1[0x2c];
     std::list<B_7A90_00667A90 *> lb;
-    char p2[0x3c - 0x30];
+    char pad_0x30[0x3c - 0x30];
     std::list<A_7A90_00667A90 *> la;
     bool Refresh(unsigned g, unsigned i);
 };

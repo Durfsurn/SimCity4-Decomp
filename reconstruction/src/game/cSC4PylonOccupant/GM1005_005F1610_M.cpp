@@ -137,7 +137,7 @@ void ReleaseCurrentTexture981m(void *g, int id);
 extern int DAT_00aa4f20[];
 extern int DAT_00aa4f3c[];
 struct Py981m {
-    char p0[0x70]; int m70; int m74; char p78[0x144 - 0x78]; Bind981m *m144; int m148;
+    char pad_u1[0x70]; int m70; int m74; char pad_0x78[0x144 - 0x78]; Bind981m *m144; int m148;
     char BuildMySimTexture();
     bool Rebuild();
 };

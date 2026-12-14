@@ -4,7 +4,7 @@ struct G91G_0071CB20 { float Fn_005F4250(float v); };
 extern const float DAT_00ab32c4, DAT_00ab1390;
 extern G91G_0071CB20 DAT_00b4b2f0;
 struct G91_0071CB20 {
-    char pad[0x70c]; G91M_0071CB20 map; char pad2[0x720 - 0x70c - 1]; float f720;
+    char pad_0xad[0x70c]; G91M_0071CB20 map; char pad_0xad2[0x720 - 0x70c - 1]; float f720;
     float Cost(float key);
 };
 #pragma code_seg(".text$0071CB20")

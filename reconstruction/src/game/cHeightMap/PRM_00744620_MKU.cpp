@@ -1,15 +1,15 @@
 //@@block 00744620
 struct cCell_00744620 { float h; float rest[8]; };
-struct cCellHolder_00744620 { char pad[0x18]; cCell_00744620* cells; };
+struct cCellHolder_00744620 { char pad_0xad[0x18]; cCell_00744620* cells; };
 __forceinline const float& FMax_00744620(const float& a, float b) { return (a < b) ? b : a; }
 struct cHeightMap_00744620 {
-    char pad[0x24];
+    char pad_0xad[0x24];
     cCellHolder_00744620* m_24;
     unsigned m_28;
     unsigned m_2c;
-    char pad2[8];
+    char pad_0xad2[8];
     int m_38;
-    char pad3[0x30];
+    char pad_0xad3[0x30];
     cCell_00744620* m_6c;
     float GetMax(unsigned x, unsigned y);
 };

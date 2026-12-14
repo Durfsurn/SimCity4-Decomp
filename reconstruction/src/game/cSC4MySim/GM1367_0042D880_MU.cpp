@@ -27,8 +27,8 @@ void *__cdecl New_005e55e0_0042D880(unsigned n);
 struct Src836m_0042D880 { int vptr; Str836m_0042D880 s; };
 struct This836m_0042D880 {
 	V16 V16 V1 V1 virtual void M88_0042D880();
-	unsigned char f4; char p5[0x53]; short f58; unsigned char f5a, f5b; char p5c[4]; Str836m_0042D880 f60; char p68[9]; unsigned char f71; char p72[2];
-	int f74; char p78[4]; Str836m_0042D880 f7c; char p84[0x15c]; int f1e0;
+	unsigned char f4; char pad_u1[0x53]; short f58; unsigned char f5a, f5b; char pad_0x5c[4]; Str836m_0042D880 f60; char pad_0x68[9]; unsigned char f71; char pad_0x72[2];
+	int f74; char pad_0x78[4]; Str836m_0042D880 f7c; char pad_0x84[0x15c]; int f1e0;
 	void Setup(unsigned char a1, int a2, unsigned char a3, unsigned char a4, Src836m_0042D880 *a5, int a6, Src836m_0042D880 *a7);
 };
 #pragma code_seg(".text$0042D880")

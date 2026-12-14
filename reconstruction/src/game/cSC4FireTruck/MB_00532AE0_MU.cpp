@@ -15,7 +15,7 @@ struct E5App_00532AE0 { V64 V4 V4 virtual E5Mgr_00532AE0* GetMgr(); V16 V4 V1 V1
 extern E5App_00532AE0* g_b43cec_00532AE0;
 struct E5Truck_00532AE0 {
     V64 V64 V64 V1 virtual float Radius_00532AE0();
-    char p4[0x40 - 4]; float x40; W_prmw_00532AE0<int> p44; W_prmw_00532AE0<float> x48;
+    char pad_0x4[0x40 - 4]; float x40; W_prmw_00532AE0<int> p44; W_prmw_00532AE0<float> x48;
     void Get(int* a, int* b);
 };
 #pragma code_seg(".text$00532AE0")

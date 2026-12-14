@@ -1,24 +1,24 @@
 #include "cRZString.h"
 struct G150O_0047F6C0_0047F6C0 {
-    virtual void v0_0047F6C0(); virtual void v1_0047F6C0(); virtual void v2_0047F6C0(); virtual void v3();
-    virtual void v4(); virtual void v5_0047F6C0(); virtual void v6_0047F6C0(); virtual void v7_0047F6C0();
-    virtual void v8_0047F6C0(); virtual void v9_0047F6C0(); virtual void v10_0047F6C0(); virtual void v11_0047F6C0();
-    virtual void v12_0047F6C0();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
+    virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c();
+    virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c();
+    virtual void vfn_0x30();
     virtual void Set(int v);
     std::string str;
 };
 struct G150S_0047F6C0_0047F6C0 {
-    virtual void v0_0047F6C0(); virtual void v1_0047F6C0(); virtual void v2_0047F6C0(); virtual void v3();
-    virtual void v4(); virtual void v5_0047F6C0(); virtual void v6_0047F6C0(); virtual void v7_0047F6C0();
-    virtual void v8_0047F6C0(); virtual void v9_0047F6C0(); virtual void v10_0047F6C0(); virtual void v11_0047F6C0();
-    virtual void v12_0047F6C0(); virtual void v13_0047F6C0(); virtual void v14_0047F6C0();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
+    virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c();
+    virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c();
+    virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38();
     virtual bool Has(int id);
-    virtual void v16_0047F6C0(); virtual void v17_0047F6C0(); virtual void v18_0047F6C0(); virtual void v19_0047F6C0();
-    virtual void v20_0047F6C0(); virtual void v21_0047F6C0(); virtual void v22_0047F6C0(); virtual void v23_0047F6C0();
-    virtual void v24_0047F6C0(); virtual void v25_0047F6C0(); virtual void v26_0047F6C0(); virtual void v27_0047F6C0();
-    virtual void v28_0047F6C0(); virtual void v29_0047F6C0(); virtual void v30_0047F6C0(); virtual void v31_0047F6C0();
-    virtual void v32_0047F6C0(); virtual void v33_0047F6C0(); virtual void v34_0047F6C0(); virtual void v35_0047F6C0();
-    virtual void v36_0047F6C0();
+    virtual void vfn_0x40(); virtual void vfn_0x44(); virtual void vfn_0x48(); virtual void vfn_0x4c();
+    virtual void vfn_0x50(); virtual void vfn_0x54(); virtual void vfn_0x58(); virtual void vfn_0x5c();
+    virtual void vfn_0x60(); virtual void vfn_0x64(); virtual void vfn_0x68(); virtual void vfn_0x6c();
+    virtual void vfn_0x70(); virtual void vfn_0x74(); virtual void vfn_0x78(); virtual void vfn_0x7c();
+    virtual void vfn_0x80(); virtual void vfn_0x84(); virtual void vfn_0x88(); virtual void vfn_0x8c();
+    virtual void vfn_0x90();
     virtual int Get(int id);
 };
 #pragma code_seg(".text$0047F6C0")

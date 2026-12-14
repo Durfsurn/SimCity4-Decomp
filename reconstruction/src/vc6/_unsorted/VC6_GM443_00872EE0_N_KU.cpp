@@ -3,21 +3,21 @@
 typedef struct RD_00872EE0 RD_00872EE0;
 struct RD_00872EE0 {
 	int proc;
-	char pad[0x18 - 4];
+	char pad_0x4[0x18 - 4];
 	char c18;
-	char pad19[3];
+	char pad_0xad19[3];
 	int f1c, f20, f24, f28, f2c;
 	char c30, c31;
 };
 typedef struct RD2_00872EE0 {                  // 0xd74 bytes
 	int proc;
-	char pad[0x1c - 4];
+	char pad_0x4[0x1c - 4];
 	int f1c, f20, f24, f28;
 	short s2c, s2e;
-	char pad30[0xd70 - 0x30];
+	char pad_0x30[0xd70 - 0x30];
 	char b70;
 } RD2_00872EE0;
-typedef struct SRC_00872EE0 { int f0; char pad[0x10 - 4]; int f10, f14, f18; int f1c; int f20; int f24; } SRC_00872EE0;
+typedef struct SRC_00872EE0 { int f0; char pad_0x4[0x10 - 4]; int f10, f14, f18; int f1c; int f20; int f24; } SRC_00872EE0;
 
 extern int Mss_871030_00872EE0(int a);
 extern int Mss_871050_00872EE0(int a);

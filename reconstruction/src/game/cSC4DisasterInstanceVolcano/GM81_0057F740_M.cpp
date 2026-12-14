@@ -4,7 +4,7 @@ struct G81Z_0057F740 { virtual void p2_0(); virtual void p2_1(); virtual void p2
 extern G81Z_0057F740 *DAT_00b43cec;
 struct G81_0057F740 {
 	virtual void v0(); virtual void v1(); virtual void Notify();
-	char pad[0x3c]; bool a; char p1[2]; bool c; bool b; char p2[7]; G81R_0057F740 *r;
+	char pad_0xad[0x3c]; bool a; char pad_u1[2]; bool c; bool b; char pad_u2[7]; G81R_0057F740 *r;
 	void Func75e720();
 	void EndLava();
 };

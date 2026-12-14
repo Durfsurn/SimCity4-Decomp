@@ -1,10 +1,10 @@
 struct G152V3_007C3790 { int x, y, z, w; };
-struct G152E_007C3790 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual void a5();
-    virtual void M18(int v); virtual void a7(); virtual void M20(void *p); };
-struct G152Q_007C3790 { char pad[0x10]; int f10; };
+struct G152E_007C3790 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();
+    virtual void M18(int v); virtual void vfn_0x1c(); virtual void M20(void *p); };
+struct G152Q_007C3790 { char pad_0xad[0x10]; int f10; };
 struct G152T_007C3790 { bool Fn_005F3390(void *a, G152V3_007C3790 *v, int f); };
 struct G152R_007C3790 {
-    char pad[0x114]; G152Q_007C3790 *q; char pad2[0x120-0x118]; G152T_007C3790 *t;
+    char pad_0xad[0x114]; G152Q_007C3790 *q; char pad_0x118[0x120-0x118]; G152T_007C3790 *t;
     void Fn_007C1B30(void *a, void *b, G152V3_007C3790 *v, int x);
     bool Move(char *p, G152E_007C3790 *e);
 };

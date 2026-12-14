@@ -7,7 +7,7 @@ struct G218Q_0057B8C0 {
 };
 struct G218X_0057B8C0 {
     virtual void v0(); virtual void v1();
-    char pad[0x8 - 4];
+    char pad_0x4[0x8 - 4];
     G218Q_0057B8C0 q;
     G218X_0057B8C0 *Ctor_0057AD90();
 };

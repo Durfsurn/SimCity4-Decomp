@@ -3,7 +3,7 @@ template <class T> struct W_prmw_005CBD90 { T v; W_prmw_005CBD90() {} W_prmw_005
 struct G125It_005CBD90_005CBD90 {
     W_prmw_005CBD90<char> state;
     bool mode;
-    char pad[1];
+    char pad_0xad[1];
     int * volatile b;
     int *e;
     int pad2;

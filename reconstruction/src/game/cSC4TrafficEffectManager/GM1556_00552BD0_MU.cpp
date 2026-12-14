@@ -130,7 +130,7 @@ struct Eff_00552BD0_00552BD0
 {
     int cx;
     int cz;
-    char pad[0x24];
+    char pad_0xad[0x24];
     AR_00552BD0_00552BD0 obj;
     bool active;
     unsigned remaining;
@@ -152,7 +152,7 @@ struct Mgr_00552BD0_00552BD0
     std::list<Eff_00552BD0_00552BD0> effects;
     int pad4;
     Timer_00552BD0_00552BD0 timer;
-    char pad0c[0x14];
+    char pad_0xad0c[0x14];
     unsigned nextTime;
     unsigned lastTime;
     void UpdateAreas_00552BD0(Eff_00552BD0_00552BD0 *e);

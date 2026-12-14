@@ -1,6 +1,6 @@
 //@@block 007C3D50
 extern volatile int g338;
-struct C338 { short s; char pad[0x16]; volatile int a, b, c, d, e, f; C338(); virtual void v0(); };
+struct C338 { short s; char pad_0xad[0x16]; volatile int a, b, c, d, e, f; C338(); virtual void v0(); };
 #pragma code_seg(".text$007C3D50")
 C338::C338()
 {

@@ -1,5 +1,5 @@
-struct G13Bs { G13Bs(); virtual void b(); char pad[0xdc - 4]; };
-struct G13Mq { void Ctor(int); char pad[0x1c]; };
+struct G13Bs { G13Bs(); virtual void b(); char pad_0x4[0xdc - 4]; };
+struct G13Mq { void Ctor(int); char pad_0xad[0x1c]; };
 struct G13Reg : G13Bs {
 	int f[10]; float f104; bool b108, b109; int f10c, f110, f114; float f118, f11c; G13Mq m;
 	G13Reg(); virtual void b();

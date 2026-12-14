@@ -81,7 +81,7 @@ void* FUN_0090cf54_00518660(unsigned);
 void FUN_0090f574_00518660(RZ51_00518660*, const char*, ...);
 void FUN_0090cf63_00518660(void*);
 extern char DAT_00a80810_00518660;
-struct Self51_00518660 { char pad[0x11]; unsigned char inited; char pad2[0xa]; Grid51_00518660 grid; char pad3[0x27]; Mgr51_00518660* mgr; char pad4[0x10]; M51_00518660 hash; void FUN_00518660(); };
+struct Self51_00518660 { char pad_0xad[0x11]; unsigned char inited; char pad_0xad2[0xa]; Grid51_00518660 grid; char pad_0xad3[0x27]; Mgr51_00518660* mgr; char pad_0xad4[0x10]; M51_00518660 hash; void FUN_00518660(); };
 #pragma code_seg(".text$00518660")
 void Self51_00518660::FUN_00518660()
 {

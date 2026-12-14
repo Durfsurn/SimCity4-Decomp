@@ -14,16 +14,16 @@ struct sCvt191
 struct sFilebuf191
 {
 	virtual void V0();
-	char pad4[0x54 - 4];
+	char pad_0x4[0x54 - 4];
 	sFileBase191 base;       // +0x54
-	char pad1[0x64 - 0x55];
+	char pad_0x55[0x64 - 0x55];
 	bool flag64;
-	char pad2[3];
+	char pad_0xad2[3];
 	bool flag68;
-	char pad3[0x74 - 0x69];
+	char pad_0x69[0x74 - 0x69];
 	const char *start;       // +0x74
 	const char *end;         // +0x78
-	char pad5[0x84 - 0x7c];
+	char pad_0x7c[0x84 - 0x7c];
 	char state[0xa0 - 0x84];
 	sCvt191 *cvt;            // +0xA0
 	bool Flush();

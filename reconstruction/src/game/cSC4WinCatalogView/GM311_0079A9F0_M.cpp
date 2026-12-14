@@ -10,11 +10,11 @@ struct G311P_0079A9F0 {
     virtual void v8();
     virtual void v9();
     virtual void v10();
-    virtual void v11();
-    virtual void v12();
-    virtual void v13();
-    virtual void v14();
-    virtual void v15();
+    virtual void vfn_0x2c();
+    virtual void vfn_0x30();
+    virtual void vfn_0x34();
+    virtual void vfn_0x38();
+    virtual void vfn_0x3c();
     virtual void Set(int);
 };
 struct G311Q_0079A9F0 {
@@ -32,7 +32,7 @@ struct G311Q_0079A9F0 {
     virtual void Ev(int,int,int,int,int);
 };
 extern G311Q_0079A9F0 *DAT_00b43cb8;
-struct G311S0_0079A9F0 { virtual void z0(); };
+struct G311S0_0079A9F0 { virtual void vfn_0x0(); };
 struct G311S_0079A9F0 : G311S0_0079A9F0 {
 virtual void w1();
 virtual void w2();

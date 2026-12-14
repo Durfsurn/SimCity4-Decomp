@@ -27,7 +27,7 @@ struct gm577_Ed {
     V4 V1 V1
     virtual void refresh3D();
     gm577_I4* p4;
-    char pad[0x138 - 8];
+    char pad_0x8[0x138 - 8];
     gm577_I138* p138;
 
     char Save(int a, int b);

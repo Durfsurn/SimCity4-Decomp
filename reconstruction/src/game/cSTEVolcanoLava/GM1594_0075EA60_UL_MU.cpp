@@ -10,7 +10,7 @@ typedef std::map<int, K10E_0075EA60> K10Map_0075EA60;
 extern unsigned int DAT_00b0d78c_0075EA60;
 extern int DAT_00b0d794_0075EA60;
 struct K10Tree_0075EA60 { void Erase(K10Map_0075EA60::iterator first, K10Map_0075EA60::iterator last); };
-struct K10T_0075EA60 { char pad[0x124]; K10Map_0075EA60 m; void f(unsigned int); };
+struct K10T_0075EA60 { char pad_0xad[0x124]; K10Map_0075EA60 m; void f(unsigned int); };
 typedef _STL::_Rb_tree_node_base K10B_0075EA60;
 inline void K10Inc_0075EA60(K10B_0075EA60 *&n)
 {

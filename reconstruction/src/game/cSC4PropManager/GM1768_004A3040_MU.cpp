@@ -7,9 +7,9 @@
 #define V64 V16 V16 V16 V16
 struct G14i_IProp_004A3040 { V1 virtual int AddRef(); virtual int Release(); V4 V1 virtual void SetType(unsigned); };
 struct G14i_Other_004A3040 { virtual void o0_004A3040(); };
-struct G14i_Prop_004A3040 : G14i_IProp_004A3040 { static void* operator new(unsigned); static void operator delete(void*); G14i_Prop_004A3040(); char p[0x62]; };
-struct G14i_VE_004A3040 : G14i_Other_004A3040, G14i_IProp_004A3040 { static void* operator new(unsigned); static void operator delete(void*); G14i_VE_004A3040(); char p[0x8c]; };
-struct G14i_TD_004A3040 : G14i_Other_004A3040, G14i_IProp_004A3040 { static void* operator new(unsigned); static void operator delete(void*); G14i_TD_004A3040(); char p[0x98]; };
+struct G14i_Prop_004A3040 : G14i_IProp_004A3040 { static void* operator new(unsigned); static void operator delete(void*); G14i_Prop_004A3040(); char pad_u1[0x62]; };
+struct G14i_VE_004A3040 : G14i_Other_004A3040, G14i_IProp_004A3040 { static void* operator new(unsigned); static void operator delete(void*); G14i_VE_004A3040(); char pad_u2[0x8c]; };
+struct G14i_TD_004A3040 : G14i_Other_004A3040, G14i_IProp_004A3040 { static void* operator new(unsigned); static void operator delete(void*); G14i_TD_004A3040(); char pad_u3[0x98]; };
 struct G14i_COM_004A3040 { V1 V1 V1 virtual bool GetClassObject(unsigned, unsigned, G14i_IProp_004A3040**); };
 G14i_COM_004A3040* G14i_GZCOM_004A3040();
 struct G14i_Mgr_004A3040 {

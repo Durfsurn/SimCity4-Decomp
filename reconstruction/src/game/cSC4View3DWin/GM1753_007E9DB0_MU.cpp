@@ -173,7 +173,7 @@ char FUN_005fd570_007E9DB0(void*, unsigned, S*);
 void* FUN_005e55e0_007E9DB0(unsigned);
 struct Eff_007E9DB0 {
     V1 virtual void AddRef(); virtual void Release();
-    char pad[0xb0];
+    char pad_0xad[0xb0];
     Eff_007E9DB0(Holder_007E9DB0*);
     static void* operator new(unsigned n) { return FUN_005e55e0_007E9DB0(n); }
     void FUN_004bb590(char*);
@@ -182,7 +182,7 @@ struct Eff_007E9DB0 {
 };
 struct Torch_007E9DB0 {
     V1 virtual void AddRef(); virtual void Release();
-    char pad[0x7c];
+    char pad_0xad[0x7c];
     Torch_007E9DB0();
     static void* operator new(unsigned n) { return FUN_005e55e0_007E9DB0(n); }
 };

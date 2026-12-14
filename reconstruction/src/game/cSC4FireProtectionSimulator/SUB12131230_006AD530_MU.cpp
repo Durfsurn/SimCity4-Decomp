@@ -13,9 +13,9 @@ struct cISC4Mgr_006AD530 {
     V16 V4 V1 V1 virtual bool Lookup(cISCPropertyHolder_006AD530* ph, unsigned long type, StationInfo_006AD530* r);
 };
 struct cSC4PoliceSimulator_006AD530 {
-    char pad0[0x74];
+    char pad_0xad0[0x74];
     cISC4Mgr_006AD530 *f74;
-    char pad1[0x38];
+    char pad_0xad1[0x38];
     unsigned long fb0;
     bool SetStationFunding(cISC4Occupant_006AD530 *occ, const SC4Percentage_006AD530& pct);
 };

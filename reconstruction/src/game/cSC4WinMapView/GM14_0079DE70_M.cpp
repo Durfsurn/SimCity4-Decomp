@@ -12,7 +12,7 @@ struct G14Sb {
   virtual void p10(){}
   virtual void* Get(){return 0;} };
 void G14Set(void* w, unsigned id, unsigned char on, int z);
-struct G14Mv { int x; int y; G14Sb sb; char pad[0x9b6-12]; unsigned char flag; void Show(); };
+struct G14Mv { int x; int y; G14Sb sb; char pad_0xc[0x9b6-12]; unsigned char flag; void Show(); };
 #pragma code_seg(".text$0079DE70")
 void G14Mv::Show() {
  void* w = sb.Get();

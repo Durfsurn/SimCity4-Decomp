@@ -2,7 +2,6 @@
 // cGZWinGen family: set/clear a window flag and forward it
 typedef unsigned int uint32_t;
 typedef unsigned char uint8_t;
-#define FLD(t, o) (*(t *)((char *)this + (o)))
 
 template <int N> struct Idx {};
 template <int N> struct Fill : Fill<N - 1> { virtual void f(Idx<N>) = 0; };
@@ -17,7 +16,7 @@ VS(68, void, (int, bool))
 struct VS3o : Fill<3> { virtual void *s3() = 0; };
 
 struct Obj
-{
+{ char pad_0x0[0x4]; uint32_t f_0x4; char pad_0x8[0x10]; Obj * f_0x18; char pad_0x1c[0x8]; char f_0x24; 
 	Obj *f99B485(uint32_t);
 	void f99B4B8(int, int, int, int);
 	bool f99B50F(uint32_t, bool);
@@ -39,13 +38,13 @@ struct Obj
 #pragma code_seg(".text$0099B5BF")
 bool Obj::f99B5BF(uint32_t code, bool on)
 {
-	uint32_t f = FLD(uint32_t, 4);
+	uint32_t f = f_0x4;
 	if (on)
 		f |= code;
 	else
 		f &= ~code;
-	FLD(uint32_t, 4) = f;
-	Obj *m = FLD(Obj *, 0x18);
+	f_0x4 = f;
+	Obj *m = f_0x18;
 	if (m)
 	{
 		switch (code)
@@ -77,7 +76,7 @@ bool Obj::f99B5BF(uint32_t code, bool on)
 			b->f99933C();
 		else
 			b->f99A96E();
-		b->f99922F(((VS41 *)b)->s41(), ((VS42 *)b)->s42(), &FLD(char, 0x24));
+		b->f99922F(((VS41 *)b)->s41(), ((VS42 *)b)->s42(), &f_0x24);
 		b->f999D43();
 	}
 	else if (code == 0x10000)
@@ -87,7 +86,7 @@ bool Obj::f99B5BF(uint32_t code, bool on)
 			b->f999EB9();
 		else
 			b->f9993D7();
-		b->f99922F(((VS41 *)b)->s41(), ((VS42 *)b)->s42(), &FLD(char, 0x24));
+		b->f99922F(((VS41 *)b)->s41(), ((VS42 *)b)->s42(), &f_0x24);
 		b->f999D43();
 	}
 	return true;

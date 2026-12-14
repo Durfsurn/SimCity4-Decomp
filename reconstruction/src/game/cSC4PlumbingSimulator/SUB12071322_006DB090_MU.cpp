@@ -11,7 +11,7 @@ struct cIGZOStream_006DB090 {
 };
 struct cIGZUnknownS_006DB090 { virtual bool QI_006DB090(unsigned id, void** pp); virtual void AddRef(); virtual void Release(); };
 bool G172W_005D99A0_006DB090(cIGZOStream_006DB090* s, cIGZUnknownS_006DB090* u);
-struct G143D_006DB090 { unsigned char b; unsigned char pad[3]; unsigned a, c, d, e, f, g, h; };
+struct G143D_006DB090 { unsigned char b; unsigned char pad_0xad[3]; unsigned a, c, d, e, f, g, h; };
 cIGZOStream_006DB090& G143Out_006DB090(cIGZOStream_006DB090& s, const G143D_006DB090& v);
 struct PlumbD_006DB090 { int f[12]; };
 struct PipeObj_006DB090 { int a, b; cIGZUnknownS_006DB090 u; };

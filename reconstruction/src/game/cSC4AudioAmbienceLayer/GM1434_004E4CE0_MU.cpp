@@ -35,12 +35,12 @@ struct cSC4AudioAmbienceLayer_VT_004E4CE0 {        // vtable 00a934a8, 29 slots 
 struct K11Rect_004E4CE0 { int a, b, c, d; };
 struct K11Grp_004E4CE0 { void Clear(int); };
 struct K11Layer_004E4CE0 {
-    char p0[0x10]; K11Rect_004E4CE0 r; char p20[8]; K11Grp_004E4CE0* g28; K11Grp_004E4CE0* g2c; char p30[0x124 - 0x30];
-    int m124; int m128; char b12c; char b12d; char p12e[2]; int m130; int m134; char p138[0x144 - 0x138];
-    unsigned* bp144; int bo148; char p14c[0x158 - 0x14c];
-    unsigned* bp158; int bo15c; char p160[0x16c - 0x160];
-    unsigned* bp16c; int bo170; char p174[0x220 - 0x174];
-    int n220; char p224[0x23c - 0x224]; int n23c; char p240[0x258 - 0x240]; int n258;
+    char pad_u1[0x10]; K11Rect_004E4CE0 r; char pad_0x20[8]; K11Grp_004E4CE0* g28; K11Grp_004E4CE0* g2c; char pad_0x30[0x124 - 0x30];
+    int m124; int m128; char b12c; char b12d; char pad_0x12e[2]; int m130; int m134; char pad_0x138[0x144 - 0x138];
+    unsigned* bp144; int bo148; char pad_0x14c[0x158 - 0x14c];
+    unsigned* bp158; int bo15c; char pad_0x160[0x16c - 0x160];
+    unsigned* bp16c; int bo170; char pad_0x174[0x220 - 0x174];
+    int n220; char pad_0x224[0x23c - 0x224]; int n23c; char pad_0x240[0x258 - 0x240]; int n258;
     void BeginUpdate(const K11Rect_004E4CE0* rr);
 };
 struct K11It_004E4CE0 {

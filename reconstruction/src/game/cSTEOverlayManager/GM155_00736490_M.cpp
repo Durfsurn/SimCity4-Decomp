@@ -1,5 +1,5 @@
 struct G155D_00736490 { int a, b, c, d, e, f, g, h, i; };
-struct G155E_00736490 { int pad; G155D_00736490 d; char pad2[0x30 - 4 - 0x24]; };
+struct G155E_00736490 { int pad; G155D_00736490 d; char pad_0xad2[0x30 - 4 - 0x24]; };
 struct G155_00736490 {
     char pad[0xac];
     G155E_00736490 *ents;

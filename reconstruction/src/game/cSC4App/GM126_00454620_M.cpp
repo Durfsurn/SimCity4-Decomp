@@ -5,7 +5,7 @@ struct G126H_00454620 { G126G_00454620 *g; void F_005447b0(G126R_00454620 *r); }
 bool G126F_005d9730(G126S_00454620 *s, unsigned id, void *out, int z);
 bool G126F_005dc070(int a, G126R_00454620 **out);
 struct G126T_00454620 {
-  char pad[0x58];
+  char pad_0xad[0x58];
   G126H_00454620 *h;
   void *f5c;
   bool Fn_00454620(G126S_00454620 *s, int a);

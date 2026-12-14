@@ -1,6 +1,6 @@
 struct G114Y_Alloc_00801160 { void F00614380(void *p, int n); };
 struct G114Y_B_00801160 { short *b; int p4; G114Y_Alloc_00801160 *eos; unsigned short ref; };
-struct G114Y_A_00801160 { char p0[8]; char *b; int p0c; char *eos; char pc[0x2c-0x14]; unsigned short ref; };
+struct G114Y_A_00801160 { char pad_u1[8]; char *b; int p0c; char *eos; char pad_0x14[0x2c-0x14]; unsigned short ref; };
 struct G114Y_Sub_00801160 { void F00616490(); };
 void F00800ec0(void *p, int n);
 struct G114Y_00801160 {

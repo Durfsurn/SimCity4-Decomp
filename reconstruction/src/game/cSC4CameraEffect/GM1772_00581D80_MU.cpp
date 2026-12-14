@@ -6,11 +6,11 @@
 #define V16 V4 V4 V4 V4
 typedef unsigned int uint; typedef unsigned char uchar;
 template <class T> struct W_prmw_00581D80 { T v; W_prmw_00581D80() {} W_prmw_00581D80(T x) : v(x) {} operator T &() { return v; } operator const T &() const { return v; } W_prmw_00581D80 &operator=(T x) { v = x; return *this; } };
-struct Params_00581D80 { char p[0xc]; uint b0 : 1; uint b1 : 1; uint b2 : 1; uint b3 : 1; bool B0() const { return b0; } bool B1() const { return b1; } bool B2() const { return b2; } bool B3() const { return b3; } uchar z; uchar rot; char p12[2]; float f14; };
-struct Cam_00581D80 { char p[0x108]; int zoom; bool SetZoom(float); short SetRotation(int); bool SetViewTargetPosition(void*); };
+struct Params_00581D80 { char pad_u1[0xc]; uint b0 : 1; uint b1 : 1; uint b2 : 1; uint b3 : 1; bool B0() const { return b0; } bool B1() const { return b1; } bool B2() const { return b2; } bool B3() const { return b3; } uchar z; uchar rot; char pad_0x12[2]; float f14; };
+struct Cam_00581D80 { char pad_u2[0x108]; int zoom; bool SetZoom(float); short SetRotation(int); bool SetViewTargetPosition(void*); };
 struct IRend_00581D80 { V16 virtual Cam_00581D80* GetCam(); };
-struct Inner_00581D80 { char p[0x4bc]; bool b4bc; };
-struct G44_00581D80 { char p[0xc]; Inner_00581D80* m0c; };
+struct Inner_00581D80 { char pad_u3[0x4bc]; bool b4bc; };
+struct G44_00581D80 { char pad_u4[0xc]; Inner_00581D80* m0c; };
 struct IMsg_00581D80 { V4 V1 virtual void Reg(void*, uint); };
 extern G44_00581D80* DAT_00b43cc4_00581D80;
 extern IRend_00581D80* DAT_00b43dd0_00581D80;

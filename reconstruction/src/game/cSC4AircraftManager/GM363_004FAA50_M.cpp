@@ -9,7 +9,7 @@ void __cdecl FUN_005fd3c0(unsigned v, unsigned k, char *out);
 struct G363D_004FAA50 {
 	D8(a) D8(b) D4(c) virtual void d0(); virtual void d1(); virtual void d2();
 	virtual void V23(unsigned a);
-	char pad[0xa3c - 4];
+	char pad_0x4[0xa3c - 4];
 	char flag;
 	bool F();
 };

@@ -5,7 +5,7 @@ struct cSC4Effect_006B99F0 {
     bool IsFinished();   // 0x6bae30
 };
 struct cSC4EffectList_006B99F0 {
-    char pad[0x30];
+    char pad_0xad[0x30];
     std::list<cSC4Effect_006B99F0*> effects;
     void RemoveEffect_006B99F0(cSC4Effect_006B99F0* e, bool destroy); // 0x6b9600
     void Update(int dt);

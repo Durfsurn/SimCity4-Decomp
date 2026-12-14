@@ -7,8 +7,8 @@ extern char *DAT_00b4c6d0;
 extern int *DAT_00b4c6d4;
 extern int *DAT_00b4c6d8;
 struct G124_007521C0 {
-    char pad[0x98];
-    int row0; char pad1[4]; int row1;
+    char pad_0xad[0x98];
+    int row0; char pad_0xad1[4]; int row1;
     bool Draw(G124T_007521C0 *t);
 };
 #pragma code_seg(".text$007521C0")

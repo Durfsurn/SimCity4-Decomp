@@ -1,8 +1,8 @@
 struct C68B960_0068B960 { unsigned a; int b; };
 struct S68B960_0068B960 {
-  char pad[8];
+  char pad_0xad[8];
   unsigned v8;
-  char pad2[8];
+  char pad_0xad2[8];
   C68B960_0068B960 *c;
   void F();
 };

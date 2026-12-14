@@ -18,8 +18,8 @@ extern G144D_00777760 *DAT_00b43ccc;
 struct G144Q_00777760 { void Clear(int a, int b); };
 struct G144W_00777760 { void Reset(); };
 struct G144_00777760 {
-    char p0[0xc]; G144R_00777760 *r0c; char p1[0x18-0x10]; G144R_00777760 *r18; G144R_00777760 *r1c; G144Q_00777760 q20; int f24; char p2[0x98-0x28];
-    G144R_00777760 *r98; char p3[0xa0-0x9c]; G144W_00777760 w; char p4[0xb8-0xa1]; char on;
+    char pad_u1[0xc]; G144R_00777760 *r0c; char pad_0x10[0x18-0x10]; G144R_00777760 *r18; G144R_00777760 *r1c; G144Q_00777760 q20; int f24; char pad_0x28[0x98-0x28];
+    G144R_00777760 *r98; char pad_0x9c[0xa0-0x9c]; G144W_00777760 w; char pad_0xa1[0xb8-0xa1]; char on;
     void F();
 };
 #pragma code_seg(".text$00777760")

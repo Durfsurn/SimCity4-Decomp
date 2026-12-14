@@ -65,14 +65,14 @@ struct cRZSysServPtr_54B0_007754B0 {
     ~cRZSysServPtr_54B0_007754B0();
     cIGZLanguageManager_54B0_007754B0 *operator->() const { return p; }
 };
-struct Sim_54B0_007754B0 { char pad[0x18]; char name[0x30 - 0x18]; };
+struct Sim_54B0_007754B0 { char pad_0xad[0x18]; char name[0x30 - 0x18]; };
 struct cSC4PickSimWinProc_007754B0 {
-    char pad[0x13];
+    char pad_0xad[0x13];
     int *order;
-    char pad2[0x3c - 0x18];
+    char pad_0x18[0x3c - 0x18];
     int setup;
     int count;
-    char pad3[0x50 - 0x44];
+    char pad_0x44[0x50 - 0x44];
     Sim_54B0_007754B0 *sims;
     void SetupPickSims_007754B0(int);
     void SortByName(bool ascending);

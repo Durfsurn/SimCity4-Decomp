@@ -7,7 +7,7 @@ struct G164V_005EBF80 { unsigned *b; unsigned *e;
 struct G164O_005EBF80 {
     virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9();
     virtual bool IsOn();
-    char pad[0xc]; G164V_005EBF80 ids; int padx; G164Sv_005EBF80 *sv; char pad2[0x0c]; unsigned char flags;
+    char pad_0xad[0xc]; G164V_005EBF80 ids; int padx; G164Sv_005EBF80 *sv; char pad_0xad2[0x0c]; unsigned char flags;
     void DoOverlay();
 };
 #pragma code_seg(".text$005EBF80")

@@ -2,7 +2,7 @@
 extern char vt_aa962c_6483c0[], vt_aa1f38_6483c0[], vt_aa9578_6483c0[], vt_aa955c_6483c0[], vt_aa94f8_6483c0[], vt_aa94e0_6483c0[], vt_aa94d0_6483c0[], vt_aa94cc_6483c0[], vt_aa9480_6483c0[];
 struct UOcc_6483c0 { UOcc_6483c0* Ctor(int md); };
 struct C_6483c0 : UOcc_6483c0 {
-    void* v0; void* v4; void* v8; char pc[0x10]; void* v1c; char p20[0x14]; void* v34; void* v38; int* vbptr;
+    void* v0; void* v4; void* v8; char pad_u1[0x10]; void* v1c; char pad_0x20[0x14]; void* v34; void* v38; int* vbptr;
     C_6483c0* Ctor(int md);
 };
 #pragma code_seg(".text$006483C0")

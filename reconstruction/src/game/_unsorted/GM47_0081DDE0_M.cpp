@@ -1,5 +1,5 @@
 void *__cdecl FUN_0090cf54(unsigned);
-struct G47V_0081DDE0 { void Ctor_81db10(void *a); char p[0x34 - 8]; };
+struct G47V_0081DDE0 { void Ctor_81db10(void *a); char pad_0x8[0x34 - 8]; };
 struct G47N_0081DDE0 { G47N_0081DDE0 *next; G47N_0081DDE0 *prev; G47V_0081DDE0 v; };
 struct G47_0081DDE0 { G47N_0081DDE0 *head; void F(void *a); };
 #pragma code_seg(".text$0081DDE0")

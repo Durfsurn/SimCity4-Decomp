@@ -16,10 +16,10 @@ struct G163_C_004CAA60 {
 };
 extern G163_M_004CAA60 *DAT_00b43d08;
 struct G163_Q_004CAA60 {
-    char pad[0x2c];
+    char pad_0xad[0x2c];
     G163_C_004CAA60 *lot;
     int rect[4];
-    char pad2[0x98 - 0x40];
+    char pad_0x40[0x98 - 0x40];
     int mode;
     void Show(int *r);
     bool Get();

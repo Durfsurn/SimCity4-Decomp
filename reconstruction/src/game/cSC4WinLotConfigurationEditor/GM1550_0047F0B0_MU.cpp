@@ -28,9 +28,9 @@ struct W388s_0047F0B0 {
     virtual void GetName_0047F0B0(RZ388s_0047F0B0 *r);
     D16_0047F0B0(e) D1_0047F0B0(f)
     virtual void Refresh_0047F0B0();
-    char pad[0x128];
+    char pad_0xad[0x128];
     char flag;
-    char pad2[0x190 - 0x12d];
+    char pad_0x12d[0x190 - 0x12d];
     Src388s_0047F0B0 *src;
     void SetTitle();
 };

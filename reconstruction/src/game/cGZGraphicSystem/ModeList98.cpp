@@ -1,6 +1,6 @@
 // 0x98E1F0 / 0x98E290: mode-list search and "fit to a supported mode" (names inferred)
 struct f98Key { int a, b; unsigned c; };
-struct f98Desc { int pad0; int a, b; unsigned c; int pad[4]; unsigned char flag; char pad2[3]; int pad3[4]; };
+struct f98Desc { int pad0; int a, b; unsigned c; int pad[4]; unsigned char flag; char pad_0xad2[3]; int pad3[4]; };
 template<int N> struct f98Fill { virtual void f() = 0; };
 struct f98List
 {
@@ -23,7 +23,7 @@ public:
 	virtual f98List *Lookup(const f98Key *k) = 0;   // 0x18
 	char pad[0x7c - 4];
 	f98List *list;   // +0x7c
-	char pad2[0x82 - 0x80];
+	char pad_0x80[0x82 - 0x80];
 	unsigned char flag;   // +0x82
 	bool Has(const f98Key *k, const f98Key *sel);
 	bool Fit(f98Key *k, const f98Key *sel);

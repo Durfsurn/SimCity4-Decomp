@@ -6,7 +6,7 @@ struct Dev_0082B460 {
   virtual void V84(int a, int b);
   V4_0082B460(k) virtual void l0_0082B460(); virtual void l1_0082B460(); virtual void Va0();
 };
-struct S { char p[0x10]; Dev_0082B460 *d; };
+struct S { char pad_u1[0x10]; Dev_0082B460 *d; };
 unsigned __fastcall FUN_0082abf0_0082B460(S *s, int x, unsigned c);
 #pragma code_seg(".text$0082B460")
 void __fastcall FUN_0082b460_0082B460(S *s, int x, int a, int b, unsigned c)

@@ -428,11 +428,11 @@ struct TC_0051ca60_5 { int FUN_0051ca60(int,int,int,int,int); };
 struct PtA { virtual void s0(); virtual void AddRef(); };
 struct GA { virtual void s0(); virtual void Lock(); virtual void Unlock(); virtual void s3(); virtual void s4(); virtual void s5(); virtual PtA *s6(int, int, int); };
 extern GA *gA_b43d08;
-struct ItemA { char p[0xc]; bool dirty; char p1; short x; short z; char p2[0x20 - 0x12]; PtA *obj; };
+struct ItemA { char pad_u1[0xc]; bool dirty; char p1; short x; short z; char pad_0x12[0x20 - 0x12]; PtA *obj; };
 struct LNA { LNA *next; LNA *prev; ItemA *val; };
 struct TTA {};
 typedef std::vector<PtA *> VecA;
-struct CA { char p[0x44]; LNA *hdr; void GetAll(VecA *out); };
+struct CA { char pad_u2[0x44]; LNA *hdr; void GetAll(VecA *out); };
 #pragma code_seg(".text$006EA2F0")
 void CA::GetAll(VecA *out)
 {

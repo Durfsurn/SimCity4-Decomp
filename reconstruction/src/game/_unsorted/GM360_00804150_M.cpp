@@ -1,5 +1,5 @@
 struct R804150_00804150 { virtual void v0(); virtual void AddRef(); virtual void Release(); void Fin(void *t); };
-struct O804150_00804150 { char pad[8]; R804150_00804150 r; int f; O804150_00804150 *Ctor(int a); };
+struct O804150_00804150 { char pad_0xad[8]; R804150_00804150 r; int f; O804150_00804150 *Ctor(int a); };
 void *__cdecl A804150(unsigned);
 struct T804150_00804150 {
     virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3();

@@ -97,7 +97,7 @@ protected:
 struct cSC4Named_00691B50 { virtual void v0_00691B50(); virtual void v1_00691B50(); virtual void v2_00691B50(); virtual void v3(); virtual void GetName(cIGZString& out); };
 typedef std::map<uint32_t, cSC4Named_00691B50*> NamedMap_00691B50;
 struct Owner_00691B50 {
-    char pad[0x54];
+    char pad_0xad[0x54];
     NamedMap_00691B50 items;
     cSC4Named_00691B50* Find(cIGZString* name);
 };

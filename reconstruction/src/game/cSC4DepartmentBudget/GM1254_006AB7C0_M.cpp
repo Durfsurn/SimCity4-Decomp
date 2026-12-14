@@ -7,9 +7,9 @@ struct gm1254_RP6AB { gm1254_R6AB *p; ~gm1254_RP6AB() { if (p) p->Release(); } }
 struct gm1254_I0_6AB { virtual void x0(); };
 struct gm1254_I1_6AB { virtual void x1(); };
 struct gm1254_S6AB : gm1254_I0_6AB, gm1254_I1_6AB {
-    char pad8[4];
+    char pad_0xad8[4];
     gm1254_Str6AB sc;
-    char pad1c[0x60 - 0x1c];
+    char pad_0x1c[0x60 - 0x1c];
     gm1254_RP6AB p60;
     void x0();
     void x1();

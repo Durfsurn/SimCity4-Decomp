@@ -273,7 +273,7 @@ extern undefined PTR_PTR_00aa2478_005D5360;
 
 
 #pragma code_seg(".text$005D5360")
-struct S_5D5360_005D5360 { char pad[0x5c]; int a[5]; char pad2[0x1f8 - 0x70]; int b[5]; void Set(const int *pa, const int *pb); };
+struct S_5D5360_005D5360 { char pad_0xad[0x5c]; int a[5]; char pad_0x70[0x1f8 - 0x70]; int b[5]; void Set(const int *pa, const int *pb); };
 void S_5D5360_005D5360::Set(const int *pa, const int *pb)
 {
     for (int i = 0; i < 5; i++)

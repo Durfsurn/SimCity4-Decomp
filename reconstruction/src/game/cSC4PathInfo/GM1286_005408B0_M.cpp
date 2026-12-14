@@ -34,7 +34,7 @@ struct cSC4PathInfo {
     PIV(20) PIV(21) PIV(22) PIV(23) PIV(24) PIV(25) PIV(26) PIV(27) PIV(28) PIV(29)
     PIV(30) PIV(31) PIV(32) PIV(33) PIV(34) PIV(35) PIV(36) PIV(37) PIV(38) PIV(39) PIV(40)
     int vp04;               // +0x04 secondary vptr (base at +4, ctor FUN_00975633)
-    char pad08[0x14];       // +0x08
+    char pad_0xad08[0x14];       // +0x08
     PISet set;              // +0x1c hash set (b +0x20, e +0x24, cap +0x28, n +0x2c)
     unsigned char f30;      // +0x30 flag
     unsigned char f31[8];   // +0x31 .. +0x38 (two unaligned dwords; copy loop of 8)

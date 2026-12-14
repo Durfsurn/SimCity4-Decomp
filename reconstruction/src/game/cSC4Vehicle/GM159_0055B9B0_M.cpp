@@ -1,5 +1,5 @@
 struct G159_Sub_0055B9B0 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual bool A14(); };
-struct G159_Sv_0055B9B0 { virtual void q0(); virtual void q1(); virtual void q2(); virtual void q3(); virtual void q4(); virtual void q5(); virtual void q6(); virtual void q7(); virtual void q8();  virtual bool A24(); };
+struct G159_Sv_0055B9B0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20();  virtual bool A24(); };
 extern G159_Sv_0055B9B0* DAT_00b43ddc;
 extern unsigned char DAT_00b0a0a8;
 extern char DAT_00b2296c;

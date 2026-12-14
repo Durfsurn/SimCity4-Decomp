@@ -1,9 +1,9 @@
 struct G134M_00607ED0 {
     virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3();
     virtual unsigned GetType();
-    virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9();
+    virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24();
     virtual unsigned S28();
-    virtual void v11(); virtual void v12(); virtual void v13();
+    virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34();
     virtual unsigned S38();
 };
 struct G134C_00607ED0 {

@@ -24,29 +24,29 @@ struct LNode_004D9430 { LNode_004D9430 *next; LNode_004D9430 *prev; char data[0x
 struct List_004D9430 { LNode_004D9430 *head_004D9430; List_004D9430() : head_004D9430(0) { LNode_004D9430 *n = (LNode_004D9430 *)operator_new_004D9430(0x1c); n->next = n; n->prev = n; head_004D9430 = n; } };
 struct G224J_P_004D9430 : cBase5FB_004D9430, Msgr_004D9430 {
     int a;
-    char pad3[0x58 - 0x30];
+    char pad_0x30[0x58 - 0x30];
     int cnt_004D9430;
     int f5c_004D9430;
     int f60_004D9430;
     bool on;
     bool f65_004D9430;
-    char pad4[0x70 - 0x66];
+    char pad_0x66[0x70 - 0x66];
     int f70_004D9430;
-    char pad5[0x84 - 0x74];
+    char pad_0x74[0x84 - 0x74];
     struct S84_004D9430 {
         int f84_004D9430;
         bool f88_004D9430;
         float f8c_004D9430;
         float f90_004D9430;
         int f94_004D9430;
-        char pad6[0xa8 - 0x98];
+        char pad_0x98[0xa8 - 0x98];
         float fa8_004D9430;
         S84_004D9430() : f84_004D9430(-1), f88_004D9430(true), f8c_004D9430(1.0f), f90_004D9430(1.0f), f94_004D9430(3), fa8_004D9430(100.0f) {}
     } s84_004D9430;
     bool fac_004D9430;
-    char pad7[0xb4 - 0xad];
+    char pad_0xad[0xb4 - 0xad];
     bool fb4_004D9430;
-    char pad8[0xc0-0xb5];
+    char pad_0xb5[0xc0-0xb5];
     cSpinTimer t1;
     bool fd8_004D9430;
     float fdc_004D9430, fe0_004D9430, fe4_004D9430;

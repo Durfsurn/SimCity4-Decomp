@@ -4,7 +4,7 @@ struct FV { float *b, *e, *c; void Erase(float *, float *); void Ins(float *, co
   void push_back(const float &x) { if (e != c) { if (e) { *e = x; } e++; } else { Ins(e, &x, &x, 1, 1); } } };
 struct VU { unsigned *first, *last; };
 struct Src { char *base; };
-struct Obj { char p0[0x360]; int flags; char p1[0x37c - 0x364]; FV v; char p2[0x3b0 - 0x388]; float f3b0; };
+struct Obj { char pad_u1[0x360]; int flags; char pad_0x364[0x37c - 0x364]; FV v; char pad_0x388[0x3b0 - 0x388]; float f3b0; };
 extern VU DAT_00b22d2c;
 extern char DAT_00aa0228[], DAT_00aa0230[], DAT_00aa000c[], DAT_00b024f4[];
 int __cdecl FUN_0067a660(VU *, Src *, int);

@@ -1,7 +1,7 @@
-struct G25O { char pad[0x76]; char f76; char p77; int f78; };
+struct G25O { char pad_0xad[0x76]; char f76; char p77; int f78; };
 struct G25N { G25N *next, *prev; G25O *a, *b; };
 void __cdecl G25Free_005BB9E0(void *);
-struct G25T { char pad[0xc]; G25N *head; void F5BB6A0(G25O *); void F(G25O *o); };
+struct G25T { char pad_0xad[0xc]; G25N *head; void F5BB6A0(G25O *); void F(G25O *o); };
 #pragma code_seg(".text$005BB9E0")
 void G25T::F(G25O *o)
 {

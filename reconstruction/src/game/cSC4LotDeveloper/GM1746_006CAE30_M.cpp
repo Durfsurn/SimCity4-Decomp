@@ -276,9 +276,9 @@ struct VB6CAE30 { virtual unsigned char s0(); virtual unsigned char s1(); virtua
 struct Arg6CAE30 { int* p; int x; };
 struct S2c6CAE30 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual void a5(); virtual void a6(); virtual void a7(); virtual void a8(); virtual void a9(); virtual void a10(); virtual char Test(int* a, int b); };
 struct LD_6CAE30 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     int* p18;
-    char pad2[0x2c - 0x1c];
+    char pad_0x1c[0x2c - 0x1c];
     S2c6CAE30* p2c;
     void F98c0(int* occ, int a, unsigned int b);
     char F9780(int* occ, unsigned int a);

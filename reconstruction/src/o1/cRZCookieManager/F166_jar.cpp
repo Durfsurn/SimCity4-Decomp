@@ -143,7 +143,7 @@ struct cIfA
 	virtual void v11();
 	virtual bool v12(int a);
 };
-struct cObjB { char pad[0xe8]; cObjB(); void F819650(cRZString *s); void F8196B0(cRZString *s); void F81cc10(int a); virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); void F817a40(int a); };   // 0x00817A40
+struct cObjB { char pad_0xad[0xe8]; cObjB(); void F819650(cRZString *s); void F8196B0(cRZString *s); void F81cc10(int a); virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); void F817a40(int a); };   // 0x00817A40
 struct cObjC { void F813C50(cRZString *s); void F8120b0(int a); void F81cc10(int a); };   // 0x008120B0
 struct cObjD { void F45e110(); };        // 0x0045E110
 
@@ -191,15 +191,15 @@ public:
 
 	uint32_t pad4[0x20 / 4 - 1];  // +4 .. +0x1f
 	bool flag20;
-	char pad21[0x2c - 0x21];
+	char pad_0x21[0x2c - 0x21];
 	cRZCriticalSection cs2c;
 	cIfA *m34;
-	char pad38[0x3c - 0x38];
+	char pad_0x38[0x3c - 0x38];
 	std::list<sElem> l3c;
 	std::list<sElem> l40;
 	bool b44;
 	bool b45;
-	char pad46[0x48 - 0x46];
+	char pad_0x46[0x48 - 0x46];
 	cIfA *m48;
 	cObjB *m4c;
 	cObjC *m50;
@@ -247,7 +247,7 @@ public:
 };
 
 struct sR3 { int a, b, c; };
-struct cObjQ { char pad[0x1c]; int f1c; bool F819170(int id, std::string *s, unsigned idx); };   // 0x00819170
+struct cObjQ { char pad_0xad[0x1c]; int f1c; bool F819170(int id, std::string *s, unsigned idx); };   // 0x00819170
 struct cIfB
 {
 	virtual void w0(); virtual void w1(); virtual void w2(); virtual void w3(); virtual void w4(); virtual void w5();
@@ -270,9 +270,9 @@ struct cEPrimary
 	virtual void v15(cIGZMessageServer2 *srv, sElem *e);     // 0x008F6A9A
 	virtual void v16(cIGZMessageServer2 *srv, void *a, void *b);   // 0x008F6B15
 };
-struct cObjC2 { char pad[0x48]; cObjC2(); int F817600(cRZString *s, int a, int b); virtual void c0(); virtual void c1(); virtual void c2(); void F8120b0(int a); };
-struct cNetCacheX { cNetCacheX(); virtual void c0(); virtual void c1(); virtual void c2(); virtual void c3(); virtual void c4(); char pad[0x58]; };   // 0x008FD389
-struct cJarX { cJarX(); virtual void c0(); virtual void c1(); virtual void c2(); virtual void c3(); virtual void c4(); virtual void c5(); virtual void c6(); virtual void c7(); virtual void c8(); virtual void c9(std::string *s, void *p); char pad[0x38]; };   // 0x008F9BAD
+struct cObjC2 { char pad_0xad[0x48]; cObjC2(); int F817600(cRZString *s, int a, int b); virtual void c0(); virtual void c1(); virtual void c2(); void F8120b0(int a); };
+struct cNetCacheX { cNetCacheX(); virtual void c0(); virtual void c1(); virtual void c2(); virtual void c3(); virtual void c4(); char pad_0xad[0x58]; };   // 0x008FD389
+struct cJarX { cJarX(); virtual void c0(); virtual void c1(); virtual void c2(); virtual void c3(); virtual void c4(); virtual void c5(); virtual void c6(); virtual void c7(); virtual void c8(); virtual void c9(std::string *s, void *p); char pad_0xad[0x38]; };   // 0x008F9BAD
 struct sCtorCS { void C(); };   // 0x00930B91
 struct sCtorL { void C(const void *a); };   // 0x008F6D78
 struct sCtorL2 { void C(const void *a); };   // 0x0093F7EB
@@ -290,7 +290,7 @@ public:
 	virtual bool v10(cObjQ *o);
 	virtual bool v9(cObjP *o, int *out);
 	virtual int v6(cURL *url, int a, int b, int c);
-	char pad0c[0x2c - 0xc];
+	char pad_0xc[0x2c - 0xc];
 	int cnt;
 	cRZCriticalSection cs;
 	cIfB *m38;
@@ -298,7 +298,7 @@ public:
 	std::list<sElem> l3c;
 	std::list<sElem> l40;
 	bool b48, b49;
-	char pad4a[2];
+	char pad_0xad4a[2];
 	cNetCacheX *m4c;
 	cObjB *m50;
 	cObjC2 *m54;
@@ -336,9 +336,9 @@ struct sJarRec
 {
 	std::string name;
 	std::vector<sAttr> v;
-	char pad2[0x4c - 0x18];
+	char pad_0x18[0x4c - 0x18];
 	unsigned expiry;
-	char pad3[0x94 - 0x50];
+	char pad_0x50[0x94 - 0x50];
 };
 struct sPackIn { char x; };
 extern "C" long __cdecl time(long *t);
@@ -353,7 +353,7 @@ public:
 	virtual void Expire();     // slot 17 (+0x44)
 	char pad4[0xc - 4];
 	bool binary;               // +0xc
-	char pad0d[0x14 - 0xd];
+	char pad_0xd[0x14 - 0xd];
 	cRZCriticalSection cs;     // +0x14
 	std::vector<sJarRec> items;   // +0x1c
 	cRZString path;            // +0x28

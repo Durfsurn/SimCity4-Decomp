@@ -12,16 +12,16 @@ struct G129_O_00454B20_00454B20 : G129_X_00454B20_00454B20 {
 };
 struct G129_R_00454B20_00454B20 {
     virtual void v0_00454B20();
-    virtual void v1_00454B20(); virtual void v2_00454B20(); virtual void v3(); virtual void v4(); virtual void v5_00454B20(); virtual void v6_00454B20(); virtual void v7_00454B20();
-    virtual void v8_00454B20(); virtual void v9_00454B20(); virtual void v10_00454B20(); virtual void v11_00454B20(); virtual void v12_00454B20(); virtual void v13_00454B20(); virtual void v14_00454B20();
-    virtual void v15_00454B20(); virtual void v16_00454B20(); virtual void v17_00454B20(); virtual void v18_00454B20(); virtual void v19_00454B20(); virtual void v20_00454B20(); virtual void v21_00454B20();
-    virtual void v22_00454B20(); virtual void v23_00454B20(); virtual void v24_00454B20(); virtual void v25_00454B20(); virtual void v26_00454B20(); virtual void v27_00454B20();
-    virtual void S28(G129_X_00454B20_00454B20* x);
+    virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c();
+    virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38();
+    virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44(); virtual void vfn_0x48(); virtual void vfn_0x4c(); virtual void vfn_0x50(); virtual void vfn_0x54();
+    virtual void vfn_0x58(); virtual void vfn_0x5c(); virtual void vfn_0x60(); virtual void vfn_0x64(); virtual void vfn_0x68(); virtual void vfn_0x6c();
+    virtual void vfn_0x70(G129_X_00454B20_00454B20* x);
 };
 extern G129_R_00454B20_00454B20* DAT_00b43ca8_00454B20;
 void* __cdecl G129_Alloc_005E55E0_00454B20(unsigned n);
 struct G129_C_00454B20_00454B20 {
-    char pad[0x654];
+    char pad_0xad[0x654];
     G129_X_00454B20_00454B20* seg;
     void F(int a1);
 };
@@ -38,7 +38,7 @@ void G129_C_00454B20_00454B20::F(int a1)
     {
         seg = x;
         x->AddRef();
-        DAT_00b43ca8_00454B20->S28(x);
+        DAT_00b43ca8_00454B20->vfn_0x70(x);
     }
     else
         x->V5();

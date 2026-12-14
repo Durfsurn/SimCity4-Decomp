@@ -210,14 +210,14 @@ __forceinline Vec3_0053B4E0 operator*(const Mat3_0053B4E0& m, const Vec3_0053B4E
 struct cTransform_0053B4E0 {
     unsigned char ver;
     unsigned char flags;
-    char pad[2];
+    char pad_0xad[2];
     Mat3_0053B4E0 rot;
     Vec3_0053B4E0 trans;
     float pad2;
     __forceinline void SetTranslation(const Vec3_0053B4E0& v) { trans = v; flags |= 1; ver++; }
 };
-struct cPhysObj_0053B4E0 { char pad[0x18]; Vec3_0053B4E0 vel; cTransform_0053B4E0 t1; cTransform_0053B4E0 t2; };
-struct cPhysState_0053B4E0 { char pad[0x94]; cPhysObj_0053B4E0* obj; };
+struct cPhysObj_0053B4E0 { char pad_0xad[0x18]; Vec3_0053B4E0 vel; cTransform_0053B4E0 t1; cTransform_0053B4E0 t2; };
+struct cPhysState_0053B4E0 { char pad_0xad[0x94]; cPhysObj_0053B4E0* obj; };
 extern Vec3_0053B4E0 g_b09b40_0053B4E0;
 __forceinline bool IsNaN__0053B4E0(float f)
 {
@@ -231,13 +231,13 @@ struct cSC4Helicopter_0053B4E0 {
     virtual int GetState_0053B4E0();
     V4 V4 V4 V1 V1 V1
     virtual void v75_0053B4E0(cTransform_0053B4E0* t);
-    char pad0[0x3c];
+    char pad_0xad0[0x3c];
     Vec3_0053B4E0 m_40;
-    char pad1[0xc];
+    char pad_0xad1[0xc];
     Vec3_0053B4E0 m_58;
     char pad2[0x18c];
     Vec3_0053B4E0 m_1f0;
-    char pad3[0x58];
+    char pad_0xad3[0x58];
     cPhysState_0053B4E0* m_254;
     void* m_258;
     bool m_25c;

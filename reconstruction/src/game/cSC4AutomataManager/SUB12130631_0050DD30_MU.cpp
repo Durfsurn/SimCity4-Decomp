@@ -9,7 +9,7 @@ void* FUN_005e55e0_0050DD30(unsigned n);
 struct StrArg_0050DD30 { V4 V1 virtual char* c_str(); };
 struct CmdLine_0050DD30 {
     V16 virtual StrArg_0050DD30* Arg(int i);
-    char pad[0x38];
+    char pad_0xad[0x38];
     CmdLine_0050DD30(char* s);
     ~CmdLine_0050DD30();
     int argc();
@@ -18,7 +18,7 @@ struct Cmd_0050DD30 { int group; int id; StrArg_0050DD30* text; };
 struct PathView_0050DD30 {
     V1 virtual void AddRef();
     virtual void Release();
-    char pad[0x14];
+    char pad_0xad[0x14];
     int mode;
     PathView_0050DD30();
     static void* operator new(unsigned n) { return FUN_005e55e0_0050DD30(n); }

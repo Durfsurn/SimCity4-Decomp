@@ -196,7 +196,7 @@ void FUN_0078c590_004E1060();
 struct App_004E1060 {
     V4 V4 V1 V1 virtual Win* s10_004E1060(); V16 V16 V4 V4 V4 virtual void s55_004E1060(int, int, int, int);
     V4 V4 virtual void s64_004E1060(int); V1 V1 V1 virtual void s68_004E1060(int, int); V4 V1 virtual void s74_004E1060(Str_004E1060*);
-    char p4[0xd4]; int d8; char pdc[8]; Bus_004E1060* e4; int e8; char pec[0xc]; int f8; int pfc; Tmr_004E1060 t100;
+    char pad_u1[0xd4]; int d8; char pad_0xdc[8]; Bus_004E1060* e4; int e8; char pad_0xec[0xc]; int f8; int pfc; Tmr_004E1060 t100;
     char get_init_flag_004E1060(); void GZInit_004E1060(); char Intro_004E1060(); char Splash_004E1060(); char Init();
 };
 #pragma code_seg(".text$004E1060")

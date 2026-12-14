@@ -258,7 +258,7 @@ extern undefined PTR_PTR_00a81174;
 extern undefined PTR_PTR_00a881c0;
 
 struct I75O { virtual void a0(); virtual void a1(); virtual void Release(); virtual void a3(); virtual void a4(); virtual void a5(); virtual void a6(); virtual int Props(); };
-struct I75M { virtual void a0(); virtual void a1(); virtual void a2(); virtual bool Find(int *key, unsigned int id, I75O **out, int, int); };
+struct I75M { virtual void a0(); virtual void a1(); virtual void vfn_0x8(); virtual bool Find(int *key, unsigned int id, I75O **out, int, int); };
 #pragma code_seg(".text$0075DCE0")
 void  FUN_0075dce0()
 {

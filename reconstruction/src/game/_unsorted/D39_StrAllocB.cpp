@@ -96,7 +96,7 @@ void F676DA0();
 struct d23FontDtor
 {
 	void *vt;
-	char pad4[0x8];
+	char pad_0xad4[0x8];
 	char s0c[0x14];                               // std::string at +0x0C
 	char s20[0x38];                               // std::string at +0x20
 	int f5c_;
@@ -122,7 +122,7 @@ struct d23Shaper
 {
 	char pad[0x90];
 	char vecs[6][12];                             // +0x90: six (begin, end, cap) vectors
-	char pad2[0x1c];
+	char pad_0xad2[0x1c];
 	int mode;                                     // +0x7c is inside pad; see F() use below
 	bool Check(char *a, int n);                   // 0x896425 (thiscall)
 	int Fill(char *a, int n, char *vec);          // 0x899A15 (thiscall)

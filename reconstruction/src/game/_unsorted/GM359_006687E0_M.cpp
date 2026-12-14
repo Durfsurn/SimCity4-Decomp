@@ -8,10 +8,10 @@ struct Lst_006687E0 { Node_006687E0 *head; void D_00473EC0(); };
 struct Sub20_006687E0 { int vp; void D_0090D964(); };
 struct S_006687E0 {
     int v0, v1;
-    char p0[0x1c - 8];
+    char pad_0x8[0x1c - 8];
     int v7;
     Sub20_006687E0 s20;
-    char p1[0x28 - 0x24];
+    char pad_0x24[0x28 - 0x24];
     int v10;
     Lst_006687E0 l2c;
     Tree30_006687E0 t30;

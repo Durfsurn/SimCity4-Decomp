@@ -77,8 +77,8 @@ struct TripNode { unsigned key; TripNode *prev; float cost; float est; char inQ,
 struct TripMap { TripNode *GetNode(unsigned key); };
 struct TripPQ { void UpdateNode(TripNode *n); void Push(TripNode *n); };
 struct cSC4PathFinder {
-    char pad[0x14]; float hscale; char p1[0x70 - 0x18]; unsigned char flags; char p2[0xc8 - 0x71];
-    unsigned counts[9]; unsigned char blocked; char p3[0x114 - 0xed]; TripPQ pq; char p4[0x128 - 0x115]; TripMap map;
+    char pad_0xad[0x14]; float hscale; char pad_0x18[0x70 - 0x18]; unsigned char flags; char pad_0x71[0xc8 - 0x71];
+    unsigned counts[9]; unsigned char blocked; char pad_0xed[0x114 - 0xed]; TripPQ pq; char pad_0x115[0x128 - 0x115]; TripMap map;
     float Heuristic(unsigned a, unsigned b);
     void AddTripNode(unsigned a1, unsigned a2, unsigned char a3, unsigned char dir, float c, TripNode *prev, float limit, char flag);
 };

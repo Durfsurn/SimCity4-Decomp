@@ -46,7 +46,7 @@ struct City { V16 V4 V1 virtual void Conns(PList*); };
 struct Region { V16 V4 virtual void Cities(PList*, int); };
 extern Region* DAT_00b43d8c;
 char __cdecl FUN_006ceba0(City*, int, int, int*, int*);
-struct Entry { int id; int a; int b; char flag; char pad[3]; };
+struct Entry { int id; int a; int b; char flag; char pad_0xad[3]; };
 __forceinline const u32& max_(const u32& a, const u32& b) { return a < b ? b : a; }
 struct cSelf {
     char p[0x94];

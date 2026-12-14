@@ -14,8 +14,8 @@ struct ALS {
 struct HM { uint* Get(const uint*); };
 bool __cdecl FUN_005d9730(IStream*, uint, void*, int);
 struct View3D {
-    char p00[0xf0]; int mf0, mf4, mf8; char pfc[0x154 - 0xfc]; int m154; char p158[0x408 - 0x158];
-    bool m408; char p409[0x428 - 0x409]; HM m428;
+    char pad_0x0[0xf0]; int mf0, mf4, mf8; char pad_0xfc[0x154 - 0xfc]; int m154; char pad_0x158[0x408 - 0x158];
+    bool m408; char pad_0x409[0x428 - 0x409]; HM m428;
     void DoLoad(void*);
 };
 #pragma code_seg(".text$007EBFA0")

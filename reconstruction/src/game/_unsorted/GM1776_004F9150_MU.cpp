@@ -34,7 +34,7 @@ struct AR_9150_004F9150 {
 struct N_9150_004F9150;
 typedef std::list<N_9150_004F9150 *, GAl_9150_004F9150<N_9150_004F9150 *> > L_9150_004F9150;
 struct N_9150_004F9150 {
-    char pad[0xc]; AR_9150_004F9150 m0c; AR_9150_004F9150 m10; char pad2[0x4c - 0x14];
+    char pad_0xad[0xc]; AR_9150_004F9150 m0c; AR_9150_004F9150 m10; char pad_0x14[0x4c - 0x14];
     L_9150_004F9150 lst; N_9150_004F9150 *m50;
     void F_004F9050();
     void F_004F9150();

@@ -118,12 +118,12 @@ struct G165_Obj_00703080_00703080 {
 };
 struct G165_Nd_00703080_00703080 {
     W_prmw_00703080<int> color; G165_Nd_00703080_00703080 *parent, *left, *right;
-    int k; W_prmw_00703080<unsigned char> flag; char pad[3];
+    int k; W_prmw_00703080<unsigned char> flag; char pad_0xad[3];
     G165_Obj_00703080_00703080 obj;
 };
 struct G165_Tr_00703080_00703080 { G165_Nd_00703080_00703080 *head; int a, b; };
 struct G165_S_00703080_00703080 {
-    char pad[0x114];
+    char pad_0xad[0x114];
     G165_Tr_00703080_00703080 t[11];
     bool GetEnabled(unsigned a);
 };

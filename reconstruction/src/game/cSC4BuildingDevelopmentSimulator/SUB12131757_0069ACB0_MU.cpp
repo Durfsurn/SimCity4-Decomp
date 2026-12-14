@@ -23,7 +23,7 @@ struct M2753_0069ACB0 { unsigned char& At(const unsigned* k); };
 struct HN753_0069ACB0 { char p[0x14]; int v; };
 struct H753_0069ACB0 { HN753_0069ACB0* Find(const Key753_0069ACB0* k); Pair753_0069ACB0* Ins(const Pair753_0069ACB0* p); };
 struct Sim753_0069ACB0 {
-    unsigned p0; char ok; char p5[0x37]; char a3c[4]; Node753_0069ACB0* lst; M2753_0069ACB0 m2; char p45[0xb]; M1753_0069ACB0 m1; char p51[0x13]; char a64[0x2c]; H753_0069ACB0 h; char p91[0x40]; char d1; char d2; char d3;
+    unsigned p0; char ok; char pad_u1[0x37]; char a3c[4]; Node753_0069ACB0* lst; M2753_0069ACB0 m2; char pad_0x45[0xb]; M1753_0069ACB0 m1; char pad_0x51[0x13]; char a64[0x2c]; H753_0069ACB0 h; char pad_0x91[0x40]; char d1; char d2; char d3;
     char Read(Str753_0069ACB0* s);
 };
 extern Alloc753_0069ACB0* g_b207e4_0069ACB0;

@@ -228,10 +228,10 @@ extern undefined PTR_FUN_00aa7ad0;
 extern undefined PTR_PTR_00a80784;
 extern undefined PTR_PTR_00a81174;
 
-struct S60D { virtual int s0(); virtual int s1(); virtual int s2(); virtual int s3(); virtual int s4(); virtual int s5(); virtual int s6(); virtual int s7(); virtual int s8(); virtual int s9(); virtual int s10(); virtual int s11(); virtual int s12(); virtual int s13(); virtual int s14(); virtual int s15(); virtual int s16(); virtual int s17(); virtual int s18(); virtual int s19(); virtual int s20(); virtual int s21(); virtual int s22(); virtual int s23(); virtual int s24(); virtual int s25();
- virtual int s26(); virtual int s27(); virtual int s28(); virtual int s29(); virtual int s30(); virtual int s31(); virtual int s32(); virtual int s33(); virtual int s34(); virtual int s35(); virtual int s36(); virtual int s37(); virtual int s38(); virtual int s39(); virtual int s40(); virtual int s41(); virtual int s42(); virtual int s43(); virtual int s44(); virtual int s45(); virtual int s46(); virtual int s47(); virtual int s48(); virtual int s49(); virtual int s50();
- virtual int s51(); virtual int s52(); virtual int s53(); virtual int s54(); virtual int s55(); virtual int s56(); virtual int s57(); virtual int s58(); virtual int s59(); virtual int s60(); virtual int s61(); virtual int s62(); virtual int s63(); virtual int s64(); virtual int s65(); virtual int s66(); virtual int s67(); virtual int s68(); virtual int s69(); virtual int s70(); virtual int s71(); virtual int s72(); virtual int s73(); virtual int s74(); virtual int s75();
- virtual int s76(); virtual int s77(); virtual int s78(); virtual int s79(); virtual int s80(); virtual int s81(); virtual int s82(); virtual int s83(); virtual int s84(); virtual int s85(); virtual int s86(); virtual int s87(); virtual int s88(); virtual int s89(); virtual int s90(); virtual int s91(); virtual int s92(); virtual int s93(); virtual int s94(); };
+struct S60D { virtual int vfn_0x0(); virtual int vfn_0x4(); virtual int vfn_0x8(); virtual int vfn_0xc(); virtual int vfn_0x10(); virtual int vfn_0x14(); virtual int vfn_0x18(); virtual int vfn_0x1c(); virtual int vfn_0x20(); virtual int vfn_0x24(); virtual int vfn_0x28(); virtual int vfn_0x2c(); virtual int vfn_0x30(); virtual int vfn_0x34(); virtual int vfn_0x38(); virtual int vfn_0x3c(); virtual int vfn_0x40(); virtual int vfn_0x44(); virtual int vfn_0x48(); virtual int vfn_0x4c(); virtual int vfn_0x50(); virtual int vfn_0x54(); virtual int vfn_0x58(); virtual int vfn_0x5c(); virtual int vfn_0x60(); virtual int vfn_0x64();
+ virtual int vfn_0x68(); virtual int vfn_0x6c(); virtual int vfn_0x70(); virtual int vfn_0x74(); virtual int vfn_0x78(); virtual int vfn_0x7c(); virtual int vfn_0x80(); virtual int vfn_0x84(); virtual int vfn_0x88(); virtual int vfn_0x8c(); virtual int vfn_0x90(); virtual int vfn_0x94(); virtual int vfn_0x98(); virtual int vfn_0x9c(); virtual int vfn_0xa0(); virtual int vfn_0xa4(); virtual int vfn_0xa8(); virtual int vfn_0xac(); virtual int vfn_0xb0(); virtual int vfn_0xb4(); virtual int vfn_0xb8(); virtual int vfn_0xbc(); virtual int vfn_0xc0(); virtual int vfn_0xc4(); virtual int vfn_0xc8();
+ virtual int vfn_0xcc(); virtual int vfn_0xd0(); virtual int vfn_0xd4(); virtual int vfn_0xd8(); virtual int vfn_0xdc(); virtual int vfn_0xe0(); virtual int vfn_0xe4(); virtual int vfn_0xe8(); virtual int vfn_0xec(); virtual int vfn_0xf0(); virtual int vfn_0xf4(); virtual int vfn_0xf8(); virtual int vfn_0xfc(); virtual int vfn_0x100(); virtual int vfn_0x104(); virtual int vfn_0x108(); virtual int vfn_0x10c(); virtual int vfn_0x110(); virtual int vfn_0x114(); virtual int vfn_0x118(); virtual int vfn_0x11c(); virtual int vfn_0x120(); virtual int vfn_0x124(); virtual int vfn_0x128(); virtual int vfn_0x12c();
+ virtual int vfn_0x130(); virtual int vfn_0x134(); virtual int vfn_0x138(); virtual int vfn_0x13c(); virtual int vfn_0x140(); virtual int vfn_0x144(); virtual int vfn_0x148(); virtual int vfn_0x14c(); virtual int vfn_0x150(); virtual int vfn_0x154(); virtual int vfn_0x158(); virtual int vfn_0x15c(); virtual int vfn_0x160(); virtual int vfn_0x164(); virtual int vfn_0x168(); virtual int vfn_0x16c(); virtual int vfn_0x170(); virtual int vfn_0x174(); virtual int vfn_0x178(); };
 #pragma code_seg(".text$0060D030")
 int __stdcall FUN_0060d030(int arg1, int arg2)
 {
@@ -244,15 +244,15 @@ int __stdcall FUN_0060d030(int arg1, int arg2)
     int i7;
     int i8;
     int i9;
-    pi3 = (int *)(*(S60D**)&DAT_00b43d14)->s5();
-    pi3 = (int *)((S60D*)pi3)->s25();
+    pi3 = (int *)(*(S60D**)&DAT_00b43d14)->vfn_0x14();
+    pi3 = (int *)((S60D*)pi3)->vfn_0x64();
     c1 = *(char *)(arg2 + *(int *)(*pi3 + arg1 * 0xc));
     if (c1 != '\0')
     {
         return (int)c1;
     }
-    i4 = (*(S60D**)&DAT_00b43cec)->s93();
-    i5 = (*(S60D**)&DAT_00b43cec)->s94();
+    i4 = (*(S60D**)&DAT_00b43cec)->vfn_0x174();
+    i5 = (*(S60D**)&DAT_00b43cec)->vfn_0x178();
     i6 = 0;
     b2 = false;
     i9 = 0;

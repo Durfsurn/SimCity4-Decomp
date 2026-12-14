@@ -37,7 +37,7 @@ struct G178_C_0073EAF0 {
 	virtual void v6();
 	virtual void v7();
 	virtual char M20(int x, int y, int a, int b);
-	char pad[0x4c - 4];
+	char pad_0x4[0x4c - 4];
 	G178_G_0073EAF0 *m4C;
 	void Flood(int x, int y, int n);
 	void Run();

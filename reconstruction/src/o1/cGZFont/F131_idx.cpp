@@ -59,7 +59,7 @@ public:
 	int IndexOf(const char *text, uint32_t length, int code);               // 0x0089738F
 	bool FitRect(const char *text, uint32_t length, int *r, int minW, int maxW, int maxH);   // 0x008973D4
 
-	char pad[0x7c - 4];
+	char pad_0x4[0x7c - 4];
 	int encoding;   // +0x7C
 };
 

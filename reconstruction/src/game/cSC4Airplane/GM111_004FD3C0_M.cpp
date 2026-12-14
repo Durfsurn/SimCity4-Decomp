@@ -4,7 +4,7 @@ struct IS111_004FD3C0 { virtual void a0(); virtual void a1(); virtual void a2();
     virtual bool IsOk(); };
 void __cdecl Cp111_005DA550(IS111_004FD3C0 *s, void *dst);
 struct A111_004FD3C0 {
-    char pad[0x340]; char got; char pad2[3]; char buf[4];
+    char pad_0xad[0x340]; char got; char pad_0xad2[3]; char buf[4];
     bool Chk(IS111_004FD3C0 *s);
     bool Read(IS111_004FD3C0 *s);
 };

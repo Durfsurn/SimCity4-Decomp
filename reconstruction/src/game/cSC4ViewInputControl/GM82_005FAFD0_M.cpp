@@ -1,6 +1,6 @@
 struct G82O_005FAFD0 { virtual void s0(); virtual void s1(); virtual void Release(); };
 struct G82_005FAFD0 {
-    int v0; char on; char pad[0xf]; G82O_005FAFD0 *a14; int p18; G82O_005FAFD0 *a1c; G82O_005FAFD0 *a20;
+    int v0; char on; char pad_0xad[0xf]; G82O_005FAFD0 *a14; int p18; G82O_005FAFD0 *a1c; G82O_005FAFD0 *a20;
     bool Shutdown();
 };
 #pragma code_seg(".text$005FAFD0")

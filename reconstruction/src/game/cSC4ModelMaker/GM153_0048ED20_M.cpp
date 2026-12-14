@@ -1,5 +1,5 @@
 struct G153_0048ED20 {
-    char pad[0x28];
+    char pad_0xad[0x28];
     int w;
     int h;
     void ComputeCityExclusionRects(const int *in, int *out);

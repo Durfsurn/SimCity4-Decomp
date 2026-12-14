@@ -20,7 +20,7 @@ public:
 class cGZWin {
 public:
     void Shutdown();
-    char pad[0x128];
+    char pad_0xad[0x128];
 };
 class cSC4WinNetworkLotChooser_0049A1F0 : public cGZWin {
 public:

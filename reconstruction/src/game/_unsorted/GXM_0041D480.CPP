@@ -9,7 +9,7 @@ struct d26Rq_0041D480 { virtual void f0(); virtual void f1(); virtual void f2();
 struct d26VecR_0041D480 { d26Rq_0041D480 **b, **e; void Dtor_419140(); };
 struct d26Fac_0041D480 { void *Make_41B220(); };
 struct d26Obj0_0041D480 { virtual void f0(); virtual void f1(); virtual void f2(); virtual void f3(); virtual void f4(); virtual void Fn14(int a); int rc; int Rel_41D460(); };
-struct d26Flag_0041D480 { char pad[0x56]; char flag; char Get_41D480(); };
+struct d26Flag_0041D480 { char pad_0xad[0x56]; char flag; char Get_41D480(); };
 void *__cdecl d26Ctor_41A990(void *p);   // 0x41A990
 
 #pragma code_seg()

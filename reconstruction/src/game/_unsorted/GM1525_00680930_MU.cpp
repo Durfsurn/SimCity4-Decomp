@@ -3,7 +3,7 @@ struct Unk_680930_00680930 { virtual bool QueryInterface(unsigned, void **); vir
 struct B_680930_00680930 { virtual void a0(); virtual void a1(); };
 struct D_680930_00680930 : B_680930_00680930, virtual Unk_680930_00680930 {};
 struct H_680930_00680930 {
-    char pad[0x10];
+    char pad_0xad[0x10];
     D_680930_00680930 *m;
     void F(D_680930_00680930 *p);
 };

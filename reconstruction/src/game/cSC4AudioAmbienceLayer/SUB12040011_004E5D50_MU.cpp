@@ -34,7 +34,7 @@ struct Snd_4E5D50_004E5D50 {
 int SoundReady_4E5D50_004E5D50();
 int NewSoundId_4E5D50_004E5D50();
 struct Layer_004E5D50 {
-  char pad0[0xc8]; Vec3_4E5D50_004E5D50 pos; char pad1[0xe4 - 0xd4]; int vol; Snd_4E5D50_004E5D50 snd; char pad2[0x184 - 0xe9]; Loop_4E5D50_004E5D50* head;
+  char pad_0xad0[0xc8]; Vec3_4E5D50_004E5D50 pos; char pad_0xd4[0xe4 - 0xd4]; int vol; Snd_4E5D50_004E5D50 snd; char pad_0xe9[0x184 - 0xe9]; Loop_4E5D50_004E5D50* head;
   void Prepare_004E5D50();
   void FUN_004e5d50(unsigned dt);
 };

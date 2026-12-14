@@ -1,41 +1,41 @@
 struct G269S_00458A90 {
-    virtual void v0();
-    virtual void v1();
-    virtual void v2();
-    virtual void v3();
-    virtual void W4(unsigned char v);
-    virtual void W5(unsigned char v);
-    virtual void v6();
-    virtual void W7(int v);
-    virtual void v8();
-    virtual void W9(int v);
-    virtual void v10();
-    virtual void v11();
-    virtual void W12(int v);
-    virtual void v13();
-    virtual void v14();
-    virtual void v15();
-    virtual void v16();
-    virtual void v17();
+    virtual void vfn_0x0();
+    virtual void vfn_0x4();
+    virtual void vfn_0x8();
+    virtual void vfn_0xc();
+    virtual void vfn_0x10(unsigned char v);
+    virtual void vfn_0x14(unsigned char v);
+    virtual void vfn_0x18();
+    virtual void vfn_0x1c(int v);
+    virtual void vfn_0x20();
+    virtual void vfn_0x24(int v);
+    virtual void vfn_0x28();
+    virtual void vfn_0x2c();
+    virtual void vfn_0x30(int v);
+    virtual void vfn_0x34();
+    virtual void vfn_0x38();
+    virtual void vfn_0x3c();
+    virtual void vfn_0x40();
+    virtual void vfn_0x44();
     virtual bool Fail();
 };
 void __cdecl FUN_005da580_269(G269S_00458A90* s, void* v);
 struct G269T_00458A90 {
-    char pad[0x30]; int f30; char f34[12]; char f40[12]; unsigned char f4c, f4d; int f50;
+    char pad_0xad[0x30]; int f30; char f34[12]; char f40[12]; unsigned char f4c, f4d; int f50;
     bool Base(G269S_00458A90* s);
     bool Write(G269S_00458A90* s);
 };
 #pragma code_seg(".text$00458A90")
 bool G269T_00458A90::Write(G269S_00458A90* s)
 {
-    s->W7(2);
+    s->vfn_0x1c(2);
     if (Base(s)) {
-        s->W9(f30);
-        s->W5(f4d);
+        s->vfn_0x24(f30);
+        s->vfn_0x14(f4d);
         FUN_005da580_269(s, f34);
         FUN_005da580_269(s, f40);
-        s->W4(f4c);
-        s->W12(f50);
+        s->vfn_0x10(f4c);
+        s->vfn_0x30(f50);
         return !s->Fail();
     }
     return false;

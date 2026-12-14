@@ -146,7 +146,7 @@ struct G14Win {
   virtual void Cmd(int a,int b,int c,int d,int e)=0;
 };
 struct G14Kv { void* x; };
-struct G14Kv2 : G14Win { char pad[0x4c-4]; int w;
+struct G14Kv2 : G14Win { char pad_0x4[0x4c-4]; int w;
  void F(int a,int b); };
 #pragma code_seg(".text$00682100")
 void G14Kv2::F(int a,int b) { Cmd(w,5,a,b,0); }

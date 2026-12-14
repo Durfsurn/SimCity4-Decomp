@@ -42,7 +42,7 @@ struct It { N *cur; T *t; };
 struct H { void Begin_004B0390_00655520(It *); };
 struct K_00655520 { unsigned a, b, c; };
 struct I6_00655520 { virtual void v0_00655520(); virtual void v1_00655520(); virtual void v2_00655520(); virtual void v3(); virtual void v4(); virtual void v5_00655520(); virtual void v6_00655520(K_00655520 *, Ob_00655520 **); };
-struct A { char pad[0x14]; int off; };
+struct A { char pad_0xad[0x14]; int off; };
 extern H DAT_00b46840_00655520;
 extern int DAT_00b46834_00655520;
 extern I6_00655520 *DAT_00b4682c_00655520;

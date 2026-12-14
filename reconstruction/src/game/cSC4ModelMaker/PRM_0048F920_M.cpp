@@ -16,7 +16,7 @@ struct A13Occ { V4 V4 V1 V1 V1 virtual void GetBounds(A13Rect* r); };
 unsigned __cdecl A13_GetProp1(unsigned id, int a, int m);
 __forceinline const int& A13_max(const int& x, const int& y) { return x < y ? y : x; }
 struct A13MM {
-    char p0[0x10]; A13RM* rm;
+    char pad_u1[0x10]; A13RM* rm;
     A13Inst* CreatePlaceHolder(A13Occ* o, int a2, int rot, int a4, bool c);
 };
 #pragma code_seg(".text$0048F920")

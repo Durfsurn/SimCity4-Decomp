@@ -16,7 +16,7 @@ void FUN_005fce90_00440BE0(LS_00440BE0*, std::vector<cRZString>*, int);
 struct T20_00440BE0 { int a; std::string s; int b; T20_00440BE0() {} };
 struct UV_00440BE0 : std::vector<unsigned> { void FUN_00645ca0(unsigned*, unsigned*); };
 struct TS_00440BE0_00440BE0 {
-    char p0[0x80]; char x80; char p81[3]; LS_00440BE0* x84; char p88[0x18]; int xa0; char pa4[0x3c]; UV_00440BE0 xe0; uint xec;
+    char pad_u1[0x80]; char x80; char pad_0x81[3]; LS_00440BE0* x84; char pad_0x88[0x18]; int xa0; char pad_0xa4[0x3c]; UV_00440BE0 xe0; uint xec;
     unsigned char FUN_00440be0(IStr_00440BE0* s);
 };
 #pragma code_seg(".text$00440BE0")

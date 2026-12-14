@@ -37,7 +37,7 @@ struct Occ_5BCE80_005BCE80 : Unk_5BCE80_005BCE80 {
 Ref_5BCE80_005BCE80 __cdecl GetIface_5BCE80_005BCE80(Occ_5BCE80_005BCE80 *o, unsigned long iid, int flags);
 struct Filter_5BCE80_005BCE80 {
     bool Accept(Occ_5BCE80_005BCE80 *o);
-    char pad0[0xc];
+    char pad_0xad0[0xc];
     unsigned int noLandmark : 1;
     unsigned int noType : 1;
     bool NoLandmark_005BCE80() const { return noLandmark; }

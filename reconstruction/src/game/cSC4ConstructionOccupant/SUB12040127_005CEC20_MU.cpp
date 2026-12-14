@@ -21,13 +21,13 @@ struct H_5CE_005CEC20 { V1 V1 V1 virtual P_5CE_005CEC20* GetP(); };
 struct G_5CE_005CEC20 { V16 V4 V4 V1 virtual void Add(int, int); };
 extern G_5CE_005CEC20* DAT_00b43d10_005CEC20;
 struct ConstructionOccupant_005D0890_005CEC20 {
-    char pad0[0x68];
+    char pad_0xad0[0x68];
     int m68;
     H_5CE_005CEC20* m6c;
-    char pad1[0xc0 - 0x70];
+    char pad_0x70[0xc0 - 0x70];
     float xMin, yMin, zMin;
     float xMax, yMax, zMax;
-    char pad2[0x130 - 0xd8];
+    char pad_0xd8[0x130 - 0xd8];
     std::vector<Eff_5CE_005CEC20*> effects;
     void FUN_005cec20_005D0890();
 };

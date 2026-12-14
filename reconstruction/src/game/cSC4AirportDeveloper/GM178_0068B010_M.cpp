@@ -39,11 +39,11 @@ extern char DAT_00b0d148[];
 struct G178_C_0068B010 {
 	int vptr;
 	G178_Sub_0068B010 sub;
-	char pad[3];
+	char pad_0xad[3];
 	char f08[8];
-	char f10; char f11; char pad12[0x0e];
+	char f10; char f11; char pad_0xad12[0x0e];
 	G178_L_0068B010 *m20;
-	char pad24[0x0c];
+	char pad_0xad24[0x0c];
 	G178_S_0068B010 *m30;
 	G178_P_0068B010 *m34;
 	char Init();

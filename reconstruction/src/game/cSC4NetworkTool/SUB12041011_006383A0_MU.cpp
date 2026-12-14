@@ -1,10 +1,10 @@
 //@@block 006383A0
 struct Edge63_006383A0 { unsigned v; void Set(int dir, unsigned char val); unsigned Get(int d) const { return v >> (d * 8); } };
-struct NCI63_006383A0 { char p[0x17]; Edge63_006383A0 e[8]; void Recompute(); };
+struct NCI63_006383A0 { char pad_u1[0x17]; Edge63_006383A0 e[8]; void Recompute(); };
 struct Grp63_006383A0 { unsigned lo, hi; int x; };
 struct Cel63_006383A0 { int x, z; };
 struct Tool63_006383A0 {
-    char p0[0x54]; Grp63_006383A0 *grp; char p58[8]; Cel63_006383A0 *cells; char p64[8]; char horiz; char p6d[7]; int n74; int n78;
+    char pad_u2[0x54]; Grp63_006383A0 *grp; char pad_0x58[8]; Cel63_006383A0 *cells; char pad_0x64[8]; char horiz; char pad_0x6d[7]; int n74; int n78;
     NCI63_006383A0 *GetCellInfo(unsigned);
 };
 extern char DAT_00b452e4_006383A0[];

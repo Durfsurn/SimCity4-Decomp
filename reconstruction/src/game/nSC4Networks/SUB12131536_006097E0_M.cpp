@@ -26,10 +26,10 @@ struct RuleCell { int x; int z; unsigned char key; };
 extern unsigned char g_rotMask[];
 
 struct Rule {
-    char pad0[0x58];
+    char pad_0xad0[0x58];
     std::vector<RuleCell> cells;
     std::hash_map<unsigned char, RuleEntry> entries;
-    char pad78[0xe8 - 0x78];
+    char pad_0x78[0xe8 - 0x78];
     unsigned char rotation;
     bool DoAutoComplete(int x, int z, Tool *tool);
 };

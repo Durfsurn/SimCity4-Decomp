@@ -11,13 +11,13 @@ struct G166W_W0_0048CC90_0048CC90 { virtual void a0_0048CC90(); virtual void a1_
 struct G166W_Obj_0048CC90_0048CC90 {
     int vt;
     char flag;
-    char pad[0x14 - 5];
+    char pad_0x5[0x14 - 5];
     int mode;
     G166W_Rel_0048CC90_0048CC90 *p18, *p1c, *p20;
     G166W_V_0048CC90_0048CC90 *p24;
-    char pad2[0x29 - 0x28];
+    char pad_0x28[0x29 - 0x28];
     char f29;
-    char pad3[0x60 - 0x2a];
+    char pad_0x2a[0x60 - 0x2a];
     char w[8];
     char f68;
     char w2[0x8c - 9];

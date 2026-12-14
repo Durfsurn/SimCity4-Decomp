@@ -12,7 +12,7 @@ typedef std::hash_set<cIGZSerializable_8650_00448650 *, PtrHash_8650_00448650> S
 bool __cdecl IsValid_5d9690_00448650(cIGZSerializable_8650_00448650 *);
 bool __cdecl SC4WriteGZSerializable_00448650(cIGZOStream_8650_00448650 &, cIGZSerializable_8650_00448650 *);
 struct Owner_8650_00448650 {
-    char pad[0xc0];
+    char pad_0xad[0xc0];
     Set_8650_00448650 sets[4];
     bool Write(cIGZOStream_8650_00448650 &s);
 };

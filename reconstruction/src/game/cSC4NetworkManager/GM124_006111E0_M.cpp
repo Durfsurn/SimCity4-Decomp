@@ -9,7 +9,7 @@ struct G124St_006111E0 {
 };
 void __cdecl G124W_005D99A0(G124St_006111E0 *s, int v);
 struct G124_006111E0 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     int *begin; int *end;
     bool Write(G124St_006111E0 *s);
 };

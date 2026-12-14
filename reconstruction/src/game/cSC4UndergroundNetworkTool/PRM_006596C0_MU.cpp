@@ -8,7 +8,7 @@
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
 struct G991_C8_006596C0 { int x; int z; };
-struct G991_Arg1_006596C0 { G991_C8_006596C0 c; char pad[0xa0]; int a8[4]; };
+struct G991_Arg1_006596C0 { G991_C8_006596C0 c; char pad_0xad[0xa0]; int a8[4]; };
 struct G991_Info_006596C0 { unsigned id; unsigned char v; };
 struct G991_Occ_006596C0 {
     V8 V2 virtual void A(int); virtual void B(int);
@@ -19,7 +19,7 @@ struct G991_Occ_006596C0 {
 struct G991_M44_006596C0 { V8 V4 virtual float Get(int); };
 struct G991_Tool_006596C0 {
     V64 V16 V1 virtual int GetType_006596C0(); virtual void Build(G991_Arg1_006596C0*, G991_Occ_006596C0**, void*, int);
-    char pad[0x40]; G991_M44_006596C0* m44; char pad48[8]; bool m50;
+    char pad_0xad[0x40]; G991_M44_006596C0* m44; char pad_0xad48[8]; bool m50;
     bool CreateNewUndergroundOccupant(G991_Arg1_006596C0*, G991_Info_006596C0*, G991_Occ_006596C0**, bool*);
 };
 bool __cdecl G991_Find_006596C0(G991_C8_006596C0 c, G991_Occ_006596C0** out, int type);

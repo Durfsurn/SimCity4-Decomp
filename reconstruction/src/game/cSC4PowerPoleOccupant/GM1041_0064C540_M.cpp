@@ -10,8 +10,8 @@ struct PTerr { V4 V1 V1 virtual float v6(); V4 V4 V1 V1 virtual void v17(int x, 
 extern PTerr *DAT_00b43cf4;
 struct PPOuter { void SetModelPosition_0064ac70(); void CreateFloor_0064bfd0(); void CreateWalls_0064c470(); };
 struct PPO {
-    char pad0[0x98]; float f98, f9c, fa0; char padA4[0xc0 - 0xa4]; int fc0, fc4;
-    char padC8[0x104 - 0xc8]; float f104; char pad108[4]; PXO *f10c;
+    char pad_0xad0[0x98]; float f98, f9c, fa0; char pad_0xa4[0xc0 - 0xa4]; int fc0, fc4;
+    char pad_0xc8[0x104 - 0xc8]; float f104; char pad_0xad108[4]; PXO *f10c;
     void SetPosition_0064C540(const float *p);
 };
 #pragma code_seg(".text$0064C540")

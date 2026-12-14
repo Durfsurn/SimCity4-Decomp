@@ -2,7 +2,7 @@ struct G154_L_00682290 { int a, b, c; };
 struct G154_Svc_00682290 { virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4(); virtual void s5(); virtual void s6(); virtual void s7(); virtual void s8(); virtual void s9(); virtual void s10(); virtual void s11(); virtual void s12(); virtual void s13();  virtual bool Has(G154_L_00682290 *l); };
 extern G154_Svc_00682290 *DAT_00b43ca8;
 struct G154_Cls_00682290 {
-    char pad[0xec];
+    char pad_0xad[0xec];
     int fa, fb;
     unsigned fc;
     int F(int id);

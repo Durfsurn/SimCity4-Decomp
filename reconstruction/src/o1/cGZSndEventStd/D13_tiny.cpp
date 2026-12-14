@@ -28,7 +28,7 @@ struct cOuter984241 { virtual void V0(); cInner984241 in; bool Fwd(uint32_t a); 
 #pragma code_seg(".text$00984241")
 bool cOuter984241::Fwd(uint32_t a) { return in.Fn(a); }
 struct cInner97BFA4 { bool Fn(uint32_t); };
-struct cOuter97BFA4 { char pad[0x30]; cInner97BFA4 in; bool Fwd(uint32_t a); };
+struct cOuter97BFA4 { char pad_0xad[0x30]; cInner97BFA4 in; bool Fwd(uint32_t a); };
 #pragma code_seg(".text$0097BFA4")
 bool cOuter97BFA4::Fwd(uint32_t a) { return in.Fn(a); }
 #pragma code_seg()

@@ -88,7 +88,7 @@ struct G109C_0079A280 {
     virtual void s66();
     virtual void s67();
     virtual void S(unsigned a,int b);
-    char p[0x100-4]; int m100;
+    char pad_0x4[0x100-4]; int m100;
     bool Base();
     void Base2();
     bool F();

@@ -1,8 +1,8 @@
-struct G155N_006C1D10 { char pad[0x14]; bool val; };
+struct G155N_006C1D10 { char pad_0xad[0x14]; bool val; };
 struct G155M_006C1D10 { G155N_006C1D10 *head; void Find(G155N_006C1D10 **out, int *key); };
 struct G155L_006C1D10 { int key; G155N_006C1D10 *it; };
 struct G155_006C1D10 {
-    char pad[0x40];
+    char pad_0xad[0x40];
     G155M_006C1D10 m;
     bool F1a30();
     bool F17e0(int k);

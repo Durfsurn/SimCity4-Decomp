@@ -4,7 +4,7 @@
 #define D8(n) D4(n##a) D4(n##b)
 #define D16(n) D8(n##a) D8(n##b)
 struct D383n_00562ED0 { D16(va) D8(vb) D4(vc) D2(vd) D1(ve) virtual bool Chk(unsigned f); };
-struct W383n_00562ED0 { char pad[0x30]; D383n_00562ED0 *d; bool F(); };
+struct W383n_00562ED0 { char pad_0xad[0x30]; D383n_00562ED0 *d; bool F(); };
 #pragma code_seg(".text$00562ED0")
 bool W383n_00562ED0::F()
 {

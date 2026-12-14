@@ -20,7 +20,7 @@ struct G193S_007E6E40 {
 	virtual unsigned s15();
 };
 struct G193T_007E6E40 {
-	char pad[0x98];
+	char pad_0xad[0x98];
 	virtual void v();
 };
 struct G193T2_007E6E40 {
@@ -37,7 +37,7 @@ struct G193T2_007E6E40 {
 extern G193S_007E6E40 *DAT_00b43dbc;
 extern G193T2_007E6E40 *DAT_00b43c94;
 struct G193_007E6E40 {
-	char pad[0xf4];
+	char pad_0xad[0xf4];
 	G193O_007E6E40 *o;
 	void Update();
 };

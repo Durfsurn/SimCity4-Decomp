@@ -38,7 +38,7 @@ struct WStrTable
 
 struct SvcUser
 {
-	char pad[0xc];
+	char pad_0xad[0xc];
 	unsigned fc;
 	unsigned f10;
 	tWString name;      // 0x14

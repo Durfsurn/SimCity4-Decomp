@@ -14,7 +14,7 @@ struct P2_7C_007C0830 { int x, y; };
 struct C3_007C0830 {
     V4 V1 virtual void SetCenter_007C0830(int, int);
     V1 virtual void GetCenter_007C0830(int, int, int*, int*);
-    int f4; float minZ; float maxZ; int f10, f14; float zoom; char p1c[0x2c - 0x1c]; P2_7C_007C0830 pt;
+    int f4; float minZ; float maxZ; int f10, f14; float zoom; char pad_0x1c[0x2c - 0x1c]; P2_7C_007C0830 pt;
     char SetZoom(float z);
 };
 #pragma code_seg(".text$007C0830")

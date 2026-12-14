@@ -7,7 +7,7 @@ struct G214_S_004ADD80 {
     virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4();
     virtual bool Check();
     virtual void b6(); virtual void b7(); virtual void b8(); virtual void b9(); virtual void b10(); virtual void b11(); virtual void b12(); virtual void b13(); virtual void b14(); virtual void b15(); virtual void b16(); virtual void b17(); virtual void b18(); virtual void b19(); virtual void b20(); virtual void b21(); virtual void b22();  virtual void M23(int v);
-    char pad[0x44 - 4]; bool f44; char pad2[3]; G214_R_004ADD80 *f48;
+    char pad_0x4[0x44 - 4]; bool f44; char pad_0xad2[3]; G214_R_004ADD80 *f48;
     void Base_005E8C90();
     bool Init();
 };

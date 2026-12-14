@@ -2,19 +2,19 @@
 #include <vector>
 typedef std::hash_set<unsigned> CellSet_00635CB0;
 typedef std::vector<unsigned> CellVec_00635CB0;
-struct CellInfo_00635CB0 { char p0[0x10]; bool b10; char p11[3]; int i14; };
-struct NetVec_00635CB0 { char p0[0x24]; CellVec_00635CB0 v; char p30[0x114 - 0x30]; };
+struct CellInfo_00635CB0 { char pad_u1[0x10]; bool b10; char pad_0x11[3]; int i14; };
+struct NetVec_00635CB0 { char pad_u2[0x24]; CellVec_00635CB0 v; char pad_0x30[0x114 - 0x30]; };
 extern NetVec_00635CB0 gNets_00635CB0[13];
 void RemoveFromSet_00635CB0(CellSet_00635CB0*, CellSet_00635CB0*);
 void RemoveVec_00635CB0(CellSet_00635CB0*, CellVec_00635CB0*);
 void AddToSet_00635CB0(CellSet_00635CB0*, CellSet_00635CB0*);
 struct TileSubsets_00635CB0 { int x; };
 struct Tool_00635CB0 {
-  char p0[0x48];
+  char pad_u3[0x48];
   int m48;
-  char p4c[0x78 - 0x4c];
+  char pad_0x4c[0x78 - 0x4c];
   int m78;
-  char p7c[0x84 - 0x7c];
+  char pad_0x7c[0x84 - 0x7c];
   CellSet_00635CB0 mSet;
   TileSubsets_00635CB0 m98;
   void BuildPaddedNetworkSet_00635CB0(CellSet_00635CB0*, CellSet_00635CB0*, int);

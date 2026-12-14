@@ -12,7 +12,7 @@ struct Tag59_0059D830 {};
 struct SS_0059D830 { void F408a70(char *b, char *e, const Tag59_0059D830 &tag); };
 struct Str_0059D830 { char *b, *e; };
 struct Base { unsigned x; Str_0059D830 s; };
-struct O { char *arr; char pad[0x42c]; Base bm; char pad2[0x470-0x43c]; SS_0059D830 q; };
+struct O { char *arr; char pad_0xad[0x42c]; Base bm; char pad_0x43c[0x470-0x43c]; SS_0059D830 q; };
 #pragma code_seg(".text$0059D830")
 void __stdcall F59d830_0059D830(O *c, O *a)
 {

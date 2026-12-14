@@ -58,7 +58,7 @@ template <> struct Fill<0> {};
 
 struct cGZMessage { uint32_t type, data1, data2, data3; };
 
-struct lua_State { char pad0[0x10]; void *l_G; char pad1[0x2e - 0x14]; unsigned short nCcalls; };
+struct lua_State { char pad_0xad0[0x10]; void *l_G; char pad_0x14[0x2e - 0x14]; unsigned short nCcalls; };
 struct lua_Debug { int event; const char *name; const char *namewhat; const char *what; const char *source; int currentline; char rest[0x60 - 0x18]; };
 extern "C" {
 int lua_getstack(lua_State *L, int level, lua_Debug *ar);
@@ -67,7 +67,7 @@ int lua_yield(lua_State *L, int nresults);
 }
 typedef int (*lua_CFunction)(lua_State *L);
 
-struct sDbgCtx { char pad[0x49]; char flag; char pad2[2]; int line; };
+struct sDbgCtx { char pad_0xad[0x49]; char flag; char pad_0xad2[2]; int line; };
 
 // cSCLua slots (see LuaThreads.cpp)
 class cSCLua : public Fill<4>
@@ -506,7 +506,7 @@ void F8B28B0(cRZString *s);   // 0x008B28B0 (cdecl)
 struct cDbgWinD3 : W3
 {
 	cIX4 *f04;
-	char pad08[0x128 - 8];
+	char pad_0x8[0x128 - 8];
 	void *vt128;
 	cIMgrD3 *mgr;             // 12c
 	cRZAutoRefCount<cIObj130> src;   // 130
@@ -517,7 +517,7 @@ struct cDbgWinD3 : W3
 	cSub14c s14c;             // 14c
 	L22 bps;                  // 150
 	int f154, f158, f15c;
-	bool b160, b161; char pad162[2];
+	bool b160, b161; char pad_0xad162[2];
 	int f164;
 
 	cFrameD3 *fr() { return (cFrameD3 *)&level; }
@@ -587,7 +587,7 @@ SL(cIUnkWin, 0x2c, void, (void *p))
 SL(cIMgrFind, 0x1c, int, (void *a, void *b))
 SL(cIMgrSel, 0x24, void, (int idx))
 
-struct sInfoX { cIKey *f0; char pad4[0x40 - 4]; int f40; char pad44[4]; char f48; char pad49[3]; int f4c; L20 l50; };
+struct sInfoX { cIKey *f0; char pad_0x4[0x40 - 4]; int f40; char pad_0xad44[4]; char f48; char pad_0xad49[3]; int f4c; L20 l50; };
 struct cSvcUnreg : Fill<6> { virtual void Reg(void *p, uint32_t id) = 0; };   // +0x18
 
 struct cDbgWinX : cDbgWinD3

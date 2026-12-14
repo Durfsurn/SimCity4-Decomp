@@ -6,9 +6,9 @@ struct W_G1747_0079A1E0 : Fill_G1747_0079A1E0<0x170/4 - 1> {
     virtual void m170_0079A1E0();
     void Base_0099BE1E_0079A1E0(); // 0x0099BE1E
     bool On(int, int, int);
-    char pad[0x114 - 4];
+    char pad_0x4[0x114 - 4];
     unsigned m114;
-    char pad2[0x120 - 0x118];
+    char pad_0x118[0x120 - 0x118];
     int m120;
     Sub_G1747_0079A1E0 m124;
 };

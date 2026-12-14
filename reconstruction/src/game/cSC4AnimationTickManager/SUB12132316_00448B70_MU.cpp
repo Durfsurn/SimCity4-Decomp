@@ -17,9 +17,9 @@ struct Item_448B70_00448B70 {
 };
 struct ATM_448B70_00448B70 {
     virtual void v0_448B70_00448B70();
-    char p4[0x29];
+    char pad_u1[0x29];
     bool mInTick;
-    char p2e[0x82];
+    char pad_0x2e[0x82];
     std::list<Item_448B70_00448B70, Al_448B70_00448B70<Item_448B70_00448B70> > mPending;
     AllSet_448B70_00448B70 mAll;
     Set_448B70_00448B70 mSets[4];

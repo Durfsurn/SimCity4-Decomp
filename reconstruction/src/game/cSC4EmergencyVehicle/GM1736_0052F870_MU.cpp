@@ -249,7 +249,7 @@ virtual void d129_0052F870();
 virtual void d130_0052F870();
 virtual void d131_0052F870();
 virtual void Set(void *o, unsigned char a, unsigned char b, char c);
-char pad[0x1ec - 4];
+char pad_0x4[0x1ec - 4];
 W_prmw_0052F870<int> f1ec;
 long Validate();
 };

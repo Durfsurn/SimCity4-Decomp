@@ -1,5 +1,5 @@
 struct G142_0054D420 {
-  char pad[0xa44]; int dflt;
+  char pad_0xad[0xa44]; int dflt;
   int Get(int t);
 };
 #pragma code_seg(".text$0054D420")

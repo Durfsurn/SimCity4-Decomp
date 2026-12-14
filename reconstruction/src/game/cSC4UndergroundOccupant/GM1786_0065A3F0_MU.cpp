@@ -10,11 +10,11 @@ extern int DAT_00aaaba0_0065A3F0[];
 struct cSC4UndergroundOccupant_0065A3F0 {
     V4 V4 V1 V1 virtual void SetFlag(int f); virtual void ClearFlag_0065A3F0(int f);
     V4 V4 V4 virtual unsigned char Rot_0065A3F0(); virtual char Flip_0065A3F0();
-    char pad[0xf8];
+    char pad_0xad[0xf8];
     unsigned fc;
     int p100;
     unsigned char m104;
-    char p105[0x143];
+    char pad_0x105[0x143];
     bool m248, m249, m24a;
     void SetQuadFlipAndTriHide();
 };

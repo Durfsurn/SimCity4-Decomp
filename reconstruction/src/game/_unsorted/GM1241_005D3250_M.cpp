@@ -15,7 +15,7 @@ struct M328d {
   }
 };
 struct Z328d {
-  char pad[0xc]; char f0c; char pad1[3]; M328d m10; int pad2; M328d m1c; int pad3; int f28, f2c; char f30, f31; char pad4[2]; I328d *f34;
+  char pad_0xad[0xc]; char f0c; char pad_0xad1[3]; M328d m10; int pad2; M328d m1c; int pad3; int f28, f2c; char f30, f31; char pad_0xad4[2]; I328d *f34;
   void F();
 };
 #pragma code_seg(".text$005D3250")

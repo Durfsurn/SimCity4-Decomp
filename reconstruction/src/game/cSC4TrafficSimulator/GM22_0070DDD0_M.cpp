@@ -1,4 +1,4 @@
-struct G22Ts { char pad[0x28]; int w; int h; int Inner(int x, int y, int *ox, int *oy); };
+struct G22Ts { char pad_0xad[0x28]; int w; int h; int Inner(int x, int y, int *ox, int *oy); };
 #pragma code_seg(".text$0070DDD0")
 int G22Ts::Inner(int x, int y, int *ox, int *oy)
 {

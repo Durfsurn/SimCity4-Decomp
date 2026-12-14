@@ -139,7 +139,7 @@ struct cIfA_008F736E
 	virtual void v11_008F736E();
 	virtual bool v12_008F736E(int a);
 };
-struct cObjB_008F736E { char pad[0xe8]; cObjB_008F736E(); void F81cc10_008F736E(int a); virtual void v0_008F736E(); virtual void v1_008F736E(); virtual void v2_008F736E(); virtual void v3(); virtual void v4(); void F817a40_008F736E(int a); };   // 0x00817A40
+struct cObjB_008F736E { char pad_0xad[0xe8]; cObjB_008F736E(); void F81cc10_008F736E(int a); virtual void v0_008F736E(); virtual void v1_008F736E(); virtual void v2_008F736E(); virtual void v3(); virtual void v4(); void F817a40_008F736E(int a); };   // 0x00817A40
 struct cObjC_008F736E { void F8120b0_008F736E(int a); void F81cc10_008F736E(int a); };   // 0x008120B0
 struct cObjD_008F736E { void F45e110_008F736E(); };        // 0x0045E110
 
@@ -187,15 +187,15 @@ public:
 
 	uint32_t pad4[0x20 / 4 - 1];  // +4 .. +0x1f
 	bool flag20;
-	char pad21[0x2c - 0x21];
+	char pad_0x21[0x2c - 0x21];
 	cRZCriticalSection cs2c;
 	cIfA_008F736E *m34;
-	char pad38[0x3c - 0x38];
+	char pad_0x38[0x3c - 0x38];
 	std::list<sElem_008F736E> l3c;
 	std::list<sElem_008F736E> l40;
 	bool b44;
 	bool b45;
-	char pad46[0x48 - 0x46];
+	char pad_0x46[0x48 - 0x46];
 	cIfA_008F736E *m48;
 	cObjB_008F736E *m4c;
 	cObjC_008F736E *m50;
@@ -243,7 +243,7 @@ public:
 };
 
 struct sR3_008F736E { int a, b, c; };
-struct cObjQ_008F736E { char pad[0x1c]; int f1c; bool F819170_008F736E(int id, std::string *s, unsigned idx); };   // 0x00819170
+struct cObjQ_008F736E { char pad_0xad[0x1c]; int f1c; bool F819170_008F736E(int id, std::string *s, unsigned idx); };   // 0x00819170
 struct cIfB_008F736E
 {
 	virtual void w0_008F736E(); virtual void w1_008F736E(); virtual void w2_008F736E(); virtual void w3_008F736E(); virtual void w4_008F736E(); virtual void w5_008F736E();
@@ -266,9 +266,9 @@ struct cEPrimary_008F736E
 	virtual void v15_008F736E(cIGZMessageServer2_008F736E *srv, sElem_008F736E *e);     // 0x008F6A9A
 	virtual void v16_008F736E(cIGZMessageServer2_008F736E *srv, void *a, void *b);   // 0x008F6B15
 };
-struct cObjC2_008F736E { char pad[0x48]; cObjC2_008F736E(); virtual void c0_008F736E(); virtual void c1_008F736E(); virtual void c2_008F736E(); void F8120b0_008F736E(int a); };
-struct cNetCacheX_008F736E { cNetCacheX_008F736E(); virtual void c0_008F736E(); virtual void c1_008F736E(); virtual void c2_008F736E(); virtual void c3_008F736E(); virtual void c4_008F736E(); char pad[0x58]; };   // 0x008FD389
-struct cJarX_008F736E { cJarX_008F736E(); virtual void c0_008F736E(); virtual void c1_008F736E(); virtual void c2_008F736E(); virtual void c3_008F736E(); virtual void c4_008F736E(); virtual void c5_008F736E(); virtual void c6_008F736E(); virtual void c7_008F736E(); virtual void c8_008F736E(); virtual void c9_008F736E(std::string *s, void *p); char pad[0x38]; };   // 0x008F9BAD
+struct cObjC2_008F736E { char pad_0xad[0x48]; cObjC2_008F736E(); virtual void c0_008F736E(); virtual void c1_008F736E(); virtual void c2_008F736E(); void F8120b0_008F736E(int a); };
+struct cNetCacheX_008F736E { cNetCacheX_008F736E(); virtual void c0_008F736E(); virtual void c1_008F736E(); virtual void c2_008F736E(); virtual void c3_008F736E(); virtual void c4_008F736E(); char pad_0xad[0x58]; };   // 0x008FD389
+struct cJarX_008F736E { cJarX_008F736E(); virtual void c0_008F736E(); virtual void c1_008F736E(); virtual void c2_008F736E(); virtual void c3_008F736E(); virtual void c4_008F736E(); virtual void c5_008F736E(); virtual void c6_008F736E(); virtual void c7_008F736E(); virtual void c8_008F736E(); virtual void c9_008F736E(std::string *s, void *p); char pad_0xad[0x38]; };   // 0x008F9BAD
 struct sCtorCS_008F736E { void C(); };   // 0x00930B91
 struct sCtorL_008F736E { void C(const void *a); };   // 0x008F6D78
 struct sCtorL2_008F736E { void C(const void *a); };   // 0x0093F7EB
@@ -285,14 +285,14 @@ public:
 	virtual bool v13_008F736E(cIGZMessage2Std_008F736E *m);
 	virtual bool v10_008F736E(cObjQ_008F736E *o);
 	virtual bool v9(cObjP_008F736E *o, int *out);
-	char pad0c[0x30 - 0xc];
+	char pad_0xc[0x30 - 0xc];
 	cRZCriticalSection cs;
 	cIfB_008F736E *m38;
 	void *p3c;
 	std::list<sElem_008F736E> l3c;
 	std::list<sElem_008F736E> l40;
 	bool b48, b49;
-	char pad4a[2];
+	char pad_0xad4a[2];
 	cNetCacheX_008F736E *m4c;
 	cObjB_008F736E *m50;
 	cObjC2_008F736E *m54;

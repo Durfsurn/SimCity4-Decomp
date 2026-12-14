@@ -2,10 +2,10 @@ struct G154_O_00420900 { virtual void a0(); virtual void a1(); virtual void a2()
 struct G154_H_00420900 { G154_O_00420900 *p; void Assign_00420220(void *src); };
 struct G154_R_00420900 { int Next_009136CA(int a, int b); };
 struct G154_Cls_00420900 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     int f18, f1c, f20;
     G154_H_00420900 h;
-    char pad2[0xc8 - 0x28];
+    char pad_0x28[0xc8 - 0x28];
     int fc8, fcc, fd0;
     int pad3;
     G154_R_00420900 rnd;

@@ -2,7 +2,7 @@
 #include <hash_map>
 struct Ctl51 { virtual void a(); virtual void AddRef(); };
 struct QI51 {
-    int a; int f4; char pad[0x18]; char b20; char pad2[3];
+    int a; int f4; char pad_0xad[0x18]; char b20; char pad_0xad2[3];
     QI51();
     QI51(const QI51& o);
     ~QI51();
@@ -15,7 +15,7 @@ typedef std::hash_map<Ctl51*, QI51, CtlHash, CtlEq> QMap;
 #else
 typedef std::hash_map<Ctl51*, QI51, CtlHash> QMap;
 #endif
-struct Mgr51 { char pad[0x6c]; QMap map; QI51* GetControllerQInfo(Ctl51* c, bool create); };
+struct Mgr51 { char pad_0xad[0x6c]; QMap map; QI51* GetControllerQInfo(Ctl51* c, bool create); };
 
 QI51* Mgr51::GetControllerQInfo(Ctl51* c, bool create)
 {

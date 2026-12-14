@@ -41,7 +41,7 @@ extern "C" char FUN_005ff510(void* p, unsigned id, void* out);
 extern "C" char FUN_005fd4f0(void* p, unsigned id, void* out);
 extern "C" char FUN_005fd3c0(void* p, unsigned id, void* out);
 struct Fire579 {
-  char p0[0x58];
+  char pad_u1[0x58];
   Vec579 m58, m64, m70;
   int m7c;
   int m80;

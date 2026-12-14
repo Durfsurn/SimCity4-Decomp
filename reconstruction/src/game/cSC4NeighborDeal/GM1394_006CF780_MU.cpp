@@ -13,7 +13,7 @@ extern G_6CF7_006CF780* DAT_00b43c94_006CF780;
 struct D_6CF7_006CF780 {
     V1 virtual void AddRef(); virtual void Release(); virtual void F3(int, int); V1 virtual void F5(int, int);
     V1 V1 V1 virtual void F9(int); V1 virtual void F11(int);
-    char pad[0x7c];
+    char pad_0xad[0x7c];
     D_6CF7_006CF780();
 };
 struct X_6CF7_006CF780 { V4 V4 virtual void F8(int*, int*); };

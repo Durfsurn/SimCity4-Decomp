@@ -10,9 +10,9 @@ struct LN_5188C0_005188C0 { LN_5188C0_005188C0 *next; LN_5188C0_005188C0 *prev; 
 struct HN_5188C0_005188C0 { HN_5188C0_005188C0 *next; unsigned key; LN_5188C0_005188C0 *list; };
 struct Sub_5188C0_005188C0 { void Do_00517B70(C_5188C0_005188C0 *c); };
 struct M_5188C0_005188C0 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     Sub_5188C0_005188C0 sub;
-    char pad2[0x5c - 0x1d];
+    char pad_0x1d[0x5c - 0x1d];
     struct Bkts_005188C0
     {
         HN_5188C0_005188C0 **b, **e;

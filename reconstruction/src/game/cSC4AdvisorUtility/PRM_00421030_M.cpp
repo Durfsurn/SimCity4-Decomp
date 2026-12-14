@@ -35,7 +35,7 @@ __forceinline void Fmt1(Ref1*& text, Ref1*& src) {
     if (tmp) tmp->Release();
   }
 }
-struct U1 { char p[0xbc]; unsigned mbc; void F(); };
+struct U1 { char pad_u1[0xbc]; unsigned mbc; void F(); };
 #pragma code_seg(".text$00421030")
 void U1::F()
 {

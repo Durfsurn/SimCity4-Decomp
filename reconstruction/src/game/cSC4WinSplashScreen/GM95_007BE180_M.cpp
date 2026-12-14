@@ -1,6 +1,6 @@
 struct G95B_007BE180 { virtual void v0(); virtual void AddRef(); bool QI(unsigned id, void **out); };
 struct G95_007BE180 : G95B_007BE180 {
-    char pad[0xd8 - 4]; char sub;
+    char pad_0x4[0xd8 - 4]; char sub;
     bool QI(unsigned id, void **out);
 };
 #pragma code_seg(".text$007BE180")

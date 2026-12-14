@@ -3,7 +3,7 @@ extern G205_G_00465630 *DAT_00b43cec;
 struct G205_E_00465630 { int a, b, c; void Resize_00465710(int n, const int *v); };
 struct G205_Vec_00465630 { G205_E_00465630 *b; int x, y; void Resize_004623B0(int n); };
 struct G205_S_00465630 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     int size, lg, w, h;
     float f28, f2c, f30, f34;
     G205_Vec_00465630 vec;

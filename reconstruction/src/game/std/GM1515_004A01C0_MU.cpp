@@ -7,7 +7,7 @@ struct RandIter4A0_004A01C0 {
     int pad;
     std::vector<PNode4A0_004A01C0 *> buckets;
     std::vector<PNode4A0_004A01C0 *> keys;
-    char pad2[0x28];
+    char pad_0xad2[0x28];
     PNode4A0_004A01C0 *cur; PNode4A0_004A01C0 *first; PNode4A0_004A01C0 *last; PNode4A0_004A01C0 **node;
     bool Rehash();
 };

@@ -35,7 +35,7 @@ protected:
 	void *vdummy;                 // +0
 	cHashNodeW **bBegin;          // +4
 	cHashNodeW **bEnd;            // +8
-	char pad0C[4];
+	char pad_0xad0c[4];
 	int32_t count;                // +0x10
 };
 

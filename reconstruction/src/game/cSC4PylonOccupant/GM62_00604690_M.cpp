@@ -1,4 +1,4 @@
-struct G62D_00604690 { virtual void v0(); };
+struct G62D_00604690 { virtual void vfn_0x0(); };
 struct G62E_00604690 {
   virtual void v00();virtual void v01();virtual void v02();virtual void v03();virtual void v04();virtual void v05();virtual void v06();virtual void v07();
   virtual void v08();virtual void v09();virtual void v0a();virtual void v0b();virtual void v0c();virtual void v0d();virtual void v0e();virtual void v0f();

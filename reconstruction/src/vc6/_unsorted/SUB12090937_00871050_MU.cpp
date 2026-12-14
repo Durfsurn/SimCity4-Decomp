@@ -1,5 +1,5 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
-struct V_00871050 { char pad[6]; short link[4]; char pad2[0x24 - 0xe]; short grp; char pad3[0x80 - 0x26]; };
+struct V_00871050 { char pad_0xad[6]; short link[4]; char pad_0xe[0x24 - 0xe]; short grp; char pad_0x26[0x80 - 0x26]; };
 extern V_00871050 *g_b50ae4_00871050;
 #pragma code_seg(".text$00871050")
 int FUN_00871050_00871050(int i)

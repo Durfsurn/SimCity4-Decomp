@@ -25,8 +25,8 @@ struct Vec_DF5_0055DF50 { V3_DF5_0055DF50* b; V3_DF5_0055DF50* e; __forceinline 
 struct A_DF5_0055DF50 {
     V16 V4 V4 V4 V1 V1 V1 virtual bool Flag(int f);
     V16 V4 V4 V1 V1 V1 virtual int Kind_0055DF50();
-    char p0[0x3c]; V3_DF5_0055DF50 pos; char p1[0x5c - 0x4c]; float f5c; char p2[0x1ec - 0x60];
-    Has_DF5_0055DF50* h; char p3[4]; unsigned char b1f4, b1f5; char p4[2]; Vec_DF5_0055DF50* vec;
+    char pad_u1[0x3c]; V3_DF5_0055DF50 pos; char pad_0x4c[0x5c - 0x4c]; float f5c; char pad_0x60[0x1ec - 0x60];
+    Has_DF5_0055DF50* h; char pad_u2[4]; unsigned char b1f4, b1f5; char pad_u3[2]; Vec_DF5_0055DF50* vec;
     float Base();
     float F();
 };

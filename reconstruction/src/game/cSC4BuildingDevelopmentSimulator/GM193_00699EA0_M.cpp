@@ -3,12 +3,12 @@ struct G193X_00699EA0 {
 };
 struct G193N_00699EA0 { int color; G193N_00699EA0 *parent; G193N_00699EA0 *left; G193N_00699EA0 *right; int key; G193X_00699EA0 *val; };
 struct G193_00699EA0 {
-	char pad[0x5c];
+	char pad_0xad[0x5c];
 	G193N_00699EA0 *head;
-	char pad2[0x74 - 0x60];
+	char pad_0x60[0x74 - 0x60];
 	int state;
 	G193N_00699EA0 *cur;
-	char pad3[0xdc - 0x7c];
+	char pad_0x7c[0xdc - 0x7c];
 	bool flag;
 	void FUN_00699440();
 	void FUN_00699890();

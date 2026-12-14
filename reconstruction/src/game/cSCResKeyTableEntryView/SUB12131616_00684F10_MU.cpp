@@ -239,13 +239,13 @@ struct CbList_00684F10 {
 struct Cb625_00684F10 { void *owner; Win *list; int e; int _pad_prm[2]; };
 
 struct View625_00684F10 : Win {
-    char pad4[0xd4];
+    char pad_0xad4[0xd4];
     int colorD8;
-    char padDC[0x10];
+    char pad_0xaddc[0x10];
     int fieldEC;
-    char padF0[0xc];
+    char pad_0xadf0[0xc];
     CbList_00684F10 *listFC;
-    char pad100[0x14];
+    char pad_0xad100[0x14];
     char b114;
     char b115;
 

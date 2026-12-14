@@ -7,17 +7,17 @@ struct G1778C_006384E0_006384E0 {
     void FUN_00620f00(unsigned *v);
 };
 struct G1778T_006384E0_006384E0 {
-    char p0[8];
+    char pad_u1[8];
     unsigned flags;       // 0x08
-    char p0c[0x18 - 0xc];
+    char pad_0xc[0x18 - 0xc];
     G1778C_006384E0_006384E0 cells[14]; // 0x18
     unsigned char b50;    // 0x50
     void FUN_00647830();
 };
 struct G1778_006384E0_006384E0 {
-    char p0[0xf0];
+    char pad_u2[0xf0];
     std::vector<G1778E_006384E0_006384E0> pend;  // 0xf0
-    char pfc[0x240 - 0xfc];
+    char pad_0xfc[0x240 - 0xfc];
     unsigned w, h;        // 0x240
     G1778T_006384E0_006384E0 *FUN_00633220_006384E0(unsigned key);
     G1778T_006384E0_006384E0 *FUN_00632ef0_006384E0(unsigned x, unsigned y, unsigned k);

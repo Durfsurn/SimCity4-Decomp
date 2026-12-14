@@ -1,7 +1,7 @@
 struct G269O_005E7580 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void Do(int p); virtual void a4(); virtual unsigned char Chk(); };
 struct G269H_005E7580 { G269O_005E7580 *p; G269O_005E7580 *operator->() const { return p; } operator bool() const { return p != 0; } };
 struct G269N_005E7580 {
-    int pad; G269N_005E7580 *parent, *left, *right; char pad2[0x24 - 0x10]; G269H_005E7580 obj;
+    int pad; G269N_005E7580 *parent, *left, *right; char pad_0x10[0x24 - 0x10]; G269H_005E7580 obj;
     G269N_005E7580 *Next() {
         G269N_005E7580 *x = this;
         if (x->right != 0) {

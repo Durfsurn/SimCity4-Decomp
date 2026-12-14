@@ -1,12 +1,12 @@
 //@@block 007B5300
-struct R309 { virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4(); virtual void s5(); };
+struct R309 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); };
 struct B309 { void Base(); };
 void __cdecl Free_0090CF63(void*);
 void __cdecl Del_005E5620(void*);
 extern char PTR_00ab9630;
 extern char PTR_00ab9618;
 int __cdecl F1241_005e5620(int);
-struct R1241_7B53 { virtual void p0(); virtual void p1(); virtual int f(); };
+struct R1241_7B53 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual int f(); };
 struct T1241_007b3bd0 { int m(); };
 struct T1241_0090d990 { int m(); };
 struct V1241_007B5300 { int m(int a0); };

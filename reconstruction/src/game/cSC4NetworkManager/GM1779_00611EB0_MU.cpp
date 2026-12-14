@@ -51,7 +51,7 @@ typedef std::list<I*, AEB0_00611EB0<I*> > LEB0_00611EB0;
 extern "C" void FUN_00610880_00611EB0(void*, void*, void*);
 extern Disp_00611EB0* g_b43ccc_00611EB0;
 struct NM_00611EB0 {
-	char p0[0x10]; char f10; char p11[0x13]; std::vector<I*> v; char p30[0x48]; LEB0_00611EB0 f78; char p7c[0xc]; char f88[0x34]; char fbc[4];
+	char pad_u1[0x10]; char f10; char pad_0x11[0x13]; std::vector<I*> v; char pad_0x30[0x48]; LEB0_00611EB0 f78; char pad_0x7c[0xc]; char f88[0x34]; char fbc[4];
 	bool Shutdown();
 };
 #pragma code_seg(".text$00611EB0")

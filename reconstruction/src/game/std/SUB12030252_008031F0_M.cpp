@@ -1,6 +1,6 @@
 //@@block 008031F0
 #include <vector>
-struct O_008031F0 { char pad[0x2c]; unsigned short rc; };
+struct O_008031F0 { char pad_0xad[0x2c]; unsigned short rc; };
 struct E_008031F0 {
     O_008031F0 *p;
     E_008031F0() : p(0) {}

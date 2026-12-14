@@ -39,17 +39,17 @@ void *__cdecl G200New_009133DA(unsigned n);
 struct G200H_006E0610 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9();
     virtual void v10(); virtual void v11(); virtual void M30(unsigned id, int v); };
 struct G200L_006E0610 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void M10(G200O_006E0610 *o, int x); };
-struct G200P_006E0610 { virtual void S0(int a, void **out); };
+struct G200P_006E0610 { virtual void vfn_0x0(int a, void **out); };
 extern G200H_006E0610 *DAT_00b43dc0;
 struct G200_006E0610 {
-    char pad[0x68]; G200L_006E0610 *l68; char pad2[0x90 - 0x6c]; float f90; float f94;
+    char pad_0xad[0x68]; G200L_006E0610 *l68; char pad_0x6c[0x90 - 0x6c]; float f90; float f94;
     void End();
 };
 #pragma code_seg(".text$006E0610")
 void G200_006E0610::End()
 {
     G200O_006E0610 *loc = 0;
-    ((G200P_006E0610 *)((char *)this - 8))->S0(1, (void **)&loc);
+    ((G200P_006E0610 *)((char *)this - 8))->vfn_0x0(1, (void **)&loc);
     G200H_006E0610 *h = DAT_00b43dc0;
     h->M30(0x4a11d354, (int)(f94 * 100.0f));
     h->M30(0x4a11d355, (int)f90);

@@ -1,5 +1,5 @@
 struct G44R_006241D0 { int a, b, c; char d; };
-struct G44Q_006241D0 { char pad[0x10c]; char* cur; char* end; char* Cur() { return cur; } char Get(G44R_006241D0* o); };
+struct G44Q_006241D0 { char pad_0xad[0x10c]; char* cur; char* end; char* Cur() { return cur; } char Get(G44R_006241D0* o); };
 #pragma code_seg(".text$006241D0")
 char G44Q_006241D0::Get(G44R_006241D0* o)
 {

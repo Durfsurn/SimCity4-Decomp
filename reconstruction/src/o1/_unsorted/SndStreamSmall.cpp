@@ -9,7 +9,6 @@ template <int N> struct SlotIdx {};
 template <int N> struct Fill : Fill<N - 1> { virtual void f(SlotIdx<N>) = 0; };
 template <> struct Fill<0> {};
 #define IFACE(name, slot, ret, args) struct name : Fill<slot> { virtual ret m args = 0; }
-#define FLD(T, off) (*(T *)((char *)this + (off)))
 
 class cRZCriticalSection
 {
@@ -75,7 +74,7 @@ IFACE(S6i, 6, void, (int));
 IFACE(S20ii, 20, int, (int, int));
 IFACE(S14i, 14, void, (int));
 struct SVm
-{
+{ char pad_0x0[0x1c]; char f_0x1c; char pad_0x1d[0x2e]; bool f_0x4b; char pad_0x4c[0x58]; char f_0xa4; 
 	void M77E5(int);
 	void M77ED();
 	int M7803();
@@ -90,13 +89,13 @@ void SVm::M77ED() { ((S6i *)this)->m(((S20ii *)this)->m(0, 1)); }
 #pragma code_seg(".text$00877803")
 int SVm::M7803() { return ((S7b *)this)->m() == 0; }
 #pragma code_seg(".text$0087780E")
-void *SVm::M780E() { return &FLD(char, 0xA4); }
+void *SVm::M780E() { return &f_0xa4; }
 #pragma code_seg(".text$00877815")
-bool SVm::M7815() { return FLD(bool, 0x4B); }
+bool SVm::M7815() { return f_0x4b; }
 #pragma code_seg(".text$00877819")
 bool SVm::M7819(int a)
 {
-	((S14i *)&FLD(char, 0x1C))->m(a);
+	((S14i *)&f_0x1c)->m(a);
 	return true;
 }
 #pragma code_seg()

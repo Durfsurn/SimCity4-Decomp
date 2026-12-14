@@ -99,7 +99,7 @@ struct Rn_0057B170 { double FUN_00913761(double a, double b); int FUN_00913696()
 extern double DAT_00a80ac0, DAT_00a80990_0057B170;
 struct Th_0057B170 {
     V4_0057B170(t) V1_0057B170(t4) V1_0057B170(t5) virtual bool Proc_0057B170(U *u, int a, int b, bool c);
-    char pad0[0xc]; Rn_0057B170 rn; char pad1[0x2c]; W_prmw_0057B170<unsigned> id; char pad2[0x68]; Cm_0057B170 cm;
+    char pad_0xad0[0xc]; Rn_0057B170 rn; char pad_0xad1[0x2c]; W_prmw_0057B170<unsigned> id; char pad_0xad2[0x68]; Cm_0057B170 cm;
     bool F(int p1, int p2, char p3, int p4, int p5);
 };
 #pragma code_seg(".text$0057B170")

@@ -21,7 +21,7 @@ struct C_52F_0052F490 : Fill_52F_0052F490<55> {
     virtual void i80_0052F490(); virtual void i81_0052F490(); virtual void i82_0052F490(); virtual void i83_0052F490(); virtual void i84_0052F490(); virtual void i85_0052F490(); virtual void i86_0052F490(); virtual void i87_0052F490(); virtual void i88_0052F490(); virtual void i89_0052F490();
     virtual void i90_0052F490(); virtual void i91_0052F490(); virtual void i92_0052F490(); virtual void i93_0052F490(); virtual void i94_0052F490();
     virtual bool S100_0052F490(unsigned); virtual bool S101_0052F490(unsigned); virtual bool S102_0052F490(unsigned); virtual bool S103_0052F490(unsigned);
-    char pad[0xb4 - 4];
+    char pad_0x4[0xb4 - 4];
     void **vb, **ve;
     bool F55ca90_0052F490(unsigned p);
     bool Plain(unsigned p);

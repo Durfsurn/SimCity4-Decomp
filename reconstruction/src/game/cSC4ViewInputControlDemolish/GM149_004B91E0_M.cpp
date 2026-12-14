@@ -1,4 +1,4 @@
-struct G149Ref_004B91E0 { virtual void v0(); virtual void v1(); virtual void Release(); };
+struct G149Ref_004B91E0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
 struct G149Node_004B91E0 { int a; G149Node_004B91E0* parent; G149Node_004B91E0* left; G149Node_004B91E0* right; };
 struct G149Tree_004B91E0 {
     G149Node_004B91E0* head; unsigned count;
@@ -7,7 +7,7 @@ struct G149Tree_004B91E0 {
 void __cdecl G149Free_0090cf63(void* p);
 struct G149Base_004B91E0 { void Body_005fafc0(); };
 struct G149Demo_004B91E0 : G149Base_004B91E0 {
-    char pad[0x70 - sizeof(G149Base_004B91E0)];
+    char pad_0xad[0x70 - sizeof(G149Base_004B91E0)];
     G149Ref_004B91E0* r70;
     G149Ref_004B91E0* r74;
     int f78;

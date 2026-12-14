@@ -1,7 +1,7 @@
 //@@block 007D1DB0
 #include <hash_map>
 struct G1519O_007D1DB0_007D1DB0 {
-    virtual void v00_007D1DB0(); virtual void v04_007D1DB0(); virtual void v08_007D1DB0(); virtual void v0c_007D1DB0();
+    virtual void vfn_0x0(); virtual void v04_007D1DB0(); virtual void v08_007D1DB0(); virtual void v0c_007D1DB0();
     virtual void v10(int); virtual bool v14();
 };
 typedef std::hash_map<unsigned long, G1519O_007D1DB0_007D1DB0 *> G1519M_007D1DB0_007D1DB0;

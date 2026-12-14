@@ -3,7 +3,7 @@
 #pragma intrinsic(memcpy, memset)
 
 struct DecodeStream_0086E740_0086E740 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     unsigned limit;     // +0x1c
     unsigned pos;       // +0x20
     int avail;          // +0x24 samples left in the block buffer

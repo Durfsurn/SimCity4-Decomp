@@ -9,15 +9,15 @@ struct Z2_0062A480 { int a, b; __forceinline Z2_0062A480() : a(0), b(0) {} };
 typedef std::vector<int> VI_0062A480;
 typedef std::vector<unsigned long> VU_0062A480;
 struct IR62a_0062A480 {
-    int f0; Z1_0062A480 f4, f8, fc, f10, f14; char p18[0x28 - 0x18];
-    Z1_0062A480 f28, f2c, f30, f34, f38, f3c; char p40[0x48 - 0x40]; char f48_0062A480; char p49[3];
+    int f0; Z1_0062A480 f4, f8, fc, f10, f14; char pad_0x18[0x28 - 0x18];
+    Z1_0062A480 f28, f2c, f30, f34, f38, f3c; char pad_0x40[0x48 - 0x40]; char f48_0062A480; char pad_0x49[3];
     VU_0062A480 v4c; VI_0062A480 v58;
     HT62a_0062A480 h64;
-    int f78_0062A480; char p7c[4];
+    int f78_0062A480; char pad_0x7c[4];
     Str62a_0062A480 s80;
     VI_0062A480 v90, v9c, va8, vb4; Z1_0062A480 fc0; int fc4; int fc8_0062A480, fcc_0062A480;
     HT62a_0062A480 hd0;
-    int fe4; char fe8, fe9; char pea[2]; int fec, ff0, ff4, ff8;
+    int fe4; char fe8, fe9; char pad_0xea[2]; int fec, ff0, ff4, ff8;
     IR62a_0062A480();
 };
 #pragma code_seg(".text$0062A480")

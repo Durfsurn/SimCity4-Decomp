@@ -2,9 +2,9 @@
 struct Sub_8169_00816990 { char d[0x14]; };
 struct Net_8169_00816990
 {
-    char pad[0x1bc];
+    char pad_0xad[0x1bc];
     int state;
-    char pad2[0xa18 - 0x1c0];
+    char pad_0x1c0[0xa18 - 0x1c0];
     Sub_8169_00816990 a18;
     Sub_8169_00816990 a2c;
     int a40;

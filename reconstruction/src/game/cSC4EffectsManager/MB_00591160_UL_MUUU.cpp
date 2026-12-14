@@ -114,7 +114,7 @@ struct cSC4DecalEffect_00591160_00591160_00591160 {
     virtual void AddRef(); virtual void Release();
     cSC4DecalEffect_00591160_00591160_00591160();
     unsigned char Init();
-    char pad[0x120];
+    char pad_0xad[0x120];
 };
 template <class T> struct ARef_00591160_00591160_00591160
 {
@@ -125,7 +125,7 @@ template <class T> struct ARef_00591160_00591160_00591160
     __forceinline T *get() const { return p; }
 };
 struct cSC4EffectsManager_00591160_00591160_00591160 {
-    char pad[0xbc4];
+    char pad_0xad[0xbc4];
     std::vector<ARef_00591160_00591160_00591160<cSC4DecalEffect_00591160_00591160_00591160> > effects;
     std::vector<unsigned long> used;
     std::vector<unsigned long> freeIdx;

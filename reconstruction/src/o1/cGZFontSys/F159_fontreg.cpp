@@ -15,7 +15,7 @@ struct sPairUS
 	sPairUS(const uint32_t &k, const sCRZ &v);   // 0x004CCF20
 };
 struct sMapRes { void *it; bool inserted; };
-struct sMapHdr { char pad[8]; };
+struct sMapHdr { char pad_0xad[8]; };
 struct M34x
 {
 	void *header; uint32_t size;
@@ -29,9 +29,9 @@ class cLangFonts
 public:
 	bool SetName(uint32_t id, const cIGZString *name);   // 0x00895DCF
 	bool Init();                                          // 0x00895E68
-	char pad[8];
+	char pad_0xad[8];
 	uint8_t flag8;
-	char pad2[0x34 - 9];
+	char pad_0x9[0x34 - 9];
 	M34x m34;
 };
 

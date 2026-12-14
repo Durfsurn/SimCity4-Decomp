@@ -1,4 +1,4 @@
-struct G170E_Obj_004C74F0 { virtual void o0(); virtual void o1(); virtual void Release(); virtual void o3(); virtual void o4(); virtual void o5(); virtual void o6(); virtual void Get(int a, int *x, int *y, int *z); };
+struct G170E_Obj_004C74F0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void Get(int a, int *x, int *y, int *z); };
 struct G170E_Svc_004C74F0 { virtual bool QI(unsigned id, void **out); };
 extern G170E_Svc_004C74F0 *DAT_00b43d98;
 bool __cdecl G170E_Sub4c6bf0(int a, int b, int c);

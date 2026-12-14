@@ -2,7 +2,7 @@ struct G162Rel_00577D30 { virtual void d0(); virtual void d1(); virtual void Rel
 struct G162E_00577D30 { int key; int a, b, c; G162Rel_00577D30 *p; };
 void __cdecl G162Er_00624070(G162E_00577D30 *a, G162E_00577D30 *b, G162E_00577D30 *c, void *t, int z);
 struct G162X_00577D30 {
-    char pad[0xc4]; G162E_00577D30 *begin; G162E_00577D30 *end;
+    char pad_0xad[0xc4]; G162E_00577D30 *begin; G162E_00577D30 *end;
     bool F(int key);
 };
 #pragma code_seg(".text$00577D30")

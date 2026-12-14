@@ -26,11 +26,11 @@ struct Particle_00584250 {
     Particle_00584250 *Copy(const Particle_00584250 &o);
 };
 struct PNode_00584250 { PNode_00584250 *next, *prev; Particle_00584250 v; };
-struct Desc_00584250 { float x, y; char pad[0x20 - 8]; float vx, vy; };
+struct Desc_00584250 { float x, y; char pad_0x8[0x20 - 8]; float vx, vy; };
 struct cSC4RigidBodySimulator2D_00584250 { int AddObject(Desc_00584250 *d, int f); };
 __forceinline int FCeil_00584250(float a) { float t = (0.5f + a) + 12582912.0f; int r = *(int *)&t - 0x4b400000; int r1 = r - 1; if (a == (float)r1) r = r1; return r; }
 struct cSC4DynamicParticleSystem_00584250 {
-    char pad[0x10]; PNode_00584250 *list; char p1[0x28 - 0x14]; float scale; char p2[0x34 - 0x2c]; cSC4RigidBodySimulator2D_00584250 sim;
+    char pad_0xad[0x10]; PNode_00584250 *list; char pad_0x14[0x28 - 0x14]; float scale; char pad_0x2c[0x34 - 0x2c]; cSC4RigidBodySimulator2D_00584250 sim;
     Particle_00584250 *AddParticle(Desc_00584250 *d, cIGZUnknown *model);
 };
 #pragma code_seg(".text$00584250")

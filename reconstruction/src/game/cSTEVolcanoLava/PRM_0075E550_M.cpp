@@ -6,7 +6,7 @@ struct G108M_0075E550 {
 G108N_0075E550 *G108Reb_0075E550(G108N_0075E550 *z, G108N_0075E550 **root, G108N_0075E550 **left, G108N_0075E550 **right);
 void G108Del_0075E550(void *p);
 struct G108C_0075E550 {
-    char pad[0x118];
+    char pad_0xad[0x118];
     G108M_0075E550 m;
     void MarkSteamEnded(unsigned key);
 };

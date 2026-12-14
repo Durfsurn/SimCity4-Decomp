@@ -4,9 +4,9 @@
 #define V1 virtual void VP(vslot,__COUNTER__)();
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
-struct Item4B { V1 V1 virtual void Release(); char pad[0x1e4 - 4]; int f1e4; };
+struct Item4B { V1 V1 virtual void Release(); char pad_0x4[0x1e4 - 4]; int f1e4; };
 struct LN4B { LN4B* next; LN4B* prev; Item4B* item; };
-struct Cell4B { char pad[0x1c]; LN4B* list; };
+struct Cell4B { char pad_0xad[0x1c]; LN4B* list; };
 extern "C" void __cdecl Free4B(void* p);
 struct Mgr4B {
     V16 virtual Cell4B* GetCell(unsigned b);

@@ -1,5 +1,5 @@
-struct G104E_0068FDE0 { char pad[0xe0]; };
-struct G104B_0068FDE0 { char pad[0xe0]; struct { __int64 v; char p[120]; } e[12]; __int64 F(int i); };
+struct G104E_0068FDE0 { char pad_0xad[0xe0]; };
+struct G104B_0068FDE0 { char pad_0xad[0xe0]; struct { __int64 v; char pad_u1[120]; } e[12]; __int64 F(int i); };
 #pragma code_seg(".text$0068FDE0")
 __int64 G104B_0068FDE0::F(int i)
 {

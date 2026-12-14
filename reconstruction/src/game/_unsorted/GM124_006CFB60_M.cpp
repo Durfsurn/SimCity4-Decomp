@@ -10,7 +10,7 @@ struct G124St_006CFB60 {
 void __cdecl G124W_005D99A0(G124St_006CFB60 *s, int v);
 struct G124N_006CFB60 { G124N_006CFB60 *next; G124N_006CFB60 *prev; int val; };
 struct G124_006CFB60 {
-    char pad[0x14];
+    char pad_0xad[0x14];
     G124N_006CFB60 *head;
     bool Write(G124St_006CFB60 *s);
 };

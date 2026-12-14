@@ -1,6 +1,6 @@
 //@@block 00466530
 struct O466530 {
-    virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual void a5();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();
     virtual int QI();
     virtual unsigned Type();
 };

@@ -49,7 +49,7 @@ struct cSC4Vehicle {
     V64 V16 V16 virtual void s200();
     V16 V16 V4 V4 V4 V1 V1 V1 virtual void s2c0(int, int);
     V4 V4 V4 V1 V1 virtual void s2fc(float);
-    char pad[0x250]; float v254;
+    char pad_0xad[0x250]; float v254;
     bool TA_DoAnimationTick(int, float);
     bool DoAnimationTick(int n, float dt);
 };

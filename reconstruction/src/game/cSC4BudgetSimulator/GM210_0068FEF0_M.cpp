@@ -1,6 +1,6 @@
 extern "C" double __cdecl pow(double, double);
 struct G210_0068FEF0 {
-	char pad[0x7c0];
+	char pad_0xad[0x7c0];
 	float rate;
 	unsigned term;
 	int Pay(__int64 n);

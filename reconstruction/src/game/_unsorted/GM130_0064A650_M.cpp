@@ -1,9 +1,9 @@
 struct G130S_0064A650 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual void a5(); virtual void a6(); virtual void a7(); virtual void a8(); virtual void a9(); virtual void a10(); virtual void a11(); virtual void a12(); virtual void a13(); virtual void a14(); virtual void a15(); virtual void a16(); virtual void a17(); virtual void a18(); virtual void a19(); virtual void Do(void *p, int x); };
 struct G130L_0064A650 { G130L_0064A650 *next; G130L_0064A650 *prev; char *obj; };
-struct G130E_0064A650 { char pad[4]; G130L_0064A650 *lst; char done; char pad2[0x2c - 9]; };
+struct G130E_0064A650 { char pad_0xad[4]; G130L_0064A650 *lst; char done; char pad_0x9[0x2c - 9]; };
 extern G130S_0064A650 *DAT_00b43d0c;
 struct G130C_0064A650 {
-    char pad[0xac];
+    char pad_0xad[0xac];
     G130E_0064A650 *b, *e;
     void Ins_0064A650();
 };

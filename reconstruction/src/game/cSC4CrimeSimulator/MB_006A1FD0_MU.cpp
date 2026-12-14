@@ -14,8 +14,8 @@ struct Disp_006A1FD0 { V4 virtual void s4(Msg_006A1FD0*, int); };
 extern SimDate_006A1FD0* DAT_00b43d98_006A1FD0;
 void* FUN_009133da_006A1FD0(uint);
 struct TS_006A1FD0_006A1FD0 {
-    char p0[0x10]; char x10; char p11[0x3b]; Disp_006A1FD0* x4c; char p50[0x2c]; int x7c; char p80[0xc]; float x8c; uchar x90; char p91[3];
-    uint x94; uint x98; char p9c[0xc0]; Curve_006A1FD0 x15c; char p15d[0x13]; float x170;
+    char pad_u1[0x10]; char x10; char pad_0x11[0x3b]; Disp_006A1FD0* x4c; char pad_0x50[0x2c]; int x7c; char pad_0x80[0xc]; float x8c; uchar x90; char pad_0x91[3];
+    uint x94; uint x98; char pad_0x9c[0xc0]; Curve_006A1FD0 x15c; char pad_0x15d[0x13]; float x170;
     void FUN_0069fb00_006A1FD0(); void FUN_0069f780_006A1FD0(); uint FUN_0069f360_006A1FD0(); void FUN_0069fc40_006A1FD0(); void FUN_006a1530_006A1FD0();
     int FUN_006a1de0_006A1FD0(uint); void FUN_0069fd70_006A1FD0();
     void FUN_006a1fd0(int);

@@ -12,7 +12,7 @@ struct Ob2c_004CAAE0 : Unk_004CAAE0 { V4 V1 virtual void GetPos(Vec3_004CAAE0 *)
 struct World { V64 V16 V4 virtual void f150(); V4 V4 V1 V1 virtual char f17c(float, float, int *, int *); };
 extern World *DAT_00b43cec_004CAAE0;
 struct QCtl_004CAAE0 {
-    char p00[0x2c]; Ob2c_004CAAE0 *m2c; int rect[4]; char p40[0x98 - 0x40]; int m98;
+    char pad_0x0[0x2c]; Ob2c_004CAAE0 *m2c; int rect[4]; char pad_0x40[0x98 - 0x40]; int m98;
     void ShowAll_004CAAE0(int *r);
     bool GetNetworkOccupantPaths();
 };

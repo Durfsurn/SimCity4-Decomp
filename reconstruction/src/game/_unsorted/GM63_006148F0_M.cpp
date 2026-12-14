@@ -1,5 +1,5 @@
 struct G63L_006148F0 {
-	virtual void d0(); virtual void Lock(); virtual void Unlock();
+	virtual void vfn_0x0(); virtual void Lock(); virtual void Unlock();
 };
 struct G63A_006148F0 { void *Alloc_005B9FC0(int n); };
 extern char DAT_00b62698[];

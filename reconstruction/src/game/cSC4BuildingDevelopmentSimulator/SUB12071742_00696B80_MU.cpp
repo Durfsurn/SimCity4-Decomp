@@ -1,6 +1,6 @@
 #include <vector>
 struct G183_X_00696B80_00696B80 { int x; };
-struct G183_O_00696B80_00696B80 { char pad[0x1c]; unsigned flags; };
+struct G183_O_00696B80_00696B80 { char pad_0xad[0x1c]; unsigned flags; };
 extern const unsigned DAT_00ab0a40_00696B80[];
 struct G183_C_00696B80_00696B80 {
     static bool __cdecl Fn_005FF510_00696B80(G183_X_00696B80_00696B80 *o, unsigned key, std::vector<unsigned> *v);

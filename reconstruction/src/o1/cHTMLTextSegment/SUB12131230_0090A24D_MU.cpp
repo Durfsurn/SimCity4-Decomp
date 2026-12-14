@@ -75,7 +75,7 @@ struct sStrCD5_0090A24D { virtual void V0_0090A24D(); std::string s; uint32_t rc
 
 // ---- cHtmlParserView_0090A24D model (names inferred) ----
 #define FLD_0090A24D(t, o) (*(t *)((char *)this + (o)))
-struct sTagSetD4_0090A24D { char pad[12]; };
+struct sTagSetD4_0090A24D { char pad_0xad[12]; };
 extern sTagSetD4_0090A24D gTS_B624A4, gTS_B624B8, gTS_B624C4, gTS_B624D0, gTS_B624DC, gTS_B624E8, gTS_B624F4, gTS_B62500, gTS_B6250C, gTS_B62518_0090A24D;
 bool IsInTagSet_0090A24D(int tag, const sTagSetD4_0090A24D &set);   // 0x008FEE4A (cdecl)
 
@@ -91,10 +91,10 @@ public:
 	virtual ~cHtmlSink_0090A24D();
 	virtual void Add(cHtmlItem_0090A24D *item);
 };
-struct cHtmlItemBlk_0090A24D : public cHtmlItem_0090A24D { cHtmlItemBlk_0090A24D(int kind, int idx); char pad[4]; };   // 0x908704, size 0x2c
+struct cHtmlItemBlk_0090A24D : public cHtmlItem_0090A24D { cHtmlItemBlk_0090A24D(int kind, int idx); char pad_0xad[4]; };   // 0x908704, size 0x2c
 struct cHtmlItemY_0090A24D : public cHtmlItem_0090A24D { cHtmlItemY_0090A24D(); };   // 0x8FED34, size 0x28
-struct cHtmlItemZ_0090A24D : public cHtmlItem_0090A24D { cHtmlItemZ_0090A24D(); void SetStr_0090A24D(cRZString *s); char pad[0x14]; };   // SetStr_0090A24D 0x8FE68F   // 0x8FEE14, size 0x3c
-struct cTagEntry_0090A24D { char pad[0x18]; int id; };
+struct cHtmlItemZ_0090A24D : public cHtmlItem_0090A24D { cHtmlItemZ_0090A24D(); void SetStr_0090A24D(cRZString *s); char pad_0xad[0x14]; };   // SetStr_0090A24D 0x8FE68F   // 0x8FEE14, size 0x3c
+struct cTagEntry_0090A24D { char pad_0xad[0x18]; int id; };
 struct cTagMap_0090A24D { cTagEntry_0090A24D *Find(const sStrCD5_0090A24D *key); };   // 0x8FEAD9
 extern cTagMap_0090A24D gTagMap_0090A24D;   // 0xB624A4
 
@@ -104,16 +104,16 @@ template <> struct Fill4_0090A24D<0> {};
 template <int O> struct VCall0b_0090A24D : Fill4_0090A24D<O / 4> { virtual bool s() = 0; };
 struct cColorSvc_0090A24D : Fill4_0090A24D<0x88 / 4> { virtual unsigned MakeColor(long r, long g, long b) = 0; };
 cColorSvc_0090A24D *GetColorSvc_0090A24D();   // 0x913C1A
-struct cHtmlItemTd_0090A24D : public cHtmlItem_0090A24D { cHtmlItemTd_0090A24D(); void F9083C5_0090A24D(cRZString *s); void F8FE64E_0090A24D(cRZString *s); char pad[0x6c]; };   // ctor 0x908723, size 0x94
+struct cHtmlItemTd_0090A24D : public cHtmlItem_0090A24D { cHtmlItemTd_0090A24D(); void F9083C5_0090A24D(cRZString *s); void F8FE64E_0090A24D(cRZString *s); char pad_0xad[0x6c]; };   // ctor 0x908723, size 0x94
 struct cURL2_0090A24D
 {
 	cURL2_0090A24D();   // 0x8216E0
 	~cURL2_0090A24D();   // 0x8128A0
 	void Resolve_0090A24D(cRZString *rel, void *base);   // 0x823A90
 	cRZString *Get();   // 0x8216C0
-	char pad[0xbc];
+	char pad_0xad[0xbc];
 };
-struct cDocBg_0090A24D { char pad[0x40]; char flag; void F8FE5D1_0090A24D(unsigned *c); void F9081D2_0090A24D(cRZString *s); void F90820F_0090A24D(cRZString *s); short F90824C_0090A24D(cRZString *s); };
+struct cDocBg_0090A24D { char pad_0xad[0x40]; char flag; void F8FE5D1_0090A24D(unsigned *c); void F9081D2_0090A24D(cRZString *s); void F90820F_0090A24D(cRZString *s); short F90824C_0090A24D(cRZString *s); };
 class cHtmlParserView_0090A24D : public Fill4_0090A24D<0x40 / 4>
 {
 public:
@@ -217,7 +217,7 @@ int F90A8F5_0090A24D(void *strobj, int n);   // cdecl
 struct cLineLayout_0090A24D
 {
 	bool Flush(cHtmlCtxD4_0090A24D *ctx);
-	char pad[0x40];
+	char pad_0xad[0x40];
 };
 
 #pragma code_seg(".text$0090A24D")
@@ -306,7 +306,7 @@ bool F90C1D4_0090A24D(void *self, void *img, void *data, void *surf);
 struct cGimexLoadD4_0090A24D
 {
 	bool LoadWith_0090A24D(void *ld, int idx, void *surf, unsigned fmt);
-	char pad[0x20];
+	char pad_0xad[0x20];
 	sWBuf_0090A24D buf;
 	void *data;
 	bool F90C1D4_0090A24D(void *img, void *dat, void *surf);

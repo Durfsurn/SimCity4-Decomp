@@ -8,11 +8,11 @@ struct Ch_004E5920 { V16 V16 virtual void f80(int,int,int); virtual void f84(int
 struct Inner_004E5920 { V4 V4 V1 V1 V1 virtual void f2c(int); V4 virtual void f40(int); V16 virtual void f84(Ch_004E5920*); };
 struct Obj_004E5920 { V1 V1 virtual void Release(); V1 V1 V1 virtual Inner_004E5920* Get(); };
 struct Mgr_004E5920 { V4 V4 V4 virtual void f30(Obj_004E5920*); virtual char f34(int,int,Obj_004E5920**,int,int,int,int); };
-struct Node_004E5920 { Node_004E5920* next; Node_004E5920* prev; char b8; char b9; char pa[2]; unsigned c; unsigned m10; char p14[0xc]; Ch_004E5920* ch; };
+struct Node_004E5920 { Node_004E5920* next; Node_004E5920* prev; char b8; char b9; char pad_u1[2]; unsigned c; unsigned m10; char pad_0x14[0xc]; Ch_004E5920* ch; };
 struct Pt_004E5920 { float x, y, z; };
 struct Layer_004E5920 {
-    char p0[0xd]; char b_d; char p1[0x34-0xe]; int m34; char p2[4]; Pt_004E5920 pts[9]; int a8;
-    char p3[0xdc-0xac]; unsigned dc; unsigned e0; char p4[0x180-0xe4]; Node_004E5920* head; char p5[0x1f0-0x184]; unsigned m1f0;
+    char pad_u2[0xd]; char b_d; char pad_0xe[0x34-0xe]; int m34; char pad_u3[4]; Pt_004E5920 pts[9]; int a8;
+    char pad_0xac[0xdc-0xac]; unsigned dc; unsigned e0; char pad_0xe4[0x180-0xe4]; Node_004E5920* head; char pad_0x184[0x1f0-0x184]; unsigned m1f0;
     void FUN_004e4aa0_004E5920();
     void Update(int);
 };

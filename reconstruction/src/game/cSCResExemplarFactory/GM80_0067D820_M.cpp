@@ -3,7 +3,7 @@ struct G80Sec_0067D820 { virtual void s0(); virtual void s1(); virtual void s2()
 struct G80Ex_0067D820 {
   virtual bool QI(unsigned id, void **out);
   G80Sec_0067D820 sec;
-  char pad[0x40 - 8];
+  char pad_0x8[0x40 - 8];
   G80Ex_0067D820 *Ctor_0067CC50();
 };
 void *__cdecl G80New_005E55E0(unsigned n);

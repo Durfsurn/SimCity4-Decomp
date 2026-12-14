@@ -381,7 +381,7 @@ struct T683_00683F50 { int a, b, c; };
 #define V64 V16 V16 V16 V16
 struct O683_00683F50 { V4_00683F50 virtual unsigned s4(); V1_00683F50 virtual void s6(int); V64 V16 V16 virtual int *s103(); };
 struct Q683_00683F50 { V4_00683F50 V4_00683F50 V1_00683F50 virtual void s9(T683_00683F50 *); V4_00683F50 V1_00683F50 V1_00683F50 virtual void s16(); };
-struct C683_00683F50 { char pad[0x104]; Q683_00683F50 *q; int o; void F(int a); };
+struct C683_00683F50 { char pad_0xad[0x104]; Q683_00683F50 *q; int o; void F(int a); };
 #pragma code_seg(".text$00683F50")
 void C683_00683F50::F(int a)
 {

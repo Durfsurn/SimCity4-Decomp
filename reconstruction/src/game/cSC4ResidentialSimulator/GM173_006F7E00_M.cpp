@@ -20,7 +20,7 @@ struct G173_M_006F7E00 {
 extern G173_M_006F7E00 *DAT_00b43d08;
 void FUN_005e5200(float a, float b, float c, int d, int e, int f, int g);
 struct G173_006F7E00 {
-    char pad[0x324];
+    char pad_0xad[0x324];
     float k;
     void Do(G173_V_006F7E00 *p1, float p2, int p3, int p4, int p5, int p6);
 };

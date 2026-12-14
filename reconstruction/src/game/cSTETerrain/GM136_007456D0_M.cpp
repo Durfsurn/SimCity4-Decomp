@@ -1,4 +1,4 @@
-struct G136I_007456D0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6();  virtual void Put(unsigned short); };
+struct G136I_007456D0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18();  virtual void Put(unsigned short); };
 struct G136R_007456D0 {
     int a, b;
     G136I_007456D0* ifc;
@@ -7,11 +7,11 @@ struct G136R_007456D0 {
     bool Open_005D9670();
     void Dtor_005D9D50();
 };
-struct G136E_007456D0 { char p[0x22]; unsigned short v; char q[0x24 - 0x24]; };
+struct G136E_007456D0 { char pad_u1[0x22]; unsigned short v; char q[0x24 - 0x24]; };
 struct G136C_007456D0 {
-    char p0[0x5c];
+    char pad_u2[0x5c];
     unsigned cnt;
-    char p1[0x6c - 0x60];
+    char pad_0x60[0x6c - 0x60];
     char* arr;
     char* get() {return arr;}
     bool F(int a);

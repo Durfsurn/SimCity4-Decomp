@@ -6,9 +6,9 @@ struct Proc1174 { void Dtor(); };
 struct Inst1174 { void Dtor(); };
 struct Mdl1174 {
     void *vt;
-    char pad04[0x1c];
+    char pad_0xad04[0x1c];
     int *vbptr;
-    char pad24[0x9c - 0x24];
+    char pad_0x24[0x9c - 0x24];
     Proc1174 proc;
     void *Del(unsigned char flags);
 };

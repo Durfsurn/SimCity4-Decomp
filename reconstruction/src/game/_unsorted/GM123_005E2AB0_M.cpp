@@ -9,7 +9,7 @@ struct G123_Strm_005E2AB0 {
     virtual unsigned char M48();
 };
 struct G123_Occ_005E2AB0 {
-    char pad[0x30];
+    char pad_0xad[0x30];
     int f30, f34, f38;
     int f3c[4];
     char s4c[12];

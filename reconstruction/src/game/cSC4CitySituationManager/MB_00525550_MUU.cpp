@@ -101,7 +101,7 @@ struct cISC4CitySituationManager_VT_00525550_00525550 {        // interface of c
 };
 // ---- end generated types ----
 struct L_00525550_00525550_00525550;
-struct X_00525550_00525550_00525550 { char pad[4]; };
+struct X_00525550_00525550_00525550 { char pad_0xad[4]; };
 struct Y_00525550_00525550_00525550 { virtual void a0_00525550_00525550(); virtual void a1_00525550_00525550(); virtual void a2(); virtual void a3_00525550_00525550(); virtual void a4_00525550_00525550(); virtual void a5_00525550_00525550(); virtual void a6_00525550_00525550(); virtual void a7_00525550_00525550(); virtual void a8(); virtual void a9_00525550_00525550();
     virtual void Get(char *out); };
 struct P_00525550_00525550_00525550 { virtual void a0_00525550_00525550(); virtual void a1_00525550_00525550(); virtual void a2(); virtual void a3_00525550_00525550(); virtual void a4_00525550_00525550();

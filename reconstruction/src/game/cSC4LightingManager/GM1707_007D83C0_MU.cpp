@@ -28,14 +28,14 @@ struct V2_D83_007D83C0 {
 extern char DAT_00b0dc54_007D83C0;
 struct V3_D83_007D83C0 { float x, y, z; };
 struct Col_D83_007D83C0 { float r, g, b; Col_D83_007D83C0() {} Col_D83_007D83C0(float a, float c, float d) : r(a), g(c), b(d) {} Col_D83_007D83C0(const Col_D83_007D83C0& o) : r(o.r), g(o.g), b(o.b) {} };
-struct Img_D83_007D83C0 { char p0[0xc]; unsigned int w, h; };
-struct Buf_D83_007D83C0 { unsigned int* data; char p0[0x10]; unsigned int stride; };
+struct Img_D83_007D83C0 { char pad_u1[0xc]; unsigned int w, h; };
+struct Buf_D83_007D83C0 { unsigned int* data; char pad_u2[0x10]; unsigned int stride; };
 extern const float DAT_00abb4f8_007D83C0;
 __forceinline unsigned int FF_D83_007D83C0(float f) { float t = (f - 0.5f) + DAT_00abb4f8_007D83C0; unsigned int i = *(int*)&t - 0x4B400000; unsigned int j = i + 1; if (f == (float)(int)j) i = j; return i; }
 struct M2_D83_007D83C0 { float a, b, c, d; V2_D83_007D83C0 operator*(const V2_D83_007D83C0& v) const { return V2_D83_007D83C0(a * v.x + b * v.y, c * v.x + d * v.y); } };
 struct LM_D83_007D83C0 {
     V16 V4 V1 V1 V1 virtual Col_D83_007D83C0 Def_007D83C0(const V3_D83_007D83C0* p);
-    char p0[0x7c - 4]; M2_D83_007D83C0 m; char p1[0xc4 - 0x8c]; Img_D83_007D83C0* img; Buf_D83_007D83C0* buf;
+    char pad_0x4[0x7c - 4]; M2_D83_007D83C0 m; char pad_0x8c[0xc4 - 0x8c]; Img_D83_007D83C0* img; Buf_D83_007D83C0* buf;
     Col_D83_007D83C0 Get(const V3_D83_007D83C0* p);
 };
 #pragma code_seg(".text$007D83C0")

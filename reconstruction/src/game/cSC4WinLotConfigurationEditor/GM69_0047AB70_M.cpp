@@ -1,6 +1,6 @@
 struct G69M_0047AB70 { bool Fn(void *p, int b, int a); };
 extern G69M_0047AB70 *DAT_00b43d18;
-struct G69_0047AB70 { char p0[0x168]; char sub[0x188 - 0x168]; int a; int pad; int b; bool Write(); };
+struct G69_0047AB70 { char pad_u1[0x168]; char sub[0x188 - 0x168]; int a; int pad; int b; bool Write(); };
 #pragma code_seg(".text$0047AB70")
 bool G69_0047AB70::Write()
 {

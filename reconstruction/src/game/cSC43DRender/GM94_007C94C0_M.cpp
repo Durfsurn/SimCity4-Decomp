@@ -9,12 +9,12 @@ struct G94V_007C94C0 {
   virtual void d32(); virtual void d33(); virtual void d34(); virtual void d35(); virtual void d36(); virtual void d37(); virtual void d38(); virtual void d39();
   virtual void d40(); virtual void d41(); virtual void d42(); virtual void d43(); virtual void d44(); virtual void d45(); virtual void d46();
   virtual void m47(int);
-  char pad[0x114 - 4]; G94Q_007C94C0 *q; char pad2[0x160 - 0x118]; char f160; char pad3[0x13]; char f174;
+  char pad_0x4[0x114 - 4]; G94Q_007C94C0 *q; char pad_0x118[0x160 - 0x118]; char f160; char pad_0xad3[0x13]; char f174;
   void F7C3C60(G94R_007C94C0 *r); void F7C3E90(); void F7C7370(); void F7C3ED0();
   void UpdateViewportRect(G94R_007C94C0 *r);
 };
 extern char DAT_00b43cc4[];
-struct G94G_007C94C0 { char p[0xc]; struct { char p[0x5c]; char f; } *c; };
+struct G94G_007C94C0 { char pad_u1[0xc]; struct { char pad_u2[0x5c]; char f; } *c; };
 #pragma code_seg(".text$007C94C0")
 void G94V_007C94C0::UpdateViewportRect(G94R_007C94C0 *r)
 {

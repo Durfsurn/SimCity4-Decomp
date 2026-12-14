@@ -9,16 +9,16 @@ virtual void v1_0(); virtual void v1_1(); virtual void v1_2(); virtual void v1_3
 };
 struct G74S_Sub_007E62C0 { void F_0089058F(); };
 struct G74S_Win_007E62C0 {
-	char pad0[0xf0];
+	char pad_0xad0[0xf0];
 	G74S_A_007E62C0* a;
 	G74S_Z_007E62C0* z;
-	char pad1[0x154 - 0xf8];
+	char pad_0xf8[0x154 - 0xf8];
 	G74S_T_007E62C0* t;
-	char pad2[0x160 - 0x158];
+	char pad_0x158[0x160 - 0x158];
 	G74S_Sub_007E62C0 sub;
-	char pad3[0x178 - 0x160 - 1];
+	char pad_0xad3[0x178 - 0x160 - 1];
 	char flag;
-	char pad4[0x368 - 0x179];
+	char pad_0x179[0x368 - 0x179];
 	int limit;
 	bool ZoomIn();
 };

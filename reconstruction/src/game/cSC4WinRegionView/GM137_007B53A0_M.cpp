@@ -1,15 +1,15 @@
-struct G137G_007B53A0 { virtual void t0(); virtual void t1(); virtual void t2(); virtual void t3(); virtual void t4(); virtual void t5(); virtual void t6(); virtual void t7(); virtual void t8(); virtual void t9(); virtual void t10(); virtual void t11(); virtual void t12(); virtual void t13(); virtual void t14(); virtual void t15(); virtual void t16(); virtual void t17(); virtual void t18(); virtual void t19(); virtual void t20(); virtual void t21(); virtual void t22(); virtual void t23(); virtual void t24(); virtual void t25(); virtual void t26(); virtual void t27(); virtual void t28(); virtual void t29(); virtual void t30(); virtual void t31(); virtual void t32();
+struct G137G_007B53A0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44(); virtual void vfn_0x48(); virtual void vfn_0x4c(); virtual void vfn_0x50(); virtual void vfn_0x54(); virtual void vfn_0x58(); virtual void vfn_0x5c(); virtual void vfn_0x60(); virtual void vfn_0x64(); virtual void vfn_0x68(); virtual void vfn_0x6c(); virtual void vfn_0x70(); virtual void vfn_0x74(); virtual void vfn_0x78(); virtual void vfn_0x7c(); virtual void vfn_0x80();
 	virtual void Unreg(void* p);
 };
 extern G137G_007B53A0* DAT_00b43dd0;
-struct G137R_007B53A0 { virtual void s0(); virtual void s1(); virtual void Release(); void Fn_007B5350(); };
+struct G137R_007B53A0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); void Fn_007B5350(); };
 struct G137V_007B53A0 { void Fn_00527180(void* a, void* b); };
 struct G137W_007B53A0 {
-	char pad[0xe0];
+	char pad_0xad[0xe0];
 	G137R_007B53A0* r0;
-	char pad2[0x10c - 0xe4];
+	char pad_0xe4[0x10c - 0xe4];
 	G137R_007B53A0* r1;
-	char pad3[0x11c - 0x110];
+	char pad_0x110[0x11c - 0x110];
 	void* vs; void* ve;
 	bool Base_0099BC31();
 	void Fn_007B3C10();

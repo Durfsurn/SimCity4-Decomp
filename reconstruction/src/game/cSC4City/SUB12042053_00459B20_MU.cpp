@@ -16,7 +16,7 @@ void LoadDefaultB_00459B20(IProps_00459B20 *);
 void *NewArr_00459B20(unsigned);
 void DelArr_00459B20(void *);
 struct CityX_00459B20 {
-    char p[0x204]; bool loaded;
+    char pad_u1[0x204]; bool loaded;
     void LoadProps(IProps_00459B20 *dst, const cIGZString &path, bool reset);
 };
 #pragma code_seg(".text$00459B20")

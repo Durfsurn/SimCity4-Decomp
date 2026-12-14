@@ -1,7 +1,7 @@
 struct G102Q_K_005D7C00 {
-    virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c();
     virtual int Cmp(G102Q_K_005D7C00* o, int f);
-    char pad[0x14 - 4];
+    char pad_0x4[0x14 - 4];
     unsigned id;
 };
 struct G102Q_005D7C00 { bool Less(G102Q_K_005D7C00* a, G102Q_K_005D7C00* b); };

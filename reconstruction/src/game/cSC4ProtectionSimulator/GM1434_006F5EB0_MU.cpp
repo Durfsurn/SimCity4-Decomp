@@ -4,7 +4,7 @@
 #define V1 virtual void VP(vslot,__COUNTER__)();
 #define V4 V1 V1 V1 V1
 struct G705_006F5EB0 { V4 V4 V4 virtual int W(); virtual int H(); };
-struct P705_006F5EB0 { char p0[0x78]; G705_006F5EB0* grid; char p7c[0x98 - 0x7c]; float scale; void Calc(int, int, int, char**, char**); };
+struct P705_006F5EB0 { char pad_u1[0x78]; G705_006F5EB0* grid; char pad_0x7c[0x98 - 0x7c]; float scale; void Calc(int, int, int, char**, char**); };
 #define CELL705(i) \
     { \
         int t = *(short*)(*(char**)(*src + off) + (y + i) * 2); \

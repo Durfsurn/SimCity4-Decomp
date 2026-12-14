@@ -5,7 +5,7 @@ struct G229D_Rect_00755F30 {
 extern int DAT_00b4c744_00755F30;
 extern int DAT_00b4c748_00755F30;
 struct G1735_5F30_00755F30 {
-    char pad[0x25]; char dirty; char pad1[2];
+    char pad_0xad[0x25]; char dirty; char pad_0xad1[2];
     G229D_Rect_00755F30 rect;
     void Set(const G229D_Rect_00755F30 *p);
 };

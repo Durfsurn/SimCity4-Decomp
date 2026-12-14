@@ -1,4 +1,4 @@
-struct G140E_Part_005B7C20 { G140E_Part_005B7C20 *next; char p1[0x18]; unsigned f1c, f20, f24; char p2[0x10]; unsigned f38, f3c, f40; G140E_Part_005B7C20 *Init_005B9DF0(); };
+struct G140E_Part_005B7C20 { G140E_Part_005B7C20 *next; char pad_u1[0x18]; unsigned f1c, f20, f24; char pad_u2[0x10]; unsigned f38, f3c, f40; G140E_Part_005B7C20 *Init_005B9DF0(); };
 struct G140E_Pool_005B7C20 { unsigned a, b; void *c; G140E_Part_005B7C20 *freel; void Grow_005A61B0(); };
 extern G140E_Pool_005B7C20 DAT_00b0a67c;
 extern unsigned DAT_00b22d70;

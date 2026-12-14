@@ -1,18 +1,18 @@
 #include <list>
 #include <utility>
 struct Grid630_0073E630 {
-    virtual void v0_0073E630(); virtual void v1_0073E630(); virtual void v2_0073E630(); virtual void v3(); virtual void v4(); virtual void v5_0073E630(); virtual void v6_0073E630(); virtual void v7_0073E630(); virtual void v8_0073E630(); virtual void v9_0073E630();
-    virtual void v10_0073E630(); virtual void v11_0073E630();
+    virtual void v0_0073E630(); virtual void v1_0073E630(); virtual void v2_0073E630(); virtual void v3(); virtual void v4(); virtual void v5_0073E630(); virtual void v6_0073E630(); virtual void v7_0073E630(); virtual void vfn_0x20(); virtual void vfn_0x24();
+    virtual void vfn_0x28(); virtual void vfn_0x2c();
     virtual int SizeX(); virtual int SizeZ();
-    virtual void v14_0073E630(); virtual void v15_0073E630(); virtual void v16_0073E630(); virtual void v17_0073E630(); virtual void v18_0073E630(); virtual void v19_0073E630(); virtual void v20_0073E630(); virtual void v21_0073E630();
+    virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44(); virtual void vfn_0x48(); virtual void vfn_0x4c(); virtual void vfn_0x50(); virtual void vfn_0x54();
     virtual short Get(int x, int z);
-    virtual void v23_0073E630(); virtual void v24_0073E630(); virtual void v25_0073E630();
+    virtual void vfn_0x5c(); virtual void vfn_0x60(); virtual void vfn_0x64();
     virtual void Set(int x, int z, int v);
 };
 struct Fill630_0073E630 {
     virtual void v0_0073E630(); virtual void v1_0073E630(); virtual void v2_0073E630(); virtual void v3(); virtual void v4(); virtual void v5_0073E630(); virtual void v6_0073E630(); virtual void v7_0073E630();
     virtual bool Ok_0073E630(int x, int z, int a, int b);
-    char pad[0x4c - 4];
+    char pad_0x4[0x4c - 4];
     Grid630_0073E630* grid;
     void Flood(int x, int z, int v);
 };

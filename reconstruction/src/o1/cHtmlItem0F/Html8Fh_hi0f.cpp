@@ -7,7 +7,7 @@ class cHtmlContainer
 {
 public:
 	virtual ~cHtmlContainer();    // 0x009086B7
-	char pad04[0x24];             // base part of the 0x28-byte container
+	char pad_0xad04[0x24];             // base part of the 0x28-byte container
 };
 
 struct tRZBuf

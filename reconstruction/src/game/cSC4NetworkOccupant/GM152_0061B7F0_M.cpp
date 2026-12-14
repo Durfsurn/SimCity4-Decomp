@@ -21,7 +21,7 @@ struct G152_M_0061B7F0 { G152_O_0061B7F0 *Ctor_009134D6(); };
 void *__cdecl G152_New_009133DA(unsigned n);
 extern G152_L_0061B7F0 *DAT_00b43ccc;
 struct G152_B_0061B7F0 {
-    char pad[4]; char pad4[0x105-4]; char f105;
+    char pad_0xad[4]; char pad4[0x105-4]; char f105;
     void Set(char v);
 };
 #pragma code_seg(".text$0061B7F0")

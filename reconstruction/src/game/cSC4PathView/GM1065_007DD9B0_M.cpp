@@ -1,12 +1,12 @@
 //@@block 007DD9B0
 struct Xf_7dd { bool f0; bool f1; float m[9]; float t[3]; float s; };
 struct DC_7dd {
-    char pad[0xbc]; int mbc;
+    char pad_0xad[0xbc]; int mbc;
     void SetDepthOffset(int); void ResetMV(); void SetModel(const Xf_7dd*);
 };
 struct Node_7dd { Node_7dd* next; Node_7dd* prev; int data; };
 struct PV_7dd {
-    char pad[0x14]; Node_7dd* m14;
+    char pad_0xad[0x14]; Node_7dd* m14;
     void DrawPath(DC_7dd*, int*); bool Update(DC_7dd* dc);
 };
 #pragma code_seg(".text$007DD9B0")

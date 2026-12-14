@@ -9,8 +9,8 @@ void FUN_0090cf63_005A2400(void*);
 struct Str2400_005A2400 { char* a; char* b; char* c; void Init(); };
 struct Rec2400_005A2400 { float f0, f1; Str2400_005A2400 s; };
 struct Tgt2400_005A2400 { void Set(Rec2400_005A2400*); };
-struct H2400_005A2400 { char pad[0xc]; Tgt2400_005A2400 t; };
-struct Own2400_005A2400 { char pad[0x490]; H2400_005A2400* m490; };
+struct H2400_005A2400 { char pad_0xad[0xc]; Tgt2400_005A2400 t; };
+struct Own2400_005A2400 { char pad_0xad[0x490]; H2400_005A2400* m490; };
 #pragma code_seg(".text$005A2400")
 void __stdcall Fn_005a2400_005A2400(IVec2400_005A2400* p1, Own2400_005A2400* p2)
 {

@@ -4,7 +4,7 @@ struct G125L_004E50A0 {
     void Stop();
 };
 struct G125A_004E50A0 {
-    char pad[0x28];
+    char pad_0xad[0x28];
     G125L_004E50A0 *a;
     G125L_004E50A0 *b;
     G125L_004E50A0 *c;

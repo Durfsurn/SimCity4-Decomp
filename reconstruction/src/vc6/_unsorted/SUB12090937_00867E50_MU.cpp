@@ -1,6 +1,6 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
 struct V_00867E50 {
-	char pad[0x58]; signed char f58; char p59[3]; unsigned char f5c; char p5d[0x68 - 0x5d];
+	char pad_0xad[0x58]; signed char f58; char pad_0x59[3]; unsigned char f5c; char pad_0x5d[0x68 - 0x5d];
 	signed char *p68; int f6c; signed char *p70; short f74; short f76; short f78; unsigned short f7a; unsigned short f7c; short f7e;
 };
 extern V_00867E50 *g_b50ae4_00867E50;

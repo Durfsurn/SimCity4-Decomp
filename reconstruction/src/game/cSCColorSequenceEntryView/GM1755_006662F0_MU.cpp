@@ -7,7 +7,7 @@
 #define V64 V16 V16 V16 V16
 struct Q267_007C61A0_006662F0 { int x, y; };
 struct Sub6_006662F0 { V4 virtual unsigned Count(); V64 V16 V16 V1 V1 virtual Q267_007C61A0_006662F0* Pts(); };
-struct C6_006662F0 { char p0[4]; Sub6_006662F0 s4; char p8[0x20]; std::vector<Q267_007C61A0_006662F0> v; void Base(void* a); void F(void* a); };
+struct C6_006662F0 { char pad_u1[4]; Sub6_006662F0 s4; char pad_u2[0x20]; std::vector<Q267_007C61A0_006662F0> v; void Base(void* a); void F(void* a); };
 #pragma code_seg(".text$006662F0")
 void C6_006662F0::F(void* a)
 {

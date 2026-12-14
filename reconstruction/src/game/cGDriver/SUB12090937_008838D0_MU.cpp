@@ -4,7 +4,7 @@ struct IDev_008838D0 { virtual void s0_008838D0(); virtual void s1(); virtual vo
 	virtual long __stdcall GetViewport(D3DVIEWPORT7_008838D0 *vp); };
 struct cRect_008838D0 { int x1, y1, x2, y2; };
 struct cRectC_008838D0 { int x1, y1, x2, y2; cRectC_008838D0() {} cRectC_008838D0(int a, int b, int c, int d) : x1(a), y1(b), x2(c), y2(d) {} };
-class cDrv_008838D0 { public: char pad[0x218]; IDev_008838D0 *dev; char pad2[0x238 - 0x21c]; int height; char pad3[0x255 - 0x23c]; bool f255; cRect_008838D0 GetViewport(); cRectC_008838D0 G2(); };
+class cDrv_008838D0 { public: char pad_0xad[0x218]; IDev_008838D0 *dev; char pad_0x21c[0x238 - 0x21c]; int height; char pad_0x23c[0x255 - 0x23c]; bool f255; cRect_008838D0 GetViewport(); cRectC_008838D0 G2(); };
 #pragma code_seg(".text$008838D0")
 cRectC_008838D0 cDrv_008838D0::G2()
 {

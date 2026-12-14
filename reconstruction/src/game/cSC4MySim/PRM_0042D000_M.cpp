@@ -19,8 +19,8 @@ extern char DAT_00a80810[];
 void *__cdecl FUN_005e55e0(unsigned);
 void __cdecl FUN_0090cf63(void *);
 struct MySim {
-    char p0[0x30]; RZS name30; char p38[0x108 - 0x38];
-    unsigned short w108; char p10a[0x170 - 0x10a];
+    char pad_u1[0x30]; RZS name30; char pad_0x38[0x108 - 0x38];
+    unsigned short w108; char pad_0x10a[0x170 - 0x10a];
     N *p170;
     void *GetPersonalName();
 };

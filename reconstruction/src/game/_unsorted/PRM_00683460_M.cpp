@@ -1,5 +1,5 @@
 struct S_00683460 {
-	char p[0x10]; char *limit; int mid; char *cur;
+	char pad_u1[0x10]; char *limit; int mid; char *cur;
 	bool F(unsigned n, char **out, unsigned *cnt);
 };
 #pragma code_seg(".text$00683460")

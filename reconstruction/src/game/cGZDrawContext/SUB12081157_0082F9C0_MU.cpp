@@ -6,7 +6,7 @@ struct Dev_0082F9C0 {
   virtual void Draw_0082F9C0(int prim, int *idx, unsigned n);
 };
 struct C : Dev_0082F9C0 {
-    char pad[0x9c];
+    char pad_0xad[0x9c];
     std::vector<int> idx;
     void Add(Item_0082F9C0 *it);
     void Build(Item_0082F9C0 *items, int cnt);

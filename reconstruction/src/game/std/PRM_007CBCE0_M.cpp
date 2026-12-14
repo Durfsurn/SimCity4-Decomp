@@ -1,5 +1,5 @@
 struct G156_M_007CBCE0 { float m[14]; };
-struct G156_C_007CBCE0 { char pad[0x98]; int x; };
+struct G156_C_007CBCE0 { char pad_0xad[0x98]; int x; };
 struct G156_D_007CBCE0 { G156_M_007CBCE0 *Get(); };
 struct G156_T_007CBCE0 {
     int pad0, pad1, pad2;

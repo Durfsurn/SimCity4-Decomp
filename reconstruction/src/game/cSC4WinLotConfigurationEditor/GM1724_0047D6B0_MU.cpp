@@ -75,10 +75,10 @@ protected:
 void RZSTLFree_0047D6B0(void *);
 void *RZSTLAlloc_0047D6B0(uint32_t);
 #include <vector>
-struct G1724R_0047D6B0_0047D6B0 { unsigned char type; char pad[0x33]; };
-struct G1724L_0047D6B0_0047D6B0 { char pad[0x90]; std::vector<G1724R_0047D6B0_0047D6B0> objs; };
+struct G1724R_0047D6B0_0047D6B0 { unsigned char type; char pad_0xad[0x33]; };
+struct G1724L_0047D6B0_0047D6B0 { char pad_0xad[0x90]; std::vector<G1724R_0047D6B0_0047D6B0> objs; };
 struct G1724_0047D6B0_0047D6B0 {
-	char pad[0x190];
+	char pad_0xad[0x190];
 	G1724L_0047D6B0_0047D6B0 *lot;
 	bool Check(G1724R_0047D6B0_0047D6B0 *r, int a); // 0x0047B640
 	uint32_t Ask_0047D6B0(cRZString &msg, int buttons); // 0x0047D610

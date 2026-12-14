@@ -33,20 +33,20 @@ struct Ref
 // layout seen from the primary object; the methods below are called on the sub-object at +0x4C
 struct FullW
 {
-	virtual bool m0();
-	char pad[0x14 - 4];
+	virtual bool vfn_0x0();
+	char pad_0x4[0x14 - 4];
 	RectL r14;
-	char pad2[0x54 - 0x24];
+	char pad_0x24[0x54 - 0x24];
 	RectL r54;
 	RectL r64;
-	char pad3[0x7c - 0x74];
+	char pad_0x74[0x7c - 0x74];
 	cIGZUnknown *p84;
 };
 struct SubW
 {
-	char pad[0x2c];
+	char pad_0xad[0x2c];
 	Painter *p2c;
-	char pad2[8];
+	char pad_0xad2[8];
 	Ref m38;
 	cIGZUnknown *GetRef();
 	bool f9918B0();

@@ -6,7 +6,7 @@ struct G67S_005EFBA0 {
 };
 void __cdecl G67Sub_005DA5B0(G67S_005EFBA0 *s, void *p);
 struct G67_005EFBA0 {
-	char pad[0x94]; char f94[8];
+	char pad_0xad[0x94]; char f94[8];
 	bool Sub_005EF360(G67S_005EFBA0 *s);
 	bool F(G67S_005EFBA0 *s);
 };

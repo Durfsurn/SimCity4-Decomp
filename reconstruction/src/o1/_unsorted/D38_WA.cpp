@@ -964,9 +964,9 @@ struct SubA171
 {
 	uint32_t vptr;
 	uint32_t flags;   // +4
-	char pad8[0x18 - 8];
+	char pad_0x8[0x18 - 8];
 	void *m18;
-	char pad1c[0x24 - 0x1c];
+	char pad_0x1c[0x24 - 0x1c];
 	char rect24[0x10];
 	cIGZRouter171 *router;   // +0x34
 	bool Slot007(cIGZRouter171 *p);

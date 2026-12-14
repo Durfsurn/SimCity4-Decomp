@@ -4,7 +4,7 @@ struct DP_1680_00741680 { int a, b; };
 extern DP_1680_00741680 g_ab3b80_00741680[4];
 extern DP_1680_00741680 g_ab3ba4_00741680[4];
 struct S_1680_00741680 {
-    char pad[0x38]; unsigned w, hgt; char p2[0x6c - 0x40]; C_1680_00741680 *cells; char p3[0x7c - 0x70]; float lim;
+    char pad[0x38]; unsigned w, hgt; char pad_0x40[0x6c - 0x40]; C_1680_00741680 *cells; char pad_0x70[0x7c - 0x70]; float lim;
     int Find(unsigned k);
 };
 #pragma code_seg(".text$00741680")

@@ -238,7 +238,7 @@ struct C6B_006BFD20 {
     virtual int Id_006BFD20(int);
     virtual void vC6B_bc_006BFD20();
     virtual Occ6B_006BFD20 *GetOcc_006BFD20();
-    char pad[0x79 - 4];
+    char pad_0x4[0x79 - 4];
     unsigned char f79;
     void Update();
 };

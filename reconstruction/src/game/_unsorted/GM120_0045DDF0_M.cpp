@@ -1,5 +1,5 @@
 struct G120_0045DDF0 {
-    char pad[0x30];
+    char pad_0xad[0x30];
     float sx, sy;
     void M(float x, float y, int *ox, int *oy);
 };

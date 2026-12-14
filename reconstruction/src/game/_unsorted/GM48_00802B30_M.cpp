@@ -1,6 +1,6 @@
 struct R_00802B30 { virtual void s0(); virtual void s1(); virtual void Release(); };
 struct C_00802B30 {
-    R_00802B30 *a; R_00802B30 *b; char p[0x34]; char flag;
+    R_00802B30 *a; R_00802B30 *b; char pad_u1[0x34]; char flag;
     void M();
 };
 #pragma code_seg(".text$00802B30")

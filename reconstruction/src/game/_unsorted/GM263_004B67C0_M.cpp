@@ -1,4 +1,4 @@
-struct N_004B67C0 { char color; char pad[3]; N_004B67C0 *parent, *left, *right; long key; };
+struct N_004B67C0 { char color; char pad_0xad[3]; N_004B67C0 *parent, *left, *right; long key; };
 struct I_004B67C0 {
     N_004B67C0 *node;
     I_004B67C0() {}

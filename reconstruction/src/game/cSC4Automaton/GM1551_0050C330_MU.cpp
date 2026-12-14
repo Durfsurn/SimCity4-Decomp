@@ -81,11 +81,11 @@ struct G149Sec_0050C330_0050C330 {
 typedef std::vector<unsigned long> G149Vec_0050C330_0050C330;
 bool __cdecl G149Get_005ff510_0050C330(G149Holder_0050C330_0050C330* h, unsigned id, G149Vec_0050C330_0050C330* v);
 struct G149Auto_0050C330_0050C330 {
-    char pad0[4];
+    char pad_0xad0[4];
     G149Sec_0050C330_0050C330 sec;
-    char pad1[0x1c8 - 8];
+    char pad_0x8[0x1c8 - 8];
     G149Vec_0050C330_0050C330 vec;
-    char pad2[0x1dc - 0x1c8 - 12];
+    char pad_0xad2[0x1dc - 0x1c8 - 12];
     unsigned char active;
     void EnableActiveSound(bool on);
 };

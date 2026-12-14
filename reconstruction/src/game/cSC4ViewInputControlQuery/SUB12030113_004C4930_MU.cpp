@@ -10,7 +10,7 @@ extern Sv388q_004C4930 *DAT_00b43da8_004C4930;
 struct Ob388q_004C4930 {
     D16_004C4930(a) D8_004C4930(b) D4_004C4930(c) D2_004C4930(d)
     virtual void Range(int k, int *lo, int *hi);
-    char pad[0x80];
+    char pad_0xad[0x80];
     Fn388q_004C4930 *fn;
 };
 #pragma code_seg(".text$004C4930")

@@ -11,10 +11,10 @@ struct Obj516_00516720 { V4 V4 virtual void GetPos(V516_00516720* p); };
 struct P516_00516720 { V16 V16 V16 virtual Obj516_00516720* Get(); };
 struct It516_00516720 { V4 V1 virtual unsigned TypeId(); V4 virtual bool Active(); V4 V4 V4 virtual bool GetInfo(V516_00516720* a, int* b); float Strength(void* a, int b); };
 struct LN516_00516720 { LN516_00516720* next; LN516_00516720* prev; It516_00516720* val; };
-struct Grid516_00516720 { char pad[0x18]; LN516_00516720** GetTract(float x, float z); };
+struct Grid516_00516720 { char pad_0xad[0x18]; LN516_00516720** GetTract(float x, float z); };
 extern float g_b227cc_00516720;
 extern const float g_zero_a81054_00516720;
-struct Sc516_00516720 { char pad[0x1c]; Grid516_00516720 grid; char f34[0x21]; char f55; float Total(P516_00516720* p); };
+struct Sc516_00516720 { char pad_0xad[0x1c]; Grid516_00516720 grid; char f34[0x21]; char f55; float Total(P516_00516720* p); };
 #pragma code_seg(".text$00516720")
 float Sc516_00516720::Total(P516_00516720* p)
 {

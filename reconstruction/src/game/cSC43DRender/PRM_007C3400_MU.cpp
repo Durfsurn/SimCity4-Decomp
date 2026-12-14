@@ -23,7 +23,7 @@ __forceinline unsigned char D1ToB_007C3400(float f)
 }
 struct D1Rend_007C3400 {
     V16 V4 V4 V1 virtual void Prepare_007C3400();
-    char p4[0x11c - 4];
+    char pad_0x4[0x11c - 4];
     D1Ctx_007C3400 *ctx;
     void DrawViewportRectangle(const int *rc, const float *col, bool depthMask, bool useColor);
 };

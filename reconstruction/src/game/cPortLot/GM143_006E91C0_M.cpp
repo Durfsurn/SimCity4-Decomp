@@ -6,7 +6,7 @@ struct G143M_006E91C0 {
 };
 extern G143M_006E91C0 *DAT_00b43d08;
 struct G143_006E91C0 {
-    int v0, v1, v2; char flag; char pad; short x; short y; char pad2[14]; G143O_006E91C0 *obj;
+    int v0, v1, v2; char flag; char pad; short x; short y; char pad_0xad2[14]; G143O_006E91C0 *obj;
     G143O_006E91C0* F();
 };
 #pragma code_seg(".text$006E91C0")

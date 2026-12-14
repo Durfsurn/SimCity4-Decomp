@@ -9,7 +9,7 @@ struct G112_Svc_005DF820_005DF820 {
 };
 extern G112_Svc_005DF820_005DF820 *DAT_00b43d0c_005DF820;
 struct G112_005DF820_005DF820 {
-    int a0; int f4; char pad[0x2b]; unsigned char flags;
+    int a0; int f4; char pad_0xad[0x2b]; unsigned char flags;
     void Calc_005df370_005DF820(bool *out);
     void Apply_005df640_005DF820(int z);
     void Update(bool a, bool b, bool *out);

@@ -1,5 +1,5 @@
 struct G90U_004BDC00 { virtual void v0(); virtual void v1(); virtual void Release(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void Stop(); };
-struct G90Z_004BDC00 { char pad0[4]; bool on; char pad[0x23]; G90U_004BDC00 *o2; G90U_004BDC00 *o1; bool fl; 
+struct G90Z_004BDC00 { char pad_0xad0[4]; bool on; char pad_0xad[0x23]; G90U_004BDC00 *o2; G90U_004BDC00 *o1; bool fl; 
   void F5FB150(); void F5FAFD0(); bool Shutdown(); };
 #pragma code_seg(".text$004BDC00")
 bool G90Z_004BDC00::Shutdown()

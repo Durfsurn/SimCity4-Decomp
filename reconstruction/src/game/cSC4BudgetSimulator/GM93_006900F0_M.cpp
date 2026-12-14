@@ -3,7 +3,7 @@ struct G93Hist_006900F0 { virtual void v0(); virtual void v1(); virtual void v2(
  virtual void Set(int id, int val); };
 extern G93Hist_006900F0 *DAT_00b43dc0;
 struct G93Bud_006900F0 {
-    char pad[0x70]; struct { float f; char p[0x7c]; } e[12];
+    char pad_0xad[0x70]; struct { float f; char pad_u1[0x7c]; } e[12];
     void Daily();
 };
 #pragma code_seg(".text$006900F0")

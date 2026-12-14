@@ -1,4 +1,4 @@
-struct G43B { char pad[0x34]; float a; int b; float c; float d; int e; float f;
+struct G43B { char pad_0xad[0x34]; float a; int b; float c; float d; int e; float f;
   void M(float *o); };
 #pragma code_seg(".text$005ED1F0")
 void G43B::M(float *o)

@@ -6,8 +6,8 @@ struct G152Sb_007982C0 { virtual void a0(); virtual void a1(); virtual void a2()
 struct G152Rf_007982C0 { G152I_007982C0 *p;
     void Set(G152I_007982C0 *q) { G152I_007982C0 *o = p; if (q != o) { if (q) q->AddRef(); p = q; if (o) o->Release(); } } };
 struct G152W_007982C0 {
-    char pad0[4]; G152Sb_007982C0 sub; char pad[0x12c-8]; unsigned flags; G152Rf_007982C0 img;
-    char pad2[0x14c-0x134]; int f14c; int f150;
+    char pad_0xad0[4]; G152Sb_007982C0 sub; char pad_0x8[0x12c-8]; unsigned flags; G152Rf_007982C0 img;
+    char pad_0x134[0x14c-0x134]; int f14c; int f150;
     void SetImg(G152I_007982C0 *p, int a, int b);
 };
 #pragma code_seg(".text$007982C0")

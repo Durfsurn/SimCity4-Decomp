@@ -30,14 +30,14 @@ struct sBuf191
 };
 struct sStream191
 {
-	virtual void V0();
-	virtual void V1();
-	virtual void V2();
-	virtual void V3();
-	virtual void V4();
-	virtual void V5();
-	virtual void V6();
-	virtual void V7();
+	virtual void vfn_0x0();
+	virtual void vfn_0x4();
+	virtual void vfn_0x8();
+	virtual void vfn_0xc();
+	virtual void vfn_0x10();
+	virtual void vfn_0x14();
+	virtual void vfn_0x18();
+	virtual void vfn_0x1c();
 	virtual int Underflow();
 	sBuf191 *buf;
 	int Peek();

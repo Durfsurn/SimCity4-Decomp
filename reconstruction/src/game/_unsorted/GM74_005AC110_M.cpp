@@ -1,6 +1,6 @@
 struct G74F_Eff_005AC110 { void AddRef_005AF940(); void Release_005B1C80(); };
 struct G74F_Holder_005AC110 {
-	char pad[0x40];
+	char pad_0xad[0x40];
 	G74F_Eff_005AC110* p;
 	void Assign(G74F_Eff_005AC110* n);
 };

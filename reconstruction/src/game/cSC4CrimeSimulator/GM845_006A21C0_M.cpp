@@ -16,9 +16,9 @@ struct Crime845b {
     static void StaticInit_006a1450();
 };
 struct Msgt845b {
-    char pad[0x50];
+    char pad_0xad[0x50];
     Tun845b *tun;
-    char pad2[0x88 - 0x54];
+    char pad_0x54[0x88 - 0x54];
     float f88;
     unsigned char f8c;
     bool DoMessage(Msg845b *m);

@@ -88,7 +88,7 @@ extern unsigned g868j_masks_00612110[3];
 extern unsigned g868j_types_00612110[9];
 struct g868j_Mgr_00612110 {
   V4 V1 virtual g868j_Net_00612110* GetNet_00612110(unsigned type, int z);
-  char pad[0x68 - 4]; std::vector<unsigned long> pend; char b74;
+  char pad_0x4[0x68 - 4]; std::vector<unsigned long> pend; char b74;
   void DestroyNetworkOccupants(g868j_List_00612110* l);
 };
 #pragma code_seg(".text$00612110")

@@ -8,7 +8,7 @@
 struct Fmt1_00604920 { int a, b; Fmt1_00604920(int x, int y) : a(x), b(y) {} Fmt1_00604920(const Fmt1_00604920& o) : a(o.a), b(o.b) {} };
 struct Buf1_00604920 { V1 V1 V1 virtual void Init(unsigned w, unsigned h, int f, int bits); V16 V1 V1 virtual void SetPixel(unsigned x, unsigned y, unsigned c); V4 V1 V1 V1 virtual unsigned Color(unsigned char a, unsigned char b, unsigned char c); };
 struct Buf2_00604920 { V1 V1 V1 virtual void Init(unsigned w, unsigned h, Fmt1_00604920 f); V1 V1 virtual bool Lock(int); virtual void Unlock(int); V16 V4 V4 V1 V1 virtual int s34(); virtual int s35(); };
-struct Tex1_00604920 { char p0[8]; unsigned w; unsigned h; char p10[4]; unsigned fmt; char p18[4]; unsigned char** data; };
+struct Tex1_00604920 { char pad_u1[8]; unsigned w; unsigned h; char pad_0x10[4]; unsigned fmt; char pad_0x18[4]; unsigned char** data; };
 struct Res1_00604920 { V1 V1 virtual void Release(); virtual Tex1_00604920* Get(); };
 struct Mgr1_00604920 { V1 V1 V1 virtual bool GetRes(void* key, unsigned type, Res1_00604920** r, int, int); };
 struct Com1_00604920 { V1 V1 V1 virtual bool Create(unsigned clsid, unsigned iid, void** p); };

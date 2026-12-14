@@ -2,7 +2,7 @@
 #include <hash_set>
 union K53_0053EB30 { unsigned long v; struct { unsigned lo : 16; unsigned mid : 8; unsigned hi : 8; } b; };
 struct C53_0053EB30 {
-    char p0[0x1c];
+    char pad_u1[0x1c];
     std::hash_set<unsigned long> m;
     int F(int, int, int);
 };

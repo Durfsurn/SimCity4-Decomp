@@ -3,7 +3,7 @@ struct G68E_007D4180 { int a; int v; char pad[0x68-8]; };
 struct G68C_007D4180 { char pad[0x17c]; bool on; };
 struct G68B_007D4180 { int pad[3]; G68C_007D4180 *c; };
 struct G68_007D4180 {
-	char pad0[0x30]; G68I_007D4180 *dev; char pad34[4]; G68B_007D4180 *b; char pad3c[0xe0-0x3c]; G68E_007D4180 *tab;
+	char pad_0xad0[0x30]; G68I_007D4180 *dev; char pad_0xad34[4]; G68B_007D4180 *b; char pad_0x3c[0xe0-0x3c]; G68E_007D4180 *tab;
 	void Set(int v, unsigned idx);
 };
 #pragma code_seg(".text$007D4180")

@@ -1,7 +1,7 @@
 struct G306N_0041D580 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void Reg(void*, unsigned); virtual void Unreg(void*, unsigned); };
 extern G306N_0041D580 *DAT_00b43ccc;
 struct G306S_0041D580 {
-    char pad[4]; char sub[0x50]; bool on;
+    char pad_0xad[4]; char sub[0x50]; bool on;
     void F(bool reg);
 };
 #pragma code_seg(".text$0041D580")

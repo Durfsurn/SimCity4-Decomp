@@ -14,7 +14,7 @@ struct cSC4Airplane {
     V16 V16 V4 V4 V1 V1 V1 virtual void Set100(int a, int b);
     V1 V1 V1 virtual void F104();
     V1 V1 virtual void F107();
-    char pad[0x3c]; Vec3 pos; char pad2[0x94 - 0x4c]; float speed;
+    char pad_0xad[0x3c]; Vec3 pos; char pad_0x4c[0x94 - 0x4c]; float speed;
     char BaseTick(float dt);
     void UpdatePhysics(float s);
     char DoPlayerDriveTick(float dt);

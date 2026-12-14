@@ -1,4 +1,4 @@
-struct G187I_0056C910 { virtual void v0(); virtual void v1(); virtual void Release(); };
+struct G187I_0056C910 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
 void G187Free_0090CF63(void*);
 struct G187Ptr_0056C910 { G187I_0056C910* p; void Rel() { if (p) p->Release(); } };
 struct G187Q_0056C910 {

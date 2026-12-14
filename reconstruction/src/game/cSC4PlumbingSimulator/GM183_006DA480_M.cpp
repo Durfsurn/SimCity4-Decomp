@@ -11,7 +11,7 @@ struct G183_O_006DA480 {
 };
 
 struct G183_C_006DA480 {
-    char pad[0x18]; G183_S_006DA480 *svc;
+    char pad_0xad[0x18]; G183_S_006DA480 *svc;
     void F(G183_O_006DA480 *o, int *x, int *y);
 };
 #pragma code_seg(".text$006DA480")

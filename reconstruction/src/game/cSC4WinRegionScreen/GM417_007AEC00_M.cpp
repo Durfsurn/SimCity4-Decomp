@@ -15,12 +15,12 @@ struct A_007AEC00 { D32(a) D1(b0) D1(b1) virtual B_007AEC00 *V34(); };
 struct M_007AEC00 { D16(a) D1(b0) D1(b1) virtual void V18(__int64 v, Str_007AEC00 *s); };
 struct G_007AEC00 { D32(a) D4(b) D1(c0) D1(c1) virtual M_007AEC00 *V38(int); };
 struct H_007AEC00 { D32(a) D32(b) D8(c) D1(d0) D1(d1) virtual void V74(Str_007AEC00 *); };
-struct El_007AEC00 { char pad[8]; unsigned a, b; char pad2[0x70]; };
+struct El_007AEC00 { char pad_0xad[8]; unsigned a, b; char pad_0xad2[0x70]; };
 G_007AEC00 *__cdecl Fn_00913D7A();
 extern A_007AEC00 *DAT_00b43c94;
 struct W_007AEC00 {
     D32(a) D1(b0) D1(b1) D1(b2) virtual H_007AEC00 *V35(unsigned);
-    char pad[0x118 - 4];
+    char pad_0x4[0x118 - 4];
     El_007AEC00 *b, *e;
     void F();
 };

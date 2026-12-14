@@ -1,6 +1,6 @@
 void __cdecl FUN_006479b0();
 struct T_00647E20 {
-    char pad[0x14];
+    char pad_0xad[0x14];
     void G_00647cc0(void *x);
     void F();
 };

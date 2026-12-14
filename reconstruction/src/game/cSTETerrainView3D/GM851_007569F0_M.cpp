@@ -4,14 +4,14 @@
 #define V1 virtual void VP(vslot,__COUNTER__)();
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
-struct C_756 { int h; char p[0x20]; };
-struct VX_756 { int a; int h; char p[0x18]; };
+struct C_756 { int h; char pad_u1[0x20]; };
+struct VX_756 { int a; int h; char pad_u2[0x18]; };
 struct Rc_756 { int x0, y0, x1, y1; };
-struct Ter_756 { V16 V4 V4 V4 V1 virtual float H29(); char p4[0x68]; C_756* m6c; };
+struct Ter_756 { V16 V4 V4 V4 V1 virtual float H29(); char pad_u3[0x68]; C_756* m6c; };
 extern int g_756_b4c74c, g_756_b4c748, g_756_b4c744;
 extern VX_756* g_756_b4c758;
 void __cdecl Edge_756(int, int, int, float);
-struct X_756 { char p0[0x20]; Ter_756* m20; void F(Rc_756*); };
+struct X_756 { char pad_u4[0x20]; Ter_756* m20; void F(Rc_756*); };
 #pragma code_seg(".text$007569F0")
 void X_756::F(Rc_756* r)
 {

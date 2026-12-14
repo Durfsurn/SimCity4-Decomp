@@ -163,12 +163,12 @@ struct cSC4WinLoadHeightField_VT_0079D8D0 {        // vtable 00ab7b58, 151 slots
 extern void* g_a80810_0079D8D0;
 extern void FUN_0090cf63_0079D8D0(void*);
 struct HfStr_0079D8D0 {
-  void* vt; char* d; char p[0xc];
+  void* vt; char* d; char pad_u1[0xc];
   HfStr_0079D8D0(const char*);
   __forceinline ~HfStr_0079D8D0() { vt = &g_a80810_0079D8D0; if (d) FUN_0090cf63_0079D8D0(d); }
 };
 struct HfSl_0079D8D0 {
-  void* vt; char* d; char p[0x18];
+  void* vt; char* d; char pad_u2[0x18];
   HfSl_0079D8D0(unsigned, unsigned, int);
   __forceinline ~HfSl_0079D8D0() { vt = &g_a80810_0079D8D0; if (d) FUN_0090cf63_0079D8D0(d); } };
 struct HfChild_0079D8D0 {
@@ -192,7 +192,7 @@ struct HfWin_0079D8D0 {
   V4 V4 V4 virtual void f55(int, int, int, int);
   V16 V16 V4 V4 V4 virtual void f100_0079D8D0(int);
   V4 V1 V1 virtual void f107_0079D8D0(int, int, int);
-  char pd8[0xd4]; HfList_0079D8D0* m_d8; char m_dc[4];
+  char pad_0xd8[0xd4]; HfList_0079D8D0* m_d8; char m_dc[4];
   char get_init_flag_0079D8D0(); void BaseInit_0079D8D0();
   char Init();
 };

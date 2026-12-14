@@ -1,14 +1,14 @@
 struct G150S_005F8970 {
-    virtual void v0(); virtual void v1(); virtual void v2();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8();
     virtual void Set(const char* s);
-    virtual void v4(); virtual void v5();
+    virtual void vfn_0x10(); virtual void vfn_0x14();
     virtual char* Data();
     virtual unsigned Length();
-    virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11();
-    virtual void v12(); virtual void v13(); virtual void v14();
+    virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c();
+    virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38();
     virtual void Trunc(unsigned n);
 };
-struct G150S2_005F8970 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual char* Data(unsigned off); };
+struct G150S2_005F8970 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual char* Data(unsigned off); };
 unsigned __cdecl FUN_009106a9(char* p, unsigned n, int m);
 #pragma code_seg(".text$005F8970")
 void __cdecl G150F_005F8970(G150S_005F8970* a, G150S_005F8970* b, unsigned limit)

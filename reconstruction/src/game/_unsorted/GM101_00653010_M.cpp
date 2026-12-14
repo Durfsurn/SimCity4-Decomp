@@ -1,18 +1,18 @@
 struct G101S_00653010 {
-    virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3();
-    virtual void v4(); virtual void v5(); virtual void v6();
-    virtual void V7(int a);
-    virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11();
-    virtual void v12(); virtual void v13(); virtual void v14(); virtual void v15();
-    virtual void v16(); virtual void v17();
-    virtual bool V18();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
+    virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18();
+    virtual void vfn_0x1c(int a);
+    virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c();
+    virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c();
+    virtual void vfn_0x40(); virtual void vfn_0x44();
+    virtual bool vfn_0x48();
 };
 struct G101T_00653010 { void F65b140(G101S_00653010 *s); bool Write(G101S_00653010 *s); };
 #pragma code_seg(".text$00653010")
 bool G101T_00653010::Write(G101S_00653010 *s)
 {
-    s->V7(2);
+    s->vfn_0x1c(2);
     F65b140(s);
-    return !s->V18();
+    return !s->vfn_0x48();
 }
 #pragma code_seg()

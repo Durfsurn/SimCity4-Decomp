@@ -21,13 +21,13 @@ struct __declspec(novtable) IA_68D110 { virtual ~IA_68D110() {} };
 struct __declspec(novtable) IB_68D110 { virtual ~IB_68D110() {} };
 struct __declspec(novtable) IC_68D110 { virtual ~IC_68D110() {} };
 struct C_68D110 : IA_68D110, IB_68D110, IC_68D110 {
-    char pad0[0x5c - 0xc];
+    char pad_0xc[0x5c - 0xc];
     Map_68D110 f5c;
-    char pad1[0xc4 - 0x64];
+    char pad_0x64[0xc4 - 0x64];
     Buf_68D110 fc4;
-    char pad2[8];
+    char pad_0xad2[8];
     L_68D110 fd0;
-    char pad3[8];
+    char pad_0xad3[8];
     Buf_68D110 fdc;
     ~C_68D110();
 };

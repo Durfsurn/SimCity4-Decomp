@@ -20,8 +20,8 @@ Msg_004AE4E0* G19A_004AE4E0();
 struct Target_004AE4E0 { void* vt; };
 struct Obj_004AE4E0 {
     void* vt; int m4; Target_004AE4E0 tgt; int mc;
-    bool mInit; char p11[7];
-    int* mBuf; int mW; int mH; unsigned char mShift; bool mFlag; char p26[0xa44 - 0x26];
+    bool mInit; char pad_0x11[7];
+    int* mBuf; int mW; int mH; unsigned char mShift; bool mFlag; char pad_0x26[0xa44 - 0x26];
     int mA44; IU_004AE4E0* mA48; IU_004AE4E0* mA4C; IU_004AE4E0* mA50;
     bool Init();
     void FUN_004adf50_004AE4E0();

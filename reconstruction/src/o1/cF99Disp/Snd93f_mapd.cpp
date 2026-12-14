@@ -18,9 +18,9 @@ public:
 	void EraseB(uint32_t key);                              // 0x00938540
 	bool EraseA(uint32_t key);                              // 0x00938567
 private:
-	unsigned char pad0[0x54];
+	unsigned char pad_0xad0[0x54];
 	cF99Map mapA;                                           // +0x54
-	unsigned char pad1[0xA8 - 0x54 - sizeof(cF99Map)];
+	unsigned char pad_0xad1[0xA8 - 0x54 - sizeof(cF99Map)];
 	cF99Map mapB;                                           // +0xA8
 };
 

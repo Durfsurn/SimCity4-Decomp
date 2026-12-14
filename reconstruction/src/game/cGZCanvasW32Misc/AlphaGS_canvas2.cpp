@@ -12,9 +12,9 @@ public:
 	int GetH();
 	uint32_t Get98();
 	uint32_t Forward98CAE0();
-	char pad[0x4c - 4];
+	char pad_0x4[0x4c - 4];
 	int left, top, right, bottom;   // +0x4c
-	char pad5c[0x98 - 0x5c];
+	char pad_0x5c[0x98 - 0x5c];
 	uint32_t v98;
 };
 

@@ -5,7 +5,7 @@ struct G134S_005F8190 {
 };
 extern G134S_005F8190 *DAT_00b43ce4;
 struct G134C_005F8190 {
-    char pad0[0x6c];
+    char pad_0xad0[0x6c];
     char f6c[0x44];
     G134R_005F8190 *fb0;
     void T_005F7810();

@@ -1,5 +1,5 @@
-struct cSC4NetworkTool { char pad[0x78]; int validStepCount; void Update(int); void SetValidStepCount(int n); };
-struct cSC4LandfillDeveloper { char pad[0x40]; unsigned capacity, used; void GetLandfillUsage(unsigned *a, unsigned *b); };
+struct cSC4NetworkTool { char pad_0xad[0x78]; int validStepCount; void Update(int); void SetValidStepCount(int n); };
+struct cSC4LandfillDeveloper { char pad_0xad[0x40]; unsigned capacity, used; void GetLandfillUsage(unsigned *a, unsigned *b); };
 
 #pragma code_seg(".text$0062CA10")
 void cSC4NetworkTool::SetValidStepCount(int n) { validStepCount = n; Update(n); }

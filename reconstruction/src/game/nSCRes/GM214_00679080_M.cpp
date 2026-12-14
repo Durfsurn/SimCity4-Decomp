@@ -13,7 +13,7 @@ struct G214_VV_00679080 {
     void Copy_0051FE90(G214_V_00679080 *dst, const G214_V_00679080 &src);
 };
 struct G214_M_00679080 {
-    char pad[0x20]; G214_V_00679080 *pb; G214_V_00679080 *pe; G214_V_00679080 *pcap;
+    char pad_0xad[0x20]; G214_V_00679080 *pb; G214_V_00679080 *pe; G214_V_00679080 *pcap;
     void Add(const G214_V_00679080 *v);
 };
 struct G214_Q_00679080 {

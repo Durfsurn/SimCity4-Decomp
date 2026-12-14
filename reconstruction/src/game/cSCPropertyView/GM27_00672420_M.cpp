@@ -1,4 +1,4 @@
-struct G27S { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual const char *c_str(); };
+struct G27S { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual const char *c_str(); };
 struct G27M { int *find(const G27S *k); int *at(const G27S *k); };
 extern G27M G27map;
 extern int G27end;

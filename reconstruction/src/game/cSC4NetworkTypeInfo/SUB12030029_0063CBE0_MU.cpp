@@ -3,11 +3,11 @@ typedef unsigned int uint;
 struct Holder_0063CBE0;
 struct ResKey_0063CBE0 { uint type, group, instance; };
 struct Res_0063CBE0 {
-    virtual void s0_0063CBE0(); virtual void s1(); virtual void Release();
-    virtual void s3_0063CBE0(); virtual void s4_0063CBE0(); virtual void s5_0063CBE0(); virtual void s6_0063CBE0();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release();
+    virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18();
     virtual Holder_0063CBE0* GetHolder();
 };
-struct Store { virtual void s0_0063CBE0(); virtual void s1(); virtual void s2(); virtual bool Get(ResKey_0063CBE0*, uint, Res_0063CBE0**, int, int); };
+struct Store { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual bool Get(ResKey_0063CBE0*, uint, Res_0063CBE0**, int, int); };
 extern Store* DAT_00b43ca8_0063CBE0;
 typedef std::vector<unsigned long> UVec_0063CBE0;
 typedef std::vector<float> FVec_0063CBE0;
@@ -100,7 +100,7 @@ static __declspec(noinline) bool LoadInfo_0063CBE0(Info* info, uint instance)
 extern "C" double tan(double);
 #pragma intrinsic(tan)
 extern float K_a8d45c, K_aa8c50_0063CBE0;
-struct S0063D460_0063CBE0 { char pad[0x50]; Info info; char pad2[0x100 - 0x50 - sizeof(Info)]; float f100, f104, f108, f10c, f110; void F(int x); };
+struct S0063D460_0063CBE0 { char pad_0xad[0x50]; Info info; char pad_0xad2[0x100 - 0x50 - sizeof(Info)]; float f100, f104, f108, f10c, f110; void F(int x); };
 #pragma code_seg(".text$0063D460")
 void S0063D460_0063CBE0::F(int x)
 {

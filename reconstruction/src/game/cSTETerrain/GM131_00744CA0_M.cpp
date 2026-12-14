@@ -1,8 +1,8 @@
-struct V131_00744CA0 { float h; char pad[0x1f]; unsigned char fl; };
-struct A131_00744CA0 { char pad[0x18]; V131_00744CA0 *v; };
+struct V131_00744CA0 { float h; char pad_0xad[0x1f]; unsigned char fl; };
+struct A131_00744CA0 { char pad_0xad[0x18]; V131_00744CA0 *v; };
 extern float DAT_00b0d5dc;
 struct T131_00744CA0 {
-  char pad[0x24]; char *p24; char pad2[0x6c-0x28]; V131_00744CA0 *vs; char pad3[0x7c-0x70]; float f7c;
+  char pad_0xad[0x24]; char *p24; char pad_0x28[0x6c-0x28]; V131_00744CA0 *vs; char pad_0x70[0x7c-0x70]; float f7c;
   void Raise(int i, float d);
 };
 #pragma code_seg(".text$00744CA0")

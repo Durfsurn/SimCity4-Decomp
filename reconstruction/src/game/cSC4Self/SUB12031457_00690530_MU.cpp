@@ -52,26 +52,26 @@ template <class N> __forceinline N* Next_00690530(N* n)
     return n;
 }
 struct cSC4Self_00690530 {
-    char pad0[0x20];
+    char pad_0xad0[0x20];
     __int64 m20, m28, m30;
-    char pad38[0x4c - 0x38];
+    char pad_0x38[0x4c - 0x38];
     TNode_00690530* m4c;
     int m50;
-    char pad54[4];
+    char pad_0xad54[4];
     OuterNode_00690530* m58;
     unsigned m5c;
-    char pad60[8];
+    char pad_0xad60[8];
     Elem_00690530 e[12];
     __int64 m668;
-    char pad670[8];
+    char pad_0xad670[8];
     __int64 m678, m680;
     __int64 a688[12];
     __int64 a6e8[12];
     __int64 m748, m750, m758, m760, m768, m770;
     LNode_00690530* m778;
-    char pad77c[4];
+    char pad_0xad77c[4];
     __int64 m780;
-    char pad788[0x828 - 0x788];
+    char pad_0x788[0x828 - 0x788];
     __int64 m828, m830, m838, m840;
     int Write(cIGZOStream_00690530* s);
 };

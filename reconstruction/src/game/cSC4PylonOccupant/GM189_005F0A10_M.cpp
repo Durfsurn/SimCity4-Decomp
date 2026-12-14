@@ -11,10 +11,10 @@ void __cdecl Wr189_005D9FD0(G189S_005F0A10 *s, unsigned char v);
 void __cdecl Wr189_005D99A0(G189S_005F0A10 *s, int v);
 void __cdecl Wr189_005DA8C0(G189S_005F0A10 *s, void *v);
 struct G189A_005F0A10 {
-    char pad0[0x5c]; unsigned char b5c; char p5d[3]; unsigned char b60; char p61[3]; unsigned char b64; char p65[3]; unsigned char b68;
-    char p69[3]; int d6c; char d70[8];
-    char pad1[0x140 - 0x78]; unsigned short w140;
-    char pad2[0x198 - 0x142]; unsigned char b198, b199; char pad3[2]; int d19c; char d1a0[0x14]; int d1b4;
+    char pad_0xad0[0x5c]; unsigned char b5c; char pad_0x5d[3]; unsigned char b60; char pad_0x61[3]; unsigned char b64; char pad_0x65[3]; unsigned char b68;
+    char pad_0x69[3]; int d6c; char d70[8];
+    char pad_0x78[0x140 - 0x78]; unsigned short w140;
+    char pad_0x142[0x198 - 0x142]; unsigned char b198, b199; char pad_0xad3[2]; int d19c; char d1a0[0x14]; int d1b4;
     bool Cond_005E8CD0(G189S_005F0A10 *s);
     bool Write(G189S_005F0A10 *s);
 };

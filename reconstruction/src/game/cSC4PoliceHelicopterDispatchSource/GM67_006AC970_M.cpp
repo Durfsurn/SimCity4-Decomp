@@ -7,7 +7,7 @@ struct G67S_006AC970 {
 };
 void __cdecl G67Sub_005DB3C0(G67S_006AC970 *s, void *p);
 struct G67_006AC970 {
-	char pad[0x14]; char f14[8]; int f1c;
+	char pad_0xad[0x14]; char f14[8]; int f1c;
 	bool F(G67S_006AC970 *s);
 };
 #pragma code_seg(".text$006AC970")

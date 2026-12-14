@@ -39,7 +39,7 @@ template <class T> struct W_prmw_006E9F60 { T v; W_prmw_006E9F60() {} W_prmw_006
 struct R6e_006E9F60 { V1 V1 virtual void Release(); V1 V1 V1 virtual void Unreg(void*, unsigned); };
 struct X6e_006E9F60 { V1 virtual void AddRef(); };
 struct M6e_006E9F60 { V1 virtual void Lock(); virtual void Unlock(); V1 V1 V1 virtual X6e_006E9F60* Get(int, int, int); };
-struct Item6e_006E9F60 { virtual void Del(int); char pad[8]; char f0c; W_prmw_006E9F60<char> pad1; short f0e; short f10; char pad2[0xe]; X6e_006E9F60* f20; };
+struct Item6e_006E9F60 { virtual void Del(int); char pad_0xad[8]; char f0c; W_prmw_006E9F60<char> pad1; short f0e; short f10; char pad_0xad2[0xe]; X6e_006E9F60* f20; };
 struct Node6e_006E9F60 { Node6e_006E9F60* next; Node6e_006E9F60* prev; Item6e_006E9F60* val; };
 struct Reg6e_006E9F60 { V16 V4 virtual void Remove(void*); };
 struct Sim6e_006E9F60 { V16 V16 V16 V1 V1 virtual Reg6e_006E9F60* GetReg(); };
@@ -54,8 +54,8 @@ __forceinline Item6e_006E9F60** Copy6e_006E9F60(Item6e_006E9F60** first, Item6e_
   return (Item6e_006E9F60**)((char*)FUN_009eeb70_006E9F60(dst, first, n) + n);
 }
 struct Self6e_006E9F60 {
-  int pad0; char sub4[9]; char f0d; char pad0e[0xe];
-  R6e_006E9F60* f1c; R6e_006E9F60* f20; R6e_006E9F60* f24; R6e_006E9F60* f28; R6e_006E9F60* f2c; char pad30[0x14];
+  int pad0; char sub4[9]; char f0d; char pad_0xad0e[0xe];
+  R6e_006E9F60* f1c; R6e_006E9F60* f20; R6e_006E9F60* f24; R6e_006E9F60* f28; R6e_006E9F60* f2c; char pad_0xad30[0x14];
   Node6e_006E9F60* f44; Item6e_006E9F60** f48; Item6e_006E9F60** f4c;
   char FUN_006e9f60();
 };

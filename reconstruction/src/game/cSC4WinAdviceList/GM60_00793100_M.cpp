@@ -2,7 +2,7 @@ struct G60_Q_00793100 { virtual void q0(); virtual void q1(); virtual void q2();
 struct G60_P_00793100 { virtual void p0(); virtual void p1(); virtual void p2(); virtual G60_Q_00793100 *Get(); };
 void __stdcall G60_F_0099C837(int a, int b, int c, int d);
 struct G60_00793100 {
-	char pad[0xdc]; G60_P_00793100 *p;
+	char pad_0xad[0xdc]; G60_P_00793100 *p;
 	void M(int a, int b, int c, int d);
 };
 #pragma code_seg(".text$00793100")

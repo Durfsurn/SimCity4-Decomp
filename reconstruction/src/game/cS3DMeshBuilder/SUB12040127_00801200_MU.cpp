@@ -1,11 +1,11 @@
 //@@block 00801200
 #include <vector>
 void* __cdecl Alloc_00800e80_00801200(unsigned int n);
-struct Mesh_801200_00801200 { char p0[6]; unsigned short count; char p8[0x24]; unsigned short ref; Mesh_801200_00801200* Init(int a); void Release(); };
+struct Mesh_801200_00801200 { char pad_u1[6]; unsigned short count; char pad_u2[0x24]; unsigned short ref; Mesh_801200_00801200* Init(int a); void Release(); };
 struct Elem_801200_00801200 { int id; int count; int c; };
 struct List_801200_00801200 { unsigned short ref; std::vector<Elem_801200_00801200> v; List_801200_00801200() : ref(0) {} void Release(); };
 struct MB_801200_00801200 {
-    Mesh_801200_00801200* mesh; int x4; List_801200_00801200* list; char pc[0x2c]; bool f38;
+    Mesh_801200_00801200* mesh; int x4; List_801200_00801200* list; char pad_u3[0x2c]; bool f38;
     MB_801200_00801200* Add(int id);
 };
 #pragma code_seg(".text$00801200")

@@ -1,5 +1,5 @@
 struct G36E { int a; unsigned b; };
-struct G36Z { char pad[0x108]; unsigned char n; char pad2[7]; unsigned init; G36E *arr; unsigned F1(); unsigned F2(); };
+struct G36Z { char pad_0xad[0x108]; unsigned char n; char pad_0xad2[7]; unsigned init; G36E *arr; unsigned F1(); unsigned F2(); };
 #pragma code_seg(".text$0061AF40")
 unsigned G36Z::F1()
 {

@@ -8,9 +8,9 @@ struct G155_004F9750 {
     G155Aux_004F9750 *aux;
     int f14;
     int f18;
-    char pad2[0x3c - 0x1c];
+    char pad_0x1c[0x3c - 0x1c];
     int cnt;
-    char pad3[0x50 - 0x40];
+    char pad_0x40[0x50 - 0x40];
     int f50;
     void H8130(int);
     void H9050();

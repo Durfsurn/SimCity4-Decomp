@@ -24,7 +24,7 @@ struct G144S_0079A380 {
   virtual void B(int v);
 };
 struct G144_0079A380 {
-    char p0[4]; G144S_0079A380 sec; char p1[0x108-4-4];
+    char pad_u1[4]; G144S_0079A380 sec; char pad_u2[0x108-4-4];
     G144R_0079A380 *ref;
     void F(G144R_0079A380 *n);
 };

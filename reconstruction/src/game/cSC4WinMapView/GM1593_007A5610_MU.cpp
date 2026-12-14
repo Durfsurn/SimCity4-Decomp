@@ -41,9 +41,9 @@ struct G201O_007A5610_007A5610 { virtual void d0_007A5610(); virtual void d1_007
 struct G201Nd_007A5610_007A5610 { G201Nd_007A5610_007A5610 *next, *prev; void *val; };
 bool __cdecl G201Chk_009AFD4F_007A5610(G201O_007A5610_007A5610 *o, unsigned id);
 struct G201T_007A5610_007A5610 {
-    char p0[0x50]; G201O_007A5610_007A5610 *o50;
-    char p1[0x9c8 - 0x54]; std::list<void*> lst;
-    char p2[0x9d4 - 0x9cc]; void *opt; char hasOpt;
+    char pad_u1[0x50]; G201O_007A5610_007A5610 *o50;
+    char pad_0x54[0x9c8 - 0x54]; std::list<void*> lst;
+    char pad_0x9cc[0x9d4 - 0x9cc]; void *opt; char hasOpt;
     void Base_007A49B0_007A5610(void *t);
     void Base_007A04F0_007A5610(void *t);
     void F();

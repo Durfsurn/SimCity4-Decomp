@@ -1,7 +1,6 @@
 // f51: GZWin-derived classes near 0x8AF980 (stand-in structs, raw vptr stores).
 typedef unsigned int uint32_t;
 typedef unsigned char uint8_t;
-#define FLD(t, o) (*(t *)((char *)this + (o)))
 #define VF(t, o) (*(volatile t *)((char *)this + (o)))
 
 template <int N> struct Idx {};
@@ -87,7 +86,7 @@ __forceinline RbNode *RbNext(RbNode *n)
 struct RbTree { void Erase(RbNode *); };
 
 struct Win
-{
+{ char pad_0x0[0x128]; IQI * f_0x128; IQI * f_0x12c; IQI * f_0x130; 
 	void Body8AFA30();
 	bool DoMessage8AFC80(cGZMessage *);
 	Win *New8AFD80();
@@ -116,9 +115,9 @@ void Win::Body8AFA30()
 	VF(uint32_t, 0xd8) = 0xac7ae8;
 	IQI *p134 = *(IQI *volatile *)((char *)this + 0x134);
 	if (p134) p134->Release();
-	if (FLD(IQI *, 0x130)) FLD(IQI *, 0x130)->Release();
-	if (FLD(IQI *, 0x12c)) FLD(IQI *, 0x12c)->Release();
-	if (FLD(IQI *, 0x128)) FLD(IQI *, 0x128)->Release();
+	if (f_0x130) f_0x130->Release();
+	if (f_0x12c) f_0x12c->Release();
+	if (f_0x128) f_0x128->Release();
 	((Obj *)this)->f99AF6E();
 }
 #pragma code_seg(".text$008AFC80")
@@ -175,7 +174,7 @@ Win *Win::Dtor8AFDE0(uint32_t flags)
 	VF(uint32_t, 0x128) = 0xac77ec;
 	IQI *p130 = *(IQI *volatile *)((char *)this + 0x130);
 	if (p130) p130->Release();
-	if (FLD(IQI *, 0x12c)) FLD(IQI *, 0x12c)->Release();
+	if (f_0x12c) f_0x12c->Release();
 	((Obj *)this)->f99AF6E();
 	if (flags & 1)
 		operator delete[](this);

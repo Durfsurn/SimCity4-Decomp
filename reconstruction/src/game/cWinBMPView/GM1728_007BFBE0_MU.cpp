@@ -1,4 +1,4 @@
-struct C7BF_007BFBE0 { char pad[8]; float a, b; bool Set(float x, float y); };
+struct C7BF_007BFBE0 { char pad_0xad[8]; float a, b; bool Set(float x, float y); };
 #pragma code_seg(".text$007BFBE0")
 bool C7BF_007BFBE0::Set(float x, float y)
 {

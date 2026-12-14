@@ -14,12 +14,12 @@ struct Cb72_0072A8F0 {
     virtual void v30(); virtual void v34_0072A8F0(); virtual void v38(int x, int y);
 };
 struct Grid72_0072A8F0 {
-    char pad0[0x24];
+    char pad_0xad0[0x24];
     int w;
     int h;
-    char pad2c[0x30 - 0x2c];
+    char pad_0x2c[0x30 - 0x2c];
     Cb72_0072A8F0 *cb;
-    char pad34[0x50 - 0x34];
+    char pad_0x34[0x50 - 0x34];
     std::vector<std::vector<Obj72_0072A8F0*> > g;
     void FUN_0072a8f0(int x, int y, Obj72_0072A8F0 *self, bool *out);
 };

@@ -3,8 +3,8 @@ struct S_581380_00581380 { virtual void v0_00581380(); virtual void v1_00581380(
     virtual void v10_00581380(); virtual void v11_00581380(); virtual void R12(void *); };
 void __cdecl FUN_005da4f0_00581380(S_581380_00581380 *s, void *p);
 struct C_581380_00581380 {
-    char pad[0xc];
-    int a0c; int a10; int a14; char a18; char pad19[3]; int a1c; int a20[2]; int a28[2]; int a30;
+    char pad_0xad[0xc];
+    int a0c; int a10; int a14; char a18; char pad_0xad19[3]; int a1c; int a20[2]; int a28[2]; int a30;
     void Read(S_581380_00581380 *s);
 };
 #pragma code_seg(".text$00581380")

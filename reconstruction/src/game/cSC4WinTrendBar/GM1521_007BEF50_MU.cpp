@@ -152,10 +152,10 @@ extern IClock7B_007BEF50 *DAT_00b43d5c_007BEF50;
 struct cSC4WinTrendBar7B_007BEF50 {
     void *vt;
     IWin7B_007BEF50 win;
-    char pad[0xe0 - 8];
+    char pad_0x8[0xe0 - 8];
     unsigned id;
     float scale;
-    char pad2[0xf8 - 0xe8];
+    char pad_0xe8[0xf8 - 0xe8];
     cSC4ResponseCurve7B_007BEF50 curve;
     void FUN_007bed10_007BEF50(unsigned value);
     void SetDataSource(unsigned id, const cSC4ResponseCurve7B_007BEF50 &c);

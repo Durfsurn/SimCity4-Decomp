@@ -74,7 +74,7 @@ struct sStrCD5_00907CCA { virtual void V0_00907CCA(); std::string s; uint32_t rc
 
 // ---- cHtmlParserView_00907CCA model (names inferred) ----
 #define FLD_00907CCA(t, o) (*(t *)((char *)this + (o)))
-struct sTagSetD4_00907CCA { char pad[13]; };
+struct sTagSetD4_00907CCA { char pad_0xad[13]; };
 extern sTagSetD4_00907CCA gTS_B624A4, gTS_B624B8, gTS_B624C4, gTS_B624D0, gTS_B624DC, gTS_B624E8, gTS_B624F4, gTS_B62500, gTS_B6250C, gTS_B62518_00907CCA;
 bool IsInTagSet_00907CCA(int tag, const sTagSetD4_00907CCA &set);   // 0x008FEE4A (cdecl)
 
@@ -90,10 +90,10 @@ public:
 	virtual ~cHtmlSink_00907CCA();
 	virtual void Add(cHtmlItem_00907CCA *item);
 };
-struct cHtmlItemBlk_00907CCA : public cHtmlItem_00907CCA { cHtmlItemBlk_00907CCA(int kind, int idx); char pad[20]; };   // 0x908704, size 0x2c
+struct cHtmlItemBlk_00907CCA : public cHtmlItem_00907CCA { cHtmlItemBlk_00907CCA(int kind, int idx); char pad_0xad[20]; };   // 0x908704, size 0x2c
 struct cHtmlItemY_00907CCA : public cHtmlItem_00907CCA { cHtmlItemY_00907CCA(); };   // 0x8FED34, size 0x28
-struct cHtmlItemZ_00907CCA : public cHtmlItem_00907CCA { cHtmlItemZ_00907CCA(); void SetStr_00907CCA(cRZString *s); char pad[0x13]; };   // SetStr_00907CCA 0x8FE68F   // 0x8FEE14, size 0x3c
-struct cTagEntry_00907CCA { char pad[0x18]; int id; };
+struct cHtmlItemZ_00907CCA : public cHtmlItem_00907CCA { cHtmlItemZ_00907CCA(); void SetStr_00907CCA(cRZString *s); char pad_0xad[0x13]; };   // SetStr_00907CCA 0x8FE68F   // 0x8FEE14, size 0x3c
+struct cTagEntry_00907CCA { char pad_0xad[0x18]; int id; };
 struct cTagMap_00907CCA { cTagEntry_00907CCA *Find(const sStrCD5_00907CCA *key); };   // 0x8FEAD9
 extern cTagMap_00907CCA gTagMap_00907CCA;   // 0xB624A4
 
@@ -103,16 +103,16 @@ template <> struct Fill4_00907CCA<0> {};
 template <int O> struct VCall0b_00907CCA : Fill4_00907CCA<O / 4> { virtual bool s() = 0; };
 struct cColorSvc_00907CCA : Fill4_00907CCA<0x88 / 4> { virtual unsigned MakeColor(long r, long g, long b) = 0; };
 cColorSvc_00907CCA *GetColorSvc_00907CCA();   // 0x913C1A
-struct cHtmlItemTd_00907CCA : public cHtmlItem_00907CCA { cHtmlItemTd_00907CCA(); void F9083C5_00907CCA(cRZString *s); void F8FE64E_00907CCA(cRZString *s); char pad[0x6c]; };   // ctor 0x908723, size 0x94
+struct cHtmlItemTd_00907CCA : public cHtmlItem_00907CCA { cHtmlItemTd_00907CCA(); void F9083C5_00907CCA(cRZString *s); void F8FE64E_00907CCA(cRZString *s); char pad_0xad[0x6c]; };   // ctor 0x908723, size 0x94
 struct cURL2_00907CCA
 {
 	cURL2_00907CCA();   // 0x8216E0
 	~cURL2_00907CCA();   // 0x8128A0
 	void Resolve_00907CCA(cRZString *rel, void *base);   // 0x823A90
 	cRZString *Get();   // 0x8216C0
-	char pad[0xc4];
+	char pad_0xad[0xc4];
 };
-struct cDocBg_00907CCA { char pad[0x38]; char flag; void F8FE5D1_00907CCA(unsigned *c); void F9081D2_00907CCA(cRZString *s); void F90820F_00907CCA(cRZString *s); void F90824C_00907CCA(cRZString *s); };
+struct cDocBg_00907CCA { char pad_0xad[0x38]; char flag; void F8FE5D1_00907CCA(unsigned *c); void F9081D2_00907CCA(cRZString *s); void F90820F_00907CCA(cRZString *s); void F90824C_00907CCA(cRZString *s); };
 class cHtmlParserView_00907CCA : public Fill4_00907CCA<0x40 / 4>
 {
 public:

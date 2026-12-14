@@ -1,4 +1,4 @@
-struct Img826_00826510 { char pad[0x3a]; unsigned char bpp; char pad3b; unsigned char *bits; int pitch; };
+struct Img826_00826510 { char pad_0xad[0x3a]; unsigned char bpp; char pad3b; unsigned char *bits; int pitch; };
 #pragma code_seg(".text$00826510")
 extern "C" unsigned __fastcall FUN_00826510_00826510(Img826_00826510 *im, int, int x, int y)
 {

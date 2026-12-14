@@ -12,9 +12,9 @@ struct G998_Seg_00632AD0 { int f0, f4, f8; };
 struct G998_Node_00632AD0 { int x, y; };
 struct G998_X_00632AD0 {
     V16 V16 V16 V4 V4 V4 V1 virtual bool Ok_00632AD0();
-    char p0[0x40]; G998_H_00632AD0* m44; char p1[0x54 - 0x48]; std::vector<G998_Seg_00632AD0> m54;  G998_Node_00632AD0* m60;
-    char p3[0x74 - 0x64]; int m74; int m78; unsigned m7c; char p4[0x248 - 0x80]; int m248; char p5[0x250 - 0x24c];
-    int m250[4]; char p6[0x270 - 0x260]; int m270[4]; char p7[0x2cc - 0x280]; float m2cc; float m2d0;
+    char pad_u1[0x40]; G998_H_00632AD0* m44; char pad_0x48[0x54 - 0x48]; std::vector<G998_Seg_00632AD0> m54;  G998_Node_00632AD0* m60;
+    char pad_0x64[0x74 - 0x64]; int m74; int m78; unsigned m7c; char pad_0x80[0x248 - 0x80]; int m248; char pad_0x24c[0x250 - 0x24c];
+    int m250[4]; char pad_0x260[0x270 - 0x260]; int m270[4]; char pad_0x280[0x2cc - 0x280]; float m2cc; float m2d0;
     bool Check(int, int);
     bool Emit_00632AD0(int, int, float, int);
     void Scan(int n, int a2);

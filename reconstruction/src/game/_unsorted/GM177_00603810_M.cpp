@@ -1,6 +1,6 @@
 struct G177_Obj_00603810 { virtual void v0(); virtual void AddRef(); virtual void Release(); };
 struct G177_E_00603810 { int a, b, c; };
-struct G177_Y_00603810 { char pad[0x4f0]; G177_E_00603810 e[200]; };
+struct G177_Y_00603810 { char pad_0xad[0x4f0]; G177_E_00603810 e[200]; };
 struct G177_G_00603810 {
     virtual void v0();
     virtual void v1();
@@ -49,7 +49,7 @@ struct G177_S_00603810 {
     virtual void v3();
     virtual void v4();
     virtual void Cb(int a, int b, int c);
-    char pad[4]; char done; char p9[3]; G177_Obj_00603810 *obj;
+    char pad_0xad[4]; char done; char pad_u1[3]; G177_Obj_00603810 *obj;
     bool Init();
 };
 extern G177_G_00603810 *DAT_00b43c94;

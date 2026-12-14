@@ -16,10 +16,9 @@ extern cFullObj *gCurObj;   // 0x00B5CA98
 
 int __stdcall SubmitQuad(const sVert *a, const sVert *b, const sVert *c, const sVert *d);   // 0x008E0FE0
 
-#define W(o) (*(u32 *)((char *)this + (o)))
 
 class cView
-{
+{ char pad_0x0[0x14]; u32 f_0x14; char pad_0x18[0x14]; u32 f_0x2c; 
 public:
 	void Thunk8E1110(i32 a0, i32 a1, i32 a2);                 // 0x008E1110
 	void Thunk8E1140(i32 a0, i32 a1, i32 a2, i32 a3);         // 0x008E1140
@@ -60,18 +59,18 @@ void __stdcall SubmitTriangleList(u32 n, const sVert *base, const u32 *idx)
 #pragma code_seg(".text$008E1110")
 void cView::Thunk8E1110(i32 a0, i32 a1, i32 a2)
 {
-	W(0x14)++;
-	W(0x2c) = a1;
+	f_0x14++;
+	f_0x2c = a1;
 	((cFullObj *)((char *)this - 8))->Fn8E07A0(a0, a2, 1, 0);
 }
 
 #pragma code_seg(".text$008E1140")
 void cView::Thunk8E1140(i32 a0, i32 a1, i32 a2, i32 a3)
 {
-	u32 t = W(0x14);
+	u32 t = f_0x14;
 	t++;
-	W(0x2c) = 0;
-	W(0x14) = t;
+	f_0x2c = 0;
+	f_0x14 = t;
 	((cFullObj *)((char *)this - 8))->Fn8E07A0(a0, a1, a2, a3);
 }
 #pragma code_seg()

@@ -21,10 +21,10 @@ bool __cdecl GetFloat_006DC9E0_006DC9E0(Props_006DC9E0_006DC9E0*, unsigned, floa
 bool __cdecl GetCurve_006DC9E0_006DC9E0(Props_006DC9E0_006DC9E0*, unsigned, void*);
 bool __cdecl GetCurve2_006DC9E0_006DC9E0(Props_006DC9E0_006DC9E0*, unsigned, void*);
 struct T_006DC9E0_006DC9E0 {
-    char p0[0xa8]; float fa8, fac, fb0, fb4, fb8;
-    char pbc[0x150 - 0xbc];
+    char pad_u1[0xa8]; float fa8, fac, fb0, fb4, fb8;
+    char pad_0xbc[0x150 - 0xbc];
     Curve_006DC9E0_006DC9E0 c150, c160;
-    char p170[0x184 - 0x170];
+    char pad_0x170[0x184 - 0x170];
     char c184[0x19c - 0x184];
     char c19c[4];
     Curve_006DC9E0_006DC9E0 c1a0;

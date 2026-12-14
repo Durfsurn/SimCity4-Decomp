@@ -1,7 +1,7 @@
 struct G103S_0082CF10;
 void __cdecl G103S_Del_005E5620(void *p);
 struct G103S_0082CF10 {
-	char pad[0xc4];
+	char pad_0xad[0xc4];
 	int rc;
 	void Shut_0082CA40();
 	int Release();

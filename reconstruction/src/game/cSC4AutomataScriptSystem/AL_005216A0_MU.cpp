@@ -32,7 +32,7 @@ struct LRef_005216A0 {
     char FUN_005fb770();
 };
 struct LSys_005216A0 {
-    char pad[0x18]; LLua_005216A0* lua;
+    char pad_0xad[0x18]; LLua_005216A0* lua;
     int FUN_00520df0(LStr_005216A0*, int);
     char ImportOccupantGroups();
 };

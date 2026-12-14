@@ -19,7 +19,7 @@ struct G127_L_006ACB60 {
     G127_It_006ACB60 Begin() { return G127_It_006ACB60(head->next); }
 };
 struct G127_F_006ACB60 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     G127_L_006ACB60 list;
     void DoOccupantRemoved(G127_Occ_006ACB60 *o);
 };

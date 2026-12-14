@@ -34,13 +34,13 @@ public:
 	bool GetB8C();
 	bool Call9935EE(int unused);
 	void *Addr64();
-	char pad04[8 - 4];
+	char pad_0x4[8 - 4];
 	SubIf8 sub8;
-	char pad0c[0x29 - 0xc];
+	char pad_0xc[0x29 - 0xc];
 	bool flag29;
-	char pad2a[0x80 - 0x2a];
+	char pad_0x2a[0x80 - 0x2a];
 	uint32_t v80, v84;
-	char pad88[0x8c - 0x88];
+	char pad_0x88[0x8c - 0x88];
 	bool b8c;
 };
 

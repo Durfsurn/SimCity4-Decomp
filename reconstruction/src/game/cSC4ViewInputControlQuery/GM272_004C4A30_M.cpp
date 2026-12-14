@@ -7,7 +7,7 @@ struct G272_S_004C4A30 : G272_Fill_004C4A30<0x34/4> { virtual G272_Q_004C4A30 *Q
 extern G272_S_004C4A30 *DAT_00b43d70;
 struct G272_Obj_004C4A30 : G272_Fill_004C4A30<0x78/4> {
     virtual void Range(int k, int *lo, int *hi);
-    char pad[0x7c];
+    char pad_0xad[0x7c];
     G272_Fn_004C4A30 *fn;
     static int Sub(G272_Obj_004C4A30 *o, int a, int b, int *out);
 };

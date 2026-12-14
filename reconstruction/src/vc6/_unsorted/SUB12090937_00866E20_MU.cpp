@@ -1,7 +1,7 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
-struct TypeInfo_00866E20 { char pad[6]; short kind; };
+struct TypeInfo_00866E20 { char pad_0xad[6]; short kind; };
 extern TypeInfo_00866E20 g_types_00866E20[256];
-struct Hdr_00866E20 { int a; unsigned char type; char pad[3]; int b; int data[1]; };
+struct Hdr_00866E20 { int a; unsigned char type; char pad_0xad[3]; int b; int data[1]; };
 struct Obj_00866E20 { Hdr_00866E20 *h; int f4, f8, fc; int *arr; };
 #pragma code_seg(".text$00866E20")
 int *FUN_00866e20_00866E20(int *p, int n)

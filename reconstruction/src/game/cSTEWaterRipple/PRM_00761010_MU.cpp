@@ -5,13 +5,13 @@
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
 struct Rect_00761010 { int x0, y0, x1, y1; };
-struct Ripple_00761010 { char p0[0x18]; Rect_00761010 r; };
+struct Ripple_00761010 { char pad_u1[0x18]; Rect_00761010 r; };
 struct Node_00761010 { Node_00761010* next; Node_00761010* prev; Ripple_00761010 val; };
-struct Group_00761010 { char p0[0xc]; Node_00761010* head; Rect_00761010 b; float minx, miny, minz, maxx, maxy, maxz; };
+struct Group_00761010 { char pad_u2[0xc]; Node_00761010* head; Rect_00761010 b; float minx, miny, minz, maxx, maxy, maxz; };
 struct Terr_00761010 { V16 V4 V4 V4 V1 virtual float GetSeaLevel(); };
 extern Rect_00761010 g_b0d7dc, g_b0d7ec_00761010;
 struct WaterRipple_00761010 {
-    char p0[0x12]; Terr_00761010* terrain; char p18[0x34 - 0x18]; Group_00761010* gb; Group_00761010* ge;
+    char pad_u3[0x12]; Terr_00761010* terrain; char pad_0x18[0x34 - 0x18]; Group_00761010* gb; Group_00761010* ge;
     void Prep_00761010(Ripple_00761010* r); void ComputeBoundRects();
 };
 template <class T> inline T *W_addr_00761010(T &r) { return &r; }

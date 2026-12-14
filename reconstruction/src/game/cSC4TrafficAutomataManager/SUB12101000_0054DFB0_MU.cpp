@@ -3,7 +3,7 @@
 #define V1 virtual void VP(vslot,__COUNTER__)();
 #define V4 V1 V1 V1 V1
 struct Ob54D_0054DFB0 { V4 V1 V1 V1 virtual void gp(float *); };
-struct M54D_0054DFB0 { char p[0x14]; float f14, f18, f1c, f20; char F(Ob54D_0054DFB0 *o); };
+struct M54D_0054DFB0 { char pad_u1[0x14]; float f14, f18, f1c, f20; char F(Ob54D_0054DFB0 *o); };
 #pragma code_seg(".text$0054DFB0")
 struct V3_0054DFB0_0054DFB0 { float x, y, z; };
 struct R_0054DFB0_0054DFB0 { float x0, y0, x1, y1; };

@@ -9,13 +9,13 @@ struct PwPole_006EC3F0 { V4 V4 virtual void GetCell(int *x, int *z); V1 V1 virtu
 struct PwCurve_006EC3F0 { float FUN_005f4250(float x); };
 struct cSC4PowerSimulator_006EC3F0
 {
-    char pad[0x29c];
+    char pad_0xad[0x29c];
     std::vector<PwPole_006EC3F0 *> poles;
-    char pad2a8[0x2b8 - 0x2a8];
+    char pad_0x2a8[0x2b8 - 0x2a8];
     unsigned poleCount;
     unsigned poweredCount;
     float funding;
-    char pad2c4[0x3b8 - 0x2c4];
+    char pad_0x2c4[0x3b8 - 0x2c4];
     PwCurve_006EC3F0 curve;
     void ApplyPoleFunding(const float &pct);
 };

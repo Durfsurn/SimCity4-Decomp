@@ -1,5 +1,5 @@
 struct F286_00811CD0_00811CD0 {
-    char pad[0x80];
+    char pad_0xad[0x80];
     F286_00811CD0_00811CD0(void* name);
     ~F286_00811CD0_00811CD0();
     bool Open(int a, int b, int c);

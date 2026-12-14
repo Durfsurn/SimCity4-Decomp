@@ -9,7 +9,7 @@ struct O1 {
     D16(a) D16(b) D16(c)
     virtual O2 *slot48();
 };
-struct It { O1 *o; char pad[0x54 - 4]; It *next; };
+struct It { O1 *o; char pad_0x4[0x54 - 4]; It *next; };
 struct Sp {
     D4(a) D4(b) D4(c) D1(d) D1(e)
     virtual It *slot14(float, float);
@@ -17,7 +17,7 @@ struct Sp {
 extern float g_b217f0;
 struct SH {
     Sp *vt;
-    char pad[0x10 - 4];
+    char pad_0x4[0x10 - 4];
     char on;
     It *F(float a, float b, float lo, float hi);
 };

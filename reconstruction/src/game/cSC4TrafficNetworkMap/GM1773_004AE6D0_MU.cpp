@@ -109,7 +109,7 @@ struct G230W_E_004AE6D0 {
   virtual void Do();
 };
 extern G230W_G_004AE6D0* DAT_00b43cec_004AE6D0;
-struct G230W_Cell_004AE6D0 { G230W_E_004AE6D0* e; char pad[0x54 - 4]; G230W_Cell_004AE6D0* next; };
+struct G230W_Cell_004AE6D0 { G230W_E_004AE6D0* e; char pad_0x4[0x54 - 4]; G230W_Cell_004AE6D0* next; };
 struct G230W_Sb_004AE6D0 { void Get_00890377(float* out); };
 struct G230W_Tm_004AE6D0 {
     char d[0x18];
@@ -122,11 +122,11 @@ struct G230W_Tm_004AE6D0 {
 struct G230W_X_004AE6D0 {
     virtual void v0_004AE6D0(); virtual void v1_004AE6D0(); virtual void v2_004AE6D0(); virtual void v3(); virtual void v4(); virtual void v5_004AE6D0(); virtual void v6_004AE6D0(); virtual void v7_004AE6D0(); virtual void v8_004AE6D0(); virtual void v9_004AE6D0(); virtual void v10_004AE6D0(); virtual void v11_004AE6D0(); virtual void v12_004AE6D0();
     virtual G230W_Cell_004AE6D0* GetCell_004AE6D0(int x, int y);
-    char pad[0x1c - 4];
+    char pad_0x4[0x1c - 4];
     int w, h;
-    char pad2[0x60 - 0x24];
+    char pad_0x24[0x60 - 0x24];
     int b0, b1, b2, b3;
-    char pad3[0xa84 - 0x70];
+    char pad_0x70[0xa84 - 0x70];
     int cx, cy;
     void Fn_004AE6D0();
 };

@@ -145,7 +145,7 @@ struct Z53_00532190 { int a, b, c; __forceinline Z53_00532190(int v) : a(v), b(v
 struct R53_00532190 { virtual void v0_00532190(); virtual void v1_00532190(); virtual void Release(); };
 extern unsigned G53_00532190;
 struct C53_00532190 {
-  unsigned v0_00532190, v4, v8, vc; char p10[0x10]; unsigned v20; char p24[0x14]; unsigned v38; char p3c[0x2b8 - 0x3c];
+  unsigned v0_00532190, v4, v8, vc; char pad_0x10[0x10]; unsigned v20; char pad_0x24[0x14]; unsigned v38; char pad_0x3c[0x2b8 - 0x3c];
   unsigned g[3]; int f2c4; char b2c8; char b2c9; W_prmw_00532190<short> w2ca; int f2cc; char *f2d0; int f2d4;
   void Init5628f0_00532190(int a, Z53_00532190 z);
   C53_00532190 *C();

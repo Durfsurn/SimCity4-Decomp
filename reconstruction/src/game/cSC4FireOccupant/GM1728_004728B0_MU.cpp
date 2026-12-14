@@ -1,7 +1,7 @@
 #include <vector>
 struct E131_004728B0_004728B0 { void Set(int v); };
 struct F131_004728B0_004728B0 {
-  char pad[0x44]; int stage; char pad2[0x58-0x48]; std::vector<E131_004728B0_004728B0*> v;
+  char pad_0xad[0x44]; int stage; char pad_0x48[0x58-0x48]; std::vector<E131_004728B0_004728B0*> v;
   void Fill();
   void SetStage(int s);
 };

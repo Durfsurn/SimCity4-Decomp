@@ -20,7 +20,7 @@ extern u32 PTR_FUN_00aa0328[];
 extern u32 PTR_FUN_00a80810[];
 void FUN_004089b0(int, int, int, void*);
 
-struct G1232B_0059BD70 { char pad[12]; void Init_004089B0(G1232B_0059BD70 *p, unsigned a, unsigned b, void *r); };
+struct G1232B_0059BD70 { char pad_0xad[12]; void Init_004089B0(G1232B_0059BD70 *p, unsigned a, unsigned b, void *r); };
 struct G1232W_0059BD70 { void *vt; };
 struct G1232I_0059BD70 : G1232W_0059BD70, G1232B_0059BD70 { int f10; };
 struct G1232O_0059BD70 { void *vt; int a; G1232I_0059BD70 in;

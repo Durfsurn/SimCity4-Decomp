@@ -5,7 +5,7 @@
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
-struct ILavaObj { V1 virtual void AddRef(); V4 virtual float GetF(); char pad[0x68]; int f6c; };
+struct ILavaObj { V1 virtual void AddRef(); V4 virtual float GetF(); char pad_0xad[0x68]; int f6c; };
 struct IRefL { V1 virtual void AddRef(); };
 struct IGetL { virtual bool Get(unsigned, void *); };
 struct IFindL { V4 V1 V1 V1 virtual IGetL *Find(unsigned); };
@@ -15,13 +15,13 @@ extern char g_b4d4e8;
 extern int g_b4d4ec;
 extern ITerrL *g_b43cec;
 extern IMsgL *g_b43ccc;
-struct LavaCell { unsigned char a, b, c, d; char pad[0x14]; };
+struct LavaCell { unsigned char a, b, c, d; char pad_0xad[0x14]; };
 struct cSTEVolcanoLava {
-    char p0[0xc]; char sub[4]; bool inited; char p11[3];
+    char pad_u1[0xc]; char sub[4]; bool inited; char pad_0x11[3];
     ILavaObj *f14; IRefL *f18; float f1c;
     int f20, f24, f28, f2c, f30, f34, f38, f3c;
-    char p40[0x4c]; int f8c; char p90[0x2c];
-    LavaCell cells[4]; char p11c[0x20]; void *f13c;
+    char pad_0x40[0x4c]; int f8c; char pad_0x90[0x2c];
+    LavaCell cells[4]; char pad_0x11c[0x20]; void *f13c;
     bool Init();
     void InitSurfacePoints();
     static void StaticInit();

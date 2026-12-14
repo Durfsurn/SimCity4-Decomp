@@ -90,7 +90,7 @@ struct cISC4PathInfo_VT_0053E740 {        // interface of cSC4PathInfo, 41 slots
 #include <hash_map>
 struct Vec3_53E_0053E740 { float x, y, z; Vec3_53E_0053E740& operator=(const Vec3_53E_0053E740& o) { x = o.x; y = o.y; z = o.z; return *this; } };
 struct PathInfo_53E_0053E740 {
-    char pad0[0x1c];
+    char pad_0xad0[0x1c];
     std::hash_map<unsigned long, Vec3_53E_0053E740*> stops;
     bool GetStopPoint(Vec3_53E_0053E740* out, unsigned long key);
 };

@@ -25,7 +25,7 @@ struct cZoomMgr { int Get(); };
 struct cC7E5780 {
 	char pad[0xf0];
 	cZoomMgr *mgr;
-	char pad2[0x368 - 0xf4];
+	char pad_0xf4[0x368 - 0xf4];
 	int maxLevel;
 	bool CanZoomIn();
 };

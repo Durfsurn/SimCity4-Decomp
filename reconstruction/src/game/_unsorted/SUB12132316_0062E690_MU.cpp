@@ -1,6 +1,6 @@
 extern "C" double __stdcall exp(double);
 #pragma intrinsic(exp)
-struct E5Rec_0062E690 { unsigned p0; unsigned x, y; char pc[0x2c - 0xc]; float f[4]; char p3c[0x50 - 0x3c]; };
+struct E5Rec_0062E690 { unsigned p0; unsigned x, y; char pad_0xc[0x2c - 0xc]; float f[4]; char pad_0x3c[0x50 - 0x3c]; };
 extern const double g_k_0062E690;
 struct E5Off_0062E690 { float x, y; };
 extern E5Off_0062E690 g_e5tab_0062E690[4];

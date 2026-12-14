@@ -42,7 +42,7 @@ char __cdecl Remove6_007B67A0(RZS6_007B67A0 *);
 struct T6 {
     V4 V4 V1 V1 V1 virtual W6_007B67A0 *Win();
     V16 V16 V16 V4 V4 V1 V1 virtual void Pre_007B67A0();
-    char p0[0x10]; Rect6_007B67A0 rect; char p1[0xe8 - 0x24]; int me8;
+    char pad_u1[0x10]; Rect6_007B67A0 rect; char pad_0x24[0xe8 - 0x24]; int me8;
     char AddGraphic_007B67A0(Alb6_007B67A0 *, RZS6_007B67A0 *, int);
     char Snap(char flag);
 };

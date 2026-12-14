@@ -3,8 +3,8 @@ extern int DAT_00ab325c[];
 extern int DAT_00ab326c[];
 extern unsigned short DAT_00b0d470[];
 struct G192T_0070EAB0 {
-    char pad0[0x58]; int p58;
-    char pad1[0x18c-0x5c]; int x0, y0, x1, y1;
+    char pad_0xad0[0x58]; int p58;
+    char pad_0x5c[0x18c-0x5c]; int x0, y0, x1, y1;
     int Set(int x, unsigned y, int a, int b, int c);
 };
 //@@block 0070EAB0
@@ -14,8 +14,8 @@ extern int DAT_00ab326c[];
 extern unsigned short DAT_00b0d470[];
 struct Cell70E { unsigned short w[18]; unsigned short d[4]; unsigned short pad; };
 struct T70E {
-    char pad0[0x58]; Cell70E *cells;
-    char pad1[0x18c - 0x5c]; int x0, y0, x1, y1;
+    char pad_0xad0[0x58]; Cell70E *cells;
+    char pad_0x5c[0x18c - 0x5c]; int x0, y0, x1, y1;
     void Set(int x, int y, int a, int b, int c);
 };
 #pragma code_seg(".text$0070EAB0")

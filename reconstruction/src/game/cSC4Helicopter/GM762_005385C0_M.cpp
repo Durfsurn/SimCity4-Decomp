@@ -1,17 +1,17 @@
 //@@block 005385C0
 extern "C" void* FUN_005e55e0(unsigned);
-struct DyInst { char pad[0xc]; unsigned short c, e; DyInst* ctor(); };
-struct HeliType { char pad[0x7c]; HeliType* ctor(HeliType* src); };
+struct DyInst { char pad_0xad[0xc]; unsigned short c, e; DyInst* ctor(); };
+struct HeliType { char pad_0xad[0x7c]; HeliType* ctor(HeliType* src); };
 struct HeliData {
-    HeliType* type; int m4; int m8; char padc[0x90 - 0xc];
+    HeliType* type; int m4; int m8; char pad_0xc[0x90 - 0xc];
     DyInst* a90; DyInst* a94; DyInst* a98; DyInst* a9c; DyInst* aa0; DyInst* aa4;
     DyInst* aa8; DyInst* aac; DyInst* ab0; DyInst* ab4;
-    char padb8[0x1bc - 0xb8]; int m1bc;
+    char pad_0xb8[0x1bc - 0xb8]; int m1bc;
     HeliData* ctor();
 };
 extern HeliType DAT_00b09b70[];
 struct Heli {
-    char pad[0x254]; HeliData* data;
+    char pad_0xad[0x254]; HeliData* data;
     void LoadPlayerDriveParameters(HeliType*);
     void LoadDriveParameters(HeliType*);
     void InitInstance(int type);

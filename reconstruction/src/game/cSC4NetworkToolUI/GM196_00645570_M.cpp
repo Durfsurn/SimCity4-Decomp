@@ -7,7 +7,7 @@ struct G196G_00645570 { virtual void a0(); virtual void a1(); virtual void a2();
 G196S_00645570 *FUN_00602160();
 extern G196G_00645570 *DAT_00b43cec;
 struct G196A_00645570 {
-    char pad[0x14]; G196P1_00645570 *p1; char p1x[4]; G196P2_00645570 *p2; char p2x[5]; bool f25, f26, f27; char p3; bool f29; char p4[0x130-0x2a];
+    char pad_0xad[0x14]; G196P1_00645570 *p1; char p1x[4]; G196P2_00645570 *p2; char p2x[5]; bool f25, f26, f27; char p3; bool f29; char pad_0x2a[0x130-0x2a];
     G196H_00645570 *h;
     void Abort();
 };

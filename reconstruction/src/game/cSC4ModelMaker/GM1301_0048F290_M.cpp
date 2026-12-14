@@ -15,7 +15,7 @@ struct Alloc48 {
     Inst48** New(unsigned n);
     __forceinline ~Alloc48() { if (tag != -1 && heap) DelArr48(heap); }
 };
-struct MM48 { char pad[0x14]; Mgr48* mgr; bool ChangeModels(Occ48* o, int flag, int mode); };
+struct MM48 { char pad_0xad[0x14]; Mgr48* mgr; bool ChangeModels(Occ48* o, int flag, int mode); };
 #pragma code_seg(".text$0048F290")
 bool MM48::ChangeModels(Occ48* o, int flag, int mode)
 {

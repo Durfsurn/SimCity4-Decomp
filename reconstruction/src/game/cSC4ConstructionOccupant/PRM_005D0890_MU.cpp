@@ -102,20 +102,20 @@ extern "C" float DAT_00b0a7dc_005D0890;
 extern "C" float DAT_00b22f94_005D0890;
 struct Timer_005D0890 { V4 V1 virtual char IsActive_005D0890(); };
 struct TimerB_005D0890 { V1 V1 V1 virtual void Start(); V1 virtual char IsRunning(); };
-struct BldInfo_005D0890 { char p0[0xa]; unsigned char stages; };
+struct BldInfo_005D0890 { char pad_u1[0xa]; unsigned char stages; };
 struct Bld_005D0890 { V1 virtual void AddRef(); virtual void Release(); V4 V4 virtual BldInfo_005D0890 *Info(); };
 struct Lot_005D0890 { V1 virtual void AddRef(); virtual void Release(); V16 V16 V4 V4 V4 V1 V1 V1 virtual Bld_005D0890 *Building(); };
 struct Rect6_005D0890 { int a, b, c, d, e, f; };
-struct Cell24_005D0890 { char p[0x18]; };
+struct Cell24_005D0890 { char pad_u2[0x18]; };
 extern "C" void __stdcall FUN_0041d490_005D0890(void *a, int size, int n, void (*ctor)());
 extern "C" void FUN_00466e10_005D0890();
 __forceinline const int &MinI_005D0890(const int &a, const int &b) { return b < a ? b : a; }
 struct ConstructionOccupant_005D0890 {
-  char p0[8]; TimerB_005D0890 m8; char pc[0x5c]; Lot_005D0890 *lot; Bld_005D0890 *bld; char p70[0x3c];
-  float baseH; char pb0[8]; float topH; char pbc[4]; Rect6_005D0890 rect; char pd8[0x2c];
-  long hasCrane; char p108[0x38]; int m140; int startT; char p148[4]; int m14c; int stageLen; int m154;
-  char p158[4]; float m15c; int s160; W_prmw_005D0890<int> s164; int s168; int s16c; int m170; int m174;
-  float m178; int m17c; char p180[4]; int m184; int m188; float m18c; int m190;
+  char pad_u3[8]; TimerB_005D0890 m8; char pad_u4[0x5c]; Lot_005D0890 *lot; Bld_005D0890 *bld; char pad_0x70[0x3c];
+  float baseH; char pad_0xb0[8]; float topH; char pad_0xbc[4]; Rect6_005D0890 rect; char pad_0xd8[0x2c];
+  long hasCrane; char pad_0x108[0x38]; int m140; int startT; char pad_0x148[4]; int m14c; int stageLen; int m154;
+  char pad_0x158[4]; float m15c; int s160; W_prmw_005D0890<int> s164; int s168; int s16c; int m170; int m174;
+  float m178; int m17c; char pad_0x180[4]; int m184; int m188; float m18c; int m190;
   void SetLot(Lot_005D0890 *l);
   void FUN_005cad60_005D0890();
   void FUN_005cb9f0_005D0890(Cell24_005D0890 *c);

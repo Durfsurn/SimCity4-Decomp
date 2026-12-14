@@ -1,9 +1,9 @@
-struct G225U_005E3960 { virtual void V0(); virtual void V1(); virtual void Release(); };
+struct G225U_005E3960 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
 struct G225H_005E3960 { G225U_005E3960* p; void Rel() { if (p) p->Release(); } };
 struct G225N_005E3960 { G225N_005E3960* next; G225N_005E3960* prev; G225H_005E3960 v; };
 struct G225S_005E3960 {
-    virtual void V0(); virtual void V1(); virtual void V2(); virtual void V3(); virtual void V4();
-    virtual void V5(); virtual void V6(); virtual void V7(); virtual void V8();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10();
+    virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20();
     virtual int Enum(int a, G225N_005E3960** list, int flags);
 };
 extern G225S_005E3960* DAT_00b43d08;

@@ -59,9 +59,9 @@ struct Par_5FE_005FEDA0 { virtual void a0_005FEDA0() = 0; virtual void a1_005FED
 struct K1330_5FEDA0_005FEDA0 { unsigned k; int z; };
 unsigned *__cdecl LB1330_5FE940_005FEDA0(unsigned *first, unsigned *last, K1330_5FEDA0_005FEDA0 *v, unsigned a, int c);
 struct H1330_5FEDA0_005FEDA0 {
-    char pad[8];
+    char pad_0xad[8];
     unsigned *b, *e;
-    char pad2[8];
+    char pad_0xad2[8];
     Par_5FE_005FEDA0 *par;
     int Get(unsigned a);
 };

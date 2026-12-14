@@ -10,7 +10,7 @@ struct G166O_X_00682060 { virtual void a0(); virtual void a1(); virtual void a2(
 struct G166O_M3_00682060 { virtual void a0(); virtual void a1(); virtual void Release(); virtual G166O_X_00682060 *Get(); };
 struct G166O_Obj_00682060 : G166O_L2_00682060 {
     virtual void V158(int x);
-    char pad[0x10c - 4];
+    char pad_0x4[0x10c - 4];
     G166O_M1_00682060 *m1, *m2;
     G166O_M3_00682060 *m3;
     void Base_0099D2FE();

@@ -1,7 +1,7 @@
 struct St0045FE60_0045FE60 { virtual void V0();virtual void V4();virtual void V8();virtual void Vc();virtual void W10(unsigned char);virtual void W14(unsigned char);virtual void W18(unsigned short);virtual void W1c(unsigned short);virtual void W20(int);virtual void W24(int);virtual void W28(__int64);virtual void W2c(__int64);virtual void W30(int);virtual void W34(double); };
 St0045FE60_0045FE60 *__cdecl F5d9fd0_0045FE60(St0045FE60_0045FE60 *s, unsigned char c);
 struct T0045FE60_0045FE60 {
-    int p0; unsigned char b4; char pad[7];
+    int p0; unsigned char b4; char pad_0xad[7];
     int f0c, f10, f14, f18, n1, n2, f24, f28, f2c, f30; int **f34;
     bool S(St0045FE60_0045FE60 *s);
 };

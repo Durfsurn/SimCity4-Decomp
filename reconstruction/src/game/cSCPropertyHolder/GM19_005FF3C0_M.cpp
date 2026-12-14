@@ -5,12 +5,12 @@ struct G19F { float fv; int Ge(float* p); };
 struct G19U { unsigned Prev() { return ((unsigned*)this)[-1]; } };
 struct G19V { unsigned pad1[0x74/4]; unsigned* b; unsigned* e; unsigned Back(); };
 struct G19X {
-  virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual bool v5();
+  virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual bool vfn_0x14();
   void Cb(); bool Init();
   int Fa(G19P* p, unsigned a);
 };
 struct G19Y { unsigned p0, p4; G19Sub s; unsigned Rm(int); };
-struct G19Z { virtual void v0(); virtual void AddRef(); bool Q1(unsigned id, void** out); bool Q2(unsigned id, void** out); };
+struct G19Z { virtual void vfn_0x0(); virtual void AddRef(); bool Q1(unsigned id, void** out); bool Q2(unsigned id, void** out); };
 int G19Cb(unsigned, unsigned, unsigned, unsigned);
 #pragma code_seg(".text$005FF3C0")
 unsigned G19Y::Rm(int) { G19Sub* q = &s; return q->F(q->a, q->b); }

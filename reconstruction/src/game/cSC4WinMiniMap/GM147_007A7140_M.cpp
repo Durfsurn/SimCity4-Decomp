@@ -4,12 +4,12 @@ struct G147S_007A7140 {
 };
 extern G147S_007A7140 *DAT_00b43ccc;
 struct G147T_007A7140 {
-	char pad[0xdc];
+	char pad_0xad[0xdc];
 	int o;
 	unsigned flags;
-	char pad2[0x18];
+	char pad_0xad2[0x18];
 	char on;
-	char pad3[4];
+	char pad_0xad3[4];
 	char hooked;
 	void Hook();
 };

@@ -1,4 +1,4 @@
-struct G291B_00692E20 { char pad[12]; void Init_004089B0(G291B_00692E20 *p, unsigned a, unsigned b, void *r); };
+struct G291B_00692E20 { char pad_0xad[12]; void Init_004089B0(G291B_00692E20 *p, unsigned a, unsigned b, void *r); };
 struct G291W_00692E20 { void *vt; };
 struct G291I_00692E20 : G291W_00692E20, G291B_00692E20 { int f10; int f14; int f18; int f1c; int f20; };
 struct G291O_00692E20 { int a; G291I_00692E20 in;

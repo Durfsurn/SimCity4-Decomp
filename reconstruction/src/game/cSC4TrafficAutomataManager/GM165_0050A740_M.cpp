@@ -13,7 +13,7 @@ struct G165_O_0050A740 {
 };
 struct G165_N_0050A740 { G165_N_0050A740 *next, *prev; G165_O_0050A740 *obj; };
 struct G165_T_0050A740 {
-    char pad[0x40];
+    char pad_0xad[0x40];
     unsigned cap;
     G165_N_0050A740 *head;
     unsigned cnt;

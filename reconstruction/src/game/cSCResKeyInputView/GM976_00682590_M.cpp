@@ -25,7 +25,7 @@ struct IParent { V16 V16 V4 V1 virtual void f94(int); };
 struct KeyView {
     V4 V1 V1 virtual IParent* GetParent();
     V16 V4 V4 V1 V1 V1 virtual IWinBase* GetChild(uint);
-    char p04[0xe8 - 4]; bool me8; char pe9[0xf4 - 0xe9]; int mf4; char pf8[0x10c - 0xf8]; IText* m10c;
+    char pad_0x4[0xe8 - 4]; bool me8; char pad_0xe9[0xf4 - 0xe9]; int mf4; char pad_0xf8[0x10c - 0xf8]; IText* m10c;
     int getNextID(int);
     void setFileName();
     bool doSpinnerChange(uint id, int val);

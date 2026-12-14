@@ -1,13 +1,13 @@
 struct Key120_007FD120 { unsigned type, group, inst; Key120_007FD120() {} Key120_007FD120(unsigned t, unsigned g, unsigned i) : type(t), group(g), inst(i) {} };
 struct Info120_007FD120 { unsigned key[3]; unsigned type, group; unsigned inst[5]; int val[5]; int f3c; };
-struct Src120_007FD120 { virtual void v0_007FD120(); virtual void v1_007FD120(); virtual void v2_007FD120(); virtual Info120_007FD120* Info(); };
-struct Unk120_007FD120 { virtual void v0_007FD120(); virtual void AddRef(); virtual void Release(); };
-struct Mgr120_007FD120 { virtual void v0_007FD120(); virtual void v1_007FD120(); virtual void v2_007FD120(); virtual bool Get(Key120_007FD120* k, unsigned iid, void* out, int, int); };
+struct Src120_007FD120 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual Info120_007FD120* Info(); };
+struct Unk120_007FD120 { virtual void vfn_0x0(); virtual void AddRef(); virtual void Release(); };
+struct Mgr120_007FD120 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual bool Get(Key120_007FD120* k, unsigned iid, void* out, int, int); };
 extern Mgr120_007FD120* g_mgr120_007FD120;   // 0xB43CA8
 struct TB120_007FD120 { int pad[2]; void* owner; int rc; int Release(); };
-struct Svc120_007FD120 { virtual void v0_007FD120(); virtual void v1_007FD120(); virtual void v2_007FD120(); virtual void v3(); virtual void v4(); virtual void v5_007FD120(); virtual bool Find(Key120_007FD120* k, TB120_007FD120** out); };
+struct Svc120_007FD120 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual bool Find(Key120_007FD120* k, TB120_007FD120** out); };
 struct Holder120_007FD120 { Svc120_007FD120* p; void F(); };
-struct Fw120_007FD120 { virtual void v0_007FD120(); virtual void v1_007FD120(); virtual void v2_007FD120(); virtual void v3(); virtual void v4(); virtual bool GetSystemService(unsigned, unsigned, void*); };
+struct Fw120_007FD120 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual bool GetSystemService(unsigned, unsigned, void*); };
 Fw120_007FD120* RZGetFramework();
 struct Anim120_007FD120 {
     Unk120_007FD120* p; void* f4;

@@ -175,8 +175,8 @@ struct SV
 	virtual void g27();
 	virtual void v70(int);
 };
-struct sDims { char pad[0x14]; int w14, h18; };
-struct sObjR { char pad[9]; bool b9; char pad2[2]; int l, t, r, b; };
+struct sDims { char pad_0xad[0x14]; int w14, h18; };
+struct sObjR { char pad_0xad[9]; bool b9; char pad_0xad2[2]; int l, t, r, b; };
 struct IfM148
 {
 	virtual void g0();
@@ -478,7 +478,7 @@ struct IfFw2
 	virtual void g7();
 	virtual void v20(void*);
 };
-struct sOut { char pad[4]; int kind; };
+struct sOut { char pad_0xad[4]; int kind; };
 struct cIGZFramework
 {
 	virtual void g0();
@@ -508,7 +508,7 @@ struct IfOut
 	virtual void v8(void *);
 	virtual void v9(void *);
 	int kind;
-	char pad[0x20];
+	char pad_0xad[0x20];
 	int f28, f2c;
 };
 struct IfSub
@@ -543,38 +543,38 @@ struct IfSub
 struct sMsg { uint32_t id; void *w; int x, y; };
 struct cHWlow
 {
-	char pad4[0x20];
+	char pad_0xad4[0x20];
 	cRZRect rc24;
-	char pad34[0x14];
+	char pad_0xad34[0x14];
 	IfX48* m48;
-	char pad4C[0x5C];
+	char pad_0xad4c[0x5C];
 	int fa8;
 	int fac;
 	int fb0;
 	int fb4;
-	char padB8[0x20];
+	char pad_0xadb8[0x20];
 };
 struct cHWm
 {
 	int fe0;
-	char padE4[0x8];
+	char pad_0xade4[0x8];
 	cRZRect rcEC;
 	RectU rc;
-	char pad10C[0x10];
+	char pad_0xad10c[0x10];
 	int i11c;
-	char pad120[0x28];
+	char pad_0xad120[0x28];
 	IfM148* m148;
 	char cs14c[8];
-	char pad154[0x10];
+	char pad_0xad154[0x10];
 	int m164;
 	int m168;
-	char pad16C[0x14];
+	char pad_0xad16c[0x14];
 	uint32_t flags;
 	int ins0;
 	int ins1;
 	int ins2;
 	int ins3;
-	char pad194[0x10];
+	char pad_0xad194[0x10];
 	IfScroll* m1a4;
 	IfScroll* m1a8;
 	SP m1ac;
@@ -585,11 +585,11 @@ struct cHWm
 struct cPre : cPreV, cHWlow {};
 struct cSlow
 {
-	char pad4[0x20];
+	char pad_0xad4[0x20];
 	cRZRect rc24;
-	char pad34[0x3C];
+	char pad_0xad34[0x3C];
 	IfM148* m70;
-	char pad74[0x58];
+	char pad_0xad74[0x58];
 	IfScroll* mcc;
 	IfScroll* md0;
 	SP md4;

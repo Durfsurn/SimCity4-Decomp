@@ -1,7 +1,7 @@
 //@@block 00534670
 extern int DAT_00b22898;
 struct T534670 {
-    char p0[0x10]; int a, b, c, d, e, f; char p1[0xc]; int g, h, i;
+    char pad_u1[0x10]; int a, b, c, d, e, f; char pad_u2[0xc]; int g, h, i;
     T534670();
 };
 #pragma code_seg(".text$00534670")

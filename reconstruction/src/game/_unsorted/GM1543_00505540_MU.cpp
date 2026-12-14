@@ -227,7 +227,7 @@ void  FUN_00637e60_00505540_00505540(undefined4 *arg1, undefined4 *arg2, undefin
 
 
 
-struct C_505540_00505540 { char pad[0x58]; int v[3];
+struct C_505540_00505540 { char pad_0xad[0x58]; int v[3];
   bool Get(int *out); };
 #pragma code_seg(".text$00505540")
 bool C_505540_00505540::Get(int *out)

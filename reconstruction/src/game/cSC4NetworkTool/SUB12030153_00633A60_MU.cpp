@@ -5,7 +5,7 @@ struct TNC_00633A60 {
     void SetEdgeType(int, int);
 };
 struct CellInfo_00633A60 {
-    int x; int y; char pad[0x10]; TNC_00633A60 n[14]; char pad2[3]; char b53;
+    int x; int y; char pad_0xad[0x10]; TNC_00633A60 n[14]; char pad_0xad2[3]; char b53;
     void RecomputeEdgesFromAllTypes();
 };
 struct CellSet_00633A60 { int* Insert(int* out, const int* key); };

@@ -13,7 +13,7 @@ struct sAlarmInfo_004EA690 {
     sAlarmInfo_004EA690() : time(0.0f), count(0), b0_004EA690(false), b1(false) {}
 };
 struct cSC4AudioAmbienceManager_004EA690 {
-    char pad0[0x4c]; std::list<sAlarmInfo_004EA690> alarms;
+    char pad_0xad0[0x4c]; std::list<sAlarmInfo_004EA690> alarms;
     bool AddAlarmOccupant(IAlarmOcc_004EA690 *occ, unsigned id, const std::vector<float> &vals, bool flag);
 };
 #pragma code_seg(".text$004EA690")

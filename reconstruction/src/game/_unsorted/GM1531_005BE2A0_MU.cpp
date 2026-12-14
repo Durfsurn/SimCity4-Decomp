@@ -4,7 +4,7 @@ struct IS5BE_005BE2A0 {
     virtual bool GetVersion(unsigned short &v); virtual void v8_005BE2A0(); virtual bool GetUint32(unsigned long &v);
 };
 void __cdecl Read5BE240_005BE2A0(IS5BE_005BE2A0 *s, void *dst);
-struct C5BE_005BE2A0 { char pad[0xc]; int mC[3]; int m18; void Read(IS5BE_005BE2A0 *s); };
+struct C5BE_005BE2A0 { char pad_0xad[0xc]; int mC[3]; int m18; void Read(IS5BE_005BE2A0 *s); };
 #pragma code_seg(".text$005BE2A0")
 void C5BE_005BE2A0::Read(IS5BE_005BE2A0 *s)
 {

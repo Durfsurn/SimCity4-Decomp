@@ -1,5 +1,5 @@
 struct G210El_00676170 { int a; const char* s; int c, d, e; };
-struct G210W_00676170 { char pad[0x18]; const char* s; };
+struct G210W_00676170 { char pad_0xad[0x18]; const char* s; };
 struct G210Vec_00676170 { G210El_00676170* b; G210El_00676170* e; };
 struct G210E_00676170 { char b[0x1c]; };
 struct G210O_00676170 { int p[3]; int ver; };

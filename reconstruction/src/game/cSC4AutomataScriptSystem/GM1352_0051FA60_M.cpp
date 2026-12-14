@@ -14,7 +14,7 @@ struct Com845k { V1 V1 V1 virtual bool Create(unsigned, unsigned, Ini845k **); }
 struct Rm845k { V4 virtual bool GetResource(Key845k *, unsigned, Res845k **, int, int); };
 Com845k *FUN_0090ddf1();
 struct __declspec(align(8)) Pair845k { unsigned k; unsigned v; };
-struct HM845k { char pad[0x10]; int count; void Clear_008eba60(); void Resize_004f0940(int); void Insert_005e04a0(void *, Pair845k *); };
+struct HM845k { char pad_0xad[0x10]; int count; void Clear_008eba60(); void Resize_004f0940(int); void Insert_005e04a0(void *, Pair845k *); };
 struct Asys845k { bool ImportDriveCommandKeyMap(); };
 #pragma code_seg(".text$0051FA60")
 bool Asys845k::ImportDriveCommandKeyMap()

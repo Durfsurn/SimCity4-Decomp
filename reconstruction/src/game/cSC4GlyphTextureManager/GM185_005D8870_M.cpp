@@ -4,7 +4,7 @@ struct G185_005D8870 {
     virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3();
     virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7();
     virtual void Del(int f);
-    char pad[0x30];
+    char pad_0xad[0x30];
     unsigned n;
     G185_Q5D8870_005D8870 *p;
     unsigned Release();

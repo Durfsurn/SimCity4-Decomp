@@ -126,9 +126,9 @@ struct G225P_0080FC30 {
     virtual void V5_89(){}
     virtual void V5_90(){}
     virtual void Close();
-    char pad1[0x174 - 4];
+    char pad_0x4[0x174 - 4];
     char f174;
-    char pad2[0x190 - 0x175];
+    char pad_0x175[0x190 - 0x175];
     G225W_0080FC30* w190;
     G225B_0080FC30* B() { return (G225B_0080FC30*)((char*)this + 0xe0); }
 };

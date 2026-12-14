@@ -3,7 +3,7 @@ extern unsigned DAT_00b0ed20;
 struct V811 { short* b; short* e; short* c; void Resize(unsigned n, const int* v); };
 struct C811 {
     int f0; V811 v; short* f10; short* f14;
-    char pad18[0x38 - 0x18];
+    char pad_0x18[0x38 - 0x18];
     int f38; int f3c; int f40; int f44;
     char Reset();
 };

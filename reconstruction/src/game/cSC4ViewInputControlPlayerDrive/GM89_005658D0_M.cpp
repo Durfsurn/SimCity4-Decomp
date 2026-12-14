@@ -1,7 +1,7 @@
-struct G89W_X_005658D0 { char pad[0x110]; unsigned flags; };
+struct G89W_X_005658D0 { char pad_0xad[0x110]; unsigned flags; };
 struct G89W_T_005658D0 { void F00565430(G89W_X_005658D0 **out, unsigned char *key); G89W_X_005658D0 *end; };
 struct G89W_D_005658D0 {
-    char pad[0x48];
+    char pad_0xad[0x48];
     G89W_T_005658D0 t;
     bool M(unsigned char a, int);
 };

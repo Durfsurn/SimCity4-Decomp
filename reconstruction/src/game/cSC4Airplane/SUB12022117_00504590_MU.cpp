@@ -90,8 +90,8 @@ struct cSC4Airplane_00504590 {
     V4 V1 V1 virtual float Prog_00504590(); virtual void S33(float, int);
     V16 V1 V1 virtual void Set(int, int, float, int, int, int, int); virtual void Next_00504590();
     V4 V1 virtual int State();
-    char pad[0x3c]; Vec3_00504590 m40; Vec3_00504590 m4c; char p1[0x194]; int m1ec; char p2[0x38]; bool m228; char p3[3]; float m22c; int m230;
-    Vec3_00504590 m234; char p4[0xf4]; int m334; Vec3_00504590 m338; char p5[8]; Vec3_00504590 m34c;
+    char pad_0xad[0x3c]; Vec3_00504590 m40; Vec3_00504590 m4c; char pad_u1[0x194]; int m1ec; char pad_u2[0x38]; bool m228; char pad_u3[3]; float m22c; int m230;
+    Vec3_00504590 m234; char pad_u4[0xf4]; int m334; Vec3_00504590 m338; char pad_u5[8]; Vec3_00504590 m34c;
     bool FindFireNearLocation_00504590(Vec3_00504590*, Vec3_00504590*);
     void ClipToWorld_00504590(Vec3_00504590*);
     bool AI_GotoDestination_00504590(Vec3_00504590*, float);

@@ -34,7 +34,7 @@ struct X_A280_0051A280 : I0_A280_0051A280, I1_A280_0051A280, I2_A280_0051A280, I
 {
     int m10, m14, m18;
     Vec_A280_0051A280 v;
-    char pad[0x58 - 0x28];
+    char pad_0x28[0x58 - 0x28];
     HT_A280_0051A280 h1;
     HT_A280_0051A280 h2;
     virtual void f0_0051A280();

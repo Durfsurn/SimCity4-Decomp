@@ -179,10 +179,10 @@ struct Vec3 { float x, y, z; };
 struct Snd { void Stop(Vec3* p); };
 extern Snd g_b2289c;
 extern Vec3 g_b09b64;
-struct Rel { virtual void s0(); virtual void s1(); virtual void Release(); virtual void s3(); virtual void Shutdown(int f); };
-struct Emb { virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4(); virtual void s5(); virtual void s6(); virtual void s7(int f); };
+struct Rel { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); virtual void vfn_0xc(); virtual void Shutdown(int f); };
+struct Emb { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(int f); };
 struct Craft {
-    char p0[0x4c]; Vec3 pos; char p58[0x200 - 0x58]; Rel* r200; Rel* r204; char p208[0x224 - 0x208]; Rel* r224; Rel* r228; char e22c[0x14]; char e240[0x14];
+    char pad_u1[0x4c]; Vec3 pos; char pad_0x58[0x200 - 0x58]; Rel* r200; Rel* r204; char pad_0x208[0x224 - 0x208]; Rel* r224; Rel* r228; char e22c[0x14]; char e240[0x14];
     bool BaseShutdown(); void Cleanup(); bool Shutdown();
 };
 #pragma code_seg(".text$00539660")
@@ -199,11 +199,11 @@ bool Craft::Shutdown()
     if (r224) { r224->Shutdown(1); if (r224) { Rel* t = r224; r224 = 0; t->Release(); } }
     if (r228) { r228->Shutdown(1); if (r228) { Rel* t = r228; r228 = 0; t->Release(); } }
     Emb* e = (Emb*)e22c;
-    e->s7(1);
-    e->s1();
+    e->vfn_0x1c(1);
+    e->vfn_0x4();
     e = (Emb*)e240;
-    e->s7(1);
-    e->s1();
+    e->vfn_0x1c(1);
+    e->vfn_0x4();
     Cleanup();
     return r;
 }

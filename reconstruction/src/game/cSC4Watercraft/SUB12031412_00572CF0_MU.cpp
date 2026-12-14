@@ -87,28 +87,28 @@ public:
 	void UpdateSound_00572CF0();
 	bool Tick_00572CF0(int a, float dt);
 
-	char pad0[0x280 - 4];
+	char pad_0x4[0x280 - 4];
 	int mHasTransform;            // +0x280
-	char pad1[0x2b4 - 0x284];
+	char pad_0x284[0x2b4 - 0x284];
 	float mLifeLimit;             // +0x2b4
 	float mLife;                  // +0x2b8
 	float mAge;                   // +0x2bc
-	char pad2[0x2cb - 0x2c0];
+	char pad_0x2c0[0x2cb - 0x2c0];
 	bool mFlag2cb;                // +0x2cb
 	bool mCounting;               // +0x2cc
-	char pad3[0x2d0 - 0x2cd];
+	char pad_0x2cd[0x2d0 - 0x2cd];
 	float mStillTime;             // +0x2d0
 	float mBackTime;              // +0x2d4
-	char pad4[0x2dc - 0x2d8];
+	char pad_0x2d8[0x2dc - 0x2d8];
 	float mSpeed;                 // +0x2dc
-	char pad5[0x2e8 - 0x2e0];
+	char pad_0x2e0[0x2e8 - 0x2e0];
 	float mPos0[3];               // +0x2e8
 	float mPos1[3];               // +0x2f4
 	float mDir0[3];               // +0x300
 	float mDir1[3];               // +0x30c
-	char pad6[0x3d0 - 0x318];
+	char pad_0x318[0x3d0 - 0x318];
 	float mMaxStep;               // +0x3d0
-	char pad7[0xdc0 - 0x3d4];
+	char pad_0x3d4[0xdc0 - 0x3d4];
 	cISC4AutoController_00572CF0* mController; // +0xdc0
 };
 

@@ -13,7 +13,7 @@ struct Anim_0052E300 {
 };
 struct IVec_0052E300 { float x, y, z; IVec_0052E300(){} IVec_0052E300(float a,float b,float c){x=a;y=b;z=c;} };
 struct Cam_0052E300 { V4 V1 V1 V1 virtual void GetPos(IVec_0052E300*); };
-struct Holder_0052E300 { char pad[0x30]; Cam_0052E300* cam; };
+struct Holder_0052E300 { char pad_0xad[0x30]; Cam_0052E300* cam; };
 struct AnimMgr_0052E300 { V4 V1 V1 V1 virtual bool Create(const char* name, Anim_0052E300** out); };
 extern AnimMgr_0052E300* DAT_00b43d1c_0052E300;
 extern Holder_0052E300* DAT_00b21d74_0052E300;
@@ -38,21 +38,21 @@ struct Snd_0052E300 { V16 V16 V16 V4 V4 V4 V1 virtual void Play(u32_0052E300 id)
 __forceinline void relAnim_0052E300(Anim_0052E300** p) { Anim_0052E300* x = *p; if (x) { *p = 0; x->Release(); } }
 struct cSC4CitySituationManager_0052E300 {
     V4 V4 V4 V1 virtual float GetTime_0052E300();
-    char p0[0x9f4 - 4];
+    char pad_0x4[0x9f4 - 4];
     void* m9f4;
     Item_0052E300** m9f8;
     Item_0052E300** m9fc;
-    char p1[0xa48 - 0xa00];
+    char pad_0xa00[0xa48 - 0xa00];
     int ma48;
     Snd_0052E300* ma4c;
-    char p2[0xa88 - 0xa50];
+    char pad_0xa50[0xa88 - 0xa50];
     float ma88;
     float ma8c;
     float ma90;
     int pa94;
     char ma98;
     char ma99;
-    char pa9a[2];
+    char pad_0xa9a[2];
     Anim_0052E300* ma9c;
     Anim_0052E300* maa0;
     void F526720_0052E300(void*);

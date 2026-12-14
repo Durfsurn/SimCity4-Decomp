@@ -2,7 +2,7 @@ void FUN_0090cf63(void* p);
 struct N_004480B0 { N_004480B0* next; unsigned key; };
 struct Vec_004480B0 { N_004480B0** b; N_004480B0** e; unsigned size() const { return e - b; } N_004480B0*& operator[](unsigned i) { return b[i]; } };
 struct H_004480B0 {
-    char pad[4]; Vec_004480B0 bk; char pad2[4]; int count;
+    char pad_0xad[4]; Vec_004480B0 bk; char pad_0xad2[4]; int count;
     unsigned bkt(unsigned k) { return (k >> 2) % bk.size(); }
     void Erase(N_004480B0** pn);
 };

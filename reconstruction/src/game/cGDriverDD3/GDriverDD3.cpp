@@ -13,7 +13,7 @@ class cGDriverDD3
 public:
 	void *Lookup(u32 key);   // 0x0098FCB0
 	void *GetNth(u32 n);     // 0x0098F0A0
-	char pad[0x58];
+	char pad_0xad[0x58];
 	cTree3 tree;
 };
 #pragma code_seg(".text$0098FCB0")

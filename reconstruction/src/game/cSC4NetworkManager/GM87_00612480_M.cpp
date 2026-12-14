@@ -5,7 +5,7 @@ struct G87_L_00612480 {
 	G87_N_00612480 *Alloc_00611240(int a, int b);
 };
 struct G87_C_00612480 {
-	char pad[0x78]; G87_L_00612480 list;
+	char pad_0xad[0x78]; G87_L_00612480 list;
 	void Add_00612480(G87_It_00612480 *it);
 };
 #pragma code_seg(".text$00612480")

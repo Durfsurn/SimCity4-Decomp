@@ -25,11 +25,11 @@ extern G165_B_005F10B0_005F10B0 *DAT_00b43dd0_005F10B0;
 struct VB165_005F10B0 { int x; };
 struct BB165_005F10B0 : virtual VB165_005F10B0 { };
 struct P0165_005F10B0 {
-    char pad0[8];
+    char pad_0xad0[8];
     G165_C_005F10B0_005F10B0 c;
-    char pad1[0x37 - 8 - 4];
+    char pad_0xad1[0x37 - 8 - 4];
     unsigned char fl;
-    char pad2[0x40 - 0x38];
+    char pad_0x38[0x40 - 0x38];
 };
 struct G165_T_005F10B0_005F10B0 : P0165_005F10B0, BB165_005F10B0 {
     void Sub_005F10B0(int a);

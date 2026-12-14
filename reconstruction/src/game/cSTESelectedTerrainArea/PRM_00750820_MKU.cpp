@@ -1,11 +1,11 @@
 //@@block 00750820
 template <class T> struct W_prmw_00750820 { T v; W_prmw_00750820() {} W_prmw_00750820(T x) : v(x) {} operator T &() { return v; } operator const T &() const { return v; } W_prmw_00750820 &operator=(T x) { v = x; return *this; } };
-struct Cell75_00750820 { float a; W_prmw_00750820<float> h; char pad[24]; };
+struct Cell75_00750820 { float a; W_prmw_00750820<float> h; char pad_0xad[24]; };
 extern Cell75_00750820 *DAT_00b4c758_00750820;
 extern Cell75_00750820 *DAT_00b4c75c_00750820;
 __forceinline const float &Max75_00750820(const float &a, const float &b) { return a < b ? b : a; }
 __forceinline const float &H75_00750820(unsigned i) { return Max75_00750820(DAT_00b4c758_00750820[i].h, DAT_00b4c75c_00750820[i].h); }
-struct STE75_00750820 { char p[0xc0]; unsigned w; void DetermineQuadCoordinates(float *out, unsigned idx); };
+struct STE75_00750820 { char pad_u1[0xc0]; unsigned w; void DetermineQuadCoordinates(float *out, unsigned idx); };
 #pragma code_seg(".text$00750820")
 void STE75_00750820::DetermineQuadCoordinates(float *out, unsigned idx)
 {

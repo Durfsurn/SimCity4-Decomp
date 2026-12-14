@@ -1,6 +1,6 @@
 struct G153V_005F2670_005F2670 { float x, y; int z; };
 struct G153P_005F2670_005F2670 {
-    char pad[0xa4];
+    char pad_0xad[0xa4];
     float px, py;
     int pz;
     void F005f1010(int a);
@@ -8,15 +8,15 @@ struct G153P_005F2670_005F2670 {
     void F005f20a0();
 };
 struct G153S_005F2670_005F2670 {
-    char pad[0x74];
+    char pad_0xad[0x74];
     unsigned char c74;
     unsigned char c75;
-    char pad2[0x9c - 0x76];
+    char pad_0x76[0x9c - 0x76];
     float px, py;
     int pz;
     void SetPosition(const G153V_005F2670_005F2670 *p);
 };
-struct Q_005F2670_005F2670 { char pad[0x7c]; unsigned char c7c, c7d; void Dirty_005F2670(){ c7d |= 1; c7c++; } };
+struct Q_005F2670_005F2670 { char pad_0xad[0x7c]; unsigned char c7c, c7d; void Dirty_005F2670(){ c7d |= 1; c7c++; } };
 #pragma code_seg(".text$005F2670")
 void G153S_005F2670_005F2670::SetPosition(const G153V_005F2670_005F2670 *p)
 {

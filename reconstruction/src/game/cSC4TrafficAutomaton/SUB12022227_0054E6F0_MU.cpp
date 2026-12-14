@@ -16,7 +16,7 @@ extern M_E6F0_0054E6F0 *g_b43cec_0054E6F0;
 struct S_E6F0_0054E6F0 {
     V64 V64 V16 V16 V4 V4 V1 V1 virtual void F170_0054E6F0(int, Q_E6F0_0054E6F0 *);
     V1 V1 V1 virtual Y_E6F0_0054E6F0 *F174_0054E6F0();
-    char pad[0x1e4 - 4]; int f1e4;
+    char pad_0x4[0x1e4 - 4]; int f1e4;
     void F(int a1, int a2, unsigned char a3, int a4);
 };
 #pragma code_seg(".text$0054E6F0")

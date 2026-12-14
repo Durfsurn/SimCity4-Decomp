@@ -5,9 +5,9 @@ struct Vec121_007B5350 {
     void Erase_007B3D30(E121_007B5350 *a, E121_007B5350 *b);
 };
 struct C121_007B5350 {
-    char pad[0xc];
+    char pad_0xad[0xc];
     Vec121_007B5350 v;
-    char pad2[0x40 - 0x14];
+    char pad_0x14[0x40 - 0x14];
     O121_007B5350 *o;
     bool Clear();
 };

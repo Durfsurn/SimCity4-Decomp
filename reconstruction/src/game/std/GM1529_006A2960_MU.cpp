@@ -5,7 +5,7 @@ struct It6A_006A2960 { ND6A_006A2960* n; };
 struct Tr6A_006A2960 { ND6A_006A2960* header; void Find(It6A_006A2960* out, const unsigned& k); };
 struct C6A_006A2960 {
     virtual void v0_006A2960(); virtual void v1_006A2960(); virtual void v2_006A2960(); virtual void Init();
-    char pad[0xd - 4]; bool inited; char pad2[0x50 - 0xe]; Tr6A_006A2960 m;
+    char pad_0x4[0xd - 4]; bool inited; char pad_0xe[0x50 - 0xe]; Tr6A_006A2960 m;
     D6A_006A2960* Get(unsigned a, unsigned b);
 };
 #pragma code_seg(".text$006A2960")

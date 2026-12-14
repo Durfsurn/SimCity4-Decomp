@@ -4,7 +4,7 @@ struct G143_005ECA50 {
     virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4();
     virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9();
     virtual void v10(); virtual void Set(int v);
-    char pad[0x60 - 4]; unsigned char bits; unsigned char p1; unsigned char lim;
+    char pad_0x4[0x60 - 4]; unsigned char bits; unsigned char p1; unsigned char lim;
     void F(unsigned char mask, char on);
 };
 #pragma code_seg(".text$005ECA50")

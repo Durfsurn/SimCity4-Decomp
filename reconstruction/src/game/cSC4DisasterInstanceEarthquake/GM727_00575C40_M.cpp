@@ -8,7 +8,7 @@
 struct Curve { float FUN_005f4250(int); };
 extern Curve DAT_00b22b00;
 extern Curve DAT_00b22b10;
-struct Blk { int a[4]; int ac; char b0; char pad[3]; int b4, b8; int bc; int r[5]; };
+struct Blk { int a[4]; int ac; char b0; char pad_0xad[3]; int b4, b8; int bc; int r[5]; };
 struct T1C { V4 V4 V4 V1 virtual float f13(float, float); V64 V4 V4 V1 virtual void f87(); };
 struct Cec { V64 V16 V4 V4 V1 virtual float f89(); };
 struct Msg { V1 virtual void f1(); virtual void f2(); V4 V4 virtual void f11(int, int, int, int, int); };

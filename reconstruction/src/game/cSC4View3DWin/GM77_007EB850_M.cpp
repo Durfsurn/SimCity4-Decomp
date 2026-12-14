@@ -3,7 +3,7 @@ struct G77_Vec_007EB850 { G77_N_007EB850 **b0; G77_N_007EB850 **b1;
 	unsigned size() const { return b1 - b0; }
 	G77_N_007EB850 *&operator[](unsigned i) { return b0[i]; } };
 struct G77_007EB850 {
-	char pad[0x42c]; G77_Vec_007EB850 v;
+	char pad_0xad[0x42c]; G77_Vec_007EB850 v;
 	unsigned Bkt(unsigned k) const { return k % v.size(); }
 	bool Has(unsigned key);
 };

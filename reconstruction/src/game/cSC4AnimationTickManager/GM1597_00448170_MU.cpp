@@ -62,7 +62,7 @@ struct G120T_00448170_00448170 {
     void Find_00448130(G120I_00448170_00448170 *out, const unsigned *key);
 };
 struct G120_00448170_00448170 {
-    char pad[0xc8];
+    char pad_0xad[0xc8];
     G120S_00448170_00448170 t[4];
     char M(unsigned key, unsigned type);
 };

@@ -14,7 +14,7 @@ struct G1724H_00676DB0_00676DB0 {
 	}
 };
 struct G1724_00676DB0_00676DB0 {
-	char pad[0x10];
+	char pad_0xad[0x10];
 	G1724H_00676DB0_00676DB0 index;
 	std::vector<cIGZUnknown *> items;
 	void Add(unsigned int key, cIGZUnknown *obj);

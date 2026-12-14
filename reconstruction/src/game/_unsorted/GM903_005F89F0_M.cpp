@@ -3,8 +3,8 @@ extern "C" __declspec(dllimport) long __stdcall SHGetSpecialFolderLocation(void 
 extern "C" __declspec(dllimport) int __stdcall SHGetPathFromIDListA(void *, char *);
 struct IM5F { virtual long __stdcall q(); virtual unsigned long __stdcall AddRef(); virtual unsigned long __stdcall Release(); virtual void *__stdcall Alloc(unsigned); virtual void *__stdcall Realloc(void *, unsigned); virtual void __stdcall Free(void *); };
 extern "C" __declspec(dllimport) long __stdcall SHGetMalloc(IM5F **);
-struct S5F { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void Assign(const char *); virtual void a5(); virtual const char *Data(); virtual int Len();
-    virtual void b8(); virtual void b9(); virtual void b10(); virtual void b11(); virtual void b12(); virtual void b13(); virtual void b14(); virtual void b15(); virtual void b16(); virtual void Append(const char *, int); };
+struct S5F { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void Assign(const char *); virtual void vfn_0x14(); virtual const char *Data(); virtual int Len();
+    virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void Append(const char *, int); };
 void __cdecl FUN_00602230(S5F *);
 #pragma code_seg(".text$005F89F0")
 void __cdecl FUN_005f89f0(S5F *s)

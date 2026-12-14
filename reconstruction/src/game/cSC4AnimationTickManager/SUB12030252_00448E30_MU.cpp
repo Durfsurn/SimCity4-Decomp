@@ -21,7 +21,7 @@ template <class T> struct Al_448_00448E30 : std::allocator<T> {
 struct R3_448_00448E30 { int d[3]; };
 struct R_448_00448E30 { int lo, hi; };
 struct cSC4AnimationTickManager_00448E30 : Mid_448_00448E30 {
-    char p14[0x14];
+    char pad_0x14[0x14];
     int a28_00448E30; char b2c_00448E30; char b2d_00448E30; short p2e; int a30_00448E30; int p34;
     Tmr_448_00448E30 t38_00448E30;
     int a50_00448E30; int a54_00448E30; int a58_00448E30; int a5c_00448E30; int a60_00448E30;

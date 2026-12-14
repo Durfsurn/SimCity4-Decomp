@@ -6,9 +6,9 @@ struct V3_5ED7E0_005ED7E0 {
     V3_5ED7E0_005ED7E0 &operator=(const V3_5ED7E0_005ED7E0 &o) { x = o.x; y = o.y; z = o.z; return *this; }
 };
 struct C_5ED7E0_005ED7E0 {
-    char pad[0x40];
+    char pad_0xad[0x40];
     V3_5ED7E0_005ED7E0 mn, mx;
-    char pad2[0x70 - 0x58];
+    char pad_0x58[0x70 - 0x58];
     V3_5ED7E0_005ED7E0 c;
     float w;
     void Set(const V3_5ED7E0_005ED7E0 &p, float width);

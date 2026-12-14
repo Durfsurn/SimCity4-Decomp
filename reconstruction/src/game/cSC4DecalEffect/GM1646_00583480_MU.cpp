@@ -50,7 +50,7 @@ struct Eff_3480_00583480 {
     int p64[32];
     struct XY_3480_00583480 { float x, y; void Zero() { x = 0.0f; y = 0.0f; } void Set(float a, float b) { y = b; x = a; } } xy;
     float ec, f0, f4, f8, fc, f100, f104, f108, f10c;
-    unsigned char b110; char p111[7];
+    unsigned char b110; char pad_0x111[7];
     float f118;
     struct TP_3480_00583480 {
         Tex_3480_00583480* p;

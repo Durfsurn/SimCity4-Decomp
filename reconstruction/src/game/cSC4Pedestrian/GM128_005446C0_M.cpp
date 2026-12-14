@@ -3,7 +3,7 @@ struct G128A_005446C0 { union { G128S_005446C0 *s; short t; }; };
 void __cdecl Rd_005D9FA0(G128S_005446C0 *s, void *p);
 void __cdecl Rd_005DA550(G128S_005446C0 *s, void *p);
 struct G128P_005446C0 {
-  char pad[0x24c]; int f24c; char f250[4]; char f254[0x10]; char f264[4];
+  char pad_0xad[0x24c]; int f24c; char f250[4]; char f254[0x10]; char f264[4];
   bool Base_00554D20(G128S_005446C0 *s);
   bool Read(G128S_005446C0 *s);
 };

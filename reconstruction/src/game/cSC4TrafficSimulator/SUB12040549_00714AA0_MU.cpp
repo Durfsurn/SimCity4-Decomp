@@ -105,7 +105,7 @@ struct cISC4TrafficSimulator_VT_00714AA0 {        // interface of cSC4TrafficSim
 template<class T> __forceinline const T& tmax_00714AA0(const T& a, const T& b) { return a < b ? b : a; }
 template<class T> __forceinline const T& tmin_00714AA0(const T& a, const T& b) { return b < a ? b : a; }
 struct cSC4TrafficSimulator_00714AA0 {
-    char pad[0x24];
+    char pad_0xad[0x24];
     int m24;
     unsigned short GetCell_00714AA0(int x, int z, int layer);
     short GetBackgroundTraffic(int x, int z);

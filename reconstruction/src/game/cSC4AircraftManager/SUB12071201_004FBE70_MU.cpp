@@ -16,10 +16,10 @@ struct Val_004FBE70 { Tri_004FBE70 t; char d; };
 extern float DAT_00b21af8_004FBE70;
 void FUN_005d9730_004FBE70(S*, unsigned, unsigned*, int);
 void FUN_005da550_004FBE70(S*, Tri_004FBE70*);
-struct Base0_004FBE70 { char pad[8]; bool ReadInternal(S*, unsigned short); };
+struct Base0_004FBE70 { char pad_0xad[8]; bool ReadInternal(S*, unsigned short); };
 struct UMap_004FBE70 { void* h; int n; int c; unsigned& operator[](const unsigned&); };
 struct AM_004FBE70 {
-    char pad[0xa80];
+    char pad_0xad[0xa80];
     UMap_004FBE70 m;
     std::list<Val_004FBE70> l;
     bool Auto_004FBE70(S*);

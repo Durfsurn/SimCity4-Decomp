@@ -4,7 +4,7 @@ struct V2_620_00620CF0 { int b; };
 typedef std::map<unsigned long, V1_620_00620CF0> M1_620_00620CF0;
 typedef std::map<unsigned long, V2_620_00620CF0> M2_620_00620CF0;
 struct G189X_00620CF0_00620CF0 {
-    char pad[0x10];
+    char pad_0xad[0x10];
     M1_620_00620CF0 t1;
     M2_620_00620CF0 t2;
     void Erase(unsigned *p);

@@ -12,7 +12,7 @@ struct DC_5700_00755700 {
     void DrawPrimsIndexed(int type, int start, int count);  // 007D29C0
 };
 struct TV_5700_00755700 {
-    char pad[0xd4]; long a4, a8;
+    char pad_0xad[0xd4]; long a4, a8;
     bool DrawOverlayRect2(Rect_5700_00755700 r, DC_5700_00755700 *dc);
 };
 #pragma code_seg(".text$00755700")

@@ -6,7 +6,7 @@ float __cdecl G_67bba0_005985C0_005985C0(Arg_005985C0_005985C0 *);
 void __cdecl G_67a660_005985C0_005985C0(std::vector<unsigned long> *, Args_005985C0_005985C0 *, int);
 bool __cdecl G_67a7d0_005985C0_005985C0(std::vector<unsigned long> *, Args_005985C0_005985C0 *, const char *, int);
 extern char DAT_00aa0084_005985C0[];
-struct Eff_005985C0_005985C0 { char p0[0x360]; unsigned flags; char p1[5]; char mode; char p2[2]; float f36c; };
+struct Eff_005985C0_005985C0 { char pad_u1[0x360]; unsigned flags; char pad_u2[5]; char mode; char pad_u3[2]; float f36c; };
 struct Cmd_005985C0_005985C0 { void Parse(Args_005985C0_005985C0 *a, Eff_005985C0_005985C0 *e); };
 #pragma code_seg(".text$005985C0")
 void Cmd_005985C0_005985C0::Parse(Args_005985C0_005985C0 *a, Eff_005985C0_005985C0 *e)

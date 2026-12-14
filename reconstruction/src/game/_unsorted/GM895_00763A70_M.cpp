@@ -5,10 +5,10 @@
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
-struct DeptG12 { __int64 v; char pad[0x20]; };
+struct DeptG12 { __int64 v; char pad_0xad[0x20]; };
 extern DeptG12 DAT_00b0d8d0[7];
 struct Fund12 { V4 V1 V1 virtual __int64 f6(); V4 V4 V1 virtual __int64 f16(); virtual __int64 f17(); };
-struct BudUI12 { char p[0x14]; Fund12* f; char p2[8]; __int64 m20; char Set(int id, __int64 v); void Update(); };
+struct BudUI12 { char pad_u1[0x14]; Fund12* f; char pad_u2[8]; __int64 m20; char Set(int id, __int64 v); void Update(); };
 #pragma code_seg(".text$00763A70")
 void BudUI12::Update()
 {

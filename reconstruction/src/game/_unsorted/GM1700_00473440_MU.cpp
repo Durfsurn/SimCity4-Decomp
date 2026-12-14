@@ -10,10 +10,10 @@ void *__cdecl G1700New_009133DA_00473440(unsigned n);
 struct G1700D_00473440_00473440 { virtual void a0_00473440(); virtual void a1_00473440(); virtual void a2(); virtual void Post(G1700Msg_00473440_00473440 *m); };
 extern G1700D_00473440_00473440 *G1700Disp_00B43CCC_00473440;
 struct G1700H_00473440_00473440 {
-    char pad0[0xb0];
+    char pad_0xad0[0xb0];
     std::list<G1700T_00473440_00473440 *> listeners;
     std::list<G1700P_00473440_00473440<G1700I_00473440_00473440> > dead;
-    char pad1[0xd3 - 0xb8]; bool busy; char pad2[0xdc - 0xd4]; int depth; G1700L_00473440_00473440 lock;
+    char pad_0xb8[0xd3 - 0xb8]; bool busy; char pad_0xd4[0xdc - 0xd4]; int depth; G1700L_00473440_00473440 lock;
     void Dispatch(int arg);
 };
 #pragma code_seg(".text$00473440")

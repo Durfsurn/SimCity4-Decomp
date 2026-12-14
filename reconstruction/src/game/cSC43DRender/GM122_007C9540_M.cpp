@@ -1,6 +1,6 @@
 struct G122R_007C9540 { int a, b, c, d; };
 struct G122_007C9540 {
-	char pad[0x109]; bool locked;
+	char pad_0xad[0x109]; bool locked;
 	bool Check_007C2C70(G122R_007C9540 *r);
 	void Do_007C8F30(int a, G122R_007C9540 *r, int c, int d);
 	void Add(int a, const G122R_007C9540 *r, int c, int d);

@@ -1,5 +1,5 @@
 struct O405d_005D7C70 { int a; float b, c, d; };
-struct S405d_005D7C70 { char pad[0x20]; int a; float b, c, d; void F(O405d_005D7C70 *o); };
+struct S405d_005D7C70 { char pad_0xad[0x20]; int a; float b, c, d; void F(O405d_005D7C70 *o); };
 #pragma code_seg(".text$005D7C70")
 void S405d_005D7C70::F(O405d_005D7C70 *o)
 {

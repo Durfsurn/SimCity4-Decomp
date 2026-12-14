@@ -4,7 +4,7 @@ struct G209D_It_006DC360 {
 	void SetNode(unsigned short** n) { node = n; first = *n; last = first + 0x40; }
 };
 struct G209D_006DC360 {
-	char pad[0x10];
+	char pad_0xad[0x10];
 	G209D_It_006DC360 fin;
 	unsigned short** map; unsigned mapsize;
 	void ReserveBack(unsigned n, int f);

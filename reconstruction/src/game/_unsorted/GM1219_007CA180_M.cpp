@@ -346,8 +346,8 @@ extern undefined PTR_PTR_00a81174;
 
 #pragma code_seg(".text$007CA180")
 struct M_180 { virtual int s0(); virtual int s1(); virtual int s2(); virtual int s3(); virtual int s4(); virtual unsigned char *s5(); };
-struct E_180 { M_180 *p; char flag; char pad[0x2b]; };
-struct R_180 { char pad[0x1c4]; std::vector<E_180> q; void Process(); };
+struct E_180 { M_180 *p; char flag; char pad_0xad[0x2b]; };
+struct R_180 { char pad_0xad[0x1c4]; std::vector<E_180> q; void Process(); };
 bool __fastcall FUN_007ca180(R_180 *arg1, int _edx, M_180 *arg2)
 {
   unsigned char *r = arg2->s5();

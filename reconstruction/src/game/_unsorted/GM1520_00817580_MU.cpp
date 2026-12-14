@@ -411,7 +411,7 @@ struct Sched_7580_00817580 { virtual void s0_00817580(); virtual void s1(); virt
 struct X_7580_00817580
 {
     virtual void v0_00817580(); virtual void v1_00817580();
-    char pad[0x38 - 4];
+    char pad_0x4[0x38 - 4];
     Sched_7580_00817580 sched;
     int pad3c;
     Lock_7580_00817580 lock;

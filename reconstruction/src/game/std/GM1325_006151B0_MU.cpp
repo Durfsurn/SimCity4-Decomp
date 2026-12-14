@@ -1,7 +1,7 @@
 // @place 006151B0 ?_M_insert_overflow@?$vector@IU?$A1325_006151B0_006151B0@I@@@_STL@@IAEXPAIABIABU__true_type@2@I_N@Z
 //@@block 006151B0
 #include <vector>
-struct L1325_006151B0_006151B0 { virtual void d0_006151B0(); virtual void Lock(); virtual void Unlock(); };
+struct L1325_006151B0_006151B0 { virtual void vfn_0x0(); virtual void Lock(); virtual void Unlock(); };
 struct P1325_006151B0_006151B0 { void *Alloc_005B9FC0(unsigned n); };
 extern char DAT_00b62698_006151B0[];
 extern char DAT_00b626a0_006151B0[];

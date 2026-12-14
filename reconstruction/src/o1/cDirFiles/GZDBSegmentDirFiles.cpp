@@ -421,7 +421,7 @@ struct tExtNode
 {
 	char hdr[8];
 	tExtNode *left;
-	char pad0C[4];
+	char pad_0xad0c[4];
 	uint32_t key;      // +0x10
 	cRZString name;    // +0x14
 };

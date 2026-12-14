@@ -151,7 +151,7 @@ void cSetCF83::Grow(unsigned arg)
 struct IQueryF83 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11(); virtual int Q(unsigned a, unsigned b); };
 struct cFindF83
 {
-	char pad[0x24];
+	char pad_0xad[0x24];
 	sNodeF83 *header;       // map header at +0x24
 	void *FindIt(unsigned a);   // 0x00929EE0
 };
@@ -180,7 +180,7 @@ struct IListF83 : FillF83<5>
 struct IProvF83 : FillF83<11> { virtual bool GetById(unsigned id, cIGZString *s, unsigned z) = 0; };   // 11
 struct cJoinF83
 {
-	char pad[8];
+	char pad_0xad[8];
 	IProvF83 *p8;
 	bool Build(unsigned id, IListF83 *list, cIGZString *out);   // 0x0092A720
 	void Quote(const cIGZString *src, cIGZString *dst);   // 0x00929740

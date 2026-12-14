@@ -7,8 +7,8 @@ struct A9Sub_00597FB0 : A9Pad_00597FB0, A9Str_00597FB0 { };
 struct A9Arg_00597FB0 { int d[5]; };
 typedef std::vector<A9Arg_00597FB0> A9Vec_00597FB0;
 struct A9Eff_00597FB0 {
-    char p0[0xdc]; A9Sub_00597FB0 sub; char pec[0xf8 - 0xec]; unsigned flags;
-    char pfc[0x1c5 - 0xfc]; char b1c5; char p1c6[0x288 - 0x1c6]; float f288, f28c, f290;
+    char pad_u1[0xdc]; A9Sub_00597FB0 sub; char pad_0xec[0xf8 - 0xec]; unsigned flags;
+    char pad_0xfc[0x1c5 - 0xfc]; char b1c5; char pad_0x1c6[0x288 - 0x1c6]; float f288, f28c, f290;
 };
 extern const char A9_s_a80bf0_00597FB0[];
 extern const char* A9_tbl_b0a450_00597FB0[];

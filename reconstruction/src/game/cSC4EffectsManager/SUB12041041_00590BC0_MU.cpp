@@ -12,7 +12,7 @@ struct Obj_590BC0_00590BC0 {
     Sub_590BC0_00590BC0 sub;
     Obj_590BC0_00590BC0();
     void Attach(int x);
-    char pad[0x220 - 8];
+    char pad_0x8[0x220 - 8];
 };
 struct ObjRef_590BC0_00590BC0 {
     Obj_590BC0_00590BC0 *p;
@@ -21,16 +21,16 @@ struct ObjRef_590BC0_00590BC0 {
     ~ObjRef_590BC0_00590BC0() { p->Release(); }
     ObjRef_590BC0_00590BC0 &operator=(const ObjRef_590BC0_00590BC0 &o);
 };
-struct Opts_590BC0_00590BC0 { char pad[0x33c]; bool flag; };
+struct Opts_590BC0_00590BC0 { char pad_0xad[0x33c]; bool flag; };
 struct App_590BC0_00590BC0 { int a, b, c; Opts_590BC0_00590BC0 *opts; };
 extern App_590BC0_00590BC0 *g_App_590BC0_00590BC0;
 void *NewObj_5E55E0_00590BC0(unsigned n);
 struct Mgr_590BC0_00590BC0 {
-    char pad0[0xbe8];
+    char pad_0xad0[0xbe8];
     std::vector<ObjRef_590BC0_00590BC0> objects;      // 0xbe8
     std::vector<unsigned long> used;         // 0xbf4
     std::vector<unsigned long> freeSlots;    // 0xc00
-    char pad1[0xca0 - 0xc0c];
+    char pad_0xc0c[0xca0 - 0xc0c];
     char ownerData[0xdec - 0xca0];           // 0xca0
     int attach;                              // 0xdec
     Obj_590BC0_00590BC0 *Get();

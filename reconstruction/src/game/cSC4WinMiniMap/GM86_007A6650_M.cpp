@@ -1,4 +1,4 @@
-struct C86_007A6650 { virtual void a0(); virtual void AddRef(); char pad[0xd4]; int sub; bool M(unsigned id, void **out); bool Base(unsigned id, void **out); };
+struct C86_007A6650 { virtual void a0(); virtual void AddRef(); char pad_0xad[0xd4]; int sub; bool M(unsigned id, void **out); bool Base(unsigned id, void **out); };
 #pragma code_seg(".text$007A6650")
 bool C86_007A6650::M(unsigned id, void **out)
 {

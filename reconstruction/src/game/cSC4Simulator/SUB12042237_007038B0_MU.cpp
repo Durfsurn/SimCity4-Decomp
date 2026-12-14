@@ -47,9 +47,9 @@ struct AgClock_007038B0 { unsigned Now(); };
 #define V16 V4 V4 V4 V4
 struct AgTimeSrc_007038B0 { V16 V4 V4 V1 V1 virtual int GetTime(); };
 struct SimFull8_00703E70_007038B0 {
-    char p0[0x78]; unsigned limit; char p7c[0xb0 - 0x7c]; int ids[10]; char pd8[4];
-    char flags[0x14]; AgTimeSrc_007038B0 src; char pf4[0x114 - 0xf4];
-    AgMap_007038B0 maps[10]; char p18c[0x198 - 0x18c]; AgClock_007038B0 clock; char p19c[0x1b0 - 0x19c];
+    char pad_u1[0x78]; unsigned limit; char pad_0x7c[0xb0 - 0x7c]; int ids[10]; char pad_0xd8[4];
+    char flags[0x14]; AgTimeSrc_007038B0 src; char pad_0xf4[0x114 - 0xf4];
+    AgMap_007038B0 maps[10]; char pad_0x18c[0x198 - 0x18c]; AgClock_007038B0 clock; char pad_0x19c[0x1b0 - 0x19c];
     AgMap_007038B0::iterator its[10];
     void F_007038B0(int i);
     void SimulateAgents();

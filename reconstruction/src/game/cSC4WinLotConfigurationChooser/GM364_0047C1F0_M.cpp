@@ -27,10 +27,10 @@ struct TB_47C1F0_0047C1F0 {
 	}
 };
 struct Rel_47C1F0_0047C1F0 { virtual void v0(); virtual void v1(); virtual void Release(); };
-struct B1_47C1F0_0047C1F0 { virtual void a(); char pad[0xd4]; ~B1_47C1F0_0047C1F0(); };
+struct B1_47C1F0_0047C1F0 { virtual void a(); char pad_0xad[0xd4]; ~B1_47C1F0_0047C1F0(); };
 struct B2_47C1F0_0047C1F0 { virtual void b(); };
 struct Z_47C1F0_0047C1F0 : B1_47C1F0_0047C1F0, B2_47C1F0_0047C1F0 {
-	char pad2[0x128 - 0xdc];
+	char pad_0xdc[0x128 - 0xdc];
 	Rel_47C1F0_0047C1F0 *r128, *r12c, *r130;
 	TB_47C1F0_0047C1F0 t134;
 	int p13c;

@@ -1,6 +1,6 @@
 extern "C" __declspec(dllimport) void __stdcall glGetIntegerv_0087DAB0(unsigned pname, int *params);
 struct cRect_0087DAB0 { int x1, y1, x2, y2; };
-class cGDriverV_0087DAB0 { public: char pad[4]; cRect_0087DAB0 GetViewport(); cRect_0087DAB0 GetViewport2_0087DAB0(); };
+class cGDriverV_0087DAB0 { public: char pad_0xad[4]; cRect_0087DAB0 GetViewport(); cRect_0087DAB0 GetViewport2_0087DAB0(); };
 #pragma code_seg(".text$0087DAB0")
 cRect_0087DAB0 cGDriverV_0087DAB0::GetViewport()
 {

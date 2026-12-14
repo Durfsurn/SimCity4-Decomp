@@ -1,9 +1,9 @@
 #include <list>
 struct Item4F5A20_004F5A20 { int a, b, c; int key; };
-struct Obj4F5A20_004F5A20 { char pad[0x28]; std::list<Item4F5A20_004F5A20*> items; };
+struct Obj4F5A20_004F5A20 { char pad_0xad[0x28]; std::list<Item4F5A20_004F5A20*> items; };
 struct Lock4F5A20_004F5A20 { virtual void v0_004F5A20(); virtual void Lock(); virtual void Unlock(); };
 struct G132O_004F7AF0_004F5A20 {
-    char pad[0x44]; Lock4F5A20_004F5A20 lock;
+    char pad_0xad[0x44]; Lock4F5A20_004F5A20 lock;
     bool Check004F58B0_004F5A20(unsigned id, unsigned *out);
     bool F(unsigned id, int key);
 };

@@ -6,10 +6,10 @@
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
 struct Grp_7310_00567310 { float* GetDriveParams(); };
-struct Occ_7310_00567310 { char p0[0xc]; Grp_7310_00567310* grp; char p1[0x60 - 0x10]; float* params; };
+struct Occ_7310_00567310 { char pad_u1[0xc]; Grp_7310_00567310* grp; char pad_0x10[0x60 - 0x10]; float* params; };
 struct W_7310_00567310 {
     V64 V1 V1 V1 virtual Occ_7310_00567310* GetOcc_00567310();
-    char p0[0x344 - 4];
+    char pad_0x4[0x344 - 4];
     float d[40];
     void F();
 };

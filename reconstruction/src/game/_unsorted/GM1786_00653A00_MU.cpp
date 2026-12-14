@@ -24,16 +24,16 @@ void *__cdecl FUN_00652fe0_00653A00(unsigned);
 #pragma code_seg(".text$00653A00")
 struct Y { Obj_00653A00 *FUN_006530b0(int); };
 struct S00653A00_00653A00 {
-    char p0[0x44];
+    char pad_u1[0x44];
     Svc_00653A00 *f44;
-    char p1[0x32c - 0x48];
+    char pad_0x48[0x32c - 0x48];
     int f32c;
-    char p2[0x35c - 0x330];
+    char pad_0x330[0x35c - 0x330];
     int f35c;
-    char p3[0x370 - 0x360];
+    char pad_0x360[0x370 - 0x360];
     int f370;
     unsigned char f374;
-    char p4[3];
+    char pad_u2[3];
     int f378;
     void F(P *p, Obj_00653A00 **out, R_00653A00 *r, int unused);
 };

@@ -45,8 +45,8 @@ E005808B0_005808B0 *__cdecl F602600_005808B0();
 struct S005808B0_005808B0 { unsigned GetT_00890198(); };
 struct C005808B0_005808B0 {
     virtual void d0_005808B0(); virtual void d1_005808B0(); virtual void d2_005808B0(); virtual void d3_005808B0(); virtual void d4_005808B0(); virtual void d5_005808B0(); virtual void d6_005808B0(); virtual void d7_005808B0(); virtual void V20_005808B0(unsigned id);
-    char pad[0x1c-4]; B005808B0_005808B0 *m1c; char pad1[0x28-0x20]; int m28; M005808B0_005808B0 *m2c; A005808B0_005808B0 *m30; int m34; char pad2[0x3c-0x38];
-    int m3c; char pad3[0x60-0x40]; char on; char pad4[0x68 - 0x61];
+    char pad_0x4[0x1c-4]; B005808B0_005808B0 *m1c; char pad_0x20[0x28-0x20]; int m28; M005808B0_005808B0 *m2c; A005808B0_005808B0 *m30; int m34; char pad_0x38[0x3c-0x38];
+    int m3c; char pad_0x40[0x60-0x40]; char on; char pad_0x61[0x68 - 0x61];
     S005808B0_005808B0 sub;
     void F_00580550_005808B0(unsigned id, int a, int b, int c);
     void F_00580760_005808B0();

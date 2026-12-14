@@ -14,14 +14,14 @@ struct Tbl_007055B0 { V16 V16 V4 V1 V1 V1 virtual Rec_007055B0 *Lookup(unsigned 
 struct Cap_t_007055B0 {
 	int type;
 	Ob_007055B0 *ob;
-	char pad[0x10];
+	char pad_0xad[0x10];
 	std::set<Ob_007055B0 *> obs;
 	int m24, m28, m2c, m30;
 };
 struct S_007055B0_007055B0 {
-	char pad[0x1c];
+	char pad_0xad[0x1c];
 	Tbl_007055B0 *tbl;
-	char pad2[0x80 - 0x20];
+	char pad_0x20[0x80 - 0x20];
 	Src_007055B0 *src;
 	void F(Cap_t_007055B0 *c);
 };

@@ -18,7 +18,7 @@ struct I1c_562_00562FD0 : Fill<10> { virtual void S2c(int, int); };
 struct X34_562_00562FD0 { void F_0046efb0(int, int); };
 IG_562_00562FD0 *FUN_00602640_00562FD0();
 struct T_562_00562FD0 {
-    char p0[0x1c]; I1c_562_00562FD0 *f1c; char p1[8]; char f28[8]; I30_562_00562FD0 *f30; X34_562_00562FD0 *f34; int f38; char p2[0x8c - 0x3c]; I8c_562_00562FD0 *f8c;
+    char pad_u1[0x1c]; I1c_562_00562FD0 *f1c; char pad_u2[8]; char f28[8]; I30_562_00562FD0 *f30; X34_562_00562FD0 *f34; int f38; char pad_0x3c[0x8c - 0x3c]; I8c_562_00562FD0 *f8c;
     void F();
 };
 #pragma code_seg(".text$00562FD0")

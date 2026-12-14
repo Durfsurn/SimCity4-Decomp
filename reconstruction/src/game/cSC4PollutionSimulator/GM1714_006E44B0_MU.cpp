@@ -8,12 +8,12 @@ struct Curve6E_006E44B0 {
     char SetData(Key6E_006E44B0* k, unsigned id);
     float GetOutputValue(float x);
 };
-struct I6E_006E44B0 { virtual void s0_006E44B0(); virtual void s1(); virtual void s2(); virtual void s3_006E44B0(); virtual void s4_006E44B0();
-             virtual void s5_006E44B0(); virtual void s6_006E44B0(); virtual void s7_006E44B0(); virtual void s8_006E44B0(); virtual void s9_006E44B0();
+struct I6E_006E44B0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10();
+             virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24();
              virtual float* Get(); };
 struct P6E_006E44B0 {
-    char pad[0xd8]; I6E_006E44B0* sim;
-    char pad2[0x228 - 0xdc]; float f228;
+    char pad_0xad[0xd8]; I6E_006E44B0* sim;
+    char pad_0xdc[0x228 - 0xdc]; float f228;
     void SimulationBegin();
 };
 #pragma code_seg(".text$006E44B0")

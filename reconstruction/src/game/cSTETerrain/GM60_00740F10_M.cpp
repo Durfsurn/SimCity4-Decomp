@@ -1,5 +1,5 @@
 struct G60_R_00740F10 { int l, t, r, b; };
-struct G60_00740F10 { char pad[0x28]; unsigned w; unsigned h; void M(G60_R_00740F10 *o, int x, int y, int a); };
+struct G60_00740F10 { char pad_0xad[0x28]; unsigned w; unsigned h; void M(G60_R_00740F10 *o, int x, int y, int a); };
 #pragma code_seg(".text$00740F10")
 void G60_00740F10::M(G60_R_00740F10 *o, int x, int y, int a)
 {

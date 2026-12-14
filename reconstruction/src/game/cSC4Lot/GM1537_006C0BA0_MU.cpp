@@ -34,7 +34,7 @@ struct TPTotals_006C0BA0 { int n; float a, b, c; };
 struct TPSrc_006C0BA0 { V16 V16 V16 V4 V1 V1 virtual TPVec_006C0BA0 *GetTravel(); V4 V4 V1 virtual void GetTotals(TPTotals_006C0BA0 *t); };
 struct cSC4Lot_006C0BA0
 {
-    char pad[0x60];
+    char pad_0xad[0x60];
     TPMap_006C0BA0 travel;
     float f6c, f70, f74;
     void UpdateJobs_006C0BA0();

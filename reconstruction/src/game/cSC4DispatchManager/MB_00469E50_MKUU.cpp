@@ -83,7 +83,7 @@ struct DM854_00469E50_00469E50 {
   virtual Disp854_00469E50_00469E50* GetDisp_00469E50_00469E50(unsigned);
   V1 V1
   virtual Obj854_00469E50_00469E50* GetFree_00469E50_00469E50();
-  char pad[0x2c];
+  char pad_0xad[0x2c];
   Obj854_00469E50_00469E50** b;
   Obj854_00469E50_00469E50** e;
   int x38;

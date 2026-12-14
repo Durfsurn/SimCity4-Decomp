@@ -262,7 +262,7 @@ struct G137N_00619F70 {
 	virtual void s56();
 	virtual void s57();
 	virtual void Fn(int a, int b);
-	char pad[0x13c - 4];
+	char pad_0x4[0x13c - 4];
 	unsigned flags;
 	void Clear(unsigned f);
 };

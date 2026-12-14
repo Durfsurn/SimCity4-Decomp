@@ -47,7 +47,7 @@ struct cISC4DemandSimulator_VT_006A68E0 {        // interface of cSC4DemandSimul
 struct Demand_006A68E0 { V16 virtual void SetValue(float v); };
 struct DMap_006A68E0 { Demand_006A68E0*& operator[](const unsigned long& k); };
 struct Src_006A68E0 { V4 V4 V1 virtual int GetInt(int k); V1 V1 V1 virtual float* GetScale(); V4 V1 virtual void SetFloat(int k, float v); };
-struct Sim_006A68E0 { char p0[0x50]; DMap_006A68E0 demand; void OnMessage(Src_006A68E0* s, int type, float f); };
+struct Sim_006A68E0 { char pad_u1[0x50]; DMap_006A68E0 demand; void OnMessage(Src_006A68E0* s, int type, float f); };
 #pragma code_seg(".text$006A68E0")
 void Sim_006A68E0::OnMessage(Src_006A68E0* s, int type, float f)
 {

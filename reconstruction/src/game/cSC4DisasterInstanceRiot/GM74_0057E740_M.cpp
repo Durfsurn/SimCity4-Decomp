@@ -1,4 +1,4 @@
-struct G74W_Msg_0057E740 { virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual unsigned GetType(); };
+struct G74W_Msg_0057E740 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual unsigned GetType(); };
 struct G74W_Riot_0057E740 { void Handle_0057DFE0(); };
 struct G74W_Sec_0057E740 {
 	bool DoMessage(G74W_Msg_0057E740* m);

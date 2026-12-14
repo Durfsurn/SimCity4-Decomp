@@ -12,7 +12,7 @@ struct Fl_005B7170_005B7170 {
     bool B30() const { return b30; }
 };
 struct S_005B7170_005B7170 {
-    char pad[0x24];
+    char pad_0xad[0x24];
     Fl_005B7170_005B7170 *f;
     void F(O5b7_005B7170 *o);
 };

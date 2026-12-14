@@ -7,7 +7,7 @@
 #define V64 V16 V16 V16 V16
 struct Key { unsigned t; unsigned g; unsigned i;
     Key(unsigned a, unsigned b, unsigned c) : t(a), g(b), i(c) {} };
-struct cSLBuffer_005DDDC0 { int a; void *p; char pad[0x28]; cSLBuffer_005DDDC0(const Key &k, int n, int m); ~cSLBuffer_005DDDC0(); };
+struct cSLBuffer_005DDDC0 { int a; void *p; char pad_0xad[0x28]; cSLBuffer_005DDDC0(const Key &k, int n, int m); ~cSLBuffer_005DDDC0(); };
 struct App_005DDDC0 { V64 V16 V4 V1 V1 V1 virtual int Region(); };
 extern App_005DDDC0 *DAT_00b43cec_005DDDC0;
 bool FUN_005dda90_005DDDC0(void *a, void *b, void *c, int, int);

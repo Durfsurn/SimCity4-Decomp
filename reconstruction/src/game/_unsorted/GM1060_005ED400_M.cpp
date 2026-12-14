@@ -6,7 +6,7 @@
 #define V16 V4 V4 V4 V4
 struct Clk13 { V4 V4 V1 V1 virtual unsigned Hour(); V1 V1 virtual unsigned Minute(); };
 extern Clk13* g_clk13;
-struct O13 { V16 V4 V1 virtual void SetFlag(int, bool); char pad[0x5a]; char m5e, m5f; void F(float a, float b); };
+struct O13 { V16 V4 V1 virtual void SetFlag(int, bool); char pad_0xad[0x5a]; char m5e, m5f; void F(float a, float b); };
 #pragma code_seg(".text$005ED400")
 void O13::F(float a, float b)
 {

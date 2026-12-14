@@ -17,7 +17,7 @@ struct ISim_0045BD20 { V1 V1 V1 virtual void SetString(unsigned id, const cIGZSt
 struct IInit_0045BD20 { V1 V1 V1 virtual void Init(); };
 struct IInfo_0045BD20 { V4 V4 V4 V4 V4 V4 V1 V1 virtual int Get(); };
 struct IDoc_0045BD20 { V4 V1 V1 V1 virtual IInfo_0045BD20* Info(); };
-struct ICity_0045BD20 { char p[0x204]; int m204; };
+struct ICity_0045BD20 { char pad_u1[0x204]; int m204; };
 struct IApp_0045BD20 { V16 V16 V4 V1 V1 V1 virtual ICity_0045BD20* City(); };
 extern IMsgServ_0045BD20* DAT_00b43ccc_0045BD20;
 extern IScriptReg_0045BD20* DAT_00b43cb0_0045BD20;
@@ -31,11 +31,11 @@ struct cSC4Game_45BD20_0045BD20 {
     char listener[0x20];
     bool m24;
     bool m25;
-    char p26[6];
+    char pad_0x26[6];
     bool m2C;
-    char p2D[0x48 - 0x2d];
+    char pad_0x2d[0x48 - 0x2d];
     int m48;
-    char p4C[0x120 - 0x4c];
+    char pad_0x4c[0x120 - 0x4c];
     IInit_0045BD20* m120;
     IInit_0045BD20* m124;
     IInit_0045BD20* m128;

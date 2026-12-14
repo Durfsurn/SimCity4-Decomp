@@ -11,7 +11,7 @@ struct Ref5C_005C4390 { Q5C_005C4390* p; void Init(); void Dtor(); };
 struct M5C_005C4390 { V4 V1 virtual bool Q14(unsigned, unsigned, Q5C_005C4390**); };
 M5C_005C4390* FUN_008793ec_005C4390();
 struct D5C_005C4390 { V16 V4 V4 V4 V1 V1 virtual void S78(int, int); };
-struct G5C_005C4390 { char pad[0x20]; D5C_005C4390* dev; char pad2[0x1c]; int cnt; void F(bool mode, bool a, bool b); };
+struct G5C_005C4390 { char pad_0xad[0x20]; D5C_005C4390* dev; char pad_0xad2[0x1c]; int cnt; void F(bool mode, bool a, bool b); };
 #pragma code_seg(".text$005C4390")
 void G5C_005C4390::F(bool mode, bool a, bool b)
 {

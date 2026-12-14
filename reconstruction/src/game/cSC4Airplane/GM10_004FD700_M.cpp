@@ -1,5 +1,5 @@
 struct Msg { int a; int type; };
-struct J1 { char pad0[0x228]; bool f228; char pad1[0x7c]; int i2a8, i2ac; char pad2[0x3c]; int i2ec; char pad3[0x0c]; int i2fc;
+struct J1 { char pad_0xad0[0x228]; bool f228; char pad_0xad1[0x7c]; int i2a8, i2ac; char pad_0xad2[0x3c]; int i2ec; char pad_0xad3[0x0c]; int i2fc;
  bool Base(Msg* m); void Exit(); bool HandleExitState(Msg* m); };
 #pragma code_seg(".text$004FD700")
 bool J1::HandleExitState(Msg* m) {

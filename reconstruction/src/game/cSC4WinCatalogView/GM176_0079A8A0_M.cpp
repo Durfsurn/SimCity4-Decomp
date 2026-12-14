@@ -3,9 +3,9 @@ struct G176_O_0079A8A0 {
     virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7();
     virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11(); virtual void v12(); virtual void v13(); virtual void v14(); virtual void v15();
     virtual void Scroll(unsigned i);
-    char pad4[0xb0 - 4];
-    int b0; int b4; int b8; char padc[0xdc - 0xbc];
-    G176_I_0079A8A0 **ib; G176_I_0079A8A0 **ie; char pade4[0xec - 0xe4]; unsigned ec;
+    char pad_0x4[0xb0 - 4];
+    int b0; int b4; int b8; char pad_0xbc[0xdc - 0xbc];
+    G176_I_0079A8A0 **ib; G176_I_0079A8A0 **ie; char pad_0xe4[0xec - 0xe4]; unsigned ec;
     char pad_f0[0xfc - 0xf0]; int fc; int f100;
     bool F(int id);
 };

@@ -54,19 +54,19 @@ struct IParent_004B82F0 { V1 V1 V1 virtual IHolder_004B82F0* s3(); };
 struct Buf_004B82F0 {
     unsigned a;
     IImg_004B82F0* img;
-    char pad[0x28];
+    char pad_0xad[0x28];
     void FUN_00602b70(uint, uint, uint, int, int);
     char FUN_006027c0();
     void FUN_00602be0();
 };
 extern "C" IWCM_004B82F0* FUN_00913c72_004B82F0();
 struct cScroll_004B82F0 {
-    char p00[0x1c];
+    char pad_0x0[0x1c];
     IParent_004B82F0* m1c;
-    char p20[8];
+    char pad_0x20[8];
     int m28;
     unsigned m2c;
-    char p30[0xc];
+    char pad_0x30[0xc];
     IImg_004B82F0* m3c;
     void F(int x, int y);
 };

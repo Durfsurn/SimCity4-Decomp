@@ -1,7 +1,7 @@
 void __cdecl RZSTLFree(void *p);
 void operator delete(void *);
 struct G37LN6 { G37LN6 *next, *prev; void *p; };
-struct G37C6 { char pad[0x28]; G37LN6 *head; bool Clr(); };
+struct G37C6 { char pad_0xad[0x28]; G37LN6 *head; bool Clr(); };
 #pragma code_seg(".text$004F5AB0")
 bool G37C6::Clr() {
     G37LN6 *h = head;

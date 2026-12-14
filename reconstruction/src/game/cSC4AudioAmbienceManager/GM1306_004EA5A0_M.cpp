@@ -378,14 +378,14 @@ struct gm1306A_HX { void *p; int n; void Clr(); __forceinline ~gm1306A_HX() { Cl
 struct gm1306A_RS { ~gm1306A_RS(); char c[0x18]; };
 struct gm1306A_C : gm1306A_B0, gm1306A_B1, gm1306A_B2, gm1306A_B3
 {
-    char pad10[0xc];
+    char pad_0xad10[0xc];
     gm1306A_Ref r1c, r20, r24, r28;
     gm1306A_LB l2c;
     gm1306A_HX h4c;
     gm1306A_Vec v54, v60;
-    char pad6c[0xcc - 0x6c];
+    char pad_0x6c[0xcc - 0x6c];
     gm1306A_Vec vcc;
-    char padd8[0xe8 - 0xd8];
+    char pad_0xd8[0xe8 - 0xd8];
     gm1306A_RS se8, s100;
     gm1306A_Ref r118;
     ~gm1306A_C();

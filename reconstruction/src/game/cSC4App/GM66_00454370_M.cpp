@@ -1,13 +1,13 @@
 struct G66N_P_00454370 {
-    virtual void p0(); virtual void p1(); virtual void p2(); virtual void p3(); virtual void p4(); virtual void p5(); virtual void p6(); virtual void p7(); virtual void p8(); virtual void p9();
-    virtual void p10(); virtual void p11(); virtual void p12();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24();
+    virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30();
     virtual bool Fn();
 };
 struct G66N_0_00454370 {
  virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void d6(); virtual void d7();
 
     virtual void Fn(int a);
-    char pad[0x4c - 4];
+    char pad_0x4[0x4c - 4];
     int f4c;
     void* f50;
     bool F(int a);

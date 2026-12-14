@@ -16,7 +16,7 @@ struct World { V16 V16 V4 V4 V4 V1 V1 V1 virtual RepMgr *Repulsors(); };
 extern World *DAT_00b43cec;
 extern float DAT_00b22ae0;
 extern const char *DAT_00b0a198;
-struct cSC4DisasterInstanceEarthquake { char pad[0x1c]; Terrain *terr; char pad2[0x114 - 0x20]; std::vector<Rep*> reps; void PlaceAutomataRepulsor(Pt *p); };
+struct cSC4DisasterInstanceEarthquake { char pad[0x1c]; Terrain *terr; char pad_0x20[0x114 - 0x20]; std::vector<Rep*> reps; void PlaceAutomataRepulsor(Pt *p); };
 #pragma code_seg(".text$00576490")
 void cSC4DisasterInstanceEarthquake::PlaceAutomataRepulsor(Pt *p)
 {

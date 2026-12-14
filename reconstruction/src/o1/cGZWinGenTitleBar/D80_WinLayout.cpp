@@ -6,7 +6,6 @@ typedef unsigned int uint32_t;
 typedef unsigned char uint8_t;
 typedef unsigned short uint16_t;
 #define FLD(t, o) (*(t *)((char *)this + (o)))
-#define VF(t, o) (*(t *)((char *)this + (o)))
 #define AT(t, p, o) (*(t *)((char *)(p) + (o)))
 
 template <int N> struct Idx {};
@@ -108,7 +107,7 @@ struct cIW
 };
 #define ME ((cIW *)this)
 struct WinN
-{
+{ char pad_0x0[0x10c]; int f_0x10c; 
 	bool f99B285();
 	bool f99C026();
 	bool f99C498();
@@ -125,8 +124,8 @@ bool WinN::f99B285()
 	LAYOUT_CHILD(0x110)
 	LAYOUT_CHILD(0x118)
 	LAYOUT_CHILD(0x114)
-	int old = FLD(int, 0x10c);
-	FLD(int, 0x10c) = h;
+	int old = f_0x10c;
+	f_0x10c = h;
 	if (h > 0 && h != old)
 		B0eb();
 	return true;

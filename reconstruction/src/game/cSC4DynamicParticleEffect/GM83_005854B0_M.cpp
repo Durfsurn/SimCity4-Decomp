@@ -1,7 +1,7 @@
 struct R83_005854B0 { virtual void a0(); virtual void a1(); virtual void Release(); virtual void a3(); virtual void V4(int); };
 void F_00583860();
 struct C83_005854B0 {
-    char pad[0x90]; int h; int pd; R83_005854B0 *p; bool on;
+    char pad_0xad[0x90]; int h; int pd; R83_005854B0 *p; bool on;
     void Stop(int t);
 
 };

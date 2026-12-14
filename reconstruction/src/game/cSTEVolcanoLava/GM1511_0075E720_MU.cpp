@@ -430,7 +430,7 @@ Msg75_0075E720 *__cdecl FUN_00602600_0075E720();
 #define g75_ren (*(Ren75_0075E720 **)&DAT_00b43dd0_0075E720)
 struct Lava75_0075E720 {
     void *vt;
-    char pad[8];
+    char pad_0xad[8];
     char sub[4];
     bool on;
     bool f11;
@@ -438,10 +438,10 @@ struct Lava75_0075E720 {
     char pad13;
     Eff75_0075E720 *f14;
     Rel75_0075E720 *f18;
-    char pad1c[0x44 - 0x1c];
+    char pad_0x1c[0x44 - 0x1c];
     void *f44;
     void *f48;
-    char pad4c[0x13c - 0x4c];
+    char pad_0x4c[0x13c - 0x4c];
     Rel75_0075E720 *f13c;
     void FUN_0075e5b0_0075E720();
     void FUN_0075e670_0075E720();

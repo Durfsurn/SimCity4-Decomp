@@ -4,14 +4,14 @@ struct Pt5EDC_005EDC60 { float x, y, z, a, b; };
 extern "C" void* FUN_005e55e0_005EDC60(unsigned);
 extern float DAT_00b0a8d8_005EDC60;
 struct Burnt5EDC_005EDC60 {
-    char pad0[0x3c];
+    char pad_0xad0[0x3c];
     V5EDC_005EDC60 p;
     float x2;
     float pad4c;
     float z2;
-    char pad54[0xb8 - 0x54];
+    char pad_0x54[0xb8 - 0x54];
     Pt5EDC_005EDC60* quad;
-    char padbc[0xc4 - 0xbc];
+    char pad_0xbc[0xc4 - 0xbc];
     V5EDC_005EDC60 s;
     void Rebuild();
 };

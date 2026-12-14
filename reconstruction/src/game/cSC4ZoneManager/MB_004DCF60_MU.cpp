@@ -70,7 +70,7 @@ struct cISC4ZoneManager_VT_004DCF60 {        // interface of cSC4ZoneManager, 21
     virtual int GetMaxZoneSize_004DCF60(int);   // +0x50
 };
 // ---- end generated types ----
-struct G225U_004DCF60_004DCF60 { virtual void V0_004DCF60(); virtual void V1_004DCF60(); virtual void Release(); };
+struct G225U_004DCF60_004DCF60 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
 struct G225I_004DCF60_004DCF60 {
     virtual void V10_004DCF60(){}
     virtual void V11_004DCF60(){}
@@ -307,7 +307,7 @@ extern G225C_004DCF60_004DCF60* DAT_00b43cec_004DCF60;
 void* __cdecl FUN_0090cf54_004DCF60(unsigned n);
 void __cdecl FUN_0090cf63_004DCF60(void* p);
 struct G225_004DCF60_004DCF60 {
-    char pad[0x360];
+    char pad_0xad[0x360];
     char f360;
     void Set(int v);
 };

@@ -8,9 +8,9 @@ struct G200D_007D4480 { virtual void v0(); virtual void v1(); virtual void v2();
     virtual void v30(); virtual void v31(); virtual void v32(); virtual void v33(); virtual void v34(); virtual void v35(); virtual void v36(); virtual void v37(); virtual void v38(); virtual void v39();
    
     virtual void Flag(int f); virtual void SetM(unsigned *m); };
-struct G200P_007D4480 { char pad[0x18]; char *vec; };
+struct G200P_007D4480 { char pad_0xad[0x18]; char *vec; };
 struct G200_007D4480 {
-    char pad[0x30]; G200D_007D4480 *dev; int pad1; G200P_007D4480 *props; G200Cam_007D4480 *cam; char pad2[0xbc - 0x40]; int depth;
+    char pad_0xad[0x30]; G200D_007D4480 *dev; int pad1; G200P_007D4480 *props; G200Cam_007D4480 *cam; char pad_0x40[0xbc - 0x40]; int depth;
     void SetDepth(int d);
 };
 #pragma code_seg(".text$007D4480")

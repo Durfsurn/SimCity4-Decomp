@@ -127,13 +127,13 @@ struct G149Knob_00762830 {
     virtual void v70();
     virtual void v71();
     virtual bool Flag();
-    char pad0[0x6c - 4];
+    char pad_0x4[0x6c - 4];
     G149Pt_00762830* painter;
-    char pad1[0xd8 - 0x70];
+    char pad_0x70[0xd8 - 0x70];
     G149Img_00762830* img;
-    char pad2[0xe8 - 0xdc];
+    char pad_0xdc[0xe8 - 0xdc];
     unsigned cols;
-    char pad3[0xf8 - 0xec];
+    char pad_0xec[0xf8 - 0xec];
     int frame;
     bool Paint();
 };

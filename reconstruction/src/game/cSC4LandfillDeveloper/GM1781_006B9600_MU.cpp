@@ -14,8 +14,8 @@ struct Grid6_006B9600 {
         return false;
     }
 };
-struct Zone6_006B9600 { V1 V1 virtual void Destroy(); char pad[8]; Grid6_006B9600* grid; void DezoneCell(int, int, int, int); bool Shutdown(); };
-struct Dev6_006B9600 { char pad[0x30]; std::list<Zone6_006B9600*> zones; void RemoveZone(Zone6_006B9600*, bool); };
+struct Zone6_006B9600 { V1 V1 virtual void Destroy(); char pad_0xad[8]; Grid6_006B9600* grid; void DezoneCell(int, int, int, int); bool Shutdown(); };
+struct Dev6_006B9600 { char pad_0xad[0x30]; std::list<Zone6_006B9600*> zones; void RemoveZone(Zone6_006B9600*, bool); };
 #pragma code_seg(".text$006B9600")
 void Dev6_006B9600::RemoveZone(Zone6_006B9600* z, bool dezone)
 {

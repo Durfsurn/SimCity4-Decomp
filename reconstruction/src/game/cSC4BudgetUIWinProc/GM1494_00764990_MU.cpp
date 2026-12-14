@@ -12,7 +12,7 @@ public:
     virtual int AddRef();
     virtual int Release();
     void Shutdown();
-    char pad4[8]; char client[4]; IProc9_00764990 *proc; IRef9_00764990 *r14; IRef9_00764990 *r18; char pad1c[0x19c - 0x1c]; bool registered;
+    char pad_0xad4[8]; char client[4]; IProc9_00764990 *proc; IRef9_00764990 *r14; IRef9_00764990 *r18; char pad_0x1c[0x19c - 0x1c]; bool registered;
 };
 #pragma code_seg(".text$00764990")
 void C764_00764990::Shutdown()

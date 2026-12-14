@@ -16,7 +16,7 @@ struct cRZVariant {
 struct GZCom_00672D60 { V1 V1 V1 virtual bool Create(unsigned, unsigned, void**); };
 struct GZCom2_00672D60 { V1 V1 V1 virtual bool F(unsigned, IUnk_00672D60**); };
 GZCom_00672D60* GZCOM();
-struct PropInfo_00672D60 { char pad[0x38]; unsigned clsid; char pad2[0x5c - 0x3c]; cRZVariant var; };
+struct PropInfo_00672D60 { char pad[0x38]; unsigned clsid; char pad_0x3c[0x5c - 0x3c]; cRZVariant var; };
 struct PNode_00672D60 { PNode_00672D60* l; PNode_00672D60* p; PNode_00672D60* r; unsigned key; int pad; int v14; int v18; };
 struct PIter_00672D60 { PNode_00672D60* n; };
 struct PropMap_00672D60 { PNode_00672D60* head; unsigned size; PIter_00672D60* find(PIter_00672D60*, const unsigned&); PropInfo_00672D60& operator[](const unsigned&); };

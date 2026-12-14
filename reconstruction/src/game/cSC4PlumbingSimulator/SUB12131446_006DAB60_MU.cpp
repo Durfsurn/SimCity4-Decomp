@@ -13,12 +13,12 @@ struct WInfo_006DAB60 { char d[0x1c]; float dist; };
 struct IWaterMgr_006DAB60 { V16 V16 V16 V1 V1 V1 virtual bool fcc(cISCPropertyHolder_006DAB60*, unsigned long, WInfo_006DAB60*); };
 extern IWaterMgr_006DAB60* g_b43d64_006DAB60;
 struct IPlumbGrid_006DAB60 { V16 V8 V4 virtual bool f70(cISCPropertyHolder_006DAB60*, unsigned long); };
-struct WNode_006DAB60 { WNode_006DAB60* next; char p[0x30]; IOccW_006DAB60* occ; };
+struct WNode_006DAB60 { WNode_006DAB60* next; char pad_u1[0x30]; IOccW_006DAB60* occ; };
 struct Dist_006DAB60 { float v; };
 struct cSC4PlumbingSimulator_006DAB60 {
-    char p0[0xa4];
+    char pad_u2[0xa4];
     IPlumbGrid_006DAB60* a4;
-    char pa8[0x14];
+    char pad_0xa8[0x14];
     WNode_006DAB60* bc;
     void FindWaterBuildings(IOccW_006DAB60** outNear, Dist_006DAB60* outDist, IOccW_006DAB60** outBig, int* outPct);
 };

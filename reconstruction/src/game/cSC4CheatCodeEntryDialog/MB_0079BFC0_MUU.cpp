@@ -27,9 +27,9 @@ struct cSC4CheatCodeEntryDialog_0079BFC0_0079BFC0 {
   int m0;
   W4_0079BFC0_0079BFC0* m4;
   KB_0079BFC0_0079BFC0* m8;
-  char p0[0x110 - 0xc];
+  char pad_0xc[0x110 - 0xc];
   Edit* m110;
-  char p1[8];
+  char pad_u1[8];
   int m11c;
   bool FUN_0099ccf0_0079BFC0_0079BFC0(GZMsg_0079BFC0_0079BFC0* m);
   bool FUN_0079bb70_0079BFC0_0079BFC0(int);

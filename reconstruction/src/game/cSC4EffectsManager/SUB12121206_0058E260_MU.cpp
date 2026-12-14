@@ -40,15 +40,15 @@ static bool IsTrackedOccupant_0058E260(cISC4Occupant_0058E260* occ)
 }
 #pragma code_seg()
 
-struct cISC4OccupantGrid_0058E260 { virtual void v00_0058E260(); virtual void v04_0058E260(); virtual void v08_0058E260(); virtual void v0c_0058E260(); virtual void v10_0058E260();
+struct cISC4OccupantGrid_0058E260 { virtual void vfn_0x0(); virtual void v04_0058E260(); virtual void v08_0058E260(); virtual void v0c_0058E260(); virtual void v10_0058E260();
     virtual void v14_0058E260(); virtual void v18_0058E260(); virtual void v1c_0058E260(); virtual void v20_0058E260(); virtual void v24_0058E260();
     virtual void Mark(int a, int* rect, float h, int b); };
 struct BBox_0058E260 { cS3DVector3_0058E260 mn, mx; BBox_0058E260() : mn(1.0f, 1.0f, 1.0f), mx(0.0f, 0.0f, 0.0f) {} };
 struct Rect_0058E260 { int x, y, w, h; };
 struct cSC4View_0058E260 {
-    char pad0[0x1ae];
+    char pad_0xad0[0x1ae];
     bool m1ae;
-    char pad1af[0xd98 - 0x1af];
+    char pad_0x1af[0xd98 - 0x1af];
     cISC4OccupantGrid_0058E260* md98;
     int md9c;
     float mda0;

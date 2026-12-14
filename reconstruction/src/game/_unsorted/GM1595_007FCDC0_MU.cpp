@@ -3,7 +3,7 @@ struct V3_7FCDC0_007FCDC0 { float x, y, z; V3_7FCDC0_007FCDC0() {} V3_7FCDC0_007
 struct M3_007FCDC0 { V3_7FCDC0_007FCDC0 r[3]; };
 inline float Dot_007FCDC0(const V3_7FCDC0_007FCDC0 &a, const V3_7FCDC0_007FCDC0 &b) { return a.x * b.x + (a.z * b.z + a.y * b.y); }
 inline V3_7FCDC0_007FCDC0 operator*(const M3_007FCDC0 &m, const V3_7FCDC0_007FCDC0 &v) { return V3_7FCDC0_007FCDC0(Dot_007FCDC0(m.r[0], v), Dot_007FCDC0(m.r[1], v), Dot_007FCDC0(m.r[2], v)); }
-struct M2_007FCDC0 { char pad[0x3c]; M3_007FCDC0 m; void F(V3_7FCDC0_007FCDC0 *p); };
+struct M2_007FCDC0 { char pad_0xad[0x3c]; M3_007FCDC0 m; void F(V3_7FCDC0_007FCDC0 *p); };
 #pragma code_seg(".text$007FCDC0")
 void M2_007FCDC0::F(V3_7FCDC0_007FCDC0 *p)
 {

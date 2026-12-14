@@ -1,4 +1,4 @@
-struct G134N_006750F0 { char pad[0x68]; unsigned v68; };
+struct G134N_006750F0 { char pad_0xad[0x68]; unsigned v68; };
 struct G134M_006750F0 { G134N_006750F0 *head; void Find_00497520(G134N_006750F0 **out, const unsigned *key); unsigned *R_00673810(unsigned *k); };
 struct G134O_006750F0 { void S_00671C00(unsigned *p); };
 extern G134M_006750F0 DAT_00b4690c;

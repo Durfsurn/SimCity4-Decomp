@@ -21,7 +21,7 @@ struct G144S_006B39F0 {
 };
 void G144_rd_006B39F0(G144S_006B39F0 *s, unsigned id, void *p, int d);
 struct G144_006B39F0 {
-    char p0[0xfc]; int f0, f1, f2, f3, f4, f5, f6;
+    char pad_u1[0xfc]; int f0, f1, f2, f3, f4, f5, f6;
     char F(G144S_006B39F0 *s);
 };
 #pragma code_seg(".text$006B39F0")

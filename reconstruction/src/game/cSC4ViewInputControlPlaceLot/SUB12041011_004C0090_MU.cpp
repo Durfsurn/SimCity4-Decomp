@@ -28,12 +28,12 @@ Lot_c90_004C0090 **__cdecl Move_c90_004C0090(Lot_c90_004C0090 **, Lot_c90_004C00
 Rec_c90_004C0090 *__cdecl MoveR_c90_004C0090(Rec_c90_004C0090 *, Rec_c90_004C0090 *, Rec_c90_004C0090 *, char *, int);
 extern Mgr_c90_004C0090 *g_mgr_c90_004C0090;
 struct PL_c90_004C0090 {
-    char p0[0xd8];
+    char pad_u1[0xd8];
     Lot_c90_004C0090 *md8, *mdc, *me0, *me4;
     VecL_c90_004C0090 me8;
     VecP_c90_004C0090 mf4;
     TexB_c90_004C0090 *m100;
-    char p104[0x40];
+    char pad_0x104[0x40];
     Rec_c90_004C0090 *m144, *m148;
     void F();
 };

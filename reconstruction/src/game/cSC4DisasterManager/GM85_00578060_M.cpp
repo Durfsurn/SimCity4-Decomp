@@ -1,7 +1,7 @@
-struct G85T_00578060 { char pad[0x14]; int f14; };
+struct G85T_00578060 { char pad_0xad[0x14]; int f14; };
 struct G85M_00578060 { G85T_00578060 *head; void Find_00497520(G85T_00578060 **out, int *key); };
 struct G85_00578060 {
-	char pad[0xb0]; G85M_00578060 m;
+	char pad_0xad[0xb0]; G85M_00578060 m;
 	int M(int key);
 };
 #pragma code_seg(".text$00578060")

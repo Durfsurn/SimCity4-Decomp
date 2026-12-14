@@ -156,9 +156,9 @@ public:
 	virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3();
 	virtual void s4();
 	virtual unsigned GetType();             // slot 5
-	char pad[0x18 - 4];
+	char pad_0x4[0x18 - 4];
 	cSurfSrc src;                           // +0x18 (embedded, has its own vtable)
-	char pad2[0x24 - 0x18 - 4];
+	char pad_0xad2[0x24 - 0x18 - 4];
 	unsigned f24, f28;
 };
 struct cImgOtherX : public cImgOther {};

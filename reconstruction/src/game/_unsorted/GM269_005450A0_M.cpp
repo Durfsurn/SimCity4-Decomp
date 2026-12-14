@@ -1,6 +1,6 @@
-struct G269Cfg_005450A0 { char pad[0x224]; float scale; };
-struct G269Inner_005450A0 { char pad[0x24c]; unsigned char cnt; };
-struct G269Obj_005450A0 { char pad[0x18]; G269Inner_005450A0 *in; char pad2[8]; G269Cfg_005450A0 *cfg; };
+struct G269Cfg_005450A0 { char pad_0xad[0x224]; float scale; };
+struct G269Inner_005450A0 { char pad_0xad[0x24c]; unsigned char cnt; };
+struct G269Obj_005450A0 { char pad_0xad[0x18]; G269Inner_005450A0 *in; char pad_0xad2[8]; G269Cfg_005450A0 *cfg; };
 struct G269Mgr_005450A0 { void Q_007F66A0(int *out, int *in); };
 extern G269Obj_005450A0 *DAT_00b43cc4;
 extern unsigned DAT_00b21bdc;
@@ -18,7 +18,7 @@ struct G269T_005450A0 {
     virtual void v39(); virtual void v40(); virtual void v41(); virtual void v42(); virtual void v43();
     virtual void v44(); virtual void v45(); virtual void v46(); virtual void v47(); virtual void v48();
     virtual void S49(int a, int b);
-    char pad[0xa3c-4];
+    char pad_0x4[0xa3c-4];
     unsigned char b;
     bool M();
 };

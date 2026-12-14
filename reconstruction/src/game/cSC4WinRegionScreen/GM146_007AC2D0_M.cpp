@@ -1,5 +1,5 @@
-struct G146P_007AC2D0 { char pad[0x40]; int x, y; };
-struct G146Z_007AC2D0 { char pad[0xebc]; G146P_007AC2D0 p; };
+struct G146P_007AC2D0 { char pad_0xad[0x40]; int x, y; };
+struct G146Z_007AC2D0 { char pad_0xad[0xebc]; G146P_007AC2D0 p; };
 struct G146K_007AC2D0 {
     virtual void a0();
     virtual void a1();
@@ -103,7 +103,7 @@ struct G146W_007AC2D0 {
     virtual void a40();
     virtual int Ya4();
     virtual int Xa8();
-    char pad[0x178 - 4];
+    char pad_0x4[0x178 - 4];
     float f178, f17c;
     void Save();
 };

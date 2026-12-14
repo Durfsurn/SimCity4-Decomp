@@ -44,7 +44,7 @@ template <int N> struct Idx {};
 template <int N> struct Fill : Fill<N - 1> { virtual void f(Idx<N>) = 0; };
 template <> struct Fill<0> {};
 
-struct ColInfo { char pad[0x2e]; char b2e; char pad2[5]; };
+struct ColInfo { char pad_0xad[0x2e]; char b2e; char pad_0xad2[5]; };
 
 // the colour interface (slots by offset)
 class cIColor : public cIGZUnknown
@@ -120,13 +120,13 @@ struct O24Obj171
 };
 struct T920E0
 {
-	char pad0[0x24];
+	char pad_0xad0[0x24];
 	O24Obj171 *o24;
-	char pad28[0x39 - 0x28];
+	char pad_0x28[0x39 - 0x28];
 	uint8_t b39, b3a, b3b;
-	char pad3c[0xc4 - 0x3c];
+	char pad_0x3c[0xc4 - 0x3c];
 	RefC c4;
-	char padc8[0xd0 - 0xc8];
+	char pad_0xc8[0xd0 - 0xc8];
 	float fd0;
 	char d4, d5, d6, d7, d8;
 	void f992D40();
@@ -273,7 +273,7 @@ struct B171
 	virtual void s31();
 	virtual void s32();
 	virtual void s33();
-	char pad[0xbc - 4];
+	char pad_0x4[0xbc - 4];
 };
 struct T920E0C : B171
 {

@@ -100,7 +100,7 @@ struct N1319k_004190B0 {
 struct In1319k_004190B0 { N1319k_004190B0 *head; };
 typedef std::map<long, In1319k_004190B0> M1319k_004190B0;
 struct O1319k_004190B0 {
-    char pad[0x68];
+    char pad_0xad[0x68];
     M1319k_004190B0 map;
     bool Push(long a, long b);
 };

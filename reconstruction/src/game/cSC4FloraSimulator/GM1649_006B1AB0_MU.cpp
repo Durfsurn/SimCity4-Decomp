@@ -100,11 +100,11 @@ struct L { Nd_006B1AB0 *h; void Dtor_00413e60(); };
 struct Q_006B1AB0 { V16_006B1AB0(qa) V4_006B1AB0(qb) V1_006B1AB0(qc) virtual void Take(int x, int a, int b); V16_006B1AB0(qd) V1_006B1AB0(qe0) V1_006B1AB0(qe1) V1_006B1AB0(qe2) virtual bool Find(L *l, int *a, int *b, unsigned id, int n); };
 struct G_006B1AB0 { V16_006B1AB0(ga) V1_006B1AB0(gb) V1_006B1AB0(gc) virtual float H(float x, float z, int k); };
 struct S_006B1AB0_006B1AB0 {
-	char p0[0x14];
+	char pad_u1[0x14];
 	Q_006B1AB0 *q;
-	char p1[0x24 - 0x18];
+	char pad_0x18[0x24 - 0x18];
 	G_006B1AB0 *g;
-	char p2[0x2f - 0x28];
+	char pad_0x28[0x2f - 0x28];
 	W_prmw_006B1AB0<char> fl;
 	void F_006B1200_006B1AB0(U *u, B1_006B1AB0 *o);
 	void F(int *r);

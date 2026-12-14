@@ -32,14 +32,14 @@ class T_0082FB90_0082E740
 {
 public:
 	void A_0082E740(const float *points, int count);
-	char pad0[0x28];
+	char pad_0xad0[0x28];
 	cISpanSink_0082E740 *sink;
-	char pad2c[0x34 - 0x2c];
+	char pad_0x2c[0x34 - 0x2c];
 	int clipLeft;
 	int clipTop;
 	int clipRight;
 	int clipBottom;
-	char pad44[0xb8 - 0x44];
+	char pad_0x44[0xb8 - 0x44];
 	std::vector<unsigned int> spanBuffer;
 };
 

@@ -209,7 +209,7 @@ struct Key777_00777D60 {
 Win777_00777D60* __cdecl SC4CreateWindowFromScript777_00777D60(const Key777_00777D60*, Win777_00777D60*, int);
 struct AutoCur777_00777D60 { AutoCur777_00777D60(int); ~AutoCur777_00777D60(); int d; };
 struct Dlg777_00777D60 : Unk777_00777D60 {
-    char pad4[0xc];
+    char pad_0xad4[0xc];
     unsigned long m10;
     int m14;
     int Display(Win777_00777D60* parent);

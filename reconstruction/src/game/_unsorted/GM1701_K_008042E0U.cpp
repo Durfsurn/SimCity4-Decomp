@@ -1,8 +1,8 @@
-struct O_008042E0_008042E0 { char pad[12]; short rc; };
+struct O_008042E0_008042E0 { char pad_0xad[12]; short rc; };
 struct S_008042E0_008042E0 { O_008042E0_008042E0* p; };
 struct O_00804340_008042E0 { short rc; };
 struct S_00804340_008042E0 { O_00804340_008042E0* p; };
-struct O_008043A0_008042E0 { char pad[2]; short rc; };
+struct O_008043A0_008042E0 { char pad_0xad[2]; short rc; };
 struct S_008043A0_008042E0 { O_008043A0_008042E0* p; };
 #pragma code_seg(".text$008042E0")
 S_008042E0_008042E0* __cdecl UCopy_008042E0_008042E0(S_008042E0_008042E0* f, S_008042E0_008042E0* l, S_008042E0_008042E0* d)

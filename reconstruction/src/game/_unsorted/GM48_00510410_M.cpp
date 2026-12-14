@@ -1,5 +1,5 @@
 struct R_00510410 { virtual void s0(); virtual void s1(); virtual void Release(); };
-struct E_00510410 { R_00510410 *p; char pad[0x38]; };
+struct E_00510410 { R_00510410 *p; char pad_0xad[0x38]; };
 void __cdecl gzFree90cf63(void *p);
 struct C_00510410 {
     E_00510410 *b, *e;

@@ -1,7 +1,7 @@
 //@@block 006165B0
 #include <vector>
 extern "C" void* FUN_009f066e_006165B0(unsigned n);
-struct Lk616_006165B0 { virtual void v0_006165B0(); virtual void Lock(); virtual void Unlock(); };
+struct Lk616_006165B0 { virtual void vfn_0x0(); virtual void Lock(); virtual void Unlock(); };
 struct Pl616_006165B0 { virtual void* Alloc(); };
 extern char DAT_00b62698_006165B0[];
 extern Pl616_006165B0* DAT_00b6270c_006165B0[9];

@@ -9,7 +9,7 @@ struct O331_00586900 {
 	void C();   // 90d990 on +4
 };
 struct P331_00586900 { int x; ~P331_00586900(); };
-struct R331_00586900 { char pad[0x38]; ~R331_00586900(); };
+struct R331_00586900 { char pad_0xad[0x38]; ~R331_00586900(); };
 struct I331_00586900 { virtual void i0_00586900() = 0; };
 struct B331_00586900 { virtual void b0_00586900(); int f8; ~B331_00586900(); };
 struct S331_00586900 { Q331_00586900 *p; ~S331_00586900() { if (p) p->R(); } };

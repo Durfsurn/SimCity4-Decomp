@@ -6,7 +6,7 @@ struct cSC4RouteStep_004C3860
 {
     int position;
     unsigned char direction;
-    unsigned char pad[7];
+    unsigned char pad_0xad[7];
 };
 
 class cSC4CompressedRouteReader_004C3860
@@ -29,7 +29,7 @@ struct cSC4PathRecord_004C3860
 {
     cSC4CompressedRoute_004C3860 mForwardRoute;
     cSC4CompressedRoute_004C3860 mReverseRoute;
-    unsigned char pad18[6];
+    unsigned char pad_0xad18[6];
     unsigned char mFlags;
 };
 

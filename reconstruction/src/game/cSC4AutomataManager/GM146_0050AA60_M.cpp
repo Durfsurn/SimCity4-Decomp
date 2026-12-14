@@ -129,7 +129,7 @@ struct G146M_0050AA60 {
     virtual void c60();
     virtual void c61();
     virtual void Drop(G146O_0050AA60 *o);
-    char pad0[0x3c - 4];
+    char pad_0x4[0x3c - 4];
     int cur; int val; G146N_0050AA60 *head; unsigned lim;
     void SetMax(int n);
 };

@@ -5,7 +5,7 @@ struct G106T_005559D0 {
 	virtual bool A(int x);
 	virtual void e0(); virtual void e1(); virtual void e2(); virtual void e3(); virtual void e4(); virtual void e5(); virtual void e6(); virtual void e7(); virtual void e8(); virtual void e9(); virtual void e10(); virtual void e11(); virtual void e12(); virtual void e13(); virtual void e14(); virtual void e15(); virtual void e16();
 	virtual void B();
-	char pad[0x22c - 4];
+	char pad_0x4[0x22c - 4];
 	G106Q_005559D0 q;
 	bool SetRouteInfo(G106R_005559D0* r, bool flag, int arg);
 };

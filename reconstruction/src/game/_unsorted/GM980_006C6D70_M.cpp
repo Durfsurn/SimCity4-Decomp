@@ -9,7 +9,7 @@ typedef unsigned int u32;
 void Free_6C6D(void*);
 struct V3_6C6D { float x, y, z; };
 extern float g_b49aec_6C6D;
-struct Ent_6C6D { char pad[0x24]; u32 m24; char pad2[0xc]; };
+struct Ent_6C6D { char pad_0xad[0x24]; u32 m24; char pad_0xad2[0xc]; };
 struct EntVec_6C6D { Ent_6C6D* b; };
 struct IY_6C6D { V16 V4 V1 V1 V1 virtual EntVec_6C6D* Ents(); };
 struct IOcc_6C6D { V4 V4 V1 virtual IY_6C6D* GetY(); };
@@ -21,7 +21,7 @@ struct Rand_6C6D { u32 Uniform(u32); };
 extern Rand_6C6D g_rand_6C6D;
 extern IL_6C6D* g_b43d18_6C6D;
 struct C_6C6D { V16 V16 V4 V1 V1 V1 virtual void Place(IOcc_6C6D*, IY_6C6D*, Ent_6C6D*, V3_6C6D*, u32*);
-  char pad[0x2c]; IF_6C6D* m30;
+  char pad_0xad[0x2c]; IF_6C6D* m30;
   IZ_6C6D* Fn(IOcc_6C6D* o, int idx); };
 #pragma code_seg(".text$006C6D70")
 IZ_6C6D* C_6C6D::Fn(IOcc_6C6D* o, int idx)

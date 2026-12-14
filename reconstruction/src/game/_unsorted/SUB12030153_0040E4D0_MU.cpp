@@ -1,6 +1,6 @@
 //@@block 0040E4D0
 struct K_0040E4D0_0040E4D0 { virtual void v0_0040E4D0(); virtual void v1_0040E4D0(); virtual void v2_0040E4D0(); virtual void v3(); virtual void v4(); virtual void v5_0040E4D0(); virtual void v6_0040E4D0(); virtual int Type(); };
-struct N_0040E4D0_0040E4D0 { unsigned char color; char pad[3]; N_0040E4D0_0040E4D0 *parent, *left, *right; K_0040E4D0_0040E4D0 *key; };
+struct N_0040E4D0_0040E4D0 { unsigned char color; char pad_0xad[3]; N_0040E4D0_0040E4D0 *parent, *left, *right; K_0040E4D0_0040E4D0 *key; };
 struct I_0040E4D0_0040E4D0 {
     N_0040E4D0_0040E4D0 *node;
     I_0040E4D0_0040E4D0() {}

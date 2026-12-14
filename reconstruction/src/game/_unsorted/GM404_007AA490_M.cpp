@@ -1,4 +1,4 @@
-struct S404d_007AA490 { char pad[0xc]; float f; void F(int a, int b, float *p); };
+struct S404d_007AA490 { char pad_0xad[0xc]; float f; void F(int a, int b, float *p); };
 #pragma code_seg(".text$007AA490")
 void S404d_007AA490::F(int a, int b, float *p) {
     float v = f;

@@ -5,7 +5,7 @@ struct V3a_007FC020 {
     V3a_007FC020(const V3a_007FC020& o) : x(o.x), y(o.y), z(o.z) {}
     V3a_007FC020& operator=(const V3a_007FC020& o) { x = o.x; y = o.y; z = o.z; return *this; }
 };
-struct M3a_007FC020 { char pad[0x38]; float a[9]; void F(V3a_007FC020* v);
+struct M3a_007FC020 { char pad_0xad[0x38]; float a[9]; void F(V3a_007FC020* v);
     V3a_007FC020 operator*(const V3a_007FC020& t) const {
         return V3a_007FC020(t.z * a[2] + t.y * a[1] + t.x * a[0],
                    t.z * a[5] + t.y * a[4] + t.x * a[3],

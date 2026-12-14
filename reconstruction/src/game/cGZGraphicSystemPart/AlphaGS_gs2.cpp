@@ -23,15 +23,15 @@ public:
 	void Adjust98DFC0(bool dec);
 	bool SetRect98DD70(const int *rect);
 	virtual bool Fn98D9C0(bool);
-	char pad04[0x1c - 4];
+	char pad_0x4[0x1c - 4];
 	SubIf1c sub1c;
-	char pad20[0x28 - 0x20];
+	char pad_0x20[0x28 - 0x20];
 	int v28;
-	char pad2c[0x34 - 0x2c];
+	char pad_0x2c[0x34 - 0x2c];
 	bool flag34;
-	char pad35[0x38 - 0x35];
+	char pad_0x35[0x38 - 0x35];
 	int v38;
-	char pad3c[0x48 - 0x3c];
+	char pad_0x3c[0x48 - 0x3c];
 	uint32_t v48;
 };
 

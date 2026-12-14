@@ -41,8 +41,8 @@ struct cISC4DemandSimulator_VT_006A35E0 {        // interface of cSC4DemandSimul
 };
 // ---- end generated types ----
 extern "C" void *__cdecl F90CF54_006A35E0(unsigned n);
-struct Nd_006A35E0 { char c; char p1[3]; Nd_006A35E0 *parent, *left, *right; };
-struct Nd2_006A35E0 { char c; char p1[3]; Nd2_006A35E0 *parent, *left, *right; char pad[0x28 - 0x10]; };
+struct Nd_006A35E0 { char c; char pad_u1[3]; Nd_006A35E0 *parent, *left, *right; };
+struct Nd2_006A35E0 { char c; char pad_u2[3]; Nd2_006A35E0 *parent, *left, *right; char pad_0x10[0x28 - 0x10]; };
 struct Ls_006A35E0 { Nd2_006A35E0 *head_006A35E0; Nd2_006A35E0 *Alloc_411B60_006A35E0(int a, int b); };
 void __stdcall F464130(int a, int *b);
 struct Z6A_006A35E0 { virtual void z0(); };
@@ -60,7 +60,7 @@ struct FV_006A35E0_006A35E0 : std::vector<float> { void F464130(unsigned n, cons
 struct C6A35E0_006A35E0 : public Z6A_006A35E0, public B1_006A35E0, public B2_006A35E0 {
     char f0c_006A35E0, f0d_006A35E0; int f10, f14, f18; M_006A35E0_006A35E0 m1c; int f24; M_006A35E0_006A35E0 m28; int f30;
     int f34, f38, f3c_006A35E0, f40, f44_006A35E0, f48_006A35E0, f4c_006A35E0; M_006A35E0_006A35E0 m50; int f58; M2_006A35E0_006A35E0 m5c;
-    char pad[0x98 - 0x64];
+    char pad_0x64[0x98 - 0x64];
     L3_006A35E0_006A35E0 l98, l9c; int fa0_006A35E0, fa4_006A35E0, fa8_006A35E0, fac_006A35E0, fb0_006A35E0, fb4_006A35E0, fb8_006A35E0; FV_006A35E0_006A35E0 fbc; int fc8, fcc; float fd0; int fd4; float fd8;
     C6A35E0_006A35E0();
 };

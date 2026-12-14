@@ -16,17 +16,17 @@ struct NOcc_00629CF0 {
     virtual char V26();
 };
 struct Cell_00629CF0 {
-    int f0, f4; char p8[0x49]; char f51; char p52[4]; char f56; char p57;
-    float f58[4]; char p68[0x40]; int fa8[4]; int fb8;
+    int f0, f4; char pad_u1[0x49]; char f51; char pad_0x52[4]; char f56; char p57;
+    float f58[4]; char pad_0x68[0x40]; int fa8[4]; int fb8;
 };
 struct Entry3_00629CF0 { int a; char b; int c; };
 struct NT_00629CF0 {
     V64 V4 V4 V1
     virtual float V73_00629CF0(int);
-    char p4[0x94];
+    char pad_u2[0x94];
     std::vector<Entry3_00629CF0> v98;
     HSet_00629CF0 a4;
-    char pa8[0x364 - 0xa4 - sizeof(HSet_00629CF0)];
+    char pad_0xa8[0x364 - 0xa4 - sizeof(HSet_00629CF0)];
     int f364;
     Cell_00629CF0* GetCellInfo_00629CF0(unsigned);
     char GetNetworkOccupant_00629CF0(int, int, int, NOcc_00629CF0**);

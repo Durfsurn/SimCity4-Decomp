@@ -13,7 +13,7 @@ struct W27EC { V64 V4 V1 virtual void Redraw(); };
 struct W17EC { V1 V1 V1 virtual W27EC *Win(); };
 extern Sim7EC *DAT_00b43cec;
 struct View7EC {
-    char pad0[0x3b0]; int cost; int shown; int over; int x3bc; char pad3c0[0x10]; Fac7EC *fac; W17EC *w;
+    char pad_0xad0[0x3b0]; int cost; int shown; int over; int x3bc; char pad_0xad3c0[0x10]; Fac7EC *fac; W17EC *w;
     void RenderCostIndicator_007eac70();
     void SetCostIndicator(int c, unsigned need);
 };

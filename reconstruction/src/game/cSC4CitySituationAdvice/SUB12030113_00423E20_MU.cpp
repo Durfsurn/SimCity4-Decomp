@@ -14,7 +14,7 @@ struct IV_00423E20 { int* b; int* e; int* c; char FUN_00423db0(int); };
 struct Rect_00423E20 { short a; short b; short c; short d; };
 struct SPt_00423E20 { short x; short y; };
 struct CellL_00423E20 { void FUN_0050a2a0(); void FUN_00423430(SPt_00423E20*); };
-struct TRef_00423E20 { int a0; void* vt; char* b; char p[0x10]; char done; char p2[3]; void FUN_005fb9c0(Lua_00423E20*, int); void FUN_005fb730(); void FUN_005fb770(); };
+struct TRef_00423E20 { int a0; void* vt; char* b; char pad_u1[0x10]; char done; char pad_u2[3]; void FUN_005fb9c0(Lua_00423E20*, int); void FUN_005fb730(); void FUN_005fb770(); };
 char FUN_005fb550_00423E20(Lua_00423E20*, const char*, void*, int);
 char FUN_005fb4e0_00423E20(Lua_00423E20*, const char*, void*, int);
 char FUN_005fb630_00423E20(Lua_00423E20*, const char*, void*, int);

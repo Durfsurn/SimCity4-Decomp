@@ -1,7 +1,7 @@
 struct P111_004DE130 { char a, b; };
 struct T111_004DE130 { unsigned &At(P111_004DE130 *p); };
 struct Z111_004DE130 {
-    char pad[0x364];
+    char pad_0xad[0x364];
     T111_004DE130 t;
     unsigned Get(int a, int b);
 };

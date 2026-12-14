@@ -7,9 +7,9 @@ struct Obj_F640_0065F640_0065F850_0065F850 { int x; bool Test(float *pt, bool *o
 struct Edge_F640_0065F640_0065F850_0065F850 { int a; int b; float fx; float fy; };
 typedef std::hash_map<int, Obj_F640_0065F640_0065F850_0065F850> M_F640_0065F640_0065F850_0065F850;
 struct S3_F640_0065F640_0065F850_0065F850 {
-    char p0[0x28];
+    char pad_u1[0x28];
     M_F640_0065F640_0065F850_0065F850 objs;
-    char p1[0x40 - 0x28 - sizeof(M_F640_0065F640_0065F850_0065F850)];
+    char pad_u2[0x40 - 0x28 - sizeof(M_F640_0065F640_0065F850_0065F850)];
     std::list<Edge_F640_0065F640_0065F850_0065F850> edges;
     bool F(int id, float *pos, std::set<int, Less_F640_0065F640_0065F850_0065F850> *out);
 };

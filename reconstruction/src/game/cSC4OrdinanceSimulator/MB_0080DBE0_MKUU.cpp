@@ -2,7 +2,7 @@ struct G145N_0080DBE0_0080DBE0_0080DBE0 { int c0; G145N_0080DBE0_0080DBE0_0080DB
 struct G145V_0080DBE0_0080DBE0_0080DBE0 { virtual void v0_0080DBE0_0080DBE0(); virtual void v1_0080DBE0_0080DBE0(); virtual void v2_0080DBE0_0080DBE0(); virtual void v3(); virtual void v4(); virtual void v5_0080DBE0_0080DBE0(); virtual void v6_0080DBE0_0080DBE0(); virtual void v7_0080DBE0_0080DBE0(); virtual void v8_0080DBE0_0080DBE0(); virtual void v9_0080DBE0_0080DBE0(); virtual void v10_0080DBE0_0080DBE0(); virtual void v11_0080DBE0_0080DBE0(); virtual void v12_0080DBE0_0080DBE0(); virtual void v13_0080DBE0_0080DBE0(); virtual void v14_0080DBE0_0080DBE0(); virtual void v15_0080DBE0_0080DBE0(); virtual void v16_0080DBE0_0080DBE0(); virtual void v17_0080DBE0_0080DBE0();
  virtual bool IsOn(); };
 struct G145C_0080DBE0_0080DBE0_0080DBE0 {
-    char pad[0x30];
+    char pad_0xad[0x30];
     G145N_0080DBE0_0080DBE0_0080DBE0 *head;
     unsigned Count();
 };

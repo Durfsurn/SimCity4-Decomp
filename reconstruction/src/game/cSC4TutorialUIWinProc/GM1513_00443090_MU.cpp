@@ -30,7 +30,7 @@ template <class T> struct AutoRef_3090_00443090 {
 };
 void *operator new(unsigned int);
 struct cSC4TutorialUIWinProc_00443090 {
-    char pad[0x44];
+    char pad_0xad[0x44];
     Script_3090_00443090 *script;
     std::vector<AutoRef_3090_00443090<cSC4TutorialTask_3090_00443090> > tasks;
     bool load_task_script();

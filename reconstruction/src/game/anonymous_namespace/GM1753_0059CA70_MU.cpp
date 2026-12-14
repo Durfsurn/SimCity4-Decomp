@@ -2,7 +2,7 @@
 struct FV_0059CA70 : std::vector<float> { void Resize(unsigned, const float &); void Erase(float *, float *); void clear() { Erase(begin(), end()); } };
 struct VU_0059CA70 { unsigned *first, *last; };
 struct Src_0059CA70 { char *base; };
-struct Obj_0059CA70 { char p0[0xf0]; int flags; char p1[0x178 - 0xf4]; FV_0059CA70 v; };
+struct Obj_0059CA70 { char pad_u1[0xf0]; int flags; char pad_0xf4[0x178 - 0xf4]; FV_0059CA70 v; };
 extern VU_0059CA70 DAT_00b22d2c_0059CA70;
 extern char DAT_00a9f548_0059CA70[];
 int __cdecl FUN_0067a660_0059CA70(VU_0059CA70 *, Src_0059CA70 *, int);

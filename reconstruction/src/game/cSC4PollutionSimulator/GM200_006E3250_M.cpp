@@ -1,5 +1,5 @@
 struct G200_006E3250 {
-    char pad[0x170];
+    char pad_0xad[0x170];
     long long cur;
     void Add(int n);
 };

@@ -16,16 +16,16 @@ struct Tween_509_005091C0 {
     }
 };
 struct Obj_509_005091C0 {
-    virtual void a0_005091C0(); virtual void a1_005091C0(); virtual void a2(); virtual void a3_005091C0();
-    virtual void a4_005091C0(); virtual void a5_005091C0(); virtual void a6_005091C0(); virtual void a7_005091C0();
-    virtual void a8(); virtual void a9_005091C0(); virtual void a10_005091C0(); virtual void a11_005091C0();
-    virtual void a12_005091C0(); virtual void a13_005091C0(); virtual void a14_005091C0(); virtual void a15_005091C0();
-    virtual void a16_005091C0(); virtual void a17_005091C0(); virtual void SetFade(bool on, float v);
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
+    virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c();
+    virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c();
+    virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c();
+    virtual void vfn_0x40(); virtual void vfn_0x44(); virtual void SetFade(bool on, float v);
 };
 struct Auto_509_005091C0 {
-    char pad[0x110];
+    char pad_0xad[0x110];
     std::vector<Obj_509_005091C0 *> objs;
-    char pad2[0x1b0 - 0x11c];
+    char pad_0x11c[0x1b0 - 0x11c];
     Tween_509_005091C0 tween;
     void UpdateFade(float dtMs);
 };

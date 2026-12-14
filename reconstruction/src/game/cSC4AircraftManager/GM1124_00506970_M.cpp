@@ -60,7 +60,7 @@ struct Self {
   virtual void f55(IO*); virtual void f56(); virtual void f57(IO*); virtual void f58(); virtual void f59(IO*);
   V1 V1 V1 virtual void f63(int, int);
 };
-struct Cam { char p0[0xc]; int mc; char p1[0x2c]; Vec3 p3c; };
+struct Cam { char pad_u1[0xc]; int mc; char p1[0x2c]; Vec3 p3c; };
 extern Cam* DAT_00b43dd8;
 extern float DAT_00a95518[];
 extern char DAT_00b0996c;
@@ -72,7 +72,7 @@ struct ARW {
   __forceinline ~ARW() { if (p) p->Release(); }
 };
 struct cSC4AircraftManagerT {
-  char p0[0xa24]; Vec3 a24; unsigned char p1; char a31; char p2[0xe]; char a40;
+  char pad_u2[0xa24]; Vec3 a24; unsigned char p1; char a31; char pad_u3[0xe]; char a40;
   bool DoMessage(IMsg* msg);
 };
 #define SELF ((Self*)((char*)this - 0xc))

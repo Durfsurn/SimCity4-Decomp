@@ -34,7 +34,7 @@ struct G164O_006058C0 {
     virtual void s32();
     virtual void M84(void *o);
 };
-struct G164L_006058C0 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3();
+struct G164L_006058C0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
     virtual void M10(G164O_006058C0 *o, int x); };
 struct G164M_006058C0 { G164O_006058C0 *Ctor_009134D6(); };
 void *__cdecl G164_New_009133DA(unsigned n);

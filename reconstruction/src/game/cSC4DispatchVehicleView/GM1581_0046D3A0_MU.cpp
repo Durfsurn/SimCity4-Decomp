@@ -7,7 +7,7 @@ struct G213S_0046D3A0_0046D3A0 {
 	void Del(const int *key);
 };
 struct G213_0046D3A0_0046D3A0 {
-	char pad[0x54];
+	char pad_0xad[0x54];
 	G213S_0046D3A0_0046D3A0 s;
 	void Tail_0046D3A0(int);
 	void F(int key, bool flag);

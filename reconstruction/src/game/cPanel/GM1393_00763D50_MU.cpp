@@ -17,13 +17,13 @@ struct IC0c_00763D50 { V16 V16 V1 V1 virtual IC88_00763D50* s34(int); };
 struct IC10_00763D50 { V1 V1 V1 virtual IC0c_00763D50* s3(); };
 extern "C" IBudSim_00763D50* DAT_00b43cec_00763D50;
 extern "C" ISim_00763D50* DAT_00b43d90_00763D50;
-struct Ent_00763D50 { int id; int p4[3]; int pct; int p14; long long amt; char flag; char p21[7]; };
+struct Ent_00763D50 { int id; int p4[3]; int pct; int p14; long long amt; char flag; char pad_0x21[7]; };
 extern "C" Ent_00763D50 DAT_00b0d8b8_00763D50[];
 struct cPanel_00763D50 {
-    char p00[0x10];
+    char pad_0x0[0x10];
     IC10_00763D50* m10;
     IBudget_00763D50* m14;
-    char p18[8];
+    char pad_0x18[8];
     long long m20;
     void FUN_00763cb0_00763D50(Ent_00763D50*);
     void FUN_007639d0_00763D50(int, long long);

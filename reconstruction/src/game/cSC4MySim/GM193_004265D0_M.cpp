@@ -1,6 +1,6 @@
 struct G193Rf_004265D0 { virtual void f0(); virtual void AddRef(); virtual void Release(); };
 struct G193Rec_004265D0 {
-	G193Rf_004265D0 *p; float f1; int f2; int f3; int f4; int f5; int f6; char c7; char c7b; char pad[2]; int f8, f9;
+	G193Rf_004265D0 *p; float f1; int f2; int f3; int f4; int f5; int f6; char c7; char c7b; char pad_0xad[2]; int f8, f9;
 	G193Rec_004265D0 *Copy_425890(G193Rec_004265D0 *o);
 	~G193Rec_004265D0() { if (p) p->Release(); }
 };
@@ -14,7 +14,7 @@ struct G193Out_004265D0 { float x; float y; int z; };
 extern G193G_004265D0 *DAT_00b43cf4;
 int __fastcall FUN_00698cd0(int);
 struct G193_004265D0 {
-	char pad[0x154];
+	char pad_0xad[0x154];
 	void *obj;
 	bool GetLocation(G193Out_004265D0 *out);
 };

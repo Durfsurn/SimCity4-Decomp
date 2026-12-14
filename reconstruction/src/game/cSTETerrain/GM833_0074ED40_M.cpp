@@ -43,11 +43,11 @@ struct DlgNoMis833g : IDlg833g { DlgNoMis833g *Init(); bool DoDialog(); };   // 
 struct DlgMis833g : IDlg833g { DlgMis833g *Init(); bool DoDialog(); };       // 0x00735250 / 0x00734E10
 struct DlgDmg833g : IDlg833g { DlgDmg833g *Init(); bool DoDialog(); };       // 0x007350F0 / 0x00735120
 struct IHl833g { V4 V4 V1 virtual void Clear(); };   // slot 9
-struct Sub833g { char pad[0xc]; IHl833g hl; };
+struct Sub833g { char pad_0xad[0xc]; IHl833g hl; };
 bool __cdecl SC4GetPopupModalDialogsEnabled833g();   // 0x005F9090
 void __cdecl PostMsg833g(u32 id, u32 a, u32 b, u32 c, u32 d);   // 0x00743380
 struct Ter833g {
-    char pad[0xe8]; Sub833g *me8;
+    char pad_0xad[0xe8]; Sub833g *me8;
     void ComputeEdge(Map833g *m, u32 a);   // 0x0074D010
     void ComputeCells(Map833g *m, Hash833g *a, Hash833g *b);   // 0x0074B0D0
     void Highlight(Hash833g *a);   // 0x0074B2D0

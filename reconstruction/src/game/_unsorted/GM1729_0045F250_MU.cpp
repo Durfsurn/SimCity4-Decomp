@@ -1,8 +1,8 @@
 struct Row45F_0045F250 { double *d; int a, b; };
 struct G1729_45F250_0045F250 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     int shift;
-    char pad2[0x18];
+    char pad_0xad2[0x18];
     Row45F_0045F250 *rows;
     double Get(int x, int y);
 };

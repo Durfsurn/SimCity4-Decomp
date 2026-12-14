@@ -12,10 +12,10 @@ struct S19 {
 };
 struct Map19_00581640 { V64 V16 V16 V1 V1 virtual bool Valid(int, int); };
 struct Obj19_00581640 { V16 V16 V16 V4 V4 V1 virtual void Do(int, S19*); };
-struct Cfg19_00581640 { char p0[0xc]; int fc; char p10[0x1c - 0x10]; int f1c; char p20[0x30 - 0x20]; float f30; };
+struct Cfg19_00581640 { char pad_u1[0xc]; int fc; char pad_0x10[0x1c - 0x10]; int f1c; char pad_0x20[0x30 - 0x20]; float f30; };
 extern Map19_00581640* DAT_00b43cec_00581640;
 struct C19_00581640 {
-	char p0[0xc]; Cfg19_00581640* c; Obj19_00581640* o; int x1, y1, x0, y0; char p24[0x30 - 0x24]; float f30, f34;
+	char pad_u2[0xc]; Cfg19_00581640* c; Obj19_00581640* o; int x1, y1, x0, y0; char p24[0x30 - 0x24]; float f30, f34;
 	void F(unsigned n);
 };
 #pragma code_seg(".text$00581640")

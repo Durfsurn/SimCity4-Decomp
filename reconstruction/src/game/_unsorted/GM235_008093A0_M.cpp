@@ -13,7 +13,7 @@ struct G235P_008093A0 { virtual void p0(); virtual void p1(); int pp; };
 struct G235Sec_008093A0 {
     virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4();
     virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void V24();
-    char pad[0x1c - 4]; int m1c; char pad1[0x6c - 0x20];
+    char pad_0x4[0x1c - 4]; int m1c; char pad_0x20[0x6c - 0x20];
     G235M_008093A0 *m6c; G235O_008093A0 *m70; G235T_008093A0 *m74; G235T_008093A0 *m78;
     bool F();
 };

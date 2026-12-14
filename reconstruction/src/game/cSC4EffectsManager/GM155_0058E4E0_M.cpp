@@ -7,7 +7,7 @@ struct G155Src_0058E4E0 { virtual void v0(); virtual void v1(); virtual void v2(
 extern G155Cfg_0058E4E0 *DAT_00b43dc4;
 extern G155Mgr_0058E4E0 *DAT_00b43ccc;
 struct G155_0058E4E0 {
-    char pad[0xc78];
+    char pad_0xad[0xc78];
     G155Src_0058E4E0 *src;
     void Run();
 };

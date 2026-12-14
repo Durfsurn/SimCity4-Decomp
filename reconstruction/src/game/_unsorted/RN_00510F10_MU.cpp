@@ -3,7 +3,7 @@ struct Sy_00510F10_00510F10 { int x; void *p; void F008EBA60(); };
 struct N_00510F10_00510F10 { N_00510F10_00510F10 *next; unsigned key; Sy_00510F10_00510F10 s; };
 void FUN_0090cf63_00510F10_00510F10(void *p);
 struct V_00510F10_00510F10 { N_00510F10_00510F10 **b, **e; unsigned size() const { return (unsigned)(e - b); } N_00510F10_00510F10 *&operator[](unsigned i) { return b[i]; } };
-struct H_00510F10_00510F10 { char pad[4]; V_00510F10_00510F10 bk; char pad2[4]; int count; void F00510450_00510F10_00510F10(N_00510F10_00510F10 *n); void Erase(N_00510F10_00510F10 **pn); };
+struct H_00510F10_00510F10 { char pad_0xad[4]; V_00510F10_00510F10 bk; char pad_0xad2[4]; int count; void F00510450_00510F10_00510F10(N_00510F10_00510F10 *n); void Erase(N_00510F10_00510F10 **pn); };
 #pragma code_seg(".text$00510F10")
 void H_00510F10_00510F10::Erase(N_00510F10_00510F10 **pn)
 {

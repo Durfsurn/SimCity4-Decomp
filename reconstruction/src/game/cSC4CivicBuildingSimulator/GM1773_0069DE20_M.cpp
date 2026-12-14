@@ -481,7 +481,7 @@ template <class T> struct GA69 {
 template <class T, class U> inline bool operator==(const GA69<T>&, const GA69<U>&) { return true; }
 template <class T, class U> inline bool operator!=(const GA69<T>&, const GA69<U>&) { return false; }
 typedef std::list<Occ69 *, GA69<Occ69 *> > L69;
-struct Sim69 { char p0[0x40]; L69 l40; L69 l44; void F(Q69 *p); };
+struct Sim69 { char pad_u1[0x40]; L69 l40; L69 l44; void F(Q69 *p); };
 #pragma code_seg(".text$0069DE20")
 void Sim69::F(Q69 *p)
 {

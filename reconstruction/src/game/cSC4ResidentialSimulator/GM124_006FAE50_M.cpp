@@ -4,7 +4,7 @@ struct G124Vec_006FAE50 {
     int &operator[](unsigned i) { return b[i]; }
 };
 struct G124_006FAE50 {
-    char pad0[0x1a0];
+    char pad_0xad0[0x1a0];
     char other[0x14];
     G124Vec_006FAE50 v;
     void Sub(void *p, int a, int b);

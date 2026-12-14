@@ -49,7 +49,7 @@ struct G224I_O_004C5C90 {
     virtual void s28();
     virtual void s29();
     virtual void Range(int z, int *a, int *b);
-    char pad[0x50-4]; G224I_X_004C5C90 **arr;
+    char pad_0x4[0x50-4]; G224I_X_004C5C90 **arr;
 };
 extern G224I_Mgr_004C5C90 *DAT_00b43d9c;
 struct G224I_S_004C5C90 {

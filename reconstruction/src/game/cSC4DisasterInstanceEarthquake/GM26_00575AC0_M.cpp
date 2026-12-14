@@ -1,7 +1,7 @@
 struct G26Pt { bool ok; float x, y; };
 void g26Fn30(void *sub, float t, float *out);     // 0x575A30 cdecl
 struct G26Q2 {
-	char pad[0x48]; char s48[0xc]; char s54[0xc]; bool f60, f61; char pad2[2]; float f64, f68;
+	char pad_0xad[0x48]; char s48[0xc]; char s54[0xc]; bool f60, f61; char pad_0xad2[2]; float f64, f68;
 	bool Fn5B0(float x, float y);                  // 0x5755B0
 	bool Step(G26Pt *a, G26Pt *b);
 };

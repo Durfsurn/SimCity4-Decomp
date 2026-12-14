@@ -1,4 +1,4 @@
-struct G65L_00614970 { virtual void a0(); virtual void Lock(); virtual void Unlock(); };
+struct G65L_00614970 { virtual void vfn_0x0(); virtual void Lock(); virtual void Unlock(); };
 struct G65A_00614970 { void *Alloc(unsigned n); };
 extern char DAT_00b62698[];
 extern char DAT_00b626a0[];

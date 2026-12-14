@@ -8,7 +8,7 @@ struct G154_O_00441E50 {
     G154_O_00441E50 *Ctor_009134d6();
 };
 struct G154_Dst_00441E50 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void Add(G154_O_00441E50 *o, int f); };
-struct G154_Src_00441E50 { virtual void w0(); virtual void w1(); virtual void w2(); virtual void w3(); virtual void w4(); virtual void w5(); virtual void w6(); virtual void w7(); virtual void w8();  virtual G154_O_00441E50 *Get(); };
+struct G154_Src_00441E50 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20();  virtual G154_O_00441E50 *Get(); };
 extern G154_Dst_00441E50 *DAT_00b43ccc;
 void *__cdecl G154_New_009133da(unsigned n);
 struct G154_Cls_00441E50 { void F(bool b); };

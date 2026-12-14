@@ -2,7 +2,7 @@
 struct __declspec(novtable) G1281I_DDB0 { virtual void i0() = 0; };
 struct G1281R_DDB0 { virtual void r0(); G1281R_DDB0() {} };
 struct G1281D_DDB0 : G1281I_DDB0, G1281R_DDB0 {
-    char b8; int c; unsigned id; int p14; int x18; char pad[0x38 - 0x1c]; int a38, a3c, a40;
+    char b8; int c; unsigned id; int p14; int x18; char pad_0x1c[0x38 - 0x1c]; int a38, a3c, a40;
     void i0(); void r0();
     G1281D_DDB0(int);
 };

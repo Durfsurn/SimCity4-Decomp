@@ -1,6 +1,6 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
 struct Src_00872540 { int (*fn)(Src_00872540 *s, int n, float *a, float *out, int which); };
-struct Mix_00872540 { char pad[8]; Src_00872540 *s1; Src_00872540 *s2; char p10[0x1c - 0x10]; float *tmp; int cap; };
+struct Mix_00872540 { char pad_0xad[8]; Src_00872540 *s1; Src_00872540 *s2; char pad_0x10[0x1c - 0x10]; float *tmp; int cap; };
 void FUN_00868b80_00872540(void *p);
 void *FUN_00868a60_00872540(int bytes);
 #pragma code_seg(".text$00872540")

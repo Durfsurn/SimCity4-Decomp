@@ -1,13 +1,13 @@
 struct G127_Info_006B38E0 { int kind; int a; int b; int c; unsigned char d; unsigned char e; };
 struct G127_GD_006B38E0 {
-    char pad[0x38];
+    char pad_0xad[0x38];
     int c38;
     int b3c;
     int a40;
-    char pad2[0x45 - 0x44];
+    char pad_0x44[0x45 - 0x44];
     unsigned char d45;
     unsigned char e46;
-    char pad3[0xd0 - 0x47];
+    char pad_0x47[0xd0 - 0x47];
     int mode;
     void GetConstructionInfo(G127_Info_006B38E0 *o);
 };

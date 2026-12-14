@@ -8,7 +8,7 @@
 #include <stddef.h>
 struct sDevRec91
 {
-	char pad[0x2C];
+	char pad_0xad[0x2C];
 	sDevRec91() {}
 	sDevRec91(const sDevRec91 &o);   // 0x008750AE
 	~sDevRec91();                    // 0x00875041

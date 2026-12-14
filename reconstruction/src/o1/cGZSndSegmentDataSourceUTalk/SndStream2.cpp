@@ -107,9 +107,9 @@ public:
 	bool Forward15(uint32_t unused);
 	void DestroyThis();
 protected:
-	char pad4[0x18 - 4];
+	char pad_0x4[0x18 - 4];
 	void *object18;
-	char pad1C[0x5c - 0x1c];
+	char pad_0x1c[0x5c - 0x1c];
 	uint32_t refCount;
 	void *object60;
 };

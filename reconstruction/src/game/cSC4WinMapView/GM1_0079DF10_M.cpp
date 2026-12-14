@@ -7,7 +7,7 @@ struct cIGZWinHolder {
 	virtual cIGZWin *GetWin();
 };
 struct cSC4WinMapView {
-	char pad[8];
+	char pad_0xad[8];
 	cIGZWinHolder h;
 	void ShowDesirableWindow();
 };

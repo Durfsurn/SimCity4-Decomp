@@ -360,7 +360,7 @@ int __cdecl F5D2_00932fcf_005D2F60(char *, unsigned);
 #define V4_005D2F60 V1_005D2F60 V1_005D2F60 V1_005D2F60 V1_005D2F60
 #define V16 V4_005D2F60 V4_005D2F60 V4_005D2F60 V4_005D2F60
 struct P5D2_005D2F60 { V16 V4_005D2F60 V4_005D2F60 V1_005D2F60 V1_005D2F60 V1_005D2F60 virtual char s27(char *, unsigned); V16 V4_005D2F60 V4_005D2F60 V1_005D2F60 V1_005D2F60 virtual int s54(); virtual void s55(int); };
-struct C5D2_005D2F60 { char pad[0x38]; Buf5D2_005D2F60 buf; bool F(P5D2_005D2F60 *p, unsigned n, int *out); };
+struct C5D2_005D2F60 { char pad_0xad[0x38]; Buf5D2_005D2F60 buf; bool F(P5D2_005D2F60 *p, unsigned n, int *out); };
 #pragma code_seg(".text$005D2F60")
 bool C5D2_005D2F60::F(P5D2_005D2F60 *p, unsigned n, int *out)
 {

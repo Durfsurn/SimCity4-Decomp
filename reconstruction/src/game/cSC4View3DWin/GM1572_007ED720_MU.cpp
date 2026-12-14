@@ -167,7 +167,7 @@ struct Msg650_007ED720 {
   Msg650_007ED720* ctor();
 };
 struct Poster_007ED720 { V4 virtual void v10(Msg650_007ED720*, int); };
-struct Ctx650_007ED720 { char pd[0xc]; int mc; };
+struct Ctx650_007ED720 { char pad_u1[0xc]; int mc; };
 struct Zoom650_007ED720 {
   V16 V16 V4 V4 V4 V1 V1 V1 virtual float vbc(); virtual void vc0(int, unsigned);
   V4 V4 V1 virtual char ve8(int, void*);
@@ -178,7 +178,7 @@ int __stdcall FUN_004f7bb0_007ED720(int, int);
 void* __cdecl FUN_009133da_007ED720(unsigned);
 extern Snd650_007ED720* g_b43cb8_007ED720; extern Ctx650_007ED720* g_b43dd8_007ED720; extern Poster_007ED720* g_b43ccc_007ED720; extern Zoom650_007ED720* g_b43cf4_007ED720;
 extern unsigned g_abc05c_007ED720[];
-struct Evt650_007ED720 { char pd[8]; unsigned id; };
+struct Evt650_007ED720 { char pad_u2[8]; unsigned id; };
 struct View650_007ED720 {
   V16 V16 V16 V4 V4 V1 V1 V1 virtual void vec(); virtual void vf0_007ED720();
   void f7e5910_007ED720(unsigned, bool);

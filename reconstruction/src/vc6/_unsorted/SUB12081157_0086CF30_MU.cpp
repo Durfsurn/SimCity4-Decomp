@@ -1,7 +1,7 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
 extern unsigned short g_rate_b5093a_0086CF30;
 void F_870530_0086CF30(int, float);
-struct H { unsigned char n; char pad[3]; short ch[1]; };
+struct H { unsigned char n; char pad_0xad[3]; short ch[1]; };
 #pragma code_seg(".text$0086CF30")
 void FUN_0086cf30_0086CF30(H *p, int x)
 {

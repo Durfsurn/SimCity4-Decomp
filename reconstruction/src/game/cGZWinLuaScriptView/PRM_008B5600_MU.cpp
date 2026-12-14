@@ -60,7 +60,7 @@ template <> struct Fill<0> {};
 
 struct cGZMessage { uint32_t type, data1, data2, data3; };
 
-struct lua_State_008B5600 { char pad0[0x10]; void *l_G; char pad1[0x2e - 0x14]; unsigned short nCcalls; };
+struct lua_State_008B5600 { char pad_0xad0[0x10]; void *l_G; char pad_0x14[0x2e - 0x14]; unsigned short nCcalls; };
 struct lua_Debug_008B5600 { int event; const char *name; const char *namewhat; const char *what; const char *source; int currentline; char rest[0x60 - 0x18]; };
 extern "C" {
 int lua_getstack_008B5600(lua_State_008B5600 *L, int level, lua_Debug_008B5600 *ar);
@@ -69,7 +69,7 @@ int lua_yield_008B5600(lua_State_008B5600 *L, int nresults);
 }
 typedef int (*lua_CFunction)(lua_State_008B5600 *L);
 
-struct sDbgCtx_008B5600 { char pad[0x49]; char flag; char pad2[2]; int line; };
+struct sDbgCtx_008B5600 { char pad_0xad[0x49]; char flag; char pad_0xad2[2]; int line; };
 
 // cSCLua_008B5600 slots (see LuaThreads.cpp)
 class cSCLua_008B5600 : public Fill<4>
@@ -508,7 +508,7 @@ void F8B28B0_008B5600(cRZString *s);   // 0x008B28B0 (cdecl)
 struct cDbgWinD3_008B5600 : W3_008B5600
 {
 	cIX4_008B5600 *f04;
-	char pad08[0x128 - 8];
+	char pad_0x8[0x128 - 8];
 	void *vt128;
 	cIMgrD3_008B5600 *mgr;             // 12c
 	cRZAutoRefCount<cIObj130_008B5600> src;   // 130
@@ -519,7 +519,7 @@ struct cDbgWinD3_008B5600 : W3_008B5600
 	cSub14c_008B5600 s14c;             // 14c
 	L22_008B5600 bps;                  // 150
 	int f154, f158, f15c;
-	bool b160, b161; char pad162[2];
+	bool b160, b161; char pad_0xad162[2];
 	int f164;
 
 	cFrameD3_008B5600 *fr() { return (cFrameD3_008B5600 *)&level; }

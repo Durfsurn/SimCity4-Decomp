@@ -4,13 +4,13 @@ struct G198Msg_00434670 {  virtual void d0(); virtual void d1(); virtual void d2
 G198X_00434670 *FUN_00602600();
 extern G198Msg_00434670 *DAT_00b43ccc;
 struct G198_00434670 {
-    char pad[8];
+    char pad_0xad[8];
     char s8[0x10];
-    char pad1[0x34 - 0x18];
+    char pad_0x18[0x34 - 0x18];
     int m34;
-    char pad2[0x48 - 0x38];
+    char pad_0x38[0x48 - 0x38];
     unsigned m48;
-    char pad3[0x120 - 0x4c];
+    char pad_0x4c[0x120 - 0x4c];
     G198U_00434670 *m120;
     G198U_00434670 *m124;
     void FUN_00431f70();

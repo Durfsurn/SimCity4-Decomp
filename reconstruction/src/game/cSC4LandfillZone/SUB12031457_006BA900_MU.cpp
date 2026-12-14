@@ -32,7 +32,7 @@ struct Entry6BA_006BA900 {
     long a0;
     unsigned long id4, id8;
     char bc, bd;
-    char pade[6];
+    char pad_0xade[6];
     unsigned long v14, v18;
     long pad1c;
 };
@@ -41,15 +41,15 @@ void __cdecl WriteRef_5d99a0_006BA900(cIGZOStream_006BA900 &s, void *p);
 class cSC4FloraSimulator6BA_006BA900 {
 public:
     void *vt0;
-    char pad4[8];
+    char pad_0xad4[8];
     BitGrid6BA_006BA900 *grid;
     unsigned long v10;
     unsigned long v14;
     unsigned long v18;
     Entry6BA_006BA900 *ebegin, *eend;
-    char pad24[5];
+    char pad_0xad24[5];
     bool b29;
-    char pad2a[0x44 - 0x2a];
+    char pad_0x2a[0x44 - 0x2a];
     void *ref44;
     bool Write(cIGZOStream_006BA900 &s);
 };

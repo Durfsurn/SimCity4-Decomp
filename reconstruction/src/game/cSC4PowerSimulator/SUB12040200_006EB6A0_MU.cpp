@@ -18,21 +18,21 @@ struct OStream_006EB6A0 {
 struct Ser_6EB6A0_006EB6A0;
 bool __cdecl WriteObj_6EB6A0_006EB6A0(OStream_006EB6A0 *s, Ser_6EB6A0_006EB6A0 *o);
 struct Ser_6EB6A0_006EB6A0 {
-    char p0[0x18]; Ser_6EB6A0_006EB6A0 *m18; char p1c[0x14]; unsigned m30, m34, m38; char p3c[0xc];
+    char pad_u1[0x18]; Ser_6EB6A0_006EB6A0 *m18; char pad_0x1c[0x14]; unsigned m30, m34, m38; char pad_0x3c[0xc];
     unsigned m48, m4c, m50, m54, m58, m5c, m60, m64, m68, m6c, m70, m74;
     Ser_6EB6A0_006EB6A0 *m78;
     std::vector<std::vector<unsigned short> > grid;
     unsigned m88[12][10];
     unsigned m268[10];
     std::list<std::pair<int, Ser_6EB6A0_006EB6A0 *> > m290;
-    Ser_6EB6A0_006EB6A0 **m294; char p298[0x2b0 - 0x298];
-    unsigned m2b0, m2b4; char p2b8[4];
+    Ser_6EB6A0_006EB6A0 **m294; char pad_0x298[0x2b0 - 0x298];
+    unsigned m2b0, m2b4; char pad_0x2b8[4];
     int *m2bc, *m2c0; unsigned m2c4; int *m2c8, *m2cc;
-    unsigned char m2d0; char p2d1[3];
+    unsigned char m2d0; char pad_0x2d1[3];
     unsigned m2d4;
     unsigned m2d8[10];
-    char p300[0x28];
-    unsigned char m328; char p329[3]; unsigned m32c; unsigned char m330, m331; char p332[0x12]; int m344;
+    char pad_0x300[0x28];
+    unsigned char m328; char pad_0x329[3]; unsigned m32c; unsigned char m330, m331; char pad_0x332[0x12]; int m344;
     bool Write(OStream_006EB6A0 *s);
 };
 #pragma code_seg(".text$006EB6A0")

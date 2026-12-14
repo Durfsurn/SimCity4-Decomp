@@ -12,7 +12,7 @@ struct cSTEOverlayManager_VT_007382E0 {        // vtable 00ab39b8, 6 slots (Open
 void FUN_0090cf63_007382E0(void *);
 struct G189N_007382E0_007382E0 { G189N_007382E0_007382E0 *next; int key; };
 struct G189S_007382E0_007382E0 {
-    char pad[0xe4]; int shift; int w; long pad2; G189N_007382E0_007382E0 **tab;
+    char pad_0xad[0xe4]; int shift; int w; long pad2; G189N_007382E0_007382E0 **tab;
     void F(int id, int *r);
 };
 #pragma code_seg(".text$007382E0")

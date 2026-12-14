@@ -1,6 +1,6 @@
 typedef unsigned short ushort;
 struct gm299Vec_00802D20 { void Free_614380(void *p, int n); };
-struct gm299Obj_00802D20 { char p0[8]; char *b; char p1[4]; char *e; char p2[0x18]; ushort rc; };
+struct gm299Obj_00802D20 { char pad_u1[8]; char *b; char pad_u2[4]; char *e; char pad_u3[0x18]; ushort rc; };
 void __cdecl gm299Del_800EC0(void *p, int n);
 #pragma code_seg(".text$00802D20")
 gm299Obj_00802D20 **gm299X_00802D20(gm299Obj_00802D20 **first, gm299Obj_00802D20 **end, gm299Obj_00802D20 **d)

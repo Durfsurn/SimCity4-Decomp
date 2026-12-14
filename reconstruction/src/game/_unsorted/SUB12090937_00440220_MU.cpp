@@ -36,14 +36,14 @@ extern cIMgr_00440220 *gMgr_00440220;   // 0x00B43D5C
 struct cModeCtl_00440220
 {
     bool End();
-    char pad[0x9c];
+    char pad_0xad[0x9c];
     bool active;                  // +0x9c
-    char pad9d[3];
+    char pad_0xad9d[3];
     int kind;                     // +0xa0
-    char padA4[0xc4 - 0xa4];
+    char pad_0xa4[0xc4 - 0xa4];
     unsigned char savedMode;      // +0xc4
     unsigned char mode;           // +0xc5
-    char padC6[0xdc - 0xc6];
+    char pad_0xc6[0xdc - 0xc6];
     cIView_00440220 *view;                 // +0xdc
 };
 

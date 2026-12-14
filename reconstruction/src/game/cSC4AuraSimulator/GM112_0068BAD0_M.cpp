@@ -8,7 +8,7 @@ struct G112_0068BAD0 {
     virtual void v5();
     virtual void v6();
     virtual void Add(float a, float b, float c, float d);
-    char pad[0x118 - 4];
+    char pad_0x4[0x118 - 4];
     float x118[4];
     float x128[4];
     void AddTransient(float a, float b, int e);

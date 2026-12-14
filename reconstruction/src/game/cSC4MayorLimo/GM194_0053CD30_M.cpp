@@ -75,9 +75,9 @@ struct G194B_0053CD30 {
 extern G194A_0053CD30 *DAT_00b43d64;
 extern G194E_0053CD30 *DAT_00b43dc4;
 extern G194B_0053CD30 *DAT_00b43d60;
-struct G194P_0053CD30 { char pad[0x98]; float f98; char pad2[0x20c - 0x9c]; char b20c; };
+struct G194P_0053CD30 { char pad_0xad[0x98]; float f98; char pad_0x9c[0x20c - 0x9c]; char b20c; };
 struct G194_0053CD30 {
-    char pad[0x40]; int f40; int f44; int f48;
+    char pad_0xad[0x40]; int f40; int f44; int f48;
     bool Base_0055C600(G194P_0053CD30 *p, int x);
     void Sub_0050D870();
     bool M(G194P_0053CD30 *p, int x);

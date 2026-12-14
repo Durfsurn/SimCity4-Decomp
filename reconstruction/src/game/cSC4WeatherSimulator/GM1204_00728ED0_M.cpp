@@ -8,13 +8,13 @@ struct I1_00728ED0 { virtual void a1(); };
 struct I2_00728ED0 { virtual void a2(); };
 struct I3_00728ED0 { virtual void a3(); };
 struct C_00728ED0 : I0_00728ED0, I1_00728ED0, I2_00728ED0, I3_00728ED0 {
-    char pad10[0x74 - 0x10];
+    char pad_0x10[0x74 - 0x10];
     A_00728ED0 m74;
     B_00728ED0 m80;
     V_00728ED0 m8c;
-    char pad90[0xb0 - 0x90];
+    char pad_0x90[0xb0 - 0x90];
     V_00728ED0 mb0;
-    char padb4[0xdc - 0xb4];
+    char pad_0xb4[0xdc - 0xb4];
     A_00728ED0 mdc;
     A_00728ED0 me8;
     ~C_00728ED0();

@@ -120,10 +120,10 @@ struct cSC4PylonOccupant_00aa5150_VT_005F2830 {        // vtable 00aa5150, 21 sl
 #define VP(a,b) VP_(a,b)
 #define V1 virtual void VP(vslot,__COUNTER__)();
 #define V4 V1 V1 V1 V1
-struct C3_005F2830 { char p[0x39c]; char m39c; };
-struct C38_005F2830 { char p[0xc]; C3_005F2830 *m0c; };
+struct C3_005F2830 { char pad_u1[0x39c]; char m39c; };
+struct C38_005F2830 { char pad_u2[0xc]; C3_005F2830 *m0c; };
 struct Ctx_005F2830 {
-    char p0[4]; int m4; char p1[0x30]; C38_005F2830 *m38;
+    char pad_u3[4]; int m4; char pad_u4[0x30]; C38_005F2830 *m38;
     void FUN_007d3400(void *);
     void FUN_007d4420(int);
     void FUN_007d2a20(float);

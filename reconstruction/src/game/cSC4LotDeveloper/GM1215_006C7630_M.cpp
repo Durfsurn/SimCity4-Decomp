@@ -96,7 +96,7 @@ void __cdecl FUN_0090cf63(void *p);
 struct G363S {
 	D8(a) D8(b) virtual void c0();
 	virtual float Q(float *o, int x, int y);
-	char pad[0x24 - 4];
+	char pad_0x4[0x24 - 4];
 	G363Svc *svc;
 	float F(G363U *x);
 };

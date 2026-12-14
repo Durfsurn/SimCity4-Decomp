@@ -3,7 +3,7 @@
 struct FV { float *b, *e, *c; void Erase(float *, float *); void Ins(float *, float *, float *, unsigned, unsigned); };
 struct VU { unsigned *first, *last; };
 struct Src { char *base; };
-struct Obj { char p0[0x370]; FV v; char p1[0x3b4 - 0x37c]; float f3b4; };
+struct Obj { char pad_u1[0x370]; FV v; char pad_0x37c[0x3b4 - 0x37c]; float f3b4; };
 extern VU DAT_00b22d2c;
 extern char DAT_00aa0228[], DAT_00aa000c[], DAT_00b024f4[];
 int __cdecl FUN_0067a660(VU *, Src *, int);

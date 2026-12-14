@@ -17,7 +17,7 @@ struct G0c_004F05D0 { V16 V16 V4 V4 V4 virtual void fb0(void *fn, void *ctx, int
 extern G0c_004F05D0 *DAT_00b43d0c_004F05D0; extern float DAT_00b21a1c_004F05D0;
 void FUN_004f04d0_004F05D0();
 struct ARC_004F05D0 { Win *p; ARC_004F05D0() : p(0) {} Win **Addr(); };
-struct C4f_004F05D0 { char p0[8]; B8_004F05D0 b8; char pc[0x20 - 0xc]; M20_004F05D0 *m20; bool Handle(Msg_004F05D0 *m); };
+struct C4f_004F05D0 { char pad_u1[8]; B8_004F05D0 b8; char pad_0xc[0x20 - 0xc]; M20_004F05D0 *m20; bool Handle(Msg_004F05D0 *m); };
 #pragma code_seg(".text$004F05D0")
 bool C4f_004F05D0::Handle(Msg_004F05D0 *m)
 {

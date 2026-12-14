@@ -5,7 +5,7 @@
 #define V1 virtual void VP(vslot,__COUNTER__)();
 #define V4 V1 V1 V1 V1
 struct Rec_005A0120 {
-    std::string name; int x0c; unsigned flags; char pad14[0x3a]; short w4e; short w50; char pad52[0x12]; short w64; char pad66[6];
+    std::string name; int x0c; unsigned flags; char pad_0xad14[0x3a]; short w4e; short w50; char pad_0xad52[0x12]; short w64; char pad_0xad66[6];
     Rec_005A0120();
     Rec_005A0120(const Rec_005A0120&);
 };
@@ -17,8 +17,8 @@ extern char g_b024f4_005A0120[];
 struct IDefs_005A0120 { V4 V4 virtual bool Has(const char* name, int f); };
 struct Ctx430_005A0120 { virtual void f0_005A0120(); };
 struct Block430_005A0120 : Ctx430_005A0120, std::string {};
-struct PParser_005A0120 { char pad[0x90]; IDefs_005A0120* defs; char pad94[0x39c]; Block430_005A0120 block; char pad440[0xc];
-  std::vector<Rec_005A0120> recs; char pad458[0x48]; short w4a0; char pad4a2[0xa]; char flag4ac;
+struct PParser_005A0120 { char pad[0x90]; IDefs_005A0120* defs; char pad_0xad94[0x39c]; Block430_005A0120 block; char pad_0xad440[0xc];
+  std::vector<Rec_005A0120> recs; char pad_0xad458[0x48]; short w4a0; char pad_0xad4a2[0xa]; char flag4ac;
   void ParseDescRecOptions(Args_005A0120* a, Rec_005A0120* r); };
 struct ParseError_005A0120 { char d[0x1c]; };
 void __cdecl MakeParseError_005A0120(ParseError_005A0120* self, const char* fmt, ...);

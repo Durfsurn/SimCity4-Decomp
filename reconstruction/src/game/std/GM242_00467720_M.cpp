@@ -1,4 +1,4 @@
-struct Obj00467720_00467720 { virtual void d0(); virtual void AddRef(); };
+struct Obj00467720_00467720 { virtual void vfn_0x0(); virtual void AddRef(); };
 struct V00467720_00467720 { Obj00467720_00467720* p; };
 struct N00467720_00467720 { int color; N00467720_00467720* parent; N00467720_00467720* left; N00467720_00467720* right; V00467720_00467720 val; };
 void* __cdecl G242_Alloc_0090CF54(unsigned n);

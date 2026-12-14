@@ -6,7 +6,7 @@
 struct Occ_004B3580_004B3580 { V1 V1 virtual void Release(); };
 typedef std::hash_map<unsigned long, std::vector<Occ_004B3580_004B3580 *> > Map_004B3580_004B3580;
 struct Mgr_004B3580_004B3580 {
-    char p0[0xa70];
+    char pad_u1[0xa70];
     Map_004B3580_004B3580 map;
     void ReleaseAll();
 };

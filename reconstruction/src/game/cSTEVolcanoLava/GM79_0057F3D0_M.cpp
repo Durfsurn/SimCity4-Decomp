@@ -1,7 +1,7 @@
 struct Lv79_0057F3D0 { void Start(float a, float b, float c, int d); };
 extern char DAT_00b22bb9;
 extern unsigned DAT_00b0a200;
-struct Lava79_0057F3D0 { char p[0x10]; int f10, f14; char p2[0x28]; char f40; char p3[0xb]; Lv79_0057F3D0 *f4c; int f50; void Flow(); };
+struct Lava79_0057F3D0 { char pad_u1[0x10]; int f10, f14; char pad_u2[0x28]; char f40; char pad_u3[0xb]; Lv79_0057F3D0 *f4c; int f50; void Flow(); };
 #pragma code_seg(".text$0057F3D0")
 void Lava79_0057F3D0::Flow()
 {

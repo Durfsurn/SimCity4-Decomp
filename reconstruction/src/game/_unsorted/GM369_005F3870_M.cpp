@@ -1,7 +1,7 @@
 struct Pl369k_005F3870 { virtual void v0(); virtual void Free(void *p); };
 extern Pl369k_005F3870 *DAT_00b62674[];
 extern "C" void __cdecl free(void *);
-struct En369k_005F3870 { char *p; char pad[12]; };
+struct En369k_005F3870 { char *p; char pad_0xad[12]; };
 #pragma code_seg(".text$005F3870")
 void __cdecl G369_5F3870(En369k_005F3870 *f, En369k_005F3870 *l)
 {

@@ -1,6 +1,6 @@
 struct G123_Lua_004B7D70 { virtual void v0(); virtual void AddRef(); virtual void Release(); };
 struct G123_Reg_004B7D70 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     G123_Lua_004B7D70 *lua;
     void Before_004B72C0();
     bool After_004B7720();

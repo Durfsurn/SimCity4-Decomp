@@ -15,23 +15,23 @@ struct XformL_0075EF10 {
     }
 };
 struct EffL_0075EF10 {
-    virtual void s0_0075EF10(); virtual void s1(); virtual void s2(); virtual void Release(int);
-    virtual void s4_0075EF10(); virtual void s5_0075EF10(); virtual void s6_0075EF10(); virtual void s7_0075EF10();
-    virtual void SetXform(XformL_0075EF10*); virtual void s9_0075EF10(); virtual void SetParam(unsigned, int);
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void Release(int);
+    virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c();
+    virtual void SetXform(XformL_0075EF10*); virtual void vfn_0x24(); virtual void SetParam(unsigned, int);
 };
 struct EffMgrL_0075EF10 {
-    virtual void s0_0075EF10(); virtual void s1(); virtual void s2(); virtual void s3_0075EF10();
-    virtual void s4_0075EF10(); virtual void s5_0075EF10(); virtual void s6_0075EF10(); virtual bool Create(const char*, EffL_0075EF10**);
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
+    virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual bool Create(const char*, EffL_0075EF10**);
 };
 struct TerrL_0075EF10 {
-    virtual void s0_0075EF10(); virtual void s1(); virtual void s2(); virtual void s3_0075EF10();
-    virtual void s4_0075EF10(); virtual void s5_0075EF10(); virtual void s6_0075EF10(); virtual void s7_0075EF10();
-    virtual void s8_0075EF10(); virtual void s9_0075EF10(); virtual void s10_0075EF10(); virtual void s11_0075EF10();
-    virtual void s12_0075EF10(); virtual void s13_0075EF10(); virtual void s14_0075EF10(); virtual void s15_0075EF10();
-    virtual void s16_0075EF10(); virtual void s17_0075EF10(); virtual void s18_0075EF10(); virtual void s19_0075EF10();
-    virtual void s20_0075EF10(); virtual void s21_0075EF10(); virtual void s22_0075EF10(); virtual void s23_0075EF10();
-    virtual void s24_0075EF10(); virtual void s25_0075EF10(); virtual void s26_0075EF10(); virtual void s27_0075EF10();
-    virtual void s28_0075EF10(); virtual void s29_0075EF10(); virtual void s30_0075EF10(); virtual float Height(int);
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
+    virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c();
+    virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c();
+    virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c();
+    virtual void vfn_0x40(); virtual void vfn_0x44(); virtual void vfn_0x48(); virtual void vfn_0x4c();
+    virtual void vfn_0x50(); virtual void vfn_0x54(); virtual void vfn_0x58(); virtual void vfn_0x5c();
+    virtual void vfn_0x60(); virtual void vfn_0x64(); virtual void vfn_0x68(); virtual void vfn_0x6c();
+    virtual void vfn_0x70(); virtual void vfn_0x74(); virtual void vfn_0x78(); virtual float Height(int);
 };
 struct InfoL_0075EF10 { int idx; EffL_0075EF10* inst; };
 struct MapL_0075EF10 {
@@ -40,9 +40,9 @@ struct MapL_0075EF10 {
     InfoL_0075EF10& operator[](const unsigned long&);
 };
 struct Lava_0075EF10 {
-    char p0[0x14]; TerrL_0075EF10* m14; EffMgrL_0075EF10* m18; float m1c;
-    char p1[8]; int m28; int p2; int m30, m34, m38;
-    char p3[0x118 - 0x3c]; MapL_0075EF10 map;
+    char pad_u1[0x14]; TerrL_0075EF10* m14; EffMgrL_0075EF10* m18; float m1c;
+    char pad_u2[8]; int m28; int p2; int m30, m34, m38;
+    char pad_0x3c[0x118 - 0x3c]; MapL_0075EF10 map;
     void F(int x, int z);
 };
 #pragma code_seg(".text$0075EF10")

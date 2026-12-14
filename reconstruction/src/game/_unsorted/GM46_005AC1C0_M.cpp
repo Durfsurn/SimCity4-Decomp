@@ -4,7 +4,7 @@ struct G46S_005AC1C0_Obj {
   virtual void Release();
 };
 struct G46S_005AC1C0 {
-  char pad[0x278];
+  char pad_0xad[0x278];
   G46S_005AC1C0_Obj *p;
   void Set(G46S_005AC1C0_Obj *n);
 };

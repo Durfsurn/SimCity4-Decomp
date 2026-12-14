@@ -382,7 +382,7 @@ struct G318O { virtual void v0(); virtual void AddRef(); virtual void Rel();
  virtual void p41();virtual void p42();virtual void p43();virtual void p44();virtual void p45();virtual void p46();virtual void p47();
  virtual void p48();virtual void p49();virtual void p50();virtual void p51();virtual void p52();virtual void p53();virtual void p54();
  virtual void p55();virtual void p56();virtual void p57();virtual void p58();virtual void p59();virtual void B(int a);};
-struct G318T { char pad[0x1c]; char sub[4]; void F(G318O *o); };
+struct G318T { char pad_0xad[0x1c]; char sub[4]; void F(G318O *o); };
 struct G318S { void Sub(G318O **p); };
 #pragma code_seg(".text$006C08B0")
 void G318T::F(G318O *o)

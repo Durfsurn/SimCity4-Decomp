@@ -6,7 +6,7 @@ extern const float DAT_00b0a18c_00567FD0;
 struct V3_7fd0_00567FD0 { float x, y, z; V3_7fd0_00567FD0() {} V3_7fd0_00567FD0(float a, float b, float c) : x(a), y(b), z(c) {} V3_7fd0_00567FD0 operator*(float s) const { return V3_7fd0_00567FD0(x*s, y*s, z*s); } };
 __forceinline float Dot7fd0_00567FD0(const V3_7fd0_00567FD0& a, const V3_7fd0_00567FD0& b) { return a.z * b.z + a.y * b.y + a.x * b.x; }
 struct W_7fd0_00567FD0 {
-    char p0[0x30c]; V3_7fd0_00567FD0 dir;
+    char pad_u1[0x30c]; V3_7fd0_00567FD0 dir;
     int F();
 };
 #pragma code_seg(".text$00567FD0")

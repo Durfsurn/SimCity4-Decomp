@@ -5,9 +5,9 @@ struct B2_0057FAF0 { virtual void f2(); };
 struct M_0057FAF0 { int c, a, b; M_0057FAF0() : c(0), a(-1), b(-1) {} };
 struct S_0057FAF0 : I0_0057FAF0, B1_0057FAF0, B2_0057FAF0 {
     M_0057FAF0 m; int v18, v1c;
-    char b20; char pad21[3];
+    char b20; char pad_0xad21[3];
     int f24, f28, f2c, f30, f34, f38, f3c;
-    char b40, b41, b42, b43, b44; char pad45[7];
+    char b40, b41, b42, b43, b44; char pad_0xad45[7];
     int f4c;
     S_0057FAF0();
     virtual void f0(); virtual void f1(); virtual void f2();

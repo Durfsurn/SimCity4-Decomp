@@ -17,7 +17,7 @@ struct DCq_007C2400 {
 struct Vtxq_007C2400 { float x, y, z, u, v; };
 struct Objq_007C2400 {
     V16 V4 V4 V1 virtual void f25_007C2400();
-    char pad[0x118 - 4 * 0 - 0];
+    char pad_0xad[0x118 - 4 * 0 - 0];
     DCq_007C2400* dc;
     void Draw(int *rc, int tex, float z, int mask, int tflag);
 };

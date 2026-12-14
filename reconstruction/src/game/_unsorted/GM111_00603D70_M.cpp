@@ -1,7 +1,7 @@
 struct R111_00603D70 { int a, b; };
 struct M111_00603D70 { R111_00603D70 &At(unsigned *k); };
 struct S111_00603D70 {
-    char pad[0x10]; M111_00603D70 m;
+    char pad_0xad[0x10]; M111_00603D70 m;
     bool Set(unsigned k, int a, int b);
 };
 #pragma code_seg(".text$00603D70")

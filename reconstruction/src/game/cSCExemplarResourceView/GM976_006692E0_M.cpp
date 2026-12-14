@@ -21,7 +21,7 @@ struct IX { V4 V4 V1 V1 V1 virtual IQ* Get(); };
 struct IEmb { V1 V1 V1 virtual IX* Get(); };
 struct ResView {
     V4 V1 V1 virtual IWinP* GetParentWin();
-    char p04[0xe4 - 4]; IEmb me4;
+    char pad_0x4[0xe4 - 4]; IEmb me4;
     bool editProperty(IProp* p);
 };
 #pragma code_seg(".text$006692E0")

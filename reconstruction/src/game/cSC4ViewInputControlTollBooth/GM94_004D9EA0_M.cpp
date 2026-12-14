@@ -1,6 +1,6 @@
 struct G94W_004D9EA0 { virtual void v0(); virtual void v1(); virtual void Release(); virtual void v3(); virtual void Op(int); };
 struct G94T_004D9EA0 {
-  void *vt; char on; char pad[0x27]; G94W_004D9EA0 *w;
+  void *vt; char on; char pad_0xad[0x27]; G94W_004D9EA0 *w;
   void Base_5FAFD0();
   bool Shutdown();
 };

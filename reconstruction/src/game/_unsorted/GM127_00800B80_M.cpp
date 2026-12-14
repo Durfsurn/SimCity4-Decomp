@@ -5,7 +5,7 @@ struct G127_S2_00800B80 { virtual void v0(); virtual void v4(); virtual void v8(
 struct G127_O_00800B80 {
     virtual bool Init(int a, void **out);
     G127_S2_00800B80 sec;
-    char pad[0x50 - 8];
+    char pad_0x8[0x50 - 8];
     bool flag;
     G127_O_00800B80 *Ctor_00800b20();
 };

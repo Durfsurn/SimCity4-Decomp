@@ -12,8 +12,8 @@ struct Pk_007DC200 {
 struct I_007DC200 { virtual void v0(); virtual void AddRef(); virtual void Rel(); };
 struct Obj_007DC200 { int vt0; int vt1; int p; int k; void Ctor(); };
 struct S_007DC200 {
-    char pad[0xc]; bool inited; bool flag; char pad2[2]; char pad3[0x3c - 0x10]; Pk_007DC200 st;
-    char pad4[0x4c - 0x3d]; I_007DC200 *f4c;
+    char pad_0xad[0xc]; bool inited; bool flag; char pad_0xad2[2]; char pad_0x10[0x3c - 0x10]; Pk_007DC200 st;
+    char pad_0x3d[0x4c - 0x3d]; I_007DC200 *f4c;
     bool Init();
 };
 #pragma code_seg(".text$007DC200")

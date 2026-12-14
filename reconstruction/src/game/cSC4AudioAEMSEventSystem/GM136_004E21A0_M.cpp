@@ -1,4 +1,4 @@
-struct G136I_004E21A0 { virtual void v0();  virtual void v1(); virtual void Release(); virtual void v3(); virtual void v4(); virtual bool V14(); };
+struct G136I_004E21A0 { virtual void vfn_0x0();  virtual void vfn_0x4(); virtual void Release(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual bool V14(); };
 bool __cdecl Sub_005F9670(int a, G136I_004E21A0** out, int z);
 struct G136C_004E21A0 {
     bool Sub_004E2120(G136I_004E21A0*);

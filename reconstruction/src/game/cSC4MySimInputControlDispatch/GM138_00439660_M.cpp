@@ -1,6 +1,6 @@
 struct G138O_00439660 { virtual void v0(); virtual void AddRef(); virtual void Release(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void S(int m); };
 struct G138_00439660 {
-	char pad[0x5c]; G138O_00439660 *h;
+	char pad_0xad[0x5c]; G138O_00439660 *h;
 	void SetHoverPylon(G138O_00439660 *n);
 };
 #pragma code_seg(".text$00439660")

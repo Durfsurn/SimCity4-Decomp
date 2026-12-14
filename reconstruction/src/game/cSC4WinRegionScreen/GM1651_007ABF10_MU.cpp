@@ -183,9 +183,9 @@ char FUN_005fd4f0_007ABF10(Props745_007ABF10 *, unsigned, void *);
 char FUN_005fd450_007ABF10(Props745_007ABF10 *, unsigned, void *);
 char FUN_005fd3c0_007ABF10(Props745_007ABF10 *, unsigned, void *);
 struct Region745_007ABF10 {
-    char pad[0xe0]; char *fe0; Clouds745_007ABF10 *fe4; char pad2[0x174 - 0xe8]; char *f174;
-    char pad3[0x198 - 0x178]; int f198; int f19c; char pad4; unsigned char f1a1; unsigned char f1a2;
-    char pad5[0x1b0 - 0x1a3]; int f1b0; int f1b4; char pad6[0x1ec - 0x1b8]; int f1ec; int f1f0;
+    char pad_0xad[0xe0]; char *fe0; Clouds745_007ABF10 *fe4; char pad_0xe8[0x174 - 0xe8]; char *f174;
+    char pad_0x178[0x198 - 0x178]; int f198; int f19c; char pad4; unsigned char f1a1; unsigned char f1a2;
+    char pad_0x1a3[0x1b0 - 0x1a3]; int f1b0; int f1b4; char pad_0x1b8[0x1ec - 0x1b8]; int f1ec; int f1f0;
     void F();
 };
 #pragma code_seg(".text$007ABF10")

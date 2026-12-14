@@ -3,7 +3,7 @@ struct G78N_0049A000 { int a, b; struct G78M_0049A000 *m; };
 struct G78M_0049A000 { int a, b, c, d; G78V_0049A000 *v; };
 struct G78W_0049A000 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void V5(int); };
 struct G78_0049A000 {
-	char pad[0x130]; G78W_0049A000 *w; char pad2[0x14]; G78N_0049A000 *n; int cnt;
+	char pad_0xad[0x130]; G78W_0049A000 *w; char pad_0xad2[0x14]; G78N_0049A000 *n; int cnt;
 	void Run();
 };
 #pragma code_seg(".text$0049A000")

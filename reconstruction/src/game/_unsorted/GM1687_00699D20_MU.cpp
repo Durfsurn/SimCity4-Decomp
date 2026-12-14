@@ -9,7 +9,7 @@ extern NB_699_00699D20** DAT_00b4854c_00699D20;
 extern NB_699_00699D20** DAT_00b48550_00699D20;
 struct Pair_699_00699D20 { void* n; void* t; char ok; };
 struct HS_699_00699D20 {
-    char pad[0x10]; int cnt;
+    char pad_0xad[0x10]; int cnt;
     short resize(unsigned);
     Pair_699_00699D20 ins_00699D20(const unsigned&);
     __forceinline Pair_699_00699D20 insert(const unsigned& v) { resize(cnt + 1); return ins_00699D20(v); }

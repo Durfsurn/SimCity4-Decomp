@@ -7,7 +7,7 @@ extern G_6AA610_006AA610 *DAT_00b43d64;
 extern int DAT_00b49030;
 struct Sub_6AA610_006AA610 { void *head; void *Find_6a9d10(int *key); };
 struct T_6AA610_006AA610 {
-    char p[0x58]; Sub_6AA610_006AA610 sub;
+    char pad_u1[0x58]; Sub_6AA610_006AA610 sub;
     int *F(int a, int b);
 };
 #pragma code_seg(".text$006AA610")

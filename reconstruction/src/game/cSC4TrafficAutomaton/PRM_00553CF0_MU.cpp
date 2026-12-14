@@ -93,13 +93,13 @@ struct Nm553_00553CF0 { V4 V1 virtual const char* Name(); };
 struct Auto553_00553CF0
 {
     V64 V64 V16 V4 V4 V1 virtual unsigned char Layer_00553CF0();
-    char p4[0x1e0];
+    char pad_u1[0x1e0];
     int m1e4;
-    char p1e8[0x1f4 - 0x1e8];
+    char pad_0x1e8[0x1f4 - 0x1e8];
     unsigned char b1f4, b1f5;
-    char p1f6[0x22c - 0x1f6];
+    char pad_0x1f6[0x22c - 0x1f6];
     unsigned char* r22c;
-    char p230[0x23c - 0x230];
+    char pad_0x230[0x23c - 0x230];
     unsigned char* r23c;
     bool HasRoute_00553CF0() { return r23c != r22c; }
     Nm553_00553CF0* FUN_0050f0a0_00553CF0();

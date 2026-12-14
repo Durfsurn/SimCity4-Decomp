@@ -28,11 +28,11 @@ struct Ref_005BE430_005BE430 {
 struct Dd_005BE430 { char p[0x10]; int v; };
 extern I *DAT_00b43cb8_005BE430;
 struct C5_005BE430 {
-  char p0[0xc];
+  char pad_u1[0xc];
   Dd_005BE430 *d;
-  char p1[0xc];
+  char pad_u2[0xc];
   char f1c;
-  char p2[3];
+  char pad_u3[3];
   C5_005BE430 *f20;
   int f24;
   int f28;

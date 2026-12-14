@@ -4,8 +4,8 @@ bool FUN_005fd450(void *h, unsigned id, int *out);
 void FUN_005fe330(void *h, unsigned id, int v);
 struct G220_P_006EBC10 {
     char pad[0x38];
-    int idx; int cnt; char pad2[0x90 - 0x40]; int tot[1];
-    char pad3[0x298 - 0x94]; G220_N_006EBC10 *head;
+    int idx; int cnt; char pad_0x40[0x90 - 0x40]; int tot[1];
+    char pad_0x94[0x298 - 0x94]; G220_N_006EBC10 *head;
     int Cur(G220_Oc_006EBC10 *o);
     void F(unsigned a, unsigned b);
 };

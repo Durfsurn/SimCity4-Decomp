@@ -1,8 +1,8 @@
 struct G71_K_004F5860 { int id; };
 struct G71_N2_004F5860 { G71_N2_004F5860 *next; int pv; G71_K_004F5860 *k; };
-struct G71_E_004F5860 { char pad[0x24]; G71_N2_004F5860 *l; };
+struct G71_E_004F5860 { char pad_0xad[0x24]; G71_N2_004F5860 *l; };
 struct G71_N1_004F5860 { G71_N1_004F5860 *next; int pv; G71_E_004F5860 *e; };
-struct G71_O_004F5860 { char pad[0x1c]; G71_N1_004F5860 *l; };
+struct G71_O_004F5860 { char pad_0xad[0x1c]; G71_N1_004F5860 *l; };
 #pragma code_seg(".text$004F5860")
 bool __stdcall G71_004F5860(G71_O_004F5860 *o, int id)
 {

@@ -2,7 +2,7 @@ struct G71_I_007E6270 { virtual void d0(); virtual void d1(); virtual void d2();
 struct G71_P_007E6270 { virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void d6(); virtual void d7(); virtual void d8(); virtual void d9(); virtual void V(); };
 struct G71_S_007E6270 { void M_89058F(); };
 struct G71_007E6270 {
-	char pad[0xf4]; G71_I_007E6270 *a; char pad2[0x154-0xf8]; G71_P_007E6270 *p; char pad3[0x160-0x158]; G71_S_007E6270 s; char pad4[0x178-0x160-1]; bool f;
+	char pad_0xad[0xf4]; G71_I_007E6270 *a; char pad_0xf8[0x154-0xf8]; G71_P_007E6270 *p; char pad_0x158[0x160-0x158]; G71_S_007E6270 s; char pad_0xad4[0x178-0x160-1]; bool f;
 	bool Rot();
 };
 #pragma code_seg(".text$007E6270")

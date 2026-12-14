@@ -1,7 +1,7 @@
 struct G118F_004E2490_004E2490 {
-    virtual void v0_004E2490(); virtual void v1_004E2490(); virtual void v2_004E2490(); virtual void v3(); virtual void v4(); virtual void v5_004E2490(); virtual void v6_004E2490();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18();
     virtual unsigned Size();
-    virtual void v8_004E2490(); virtual void v9_004E2490(); virtual void v10_004E2490(); virtual void v11_004E2490(); virtual void v12_004E2490(); virtual void v13_004E2490();
+    virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34();
     virtual bool Read(void *buf, unsigned n);
 };
 struct G118V_004E2490_004E2490 {
@@ -10,7 +10,7 @@ struct G118V_004E2490_004E2490 {
     unsigned char &operator[](unsigned i) { return b[i]; }
 };
 struct G118C_004E2490_004E2490 {
-    char pad[8];
+    char pad_0xad[8];
     G118V_004E2490_004E2490 v;
     bool Load(G118F_004E2490_004E2490 *f);
 };

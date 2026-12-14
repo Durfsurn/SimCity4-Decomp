@@ -9,7 +9,7 @@ struct Timer62_007F6200 { char d[0x10]; unsigned GetElapsedTime(); void Restart(
 struct Cam62_007F6200 { bool ScrollByViewportAngle(int, float); };
 struct V3D62_007F6200 { void UpdateCostIndicator(float); void DoScrollEnd(); bool DoTemporarySimHiddenPause(); void DoTemporarySimHiddenResume(); };
 struct Src62_007F6200 { V4 V4 V1 virtual int vf9(); };
-struct Tgt62_007F6200 { char p[0x1c]; int m1c; };
+struct Tgt62_007F6200 { char pad_u1[0x1c]; int m1c; };
 struct Ren62_007F6200 { V4 V4 V1 V1 virtual Tgt62_007F6200* vf10(); V4 V4 V1 V1 virtual void vf21(); };
 struct Obj62_007F6200 { V1 virtual void AddRef(); virtual void Release(); };
 struct LN62_007F6200 { LN62_007F6200* next; LN62_007F6200* prev; Obj62_007F6200* val; };
@@ -20,10 +20,10 @@ bool SC4GetPopupModalDialogsEnabled_007F6200();
 void __cdecl Free62_007F6200(void*);
 inline const double& Min62_007F6200(const double& a, const double& b) { return b < a ? b : a; }
 struct cSC4View3DWinTimer_007F6200 {
-    char p0[0xd9]; bool md9; char pda[2]; Src62_007F6200* mdc; char pe0[4]; Cam62_007F6200* me4; Ren62_007F6200* me8; char pec[4];
-    float mf0; Timer62_007F6200 mf4; char p104[0x3c]; LN62_007F6200* m140; char p144[0xc]; bool m150; char p151[3];
-    Timer62_007F6200 m154; char p164[8]; bool m16c; char p16d[3]; unsigned m170; char p174[0x1a8];
-    int m31c; float m320; bool m324; char p325[8]; char m32d; char p32e[2]; float m330;
+    char pad_u2[0xd9]; bool md9; char pad_0xda[2]; Src62_007F6200* mdc; char pad_0xe0[4]; Cam62_007F6200* me4; Ren62_007F6200* me8; char pad_0xec[4];
+    float mf0; Timer62_007F6200 mf4; char pad_0x104[0x3c]; LN62_007F6200* m140; char pad_0x144[0xc]; bool m150; char pad_0x151[3];
+    Timer62_007F6200 m154; char pad_0x164[8]; bool m16c; char pad_0x16d[3]; unsigned m170; char pad_0x174[0x1a8];
+    int m31c; float m320; bool m324; char pad_0x325[8]; char m32d; char pad_0x32e[2]; float m330;
     bool DoTimer();
 };
 #pragma code_seg(".text$007F6200")

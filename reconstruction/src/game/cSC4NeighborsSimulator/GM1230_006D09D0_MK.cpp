@@ -368,7 +368,7 @@ struct A6d0 { virtual void a(); };
 struct B6d0 { virtual void b(); };
 struct C6d0 { virtual void c(); };
 struct X6d0 : A6d0, B6d0, C6d0 {
-    char pad[0x10]; L411f80 l1c; L421760 l20; L5650a0 l24; Ref6d0 r28; Buf6d0 b2c;
+    char pad_0xad[0x10]; L411f80 l1c; L421760 l20; L5650a0 l24; Ref6d0 r28; Buf6d0 b2c;
     ~X6d0() {}
     virtual void a(); virtual void b(); virtual void c();
     X6d0 *DD(unsigned char f);

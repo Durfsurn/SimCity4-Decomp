@@ -1,10 +1,10 @@
-struct G177_Cell_00446510 { char pad[0x10]; int flag; };
+struct G177_Cell_00446510 { char pad_0xad[0x10]; int flag; };
 struct G177_Row_00446510 { G177_Cell_00446510 *cells; int a, b; };
 struct G177_Rect_00446510 { int x0, y0, x1, y1; };
 struct G177_G_00446510 {
-    char pad[0x40];
+    char pad_0xad[0x40];
     G177_Row_00446510 *rows;
-    char pad2[0x50 - 0x44];
+    char pad_0x44[0x50 - 0x44];
     int enabled;
     void Fn_00446420(G177_Cell_00446510 *c, int x, int y);
     void Visit(G177_Rect_00446510 *r);

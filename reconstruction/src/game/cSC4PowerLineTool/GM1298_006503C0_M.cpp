@@ -7,7 +7,7 @@ class cSC4NetworkTool_03C0 : public IA_03C0, public IB_03C0
 {
 public:
     cSC4NetworkTool_03C0(int type);
-    char pad[0x368 - 8];
+    char pad_0x8[0x368 - 8];
 };
 template <class T> struct Z_03C0 { T v; Z_03C0() : v(0) {} };
 struct E12_03C0 { int a, b, c; };

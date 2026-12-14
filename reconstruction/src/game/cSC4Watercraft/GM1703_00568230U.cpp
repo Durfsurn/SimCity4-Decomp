@@ -17,9 +17,9 @@ struct V3_00568230 {
     void Normalize2_00568230() { *this = *this * (1.0f / Length()); }
     V3_00568230 Normalized_00568230() const { float inv = 1.0f / Length(); return V3_00568230(x * inv, y * inv, z * inv); }
 };
-struct Obj_00568230 { unsigned char cnt; unsigned char fl; char pad[0x26]; V3_00568230 pos; };
+struct Obj_00568230 { unsigned char cnt; unsigned char fl; char pad_0xad[0x26]; V3_00568230 pos; };
 struct G196W_00568230_00568230 {
-    char pad[0x2dc]; float spd; char p1[0x2f4-0x2e0]; V3_00568230 pos; char p2[0x30c-0x300]; V3_00568230 dir; char p4[0x354-0x318]; float k;
+    char pad_0xad[0x2dc]; float spd; char pad_0x2e0[0x2f4-0x2e0]; V3_00568230 pos; char pad_0x300[0x30c-0x300]; V3_00568230 dir; char pad_0x318[0x354-0x318]; float k;
     void Straight(float dt, Obj_00568230 *obj, V3_00568230 *out);
 };
 #pragma code_seg(".text$00568230")

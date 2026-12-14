@@ -1,7 +1,7 @@
 //@@block 00615BB0
 struct A614_00615BB0 { unsigned *cap; unsigned *m614970_00615BB0(unsigned n); void m614380(unsigned *p, unsigned n); };
 struct V615C40_00615BB0 { unsigned *first; unsigned *last; A614_00615BB0 a; unsigned *m615300_00615BB0(unsigned n, unsigned *f, unsigned *l); void Reserve(unsigned n); };
-struct Lk_00615BB0 { virtual void v0_00615BB0(); virtual void Lock(); virtual void Unlock(); };
+struct Lk_00615BB0 { virtual void vfn_0x0(); virtual void Lock(); virtual void Unlock(); };
 struct Al_00615BB0 { void *m5b9fc0(unsigned); };
 struct LkObj_00615BB0_00615BB0 { int vt; };
 extern LkObj_00615BB0_00615BB0 DAT_00b62698_00615BB0;

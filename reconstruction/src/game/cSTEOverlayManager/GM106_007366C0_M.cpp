@@ -4,9 +4,9 @@ struct G106C_007366C0 { char pad[8]; unsigned char b; char rest[0xb4 - 9]; };
 struct G106V_007366C0 {
 	char pad[0x98];
 	G106C_007366C0* c;
-	char pad2[0xac - 0x9c];
+	char pad_0x9c[0xac - 0x9c];
 	G106A_007366C0* a;
-	char pad3[0xc0 - 0xb0];
+	char pad_0xb0[0xc0 - 0xb0];
 	G106B_007366C0* b;
 	unsigned GetDrawState(int id);
 };

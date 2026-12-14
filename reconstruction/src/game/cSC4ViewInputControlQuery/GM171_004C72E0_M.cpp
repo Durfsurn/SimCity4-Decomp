@@ -1,4 +1,4 @@
-struct G171_O_004C72E0 { virtual void a0(); virtual void a1(); virtual void Rel(); virtual void a3(); virtual void a4(); virtual void a5(); virtual void a6();
+struct G171_O_004C72E0 { virtual void vfn_0x0(); virtual void a1(); virtual void Rel(); virtual void vfn_0xc(); virtual void a4(); virtual void vfn_0x14(); virtual void vfn_0x18();
   virtual void V1c(int a, int *x3, int *x2, int *x1); };
 struct G171_R_004C72E0 { virtual bool QI(unsigned id, void *out); };
 extern G171_R_004C72E0 *DAT_00b43d78;

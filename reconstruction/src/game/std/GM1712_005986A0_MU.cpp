@@ -10,7 +10,7 @@ extern char DAT_00a9fef0_005986A0[];
 extern char DAT_00b024f4_005986A0[];
 extern char DAT_00aa014c_005986A0[];
 void __declspec(noreturn) __stdcall G158F84f_005986A0_005986A0(void *, void *);
-struct G158Ctx_005986A0_005986A0 { char pad[0x3d8]; float lo; float hi; };
+struct G158Ctx_005986A0_005986A0 { char pad_0xad[0x3d8]; float lo; float hi; };
 struct G158Cmd_005986A0_005986A0 { void Parse(Args_005986A0_005986A0 *a, G158Ctx_005986A0_005986A0 *ctx); };
 #pragma code_seg(".text$005986A0")
 void G158Cmd_005986A0_005986A0::Parse(Args_005986A0_005986A0 *a, G158Ctx_005986A0_005986A0 *ctx)

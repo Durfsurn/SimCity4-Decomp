@@ -1,9 +1,9 @@
 //@@block 004FDCF0
 struct GPlane {
-    char p0[0x58]; float fx, fy, fz; char p64[0x1f0 - 0x64];
-    float c1f0, c1f4, c1f8, c1fc, c200, c204; char p208[0x234 - 0x208];
-    float vx, vy, vz; char p240[0x300 - 0x240];
-    float r300; char p304[4]; float r308, r30c; char p310[4]; float r314; char p318[0x328 - 0x318];
+    char pad_u1[0x58]; float fx, fy, fz; char pad_0x64[0x1f0 - 0x64];
+    float c1f0, c1f4, c1f8, c1fc, c200, c204; char pad_0x208[0x234 - 0x208];
+    float vx, vy, vz; char pad_0x240[0x300 - 0x240];
+    float r300; char pad_0x304[4]; float r308, r30c; char pad_0x310[4]; float r314; char pad_0x318[0x328 - 0x318];
     float r328, r32c;
     bool AI_Stop(float dt);
 };

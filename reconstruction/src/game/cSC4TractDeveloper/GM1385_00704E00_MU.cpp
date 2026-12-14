@@ -8,8 +8,8 @@ typedef unsigned short ushort;
 #define V16 V4 V4 V4 V4
 struct Key { uint a, b, c; };
 struct Dat_00704E00 { int x; int y; ushort w8; };
-struct Stats_00704E00 { char p0[8]; int n8; char p1[0x1c - 0xc]; int n1c, n20, n24; int p2; int n2c; int p3; int n34; char p4[0x6c - 0x38]; int n6c; };
-struct Ctx_00704E00 { char p[0x90]; Stats_00704E00* st; };
+struct Stats_00704E00 { char pad_u1[8]; int n8; char pad_0xc[0x1c - 0xc]; int n1c, n20, n24; int p2; int n2c; int p3; int n34; char pad_0x38[0x6c - 0x38]; int n6c; };
+struct Ctx_00704E00 { char pad_u2[0x90]; Stats_00704E00* st; };
 struct A1c_00704E00 { V4 V4 V4 V1 V1 virtual void s14(uint, Key*); V16 V4 V4 virtual Dat_00704E00* s39(uint); };
 struct M80_00704E00 { V4 V1 V1 V1 virtual int s7(); virtual int s8(); V16 virtual int s25(); };
 struct Prop_00704E00 { V1 V1 virtual void Release(); V4 virtual void* s7(); };
@@ -22,7 +22,7 @@ struct IVec_704E00_00704E00 { int* s; int* f; int* c;
     bool empty() { return begin() == end(); }
     int& operator[](unsigned n) { return *(begin() + n); } };
 struct Veh_00704E00 {
-    char p0[0x1c]; A1c_00704E00* m1c; char p1[0x80 - 0x20]; M80_00704E00* m80; char p2[0xfc - 0x84]; int mfc; int m100; char p3[0x118 - 0x104]; IVec_704E00_00704E00 m118; int m124; char p5[0x170 - 0x128]; Ctx_00704E00* m170;
+    char pad_u3[0x1c]; A1c_00704E00* m1c; char pad_0x20[0x80 - 0x20]; M80_00704E00* m80; char p2[0xfc - 0x84]; int mfc; int m100; char p3[0x118 - 0x104]; IVec_704E00_00704E00 m118; int m124; char pad_0x128[0x170 - 0x128]; Ctx_00704E00* m170;
     int FUN_00704e00(uint a1, uint a2);
 };
 #pragma code_seg(".text$00704E00")

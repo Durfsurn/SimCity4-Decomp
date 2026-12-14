@@ -33,7 +33,7 @@ struct R_50D_0050D490 {
 };
 typedef std::list<R_50D_0050D490, A50D_0050D490<R_50D_0050D490> > L50D_0050D490;
 struct C_50D_0050D490 {
-    char pad[0x188];
+    char pad_0xad[0x188];
     L50D_0050D490 l;
     void Add(IU_50D_0050D490 *p);
 };

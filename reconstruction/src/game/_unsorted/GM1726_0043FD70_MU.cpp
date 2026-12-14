@@ -4,9 +4,9 @@ template<> struct Fill<0> { virtual void f(Idx_0043FD70<0>); };
 struct C43_0043FD70 : Fill<16> {
     virtual void Draw_0043FD70(int, int, int, int);
     void F();
-    char pad[0x9c];
+    char pad_0xad[0x9c];
     int mode;      // a0
-    char pad2[0x10];
+    char pad_0xad2[0x10];
     int a, b, c, d; // b4..c0
 };
 #pragma code_seg(".text$0043FD70")

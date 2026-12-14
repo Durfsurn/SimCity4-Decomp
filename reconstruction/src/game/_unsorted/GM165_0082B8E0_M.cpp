@@ -1,9 +1,9 @@
 struct G165_P_0082B8E0 {
-    virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c();
     virtual void Every(int n);
 };
 struct G165_T_0082B8E0 {
-    char pad[0x24];
+    char pad_0xad[0x24];
     unsigned cnt;
     bool OnTick(unsigned a);
 };

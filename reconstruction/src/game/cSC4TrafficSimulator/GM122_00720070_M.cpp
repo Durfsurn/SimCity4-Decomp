@@ -1,6 +1,6 @@
 struct G122N_00720070 { G122N_00720070 *next; unsigned short key; };
 struct G122_00720070 {
-	char pad[0x7d0];
+	char pad_0xad[0x7d0];
 	struct Vec_00720070 { G122N_00720070 **bb, **be; unsigned size() const { return be - bb; } G122N_00720070 *&operator[](unsigned i) { return bb[i]; } } buckets;
 	bool Has(unsigned char hi, unsigned lo);
 };

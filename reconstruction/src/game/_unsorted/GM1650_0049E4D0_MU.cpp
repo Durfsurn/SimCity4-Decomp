@@ -18,7 +18,7 @@ struct Cell_0049E4D0 { Node_0049E4D0* head; };
 struct Row_0049E4D0 { Cell_0049E4D0** cells; int a, b; };
 struct Grid_0049E4D0 {
     V4 V4 V4 V1 V1 V1 virtual void Locate_0049E4D0(float, float, int*, int*);
-    int p04, p08; bool m0c; char p0d[7]; ILock_0049E4D0 m14; char p18[0x38 - 0x18]; Row_0049E4D0* m38;
+    int p04, p08; bool m0c; char pad_0xd[7]; ILock_0049E4D0 m14; char pad_0x18[0x38 - 0x18]; Row_0049E4D0* m38;
     bool Find(IObj_0049E4D0** out, float x, float y, IFilter_0049E4D0* filter);
 };
 #pragma code_seg(".text$0049E4D0")

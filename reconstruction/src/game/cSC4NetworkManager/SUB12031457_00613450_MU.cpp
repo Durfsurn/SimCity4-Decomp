@@ -52,7 +52,7 @@ class TS_00613450_00613450 {
 public:
     virtual void v0_00613450(); virtual void v1_00613450(); virtual void v2_00613450(); virtual void v3(); virtual void v4(); virtual void v5_00613450();
     virtual void Queue_00613450(IList_00613450 *l);
-    char p04[0x64];
+    char pad_0x4[0x64];
     std::vector<IItem_00613450 *> items;
     bool m74;
     void F(bool b);

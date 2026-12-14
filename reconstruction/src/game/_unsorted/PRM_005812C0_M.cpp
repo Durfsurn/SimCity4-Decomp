@@ -1,5 +1,5 @@
 struct G191_005812C0 {
-	char pad[0x14];
+	char pad_0xad[0x14];
 	int a, b, c, d;
 	char f1, f2;
 	int e, g, h;

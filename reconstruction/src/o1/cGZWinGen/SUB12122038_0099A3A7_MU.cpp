@@ -22,14 +22,14 @@ struct WinA_0099A3A7
 	virtual void v80_0099A3A7(); virtual void v81_0099A3A7(); virtual void v82_0099A3A7(); virtual void v83_0099A3A7(); virtual void v84_0099A3A7(); virtual void v85_0099A3A7(); virtual void v86_0099A3A7(); virtual void v87_0099A3A7(); virtual void v88_0099A3A7(); virtual void v89_0099A3A7();
 	virtual void v90_0099A3A7(); virtual void v91_0099A3A7();
 	virtual void InvalidateArea_0099A3A7();   // +0x170
-	char pad4[0xa0 - 4];
+	char pad_0x4[0xa0 - 4];
 	int dragX;          // +0xa0
 	int dragY;          // +0xa4
-	char padA8[0xdc - 0xa8];
+	char pad_0xa8[0xdc - 0xa8];
 	uint32_t genFlags;  // +0xdc
 	int dragMode;       // +0xe0
 	int lastHit;        // +0xe4
-	char padE8[0x118 - 0xe8];
+	char pad_0xe8[0x118 - 0xe8];
 	cIGZCursor *defaultCursor;   // +0x118
 	bool GZOnMouseMove(int x, int y, uint32_t flags);
 	int HitTest(int x, int y);   // 0x00999C15

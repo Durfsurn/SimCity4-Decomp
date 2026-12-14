@@ -1,4 +1,4 @@
-struct G73A_00431C10 { char pad[0x34]; int n; char pad1[0x40-0x38]; int cur; int prev; int fl; void M_00431A30(unsigned id, int a, int b, int c); bool F(int s); };
+struct G73A_00431C10 { char pad_0xad[0x34]; int n; char pad_0x38[0x40-0x38]; int cur; int prev; int fl; void M_00431A30(unsigned id, int a, int b, int c); bool F(int s); };
 #pragma code_seg(".text$00431C10")
 bool G73A_00431C10::F(int s)
 {

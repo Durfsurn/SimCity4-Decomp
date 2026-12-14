@@ -1,9 +1,9 @@
 #include <algorithm>
 struct Scl_00717E00_00717E00 { float FUN_005f4250(float); };
 struct Q_00717E00_00717E00 {
-  char p0[0x318];
+  char pad_u1[0x318];
   short w318;
-  char p1[0x7e0 - 0x31a];
+  char pad_0x31a[0x7e0 - 0x31a];
   unsigned n7ac;
   int c7b0;
   float f7b4;

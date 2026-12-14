@@ -8,12 +8,12 @@ struct UPair_005C05E0 { unsigned short start, count; };
 struct PairVec_005C05E0 { UPair_005C05E0 *b, *e, *c; unsigned Resize(unsigned, const UPair_005C05E0 &); bool empty() const { return b == e; } };
 struct FloatVec_005C05E0 { float *b, *e, *c; unsigned Resize(unsigned, const float &); };
 struct IHandler_005C05E0 { V4 V1 virtual bool Handle(unsigned, int, int); };
-struct HElem_005C05E0 { char p[0x38]; IHandler_005C05E0 *h; char q[8]; };
+struct HElem_005C05E0 { char pad_u1[0x38]; IHandler_005C05E0 *h; char q[8]; };
 struct L8_005C05E0 { int a, b; };
 void __cdecl Fill5bff50_005C05E0(L8_005C05E0 *, int, int, float *);
 struct C5c_005C05E0 {
-    char p0[0x28]; struct FL_005C05E0 { unsigned lo : 4; unsigned b4 : 1; bool B4() const { return b4; } } flags; char p2c[0xe8];
-    HElem_005C05E0 *hb, *he; char p11c[0x10];
+    char pad_u2[0x28]; struct FL_005C05E0 { unsigned lo : 4; unsigned b4 : 1; bool B4() const { return b4; } } flags; char pad_0x2c[0xe8];
+    HElem_005C05E0 *hb, *he; char pad_0x11c[0x10];
     PairVec_005C05E0 pv; FloatVec_005C05E0 fv;
     bool F(unsigned, int, int);
 };

@@ -419,7 +419,7 @@ struct Tree57DA40_0057DA40 {
     Pr57DA40_0057DA40 insert_unique(Obj57DA40_0057DA40 *const &k);
     It57DA40_0057DA40 end() { return It57DA40_0057DA40(header); }
 };
-struct Mgr57DA40_0057DA40 { char pad[0x24]; Tree57DA40_0057DA40 set; void Add(Obj57DA40_0057DA40 *o); };
+struct Mgr57DA40_0057DA40 { char pad_0xad[0x24]; Tree57DA40_0057DA40 set; void Add(Obj57DA40_0057DA40 *o); };
 #pragma code_seg(".text$0057DA40")
 void Mgr57DA40_0057DA40::Add(Obj57DA40_0057DA40 *o)
 {

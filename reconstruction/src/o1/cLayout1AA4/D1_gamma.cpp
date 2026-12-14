@@ -18,11 +18,11 @@ class cLayout1AA4
 {
 public:
 	void Update();
-	char pad00[0x54];
+	char pad_0xad00[0x54];
 	float gamma;        // +0x54
 	float contrast;     // +0x58
 	ByteTable table;    // +0x5C
-	char pad64[0x130 - 0x64];
+	char pad_0x64[0x130 - 0x64];
 	cResetable other;   // +0x130
 };
 

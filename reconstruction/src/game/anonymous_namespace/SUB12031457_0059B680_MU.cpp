@@ -17,7 +17,7 @@ struct G1700V2_0059B680_0059B680 { float x, y; G1700V2_0059B680_0059B680() {} G1
 struct G1700W_0059B680_0059B680 { float freq; G1700V3_0059B680_0059B680 amp; G1700V3_0059B680_0059B680 dir; G1700W_0059B680_0059B680 *Ctor_0059BAD0(); };
 struct G1700WV_0059B680_0059B680 { G1700W_0059B680_0059B680 *b, *e, *eos; void push_back(const G1700W_0059B680_0059B680 *x); };
 struct G1700Blk_0059B680_0059B680 {
-	char p0[0xf8]; unsigned flags; char p1[0x1f4 - 0xfc];
+	char pad_u1[0xf8]; unsigned flags; char pad_0xfc[0x1f4 - 0xfc];
 	float screw; G1700WV_0059B680_0059B680 wiggles; float uvScale; G1700V2_0059B680_0059B680 uv;
 	G1700V3_0059B680_0059B680 alphaDir; std::vector<float> alpha;
 };

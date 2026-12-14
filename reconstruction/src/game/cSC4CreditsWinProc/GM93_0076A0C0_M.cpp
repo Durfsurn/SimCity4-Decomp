@@ -2,7 +2,7 @@ struct G93Win_0076A0C0 { virtual void d0(); virtual void d1(); virtual void d2()
 struct G93Par_0076A0C0 { virtual void e0(); virtual void e1(); virtual void e2();  virtual G93Win_0076A0C0 *Get(); };
 struct G93Msg_0076A0C0 { int type; unsigned a, b; };
 struct G93Cr_0076A0C0 {
-  char pad[8]; G93Par_0076A0C0 *par;
+  char pad_0xad[8]; G93Par_0076A0C0 *par;
   void Sub();
   bool Msg(G93Win_0076A0C0 *w, G93Msg_0076A0C0 *m);
 };

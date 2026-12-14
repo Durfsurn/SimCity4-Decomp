@@ -18,14 +18,14 @@ struct DD_00591730 { bool F408c40(void*); };  // 0x408C40
 struct Dcl_00591730 { void F583480(void*); }; // 0x583480
 struct IVec_00591730 { Item_00591730** b; Item_00591730** e; Item_00591730** c; __forceinline unsigned size() const { return e - b; } __forceinline Item_00591730*& operator[](unsigned n) { return *(b + n); } };
 struct Ent_00591730 { char p[0x14]; IVec_00591730 v; };
-struct Desc_00591730 { char p0[0xc]; int type; unsigned b0 : 1; unsigned b1 : 1; unsigned brest : 30; __forceinline bool B1() const { return b1; } char p1[0x4e - 0x14]; unsigned short cnt; unsigned short mul; char p2[0x68 - 0x52]; long idx; };
-struct Info { char p0[8]; char flags; char p1[0x1d8 - 9]; float f; };
-struct Comp_00591730 { char p0[0x38]; Eff_00591730* eff; int z; unsigned flags;
+struct Desc_00591730 { char pad_u1[0xc]; int type; unsigned b0 : 1; unsigned b1 : 1; unsigned brest : 30; __forceinline bool B1() const { return b1; } char pad_0x14[0x4e - 0x14]; unsigned short cnt; unsigned short mul; char pad_0x52[0x68 - 0x52]; long idx; };
+struct Info { char pad_u2[8]; char flags; char pad_0x9[0x1d8 - 9]; float f; };
+struct Comp_00591730 { char pad_u3[0x38]; Eff_00591730* eff; int z; unsigned flags;
     __forceinline void SetEff(Eff_00591730* e) { Eff_00591730* old = eff; if (e != old) { e->Ref_00591730(); eff = e; if (old) old->Unref(); } } };
 extern float DAT_00a81054_00591730;
 struct M {
-    char pad[0xac]; char* tac; char pad2[0xcc - 0xb0]; Info** tcc; char pad3[0xec - 0xd0]; void** tec; char pad4[0x10c - 0xf0]; char* t10c;
-    char pad5[0x158 - 0x110]; Ent_00591730* t158;
+    char pad_0xad[0xac]; char* tac; char pad_0xb0[0xcc - 0xb0]; Info** tcc; char pad_0xd0[0xec - 0xd0]; void** tec; char pad_0xf0[0x10c - 0xf0]; char* t10c;
+    char pad_0x110[0x158 - 0x110]; Ent_00591730* t158;
     Eff_00591730* FUN_00590d40_00591730(); Eff_00591730* FUN_00590ea0_00591730(); Eff_00591730* FUN_00590bc0_00591730(); Eff_00591730* FUN_00591000_00591730();
     Dcl_00591730* FUN_00591160_00591730(); char* FUN_00590a60_00591730(); int FUN_0058f5a0_00591730(Desc_00591730*);
     void f(Desc_00591730* d, Comp_00591730* c, void** out);

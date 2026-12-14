@@ -14,7 +14,7 @@ struct Gb_007EAAA0 { D16(a) virtual int V16(); };
 struct D_007EAAA0 { D4(a) virtual void V4(Str_007EAAA0 *); };
 G_007EAAA0 *__cdecl Fn_00913D7A();
 extern Gb_007EAAA0 *DAT_00b43da4;
-struct W_007EAAA0 { char pad[0x318]; D_007EAAA0 *d; void F(); };
+struct W_007EAAA0 { char pad_0xad[0x318]; D_007EAAA0 *d; void F(); };
 #pragma code_seg(".text$007EAAA0")
 void W_007EAAA0::F()
 {

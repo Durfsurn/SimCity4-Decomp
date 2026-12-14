@@ -2,7 +2,7 @@ void *__cdecl G196_New_0090CF54(unsigned n);
 struct G196Rc_00738230 { int l, t, r, b; };
 struct G196N_00738230 { G196N_00738230 *next; unsigned val; };
 struct G196M_00738230 {
-    char pad[0xe4]; int shift; int w; char p2[4]; G196N_00738230 **cells;
+    char pad_0xad[0xe4]; int shift; int w; char pad_u1[4]; G196N_00738230 **cells;
     void SDSAdd(unsigned v, const G196Rc_00738230 *rc);
 };
 #pragma code_seg(".text$00738230")

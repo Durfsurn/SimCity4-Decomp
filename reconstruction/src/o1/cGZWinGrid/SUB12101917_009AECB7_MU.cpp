@@ -5,7 +5,6 @@
 typedef unsigned int uint32_t;
 typedef unsigned char uint8_t;
 typedef unsigned short uint16_t;
-#define FLD_009AECB7(t, o) (*(t *)((char *)this + (o)))
 #define AT(t, p, o) (*(t *)((char *)(p) + (o)))
 
 template <int N> struct Idx_009AECB7 {};
@@ -45,7 +44,7 @@ struct Mat
 };
 
 struct Grid_009AECB7
-{
+{ char pad_0x0[0xe4]; bool f_0xe4; char pad_0xe5[0x77]; int f_0x15c; int f_0x160; 
 	bool f9AEB66_009AECB7(int row, int col, void *obj, int mode);
 	bool f9AECB7(int row, int col, void *obj, bool fa, bool fb, int mode);
 	bool f9AEE63_009AECB7();
@@ -114,15 +113,15 @@ bool Grid_009AECB7::f9AECB7(int row, int col, void *obj, bool fa, bool fb, int m
 				}
 				F9AA91A_009AECB7(r, col, o, fa, fb);
 				vcall_009AECB7<8, void>(o);
-				FLD_009AECB7(bool, 0xe4) = 1;
+				f_0xe4 = 1;
 				RequestRedraw_009AECB7();
 			}
 			else
 			{
 				vcall_009AECB7<0x180, void>(this, r, col);
 			}
-			FLD_009AECB7(int, 0x160) = col;
-			FLD_009AECB7(int, 0x15c) = r;
+			f_0x160 = col;
+			f_0x15c = r;
 			return true;
 		}
 		else

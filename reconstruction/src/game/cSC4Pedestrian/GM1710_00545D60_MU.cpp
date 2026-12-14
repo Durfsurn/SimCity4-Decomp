@@ -168,7 +168,7 @@ struct G3fPed_00545D60 {
   GV4 GV4 GV4 GV1 GV1 virtual bool IsState_00545D60(int);
   GV1 GV1 virtual float GetSpeed_00545D60();
   GV64 GV16 GV4 GV4 GV1 GV1 virtual float GetSpeedMult_00545D60();
-  char p0[0x3c]; G3fV_00545D60 pos; char p1[0x20c]; unsigned char f258; char p2[3]; G3fV_00545D60 f25c;
+  char pad_u1[0x3c]; G3fV_00545D60 pos; char pad_u2[0x20c]; unsigned char f258; char pad_u3[3]; G3fV_00545D60 f25c;
   bool TestCollisionExpensive_00545D60(G3fV_00545D60*, float);
   bool MoveForwardWithCollision(const G3fV_00545D60*, float);
 };

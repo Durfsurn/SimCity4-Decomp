@@ -9,7 +9,7 @@ struct RZS_00799DD0 {
     __forceinline RZS_00799DD0() { vt = &PTR_FUN_00a80810; n = 0; }
 };
 struct B0_00799DD0 { char *vt; __forceinline B0_00799DD0() { vt = &PTR_PTR_00ab6718; } };
-struct Win_00799DD0 { char *vt; char p[0xc4]; int mcc; char q[0xc]; Win_00799DD0(); };
+struct Win_00799DD0 { char *vt; char pad_u1[0xc4]; int mcc; char q[0xc]; Win_00799DD0(); };
 struct Pre_00799DD0 : B0_00799DD0, Win_00799DD0 {
     __forceinline Pre_00799DD0()
     {
@@ -23,8 +23,8 @@ struct Box_00799DD0 : Pre_00799DD0 {
     I_00799DD0 mdc, me0, me4, me8, mec, mf0;
     RZS_00799DD0 s1, s2;
     I_00799DD0 m11c, m120, m124, m128, m12c, m130, m134, m138, m13c, m140, m144, m148;
-    char pad1[0x18]; C_00799DD0 m164; char pad2[0x23];
-    I_00799DD0 m188, m18c, m190, m194; char pad3[0x10]; int m1a8; int m1ac; int m1b0;
+    char pad_0xad1[0x18]; C_00799DD0 m164; char pad_0xad2[0x23];
+    I_00799DD0 m188, m18c, m190, m194; char pad_0xad3[0x10]; int m1a8; int m1ac; int m1b0;
     Box_00799DD0();
 };
 #pragma code_seg(".text$00799DD0")

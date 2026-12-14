@@ -1,9 +1,9 @@
-struct G172Lot_006E9590 { virtual void d0(); virtual void AddRef(); virtual void Release(); };
-struct G172Svc_006E9590 { virtual void d0(); virtual void AddRef(); virtual void Release(); virtual void d3(); virtual void d4(); virtual void d5();
+struct G172Lot_006E9590 { virtual void vfn_0x0(); virtual void AddRef(); virtual void Release(); };
+struct G172Svc_006E9590 { virtual void vfn_0x0(); virtual void AddRef(); virtual void Release(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();
     virtual G172Lot_006E9590* GetLot(int x, int y, int f); };
 extern G172Svc_006E9590* DAT_00b43d08;
 struct G172PL_006E9590 {
-    char pad[0xc]; char dirty; char pad1; short x; short y; char pad2[0x20 - 0x12]; G172Lot_006E9590* lot;
+    char pad_0xad[0xc]; char dirty; char pad1; short x; short y; char pad_0x12[0x20 - 0x12]; G172Lot_006E9590* lot;
     G172Lot_006E9590* GetLot() {
         if (dirty) {
             G172Svc_006E9590* s = DAT_00b43d08;
@@ -19,7 +19,7 @@ struct G172PL_006E9590 {
 };
 struct G172Node_006E9590 { G172Node_006E9590* next; G172Node_006E9590* prev; G172PL_006E9590* pl; };
 struct G172D_006E9590 {
-    char pad[0x44]; G172Node_006E9590* head;
+    char pad_0xad[0x44]; G172Node_006E9590* head;
     bool F(G172Lot_006E9590* want, G172PL_006E9590*& out);
 };
 #pragma code_seg(".text$006E9590")

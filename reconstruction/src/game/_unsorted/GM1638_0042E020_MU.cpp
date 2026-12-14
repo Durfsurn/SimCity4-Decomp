@@ -135,14 +135,14 @@ struct Dp42E_0042E020 { V1 V1 V1 virtual void S3(Mm42E_0042E020 *m); };
 struct Rf42E_0042E020 { V1 V1 virtual void Release(); };
 struct Lc42E_0042E020 {
     Rf42E_0042E020 *p;
-    char pad[0x24];
+    char pad_0xad[0x24];
     void Ctor();
     int SetByOccupant(In42E_0042E020 *i);
     void SetByCommute();
     __forceinline void Dtor() { if (p) p->Release(); }
 };
 struct Ds42E_0042E020 {
-    char pad[0x10];
+    char pad_0xad[0x10];
     W_prmw_0042E020<char> m10;
     long Init();
     long SetDefaultDestination(Lc42E_0042E020 *l);
@@ -162,22 +162,22 @@ struct Si42E_0042E020 {
     V16 V16 V16 V4 V4 V1
     virtual void S57_0042E020(int a);
     virtual void S58_0042E020(bool a);
-    char p4[4];
+    char pad_u1[4];
     int m08;
     Oc42E_0042E020 *m0c;
     int m10, m14;
     int m18[3];
     Zn42E_0042E020 *m24;
-    char p28[0x2c];
+    char pad_0x28[0x2c];
     W_prmw_0042E020<int> m54;
-    char p58[0x18];
+    char pad_0x58[0x18];
     W_prmw_0042E020<unsigned char> m70;
-    char p71[0x53];
+    char pad_0x71[0x53];
     float mc4, mc8;
-    char pcc[0x24];
+    char pad_0xcc[0x24];
     int a[6];
     int b[6];
-    char p120[0x34];
+    char pad_0x120[0x34];
     Ds42E_0042E020 *m154;
     W_prmw_0042E020<char> m158;
     void SetOcc(Oc42E_0042E020 *o);

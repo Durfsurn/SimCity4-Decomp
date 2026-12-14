@@ -134,7 +134,7 @@ struct G162O_0061D120 {
   virtual void d78();
   virtual void d79();
   virtual void M80(void *a, void *b);
-  char pad[0x178 - 4]; int f178, f17c, f180;
+  char pad_0x4[0x178 - 4]; int f178, f17c, f180;
   void AddModel(G162Ex_0061D120 *ex, G162V3_0061D120 *v, int flag);
 };
 #pragma code_seg(".text$0061D120")

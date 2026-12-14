@@ -1,8 +1,8 @@
 struct G114T_Mod_00801C40 { virtual void s0(); virtual void AddRef(); virtual void Release(); };
-struct G114T_Info_00801C40 { char p0[4]; unsigned char f4; char p5[4]; unsigned char f9; unsigned char fa; char pb[0xd]; unsigned char f18; };
+struct G114T_Info_00801C40 { char pad_u1[4]; unsigned char f4; char pad_u2[4]; unsigned char f9; unsigned char fa; char pad_u3[0xd]; unsigned char f18; };
 struct G114T_00801C40 {
-	char p0[0x10]; G114T_Info_00801C40 *info; char p14[0x28-0x14]; G114T_Mod_00801C40 *model;
-	char p2c[0x7c-0x2c]; unsigned char f7c; char p7d[0x96-0x7d]; unsigned short f96;
+	char pad_u4[0x10]; G114T_Info_00801C40 *info; char pad_0x14[0x28-0x14]; G114T_Mod_00801C40 *model;
+	char pad_0x2c[0x7c-0x2c]; unsigned char f7c; char pad_0x7d[0x96-0x7d]; unsigned short f96;
 	void M(G114T_Mod_00801C40 *m);
 };
 #pragma code_seg(".text$00801C40")

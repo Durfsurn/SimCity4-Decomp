@@ -61,7 +61,7 @@ struct G223Reg_004F82E0 { virtual void r0(); virtual void r1(); virtual void r2(
 struct G223Hold_004F82E0 { G223Reg_004F82E0 *p; void Rel_004495C0(); };
 G223Sa_004F82E0 *__cdecl G223GetSrv_008793EC();
 struct G223_004F82E0 {
-    char pad[4]; char f4[8]; char fc[0x50];
+    char pad_0xad[4]; char f4[8]; char fc[0x50];
     G223P_004F82E0 *p5c; G223Q_004F82E0 *p60;
     void Pre_004F7E90(int a);
     bool Shutdown();

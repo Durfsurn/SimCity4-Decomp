@@ -83,7 +83,7 @@ struct G223W_00570140 {
   virtual void v75();
   virtual void v76();
   virtual void M134(int a);
-  char pad[0x280 - 4];
+  char pad_0x4[0x280 - 4];
   G223R_00570140 *f280;
   G223W_00570140 *f284;
   bool f288, f289;

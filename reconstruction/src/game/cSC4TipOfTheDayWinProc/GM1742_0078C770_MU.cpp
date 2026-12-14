@@ -22,7 +22,7 @@ struct I {
 };
 struct AR_0078C770 { I* p; __forceinline I** pp() { if (p) { I* t = p; p = 0; t->Release(); } return &p; } };
 struct E12_0078C770 { int a, b, c; };
-struct Glob_0078C770 { char p[0x49c]; char f49c; char p49d[3]; int f4a0; };
+struct Glob_0078C770 { char p[0x49c]; char f49c; char pad_0x49d[3]; int f4a0; };
 extern Glob_0078C770* g_b43cd8_0078C770;
 struct TP_0078C770 {
 	virtual void v0_0078C770(); virtual void AddRef(); virtual void Release();

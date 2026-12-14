@@ -1,7 +1,7 @@
 //@@block 007FD2F0
 struct E6_007FD2F0 { int a, b; };
 struct S6_007FD2F0 { int f0; E6_007FD2F0* data; int f8; float f0c; int f10, f14, f18; unsigned n1c; unsigned n20; int s24; int s28; };
-struct C6_007FD2F0 { char pad[0xc8]; S6_007FD2F0* spr[8]; void F(float a1, float a2, int a3, int idx, int dir, E6_007FD2F0** out); };
+struct C6_007FD2F0 { char pad_0xad[0xc8]; S6_007FD2F0* spr[8]; void F(float a1, float a2, int a3, int idx, int dir, E6_007FD2F0** out); };
 #pragma code_seg(".text$007FD2F0")
 void C6_007FD2F0::F(float a1, float a2, int a3, int idx, int dir, E6_007FD2F0** out)
 {

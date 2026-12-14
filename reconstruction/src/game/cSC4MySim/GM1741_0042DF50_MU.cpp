@@ -553,15 +553,15 @@ struct VEff_0042DF50
 
 extern VEff_0042DF50 *gEffectsMgr_0042DF50;      // 0x00B43DC4
 
-struct Rec10_0042DF50 { char pad[0x10]; char b10; char pad2[0x2b]; int m3c; };
-struct Rec3c_0042DF50 { char pad[0x3c]; int m3c; void Fn434670(); };
+struct Rec10_0042DF50 { char pad_0xad[0x10]; char b10; char pad_0xad2[0x2b]; int m3c; };
+struct Rec3c_0042DF50 { char pad_0xad[0x3c]; int m3c; void Fn434670(); };
 
 // command tools created by the MySim (ChangeHouse, ChangeJob_0042DF50, Dispatch)
 struct M;
 struct cToolBase_0042DF50 : cIGZUnknown { virtual bool QueryInterface(uint32_t, void **); virtual uint32_t AddRef(); virtual uint32_t Release(); };
-struct cTool1_0042DF50 : cToolBase_0042DF50 { char pad[0x90 - 4]; cTool1_0042DF50(M *owner); virtual bool Init(); };
-struct cTool2_0042DF50 : cToolBase_0042DF50 { char pad[0x4c - 4]; cTool2_0042DF50(); bool Init(M *owner); };
-struct cTool3_0042DF50 : cToolBase_0042DF50 { char pad[0x4c - 4]; cTool3_0042DF50(); bool Init(M *owner); };
+struct cTool1_0042DF50 : cToolBase_0042DF50 { char pad_0x4[0x90 - 4]; cTool1_0042DF50(M *owner); virtual bool Init(); };
+struct cTool2_0042DF50 : cToolBase_0042DF50 { char pad_0x4[0x4c - 4]; cTool2_0042DF50(); bool Init(M *owner); };
+struct cTool3_0042DF50 : cToolBase_0042DF50 { char pad_0x4[0x4c - 4]; cTool3_0042DF50(); bool Init(M *owner); };
 extern cRZAutoRefCount<cIGZUnknown> gActiveTool_0042DF50;   // 0x00B20E0C
 
 template <class T> struct ARC2_0042DF50
@@ -628,7 +628,7 @@ struct IMSS_0042DF50
 
 struct M : MV_0042DF50
 {
-	char pad[0x2b8 - 4];
+	char pad_0x4[0x2b8 - 4];
 	M();
 	bool Fn426CE0_0042DF50();
 	void Fn426DF0_0042DF50(uint32_t id);
@@ -683,7 +683,7 @@ class cRZMessage2Standard_0042DF50 : public cIGZUnknown
 public:
 	cRZMessage2Standard_0042DF50();                    // 0x009134D6
 	static void *operator new(unsigned int size);   // 0x009133DA
-	char pad[0x2c - 4];
+	char pad_0x4[0x2c - 4];
 	virtual bool QueryInterface(uint32_t iid, void **outPtr);
 	virtual uint32_t AddRef();
 	virtual uint32_t Release();

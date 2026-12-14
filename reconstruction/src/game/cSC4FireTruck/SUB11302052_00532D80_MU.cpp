@@ -149,7 +149,7 @@ struct T17_00532D80 {
     V16 V4 V4 V1 V1 virtual int GetY_00532D80();
     V4 V4 V1 V1 V1 virtual float GetSpeed_00532D80();
     V16 V16 V16 V4 V4 V4 V1 V1 V1 virtual void SetX_00532D80(int a, int b);
-    char pad[0x19c]; Tw17_00532D80 tw; char pad2[0x128]; int state; char pad3[0x10]; void* crew;
+    char pad_0xad[0x19c]; Tw17_00532D80 tw; char pad_0xad2[0x128]; int state; char pad_0xad3[0x10]; void* crew;
     void Release(); void Create(); bool Base(int cmd, bool b); bool Handle(int cmd, bool b);
 };
 #pragma code_seg(".text$00532D80")

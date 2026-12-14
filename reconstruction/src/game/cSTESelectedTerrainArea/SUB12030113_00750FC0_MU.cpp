@@ -45,7 +45,7 @@ extern int DAT_00ab42d8[], DAT_00ab42cc_00750FC0[];
 struct cSTESelectedTerrainArea_00750FC0 {
   int pad0[3];
   QuadPt_00750FC0 quad[4];
-  char pad1[0xa0 - 0x3c];
+  char pad_0x3c[0xa0 - 0x3c];
   HTable_00750FC0 table;
   ISel_00750FC0* sel;
   int pad2[2];

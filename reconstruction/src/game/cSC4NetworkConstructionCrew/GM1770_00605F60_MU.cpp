@@ -16,7 +16,7 @@ struct Veh5F60_00605F60 {
     V64 V16 V16 V1 V1 virtual void Start(Occ5F60_00605F60*, int, int, int);
     V4 V1 V1 virtual void Go(int);
 };
-struct Rec5F60_00605F60 { char p0[8]; Veh5F60_00605F60* veh; Vec5F60_00605F60 pos; bool b18; bool b19; char p1a[2]; Occ5F60_00605F60* occ; };
+struct Rec5F60_00605F60 { char pad_u1[8]; Veh5F60_00605F60* veh; Vec5F60_00605F60 pos; bool b18; bool b19; char pad_0x1a[2]; Occ5F60_00605F60* occ; };
 struct City5F60_00605F60 { V16 V16 V4 V4 V1 V1 V1 virtual int vf43(); };
 struct Ter5F60_00605F60 { V16 V16 V1 V1 virtual bool vf34(int, int); };
 extern City5F60_00605F60* g_b43cec_00605F60;

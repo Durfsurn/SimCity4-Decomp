@@ -71,7 +71,7 @@ struct S_004A9580_004A9580
 	virtual void v08_004A9580(); virtual void v09_004A9580(); virtual void v10_004A9580(); virtual void v11_004A9580(); virtual void v12_004A9580(); virtual void v13_004A9580(); virtual void v14_004A9580(); virtual void v15_004A9580();
 	virtual void v16_004A9580(); virtual void v17_004A9580(); virtual void v18_004A9580(); virtual void v19_004A9580(); virtual void v20_004A9580();
 	virtual void GetList_004A9580(ItemList9580_004A9580 *l);
-	char pad[0x94 - 4];
+	char pad_0x4[0x94 - 4];
 	std::vector<Rec9580_004A9580, GZA9580_004A9580<Rec9580_004A9580> > recs;
 	void F();
 };

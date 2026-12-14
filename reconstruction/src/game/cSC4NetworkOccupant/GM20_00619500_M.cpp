@@ -5,12 +5,12 @@ struct G20Net : G20Base {
 extern const float G20_A81228;
 extern const float G20_A84D2C;
 struct G20Weather {
-	char pad[0xf8];
+	char pad_0xad[0xf8];
 	float h;
 	float Get(int a, int b);
 };
 struct G20View {
-	char pad[0x134];
+	char pad_0xad[0x134];
 	void **b;
 	void **e;
 	void *Cur();

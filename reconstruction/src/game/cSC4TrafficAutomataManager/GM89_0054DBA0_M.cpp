@@ -4,12 +4,12 @@ extern G89V_G_0054DBA0 *DAT_00b43cec;
 struct G89V_S_0054DBA0 { void F008905c4(); };
 void __cdecl F005066b0_89V();
 struct G89V_D_0054DBA0 {
-    char pad[0x34]; char init;
-    char pad2[0xa88 - 0x35];
+    char pad_0xad[0x34]; char init;
+    char pad_0x35[0xa88 - 0x35];
     G89V_R_0054DBA0 *r;
-    char pad3[0xa9c - 0xa8c];
+    char pad_0xa8c[0xa9c - 0xa8c];
     int i1, i2;
-    char pad4[0xac0 - 0xaa4];
+    char pad_0xaa4[0xac0 - 0xaa4];
     G89V_S_0054DBA0 s;
     bool Init();
 };

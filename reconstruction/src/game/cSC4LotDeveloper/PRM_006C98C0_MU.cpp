@@ -14,12 +14,12 @@ struct B9_006C98C0 { V16 V4 V4 virtual int s24(); };
 struct Occ_006C98C0 { V1 V1 V1 virtual Props_006C98C0 *s3(); V4  V1 virtual B9_006C98C0 *s9(); V4 V1 virtual void s15(V3_006C98C0 *); V16 V16 virtual Sub_006C98C0 *s48(); };
 struct Msg_006C98C0 { V4 V1 V1 virtual Msg_006C98C0 *s6(); V4 V1 virtual void s12(int); virtual void s13(unsigned, unsigned, int); };
 struct PMgr_006C98C0 { V16 V4 V4 V1 V1 virtual Msg_006C98C0 *s26(int, V3_006C98C0 *, int); };
-struct Cfg_006C98C0 { char pad[0x10]; int m10; };
+struct Cfg_006C98C0 { char pad_0xad[0x10]; int m10; };
 extern Cfg_006C98C0 *DAT_00b43dd8_006C98C0;
 extern "C" char FUN_005f98c0_006C98C0(unsigned, int, int, int, int, Occ_006C98C0 *);
 struct LD_006C98C0 {
     V16 V16 V4 V4 virtual void s40_006C98C0(Occ_006C98C0 *, V3_006C98C0 *, int *);
-    char pad[0x2c];
+    char pad_0xad[0x2c];
     PMgr_006C98C0 *m30;
     char FUN_006c9780_006C98C0(Occ_006C98C0 *, unsigned);
     void F(Occ_006C98C0 *occ, int arg2, unsigned level);

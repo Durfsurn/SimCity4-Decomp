@@ -47,7 +47,7 @@ __forceinline void SSet_004EDAA0(SIO_004EDAA0*& d, SIO_004EDAA0* p)
     }
 }
 struct SMgr_004EDAA0 {
-    char pad[8];
+    char pad_0xad[8];
     SRef_004EDAA0 a8;      // 08
     SIO_004EDAA0* c;       // 0c
     SRef_004EDAA0 a10;     // 10

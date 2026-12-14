@@ -15,8 +15,8 @@ struct OccB_0065A200 {
     V16 V4 V4 virtual unsigned char Dir_0065A200(); virtual char Flag();
     V16 V16 V16 V4 V4 virtual int Get();
     V4 V4 V4 V1 V1 V1 virtual int Count_0065A200(ObjB_0065A200*, int, int);
-    char p4[0xfc - 4]; long ffc; char p100[0x23c - 0x100];
-    int x, y; char p244[0x264 - 0x244]; W_prmw_0065A200<unsigned int> type;
+    char pad_0x4[0xfc - 4]; long ffc; char pad_0x100[0x23c - 0x100];
+    int x, y; char pad_0x244[0x264 - 0x244]; W_prmw_0065A200<unsigned int> type;
     unsigned Zip(char* out);
 };
 #pragma code_seg(".text$0065A200")

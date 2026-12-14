@@ -6,10 +6,10 @@ struct V513_00513E60 { void *begin; void D473ec0(); };
 struct X513_00513E60 { char c; void D513e00(); };
 void __cdecl Free513_00513E60(void *);
 struct D513_00513E60 {
-  unsigned v0_00513E60; B4_513_00513E60 b4; unsigned v8; unsigned vc; char p10[0x10]; W_prmw_00513E60<unsigned> v20; char p24[0x14]; W_prmw_00513E60<unsigned> v38;
-  char p3c[0x98 - 0x3c]; R513_00513E60 *r98; char p9c[0xb0 - 0x9c]; R513_00513E60 *rb0; void *pb4; char pb8[8]; void *pc0; char pc4[8];
-  char *pcc; W513_00513E60 wd0; char pd1[0x110 - 0xd1]; void *p110; char p114[0x12c - 0x114]; W513_00513E60 w12c;
-  char p12d[0x188 - 0x12d]; V513_00513E60 v188; X513_00513E60 x18c; char p18d[0x1c8 - 0x18d]; void *p1c8;
+  unsigned v0_00513E60; B4_513_00513E60 b4; unsigned v8; unsigned vc; char pad_0x10[0x10]; W_prmw_00513E60<unsigned> v20; char pad_0x24[0x14]; W_prmw_00513E60<unsigned> v38;
+  char pad_0x3c[0x98 - 0x3c]; R513_00513E60 *r98; char pad_0x9c[0xb0 - 0x9c]; R513_00513E60 *rb0; void *pb4; char pad_0xb8[8]; void *pc0; char pad_0xc4[8];
+  char *pcc; W513_00513E60 wd0; char pad_0xd1[0x110 - 0xd1]; void *p110; char pad_0x114[0x12c - 0x114]; W513_00513E60 w12c;
+  char pad_0x12d[0x188 - 0x12d]; V513_00513E60 v188; X513_00513E60 x18c; char pad_0x18d[0x1c8 - 0x18d]; void *p1c8;
   void F();
 };
 #pragma code_seg(".text$00513E60")

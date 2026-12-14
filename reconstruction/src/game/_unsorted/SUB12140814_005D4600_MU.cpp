@@ -38,9 +38,9 @@ struct StreamRef_5D4600_005D4600 {
 static const unsigned kMaxRecord_5D4600 = 250000;
 class cDbSaver_5D4600_005D4600 {
 public:
-    char pad0[0x1c];
+    char pad_0xad0[0x1c];
     EntryMap_5D4600_005D4600 entries;
-    char pad28[0x34 - 0x28];
+    char pad_0x28[0x34 - 0x28];
     Db_5D4600_005D4600 *db;
     bool CheckRecord_005D4600(RawStream_5D4600_005D4600 *s, unsigned len, unsigned *crc);
     bool LoadRecord(Readable_5D4600_005D4600 *obj, unsigned type, unsigned id);

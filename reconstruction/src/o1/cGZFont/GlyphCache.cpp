@@ -40,9 +40,9 @@ cGlyphCache::~cGlyphCache()
 
 struct cScaledFont
 {
-	char pad[0x70];
+	char pad_0xad[0x70];
 	float scale;                       // +0x70
-	char pad2[0x104 - 0x74];
+	char pad_0x74[0x104 - 0x74];
 	cGlyphCache cacheA;                // +0x104
 	cGlyphCache cacheB;                // +0x130
 	void SetScale(float v, int unused);

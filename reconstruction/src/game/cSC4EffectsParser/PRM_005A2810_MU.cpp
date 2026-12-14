@@ -7,7 +7,7 @@
 #define V64 V16 V16 V16 V16
 struct S818_005A2810 { char* s; char* f; char* e; void FUN_00408a70(char*, char*, char*); };
 struct Rec818_005A2810 {
-    S818_005A2810 str; int mode; unsigned flags; char pad[0x64 - 0x14]; short w; char pad2[0x6c - 0x66];
+    S818_005A2810 str; int mode; unsigned flags; char pad_0x14[0x64 - 0x14]; short w; char pad_0x66[0x6c - 0x66];
     Rec818_005A2810();
 };
 struct Tok818_005A2810 { void* vt; char* s; char* f; char* e; int x; };
@@ -22,11 +22,11 @@ void FUN_0090cf63_005A2810(void*);
 struct VR818_005A2810 { Rec818_005A2810* s; Rec818_005A2810* f; Rec818_005A2810* e; void FUN_0059edc0(Rec818_005A2810*, Rec818_005A2810*, char*, int, int); };
 struct R818_005A2810 { void FUN_005888a0(Rec818_005A2810*); };
 struct P818_005A2810 {
-    char pad[0x90];
+    char pad_0xad[0x90];
     Db818_005A2810* db;
-    char pad2[0x44c - 0x94];
+    char pad_0x94[0x44c - 0x94];
     VR818_005A2810 v;
-    char pad3[0x4a0 - 0x458];
+    char pad_0x458[0x4a0 - 0x458];
     short w;
     void FUN_005989d0_005A2810(Tv818_005A2810*, Rec818_005A2810*);
     void Add(Tv818_005A2810* tok, int a2, int a3, char flag);

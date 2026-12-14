@@ -1,5 +1,5 @@
 struct G51R { unsigned short cur; unsigned short cnt; short len; short p6; short* tab; unsigned short x; };
-struct G51X { char pad[0x34]; G51R* r; char pad2[0x9c-0x38]; char f9c; char p9d, p9e; unsigned char c9f; int F(int idx); };
+struct G51X { char pad_0xad[0x34]; G51R* r; char pad_0x38[0x9c-0x38]; char f9c; char p9d, p9e; unsigned char c9f; int F(int idx); };
 #pragma code_seg(".text$007FCEA0")
 int G51X::F(int idx) {
   G51R* p = r;

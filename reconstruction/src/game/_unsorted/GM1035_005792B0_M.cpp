@@ -14,7 +14,7 @@ struct G35D_W { V64 V16 V4 V4 V4 V1 V1 V1 virtual void Cell(float x, float z, in
 extern G35D_FM* g35d_fm; extern G35D_W* g35d_w;
 struct G35D_Rnd { double Range(double lo, double hi); };
 struct G35D_T {
-    char pad[0x18]; G35D_Rnd rnd; char pad2[0x70 - 0x19]; unsigned* m70; char pad3[0x7c - 0x74]; float m7c;
+    char pad_0xad[0x18]; G35D_Rnd rnd; char pad_0x19[0x70 - 0x19]; unsigned* m70; char pad_0x74[0x7c - 0x74]; float m7c;
     char F(G35D_O* o, int* ox, int* oz);
 };
 #pragma code_seg(".text$005792B0")

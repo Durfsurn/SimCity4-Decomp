@@ -23,9 +23,9 @@ extern G223MS_005F76C0 *DAT_00b43ccc;
 struct G223_005F76C0 {
     virtual void a3(); virtual void a4(); virtual bool Is(); virtual void a6(); virtual void a7();
     virtual bool Chk();
-    char pad0[0x78 - 4];
+    char pad_0x4[0x78 - 4];
     int h78, h7c;
-    char pad1[0xa4 - 0x80];
+    char pad_0x80[0xa4 - 0x80];
     G223X_005F76C0 *x_a4, *x_a8, *x_ac;
     bool F();
     void Base_005EE160();

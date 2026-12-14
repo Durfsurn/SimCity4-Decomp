@@ -43,13 +43,13 @@ struct cISC4DisasterManagerFire_VT {        // interface of cSC4DisasterManagerF
     virtual int GetFireInstance();   // +0x2c
 };
 // ---- end generated types ----
-struct Sub { virtual void s0(); virtual void s1(); virtual void Rel2(); virtual void s3(); virtual void s4(); virtual void s5(); virtual void s6(); virtual void s7(); virtual void s8(); virtual void s9(); virtual void s10(); };
+struct Sub { virtual void s0(); virtual void s1(); virtual void Rel2(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); };
 struct Sub2 { virtual void s0(); virtual void s1(); virtual void Rel2(); virtual void Do3(); };
 struct W { virtual void v0(); virtual void Done(); int f4; Sub2 sub; W *Ctor_0057ad90(); };
 struct Q { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual void a5(); virtual void a6(); virtual void a7(); virtual void a8(); virtual void a9(); virtual void a10(); virtual Sub2 *Get(); };
 struct N { N *next; };
 struct O {
-	char p[0xc]; N *head; char q[0x1c-0x10]; Q g;
+	char pad_u1[0xc]; N *head; char q[0x1c-0x10]; Q g;
 	void Pre_00577460();
 	bool Run();
 };

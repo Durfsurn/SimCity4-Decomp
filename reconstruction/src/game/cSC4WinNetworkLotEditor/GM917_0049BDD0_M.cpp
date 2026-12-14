@@ -23,7 +23,7 @@ struct Par49 { V16 V16 V4 V1 virtual void Done(void*); };
 int __cdecl FUN_005f9f10(void*, int, int, Vec49*, int, int);
 #define ADDMENU(s) { S49 t; t.str.b = 0; t.str.e = 0; t.str.c = 0; t.str.FUN_00407fa0(s, s + sizeof(s) - 1, &y); t.vptr = PTR_FUN_00a80810; t.flag = 0; v.FUN_004522f0(&t); if (t.str.b) FUN_0090cf63(t.str.b); }
 struct Ed49 {
-  void* vptr; Par49* par; char pad[0x130]; Holder49* h;
+  void* vptr; Par49* par; char pad_0xad[0x130]; Holder49* h;
   char FUN_004852a0(int, int);
   char FUN_00480770();
   char FUN_0049a8a0();

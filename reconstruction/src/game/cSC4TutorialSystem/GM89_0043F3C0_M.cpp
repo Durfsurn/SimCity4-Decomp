@@ -1,7 +1,7 @@
 struct G89P_M_0043F3C0 { int type; unsigned id; int a; int b; };
 struct G89P_T_0043F3C0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void V18(int); };
 struct G89P_D_0043F3C0 {
-    char pad[0x40];
+    char pad_0xad[0x40];
     G89P_T_0043F3C0 *t;
     bool Filter(G89P_M_0043F3C0 *m);
 };

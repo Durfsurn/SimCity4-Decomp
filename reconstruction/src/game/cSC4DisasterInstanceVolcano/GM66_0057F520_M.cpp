@@ -6,7 +6,7 @@ struct G66H_0_0057F520 {
     virtual void V4();
     char pad[0x28 - 4];
     G66H_Owner_0057F520* owner;
-    char pad2[0x40 - 0x2c];
+    char pad_0x2c[0x40 - 0x2c];
     char flag;
     void F();
 };

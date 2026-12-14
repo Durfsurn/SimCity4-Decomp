@@ -21,7 +21,7 @@ struct Par { V1 V1 V1 virtual Win* s3(); V16 V16 V4 V1 virtual int s41(W8*); };
 struct View { V4 V1 V1 virtual Par* s6(); V16 V4 V4 V1 V1 V1 virtual Ctl* s34(int); };
 struct Self {
     V4 V4 V4 V1 virtual void s13(int);
-    int p4; View v8; char pc[0xf8]; Tab* tab;
+    int p4; View v8; char pad_u1[0xf8]; Tab* tab;
     void save(int);
     void edit();
 };

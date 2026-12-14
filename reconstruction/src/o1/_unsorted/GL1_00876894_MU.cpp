@@ -9,7 +9,6 @@ template <int N> struct SlotIdx_00876894 {};
 template <int N> struct Fill : Fill<N - 1> { virtual void f(SlotIdx_00876894<N>) = 0; };
 template <> struct Fill<0> {};
 #define IFACE_00876894(name, slot, ret, args) struct name : Fill<slot> { virtual ret m args = 0; }
-#define FLD_00876894(T, off) (*(T *)((char *)this + (off)))
 IFACE_00876894(S23b, 23, bool, ());
 IFACE_00876894(S7v, 7, bool, ());
 IFACE_00876894(S42v, 42, void, ());
@@ -101,7 +100,7 @@ struct sBufState_00876894
 };
 
 struct SV3b_00876894
-{
+{ char pad_0x0[0x50]; int f_0x50; char pad_0x54[0x2c]; void * f_0x80; char pad_0x84[0x4c]; void * f_0xd0; 
 	void UpdateState_00876894();   // 0x008760C3
 	bool M6603_00876894(void *src);
 	long M66D8_00876894(sDSDesc_00876894 *d);
@@ -121,13 +120,13 @@ bool SV3b_00876894::M6894(int v)
         c = 0;
     if (c > 0x400)
         c = 0x400;
-    FLD_00876894(int, 0x50) = c;
+    f_0x50 = c;
     double d = sqrt(c * 0.0009765625) * 1024.0;
-    if (FLD_00876894(void *, 0x80))
+    if (f_0x80)
     {
-        int m = ((S28i *)FLD_00876894(void *, 0xD0))->m();
+        int m = ((S28i *)f_0xd0)->m();
         int db = SndVolToDb_00876894((int)d * m / 0x400);
-        if (((DSSetVol *)FLD_00876894(void *, 0x80))->m(db))
+        if (((DSSetVol *)f_0x80)->m(db))
             return false;
     }
     return true;

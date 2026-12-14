@@ -8,10 +8,10 @@ struct cSC4AudioListener_VT_004F1A80_004F1A80_004F1A80 {        // vtable 00a942
 // ---- end generated types ----
 //@@block 004F1A80
 typedef unsigned int uint;
-struct I4F_004F1A80_004F1A80_004F1A80 { virtual void s0_004F1A80_004F1A80_004F1A80(); virtual void AddRef(); virtual void Release(); virtual char s3(void*, uint, void*, int, int); };
-struct O4F_004F1A80_004F1A80_004F1A80 { virtual void s0_004F1A80_004F1A80_004F1A80(); virtual void AddRef(); virtual void Release(); virtual void s3(); virtual void s4(); virtual void s5_004F1A80_004F1A80_004F1A80(); virtual void s6_004F1A80_004F1A80_004F1A80(); virtual void* s7(); };
-struct Q4F_004F1A80_004F1A80_004F1A80 { virtual void s0_004F1A80_004F1A80_004F1A80(); virtual void AddRef(); virtual void Release(); virtual void s3(); virtual void s4(); virtual void s5_004F1A80_004F1A80_004F1A80(); virtual void s6_004F1A80_004F1A80_004F1A80(); virtual void s7(); virtual void s8_004F1A80_004F1A80_004F1A80(); virtual void s9_004F1A80_004F1A80_004F1A80(); virtual void s10(uint); };
-struct T4F_004F1A80_004F1A80_004F1A80 { virtual void s0_004F1A80_004F1A80_004F1A80(); virtual void s1(); virtual void s2(); virtual void s3(); virtual Q4F_004F1A80_004F1A80_004F1A80* s4(); };
+struct I4F_004F1A80_004F1A80_004F1A80 { virtual void s0_004F1A80_004F1A80_004F1A80(); virtual void AddRef(); virtual void Release(); virtual char vfn_0xc(void*, uint, void*, int, int); };
+struct O4F_004F1A80_004F1A80_004F1A80 { virtual void s0_004F1A80_004F1A80_004F1A80(); virtual void AddRef(); virtual void Release(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void s5_004F1A80_004F1A80_004F1A80(); virtual void s6_004F1A80_004F1A80_004F1A80(); virtual void* vfn_0x1c(); };
+struct Q4F_004F1A80_004F1A80_004F1A80 { virtual void s0_004F1A80_004F1A80_004F1A80(); virtual void AddRef(); virtual void Release(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void s5_004F1A80_004F1A80_004F1A80(); virtual void s6_004F1A80_004F1A80_004F1A80(); virtual void vfn_0x1c(); virtual void s8_004F1A80_004F1A80_004F1A80(); virtual void s9_004F1A80_004F1A80_004F1A80(); virtual void vfn_0x28(uint); };
+struct T4F_004F1A80_004F1A80_004F1A80 { virtual void s0_004F1A80_004F1A80_004F1A80(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual Q4F_004F1A80_004F1A80_004F1A80* vfn_0x10(); };
 struct FV_004F1A80_004F1A80_004F1A80 { float* b; float* e; float* c; };
 struct TC_004641b0_3_004F1A80_004F1A80_004F1A80 { void FUN_004641b0(float*, uint, float*); };
 extern I4F_004F1A80_004F1A80_004F1A80* DAT_00b43ca8_004F1A80_004F1A80_004F1A80;
@@ -42,7 +42,7 @@ __forceinline void Resize5_004F1A80_004F1A80_004F1A80(FV_004F1A80_004F1A80_004F1
 }
 __forceinline float Sq_004F1A80_004F1A80_004F1A80(float x) { return x * x; }
 struct TS_004F1A80_004F1A80_004F1A80_004F1A80 {
-    char pad[0x3c];
+    char pad_0xad[0x3c];
     FV_004F1A80_004F1A80_004F1A80 a3c, a48, a54, a60;
     uint x6c;
     uint x70;
@@ -59,14 +59,14 @@ void TS_004F1A80_004F1A80_004F1A80_004F1A80::FUN_004f1a80()
     key[0] = 0x6534284a;
     key[1] = 0xca25875d;
     key[2] = 0x6a359c5c;
-    if (mgr->s3(key, 0xa52160f5, &out, 0, 0)) {
-        void* props = out->s7();
+    if (mgr->vfn_0xc(key, 0xa52160f5, &out, 0, 0)) {
+        void* props = out->vfn_0x1c();
         FUN_005fd4f0_004F1A80_004F1A80_004F1A80(props, 0x2a36e3cb, &x70);
         T4F_004F1A80_004F1A80_004F1A80* t74 = p74;
         if (t74) {
-            Q4F_004F1A80_004F1A80_004F1A80* q = t74->s4();
+            Q4F_004F1A80_004F1A80_004F1A80* q = t74->vfn_0x10();
             if (q) q->AddRef();
-            q->s10(x70);
+            q->vfn_0x28(x70);
             q->Release();
         }
         FV_004F1A80_004F1A80_004F1A80* v = &a3c;

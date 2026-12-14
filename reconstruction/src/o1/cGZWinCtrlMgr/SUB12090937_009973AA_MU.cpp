@@ -6,7 +6,6 @@
 typedef unsigned int uint32_t;
 typedef unsigned char uint8_t;
 typedef unsigned short uint16_t;
-#define FLD_009973AA(t, o) (*(t *)((char *)this + (o)))
 #define AT(t, p, o) (*(t *)((char *)(p) + (o)))
 
 template <class T> struct W_prmw_009973AA { T v; W_prmw_009973AA() {} W_prmw_009973AA(T x) : v(x) {} operator T &() { return v; } operator const T &() const { return v; } W_prmw_009973AA &operator=(T x) { v = x; return *this; } };
@@ -72,7 +71,7 @@ struct Ime_009973AA
 	long Init994A40_009973AA(void);   // 0x00994A40
 };
 struct ImeH_009973AA
-{
+{ char pad_0x0[0x20]; uint8_t f_0x20; 
 	bool f9969DD_009973AA(void *hwnd, unsigned msg, unsigned wp, int lp, bool *handled);
 	void f997A30_009973AA();
 	bool f9973AA();
@@ -94,9 +93,9 @@ public:
 #pragma code_seg(".text$009973AA")
 bool ImeH_009973AA::f9973AA()
 {
-    if (FLD_009973AA(uint8_t, 0x20))
+    if (f_0x20)
         return true;
-    FLD_009973AA(uint8_t, 0x20) = 1;
+    f_0x20 = 1;
     SvcG_009973AA sg;
     ((cAutoRefH_009973AA *)((char *)this + 0x24))->Assign(RefHold_009973AA(sg.p));
     FinderPtr_009973AA fp;

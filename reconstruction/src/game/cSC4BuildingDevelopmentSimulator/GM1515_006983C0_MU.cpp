@@ -18,7 +18,7 @@ template <class T> struct AR_698_006983C0 {
 };
 extern std::hash_map<unsigned long, ResKey_698_006983C0> g_wallKeys_B485CC_006983C0;
 struct BDevSim_698_006983C0 {
-    char pad[0x24]; ResMgr_698_006983C0 *resMgr;
+    char pad_0xad[0x24]; ResMgr_698_006983C0 *resMgr;
     bool LoadLotRetainingWallProperties(Lot_698_006983C0 *lot, unsigned long id);
 };
 #pragma code_seg(".text$006983C0")

@@ -12,12 +12,12 @@ struct M13Guard_004F64F0 { M13Lock_004F64F0* l;
   __forceinline M13Guard_004F64F0(M13Lock_004F64F0* x) : l(x) { l->Lock(); }
   __forceinline ~M13Guard_004F64F0() { l->Unlock(); } };
 struct M13Layer_004F64F0 { V4 V4 V4 V1 V1 virtual void Init(int);
-  char p[0x14]; int m18; int p2[2]; W_prmw_004F64F0<int> m24; W_prmw_004F64F0<int> p3; W_prmw_004F64F0<int> m2c; W_prmw_004F64F0<int> p4;
+  char pad_u1[0x14]; int m18; int p2[2]; W_prmw_004F64F0<int> m24; W_prmw_004F64F0<int> p3; W_prmw_004F64F0<int> m2c; W_prmw_004F64F0<int> p4;
   M13Layer_004F64F0(); static void* __cdecl operator new(unsigned int); };
 struct M13Node_004F64F0 { M13Node_004F64F0* next; M13Node_004F64F0* prev; M13Layer_004F64F0* data; };
 void* __cdecl M13_alloc_004F64F0(unsigned int);
 struct M13Mgr_004F64F0 { V16 virtual void Update_004F64F0(int, int, int, int, int, int);
-  char p[0x40]; M13Lock_004F64F0 lock; char p2[0xc]; std::list<M13Layer_004F64F0*> layers;
+  char pad_u2[0x40]; M13Lock_004F64F0 lock; char p2[0xc]; std::list<M13Layer_004F64F0*> layers;
   bool CreateLayer(int, int, int, int); };
 #pragma code_seg(".text$004F64F0")
 struct M13GL_004F64F0 { int u; M13Guard_004F64F0 g; __forceinline M13GL_004F64F0(M13Lock_004F64F0* x) : g(x) {} };

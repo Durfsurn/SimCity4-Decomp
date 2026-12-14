@@ -50,7 +50,7 @@ struct G133_005DED90Sec_005DED90 {
   virtual void d17();
   virtual void d18();
   virtual G133_005DED90Obj_005DED90* F4C();
-  char pad[0x2f-4];
+  char pad_0x4[0x2f-4];
   unsigned char fl;
   void SetAll00(unsigned f);
   void SetBase005e8b90(unsigned f);

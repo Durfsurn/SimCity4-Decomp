@@ -10,12 +10,12 @@ G198S_004BB360 *FUN_0041e270(G198S_004BB360 *o, const G198S_004BB360 *a, const c
 struct G198U_004BB360 {  virtual void d0(); virtual void d1(); virtual unsigned Release(); virtual void m0c(int a); virtual void d4(); virtual void d5(); virtual void d6(); virtual void d7(); virtual void m20(void *p); };
 struct G198P_004BB360 {  virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void m18(int a, int b, G198U_004BB360 **o); virtual void m1c(const char *s, G198U_004BB360 **o); };
 struct G198_004BB360 {
-    char pad[0x38];
+    char pad_0xad[0x38];
     char m38[0x38];
     G198P_004BB360 *m70;
     int m74;
     G198S_004BB360 s78;
-    char pad2[0x88 - 0x84];
+    char pad_0x84[0x88 - 0x84];
     int m88;
     void F(int u);
 };

@@ -12,7 +12,7 @@ struct cRZOStream
 	void *vptr;
 	uint32_t f4;
 	bool f8;
-	char pad9[3];
+	char pad_0xad9[3];
 	uint32_t fc;
 	cRZOStream(bool b);   // 0x0092BBDE
 };
@@ -21,7 +21,7 @@ struct cRZIStream
 	void *vptr;
 	uint32_t f4;
 	bool f8;
-	char pad9[3];
+	char pad_0xad9[3];
 	uint32_t fc;
 	cRZIStream(bool b);   // 0x0092BC14
 };
@@ -30,7 +30,7 @@ struct cRZNullOStream
 	void *vptr;
 	uint32_t f4;
 	bool f8;
-	char pad9[3];
+	char pad_0xad9[3];
 	uint32_t fc;
 	cRZNullOStream();     // 0x0092BC4A
 	cRZNullOStream *SDel(unsigned flags);   // 0x0092BC5E
@@ -41,7 +41,7 @@ struct cRZNullIStream
 	void *vptr;
 	uint32_t f4;
 	bool f8;
-	char pad9[3];
+	char pad_0xad9[3];
 	uint32_t fc;
 	bool f10;
 	cRZNullIStream();     // 0x0092BC80

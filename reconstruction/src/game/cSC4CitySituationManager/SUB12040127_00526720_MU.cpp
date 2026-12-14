@@ -14,7 +14,7 @@ struct V3_878_00526720 {
     __forceinline V3_878_00526720() { x = DAT_00b227e0_00526720; y = DAT_00b227e0_00526720; z = DAT_00b227e0_00526720; }
 };
 struct Xf878_00526720 {
-    char a, b; char pad[2];
+    char a, b; char pad_0xad[2];
     V3_878_00526720 m[3];
     V3_878_00526720 pos;
     float scale;
@@ -52,12 +52,12 @@ struct Sit526b_00526720 {
 struct Src526a_00526720 { V4 V1 V1 V1 virtual void s7(V3_878_00526720 *); };
 struct Src526b_00526720 { V4 V4 virtual void s8(V3_878_00526720 *); };
 struct CSM526_00526720 {
-    char pad[0x9f4];
+    char pad_0xad[0x9f4];
     Sit526b_00526720 *sit;
-    char pad2[0xa4c - 0x9f8];
+    char pad_0x9f8[0xa4c - 0x9f8];
     Src526a_00526720 *a4c;
     Src526b_00526720 *a50;
-    char pad3[0xae0 - 0xa54];
+    char pad_0xa54[0xae0 - 0xa54];
     int ae0;
     void FUN_00525430_00526720(int a, int b);
     void Handle(Sit526b_00526720 *p);

@@ -29,10 +29,10 @@ struct tFileI
 
 struct tRec48
 {
-	char pad[0x44];
+	char pad_0xad[0x44];
 	bool open44;
 	tFileI &F() { return *(tFileI *)((char *)this + 0x48); }
-	char pad2[0x148 - 0x45];
+	char pad_0x45[0x148 - 0x45];
 	int mode148;
 	int Length();
 	bool Read(void *data, uint32_t n);
@@ -72,10 +72,10 @@ bool tRec48::GetPosition(uint32_t *out)
 
 struct tRec44
 {
-	char pad[0x40];
+	char pad_0xad[0x40];
 	bool open40;
 	tFileI &F() { return *(tFileI *)((char *)this + 0x44); }
-	char pad2[0x144 - 0x41];
+	char pad_0x41[0x144 - 0x41];
 	int mode144;
 	int Position();
 	bool SeekPos(int n);

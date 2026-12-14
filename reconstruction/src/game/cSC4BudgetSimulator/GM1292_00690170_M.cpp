@@ -5,7 +5,7 @@
 #define V4 V1 V1 V1 V1
 struct K6Bud {
     V4 V4 virtual bool Spend(__int64 amt);
-    char pad[0x20]; __int64 funds; __int64 shown;
+    char pad_0xad[0x20]; __int64 funds; __int64 shown;
     void Reset();
     bool AddFunds(__int64 amt);
 };

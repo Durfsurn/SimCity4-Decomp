@@ -7,7 +7,7 @@ struct IDS3DL_0086C8D0 {
     virtual long __stdcall s16_0086C8D0() = 0; virtual long __stdcall s17_0086C8D0() = 0; virtual long __stdcall s18_0086C8D0() = 0;
     virtual long __stdcall SetPosition(float x, float y, float z, unsigned long apply) = 0;
 };
-struct Drv_0086C8D0 { char pad[0x40]; IDS3DL_0086C8D0 *l; };
+struct Drv_0086C8D0 { char pad_0xad[0x40]; IDS3DL_0086C8D0 *l; };
 extern "C" void FUN_0086ea30_0086C8D0(int a, int b, int *v);
 #pragma code_seg(".text$0086C8D0")
 void FUN_0086c8d0_0086C8D0(Drv_0086C8D0 *d, int a, int b)

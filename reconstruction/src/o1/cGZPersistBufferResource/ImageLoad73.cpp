@@ -96,7 +96,7 @@ public:
 	virtual uint32_t AddRef();
 	virtual uint32_t Release();
 	bool LoadNamed(cRZString &name, uint32_t a, uint32_t b, uint32_t c, uint32_t d);   // 0x0097878C
-	char pad[0x38 - 4];
+	char pad_0x4[0x38 - 4];
 };
 
 #pragma code_seg(".text$00979171")

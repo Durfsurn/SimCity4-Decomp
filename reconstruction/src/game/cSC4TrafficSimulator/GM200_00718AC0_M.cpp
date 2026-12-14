@@ -28,8 +28,8 @@ struct G200H_00718AC0 {
 };
 extern G200H_00718AC0 *DAT_00b43dc0;
 struct G200_00718AC0 {
-    char pad[0x1e4]; float f1e4; char pad1[0x40c - 0x1e8]; int f40c, f410; char pad2[0x420 - 0x414]; float f420; unsigned *vec; char pad3[0x43c - 0x428]; int f43c;
-    char pad4[0x724 - 0x440]; G200P_00718AC0 *p724, *p728;
+    char pad_0xad[0x1e4]; float f1e4; char pad_0x1e8[0x40c - 0x1e8]; int f40c, f410; char pad_0x414[0x420 - 0x414]; float f420; unsigned *vec; char pad_0x428[0x43c - 0x428]; int f43c;
+    char pad_0x440[0x724 - 0x440]; G200P_00718AC0 *p724, *p728;
     void A_00717D30(int *p);
     void B_00717E00(int *p);
     void C_0070DBA0();

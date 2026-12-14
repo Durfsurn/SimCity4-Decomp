@@ -16,9 +16,9 @@ struct G163_L_00469BE0 { virtual void a0(); virtual void a1(); virtual void a2()
 struct G163_T_00469BE0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void M2c(int s); };
 struct G163_M_00469BE0 { G163_O_00469BE0 *Ctor_009134D6(); };
 void *__cdecl G163_New_009133DA(unsigned n);
-struct G163_P_00469BE0 { int a; int b; int c; int d; char flag; char pad[0x28 - 0x11]; G163_T_00469BE0 *t; };
+struct G163_P_00469BE0 { int a; int b; int c; int d; char flag; char pad_0x11[0x28 - 0x11]; G163_T_00469BE0 *t; };
 struct G163_B_00469BE0 {
-    char pad[0x18]; G163_L_00469BE0 *l;
+    char pad_0xad[0x18]; G163_L_00469BE0 *l;
     bool Update(G163_P_00469BE0 *p, int state);
 };
 #pragma code_seg(".text$00469BE0")

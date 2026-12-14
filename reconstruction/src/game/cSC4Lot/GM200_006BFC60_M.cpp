@@ -4,7 +4,7 @@ struct G200I_006BFC60 {
 };
 extern G200I_006BFC60 *DAT_00b43d88;
 struct G200_006BFC60 {
-    char pad[0x20];
+    char pad_0xad[0x20];
     unsigned char x0, y0, x1, y1;
     long long GetLandValue();
 };

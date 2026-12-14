@@ -1,5 +1,5 @@
 struct G36Obj { virtual void v0(); virtual void v1(); virtual void v2(); virtual bool Test(int a); };
-struct G36L { char pad[0x40]; G36Obj **b; G36Obj **e; G36Obj *Find(int a); };
+struct G36L { char pad_0xad[0x40]; G36Obj **b; G36Obj **e; G36Obj *Find(int a); };
 struct G36Node { int f0; int f4; int f8; int fc; };
 struct G36T { G36Node *head; int count; void Erase(int n); void Clear(); };
 #pragma code_seg(".text$004698B0")

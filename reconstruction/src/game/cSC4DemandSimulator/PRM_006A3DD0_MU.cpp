@@ -11,7 +11,7 @@ struct G133_006A3DD0Obj_006A3DD0 {
 };
 struct G133_006A3DD0Map_006A3DD0 { G133_006A3DD0Obj_006A3DD0 **Find_00497a00(int *k); };
 struct G133_006A3DD0T_006A3DD0 { float Add005f4250(float f); };
-struct G133_006A3DD0Self_006A3DD0 { char pad[0x50]; G133_006A3DD0Map_006A3DD0 m; char pad2[0xb0-0x50-sizeof(G133_006A3DD0Map_006A3DD0)]; G133_006A3DD0T_006A3DD0 *t; float GetNeutralTaxRate(); };
+struct G133_006A3DD0Self_006A3DD0 { char pad_0xad[0x50]; G133_006A3DD0Map_006A3DD0 m; char pad_0xad2[0xb0-0x50-sizeof(G133_006A3DD0Map_006A3DD0)]; G133_006A3DD0T_006A3DD0 *t; float GetNeutralTaxRate(); };
 #pragma code_seg(".text$006A3DD0")
 float G133_006A3DD0Self_006A3DD0::GetNeutralTaxRate()
 {

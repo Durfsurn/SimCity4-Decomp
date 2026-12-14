@@ -1,15 +1,15 @@
 struct C83_00830690_00830690 {
     virtual ~C83_00830690_00830690();
     int a4_00830690, a8;
-    char p0c[0x18];
+    char pad_0xc[0x18];
     int a24_00830690;
-    char p28[0x19];
+    char pad_0x28[0x19];
     bool b41_00830690;
     char p42;
     bool b43_00830690;
-    char p44[0x30];
+    char pad_0x44[0x30];
     bool b74_00830690, b75_00830690;
-    char p76[0x3a];
+    char pad_0x76[0x3a];
     int b0_00830690;
     C83_00830690_00830690();
 };

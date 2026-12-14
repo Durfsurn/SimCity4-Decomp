@@ -9,7 +9,7 @@ __forceinline int FloorI_O_00515660(float v)
     return i;
 }
 template<class T> __forceinline const T& MinT_00515660(const T& a, const T& b) { return b < a ? b : a; }
-struct Grid_O_00515660 { int* data; char pad[8]; unsigned char w, h, shift; int* F(float x, float y); };
+struct Grid_O_00515660 { int* data; char pad_0xad[8]; unsigned char w, h, shift; int* F(float x, float y); };
 #pragma code_seg(".text$00515660")
 int* Grid_O_00515660::F(float x, float y)
 {

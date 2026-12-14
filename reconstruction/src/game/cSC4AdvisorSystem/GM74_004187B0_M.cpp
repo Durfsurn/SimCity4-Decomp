@@ -1,5 +1,5 @@
 struct G74Q_Obj_004187B0 {
-	virtual void v0();
+	virtual void vfn_0x0();
 	virtual void AddRef();
 	virtual void Release();
 	G74Q_Obj_004187B0* Ctor_0041DB50();
@@ -7,7 +7,7 @@ struct G74Q_Obj_004187B0 {
 };
 void* __cdecl G74Q_New_005E55E0(unsigned n);
 struct G74Q_Adv_004187B0 {
-	char pad[0x5c];
+	char pad_0xad[0x5c];
 	G74Q_Obj_004187B0* p;
 	void Fn();
 };

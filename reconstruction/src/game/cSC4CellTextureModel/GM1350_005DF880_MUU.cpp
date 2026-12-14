@@ -28,7 +28,7 @@ struct Attr_5DF880_005DF880_005DF880 {
     char f30;
     int f34;
     unsigned char f38, f39, f3a, f3b, f3c, f3d, f3e, f3f, f40, f41;
-    char p42[3];
+    char pad_0x42[3];
     unsigned char f45, f46;
     Attr_5DF880_005DF880_005DF880() {
         f30 = 0;

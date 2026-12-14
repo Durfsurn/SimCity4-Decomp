@@ -104,8 +104,8 @@ struct G162W_0056D530 {
   virtual void w28();
   virtual void w29();
   virtual void Vt30(unsigned a, int b);
-  char pad[0x40 - 4]; float px, py, pz; char pad1[0x24c - 0x4c]; G162Lot_0056D530 *lot; char pad2[0x274-0x250]; bool f274;
-  char pad3[0x2b0 - 0x275]; bool f2b0; char pad4[0x3d4 - 0x2b1]; float thr;
+  char pad_0x4[0x40 - 4]; float px, py, pz; char pad_0x4c[0x24c - 0x4c]; G162Lot_0056D530 *lot; char pad_0x250[0x274-0x250]; bool f274;
+  char pad_0x275[0x2b0 - 0x275]; bool f2b0; char pad_0x2b1[0x3d4 - 0x2b1]; float thr;
   void F();
 };
 #pragma code_seg(".text$0056D530")

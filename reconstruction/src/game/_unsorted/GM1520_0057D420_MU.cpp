@@ -15,7 +15,7 @@ extern Gl412p_0057D420 *g412p_0057D420;
 Ev412p_0057D420 *F412p_ev_0057D420();
 struct W412p_0057D420 : A412p_0057D420, B412p_0057D420, C412p_0057D420
 {
-    char pad[0x20 - 0x18];
+    char pad_0x18[0x20 - 0x18];
     bool act;
     H412p_0057D420 *h;
     virtual bool F();

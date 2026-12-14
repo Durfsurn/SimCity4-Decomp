@@ -1,7 +1,7 @@
 //@@block 0082FC30
 #include <algorithm>
 struct cGZDrawContext_0082FC30 {
-    char pad[0xa0];
+    char pad_0xad[0xa0];
     int mA[3];
     int mB[3];
     void F_0082F970_0082FC30(int, int);

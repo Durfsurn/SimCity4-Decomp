@@ -7,7 +7,7 @@
 #define V64 V16 V16 V16 V16
 struct E5530 { V4 virtual int f4(int, int, int, int, int); };
 struct P5530 { V16 V16 V16 V1 virtual E5530* f49(); };
-struct C5530 { char pad[0x28]; int m28; int SearchForEdge(P5530* p, int dir, char flip); };
+struct C5530 { char pad_0xad[0x28]; int m28; int SearchForEdge(P5530* p, int dir, char flip); };
 #pragma code_seg(".text$00605530")
 int C5530::SearchForEdge(P5530* p, int dir, char flip)
 {

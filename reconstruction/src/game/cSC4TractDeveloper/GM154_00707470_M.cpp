@@ -1,6 +1,6 @@
 struct G154_Vec_00707470 { int *b, *e, *c; void Assign_00462C10(const G154_Vec_00707470 *o); };
 struct G154_Cls_00707470 {
-    char pad[0x118];
+    char pad_0xad[0x118];
     G154_Vec_00707470 v;
     unsigned idx;
     void F(const G154_Vec_00707470 *o);

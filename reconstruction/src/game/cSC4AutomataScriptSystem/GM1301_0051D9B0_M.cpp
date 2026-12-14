@@ -3,7 +3,7 @@
 #pragma intrinsic(strlen)
 struct StrB52 { char *s, *f, *e; void Range(const char *a, const char *b, const char &t); };
 struct Str52 { unsigned vptr; StrB52 b; unsigned ref; };
-struct Rec52 { char p[0x14]; unsigned id; };
+struct Rec52 { char pad_u1[0x14]; unsigned id; };
 struct O52 {
   virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6();
   virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11(); virtual void v12();

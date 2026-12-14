@@ -1,7 +1,7 @@
 #include <list>
 struct Lk_0081CC10_0081CC10 { virtual void v0_0081CC10(); virtual void Lock(); virtual void Unlock(); int h; };
-struct Cur_0081CC10_0081CC10 { char pad[5]; bool b5; bool b6; char pad2[0x6c - 7]; int *idp; };
-struct Pad_0081CC10_0081CC10 { virtual void p0_0081CC10(); char pad[0xa0]; };
+struct Cur_0081CC10_0081CC10 { char pad_0xad[5]; bool b5; bool b6; char pad_0x7[0x6c - 7]; int *idp; };
+struct Pad_0081CC10_0081CC10 { virtual void p0_0081CC10(); char pad_0xad[0xa0]; };
 struct C_0081CC10_0081CC10 : Pad_0081CC10_0081CC10, Lk_0081CC10_0081CC10 {
     Cur_0081CC10_0081CC10 *cur;
     std::list<int> l;

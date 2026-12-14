@@ -1,7 +1,7 @@
 extern int DAT_00b22e20;
 void *__cdecl FUN_0090ffb1(void *, int, unsigned);
 struct G191_005B9DF0 {
-	char pad[0xc];
+	char pad_0xad[0xc];
 	int a, b, c;
 	G191_005B9DF0();
 };

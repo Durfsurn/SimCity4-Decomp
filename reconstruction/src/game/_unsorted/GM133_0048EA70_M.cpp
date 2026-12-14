@@ -1,6 +1,6 @@
 struct G133Q_0048EA70 {
     virtual void v0(); virtual void AddRef();
-    char pad[4];
+    char pad_0xad[4];
     bool QI(unsigned id, void **out);
 };
 #pragma code_seg(".text$0048EA70")

@@ -6,7 +6,7 @@ struct cStr_0062BF60 {
     void clear() { if (b != e) { *b = 0; e = b; } }
     bool IsNot(const cStr_0062BF60* o) const { return o != this; }
 };
-struct cIGZString { virtual void q0_0062BF60(); };
+struct cIGZString { virtual void vfn_0x0(); };
 struct cRZString : cIGZString {
     cStr_0062BF60 s; unsigned rc;
     cRZString(const char* t);

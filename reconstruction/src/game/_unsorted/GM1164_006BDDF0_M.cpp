@@ -10,12 +10,12 @@ struct I6BD1 { virtual void b1(); };
 struct I6BD2 { virtual void b2(); };
 struct T6BD : I6BD0, I6BD1, I6BD2 {
     char b0c; int f10, f14, f18, f1c, f20, f24, f28, f2c, f30;
-    char b34; char p35[7];
-    int f3c; int f40; char p44[0xc];
-    int f50; int f54; int f58; char p5c[0x14];
+    char b34; char pad_0x35[7];
+    int f3c; int f40; char pad_0x44[0xc];
+    int f50; int f54; int f58; char pad_0x5c[0x14];
     int f70; char b74; int f78;
     char c7c; char c7d; char c7e; char c7f; char c80; char c81; char c82;
-    int f84; int f88; L6BD lst; char p94[0xc]; int fa0;
+    int f84; int f88; L6BD lst; char pad_0x94[0xc]; int fa0;
     T6BD();
     virtual void a0();
     virtual void b1();

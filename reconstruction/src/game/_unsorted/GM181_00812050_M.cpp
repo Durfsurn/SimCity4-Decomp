@@ -1,9 +1,9 @@
 struct G181_00812050_O_00812050 { virtual void v0(); virtual void v1(); virtual void Release(); };
 struct G181_00812050 {
   virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void Next(int a);
-  char pad[4];
+  char pad_0xad[4];
   char f8;
-  char pad2[7];
+  char pad_0xad2[7];
   G181_00812050_O_00812050* f10;
   void M();
 };

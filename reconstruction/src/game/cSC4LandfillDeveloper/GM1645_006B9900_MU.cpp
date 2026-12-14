@@ -13,9 +13,9 @@ struct Item_6B_006B9900 {
     bool FUN_006bbef0(IStrm_6B_006B9900* s);
 };
 struct Own_6B_006B9900 {
-    char pad[0xc];
+    char pad_0xad[0xc];
     bool loaded;
-    char pad2[0x1b];
+    char pad_0xad2[0x1b];
     std::list<Item_6B_006B9900*> items;
     bool FUN_006b9900(IStrm_6B_006B9900* s);
 };

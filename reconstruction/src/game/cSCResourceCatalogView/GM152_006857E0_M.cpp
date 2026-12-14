@@ -6,7 +6,7 @@ struct G152P_006857E0 {
     virtual G152R_006857E0 *G2(int a, int b);
 };
 struct G152V_006857E0 {
-    char pad[0x110]; G152P_006857E0 *p;
+    char pad_0xad[0x110]; G152P_006857E0 *p;
     bool Get(G152R_006857E0 *out);
 };
 #pragma code_seg(".text$006857E0")

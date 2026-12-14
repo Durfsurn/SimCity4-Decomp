@@ -1,21 +1,21 @@
 struct G212Rec_007CC000;
-struct G212Svc_007CC000 { virtual void v0(); virtual void v1(); virtual void v2();  virtual void Add(void*); };
+struct G212Svc_007CC000 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8();  virtual void Add(void*); };
 struct G212Ref_007CC000 {
     G212Svc_007CC000* p;
     void Dtor_004495C0();
 };
 struct G212Msg_007CC000 {
-    virtual void v0(); virtual void AddRef(); virtual void Release(); virtual void v3(); virtual void v4();
+    virtual void vfn_0x0(); virtual void AddRef(); virtual void Release(); virtual void vfn_0xc(); virtual void vfn_0x10();
     virtual void S14(unsigned);
-    virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11();  virtual void S30(void*);
-    virtual void v13(); virtual void v14(); virtual void v15(); virtual void v16();  virtual void S44(void*);
+    virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c();  virtual void S30(void*);
+    virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40();  virtual void S44(void*);
     G212Msg_007CC000* Ctor_009134D6();
 };
 void* __cdecl New_009133DA(unsigned n);
-struct G212Mgr_007CC000 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4();  virtual void Q14(unsigned, unsigned, G212Ref_007CC000*); };
+struct G212Mgr_007CC000 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10();  virtual void Q14(unsigned, unsigned, G212Ref_007CC000*); };
 G212Mgr_007CC000* __cdecl Mgr_008793EC();
 struct G212C_007CC000 {
-    char pad[0x100];
+    char pad_0xad[0x100];
     int a[4];
     int b[4];
     void F(int mode);

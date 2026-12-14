@@ -6,9 +6,9 @@ public:
     virtual void v1_00A667B4();
     virtual void v2_00A667B4();
     cMpegX_00A667B4_00A667B4();
-    char pad4[0x24bc - 4];
+    char pad_0x4[0x24bc - 4];
     Trio_00A667B4_00A667B4 tr;
-    char pad[0x4a38 - 0x24c8];
+    char pad_0x24c8[0x4a38 - 0x24c8];
     bool open;
     int cnt;
 };

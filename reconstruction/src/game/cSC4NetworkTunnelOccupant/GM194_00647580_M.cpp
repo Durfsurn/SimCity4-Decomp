@@ -29,7 +29,7 @@ struct G194O_00647580 {
 };
 void __cdecl FUN_005d99a0(G194O_00647580 *o, G194R_00647580 *r);
 struct G194_00647580 {
-    char pad[0x1c8]; G194Q_00647580 *q;
+    char pad_0xad[0x1c8]; G194Q_00647580 *q;
     bool F_0061d8e0(G194O_00647580 *o);
     bool M(G194O_00647580 *o);
 };

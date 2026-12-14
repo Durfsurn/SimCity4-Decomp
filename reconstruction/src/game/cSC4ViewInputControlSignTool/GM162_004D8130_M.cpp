@@ -8,8 +8,8 @@ struct G162Ms_004D8130 { virtual void m0(); virtual void m1(); virtual void m2()
 struct G162P_004D8130 { G162Ms_004D8130 *p; void Dtor_004d7b60(); };
 G162Sw_004D8130 *__cdecl G162F_008793ec();
 struct G162T_004D8130 {
-	char pad0[4]; bool on; char pad1[0x28 - 5]; char l28[4]; int mode; G162C_004D8130 *ctl;
-	char pad2[0x7c - 0x34]; G162O_004D8130 *clip;
+	char pad_0xad0[4]; bool on; char pad_0x5[0x28 - 5]; char l28[4]; int mode; G162C_004D8130 *ctl;
+	char pad_0x34[0x7c - 0x34]; G162O_004D8130 *clip;
 	void SetSel_004d7fc0(int a);
 	void Base_005fafd0();
 	bool Shutdown();

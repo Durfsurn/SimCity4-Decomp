@@ -60,13 +60,13 @@ struct cISC4NetworkLotManager_VT_0060E7A0 {        // interface of cSC4NetworkLo
 };
 // ---- end generated types ----
 struct G122L_0060E7A0_0060E7A0 {
-	virtual void s0_0060E7A0(); virtual void AddRef(); virtual void s2(); virtual void s3_0060E7A0(); virtual void s4_0060E7A0(); virtual void s5_0060E7A0();
+	virtual void vfn_0x0(); virtual void AddRef(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();
 	virtual unsigned Key();
 };
 #include <vector>
 struct G122M_0060E7A0_0060E7A0 { std::vector<unsigned long> &At_0060E3C0(const unsigned &k); };
 struct G122_0060E7A0_0060E7A0 {
-	char pad[0x20]; G122M_0060E7A0_0060E7A0 m;
+	char pad_0xad[0x20]; G122M_0060E7A0_0060E7A0 m;
 	void Add(G122L_0060E7A0_0060E7A0 *l);
 };
 #pragma code_seg(".text$0060E7A0")

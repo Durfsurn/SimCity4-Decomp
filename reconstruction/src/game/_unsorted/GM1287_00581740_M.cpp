@@ -3,7 +3,7 @@ struct B337 { virtual void f0(); };
 struct S337 { S337(); virtual void g0(); int rc; };
 struct P337 { void *p; P337() : p(0) {} };
 struct X337 : B337, S337 {
-    P337 a; P337 b; int pad[4]; char c0; char c1; char pad2[0x12];
+    P337 a; P337 b; int pad[4]; char c0; char c1; char pad_0xad2[0x12];
     X337() : c0(0), c1(0) {}
     virtual void f0(); virtual void g0();
     void *operator new(unsigned n);

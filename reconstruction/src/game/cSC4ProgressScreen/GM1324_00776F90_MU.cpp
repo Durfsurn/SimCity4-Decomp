@@ -12,7 +12,7 @@ struct cSC4ProgressScreen776_00776F90 : cIGZWin776_00776F90, cRZRefCount {
     Z776_00776F90 z0c, z10, z14, z18, z1c;
     std::vector<int> v20;
     cRZString s[3];
-    char p68[0x10];
+    char pad_0x68[0x10];
     Rect776_00776F90 r78_00776F90;
     Rect776_00776F90 r88_00776F90;
     int m98_00776F90;

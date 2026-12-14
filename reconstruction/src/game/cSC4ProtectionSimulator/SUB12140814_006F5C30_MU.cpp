@@ -15,7 +15,7 @@ struct SimGrid_6F5C30_006F5C30 {
     virtual float GetCellSize(); V4 V1 V1 V1 virtual Grid_6F5C30_006F5C30 *GetData(); V1 V1 virtual void Fill(int);
 };
 struct ProtInfo_6F5C30_006F5C30 { float x; float z; float radius; int peak; int edge; int pad; };
-struct LotRec_6F5C30_006F5C30 { char pad0[0x10]; bool valid; float x; float y; float z; unsigned type; char pad24[8]; };
+struct LotRec_6F5C30_006F5C30 { char pad_0xad0[0x10]; bool valid; float x; float y; float z; unsigned type; char pad_0xad24[8]; };
 struct LotMgr_6F5C30_006F5C30 {
     V8 V1 V1 virtual bool GetLot(unsigned id, LotRec_6F5C30_006F5C30 *rec);
     virtual unsigned GetCount(unsigned kind);
@@ -47,7 +47,7 @@ public:
     V8 V4 virtual void GetInfoForType_006F5C30(unsigned type, ProtInfo_6F5C30_006F5C30 *info);
     virtual unsigned GetLotKind_006F5C30();
     virtual void GetInfoForBuilding_006F5C30(void *b, ProtInfo_6F5C30_006F5C30 *info);
-    char pad4[0x78];
+    char pad_0xad4[0x78];
     SimGrid_6F5C30_006F5C30 *grid;
     std::list<void *> buildings;
     void UpdateUnadjustedProtectionGrid();

@@ -3,7 +3,7 @@ void DeleteObj(void *p);        // 0x005E5620
 
 struct tTimer { void Start(); void Stop(); };    // 0x0089058F, 0x0088FF0A
 struct cSC4AnimationTickManager {
-	char pad[0x8d]; bool autoStep; char pad2[2]; int stepInterval; char pad3[4]; tTimer timer;
+	char pad_0xad[0x8d]; bool autoStep; char pad_0xad2[2]; int stepInterval; char pad_0xad3[4]; tTimer timer;
 	void EnableAutoStep(bool en, int interval);
 };
 

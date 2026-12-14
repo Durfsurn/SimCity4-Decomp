@@ -2,7 +2,7 @@ struct G85P_00424FE0 { virtual void d0(); virtual void d1(); virtual void d2(); 
 extern G85P_00424FE0 *DAT_00b43ccc;
 struct G85M_00424FE0 {
 	virtual void d0(); virtual void AddRef(); virtual void Release(); virtual void d3(); virtual void d4(); virtual void SetType(unsigned t);
-	char pad[0x28];
+	char pad_0xad[0x28];
 	G85M_00424FE0();
 	void *__cdecl operator new(unsigned n);
 };

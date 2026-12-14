@@ -1,5 +1,5 @@
-struct R86_00775410 { char pad[0x2d]; unsigned char key; char pad2[2]; };
-struct C86_00775410 { char pad[0x14]; int *out; char pad2[0x24]; int f3c; unsigned cnt; char pad3[0xc]; R86_00775410 *recs;
+struct R86_00775410 { char pad_0xad[0x2d]; unsigned char key; char pad_0xad2[2]; };
+struct C86_00775410 { char pad_0xad[0x14]; int *out; char pad_0xad2[0x24]; int f3c; unsigned cnt; char pad_0xad3[0xc]; R86_00775410 *recs;
   void M(bool asc); void F_007751A0(int x); };
 #pragma code_seg(".text$00775410")
 void C86_00775410::M(bool asc)

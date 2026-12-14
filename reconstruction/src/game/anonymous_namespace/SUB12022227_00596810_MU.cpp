@@ -20,7 +20,7 @@ struct AR836g_00596810 { void *Assign_0054db10(Ref836g_00596810 **p); };
 struct Key836g_00596810 { unsigned a, b, c; Key836g_00596810 &operator=(const Key836g_00596810 &o) { a = o.a; b = o.b; c = o.c; return *this; } };
 struct VB1_00596810 { int x; };
 struct VB2_00596810 { int y; };
-struct Ctx836g_00596810 : virtual VB1_00596810, virtual VB2_00596810 { virtual void vf_00596810(); char p8[0x88]; AR836g_00596810 f90; char p91[1]; Ref836g_00596810 *f94; Key836g_00596810 key; char fa4; };
+struct Ctx836g_00596810 : virtual VB1_00596810, virtual VB2_00596810 { virtual void vf_00596810(); char pad_u1[0x88]; AR836g_00596810 f90; char pad_0x91[1]; Ref836g_00596810 *f94; Key836g_00596810 key; char fa4; };
 struct This836g_00596810 { V1 V1 V1 virtual void M0C(VB2_00596810 *p); void Parse(Vec836g_00596810 *args, Ctx836g_00596810 *ctx); };
 #pragma code_seg(".text$00596810")
 void This836g_00596810::Parse(Vec836g_00596810 *args, Ctx836g_00596810 *ctx)

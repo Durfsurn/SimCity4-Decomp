@@ -20,7 +20,7 @@ extern Svc_0080D690_0080D690 *DAT_00b43ccc_0080D690;
 void *__cdecl Alloc_009133DA_0080D690(unsigned n);
 struct S_0080D690_0080D690 {
     D16_0080D690(a) D4_0080D690(b) virtual P_0080D690_0080D690 *Get(int id);
-    char pad[0x28 - 8];
+    char pad_0x8[0x28 - 8];
     __int64 tot;
     bool F(int id, bool on);
 };

@@ -10,12 +10,12 @@ struct Wd_00486BA0 { V1 V1 virtual void Rel(); V1 V1 virtual void v14(); V16 V4 
 struct Mgr_00486BA0 { V4 V1 V1 virtual void v18(Wd_00486BA0*); V1 V1 V1 virtual void v28(Wd_00486BA0*, int); };
 struct LotCfg_00486BA0;
 struct Host { V16 V16 V4 V1 virtual void v94(LotCfg_00486BA0*); V1 V1 V1 virtual int va4(Wd_00486BA0*); };
-struct LotInfo_00486BA0 { char p[0x20]; unsigned char b20; unsigned char b21; };
+struct LotInfo_00486BA0 { char pad_u1[0x20]; unsigned char b20; unsigned char b21; };
 extern Mgr_00486BA0* DAT_00b43ce0_00486BA0;
 extern unsigned DAT_00b43dc8_00486BA0;
 Wd_00486BA0* FUN_005f9390_00486BA0(unsigned*, unsigned, unsigned);
 struct LotCfg_00486BA0 {
-  void* vt; Host* m_4; char p0[0x188]; LotInfo_00486BA0* m_190;
+  void* vt; Host* m_4; char pad_u2[0x188]; LotInfo_00486BA0* m_190;
   void FUN_00486080_00486BA0(int, int, int);
   char FUN_00486ba0();
 };

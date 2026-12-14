@@ -2,7 +2,7 @@ struct G85O_007572A0 { virtual void d0(); virtual void d1(); virtual void d2(); 
 extern bool DAT_00b4bc5c;
 extern bool DAT_00b0d718;
 struct G85_007572A0 {
-	char pad[0x20]; G85O_007572A0 *f20; char p2[0x24]; char f48;
+	char pad_0xad[0x20]; G85O_007572A0 *f20; char pad_u1[0x24]; char f48;
 	void A_00756D20();
 	void B_007551C0(int a);
 	void C_00752240(int a, int b);

@@ -371,7 +371,7 @@ struct Lot_6F2790_006F2790 { VV16_6F2790_006F2790(a) VV16_6F2790_006F2790(b) VV1
 struct Mgr_6F2790_006F2790 { VV16_6F2790_006F2790(a) VV4_6F2790_006F2790(b) VV4_6F2790_006F2790(c) virtual void Get(Ls_6F2790_006F2790 *l, Lot_6F2790_006F2790 *lot); };
 bool __cdecl GetPropertyValue_5FD3C0_006F2790(void *p, unsigned id, char *v);
 struct PD_6F2790_006F2790 {
-    char pad[0xa14];
+    char pad_0xad[0xa14];
     Mgr_6F2790_006F2790 *mgr;
     void UpdateLotStateProps(Lot_6F2790_006F2790 *lot);
 };

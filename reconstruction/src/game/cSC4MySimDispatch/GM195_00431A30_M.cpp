@@ -15,11 +15,11 @@ struct G195O_00431A30 {
     virtual void M68(unsigned v);
 };
 struct G195B_00431A30 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void Post(G195O_00431A30 *o); };
-struct G195T_00431A30 { char pad[0x10]; G195B_00431A30 sub; };
+struct G195T_00431A30 { char pad_0xad[0x10]; G195B_00431A30 sub; };
 struct G195M_00431A30 { G195O_00431A30 *Ctor_009134D6(); };
 void *__cdecl G195New_009133DA(unsigned n);
 struct G195D_00431A30 {
-    char pad[0x11c];
+    char pad_0xad[0x11c];
     G195T_00431A30 *t;
     void Notify(unsigned a, unsigned b, unsigned c, unsigned d);
 };

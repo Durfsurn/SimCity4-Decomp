@@ -1,7 +1,7 @@
 //@@block 008027D0
 #include <vector>
-struct A27D0 { char pad[0x2c]; short rc; };
-struct B27D0 { char pad[0xc]; short rc; };
+struct A27D0 { char pad_0xad[0x2c]; short rc; };
+struct B27D0 { char pad_0xad[0xc]; short rc; };
 struct C27D0 { short rc; };
 struct RA27D0 { A27D0 *p; RA27D0(const RA27D0 &o) : p(o.p) { if (p) ++p->rc; } };
 struct RB27D0 { B27D0 *p; RB27D0(const RB27D0 &o) : p(o.p) { if (p) ++p->rc; } };

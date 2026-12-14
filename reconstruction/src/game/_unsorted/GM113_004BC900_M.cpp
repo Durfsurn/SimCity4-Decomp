@@ -2,7 +2,7 @@ struct G113T_004BC900 { virtual void t0(); virtual void t1(); virtual void t2();
 struct G113U_004BC900 { void Upd(int a, int b); };
 struct G113C_004BC900 {
     virtual void c0(); virtual void c1(); virtual void c2(); virtual void c3(); virtual void c4(); virtual void c5(); virtual void c6(); virtual void c7(); virtual void c8(); virtual void c9(); virtual void c10(); virtual void c11(); virtual void c12(); virtual void c13(); virtual void c14(); virtual void c15(); virtual void c16(); virtual void c17(); virtual void c18(); virtual void c19(); virtual void c20(); virtual void c21(); virtual void c22(); virtual void c23(); virtual void c24(); virtual bool Active();
-    char pad[0x1c-4]; G113T_004BC900 *tool; char pad2[0x34-0x20]; float scale; int ix; int iz; G113U_004BC900 u;
+    char pad_0x4[0x1c-4]; G113T_004BC900 *tool; char pad_0x20[0x34-0x20]; float scale; int ix; int iz; G113U_004BC900 u;
     void Refresh();
     bool OnMouseMove(int a, int b, int c);
 };

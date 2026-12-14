@@ -11,7 +11,7 @@ struct G177_Strm_00472990 {
     virtual unsigned char M48();
 };
 struct G177_Occ_00472990 {
-    char pad[0x30];
+    char pad_0xad[0x30];
     int f30, f34;
     char v38[12];
     int f44, f48, f4c;

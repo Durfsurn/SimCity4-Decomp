@@ -7,7 +7,7 @@ struct B2_007FEEA0_007FEEA0 {
     virtual void b0_007FEEA0(); virtual void b1_007FEEA0(); virtual void b2_007FEEA0(); virtual void b3_007FEEA0();
     virtual void b4_007FEEA0(); virtual void b5_007FEEA0(); virtual void b6_007FEEA0(); virtual void b7_007FEEA0();
     virtual ~B2_007FEEA0_007FEEA0();
-    char pad[0x40];
+    char pad_0xad[0x40];
 };
 template <int I> struct D_007FEEA0_007FEEA0 : public B1_007FEEA0_007FEEA0, public B2_007FEEA0_007FEEA0 {
     char body[0xc8 - 8 - sizeof(B2_007FEEA0_007FEEA0)];

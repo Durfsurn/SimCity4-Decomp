@@ -5,12 +5,12 @@ G151_Sa_00750AA0 *__cdecl G151_GetSrv_008793EC();
 struct G151_U_00750AA0 { virtual void s0(); virtual void AddRef(); };
 struct G151_U2_00750AA0 { virtual void s0(); virtual void AddRef(); virtual void s2(); virtual void s3(); virtual void s4(); virtual void s5(); virtual void s6(); virtual int V1c(); virtual int V20(); };
 struct G151_Hold_00750AA0 { G151_U_00750AA0 *p; void F_004495C0(); };
-struct G151_City_00750AA0 { char pad[0xc]; struct { char pad[0x43c]; char f43c; } *c; };
+struct G151_City_00750AA0 { char pad_0xad[0xc]; struct { char pad_0xad[0x43c]; char f43c; } *c; };
 extern G151_City_00750AA0 *DAT_00b43cc4;
 extern char DAT_00b4bd8d, DAT_00b4bd8c;
 void __cdecl G151_Fn_00750600(char c);
 struct G151_B_00750AA0 {
-    char pad[0xb4]; G151_U2_00750AA0 *f_b4; int f_b8, f_bc, f_c0; G151_U_00750AA0 *f_c4;
+    char pad_0xad[0xb4]; G151_U2_00750AA0 *f_b4; int f_b8, f_bc, f_c0; G151_U_00750AA0 *f_c4;
     bool Init(G151_U2_00750AA0 *p);
 };
 #pragma code_seg(".text$00750AA0")

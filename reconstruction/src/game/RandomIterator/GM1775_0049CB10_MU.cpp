@@ -1,6 +1,6 @@
 //@@block 0049CB10
 struct RandomIterator_0049CB10 {
-    char state; char mode; char p2[2];
+    char state; char mode; char pad_u1[2];
     struct R_0049CB10 { int x0, y0, x1, y1; int W() const { return x1 - x0 + 1; } } r; int count;
     unsigned short *begin, *end, *cap;
     int index, cur, step;

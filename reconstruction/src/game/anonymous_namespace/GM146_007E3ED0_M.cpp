@@ -1,6 +1,6 @@
 struct G146V_007E3ED0 { char *base; int a; int b; };
 struct G146L_007E3ED0 { int *p; int a; int b; };
-struct G146S_007E3ED0 { char pad0[0x90]; char *arr; char pad1[0xa0 - 0x94]; int *cnt; };
+struct G146S_007E3ED0 { char pad_0xad0[0x90]; char *arr; char pad_0x94[0xa0 - 0x94]; int *cnt; };
 extern char DAT_00abbcf8[];
 void __cdecl G146a_0067A660(G146L_007E3ED0 *out, G146V_007E3ED0 *v, int n);
 unsigned __cdecl G146b_0067AAF0(char *p, char *name, int z);

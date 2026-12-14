@@ -82,7 +82,7 @@ struct CS818_00818210 { int a, b; CS818_00818210(); };
 struct Addr818_00818210 { int a[4]; Addr818_00818210(int, int); };
 struct LN818_00818210 { LN818_00818210* next; LN818_00818210* prev; char v[0x20]; };
 struct L818_00818210 { LN818_00818210* h; L818_00818210() { h = 0; LN818_00818210* n = (LN818_00818210*)FUN_0090cf54_00818210(sizeof(LN818_00818210)); n->next = n; n->prev = n; h = n; } };
-struct X818_00818210 { char p[0x24]; X818_00818210(); };
+struct X818_00818210 { char pad_u1[0x24]; X818_00818210(); };
 struct T818_00818210 : VB818_00818210 {
     unsigned char f4_00818210; int f8_00818210, fc_00818210, f10;
     cRZString s14; cRZString s28; int f3c_00818210; cRZString s40;

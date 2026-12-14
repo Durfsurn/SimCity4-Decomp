@@ -159,13 +159,13 @@ struct cISC4PoliceSimulator_VT_006E1240 {        // interface of cSC4PoliceSimul
     virtual int GetPoliceStationCrimeCount_006E1240(int);   // +0xb0
 };
 // ---- end generated types ----
-struct O { virtual void d0_006E1240(); virtual void d1_006E1240(); virtual void d2_006E1240(); virtual void d3_006E1240(); virtual void d4_006E1240(); virtual void d5_006E1240(); virtual void d6_006E1240(); virtual void d7_006E1240(); virtual void d8_006E1240(); virtual void d9_006E1240(); virtual void d10_006E1240(); virtual void d11_006E1240(); virtual void d12_006E1240(); virtual void d13_006E1240(); virtual void d14_006E1240(); virtual void d15(); virtual void d16(); virtual void d17_006E1240(); virtual void d18_006E1240(); virtual void d19_006E1240(); virtual void d20_006E1240(); virtual void d21_006E1240(); virtual void d22_006E1240(); virtual void d23_006E1240(); virtual void d24_006E1240(); virtual void d25_006E1240(); virtual void d26_006E1240(); virtual void d27_006E1240(); virtual int Cnt(void* a); };
-struct K_006E1240 { virtual void d0_006E1240(); virtual void d1_006E1240(); virtual void d2_006E1240(); virtual void d3_006E1240(); virtual void d4_006E1240(); virtual void d5_006E1240(); virtual void* Get(); };
+struct O { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44(); virtual void vfn_0x48(); virtual void vfn_0x4c(); virtual void vfn_0x50(); virtual void vfn_0x54(); virtual void vfn_0x58(); virtual void vfn_0x5c(); virtual void vfn_0x60(); virtual void vfn_0x64(); virtual void vfn_0x68(); virtual void vfn_0x6c(); virtual int Cnt(void* a); };
+struct K_006E1240 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void* Get(); };
 struct Nd_006E1240 { Nd_006E1240* next; Nd_006E1240* prev; K_006E1240* k; };
 void __cdecl FUN_005fd480_006E1240(void* o, unsigned id, unsigned* out);
 void __cdecl FUN_005fe3c0_006E1240(void* o, unsigned id, int v);
 inline int Rnd_006E1240(float f) { f += 12582912.0f; return *(int*)&f - 0x4b400000; }
-struct P : O { char pad[0xd4 - 4]; Nd_006E1240* m_d4; int m_d8; int m_dc; int m_e0; void FUN_006e06e0_006E1240(float* out, void* o); void F(); };
+struct P : O { char pad_0x4[0xd4 - 4]; Nd_006E1240* m_d4; int m_d8; int m_dc; int m_e0; void FUN_006e06e0_006E1240(float* out, void* o); void F(); };
 #pragma code_seg(".text$006E1240")
 void P::F()
 {

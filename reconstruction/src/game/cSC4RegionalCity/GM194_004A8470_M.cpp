@@ -11,10 +11,10 @@ extern G194S_004A8470 *DAT_00b43ccc;
 struct G194A_004A8470 { void F_00411d70(); };
 struct G194B_004A8470 { void Clear_00421660(); };
 struct G194_004A8470 {
-    char pad[4]; char f4[8]; char b0c;
-    char pad2[0x90 - 0xd];
-    G194A_004A8470 a90; char pad3[0x18c - 0x91];
-    G194B_004A8470 b18c; char pad4[3]; G194B_004A8470 b190;
+    char pad_0xad[4]; char f4[8]; char b0c;
+    char pad_0xd[0x90 - 0xd];
+    G194A_004A8470 a90; char pad_0x91[0x18c - 0x91];
+    G194B_004A8470 b18c; char pad_0xad4[3]; G194B_004A8470 b190;
     bool M();
 };
 #pragma code_seg(".text$004A8470")

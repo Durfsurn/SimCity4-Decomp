@@ -2,7 +2,7 @@
 extern int __stdcall lib1_Free(void *p);        // 0x0090CD4A
 int lib1_A2DEA0(unsigned char *p, int n, int e);
 struct Pair { int a, b; };
-struct Ctx { char pad[0x428]; unsigned int flags; char pad2[0x458 - 0x42c]; int n; char pad3[0xa5c - 0x45c]; Pair pr[0x400]; };
+struct Ctx { char pad_0xad[0x428]; unsigned int flags; char pad_0x42c[0x458 - 0x42c]; int n; char pad_0x45c[0xa5c - 0x45c]; Pair pr[0x400]; };
 struct Ent { int pad0; void *a4; int pad8[2]; void *a10; int pad14; unsigned char *a18; int pad1c; void *a20; int pad24; void *a28; int pad2c; void *a30; int pad34; void *a38; int pad3c; unsigned char *a40; int pad44[5]; };
 struct Tbl { int count; Ent e[1]; };
 #pragma code_seg(".text$00A28D30")

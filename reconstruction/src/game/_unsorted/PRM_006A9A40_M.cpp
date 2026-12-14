@@ -1,5 +1,5 @@
 struct T405k { void G(); };
-struct S405k { char pad[0x48]; __int64 v; char pad2[0x10]; T405k *t; void F(__int64 d); };
+struct S405k { char pad_0xad[0x48]; __int64 v; char pad_0xad2[0x10]; T405k *t; void F(__int64 d); };
 #pragma code_seg(".text$006A9A40")
 void S405k::F(__int64 d)
 {

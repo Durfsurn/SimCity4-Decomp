@@ -165,18 +165,18 @@ struct Msg712_006F8070 {
     Msg712_006F8070 *FUN_009134d6();
 };
 struct Srv712_006F8070 { V1 V1 V1 virtual void Send(Msg712_006F8070 *); };
-struct Curve712_006F8070 { float FUN_005f4250(float); char pad[0x10]; };
+struct Curve712_006F8070 { float FUN_005f4250(float); char pad_0xad[0x10]; };
 extern const float DAT_00a823a4_006F8070;
 struct Sim712_006F8070 {
-    char p0[0x14];
+    char pad_u1[0x14];
     Srv712_006F8070 *srv;
-    char p1[0xa4 - 0x18];
+    char pad_0x18[0xa4 - 0x18];
     int fa4, fa8;
-    char p2[0x1c4 - 0xac];
+    char pad_0xac[0x1c4 - 0xac];
     unsigned A[20];
     unsigned B[20];
     Curve712_006F8070 curves[9];
-    char p3[0x348 - 0x2f4];
+    char pad_0x2f4[0x348 - 0x2f4];
     unsigned __int64 total;
     void FUN_006f7d00_006F8070(unsigned, unsigned);
     void Post();

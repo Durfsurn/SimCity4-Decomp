@@ -67,12 +67,12 @@ struct G194A_0076EE90_0076EE90 {
     virtual G194B_0076EE90_0076EE90 *Sc();
 };
 struct G194L_0076EE90_0076EE90 {
-    int vp; W_prmw_0076EE90<int> f4; char pad[0x30-8];
+    int vp; W_prmw_0076EE90<int> f4; char pad_0x8[0x30-8];
     G194L_0076EE90_0076EE90(int a, unsigned b, unsigned c, int d, int e);
     ~G194L_0076EE90_0076EE90();
 };
 struct G194_0076EE90_0076EE90 {
-    char pad[0x10];
+    char pad_0xad[0x10];
     G194A_0076EE90_0076EE90 *w;
     void M(unsigned id, char flag);
 };

@@ -1,4 +1,4 @@
-struct G127_El_00434BA0 { char pad[0x28]; void Copy_00425890(const G127_El_00434BA0 &o); };
+struct G127_El_00434BA0 { char pad_0xad[0x28]; void Copy_00425890(const G127_El_00434BA0 &o); };
 struct G127_Dq_00434BA0 {
     G127_El_00434BA0 *scur, *sfirst, *slast, **snode;
     G127_El_00434BA0 *fcur, *ffirst, *flast, **fnode;
@@ -20,7 +20,7 @@ struct G127_Dq_00434BA0 {
     }
 };
 struct G127_MD_00434BA0 {
-    char pad[0x160];
+    char pad_0xad[0x160];
     G127_Dq_00434BA0 dq;
     bool Add(const G127_El_00434BA0 &x, unsigned char flags);
 };

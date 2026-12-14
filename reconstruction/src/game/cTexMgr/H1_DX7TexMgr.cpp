@@ -9,9 +9,9 @@ namespace nSGLDX7
 struct sTexEntry
 {
 	bool valid;              // +0x00
-	char pad01[0x13];
+	char pad_0xad01[0x13];
 	uint32_t format;         // +0x14
-	char pad18[0x14];
+	char pad_0xad18[0x14];
 	void *surface;           // +0x2C
 };
 
@@ -23,7 +23,7 @@ public:
 	bool HasAlpha(uint32_t texture);         // 0x0088A4F0
 	sTexEntry *GetEntry(uint32_t texture);   // 0x0088A550
 private:
-	char pad[0x330];
+	char pad_0xad[0x330];
 	std::vector<sTexEntry> entries;   // +0x330
 };
 

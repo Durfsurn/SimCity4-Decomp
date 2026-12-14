@@ -2,7 +2,7 @@
 extern "C" __declspec(dllimport) int __stdcall DestroyWindow(void *h);
 void __cdecl FUN_005e5620(void *p);
 struct gm1254_W81F {
-    char pad[0x58];
+    char pad_0xad[0x58];
     void **p58;
     bool WindowShutdown();
 };

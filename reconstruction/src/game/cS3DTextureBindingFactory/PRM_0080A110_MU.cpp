@@ -21,7 +21,7 @@ struct HM80_0080A110 { E80_0080A110 *&Lookup(B80_0080A110 *const &k); };
 extern int DAT_00abd774_0080A110[];
 char __cdecl FindBitCounts80_0080A110(unsigned a, unsigned b, unsigned *r, unsigned *g, unsigned *bl, unsigned *al);
 struct F80_0080A110 {
-    char p0[0x28]; HM80_0080A110 map; char p2c[0x58 - 0x2c]; unsigned mem; unsigned num; char p60[0x78 - 0x60]; GL80_0080A110 *gl;
+    char pad_u1[0x28]; HM80_0080A110 map; char pad_0x2c[0x58 - 0x2c]; unsigned mem; unsigned num; char pad_0x60[0x78 - 0x60]; GL80_0080A110 *gl;
     void Find(unsigned a, unsigned b, unsigned c, int *levels, unsigned *w, unsigned *h);
     int FindBindingParams_0080A110(int a, unsigned b);
     E80_0080A110 *Create(P80_0080A110 *p);

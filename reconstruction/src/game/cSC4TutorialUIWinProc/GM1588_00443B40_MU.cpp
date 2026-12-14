@@ -9,7 +9,7 @@ struct cSC4TutorialUIWinProc_VT_00443B40 {        // vtable 00a86378, 5 slots (O
 };
 // ---- end generated types ----
 template <class T> struct W_prmw_00443B40 { T v; W_prmw_00443B40() {} W_prmw_00443B40(T x) : v(x) {} operator T &() { return v; } operator const T &() const { return v; } W_prmw_00443B40 &operator=(T x) { v = x; return *this; } };
-struct G147R_00443B40_00443B40 { char pad[8]; int a8; int ac; };
+struct G147R_00443B40_00443B40 { char pad_0xad[8]; int a8; int ac; };
 struct G147Q_00443B40_00443B40 { G147R_00443B40_00443B40 *Look_004b5d10(int k); };
 struct G147Svc_00443B40_00443B40 { virtual void a0_00443B40(); virtual void a1_00443B40(); virtual void a2(); virtual void a3_00443B40(); virtual void a4_00443B40(); virtual void a5_00443B40(); virtual void a6_00443B40(); virtual void a7_00443B40(); virtual void a8(); virtual void a9_00443B40(); virtual void a10_00443B40(); virtual void a11_00443B40(); virtual void a12_00443B40(); virtual void a13_00443B40(); virtual void a14_00443B40(); virtual void a15_00443B40(); virtual void a16_00443B40(); virtual void a17_00443B40(); virtual void a18_00443B40(); virtual void a19_00443B40(); virtual void a20_00443B40(); virtual void a21_00443B40(); virtual void a22_00443B40(); virtual void a23_00443B40(); virtual void a24_00443B40(); virtual void a25_00443B40(); virtual void a26_00443B40(); virtual void a27_00443B40(); virtual void a28_00443B40(); virtual void a29_00443B40(); virtual void a30_00443B40(); virtual void a31_00443B40(); virtual void a32_00443B40(); virtual void a33_00443B40(); virtual void a34_00443B40(); virtual void a35_00443B40(); virtual void a36_00443B40(); virtual void a37_00443B40(); virtual void a38_00443B40(); virtual void a39_00443B40(); virtual void a40_00443B40(); virtual void a41_00443B40(); virtual void a42_00443B40(); virtual void a43_00443B40(); virtual void a44_00443B40(); virtual void a45_00443B40(); virtual void a46_00443B40(); virtual void a47_00443B40(); virtual void a48_00443B40(); virtual G147Q_00443B40_00443B40 *Get(); };
 extern G147Svc_00443B40_00443B40 *DAT_00b43c94_00443B40;
@@ -19,11 +19,11 @@ struct G147T_00443B40_00443B40 {
 	virtual void v0_00443B40();
 	virtual void t1(); virtual void t2(); virtual void t3(); virtual void t4_00443B40(); virtual void t5_00443B40(); virtual void t6_00443B40(); virtual void t7_00443B40(); virtual void t8_00443B40();
 	virtual G147X_00443B40_00443B40 *GetX_00443B40();
-	char pad1[0x18 - 4];
+	char pad_0x4[0x18 - 4];
 	G147W_00443B40_00443B40 *w;
-	char pad2[0x30 - 0x1c];
+	char pad_0x1c[0x30 - 0x1c];
 	W_prmw_00443B40<int> cur;
-	char pad3[0x48 - 0x34];
+	char pad_0x34[0x48 - 0x34];
 	int *b48, *b4c;
 	void Fn_004439f0_00443B40();
 	int Reset(int a, int b);

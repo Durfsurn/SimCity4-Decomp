@@ -18,7 +18,7 @@ struct G177_N_0049AC40 {
     }
 };
 struct G177_L_0049AC40 {
-    char pad[0x148];
+    char pad_0xad[0x148];
     G177_N_0049AC40 *hdr;
     int f14c;
     unsigned Fn_0049A7F0();

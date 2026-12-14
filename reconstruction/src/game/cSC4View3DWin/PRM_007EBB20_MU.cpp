@@ -29,7 +29,7 @@ void* New(unsigned);
 void Free(void*);
 char SetCaption(Win*, unsigned, void*);
 struct View_007EBB20 {
-    char p0[0x40c]; Win* x40c;
+    char pad_u1[0x40c]; Win* x40c;
     void Update(int p1, int p2);
 };
 #pragma code_seg(".text$007EBB20")

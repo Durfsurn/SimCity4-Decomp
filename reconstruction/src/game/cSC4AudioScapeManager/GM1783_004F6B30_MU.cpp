@@ -14,7 +14,7 @@ struct AsUList_004F6B30
 struct AsRegion_004F6B30 { unsigned lo, hi; };
 struct AsInst_004F6B30
 {
-    char pad[0x24];
+    char pad_0xad[0x24];
     AsUList_004F6B30 l24;
     AsUList_004F6B30 l28;
     int x2c;
@@ -31,7 +31,7 @@ struct AsPool_004F6B30 { void Free(AsInst_004F6B30 *p); };
 extern AsPool_004F6B30 g_asPool_b098a8_004F6B30;
 struct AsGroup_004F6B30
 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     int id;
     std::list<AsInst_004F6B30 *> insts;
     int nInsts;
@@ -42,11 +42,11 @@ struct AsGroup_004F6B30
 };
 struct cSC4AudioScapeManager_004F6B30
 {
-    char pad[0xc];
+    char pad_0xad[0xc];
     int x0c;
-    char pad10[0x44 - 0x10];
+    char pad_0x10[0x44 - 0x10];
     AsLock_004F6B30 lock;
-    char pad48[0x54 - 0x48];
+    char pad_0x48[0x54 - 0x48];
     std::list<AsGroup_004F6B30 *> groups;
     bool UpdateInstance(int id, int x);
 };

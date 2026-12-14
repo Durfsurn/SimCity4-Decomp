@@ -1,7 +1,7 @@
 void *__cdecl G84S_New_005E55E0(unsigned n);
 struct G84S_L_005FD9F0 { G84S_L_005FD9F0 *Ctor_0090DC0F(); virtual void s0(); virtual void AddRef(); virtual void s2(); virtual void s3(); virtual void s4(); virtual void s5(); virtual void s6(); virtual void Add(int v); };
 struct G84S_E_005FD9F0 { int a; int b; };
-struct G84S_005FD9F0 { char pad[8]; G84S_E_005FD9F0 *begin; G84S_E_005FD9F0 *end; bool M(G84S_L_005FD9F0 **out); };
+struct G84S_005FD9F0 { char pad_0xad[8]; G84S_E_005FD9F0 *begin; G84S_E_005FD9F0 *end; bool M(G84S_L_005FD9F0 **out); };
 #pragma code_seg(".text$005FD9F0")
 bool G84S_005FD9F0::M(G84S_L_005FD9F0 **out)
 {

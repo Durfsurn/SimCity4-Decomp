@@ -40,7 +40,7 @@ struct G170A_Svc_0080EBE0 { virtual void a0_0080EBE0(); virtual void AddRef(); v
 extern G170A_Svc_0080EBE0 *DAT_00b43d64_0080EBE0;
 #include "cRZAutoRefCount.h"
 struct G170A_Obj_0080EBE0 {
-  char pad[0x80]; long long base; float rate; char pad2[0x18]; cRZAutoRefCount<G170A_Svc_0080EBE0> svc;
+  char pad_0xad[0x80]; long long base; float rate; char pad_0xad2[0x18]; cRZAutoRefCount<G170A_Svc_0080EBE0> svc;
   long long F0080EBE0();
 };
 #pragma code_seg(".text$0080EBE0")

@@ -46,9 +46,9 @@ struct G6B1V_006B15F0 { virtual void a0_006B15F0(); virtual void a1_006B15F0(); 
     virtual void Remove(G6B1O_006B15F0 *o, int a, int b); };
 typedef std::list<G6B1O_006B15F0 *, A6B1_006B15F0<G6B1O_006B15F0 *> > L6B1_006B15F0;
 struct G6B1_006B15F0 {
-    char pad[0x14];
+    char pad_0xad[0x14];
     G6B1V_006B15F0 *m14;
-    char pad2[0xa4 - 0x18];
+    char pad_0x18[0xa4 - 0x18];
     L6B1_006B15F0 l;
     void F(int n);
 };

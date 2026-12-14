@@ -29,7 +29,7 @@ __forceinline GA692_006C9C80* GetGA692_006C9C80()
 }
 struct Node692_006C9C80 { Node692_006C9C80* next; Node692_006C9C80* prev; int val; };
 struct List692_006C9C80 { Node692_006C9C80* head; void Clear(); };
-struct Item692_006C9C80 { char type; char pad[0x27]; std::vector<unsigned> ids; };
+struct Item692_006C9C80 { char type; char pad_0xad[0x27]; std::vector<unsigned> ids; };
 typedef std::vector<Item692_006C9C80> IVec692_006C9C80;
 struct V3692_006C9C80 { float x, y, z; };
 struct Pt692_006C9C80 { int x, z; };
@@ -39,7 +39,7 @@ struct Child692_006C9C80 { V16 V16 V16 virtual void Apply(List692_006C9C80*); };
 Mgr692_006C9C80* FUN_00602680_006C9C80();
 struct Self692_006C9C80 {
     V16 V16 V4 V1 V1 V1 virtual void Calc_006C9C80(int, Obj692_006C9C80*, Item692_006C9C80*, V3692_006C9C80*, int*);
-    char pad[0x24];
+    char pad_0xad[0x24];
     Child692_006C9C80* m28;
     void Run(int a1, Obj692_006C9C80* a2, int a3);
 };

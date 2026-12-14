@@ -43,14 +43,14 @@ struct S4Tmp { void *vt; S4Std s; int x; void FUN_00408480(const char *); };
 extern S4I *DAT_00b43cec;
 S4I *FUN_00913c46();
 struct S4Proc {
-    char p0[0x10];
+    char pad_u1[0x10];
     S4I *x10;
-    char p14[8];
+    char pad_0x14[8];
     unsigned char b1c;
-    char p1d[3];
+    char pad_0x1d[3];
     int x20;
     unsigned char b24;
-    char p25[3];
+    char pad_0x25[3];
     char x28[0x34];
     unsigned char b5c;
     void FUN_007755a0();

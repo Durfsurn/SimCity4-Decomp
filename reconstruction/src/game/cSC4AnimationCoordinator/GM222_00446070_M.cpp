@@ -11,7 +11,7 @@ struct G222O_00446070 {
     virtual void V8(G222V_00446070 *v);
 };
 struct G222_00446070 {
-    char pad[0x4c];
+    char pad_0xad[0x4c];
     int n;
     void F(G222O_00446070 *o, int *px, int *pz);
 };

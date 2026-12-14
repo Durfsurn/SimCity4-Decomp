@@ -374,12 +374,12 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 
 struct IA684 { virtual void a(); };
 struct IB684 { virtual void b(); };
-struct CB684 { CB684(); virtual void c(); char pad[0xe0]; };
-struct Var684 { Var684(); char pad[0x14]; };
+struct CB684 { CB684(); virtual void c(); char pad_0xad[0xe0]; };
+struct Var684 { Var684(); char pad_0xad[0x14]; };
 struct Z3 { int ff8, ffc, f100; Z3() : ff8(0), ffc(0), f100(0) {} };
 struct View684 : IA684, IB684, CB684 {
   struct H104 { int v; H104() : v(0) {} };
-  int fec; char pf0[8]; Z3 z; H104 f104; Var684 v108; unsigned char f11c, f11d;
+  int fec; char pad_0xf0[8]; Z3 z; H104 f104; Var684 v108; unsigned char f11c, f11d;
   View684();
   virtual void a(); virtual void b(); virtual void c();
 };

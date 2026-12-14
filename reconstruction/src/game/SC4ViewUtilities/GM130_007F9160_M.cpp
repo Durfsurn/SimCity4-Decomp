@@ -1,5 +1,5 @@
 struct G130V_007F9160 {
-    char pad[4];
+    char pad_0xad[4];
     int dummy;
     bool Ray_007F9080(int x, int y, float *pt, float *dir);
     bool Ground_007F9160(int x, int y, float *out);

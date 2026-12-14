@@ -4,7 +4,7 @@ struct G84P_Sa_0078CFC0 { virtual void s0(); virtual void s1(); virtual void s2(
 G84P_Sa_0078CFC0 *__cdecl G84P_GetSrv_008793EC();
 struct G84P_Rf_0078CFC0 { virtual void f0(); virtual void AddRef(); virtual void Release(); };
 struct G84P_Hold_0078CFC0 { G84P_Rf_0078CFC0 *p; void Dtor_004495C0(); };
-struct G84P_0078CFC0 { char pad[4]; G84P_Rf_0078CFC0 *obj; bool M(); };
+struct G84P_0078CFC0 { char pad_0xad[4]; G84P_Rf_0078CFC0 *obj; bool M(); };
 #pragma code_seg(".text$0078CFC0")
 bool G84P_0078CFC0::M()
 {

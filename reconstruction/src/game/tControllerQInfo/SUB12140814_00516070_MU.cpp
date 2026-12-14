@@ -15,7 +15,7 @@ struct Sim51_00516070 { V16 V16 V1 virtual LotMgr51_00516070 *GetLotMgr(); V4 V1
 struct Occ51_00516070 { V4 V4 V1 V1 virtual void GetBoundingBox(Vec51_00516070 *, Vec51_00516070 *); };
 extern Sim51_00516070 *DAT_00b43cec_00516070;
 extern float DAT_00b227cc_00516070;
-struct Q51_00516070 { char p0[8]; Vec51_00516070 pos; float d14, d18, d1c; char done; void InitQueuePoint(Occ51_00516070 *occ); };
+struct Q51_00516070 { char pad_u1[8]; Vec51_00516070 pos; float d14, d18, d1c; char done; void InitQueuePoint(Occ51_00516070 *occ); };
 __forceinline int Fl51_00516070(float f)
 {
     float t = (f - 0.5f) + 12582912.0f;

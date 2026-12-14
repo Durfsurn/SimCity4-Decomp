@@ -12,11 +12,11 @@ struct H8B { V4 V4 virtual void GetPos(H8V* v); };
 struct H8 {
     V4 V4 virtual bool Has(int f);
     H8B b4;
-    char p8[0xa0 - 8]; float fa0;
-    char pa4[0xb8 - 0xa4]; float fb8;
-    char pbc[0xd0 - 0xbc]; float fd0;
-    char pd4[0xe8 - 0xd4]; float fe8;
-    char pec[0x184 - 0xec]; float s0, s1, s2, s3, s4, s5;
+    char pad_0x8[0xa0 - 8]; float fa0;
+    char pad_0xa4[0xb8 - 0xa4]; float fb8;
+    char pad_0xbc[0xd0 - 0xbc]; float fd0;
+    char pad_0xd4[0xe8 - 0xd4]; float fe8;
+    char pad_0xec[0x184 - 0xec]; float s0, s1, s2, s3, s4, s5;
     void Recompute();
 };
 #pragma code_seg(".text$0061D230")

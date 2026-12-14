@@ -15,7 +15,7 @@ struct InputStream {
 	void *nonRamID;                 // +8
 	unsigned char byteBuf;          // +0xC
 	unsigned char cache[512];       // +0xD
-	unsigned char pad20D[3];
+	unsigned char pad_0xad20d[3];
 	unsigned long cacheRemaining;   // +0x210
 	unsigned long cacheCount;       // +0x214
 	unsigned long cachePos;         // +0x218
@@ -62,7 +62,7 @@ struct sfntClass {
 	MemBox *t4c, *t50;              // +0x4c, +0x50
 	Tbl2 *t54, *t58;                // +0x54, +0x58
 	CmapTab *cmap;                  // +0x5c
-	char pad60[0xc8 - 0x60];
+	char pad_0x60[0xc8 - 0x60];
 	tsiMemObject *mem;              // +0xC8
 };
 #pragma code_seg(".text$0089B12D")

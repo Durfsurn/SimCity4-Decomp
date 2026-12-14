@@ -1,5 +1,5 @@
 #include <hash_map>
-struct G260M_0065EB00 { char pad[0x14]; std::hash_map<unsigned, int> m; bool Get(unsigned k, int *out); };
+struct G260M_0065EB00 { char pad_0xad[0x14]; std::hash_map<unsigned, int> m; bool Get(unsigned k, int *out); };
 #pragma code_seg(".text$0065EB00")
 bool G260M_0065EB00::Get(unsigned k, int *out)
 {

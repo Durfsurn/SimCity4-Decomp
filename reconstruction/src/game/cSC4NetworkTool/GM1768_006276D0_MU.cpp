@@ -19,13 +19,13 @@ struct Occ_006276D0 {
   void FUN_0061d230();
 };
 struct M48_006276D0 { V16 V4 virtual char f20(Occ2_006276D0*,int); };
-struct Cell_006276D0 { int a; int b; char p[0x4c]; char m54; char p2[3]; float m58; float m5c; float m60; float m64; };
+struct Cell_006276D0 { int a; int b; char pad_u1[0x4c]; char m54; char pad_u2[3]; float m58; float m5c; float m60; float m64; };
 struct Node_006276D0 { Node_006276D0* next; Node_006276D0* prev; Occ_006276D0* val; };
 typedef std::list<Occ_006276D0*> List_006276D0;
 void* FUN_0090cf54_006276D0(int);
 struct Tool_006276D0 {
   V16 V16 V16 V4 V1 V1 virtual void f54(Cell_006276D0*,Occ_006276D0**,void*,uint);
-  char p0[0x44]; M48_006276D0* m48; char p1[0x1bc]; int m208; char p2[0x158]; int m364;
+  char pad_u3[0x44]; M48_006276D0* m48; char pad_u4[0x1bc]; int m208; char pad_u5[0x158]; int m364;
   void FUN_00624860_006276D0(Occ_006276D0*,int,float*,int,uint);
   void FUN_006272f0_006276D0(int,int,int);
   void FUN_006276d0(Cell_006276D0* c, List_006276D0* l, char f, int a4, int a5, int a6, int a7, int a8);

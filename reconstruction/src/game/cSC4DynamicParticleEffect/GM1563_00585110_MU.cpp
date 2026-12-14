@@ -15,7 +15,7 @@ extern G152G_00585110_00585110 *DAT_00b43dd0_00585110;
 void *__cdecl G152_New_005E55E0_00585110(unsigned n);
 struct G152D_00585110_00585110 {
     virtual void a0_00585110(); virtual void AddRef();
-    char pad[0x30 - 4]; int cnt; char pad2[0x60 - 0x34];
+    char pad_0x4[0x30 - 4]; int cnt; char pad_0x34[0x60 - 0x34];
     G152D_00585110_00585110();
     void Init();
     static G152D_00585110_00585110 *Get();

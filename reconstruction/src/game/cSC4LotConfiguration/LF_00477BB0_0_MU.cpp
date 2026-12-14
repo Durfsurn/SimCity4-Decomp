@@ -1,5 +1,5 @@
 //@@block 00477BB0
-struct Ob11_00477BB0 { int f0; float x; int f8; float y; float f10; float f14; float f18; float f1c; char pad[0x14]; };
+struct Ob11_00477BB0 { int f0; float x; int f8; float y; float f10; float f14; float f18; float f1c; char pad_0xad[0x14]; };
 struct V11_00477BB0 { Ob11_00477BB0* b; Ob11_00477BB0* e; };
 extern const float DAT_00a8cea8_00477BB0;
 #pragma code_seg(".text$00477BB0")

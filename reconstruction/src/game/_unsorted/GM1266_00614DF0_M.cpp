@@ -161,7 +161,7 @@ extern undefined PTR_PTR_00a80784;
 extern undefined PTR_PTR_00a81174;
 extern undefined PTR_PTR_00aa1f38;
 
-struct G1266L_00614DF0 { virtual void s0(); virtual void Lock(); virtual void Unlock(); };
+struct G1266L_00614DF0 { virtual void vfn_0x0(); virtual void Lock(); virtual void Unlock(); };
 struct G1266P_00614DF0 { void *Alloc_5B9FC0(int n); };
 extern G1266P_00614DF0 DAT_00b626a0;
 void *__cdecl G1266_copy_623FA0(void *first, void *last, void *d, void *tag);

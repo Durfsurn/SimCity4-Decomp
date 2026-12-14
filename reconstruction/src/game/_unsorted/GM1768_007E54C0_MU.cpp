@@ -6,7 +6,7 @@ struct G162Tmp_007E54C0_007E54C0 { char x[16]; G162Tmp_007E54C0_007E54C0(); ~G16
 struct G162Dv_007E54C0_007E54C0 { char *b; char *e; unsigned size() const { return (e - b) >> 4; } void Resize_007d0fd0_007E54C0(unsigned n, const G162Tmp_007E54C0_007E54C0 &t); void resize(unsigned n) { Resize_007d0fd0_007E54C0(n, G162Tmp_007E54C0_007E54C0()); } };
 struct G162D_007E54C0_007E54C0 : virtual G162Vb1_007E54C0_007E54C0, virtual G162Vb2_007E54C0_007E54C0 {
     virtual void f0_007E54C0();
-    char pad[0xa8 - 8]; G162Dv_007E54C0_007E54C0 v; char pad1[4]; unsigned f_b4;
+    char pad_0x8[0xa8 - 8]; G162Dv_007E54C0_007E54C0 v; char pad_0xad1[4]; unsigned f_b4;
 };
 struct G162Vec_007E54C0_007E54C0 { unsigned *b; unsigned *e; unsigned *c; void Free() { if (b) G162Del_0090cf63_007E54C0(b); } };
 void __cdecl G162Fn_0067a660_007E54C0(G162Vec_007E54C0_007E54C0 *v, char **a, int one);

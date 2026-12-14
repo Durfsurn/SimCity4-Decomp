@@ -392,46 +392,45 @@ struct U_6D5_006D5420 { virtual void d0_006D5420(); virtual void d1_006D5420(); 
 struct D_6D5_006D5420 { virtual void d0_006D5420(); virtual void d1_006D5420(); virtual void Release(); virtual void d3_006D5420(); virtual void d4_006D5420(); virtual void d5_006D5420(); virtual void M18(void *a, unsigned b); };
 struct O_6D5_006D5420 { virtual void d0_006D5420(); virtual void AddRef(); virtual void Release(); Q16 Q1 virtual void Set3(void *); };
 struct C_6D5_006D5420 { Q16 Q16 Q16 Q1 Q1 virtual O_6D5_006D5420 *G50(); };
-#define FLD_006D5420(T, o) (*(T *)((char *)this + (o)))
-struct S_6D5_006D5420 { bool Shutdown(); void Clr_006D5420(void *p); };
+struct S_6D5_006D5420 { char pad_0x0[0xc]; char f_0xc; char pad_0xd[0x13]; U_6D5_006D5420 * f_0x20; U_6D5_006D5420 * f_0x24; D_6D5_006D5420 * f_0x28; U_6D5_006D5420 * f_0x2c; U_6D5_006D5420 * f_0x30;  bool Shutdown(); void Clr_006D5420(void *p); };
 #pragma code_seg(".text$006D5420")
 bool S_6D5_006D5420::Shutdown()
 {
-    if (FLD_006D5420(char, 0xc))
+    if (f_0xc)
     {
-        FLD_006D5420(char, 0xc) = 0;
+        f_0xc = 0;
         Clr_006D5420((char *)this + 0x18);
         Clr_006D5420((char *)this + 0x1c);
         O_6D5_006D5420 *o = (*(C_6D5_006D5420 **)&DAT_00b43cec_006D5420)->G50();
         o->AddRef();
         o->Set3((char *)this + 4);
         o->Release();
-        if (FLD_006D5420(D_6D5_006D5420 *, 0x28))
+        if (f_0x28)
         {
-            FLD_006D5420(D_6D5_006D5420 *, 0x28)->M18((char *)this + 4, 0x99ef1142);
-            FLD_006D5420(D_6D5_006D5420 *, 0x28)->M18((char *)this + 4, 0x99ef1143);
-            FLD_006D5420(D_6D5_006D5420 *, 0x28)->Release();
-            FLD_006D5420(D_6D5_006D5420 *, 0x28) = 0;
+            f_0x28->M18((char *)this + 4, 0x99ef1142);
+            f_0x28->M18((char *)this + 4, 0x99ef1143);
+            f_0x28->Release();
+            f_0x28 = 0;
         }
-        if (FLD_006D5420(U_6D5_006D5420 *, 0x30))
+        if (f_0x30)
         {
-            FLD_006D5420(U_6D5_006D5420 *, 0x30)->Release();
-            FLD_006D5420(U_6D5_006D5420 *, 0x30) = 0;
+            f_0x30->Release();
+            f_0x30 = 0;
         }
-        if (FLD_006D5420(U_6D5_006D5420 *, 0x2c))
+        if (f_0x2c)
         {
-            FLD_006D5420(U_6D5_006D5420 *, 0x2c)->Release();
-            FLD_006D5420(U_6D5_006D5420 *, 0x2c) = 0;
+            f_0x2c->Release();
+            f_0x2c = 0;
         }
-        if (FLD_006D5420(U_6D5_006D5420 *, 0x24))
+        if (f_0x24)
         {
-            FLD_006D5420(U_6D5_006D5420 *, 0x24)->Release();
-            FLD_006D5420(U_6D5_006D5420 *, 0x24) = 0;
+            f_0x24->Release();
+            f_0x24 = 0;
         }
-        if (FLD_006D5420(U_6D5_006D5420 *, 0x20))
+        if (f_0x20)
         {
-            FLD_006D5420(U_6D5_006D5420 *, 0x20)->Release();
-            FLD_006D5420(U_6D5_006D5420 *, 0x20) = 0;
+            f_0x20->Release();
+            f_0x20 = 0;
         }
     }
     return true;

@@ -487,7 +487,7 @@ struct ITgt_C060_0057C060 { virtual void f0_0057C060(); virtual void f1(); virtu
     virtual void f7(); virtual void f8_0057C060(); virtual void f9_0057C060(); virtual void f10(); virtual bool Do(int, int); };
 struct Obj_C060_0057C060
 {
-    char pad[0xc];
+    char pad_0xad[0xc];
     ITgt_C060_0057C060 *tgt;
     bool F(IMsg_C060_0057C060 *msg);
 };

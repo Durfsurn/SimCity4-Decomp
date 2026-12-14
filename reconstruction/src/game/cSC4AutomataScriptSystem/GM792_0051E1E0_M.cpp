@@ -1,18 +1,17 @@
 //@@block 0051E1E0
-#define M(T,o) (*(T*)((char*)this+(o)))
 extern void* PTR_00a80810[];
 void FUN_0090cf63(void*);
 struct Tbl {
-  int st; void** vt; char* p; char pad[0xc]; int ref; char bad; char pad2[3];
+  int st; void** vt; char* p; char pad_0xad[0xc]; int ref; char bad; char pad_0xad2[3];
   Tbl(int, int);
   __forceinline ~Tbl() { vt = PTR_00a80810; if (p) FUN_0090cf63(p); }
 };
 char FUN_005fb4e0(int, const char*, float*, int);
-struct Sys { char ImportAirplaneParams(int name, float* o); };
+struct Sys { char pad_0x0[0x18]; int f_0x18;  char ImportAirplaneParams(int name, float* o); };
 #pragma code_seg(".text$0051E1E0")
 char Sys::ImportAirplaneParams(int name, float* o)
 {
-  Tbl t(M(int,0x18), name);
+  Tbl t(f_0x18, name);
   if (!t.bad && t.ref != -1) {
     FUN_005fb4e0(t.st, "Mass", o, t.ref);
     if (t.ref == -1) goto out;

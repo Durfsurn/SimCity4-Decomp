@@ -1,5 +1,5 @@
 struct Q111_0069F490 { virtual void a0(); virtual void a1(); virtual void a2(); virtual bool Has(unsigned id); };
-struct O111_0069F490 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5();
+struct O111_0069F490 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();
     virtual Q111_0069F490 *GetQ(); virtual unsigned GetType(); };
 struct F111_0069F490 { bool Inc(O111_0069F490 *o); };
 #pragma code_seg(".text$0069F490")

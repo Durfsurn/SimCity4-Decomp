@@ -4,7 +4,7 @@ extern G319P DAT_00b09fec;
 extern char PTR_FUN_00a99e70[], PTR_FUN_00a99e38[];
 void FUN_0090cf63(void *);
 struct __declspec(novtable) G319I { virtual void i0() = 0; };
-struct G319H { ~G319H(); virtual void h0(); char pad[0x14]; };
+struct G319H { ~G319H(); virtual void h0(); char pad_0xad[0x14]; };
 struct G319BV { void *s; int f, e; __forceinline ~G319BV() { void *b = s; if (b) FUN_0090cf63(b); } };
 struct G319Q { int a; G319BV b; int n; void F584660(); __forceinline ~G319Q() { F584660(); } };
 struct G319X : G319I, G319H {

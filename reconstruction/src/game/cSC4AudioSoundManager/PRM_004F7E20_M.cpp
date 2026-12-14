@@ -20,7 +20,7 @@ struct G158Q_004F7E20 {
   virtual bool Get(unsigned a, unsigned b, G158O_004F7E20 **out, int, int, int, int);
 };
 struct G158_004F7E20 {
-    char pad[0x5c];
+    char pad_0xad[0x5c];
     G158Q_004F7E20 *q;
     bool F();
 };

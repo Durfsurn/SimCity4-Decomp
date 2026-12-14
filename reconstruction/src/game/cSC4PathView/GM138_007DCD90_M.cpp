@@ -1,4 +1,4 @@
-struct G138D_007DCD90 { virtual void p0(); virtual void p1(); virtual void p2(); virtual void p3(); virtual void p4(); virtual void p5(); virtual void p6(); virtual void p7(); virtual void p8(); virtual void p9(); virtual void v10(); void Reg(); };
+struct G138D_007DCD90 { virtual void p0(); virtual void p1(); virtual void p2(); virtual void p3(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); void Reg(); };
 struct G138C_007DCD90 { int p0, p1, p2; char p3[0x43c - 0xc]; char flag; };
 struct G138W_007DCD90 { int p0, p1, p2; G138C_007DCD90 *c; };
 struct G138S_007DCD90 {

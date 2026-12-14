@@ -2,7 +2,7 @@ struct G137N_0048A080 { int c; G137N_0048A080* parent; G137N_0048A080* left; G13
 void G137Free_0090CF63(void* p);
 void G137Del_005E5620(void* p);
 struct G137M_0048A080 {
-	char pad[0x20];
+	char pad_0xad[0x20];
 	G137N_0048A080* hdr;
 	void Flush();
 };

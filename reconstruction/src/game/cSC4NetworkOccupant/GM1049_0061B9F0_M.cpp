@@ -19,7 +19,7 @@ struct Ref_61B {
     __forceinline ~Ref_61B() { if (p) p->Release(); }
 };
 struct Occ_61B {
-    char pad[0xc]; PH_61B ph;
+    char pad_0xad[0xc]; PH_61B ph;
     void SetOneWayDirections(unsigned char d);
 };
 #pragma code_seg(".text$0061B9F0")

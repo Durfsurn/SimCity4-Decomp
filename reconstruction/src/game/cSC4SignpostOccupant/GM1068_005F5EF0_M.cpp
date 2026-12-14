@@ -17,7 +17,7 @@ struct G5F_Vec { void* b; void* e; void* c; void* erase(void*, void*); __forcein
 struct G5F_Mgr { V4 virtual void F10(G5F_Key*, G5F_Sub*, G5F_Vec*); };
 extern G5F_Mgr* DAT_00b43ce4;
 struct G5F_Sign {
-    char p0[0x98]; G5F_Sub m98; char p1[0x574 - 0x9c]; G5F_Vec v574;
+    char pad_u1[0x98]; G5F_Sub m98; char pad_0x9c[0x574 - 0x9c]; G5F_Vec v574;
     void LoadTextures();
 };
 #pragma code_seg(".text$005F5EF0")

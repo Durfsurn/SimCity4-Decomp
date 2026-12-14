@@ -1,4 +1,4 @@
-struct Pk61_0061B3A0 { char pad[0xc]; char b[0x1c]; float m; };
+struct Pk61_0061B3A0 { char pad_0xad[0xc]; char b[0x1c]; float m; };
 struct A61_0061B3A0 { int x; float y; int z; };
 struct B61_0061B3A0 { int x, y, z; };
 unsigned char __cdecl FUN_005d6580(Pk61_0061B3A0 *, void *, void *, void *, void *);

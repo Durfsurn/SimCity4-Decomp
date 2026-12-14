@@ -17,7 +17,7 @@ struct G118Lst_004E1840 {
     }
 };
 struct G118L_004E1840 {
-    char pad[0x138];
+    char pad_0xad[0x138];
     G118Lst_004E1840 lst;
     void F();
 };

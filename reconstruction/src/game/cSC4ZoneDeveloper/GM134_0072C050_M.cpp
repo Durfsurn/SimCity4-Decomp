@@ -6,13 +6,13 @@ struct G134T_0072C050 {
 };
 struct G134F_0072C050 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual int S18(int a, int b, int z); };
 struct G134C_0072C050 {
-    char pad0[4];
+    char pad_0xad0[4];
     G134F_0072C050 f4;
-    char pad1[0x91];
+    char pad_0xad1[0x91];
     char f99;
-    char pad2[0x3e];
+    char pad_0xad2[0x3e];
     G134T_0072C050 fd8;
-    char pad3[0x08];
+    char pad_0xad3[0x08];
     G134T_0072C050 fe4;
     bool F(int a, int b);
 };

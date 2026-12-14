@@ -20,7 +20,7 @@ struct cIMgrX_008B2380 : Fill<7>
 struct sInfoX_008B2380
 {
 	cIWinX_008B2380 *win;
-	char pad[0x3c];
+	char pad_0xad[0x3c];
 	int busy;      // 0x40
 	int f44;
 	bool done;     // 0x48
@@ -34,9 +34,9 @@ struct cDbgWinOuter_008B2380
 typedef std::map<uint32_t, sInfoX_008B2380 *> tInfoMap_008B2380;
 struct cDbgWinX_008B2380
 {
-	char p00[0x24];
+	char pad_0x0[0x24];
 	int depth;         // 0x24
-	char p28[8];
+	char pad_0x28[8];
 	cIMgrX_008B2380 *mgr;       // 0x30
 	int p34;
 	tInfoMap_008B2380 infos;    // 0x34

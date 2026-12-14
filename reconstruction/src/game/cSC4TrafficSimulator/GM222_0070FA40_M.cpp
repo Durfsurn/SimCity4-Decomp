@@ -1,16 +1,16 @@
-struct G222E_0070FA40 { unsigned char b0; unsigned char flags; char pad[6]; };
+struct G222E_0070FA40 { unsigned char b0; unsigned char flags; char pad_0xad[6]; };
 struct G222_0070FA40 {
-    char pad0[0x58];
+    char pad_0xad0[0x58];
     unsigned short *tbl;
-    char pad1[0x88 - 0x5c];
+    char pad_0x5c[0x88 - 0x5c];
     G222E_0070FA40 *f88;
-    char pad2[0x94 - 0x8c];
+    char pad_0x8c[0x94 - 0x8c];
     G222E_0070FA40 *f94;
-    char pad3[0xa0 - 0x98];
+    char pad_0x98[0xa0 - 0x98];
     G222E_0070FA40 *fa0;
-    char pad4[0xac - 0xa4];
+    char pad_0xa4[0xac - 0xa4];
     G222E_0070FA40 *fac;
-    char pad5[0x194 - 0xb0];
+    char pad_0xb0[0x194 - 0xb0];
     int f194;
     int F70ddd0(int a, int b, int *y, int *x);
     bool F(int a1, int a2);

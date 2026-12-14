@@ -4,7 +4,7 @@ extern "C" int __cdecl sscanf(const char *, const char *, ...);
 extern "C" int __cdecl atoi(const char *);
 struct G222S_00817F60 { const char *b; const char *e; };
 struct G222_00817F60 {
-    char pad[0x58];
+    char pad_0xad[0x58];
     G222S_00817F60 *p58;
     G222S_00817F60 *p5c;
     int F();

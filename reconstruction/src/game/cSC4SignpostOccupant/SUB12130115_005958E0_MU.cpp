@@ -3,7 +3,7 @@ extern "C" double __cdecl atan2(double, double);
 #pragma intrinsic(atan2)
 
 // ---- 005958E0: secondary-base override sets a primary-base flag (this = B subobject at +0x44C)
-struct P_005958E0_005958E0 { virtual void p0_005958E0(); bool flag; char pad[0x447]; };
+struct P_005958E0_005958E0 { virtual void p0_005958E0(); bool flag; char pad_0xad[0x447]; };
 struct B_005958E0_005958E0 { virtual void f(); };
 struct D_005958E0_005958E0 : P_005958E0_005958E0, B_005958E0_005958E0 { void f(); };
 #pragma code_seg(".text$005958E0")
@@ -11,7 +11,7 @@ void D_005958E0_005958E0::f() { flag = true; }
 #pragma code_seg()
 
 // ---- 00675FC0 / 00675FD0: AddRef/Release of a class whose cIGZUnknown base sits at +0x90
-struct P_00675FC0_005958E0 { virtual ~P_00675FC0_005958E0(); int x; unsigned int count; char pad[0x84]; };
+struct P_00675FC0_005958E0 { virtual ~P_00675FC0_005958E0(); int x; unsigned int count; char pad_0xad[0x84]; };
 struct U_00675FC0_005958E0 { virtual bool QueryInterface(unsigned int, void **); virtual unsigned int AddRef(); virtual unsigned int Release(); };
 struct D_00675FC0_005958E0 : P_00675FC0_005958E0, U_00675FC0_005958E0 { ~D_00675FC0_005958E0(); unsigned int AddRef(); unsigned int Release(); };
 #pragma code_seg(".text$00675FC0")

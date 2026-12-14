@@ -4,7 +4,7 @@ void FUN_005e5620_004BC230(void *p);
 void *FUN_005e55e0_004BC230(unsigned n);
 template <class T> struct W_prmw_004BC230 { T v; W_prmw_004BC230() {} W_prmw_004BC230(T x) : v(x) {} operator T &() { return v; } operator const T &() const { return v; } W_prmw_004BC230 &operator=(T x) { v = x; return *this; } };
 struct G198_004BC230_004BC230 {
-    char pad[8];
+    char pad_0xad[8];
     W_prmw_004BC230<unsigned> m8;
     unsigned mc;
     char *m10;

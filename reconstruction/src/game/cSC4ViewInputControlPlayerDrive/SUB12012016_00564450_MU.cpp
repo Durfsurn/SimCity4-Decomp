@@ -59,16 +59,16 @@ public:
 protected:
     void StopDriving_00564450();
 
-    char pad00[0x1c];
+    char pad_0xad00[0x1c];
     cIGZMessageServer2_00564450* mpMS2;
-    char pad20[0x40];
+    char pad_0xad20[0x40];
     cRZAutoRefCount<cIGZUnknown> mpDriveTarget;
-    char pad64[0x28];
+    char pad_0xad64[0x28];
     cRZAutoRefCount<cISC4SoundLoop_00564450> mpEngineSound;
     cRZAutoRefCount<cISC4SoundLoop_00564450> mpIdleSound;
     cRZAutoRefCount<cISC4SoundLoop_00564450> mpSkidSound;
     cRZAutoRefCount<cISC4SoundLoop_00564450> mpHornSound;
-    char pad9C[4];
+    char pad_0xad9c[4];
     cRZAutoRefCount<cISC4SoundLoop_00564450> mpStartSound;
 };
 

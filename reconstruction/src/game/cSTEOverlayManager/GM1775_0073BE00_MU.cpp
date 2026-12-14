@@ -20,13 +20,13 @@ struct Buf73_0073BE00 { void *s, *f, *e; ~Buf73_0073BE00() { if (s) Free73_0073B
 struct P73_0073BE00 { Obj73_0073BE00 *p; ~P73_0073BE00() { if (p) p->Fn(); } };
 struct R73_0073BE00 { RC73_0073BE00 *p; ~R73_0073BE00() { if (p) p->rel(); } };
 struct D73_0073BE00 : Bs0_0073BE00, Bs1_0073BE00, Bs2_0073BE00, Bs3_0073BE00 {
-    char p0[0x24 - 0x14]; Buf73_0073BE00 f24;
-    char p1[0x88 - 0x30]; R73_0073BE00 f88, f8c, f90;
-    char p2[0x98 - 0x94]; VB_73_0073BE00 f98;
-    char p3[0xac - 0xa4]; Buf73_0073BE00 fac;
-    char p4[0xc0 - 0xb8]; Buf73_0073BE00 fc0;
-    char p5[0xd4 - 0xcc]; P73_0073BE00 fd4;
-    char p6[0xf0 - 0xd8]; VA_73_0073BE00 ff0;
+    char pad_0x14[0x24 - 0x14]; Buf73_0073BE00 f24;
+    char pad_0x30[0x88 - 0x30]; R73_0073BE00 f88, f8c, f90;
+    char pad_0x94[0x98 - 0x94]; VB_73_0073BE00 f98;
+    char pad_0xa4[0xac - 0xa4]; Buf73_0073BE00 fac;
+    char pad_0xb8[0xc0 - 0xb8]; Buf73_0073BE00 fc0;
+    char pad_0xcc[0xd4 - 0xcc]; P73_0073BE00 fd4;
+    char pad_0xd8[0xf0 - 0xd8]; VA_73_0073BE00 ff0;
     ~D73_0073BE00();
 };
 #pragma code_seg(".text$0073BE00")

@@ -5,7 +5,7 @@ struct G19F { float fv; int Ge(float* p); };
 struct G19U { unsigned Prev() { return ((unsigned*)this)[-1]; } };
 struct G19V { unsigned pad1[0x74/4]; unsigned* b; unsigned* e; unsigned Back(); };
 struct G19X {
-  virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual bool v5();
+  virtual void v0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual bool vfn_0x14();
   void Cb(); bool Init();
   int Fa(G19P* p, unsigned a);
 };

@@ -17,13 +17,13 @@ struct RoWin_007947D0 {
   virtual void SetCursor(int, int);
   V4 V1 V1
   virtual void Invalidate();
-  char pad4[0xa8 - 4];
+  char pad_0x4[0xa8 - 4];
   RoRect_007947D0 area;
-  char padb8[0xda - 0xb8];
+  char pad_0xb8[0xda - 0xb8];
   bool dragging;
   char paddb;
   int resizeType;
-  char pade0[0xec - 0xe0];
+  char pad_0xe0[0xec - 0xe0];
   int cursorId;
   int lastX, lastY;
   char GZAmCapturing_007947D0(); RoCurMgr_007947D0* GetCursorManager(); char GetResizeType_007947D0(int, int, int*, int*);

@@ -6,7 +6,7 @@ struct G188_006D61B0 {
  virtual void v20(); virtual void v21(); virtual void v22(); virtual void v23(); virtual void v24();
  virtual void v25(); virtual void v26(); virtual void v27(); virtual void v28(); virtual void v29();
  virtual void v30(); virtual void v31(); virtual void v32(); virtual void D(int f);
- char f4; char pad[3]; unsigned ref;
+ char f4; char pad_0xad[3]; unsigned ref;
  int Release();
 };
 #pragma code_seg(".text$006D61B0")

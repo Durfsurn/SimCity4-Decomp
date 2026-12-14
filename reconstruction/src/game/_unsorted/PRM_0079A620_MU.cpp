@@ -1,7 +1,7 @@
 //@@block 0079A620
 template <class T> struct W_prmw_0079A620 { T v; W_prmw_0079A620() {} W_prmw_0079A620(T x) : v(x) {} operator T &() { return v; } operator const T &() const { return v; } W_prmw_0079A620 &operator=(T x) { v = x; return *this; } };
 struct P79A_0079A620 { int a; int b; };
-struct C79A_0079A620 { char pad[0xf8]; W_prmw_0079A620<int> mF8; int mFC; int m100; P79A_0079A620 F(unsigned n); };
+struct C79A_0079A620 { char pad_0xad[0xf8]; W_prmw_0079A620<int> mF8; int mFC; int m100; P79A_0079A620 F(unsigned n); };
 #pragma code_seg(".text$0079A620")
 P79A_0079A620 C79A_0079A620::F(unsigned n)
 {

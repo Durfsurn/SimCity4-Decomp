@@ -2,7 +2,7 @@ struct G149P1_00576D80 { virtual void a0(); int p4; };
 struct G149Sec_00576D80 { virtual void b0(); };
 struct G149Ev_00576D80 : G149P1_00576D80, G149Sec_00576D80 {
     int f0c, f10, f14;
-    char pad[0x38 - 0x18];
+    char pad_0x18[0x38 - 0x18];
     int f38;
     char tail[0x120 - 0x3c];
     G149Ev_00576D80();

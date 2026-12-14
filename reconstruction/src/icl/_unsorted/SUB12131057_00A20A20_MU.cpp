@@ -1,7 +1,7 @@
 // flags: icl
 extern float lib_k_BBD818, lib_k_BBD81C_00A20A20;
 int lib_A3E2D0_00A20A20_00A20A20(int a, int b, int w, int h, int c, int alpha, int q, int flag);
-struct S_00A20A20_00A20A20 { char pad[0x10]; int w; int h; char pad2[0x430 - 0x18]; int f430; char pad3[4]; int f438; };
+struct S_00A20A20_00A20A20 { char pad_0xad[0x10]; int w; int h; char pad_0x18[0x430 - 0x18]; int f430; char pad_0xad3[4]; int f438; };
 __forceinline int Hi_00A20A20(int v, int hi) { return v > hi ? hi : v; }
 #pragma code_seg(".text$00A20A20")
 int lib_A20A20_00A20A20(S_00A20A20_00A20A20 *s, int c, int a, int b)

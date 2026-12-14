@@ -12,7 +12,7 @@ struct Msg_00812AA0 : IUnk_00812AA0 {
     virtual void SetC(int);
     Msg_00812AA0* Init(); // 0x9134d6
 };
-struct IHandler_00812AA0 { virtual void v0_00812AA0(); virtual void v1_00812AA0(); virtual void v2_00812AA0(); virtual void Handle(Msg_00812AA0*); };
+struct IHandler_00812AA0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void Handle(Msg_00812AA0*); };
 struct Str_00812AA0 {
     char* b; char* e; char* cap;
     unsigned size() const { return e - b; }
@@ -36,22 +36,22 @@ void* __cdecl operator_new_00812AA0(unsigned); // 0x9133da
 void ThreadProc_00812AA0(); // 0x816990
 extern void* PTR_FUN_00a80810_00812AA0[];
 struct Ftp_00812AA0 {
-    char p0[0x1c];
+    char pad_u1[0x1c];
     long m1c;
-    char p20[8];
+    char pad_0x20[8];
     IHandler_00812AA0* m28;
-    char p2c[0x1b8 - 0x2c];
+    char pad_0x2c[0x1b8 - 0x2c];
     int m1b8;
     int m1bc;
-    char p1c0[4];
+    char pad_0x1c0[4];
     int m1c4;
     Str_00812AA0 m1c8;
     Str_00812AA0 m1d4;
     Str_00812AA0 m1e0;
-    char p1ec[0xa14 - 0x1ec];
+    char pad_0x1ec[0xa14 - 0x1ec];
     char ma14;
     char ma15;
-    char pa16[2];
+    char pad_0xa16[2];
     DirObj_00812AA0 ma18;
     char Send_00812AA0(LStr_00812AA0*);       // 0x812290
     char Reply_00812AA0(int*, char*); // 0x813d30

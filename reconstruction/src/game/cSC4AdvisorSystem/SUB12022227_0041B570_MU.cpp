@@ -33,8 +33,8 @@ void __cdecl FUN_0090cf63_0041B570(void*);
 template<class T> struct ARC_0041B570 { T* p; T* operator->() const { return p; } ARC_0041B570& operator=(T* q) { T* o = p; if (q != o) { if (q) q->f1(); p = q; if (o) o->f2(); } return *this; } };
 struct TS_0041B570_0041B570 {
     V16 V4 V4 virtual void f24();
-    char listener[0x28 - 4]; bool b28; bool b29; char p2a[0x50 - 0x2a]; int n50; int p54;
-    ARC_0041B570<Lua_0041B570> lua; Ref_0041B570* r5c; int p60; ARC_0041B570<Sched_0041B570> sched; char p68[0x80 - 0x68]; std::vector<unsigned long> handles;
+    char listener[0x28 - 4]; bool b28; bool b29; char pad_0x2a[0x50 - 0x2a]; int n50; int p54;
+    ARC_0041B570<Lua_0041B570> lua; Ref_0041B570* r5c; int p60; ARC_0041B570<Sched_0041B570> sched; char pad_0x68[0x80 - 0x68]; std::vector<unsigned long> handles;
     char FUN_00418940_0041B570(int);
     char FUN_0041a4f0_0041B570();
     void FUN_0041a2c0_0041B570();

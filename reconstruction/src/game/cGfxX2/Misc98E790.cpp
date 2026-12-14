@@ -16,11 +16,11 @@ class cGfxX2
 {
 public:
 	void Set98E790(u8 on);
-	char pad[0x34];
+	char pad_0xad[0x34];
 	u32 mode;          // +0x34
-	char pad2[0xa2 - 0x38];
+	char pad_0x38[0xa2 - 0x38];
 	u8 flag;           // +0xa2
-	char pad3[0x100 - 0xa3];
+	char pad_0xa3[0x100 - 0xa3];
 	IX100 *p100;       // +0x100
 };
 

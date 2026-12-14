@@ -532,7 +532,7 @@ extern undefined DAT_00aa7d34_0061A850; extern undefined DAT_00aa7d28_0061A850;
 #define G5_0061A850(p) G1_0061A850(p##0) G1_0061A850(p##1) G1_0061A850(p##2) G1_0061A850(p##3) G1_0061A850(p##4)
 #define G10_0061A850(p) G5_0061A850(p##a) G5_0061A850(p##b)
 struct g22a_DC_0061A850 {
-    char pad0[0x14]; int f14; char pad18[0x2c]; int f44;
+    char pad_0xad0[0x14]; int f14; char pad_0xad18[0x2c]; int f44;
     void SetRenderState(void*);
     void ResetModelViewTransform();
     void SetSelfLitShade(void*);
@@ -545,7 +545,7 @@ struct g22a_DC_0061A850 {
     void DrawPrims(int, int, int, float*);
 };
 struct g22a_Sub_0061A850 { int a; unsigned mask; };
-struct g22a_Info_0061A850 { unsigned char count; char p1[7]; unsigned mask; g22a_Sub_0061A850* arr; };
+struct g22a_Info_0061A850 { unsigned char count; char pad_u1[7]; unsigned mask; g22a_Sub_0061A850* arr; };
 struct g22a_Elem_0061A850 { int id; float v[18]; };
 struct g22a_Cam_0061A850 {
     G10_0061A850(a) G10_0061A850(b) G10_0061A850(c) virtual float Dist(float, float);
@@ -568,18 +568,18 @@ struct g22a_A_0061A850 {
 struct g22a_B_0061A850 {
     G10_0061A850(a) G5_0061A850(b) G1_0061A850(c0)
     virtual int GetHighlight_0061A850();
-    char p0[0x94];
+    char pad_u2[0x94];
     char vb[0xf];
     unsigned char fab;
-    char p1[0x50];
+    char pad_u3[0x50];
     int fc;
     int f100;
     char p2;
     unsigned char f105;
-    char p3[0x12];
+    char pad_u4[0x12];
     g22a_Elem_0061A850* begin;
     g22a_Elem_0061A850* end;
-    char p4[0x5c];
+    char pad_u5[0x5c];
 };
 struct g22a_C_0061A850 { virtual int Draw(g22a_DC_0061A850*, bool); };
 struct g22a_Occ_0061A850 : g22a_A_0061A850, g22a_B_0061A850, g22a_C_0061A850 { int Draw(g22a_DC_0061A850*, bool); };

@@ -17,7 +17,7 @@ extern float g_b0a7d0_005CB9F0;
 __forceinline const float& FMax_005CB9F0(const float& a, const float& b) { return (a < b) ? b : a; }
 __forceinline const float& FMin_005CB9F0(const float& a, const float& b) { return (b < a) ? b : a; }
 struct cSC4ConstructionOccupant_005CB9F0 {
-    char pad0[0x68];
+    char pad_0xad0[0x68];
     cLotObj_005CB9F0* m_68;
     cOccHolder_005CB9F0* m_6c;
     void DivideLot(cBox_005CB9F0* out);

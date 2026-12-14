@@ -1,6 +1,6 @@
 struct G169P_00818020 { int cur; int total; unsigned pct; };
 struct G169_00818020 {
-    char pad[0x10]; int a10;
+    char pad_0xad[0x10]; int a10;
     void M817ed0(unsigned id, G169_00818020 *self, G169P_00818020 *p, int a);
     bool F(int a, unsigned cur, int total, unsigned *last);
 };

@@ -23,8 +23,8 @@ struct cSC4GeometrySourcedParticlesEffect_VT_005AB190 {        // vtable 00aa0b4
 extern "C" void *__cdecl memset(void *, int, unsigned int);
 #pragma intrinsic(memset)
 struct PDesc_005AB190 {
-    char p0[8]; unsigned char flags; char p9[0x14 - 9]; float life; char p18[0xd0 - 0x18];
-    int geom; unsigned char drawMode; char pd5[0xf0 - 0xd5]; float radius;
+    char pad_u1[8]; unsigned char flags; char pad_0x9[0x14 - 9]; float life; char pad_0x18[0xd0 - 0x18];
+    int geom; unsigned char drawMode; char pad_0xd5[0xf0 - 0xd5]; float radius;
     void AddRef();
     void Release();
 };
@@ -37,11 +37,11 @@ struct A9_005AB190_005AB190 { int a[9];
     void Clear() { a[0] = 0; a[1] = 0; a[2] = 0; a[3] = 0; a[4] = 0; a[5] = 0; a[6] = 0; a[7] = 0; a[8] = 0; } };
 #pragma pack(push, 4)
 struct GSPEffect_005AB190 {
-    char p0[0x24]; PDesc_005AB190 *desc; char p28[0x88 - 0x28]; int i88; char p8c[0xb4 - 0x8c];
-    V3_005AB190_005AB190 vb4; char pc0[0x130 - 0xc0]; double d130; char p138[0x194 - 0x138];
-    A9_005AB190_005AB190 a194; char p1b8[0x1cc - 0x1b8]; float f1cc, f1d0; V3_005AB190_005AB190 v1d4;
-    char p1e0[0x21a - 0x1e0]; unsigned char b21a; char p21b[0x22c - 0x21b]; unsigned char b22c;
-    char p22d[0x258 - 0x22d]; unsigned char b258; char p259[3]; V3_005AB190_005AB190 v25c; float f268;
+    char pad_u2[0x24]; PDesc_005AB190 *desc; char pad_0x28[0x88 - 0x28]; int i88; char pad_0x8c[0xb4 - 0x8c];
+    V3_005AB190_005AB190 vb4; char pad_0xc0[0x130 - 0xc0]; double d130; char pad_0x138[0x194 - 0x138];
+    A9_005AB190_005AB190 a194; char pad_0x1b8[0x1cc - 0x1b8]; float f1cc, f1d0; V3_005AB190_005AB190 v1d4;
+    char pad_0x1e0[0x21a - 0x1e0]; unsigned char b21a; char pad_0x21b[0x22c - 0x21b]; unsigned char b22c;
+    char pad_0x22d[0x258 - 0x22d]; unsigned char b258; char pad_0x259[3]; V3_005AB190_005AB190 v25c; float f268;
     void SetDrawMode_005AB190(int m);
     void SetGeometrySource_005AB190(int g);
     void SetDescription(PDesc_005AB190 *d);

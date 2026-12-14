@@ -6,8 +6,8 @@ struct G214_Par_007976E0 { virtual void p0(); virtual void p1(); virtual void p2
 struct G214_Msg_007976E0 { unsigned id; };
 struct G214_Timer_007976E0 { bool Running_0088FEFB(); unsigned Elapsed_00890198(); void Restart_0089058F(); };
 struct G214_W_007976E0 {
-    char pad0[4]; G214_Par_007976E0 *par; char pad[0x1bc - 8]; bool b1bc; char pad2[0x1c8 - 0x1bd]; unsigned f1c8;
-    char pad3[0x1f0 - 0x1cc]; G214_Timer_007976E0 tm; char pad4[0x208 - 0x1f1]; int f208; int f20c;
+    char pad_0xad0[4]; G214_Par_007976E0 *par; char pad_0x8[0x1bc - 8]; bool b1bc; char pad_0x1bd[0x1c8 - 0x1bd]; unsigned f1c8;
+    char pad_0x1cc[0x1f0 - 0x1cc]; G214_Timer_007976E0 tm; char pad_0x1f1[0x208 - 0x1f1]; int f208; int f20c;
     bool Base_0099CCF0(G214_Msg_007976E0 *m);
     void Rec_00797430(); void Stop_00797290();
     bool DoMessage(G214_Msg_007976E0 *m);

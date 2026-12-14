@@ -101,14 +101,14 @@ struct VU56_0056F510 {
 };
 struct Ce56_0056F510 { short x, z; int _pad_prm[2]; };
 struct V356_0056F510 { float x, y, z; };
-struct Rd56_0056F510 { char p[0x18]; int SetData(VU56_0056F510 *); char GetNext(Ce56_0056F510 *); };
+struct Rd56_0056F510 { char pad_u1[0x18]; int SetData(VU56_0056F510 *); char GetNext(Ce56_0056F510 *); };
 struct Ob56_0056F510 { V1 virtual void AddRef(); virtual void Release(); V4 V1 virtual void GetPos(V356_0056F510 *); };
 struct Ter56_0056F510 { V16 V4 V4 V4 V1 virtual float H(); };
 struct App56_0056F510 { V64 V16 V16 V1 virtual void CellToWorld(int, int, float *, float *); };
 extern Ter56_0056F510 *DAT_00b43cf4_0056F510;
 extern App56_0056F510 *DAT_00b43cec_0056F510;
 extern float DAT_00b22a80_0056F510;
-struct Wc56_0056F510 { V16 V1 virtual float Range(); char p4[0x314]; Ob56_0056F510 *obj; VU56_0056F510 data; Rd56_0056F510 rd; char flag; };
+struct Wc56_0056F510 { V16 V1 virtual float Range(); char pad_u2[0x314]; Ob56_0056F510 *obj; VU56_0056F510 data; Rd56_0056F510 rd; char flag; };
 #pragma code_seg(".text$0056F510")
 #define HEAD void __fastcall FUN_0056f510(Wc56_0056F510 *s, int, VU56_0056F510 v, Ob56_0056F510 *obj) \
 { \

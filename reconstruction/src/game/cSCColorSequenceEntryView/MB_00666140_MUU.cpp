@@ -28,7 +28,7 @@ struct Ent666_00666140_00666140 { int val; unsigned col; };
 struct T666_00666140_00666140
 {
     V16 V16 V4 virtual void Find(unsigned a, unsigned b, Grid666_00666140_00666140** out);
-    char p4[0xfc];
+    char pad_u1[0xfc];
     Ent666_00666140_00666140* ents;
     void FUN_00666140(int row);
 };

@@ -165,7 +165,7 @@ struct IObj_4BAE20_004BAE20 {
 };
 struct TS_004BAE20_004BAE20 {
     VS16 VS4 VS4 VS4 VS1 VS1 virtual void F78_004BAE20(bool);
-    char p4[0x28 - 4]; bool active; bool dragging; bool f2a; char p2b[0x38 - 0x2b]; int m38[22];
+    char pad_0x4[0x28 - 4]; bool active; bool dragging; bool f2a; char pad_0x2b[0x38 - 0x2b]; int m38[22];
     IObj_4BAE20_004BAE20* m90; IObj_4BAE20_004BAE20* m94; int m98; IObj_4BAE20_004BAE20* m9c; IObj_4BAE20_004BAE20* ma0;
     void ReleaseCapture_004BAE20();
     bool OnMouseUpL(int x, int z, unsigned flags);

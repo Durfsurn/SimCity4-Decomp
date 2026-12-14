@@ -13,7 +13,7 @@ struct G126P_0080C120 {
   }
 };
 struct G126T_0080C120 {
-  char pad[0xa0];
+  char pad_0xad[0xa0];
   G126P_0080C120 a0;
   G126P_0080C120 a4;
   void Fn_0080C120();

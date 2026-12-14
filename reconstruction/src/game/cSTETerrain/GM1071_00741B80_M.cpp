@@ -1,7 +1,7 @@
 //@@block 00741B80
-struct KICell { float h; char pad[0x20]; };
+struct KICell { float h; char pad_0xad[0x20]; };
 struct KITer {
-    char pad[0x28]; unsigned w; unsigned hgt; char pad2[0x38 - 0x30]; unsigned stride; char pad3[0x6c - 0x3c]; KICell *cells; char pad4[0x7c - 0x70]; float level; char pad5[0x84 - 0x80]; int nbr[8];
+    char pad_0xad[0x28]; unsigned w; unsigned hgt; char pad_0x30[0x38 - 0x30]; unsigned stride; char pad_0x3c[0x6c - 0x3c]; KICell *cells; char pad_0x70[0x7c - 0x70]; float level; char pad_0x80[0x84 - 0x80]; int nbr[8];
     bool Check(unsigned idx);
 };
 #pragma code_seg(".text$00741B80")

@@ -15,7 +15,7 @@ struct G6Snd_004E8820 { V4 V4 V1 V1 V1 virtual void Play(int, int, int, int, int
 extern float DAT_00b21974_004E8820;
 char FUN_005fd480_004E8820(G6Prop_004E8820 *, unsigned int, unsigned int *);
 struct G6AR_004E8820 { G6Occ_004E8820 *p; G6AR_004E8820(G6Occ_004E8820 *q) : p(q) { if (p) p->AddRef(); } ~G6AR_004E8820() { if (p) p->Release(); } };
-struct G6Mgr_004E8820 { char pad[0x20]; G6Snd_004E8820 *snd; void FUN_004e8720_004E8820(G6B4_004E8820 *, bool); char f(G6Msg_004E8820 *); };
+struct G6Mgr_004E8820 { char pad_0xad[0x20]; G6Snd_004E8820 *snd; void FUN_004e8720_004E8820(G6B4_004E8820 *, bool); char f(G6Msg_004E8820 *); };
 #pragma code_seg(".text$004E8820")
 char G6Mgr_004E8820::f(G6Msg_004E8820 *m)
 {

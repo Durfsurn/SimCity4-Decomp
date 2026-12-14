@@ -11,7 +11,7 @@ struct V3_50 { float x, y, z; };
 struct Ent50 { V4 V1 V1 V1 virtual void GetPos(V3_50*); V4 V4 V1 virtual float Radius(); V16 V16 V16 V4 V1 V1 V1 virtual bool Near(Ent50*); };
 struct Node50 { Node50* next; Node50* prev; Ent50* e; };
 extern float g_b21ba4_aaf0;
-struct C50 { char pad[0x44]; Node50* list; Ent50* Find(Ent50* o, float extra); };
+struct C50 { char pad_0xad[0x44]; Node50* list; Ent50* Find(Ent50* o, float extra); };
 #pragma code_seg(".text$0050AAF0")
 Ent50* C50::Find(Ent50* o, float extra)
 {

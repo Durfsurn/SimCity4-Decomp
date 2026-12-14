@@ -10,7 +10,7 @@ G196Sv_007913A0 *FUN_008793ec();
 G196Q_007913A0 *FUN_00913c46();
 extern G196B_007913A0 *DAT_00b43ce0;
 struct G196W_007913A0 {
-    char pad[4]; G196O_007913A0 *o;
+    char pad_0xad[4]; G196O_007913A0 *o;
     void F78ff40();
     bool Run();
 };

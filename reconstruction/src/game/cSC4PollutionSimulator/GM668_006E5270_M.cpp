@@ -26,7 +26,7 @@ char __cdecl ReadGZ(Stream*, unsigned, void*, int);
 void* __cdecl readA(Stream*, void*);
 void* __cdecl readB(Stream*, void*);
 struct PollSim {
-    char p0[0x34];
+    char pad_u1[0x34];
     void* a34[4];
     void* a44[4];
     bool Read(Stream* s);

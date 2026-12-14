@@ -10,16 +10,16 @@ struct G165_S_006BD8D0 {
 };
 void G165_Put_006BD8D0(G165_S_006BD8D0 *s, int v);
 struct G165_W_006BD8D0 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     int f1c, f20;
-    char pad2[4];
+    char pad_0xad2[4];
     int f28;
     bool f2c;
-    char pad3[3];
+    char pad_0xad3[3];
     int f30;
-    char pad4[0x6c - 0x34];
+    char pad_0x34[0x6c - 0x34];
     unsigned char f6c;
-    char pad5[3];
+    char pad_0xad5[3];
     int f70;
     bool Write(G165_S_006BD8D0 *s);
 };

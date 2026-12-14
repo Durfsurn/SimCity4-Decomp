@@ -2,7 +2,7 @@
 #include <algorithm>
 extern void *__cdecl FUN_004696c0(void *first, void *last, unsigned *a, unsigned *b);
 struct C_00558DC0 {
-	char p[0x2d0]; void *first; void *last;
+	char pad_u1[0x2d0]; void *first; void *last;
 	char M(unsigned a);
 	char F(unsigned a);
 };

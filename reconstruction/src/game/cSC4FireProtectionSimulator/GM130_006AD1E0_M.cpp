@@ -2,13 +2,13 @@ struct G130R_006AD1E0 { virtual void v0(); virtual void v1(); virtual void Relea
 struct G130O_006AD1E0 : G130R_006AD1E0 { void Fin_006AC860(); };
 struct G130S_006AD1E0 { void Clr_006F56F0(); };
 struct G130C_006AD1E0 {
-    char pad0[8];
+    char pad_0xad0[8];
     G130S_006AD1E0 sub;
-    char pad1[0x7c - 9];
+    char pad_0x9[0x7c - 9];
     G130R_006AD1E0 *r7c;
-    char pad2[0xc0 - 0x80];
+    char pad_0x80[0xc0 - 0x80];
     char flag;
-    char pad3[0xcc - 0xc1];
+    char pad_0xc1[0xcc - 0xc1];
     G130R_006AD1E0 *rcc;
     G130O_006AD1E0 *rd0;
     bool Shut_006AD1E0();

@@ -83,7 +83,7 @@ struct G144A_00563330 {
   virtual void Done();
 };
 struct G144_00563330 {
-    char p0[0x1c]; G144A_00563330 *a; char p1[0xa4-0x20];
+    char pad_u1[0x1c]; G144A_00563330 *a; char pad_0x20[0xa4-0x20];
     G144R_00563330 *r0; G144R_00563330 *r1;
     void F();
 };

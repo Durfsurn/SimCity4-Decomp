@@ -185,15 +185,15 @@ public:
 
 	uint32_t pad4[0x20 / 4 - 1];  // +4 .. +0x1f
 	bool flag20;
-	char pad21[0x2c - 0x21];
+	char pad_0x21[0x2c - 0x21];
 	cRZCriticalSection cs2c;
 	cIfA *m34;
-	char pad38[0x3c - 0x38];
+	char pad_0x38[0x3c - 0x38];
 	std::list<sElem> l3c;
 	std::list<sElem> l40;
 	bool b44;
 	bool b45;
-	char pad46[0x48 - 0x46];
+	char pad_0x46[0x48 - 0x46];
 	cIfA *m48;
 	cObjB *m4c;
 	cObjC *m50;

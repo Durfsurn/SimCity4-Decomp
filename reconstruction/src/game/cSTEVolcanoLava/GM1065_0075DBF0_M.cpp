@@ -1,11 +1,11 @@
 //@@block 0075DBF0
 struct Pt_75d { float x, y, z; int p0, p1, p2; int u, v; };
-struct G_75d { char pad[0xc]; int mc; };
+struct G_75d { char pad_0xad[0xc]; int mc; };
 extern G_75d* DAT_00b43dd8;
 void* FUN_005e55e0(unsigned);
 struct VL_75d {
-    char pad[0x1c]; float m1c; char pad2[0x38 - 0x20]; int m38; int m3c; int pad40;
-    Pt_75d* m44; int* m48; char pad3[0x130 - 0x4c]; int m130;
+    char pad_0xad[0x1c]; float m1c; char pad_0x20[0x38 - 0x20]; int m38; int m3c; int pad40;
+    Pt_75d* m44; int* m48; char pad_0x4c[0x130 - 0x4c]; int m130;
     void Assign(int); void Init();
 };
 #pragma code_seg(".text$0075DBF0")

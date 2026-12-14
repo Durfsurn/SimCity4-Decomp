@@ -11,11 +11,11 @@ struct V1_596_00596E70 { virtual void v1_00596E70(); };
 struct V2_596_00596E70 { virtual void v2_00596E70(); };
 struct P596_00596E70 : virtual V1_596_00596E70, virtual V2_596_00596E70 {
     virtual void own();
-    char pad[0x430 - 8];
+    char pad_0x8[0x430 - 8];
     D596_00596E70 m430;
-    char pad2[0x44c - 0x438];
+    char pad_0x438[0x44c - 0x438];
     struct Vec_00596E70 { E596_00596E70 *b, *e; int size() const { return e - b; } } v;
-    char pad3[0x4a0 - 0x454];
+    char pad_0x454[0x4a0 - 0x454];
     int m4a0, m4a4, m4a8;
 };
 struct T596_00596E70 {

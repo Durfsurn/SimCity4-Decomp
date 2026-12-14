@@ -1,6 +1,6 @@
 struct G89H_S_007C95B0 { void F007f7a40(int a, int b, int *c, int *d); };
 struct G89H_D_007C95B0 {
-    char pad[0x114];
+    char pad_0xad[0x114];
     G89H_S_007C95B0 *s;
     void F007c9540(int a, int *p, int b, int c);
     void M(int a, int b, int c, int d, int e);

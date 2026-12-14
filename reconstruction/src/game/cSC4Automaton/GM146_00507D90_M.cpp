@@ -18,11 +18,11 @@ struct G146A_00507D90 {
     virtual void v14();
     virtual void v15();
     virtual void SetPos(G146V_00507D90 *p, int f);
-    char pad1[0x33 - 4];
+    char pad_0x4[0x33 - 4];
     unsigned char flags;
-    char pad2[0x40 - 0x34];
+    char pad_0x34[0x40 - 0x34];
     G146V_00507D90 pos;
-    char pad3[0x110 - 0x4c];
+    char pad_0x4c[0x110 - 0x4c];
     G146L_00507D90 **lb;
     G146L_00507D90 **le;
     void Set(G146V_00507D90 *p);

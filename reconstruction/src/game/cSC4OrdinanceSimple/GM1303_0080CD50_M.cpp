@@ -8,11 +8,11 @@ struct __declspec(novtable) gm1303_J1_80CD50 { virtual void j1(); };
 struct gm1303_C_80CD50 { ~gm1303_C_80CD50(); virtual void c0(); char p[0x10]; };
 struct __declspec(novtable) gm1303_J3_80CD50 { virtual void j3(); };
 struct gm1303_X_80CD50 : gm1303_J0_80CD50, gm1303_J1_80CD50, gm1303_C_80CD50, gm1303_J3_80CD50 {
-  char pad20[8];
+  char pad_0xad20[8];
   char b28;
-  char pad29[0x3c - 0x29];
+  char pad_0x29[0x3c - 0x29];
   gm1303_S_80CD50 v3c, v50;
-  char pad64[0x93 - 0x64];
+  char pad_0x64[0x93 - 0x64];
   char b93;
   ~gm1303_X_80CD50();
   virtual void j0(); virtual void j1(); virtual void c0(); virtual void j3();

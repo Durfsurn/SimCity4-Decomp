@@ -148,7 +148,7 @@ extern undefined PTR_FUN_00ab78f0;
 extern undefined PTR_FUN_00ab7b58;
 extern undefined PTR_PTR_00a86864;
 
-struct RC921 { virtual void v0(); virtual void v1(); virtual void v2(); };
+struct RC921 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); };
 __forceinline void Asg921(int *d, int *s)
 {
     if (s != d)
@@ -157,9 +157,9 @@ __forceinline void Asg921(int *d, int *s)
         int *o = (int *)*d;
         if (n != o)
         {
-            if (n) ((RC921 *)n)->v1();
+            if (n) ((RC921 *)n)->vfn_0x4();
             *d = (int)n;
-            if (o) ((RC921 *)o)->v2();
+            if (o) ((RC921 *)o)->vfn_0x8();
         }
     }
 }
@@ -177,12 +177,12 @@ int * __fastcall FUN_0079f760(int *arg1, int _edx, int *arg2)
         {
             if (pi1 != (int *)0x0)
             {
-                ((RC921 *)pi1)->v1();
+                ((RC921 *)pi1)->vfn_0x4();
             }
             *arg1 = (int)pi1;
             if (pi2 != (int *)0x0)
             {
-                ((RC921 *)pi2)->v2();
+                ((RC921 *)pi2)->vfn_0x8();
             }
         }
     }

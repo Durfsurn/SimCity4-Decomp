@@ -10,10 +10,10 @@ struct V3_3B9_005B3B90 {
     __forceinline V3_3B9_005B3B90& operator=(const V3_3B9_005B3B90& o) { x = o.x; y = o.y; z = o.z; return *this; }
 };
 __forceinline V3_3B9_005B3B90 Cross_3B9_005B3B90(const V3_3B9_005B3B90& a, const V3_3B9_005B3B90& b) { return V3_3B9_005B3B90(a.y * b.z - a.z * b.y, a.z * b.x - a.x * b.z, a.x * b.y - a.y * b.x); }
-struct O_3B9_005B3B90 { char p0[0x30]; V3_3B9_005B3B90 dir; char p1[0xd5 - 0x3c]; char bd5; };
-struct Q_3B9_005B3B90 { char p0[0x60]; V3_3B9_005B3B90 a; V3_3B9_005B3B90 b; };
-struct P_3B9_005B3B90 { char p0[0x18]; int id; char p1[0x24 - 0x1c]; Q_3B9_005B3B90* q; };
-struct C_3B9_005B3B90 { char p0[0x24]; O_3B9_005B3B90* o; char p1[0x70 - 0x28]; V3_3B9_005B3B90 side; V3_3B9_005B3B90 fwd; int id; void F(P_3B9_005B3B90* p); };
+struct O_3B9_005B3B90 { char pad_u1[0x30]; V3_3B9_005B3B90 dir; char pad_0x3c[0xd5 - 0x3c]; char bd5; };
+struct Q_3B9_005B3B90 { char pad_u2[0x60]; V3_3B9_005B3B90 a; V3_3B9_005B3B90 b; };
+struct P_3B9_005B3B90 { char pad_u3[0x18]; int id; char pad_0x1c[0x24 - 0x1c]; Q_3B9_005B3B90* q; };
+struct C_3B9_005B3B90 { char pad_u4[0x24]; O_3B9_005B3B90* o; char pad_0x28[0x70 - 0x28]; V3_3B9_005B3B90 side; V3_3B9_005B3B90 fwd; int id; void F(P_3B9_005B3B90* p); };
 template <class T> inline T *W_addr_005B3B90(T &r) { return &r; }
 #pragma code_seg(".text$005B3B90")
 void C_3B9_005B3B90::F(P_3B9_005B3B90* p)

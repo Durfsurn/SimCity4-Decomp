@@ -11,7 +11,7 @@ struct LuaRef {
 };
 char __cdecl ImportFloat(int, const char*, float*, int);
 struct Ast {
-    char pad[0x18];
+    char pad_0xad[0x18];
     int L;
     char ImportWatercraftParams(const char* name, float* p);
 };

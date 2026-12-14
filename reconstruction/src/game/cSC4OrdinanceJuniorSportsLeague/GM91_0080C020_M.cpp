@@ -5,7 +5,7 @@ struct G91Ci_0080C020 { virtual void p0(); virtual void p1(); virtual void p2();
 extern G91Ci_0080C020 *DAT_00b43cec;
 extern G91Bu_0080C020 *DAT_00b43d64;
 struct G91_0080C020 {
-    char pad[0xa0]; G91R_0080C020 *ref;
+    char pad_0xad[0xa0]; G91R_0080C020 *ref;
     bool Base_0080CAB0();
     unsigned Check();
 };

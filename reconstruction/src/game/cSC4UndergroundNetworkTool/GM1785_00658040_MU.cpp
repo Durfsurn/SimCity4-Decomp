@@ -1,7 +1,7 @@
 #include <hash_set>
 #include <algorithm>
 #define V1_ virtual void d##__LINE__();
-struct Cell658_00658040 { char pad[0x51]; bool b51; char p52; bool b53; char p54[2]; bool b56; char p57; unsigned x58[4]; float r68; float r6c[15]; unsigned a8[4]; };
+struct Cell658_00658040 { char pad_0xad[0x51]; bool b51; char p52; bool b53; char pad_0x54[2]; bool b56; char p57; unsigned x58[4]; float r68; float r6c[15]; unsigned a8[4]; };
 struct Ter658_00658040 {
     virtual void d0_00658040(); virtual void d1_00658040(); virtual void d2_00658040(); virtual void d3_00658040(); virtual void d4_00658040(); virtual void d5_00658040();
     virtual void d6_00658040(); virtual void d7_00658040(); virtual void d8_00658040(); virtual void d9_00658040(); virtual void d10_00658040(); virtual void d11_00658040();
@@ -17,13 +17,13 @@ struct Sat658_00658040
 };
 struct T658_00658040
 {
-    char p0[0x44];
+    char pad_u1[0x44];
     Ter658_00658040 *m44;
-    char p48[0xb8 - 0x48];
+    char pad_0x48[0xb8 - 0x48];
     std::hash_set<unsigned> set;
-    char pcc[0x124 - 0xb8 - sizeof(std::hash_set<unsigned>)];
+    char pad_0xcc[0x124 - 0xb8 - sizeof(std::hash_set<unsigned>)];
     Sat658_00658040 sat;
-    char p125[0x36c - 0x125];
+    char pad_0x125[0x36c - 0x125];
     float f36c;
     Cell658_00658040 *FUN_00633220_00658040(int a);
     void FUN_006360c0_00658040(int a);

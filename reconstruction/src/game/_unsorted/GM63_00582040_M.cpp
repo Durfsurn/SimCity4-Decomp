@@ -1,6 +1,6 @@
 struct G63R_00582040 { void AddRef_004664A0(); void Release_008090E0(); };
 struct G63O_00582040 {
-	char pad[0x11c]; G63R_00582040 *p;
+	char pad_0xad[0x11c]; G63R_00582040 *p;
 	bool F(int id, G63R_00582040 **src, int unused);
 };
 #pragma code_seg(".text$00582040")

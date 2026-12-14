@@ -12,8 +12,8 @@ struct G50_E_0050D3C0 { int a, b, c; G50_E_0050D3C0& operator=(const G50_E_0050D
 struct G50_Proc_0050D3C0 { char SetModel(int); };
 struct G50_Occ_0050D3C0 {
     V64 V4 V1 V1 V1 virtual void F11c_0050D3C0(int); V16 V16 V1 V1 virtual void F1a8_0050D3C0();
-    char p0[0x33 - 4]; unsigned char f33; char p1[0xc0 - 0x34]; std::vector<G50_E_0050D3C0> c; char p2[0x110 - 0xcc];
-    std::vector<G50_D_0050D3C0*> v; char p3[0x12c - 0x11c]; G50_Proc_0050D3C0 m12c;
+    char pad_0x4[0x33 - 4]; unsigned char f33; char pad_0x34[0xc0 - 0x34]; std::vector<G50_E_0050D3C0> c; char pad_0xcc[0x110 - 0xcc];
+    std::vector<G50_D_0050D3C0*> v; char pad_0x11c[0x12c - 0x11c]; G50_Proc_0050D3C0 m12c;
     bool Reset();
 };
 #pragma code_seg(".text$0050D3C0")

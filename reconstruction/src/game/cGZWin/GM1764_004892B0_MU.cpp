@@ -15,13 +15,13 @@ struct Win10_004892B0 {
     D32_004892B0(a) D32_004892B0(b) D4_004892B0(c) virtual void V68_004892B0(unsigned a, int b);
     D16_004892B0(d) virtual void V85_004892B0(int a, int b);
     Par10_004892B0 *m4;
-    char pad1[0xd8 - 8];
+    char pad_0x8[0xd8 - 8];
     Sub10_004892B0 sub;
-    char pad2[0x130 - 0xdc];
+    char pad_0xdc[0x130 - 0xdc];
     Font10_004892B0 *m130;
-    char pad3[0x140 - 0x134];
+    char pad_0x134[0x140 - 0x134];
     long m140;
-    char pad4[0x160 - 0x144];
+    char pad_0x144[0x160 - 0x144];
     AR10_004892B0 m160;
     bool Fn_0099bc31_004892B0();
     void Fn_0099afa8_004892B0();

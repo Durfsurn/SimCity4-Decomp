@@ -33,9 +33,9 @@ struct gm1253_F_P1 { virtual void p1(); };
 struct gm1253_F_P2 { virtual void p2(); };
 struct gm1253_F_P3 { virtual void p3(); };
 struct gm1253_F_B : gm1253_F_P0, gm1253_F_P1, gm1253_F_P2, gm1253_F_P3 {
-    char pad10[0xa40 - 0x10];
+    char pad_0x10[0xa40 - 0x10];
     int a40, a44, a48;
-    char pad4c[0xa88 - 0xa4c];
+    char pad_0xa4c[0xa88 - 0xa4c];
     gm1253_F_B();
 };
 struct gm1253_F_D : gm1253_F_B {

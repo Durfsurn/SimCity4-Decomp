@@ -35,7 +35,7 @@ struct G4d_Auto_00508E10 {
     V4 V4 V4 V1 V1 virtual bool HasFlag_00508E10(int);
     V16 V4 V4 virtual G4d_Hold_00508E10* Get56_00508E10();
     V16 V16 V16 virtual void F105_00508E10();
-    char p4[0x40 - 4]; G4d_V3_00508E10 pos; char p4c[0x1a0 - 0x4c]; G4d_Tw_00508E10 tw;
+    char pad_0x4[0x40 - 4]; G4d_V3_00508E10 pos; char pad_0x4c[0x1a0 - 0x4c]; G4d_Tw_00508E10 tw;
     char Fn(int);
 };
 #pragma code_seg(".text$00508E10")

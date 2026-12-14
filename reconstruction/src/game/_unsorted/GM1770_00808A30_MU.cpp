@@ -1,8 +1,8 @@
-struct G287_B_00808A30 { virtual void v0_00808A30(); virtual void AddRef(); virtual void Release(); };
+struct G287_B_00808A30 { virtual void vfn_0x0(); virtual void AddRef(); virtual void Release(); };
 struct G287_X_00808A30;
 void* G287_Alloc_00808A30(unsigned n); // 0x7FC440
 struct G287_D_00808A30 : virtual G287_B_00808A30 {
-    char pad[0x174 - 12];
+    char pad_0xc[0x174 - 12];
     G287_D_00808A30();
     static void* operator new(unsigned n) { return G287_Alloc_00808A30(n); }
     virtual void v1_00808A30(); virtual void v2_00808A30(); virtual void v3(); virtual void v4(); virtual void v5_00808A30(); virtual void v6_00808A30(); virtual void v7_00808A30(); virtual void v8_00808A30(); virtual void v9_00808A30();

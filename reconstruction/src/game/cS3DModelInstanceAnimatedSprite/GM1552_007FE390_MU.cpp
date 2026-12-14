@@ -1,6 +1,6 @@
 //@@block 007FE390
 struct G137S_007FE390_007FE390 {
-	char pad[0x98];
+	char pad_0xad[0x98];
 	unsigned cur;
 	void F_007FD2F0_007FE390(unsigned a1, unsigned a2, unsigned a3, unsigned a4, unsigned a5, unsigned* out);
 	unsigned char G_007FD3D0_007FE390(unsigned a4, unsigned a6, unsigned a7, unsigned loc, unsigned a8);

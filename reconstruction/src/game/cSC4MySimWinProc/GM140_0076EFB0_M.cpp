@@ -3,7 +3,7 @@ struct G140A_Obj_0076EFB0 { virtual void v0(); virtual void AddRef(); virtual vo
 struct G140A_Node_0076EFB0 { G140A_Node_0076EFB0 *next, *prev; G140A_Obj_0076EFB0 *obj; };
 void *__cdecl G140A_new_0090CF54(unsigned n);
 inline void *operator new(unsigned, void *p) { return p; }
-struct G140A_Win_0076EFB0 { char pad[0x38]; G140A_Node_0076EFB0 *head; void RemoveMessage_0076EFB0(G140A_Obj_0076EFB0 *m); };
+struct G140A_Win_0076EFB0 { char pad_0xad[0x38]; G140A_Node_0076EFB0 *head; void RemoveMessage_0076EFB0(G140A_Obj_0076EFB0 *m); };
 #pragma code_seg(".text$0076EFB0")
 void G140A_Win_0076EFB0::RemoveMessage_0076EFB0(G140A_Obj_0076EFB0 *m)
 {

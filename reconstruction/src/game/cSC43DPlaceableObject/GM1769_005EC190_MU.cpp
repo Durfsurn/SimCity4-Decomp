@@ -10,8 +10,8 @@ struct F_005EC190 { V16 V1 V1 virtual L *S18(unsigned char a); };
 F_005EC190 *__fastcall Fn_00602160_005EC190();
 struct T {
     V4 V4 V1 V1 virtual bool Q_005EC190();
-    char pad[0x10-4]; std::vector<unsigned> v; L *l;
-    char pad2[0x2c-0x20]; unsigned char flags;
+    char pad_0x4[0x10-4]; std::vector<unsigned> v; L *l;
+    char pad_0x20[0x2c-0x20]; unsigned char flags;
     bool M(unsigned p);
 };
 #pragma code_seg(".text$005EC190")

@@ -23,7 +23,7 @@ extern NM28_00528C70 *g_b43d8c_00528C70;
 extern float g_b227e0_00528C70;
 class cSC4CitySituationManager_00528C70 {
 public:
-    char p0[0xa2c]; Disp28_00528C70 *ma2c; int ma30; char pa34[0x14]; long ma48; Veh28_00528C70 *ma4c;
+    char pad_u1[0xa2c]; Disp28_00528C70 *ma2c; int ma30; char pad_0xa34[0x14]; long ma48; Veh28_00528C70 *ma4c;
     float GetDistanceToTarget_00528C70(int); float GetFlashPeriod_00528C70(float); bool GetActivePosition_00528C70(V3_00528C70 *);
     void HandleStatusChanged_00528C70(long); long CheckEscapeCitySuccess(int);
 };

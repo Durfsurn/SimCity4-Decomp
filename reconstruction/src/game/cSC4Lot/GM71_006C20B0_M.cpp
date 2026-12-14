@@ -1,6 +1,6 @@
 struct G71_R_006C20B0 { virtual void d0(); virtual void AddRef(); virtual void Rel(); };
 struct G71_006C20B0 {
-	char pad[0x4c]; G71_R_006C20B0 *u;
+	char pad_0xad[0x4c]; G71_R_006C20B0 *u;
 	void SetUnit(G71_R_006C20B0 *n);
 };
 #pragma code_seg(".text$006C20B0")

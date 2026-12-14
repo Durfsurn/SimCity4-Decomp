@@ -98,7 +98,7 @@ struct GB_00567DF0 {
 extern GA_00567DF0 *g_b43cec_00567DF0;
 extern GB_00567DF0 *g_b43cf4_00567DF0;
 struct WC_00567DF0 {
-    char pad[0x2f4];
+    char pad_0xad[0x2f4];
     int x;
     int pad2;
     int y;

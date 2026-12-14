@@ -389,13 +389,13 @@ struct I544It_00544C90 { Q4 Q4 Q1 Q1 Q1 virtual int B11(); virtual int A12(); Q1
 struct C544_00544C90 {
     Q16 Q4 Q4 Q4 Q1 Q1 Q1 virtual char F31_00544C90(int);
     Q64 Q4 Q1 Q1 virtual void F102_00544C90(int, int);
-    char pad[0x110 - 4];
+    char pad_0x4[0x110 - 4];
     I544It_00544C90 **b, **e;
-    char pad2[0x188 - 0x118];
+    char pad_0x118[0x188 - 0x118];
     void **lst;
-    char pad3[0x1c0 - 0x18c];
+    char pad_0x18c[0x1c0 - 0x18c];
     float t;
-    char pad4[0x26c - 0x1c4];
+    char pad_0x1c4[0x26c - 0x1c4];
     float m26c;
     char Tick(float dt);
 };

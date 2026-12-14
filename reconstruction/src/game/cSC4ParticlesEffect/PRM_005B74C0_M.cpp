@@ -4,7 +4,7 @@ Sa79_005B74C0 *__cdecl GetSrv79_008793EC();
 struct Lk79_005B74C0 { void Cleanup(); };
 struct Ld79_005B74C0 { virtual void l0(); virtual void l1(); virtual void l2(); virtual void l3(); virtual void l4(); virtual bool Load(int a, Lk79_005B74C0 **out); };
 struct Ho79_005B74C0 { Ld79_005B74C0 *p; ~Ho79_005B74C0(); };
-struct Ps79_005B74C0 { char pad[0x68]; int f68; Lk79_005B74C0 *f6c; void SetTex(int a); };
+struct Ps79_005B74C0 { char pad_0xad[0x68]; int f68; Lk79_005B74C0 *f6c; void SetTex(int a); };
 #pragma code_seg(".text$005B74C0")
 void Ps79_005B74C0::SetTex(int a)
 {

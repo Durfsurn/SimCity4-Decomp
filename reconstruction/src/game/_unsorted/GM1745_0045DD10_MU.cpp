@@ -1,4 +1,4 @@
-struct Cfg_0045DD10 { char pad[0xf16]; unsigned char lvl; };
+struct Cfg_0045DD10 { char pad_0xad[0xf16]; unsigned char lvl; };
 extern Cfg_0045DD10 *g_b43cd8_0045DD10; // 0xB43CD8
 struct C45_0045DD10 {
     int a, b; unsigned cur;

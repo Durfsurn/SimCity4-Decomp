@@ -72,7 +72,7 @@ void *__cdecl FUN_005e55e0_00497B90(uint);
 char __cdecl FUN_005ffcc0_00497B90(Props_00497B90 *, uint, FV_00497B90 *);
 extern Rs_00497B90 *DAT_00b43ca8_00497B90;
 struct Nat_00497B90 {
-    char p[0x24]; Map_00497B90 m24; FV_00497B90 m30;
+    char pad_u1[0x24]; Map_00497B90 m24; FV_00497B90 m30;
     void F();
 };
 #pragma code_seg(".text$00497B90")

@@ -10,7 +10,7 @@ struct Sub8_0057C880 { V1 V1 V1 virtual void S3(); };
 struct SubC_0057C880 { int vt; };
 struct Reg785_0057C880 { V4 V1 virtual void S5(SubC_0057C880 *, unsigned); };
 struct Target785_0057C880 { V4 V4 virtual void S8(Sub8_0057C880 *); };
-struct Sim785_0057C880 { V1 virtual void AddRef(); char p[4]; Target785_0057C880 t; };
+struct Sim785_0057C880 { V1 virtual void AddRef(); char pad_u1[4]; Target785_0057C880 t; };
 struct City785_0057C880 {
     V4 V1 V1 V1
     virtual void *S7(unsigned);

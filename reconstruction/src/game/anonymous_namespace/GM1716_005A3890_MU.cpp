@@ -11,7 +11,7 @@ extern char DAT_00b024f4_005A3890[];
 extern "C" void FUN_0067a250_005A3890(PErr_005A3890_005A3890*, const char*, ...);
 extern "C" __declspec(noreturn) void __stdcall FUN_009ef84f_005A3890(void*, void*);
 bool __cdecl G_67a660_005A3890(std::vector<unsigned long> *, Args_005A3890_005A3890 *, int);
-struct Parser_005A3890_005A3890 { char p[0x430]; void C(Args_005A3890_005A3890*, int, int, int); };
+struct Parser_005A3890_005A3890 { char pad_u1[0x430]; void C(Args_005A3890_005A3890*, int, int, int); };
 #pragma code_seg(".text$005A3890")
 void __stdcall F_005A3890_005A3890(Args_005A3890_005A3890 *a, Parser_005A3890_005A3890 *ps)
 {

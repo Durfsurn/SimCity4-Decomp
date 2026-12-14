@@ -50,7 +50,7 @@ struct G457VB_00564BE0 { V1 virtual void Begin(); virtual void End(); V4 V1 V1 V
 struct G457T_00564BE0 { V16 V1 V1 virtual void SetAlpha(int, float); };
 struct G457X_00564BE0 : G457T_00564BE0, virtual G457VB_00564BE0 { };
 struct G457A_00564BE0 {
-    char p0[0x10]; char x10[8]; float x18; int x1c, x20, x24, x28; char p2c[0x18]; G457X_00564BE0* x44; G457X_00564BE0* x48;
+    char pad_u1[0x10]; char x10[8]; float x18; int x1c, x20, x24, x28; char pad_0x2c[0x18]; G457X_00564BE0* x44; G457X_00564BE0* x48;
     int** FUN_00564a60(G457Key_00564BE0, uint, G457OccMgr_00564BE0*, int, int);
     void FUN_005637e0(void*, void*, G457Key_00564BE0, uint, G457OccMgr_00564BE0*, int, uint);
 };

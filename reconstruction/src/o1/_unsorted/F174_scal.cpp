@@ -1,11 +1,11 @@
 // flags: o1
 // T2K font scaler: transform helpers (names inferred).
 struct T2KS {
-	char p0[8];
+	char pad_u1[8];
 	int m0, m1, m2, m3;   // +8 .. +0x14
 	int pad18;
 	int ident;            // +0x1c
-	char p20[0x134 - 0x20];
+	char pad_0x20[0x134 - 0x20];
 	int sx;               // +0x134
 	int sy;               // +0x138
 };

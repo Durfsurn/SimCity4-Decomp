@@ -178,7 +178,7 @@ struct CWin { virtual char QI(unsigned, void *); };
 struct HCView {
     V16 V16 V1 V1 virtual CWin *GetChild(unsigned);
     V64 V16 V16 V16 V4 V1 V1 virtual void SetVals(int, float); virtual void SetVal2(int);
-    char p04[0x104]; unsigned m108;
+    char pad_0x4[0x104]; unsigned m108;
     bool doButtonPress(unsigned id);
 };
 #pragma code_seg(".text$0066B9B0")

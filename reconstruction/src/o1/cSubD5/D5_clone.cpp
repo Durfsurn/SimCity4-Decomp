@@ -70,9 +70,9 @@ void *RbIncrement(void *node);   // 0x0040D4C0
 
 struct cMapIterD5
 {
-	char pad0[8];
+	char pad_0xad0[8];
 	void *end;       // +8
-	char pad1[8];
+	char pad_0xad1[8];
 	void *cur;       // +0x14
 	bool Next(uint32_t *k, uint32_t *v);
 };

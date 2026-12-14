@@ -8,7 +8,7 @@ struct d26Set { d26Nd *h; int count; d26Set *Copy_419180(d26Set *o); };
 struct d26Rf { virtual void f0(); virtual void AddRef(); virtual void Release(); };
 struct d26MNode { char color; d26MNode *parent, *left, *right; int key; d26Set val; };
 struct d26Map { d26MNode *h; int count; d26Set *Index_419640(int *k); void Erase_4196C0(char *n); };
-struct d26Stk { char pad[0x78]; d26Rf **e; d26Rf **cap; bool Push_419840(d26Rf *p); };
+struct d26Stk { char pad_0xad[0x78]; d26Rf **e; d26Rf **cap; bool Push_419840(d26Rf *p); };
 struct d26Map2 { d26Nd *h; int count; void Dtor_41BE50(); };
 d26Nd *__cdecl d26Clone_418E00(d26Nd *src, d26Nd *parent);   // 0x418E00
 void __stdcall d26Free_418B10(d26Nd *n);                       // 0x418B10

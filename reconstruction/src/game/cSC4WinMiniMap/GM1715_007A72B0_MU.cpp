@@ -6,7 +6,7 @@
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
-struct Cam_A_007A72B0 { char pad[0x10c]; unsigned int flags; char SetViewTargetPosition(float* p); };
+struct Cam_A_007A72B0 { char pad_0xad[0x10c]; unsigned int flags; char SetViewTargetPosition(float* p); };
 struct App_A_007A72B0 { V16 virtual Cam_A_007A72B0* GetCam(); };
 struct Ter_A_007A72B0 { V4 V4 V4 V1 virtual float GetAlt(float x, float z); };
 struct Map_A_007A72B0 { V64 V16 V4 V4 V1 virtual float SizeX(); virtual float SizeZ(); };

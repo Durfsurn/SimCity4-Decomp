@@ -175,13 +175,13 @@ extern G232G_00430680 *DAT_00b43dc8;
 extern G232H_00430680 *DAT_00b43ccc;
 struct G232Sub_00430680 { void Sub_0089058F(); };
 struct G232B_00430680 {
-    char pad0[4];
+    char pad_0xad0[4];
     char sub4[0x1c-4];
     G232P_00430680 *p;
-    char pad1[0x30-0x20];
+    char pad_0x20[0x30-0x20];
     char sub30[0x48-0x30];
     int f48;
-    char pad2[0x54-0x4c];
+    char pad_0x4c[0x54-0x4c];
     bool inited;
     bool Init();
 };

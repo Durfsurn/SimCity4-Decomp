@@ -25,8 +25,8 @@ struct G221_00619550 {
     V16 V4 V4 V4  V1 V1 virtual uint Get(int i);
     V16 V16 V4 V1 V1 V1 V1 virtual int** Tex(int t, int a);
     char _4[0xac - 4];
-    float u0, v0; char p0[0x10]; float u1, v1; char p1[0x10]; float u2, v2; char p2[0x10]; float u3, v3;
-    char pfc[8]; uchar rot;
+    float u0, v0; char pad_u1[0x10]; float u1, v1; char pad_u2[0x10]; float u2, v2; char pad_u3[0x10]; float u3, v3;
+    char pad_0xfc[8]; uchar rot;
     void SetTC(uchar r);
     void DrawOneWayArrow(Ctx* ctx, char two, void* state, uchar m);
 };

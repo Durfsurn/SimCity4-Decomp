@@ -102,7 +102,7 @@ struct S_00517FD0 {
     int f38, f3c;
     Nd_00517FD0 *f40;
     int f44;
-    char pad[0x4c - 0x48];
+    char pad_0x48[0x4c - 0x48];
     int f4c, f50;
     long Write(St_00517FD0 *s);
 };

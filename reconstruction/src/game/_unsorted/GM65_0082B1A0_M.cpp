@@ -5,7 +5,7 @@ struct G65T_0082B1A0 {
  virtual void s30(); virtual void s31(); virtual void s32(); virtual void s33(); virtual void s34(); virtual void s35(); virtual void s36(); virtual void s37(); virtual void s38(); virtual void s39();
  virtual void s40(); virtual void s41(); virtual void M42(); };
 struct G65C_0082B1A0 {
-    int a[3]; int pad; G65T_0082B1A0 *t; char p2[0x14]; int cnt; char p3[0x1d]; char flag;
+    int a[3]; int pad; G65T_0082B1A0 *t; char pad_u1[0x14]; int cnt; char pad_u2[0x1d]; char flag;
     bool Dec(int unused);
 };
 #pragma code_seg(".text$0082B1A0")

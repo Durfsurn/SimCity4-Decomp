@@ -1,4 +1,4 @@
-struct V00696630_00696630 { int f0; unsigned char f4; char pad8[3]; int f8; };
+struct V00696630_00696630 { int f0; unsigned char f4; char pad_0xad8[3]; int f8; };
 struct N00696630_00696630 { int color; N00696630_00696630* parent; N00696630_00696630* left; N00696630_00696630* right; V00696630_00696630 val; };
 void* __cdecl G242_Alloc_0090CF54(unsigned n);
 void __cdecl G242_Rebal_0040D5E0(N00696630_00696630* z, N00696630_00696630** root);

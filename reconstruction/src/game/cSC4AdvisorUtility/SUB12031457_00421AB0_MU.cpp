@@ -68,7 +68,7 @@ extern Vars_00421AB0_00421AB0 *DAT_00b207c0_00421AB0_00421AB0;
 extern Nb_00421AB0_00421AB0 *DAT_00b43d8c_00421AB0_00421AB0;
 extern Glob_00421AB0_00421AB0 *DAT_00b43c94_00421AB0_00421AB0;
 struct Adv2_00421AB0 {
-  char pad[0xbc];
+  char pad_0xad[0xbc];
   unsigned flags;
   void update_neighbor_deal_variables();
 };

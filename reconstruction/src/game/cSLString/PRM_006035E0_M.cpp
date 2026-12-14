@@ -1,4 +1,4 @@
-struct V121_006035E0 { virtual void v0(); };
+struct V121_006035E0 { virtual void vfn_0x0(); };
 struct Str121_006035E0 {
     char *a, *b, *c, *d;
     void Assign_00408A70(char *first, char *last, void *x);

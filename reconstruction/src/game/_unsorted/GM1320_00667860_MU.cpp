@@ -1,12 +1,12 @@
 //@@block 00667860
 struct G116_Base_00667860_00667860 {
-    virtual void v0_00667860(); virtual void AddRef();
+    virtual void vfn_0x0(); virtual void AddRef();
     bool QueryInterface_0091dd67_00667860(unsigned id, void **out);
 };
 struct G116_00667860_00667860 : G116_Base_00667860_00667860 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     int s1c;
-    char pad2[0x28 - 0x20];
+    char pad_0x20[0x28 - 0x20];
     int s28;
     bool QueryInterface(unsigned id, void **out);
 };

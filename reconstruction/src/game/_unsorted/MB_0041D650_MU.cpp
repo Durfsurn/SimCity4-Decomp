@@ -11,7 +11,7 @@ struct N5_0041D650 { V4 V4 V1 V1 V1 virtual M5_0041D650* s11(); };
 struct Q5_0041D650 { V1 V1 V1 virtual N5_0041D650* s3(); };
 struct E5_0041D650 { V4 V1 V1 virtual void s6(int); };
 extern unsigned g5_a83508_0041D650[7];
-struct C5_0041D650 { char p0[0x10]; unsigned f10; unsigned f14; Q5_0041D650* f18; char p1[0x38 - 0x1c]; E5_0041D650* f38[7]; char p2[2]; bool f56; char p3; int f58; void F(); };
+struct C5_0041D650 { char pad_u1[0x10]; unsigned f10; unsigned f14; Q5_0041D650* f18; char pad_0x1c[0x38 - 0x1c]; E5_0041D650* f38[7]; char pad_u2[2]; bool f56; char p3; int f58; void F(); };
 #pragma code_seg(".text$0041D650")
 void C5_0041D650::F()
 {

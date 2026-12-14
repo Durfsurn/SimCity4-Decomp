@@ -2,7 +2,7 @@ extern const float DAT_00a84d2c;
 struct G93V_005EF220 { float x, y, z; };
 struct G93Pri_005EF220 { void Upd(); };
 struct G93Prop_005EF220 {
-  char pad[0x34]; float x0, y0, z0, x1, y1, z1;
+  char pad_0xad[0x34]; float x0, y0, z0, x1, y1, z1;
   void SetPos(G93V_005EF220 *p);
 };
 #pragma code_seg(".text$005EF220")

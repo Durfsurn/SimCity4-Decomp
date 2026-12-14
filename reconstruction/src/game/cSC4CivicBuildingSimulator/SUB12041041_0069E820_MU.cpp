@@ -18,18 +18,18 @@ struct IRel887_0069E820 { virtual void v0_0069E820(); virtual void v1_0069E820()
 struct HIt887_0069E820 { void* node; void* table; };
 struct HPair887_0069E820 { HIt887_0069E820 it; bool ok; };
 struct HSet887_0069E820 {
-    char pad[0x10]; unsigned n;
+    char pad_0xad[0x10]; unsigned n;
     __forceinline unsigned size() const { return n; }
     void resize(unsigned);
     HPair887_0069E820 insert_unique(const unsigned&);
     __forceinline HPair887_0069E820 insert(const unsigned& k) { resize(n + 1); return insert_unique(k); }
 };
 struct Cond887_0069E820 { unsigned char b; unsigned short w; ZRS887_0069E820 s; };
-struct HMap887_0069E820 { char pad[0x14]; Cond887_0069E820& operator[](const unsigned&); };
+struct HMap887_0069E820 { char pad_0xad[0x14]; Cond887_0069E820& operator[](const unsigned&); };
 bool SC4ReadGZSerializable887_0069E820(IStream887_0069E820*, unsigned, IRel887_0069E820**, int);
 void ReadInt887_0069E820(IStream887_0069E820*, int*);
 struct CivSim887_0069E820 {
-    char pad[0xc];
+    char pad_0xad[0xc];
     IRel887_0069E820* p0c;
     HSet887_0069E820 ids;
     HMap887_0069E820 conds;

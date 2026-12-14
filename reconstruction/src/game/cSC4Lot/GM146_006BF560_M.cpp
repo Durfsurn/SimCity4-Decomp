@@ -1,6 +1,6 @@
 struct G146C_006BF560 { float x, y, z; };
 struct G146L_006BF560 {
-    char pad[0x20];
+    char pad_0xad[0x20];
     unsigned char x0, z0, x1, z1;
     float y;
     void GetCenter(G146C_006BF560 *c);

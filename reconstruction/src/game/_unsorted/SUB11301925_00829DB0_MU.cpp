@@ -8,7 +8,7 @@ struct Obj_00829DB0 {
     AutoRef_00829DB0 ref10;
     int pad14[3];
     Inner_00829DB0 inner20;
-    char pad28[0x43c - 0x28];
+    char pad_0x28[0x43c - 0x28];
     AutoRef_00829DB0 p43c;
     AutoRef_00829DB0 p440;
 };

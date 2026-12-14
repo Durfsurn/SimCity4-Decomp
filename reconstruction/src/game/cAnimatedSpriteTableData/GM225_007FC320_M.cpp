@@ -1,7 +1,7 @@
 extern const float DAT_00a8c950;
 struct G225Info_007FC320 { unsigned w, h, d; float f0c, f10, f14, f18; };
 struct G225O_007FC320 {
-    virtual void V0();
+    virtual void vfn_0x0();
     virtual void AddRef();
     virtual void Release();
     virtual G225Info_007FC320* Info();

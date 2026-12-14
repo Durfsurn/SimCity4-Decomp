@@ -6,7 +6,7 @@ struct G124T_006F7AB0 {
     virtual void M58(unsigned a, unsigned b);
 };
 struct G124_006F7AB0 {
-    char pad[0x88];
+    char pad_0xad[0x88];
     G124T_006F7AB0 *t[4];
     void Run(unsigned a, unsigned b, unsigned char w);
 };

@@ -1,5 +1,5 @@
 struct G116_00809330 {
-    char pad[0x68];
+    char pad_0xad[0x68];
     unsigned bpp;
     int FindBindingParams(int id, unsigned v);
 };

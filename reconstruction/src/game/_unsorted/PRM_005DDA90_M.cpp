@@ -7,7 +7,7 @@ struct Str692 {
     void Append(char*, char*, char*);
 };
 struct RS692 { void* vt; Str692 s; int n; void Init(const char*); };
-struct Gimex692 { char pad[0x38]; void Ctor(); char Save(RS692*, int, int); void Dtor(); };
+struct Gimex692 { char pad_0xad[0x38]; void Ctor(); char Save(RS692*, int, int); void Dtor(); };
 void* FUN_0090cf54(unsigned);
 void FUN_0090cf63(void*);
 char FUN_0091a497(RS692*, RS692*);

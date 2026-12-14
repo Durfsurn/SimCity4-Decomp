@@ -120,15 +120,15 @@ struct cISC4PropRequester_Pollution__VT {        // interface of cSC4PollutionSi
 #define V4 V1 V1 V1 V1
 struct F6Srv { V4 V4 V4 virtual void Set(unsigned, unsigned); };
 struct F6Air { V4 V4 V1 V1 virtual float* Value(); };
-struct F6Curve { float* data; char pad[12]; F6Curve(); __forceinline ~F6Curve(); char Setup(unsigned*, unsigned); float Get(float); };
+struct F6Curve { float* data; char pad_0xad[12]; F6Curve(); __forceinline ~F6Curve(); char Setup(unsigned*, unsigned); float Get(float); };
 extern "C" void FUN_0090cf63(void*);
 __forceinline F6Curve::~F6Curve() { if (data) FUN_0090cf63(data); }
 extern F6Srv* DAT_00b43dc0;
 extern "C" char FUN_005f98c0(unsigned, int, int, int, int, int);
 struct F6Sim {
-    char pad0[0xd8]; F6Air* m_d8; char pad1[0x100 - 0xdc];
-    unsigned m_100, m_104, m_108, m_10c, m_110, m_114, m_118, m_11c, m_120, m_124; unsigned short m_128; char pad2[0x138 - 0x12a]; char m_138; char pad3[3]; unsigned m_13c;
-    char pad4[0x208 - 0x140]; char m_208, m_209, m_20a, m_20b; char pad5[0x228 - 0x20c]; float m_228;
+    char pad_0xad0[0xd8]; F6Air* m_d8; char pad_0xdc[0x100 - 0xdc];
+    unsigned m_100, m_104, m_108, m_10c, m_110, m_114, m_118, m_11c, m_120, m_124; unsigned short m_128; char pad_0x12a[0x138 - 0x12a]; char m_138; char pad_0xad3[3]; unsigned m_13c;
+    char pad_0x140[0x208 - 0x140]; char m_208, m_209, m_20a, m_20b; char pad_0x20c[0x228 - 0x20c]; float m_228;
     void CalcRecycling();
     void EndOfCycle();
 };

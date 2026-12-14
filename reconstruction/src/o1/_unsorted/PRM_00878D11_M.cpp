@@ -10,7 +10,6 @@ template <int N> struct SlotIdx_00878D11 {};
 template <int N> struct Fill_00878D11 : Fill_00878D11<N - 1> { virtual void f(SlotIdx_00878D11<N>) = 0; };
 template <> struct Fill_00878D11<0> {};
 #define IFACE(name_00878D11, slot, ret, args) struct name_00878D11 : Fill_00878D11<slot> { virtual ret m args = 0; }
-#define FLD(T, off) (*(T *)((char *)this + (off)))
 
 IFACE(S1v, 1, void, ());
 struct cIGZUnknownLike91_00878D11
@@ -89,7 +88,7 @@ struct SvcB91_00878D11
 };
 
 struct SvcD91_00878D11
-{
+{ char pad_0x0[0xc]; float f_0xc; void * f_0x10; 
 	bool M8142(const char *p, int len, int mode);   // 0x00878142
 	void M845D(uint32_t n);                          // 0x0087845D
 	bool M8D11();                                    // 0x00878D11
@@ -125,12 +124,12 @@ bool SvcD91_00878D11::M8D11()
         return true;
     }
     cIGZUnknownLike91_00878D11 *r = ((S5r *)sp.p)->m();
-    long hr = ((IComBase91_00878D11 *)r)->QI(kGuidAED050, &FLD(void *, 0x10));
+    long hr = ((IComBase91_00878D11 *)r)->QI(kGuidAED050, &f_0x10);
     if (hr)
     {
-        FLD(void *, 0x10) = 0;
+        f_0x10 = 0;
     }
-    ((S12f *)((char *)this + 4))->m(FLD(float, 0xC));
+    ((S12f *)((char *)this + 4))->m(f_0xc);
     return hr == 0;
 }
 #pragma code_seg()

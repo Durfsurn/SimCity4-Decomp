@@ -57,7 +57,7 @@ struct Key { int a; unsigned b; unsigned c; };
 Win* SC4CreateWindowFromScript_004BD6B0(Key*, int, unsigned);
 Mgr_004BD6B0* GetWinMgr();
 extern int DAT_00b43dc8_004BD6B0;
-struct Tool_004BD6B0 { char pad[0x28]; char DoEditLabelUI(Label_004BD6B0*); };
+struct Tool_004BD6B0 { char pad_0xad[0x28]; char DoEditLabelUI(Label_004BD6B0*); };
 #pragma code_seg(".text$004BD6B0")
 char Tool_004BD6B0::DoEditLabelUI(Label_004BD6B0* label)
 {

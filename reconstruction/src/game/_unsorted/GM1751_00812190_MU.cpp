@@ -11,7 +11,7 @@ struct O361b_00812190 {
 struct T361b_00812190 { virtual void v0_00812190(); virtual void v1_00812190(); virtual void v2_00812190(); virtual void Post(O361b_00812190 *o); };
 struct M361b_00812190 : O361b_00812190 { char body[0x28]; M361b_00812190(); static void *operator new(unsigned n); }; // ctor 0x9134D6, new 0x9133DA
 struct S361b_00812190 {
-	char pad[0x10];
+	char pad_0xad[0x10];
 	T361b_00812190 *t;
 	void F(int *a);
 };

@@ -200,7 +200,7 @@ struct AStr_0044FE70 {
     void assign(const AStr2_0044FE70&);
 };
 struct AIni_0044FE70 {
-    char pad[0x3c];
+    char pad_0xad[0x3c];
     AIni_0044FE70(const AStr_0044FE70&);
     ~AIni_0044FE70();
     char ReadEntry(const AStr_0044FE70&, const AStr_0044FE70&, AStr_0044FE70&);
@@ -220,9 +220,9 @@ extern "C" AFS_0044FE70* FUN_00913d4e_0044FE70();
 extern "C" char FUN_00919e96_0044FE70(const AStr_0044FE70*);
 extern "C" char FUN_0091b6ca_0044FE70(const AStr_0044FE70*);
 struct AApp_0044FE70 {
-    char pad[0xc];
+    char pad_0xad[0xc];
     ASub_0044FE70 sub;
-    char pad10[0x50];
+    char pad_0xad10[0x50];
     char done; // 60
     void FindAndPossiblyFixIniFiles();
 };

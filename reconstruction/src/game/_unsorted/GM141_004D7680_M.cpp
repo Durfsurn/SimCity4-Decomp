@@ -2,7 +2,7 @@ struct G141Q_004D7680 {
     virtual bool QI(unsigned iid, void** out);
     virtual int AddRef();
     virtual int Release();
-    virtual int V3(); virtual int V4(); virtual int V5(); virtual int V6();
+    virtual int vfn_0xc(); virtual int vfn_0x10(); virtual int vfn_0x14(); virtual int vfn_0x18();
     virtual unsigned Type();
 };
 struct G141F_004D7680 {

@@ -11,7 +11,7 @@ class MssSrc {
 public:
 	void (*mix)(void);        // +0x00
 	int f04, f08, f0c;
-	char pad10[0x98 - 0x10];
+	char pad_0x10[0x98 - 0x10];
 	int f98, f9c, fa0;
 	MssSrc();
 	void SetPos(MssQW *p);

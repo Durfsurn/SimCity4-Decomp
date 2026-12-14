@@ -1,10 +1,10 @@
-struct G186S_00557930 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6();
-  virtual void A(int); virtual void v8(); virtual void B(unsigned); };
+struct G186S_00557930 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18();
+  virtual void A(int); virtual void vfn_0x20(); virtual void B(unsigned); };
 void FUN_005d99a0(G186S_00557930*, unsigned);
 void FUN_005da580(G186S_00557930*, void*);
 struct G186V_00557930 { unsigned *b, *e; };
 struct G186T_00557930 {
-    char pad0[0x2c0]; unsigned f2c0; int pad1; G186V_00557930 v; int pad2; char f2d4[12]; unsigned f2e0; unsigned f2e4;
+    char pad_0xad0[0x2c0]; unsigned f2c0; int pad1; G186V_00557930 v; int pad2; char f2d4[12]; unsigned f2e0; unsigned f2e4;
     bool F55f640(G186S_00557930*);
     bool Write(G186S_00557930* s);
 };

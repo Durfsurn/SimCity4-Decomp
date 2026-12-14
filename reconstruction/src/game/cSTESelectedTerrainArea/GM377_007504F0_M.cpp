@@ -1,6 +1,6 @@
 extern float DAT_00ab42a4[4], DAT_00ab4294[4];
-struct Dst7_007504F0 { char p[0xc]; float u0, v0; char p0[0xc]; float u1, v1; char p1[0xc]; float u2, v2; char p2[0xc]; float u3, v3; };
-struct Src7_007504F0 { char p[0xc]; unsigned char r; unsigned char f; };
+struct Dst7_007504F0 { char pad_u1[0xc]; float u0, v0; char pad_u2[0xc]; float u1, v1; char pad_u3[0xc]; float u2, v2; char pad_u4[0xc]; float u3, v3; };
+struct Src7_007504F0 { char pad_u5[0xc]; unsigned char r; unsigned char f; };
 #pragma code_seg(".text$007504F0")
 void __cdecl F007504F0(Dst7_007504F0 *d, Src7_007504F0 *s)
 {

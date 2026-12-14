@@ -124,7 +124,7 @@ struct G220_V_0074B5E0_0074B5E0 { int *b; int *e; void *c;
     }
 };
 struct G220_T_0074B5E0_0074B5E0 {
-    char pad[0x104];
+    char pad_0xad[0x104];
     G220_I_0074B5E0_0074B5E0 *svc; unsigned cnt; G220_V_0074B5E0_0074B5E0 vec;
     void F();
 };

@@ -8,7 +8,7 @@ extern int *DAT_00b4d4d4[];
 extern char DAT_00b0d798[];
 struct G124_0075D930 {
     char pad[0x130];
-    int cur; char pad1[4]; int idx;
+    int cur; char pad_0xad1[4]; int idx;
     void F75CE60(int m);
     void F75D050(G124C_0075D930 *c, int a);
     void F75CED0(G124C_0075D930 *c);

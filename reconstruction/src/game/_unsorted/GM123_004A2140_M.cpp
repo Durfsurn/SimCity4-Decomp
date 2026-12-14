@@ -44,7 +44,7 @@ struct G123_Mgr_004A2140 {
     virtual void v25(); virtual void v26(); virtual void v27(); virtual void v28(); virtual void v29();
     virtual void v30(); virtual void v31(); virtual void v32(); virtual void v33(); virtual void v34();
     virtual bool Use(int a, G123_Ref_004A2140 *b);
-    char pad[0x10];
+    char pad_0xad[0x10];
     G123_Src_004A2140 *src;
     bool GetBuildingProps(int a1, int a2, G123_Ref_004A2140 *a3);
 };

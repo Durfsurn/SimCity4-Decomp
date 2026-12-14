@@ -9,7 +9,7 @@ struct Vtx_007AB630 { float x, y, z; unsigned char b, g, r, a; };
 struct DrawCtx_007AB630 { void SetRenderState(void* st); void SetVertexBuffer(int fmt, int n, Vtx_007AB630* v); void DrawPrims(int type, int start, int n); };
 struct Terr_007AB630 { V4 V1 V1 virtual float cell(); virtual int w(); virtual int d(); V4 V4 V4 virtual float h(); };
 extern Terr_007AB630* DAT_00b43cf8_007AB630;
-struct RTV_007AB630 { char p[0xc]; char st[4]; char Update(DrawCtx_007AB630* c); };
+struct RTV_007AB630 { char pad_u1[0xc]; char st[4]; char Update(DrawCtx_007AB630* c); };
 #pragma code_seg(".text$007AB630")
 char RTV_007AB630::Update(DrawCtx_007AB630* c)
 {

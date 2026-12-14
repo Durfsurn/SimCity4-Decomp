@@ -6,7 +6,7 @@
 struct IView_006EB0A0 { V16 V16 V16 V16 V16 V4 V4 V4 V1 virtual int Get(); };
 char __cdecl FUN_00603dd0_006EB0A0(int, int, int, int);
 struct C006EB0A0_006EB0A0 {
-    char p0[0x18]; IView_006EB0A0 *m18; char p1c[0x2c8 - 0x1c]; int m2c8;
+    char pad_u1[0x18]; IView_006EB0A0 *m18; char pad_0x1c[0x2c8 - 0x1c]; int m2c8;
     void Do(int a, int b);
 };
 #pragma code_seg(".text$006EB0A0")

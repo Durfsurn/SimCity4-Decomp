@@ -104,7 +104,7 @@ struct cISC4TrafficSimulator_VT_00711A70 {        // interface of cSC4TrafficSim
 struct UV_711A_00711A70 { unsigned* b; unsigned* e; unsigned* cap; };
 char FUN_005ff510_00711A70(void*, unsigned, UV_711A_00711A70*);
 void FUN_0090cf63_00711A70(void*);
-struct PP_711A_00711A70 { virtual void a0_00711A70(); virtual void a1_00711A70(); virtual void a2(); virtual void* F3(); };
+struct PP_711A_00711A70 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void* vfn_0xc(); };
 struct TN_711A_00711A70 { int c; TN_711A_00711A70* parent; TN_711A_00711A70* left; TN_711A_00711A70* right; unsigned key; unsigned val; };
 struct It_711A_00711A70 { TN_711A_00711A70* p; It_711A_00711A70() {} };
 struct Map_711A_00711A70 { TN_711A_00711A70* head; int a[6]; It_711A_00711A70 find(const unsigned&); };
@@ -116,7 +116,7 @@ unsigned T_711A_00711A70::F(PP_711A_00711A70* p, unsigned key)
     ids.b = 0;
     ids.e = 0;
     ids.cap = 0;
-    if (!FUN_005ff510_00711A70(p->F3(), 0x2a4f9c74, &ids))
+    if (!FUN_005ff510_00711A70(p->vfn_0xc(), 0x2a4f9c74, &ids))
     {
         if (!ids.b)
         {

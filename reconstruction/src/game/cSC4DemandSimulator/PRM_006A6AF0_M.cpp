@@ -51,7 +51,7 @@ struct Map { MO** Get(const unsigned&); };
 struct C3 { float a, r, g, b; };
 struct S {
     V4 V4 virtual void GetColor(C3*, unsigned, int);
-    char pad[0x4c]; Map m;
+    char pad_0xad[0x4c]; Map m;
     void Func(P*, unsigned, float);
 };
 #pragma code_seg(".text$006A6AF0")

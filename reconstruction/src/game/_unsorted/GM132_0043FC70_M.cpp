@@ -4,7 +4,7 @@ virtual void G132R_P_d1();
 virtual void G132R_P_d2();
 virtual void G132R_P_d3();
 virtual void G132R_P_d4();
-virtual int V5();
+virtual int vfn_0x14();
 };
 struct G132R_O_0043FC70 {
 virtual void G132R_O_d0();
@@ -50,9 +50,9 @@ virtual void V38(int);
 int __cdecl G132R_F9eef04();
 struct G132R_0043FC70 {
  virtual void v0();
- char pad[0x80-4];
+ char pad_0x4[0x80-4];
  char flag;
- char pad2[3];
+ char pad_0xad2[3];
  G132R_O_0043FC70 *o;
  int Get(G132R_P_0043FC70 *p);
 };
@@ -62,7 +62,7 @@ int G132R_0043FC70::Get(G132R_P_0043FC70 *p)
  if (flag) {
  int r = 0;
  if (o) {
-  o->V33(p->V5());
+  o->V33(p->vfn_0x14());
   o->V38(-2);
   if (!o->V14(-1)) { flag = 0; return 0; }
   o->V23(-1);

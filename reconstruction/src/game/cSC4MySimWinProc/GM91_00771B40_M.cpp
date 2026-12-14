@@ -4,7 +4,7 @@ struct G91B_00771B40 { virtual void p0(); virtual void p1(); virtual void p2(); 
 struct G91A_00771B40 { virtual void p0(); virtual void p1(); virtual void p2(); virtual G91B_00771B40 *Get(); };
 struct G91W_00771B40 { virtual void p0(); virtual void p1(); virtual void p2(); virtual void p3(); virtual void p4(); virtual void p5(); virtual void p6(); virtual void p7(); virtual void p8(); virtual void Update(); };
 struct G91_00771B40 {
-    char pad[0x10]; G91A_00771B40 *root; char pad2[0x1c - 0x14]; G91W_00771B40 *w[11]; int idx;
+    char pad_0xad[0x10]; G91A_00771B40 *root; char pad_0x14[0x1c - 0x14]; G91W_00771B40 *w[11]; int idx;
     void Tail_007719F0();
     void Boot();
 };

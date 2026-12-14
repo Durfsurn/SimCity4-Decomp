@@ -6,14 +6,14 @@ struct G154_L_00701E60 { virtual void l0(); virtual void l1(); virtual void l2()
 extern char DAT_00b0d454[];
 struct G154_Sub_00701E60 { bool F006EA950(); };
 struct G154_Cls_00701E60 {
-    char pad[4];
+    char pad_0xad[4];
     G154_Sub_00701E60 sub;
     int f8;
-    char pad2[0x11 - 0xc];
+    char pad_0xc[0x11 - 0xc];
     bool f11;
-    char pad3[0x20 - 0x12];
+    char pad_0x12[0x20 - 0x12];
     G154_L_00701E60 *l20;
-    char pad4[0x30 - 0x24];
+    char pad_0x24[0x30 - 0x24];
     G154_F_00701E60 *f30;
     G154_R_00701E60 *f34;
     void F00701BB0();

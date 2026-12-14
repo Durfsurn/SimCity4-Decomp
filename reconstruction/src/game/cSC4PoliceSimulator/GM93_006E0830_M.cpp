@@ -3,7 +3,7 @@ struct G93Msg_006E0830 { virtual void v0(); virtual void AddRef(); virtual void 
 struct G93Q_006E0830 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void Post(G93Msg_006E0830 *m, int f); };
 void *__cdecl G93new_006E0830(unsigned n);
 struct G93Pol_006E0830 {
-  char pad[0x70]; G93Q_006E0830 *q; char p2[0xa4-0x74]; char on; char p3[3]; int cnt;
+  char pad_0xad[0x70]; G93Q_006E0830 *q; char pad_0x74[0xa4-0x74]; char on; char pad_u1[3]; int cnt;
   bool End();
 };
 #pragma code_seg(".text$006E0830")

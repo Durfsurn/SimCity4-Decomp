@@ -6,7 +6,7 @@ struct G80C_00532D30 { virtual void v00(); virtual void v01(); virtual void v02(
  virtual void v23(); virtual void v24(); virtual void v25(); virtual void v26(); virtual void v27(); virtual void v28(); virtual void v29(); virtual void v30(); virtual void v31(); virtual void v32(); virtual void v33(); virtual void v34(); virtual void v35(); virtual void v36(); virtual void v37(); virtual void v38(); virtual void v39(); virtual void v40(); virtual void v41(); virtual void v42(); virtual void v43();
  virtual G80B_00532D30 *Get(); };
 extern G80C_00532D30 *DAT_00b43cec;
-struct G80X_00532D30 { char pad[0x2e0]; G80A_00532D30 *crew; void Rel(); };
+struct G80X_00532D30 { char pad_0xad[0x2e0]; G80A_00532D30 *crew; void Rel(); };
 #pragma code_seg(".text$00532D30")
 void G80X_00532D30::Rel()
 {

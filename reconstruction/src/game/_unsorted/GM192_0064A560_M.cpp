@@ -88,8 +88,8 @@ struct G192L_0064A560 { G192R_0064A560 *ref; G192N_0064A560 *head; char b8, b9; 
 void __cdecl G192Fr_0090CF63(void *p);
 extern G192G_0064A560 *DAT_00b43cec;
 struct G192T_0064A560 {
-  char pad0[8]; G192Sb_0064A560 sub;
-  char pad1[0xd0-0xc]; char fd0;
+  char pad_0xad0[8]; G192Sb_0064A560 sub;
+  char pad_0xc[0xd0-0xc]; char fd0;
   void Remove(G192L_0064A560 *l, bool f);
 };
 #pragma code_seg(".text$0064A560")

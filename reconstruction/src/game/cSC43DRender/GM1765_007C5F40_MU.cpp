@@ -110,7 +110,7 @@ extern ResMgr_007C5F40* DAT_00b43ca8_007C5F40;
 extern float DAT_00b4e1f8_007C5F40;
 char FUN_007c5e20_007C5F40(void* m, uint id, int n, void* v);
 struct DrawCtx_007C5F40 { void FUN_007d4f80(int i, Col4_007C5F40* c); };
-struct Render3D_007C5F40 { char pad[0x11c]; DrawCtx_007C5F40* m11c; void ReadProperties(); };
+struct Render3D_007C5F40 { char pad_0xad[0x11c]; DrawCtx_007C5F40* m11c; void ReadProperties(); };
 #pragma code_seg(".text$007C5F40")
 void Render3D_007C5F40::ReadProperties()
 {

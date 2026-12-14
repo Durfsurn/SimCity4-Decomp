@@ -10,9 +10,9 @@ struct G198L_006B19E0 { G198Node_006B19E0 *h; void Dtor_00413fe0(); };
 struct G198Q_006B19E0 {  virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void d6(); virtual void d7(); virtual void d8(); virtual void d9(); virtual void d10(); virtual void d11(); virtual void d12(); virtual void d13(); virtual void d14(); virtual void d15(); virtual void d16(); virtual void d17(); virtual void d18(); virtual void d19(); virtual void d20(); virtual void d21(); virtual void d22(); virtual void d23(); virtual void d24(); virtual void d25(); virtual void d26(); virtual void d27(); virtual void d28(); virtual void d29(); virtual void d30(); virtual void d31(); virtual void d32(); virtual void d33(); virtual void d34(); virtual void d35(); virtual void d36(); virtual void d37(); virtual void d38(); virtual void d39(); virtual void d40(); virtual bool ma4(G198L_006B19E0 *l, int a, int b, unsigned id, int c); };
 struct G198_006B19E0 {
      virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void d6(); virtual void d7(); virtual void d8(); virtual void d9(); virtual void d10(); virtual void d11(); virtual void d12(); virtual void d13(); virtual void d14(); virtual void d15(); virtual void d16(); virtual void d17(); virtual void d18(); virtual void m4c(G198U_006B19E0 *o, int a);
-    char pad[0x14 - 4];
+    char pad_0x4[0x14 - 4];
     G198Q_006B19E0 *m14;
-    char pad2[0x2c - 0x18];
+    char pad_0x18[0x2c - 0x18];
     bool m2c;
     void F(bool en);
 };

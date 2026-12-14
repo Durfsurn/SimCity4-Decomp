@@ -45,9 +45,9 @@ struct T1c { V16 V16 V4 V4 V4 virtual void fb0(int); };
 #pragma pack(push, 4)
 struct Demo {
     V16 V4 V4 V4 virtual void Post(unsigned);
-    char p04[0x18]; T1c *m1c; char p20[8]; T28 *m28; char p2c[4]; T30 *m30; char p34[0x10];
-    char m44; char p45[0x13]; int m58, m5c; int m60[2]; int m68; char m6c; char p6d[3]; int m70;
-    char p74[0x14]; __int64 m88; char p90[4]; char m94;
+    char pad_0x4[0x18]; T1c *m1c; char pad_0x20[8]; T28 *m28; char pad_0x2c[4]; T30 *m30; char pad_0x34[0x10];
+    char m44; char pad_0x45[0x13]; int m58, m5c; int m60[2]; int m68; char m6c; char pad_0x6d[3]; int m70;
+    char pad_0x74[0x14]; __int64 m88; char pad_0x90[4]; char m94;
     char DoCellPick(int, int, int *);
     void UpdateSelectedRegion();
     void ClearSelectedRegion();

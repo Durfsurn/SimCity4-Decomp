@@ -49,20 +49,20 @@ struct cSC4AutomataManager_00505410 {
     AmNode_00505410 *list;           // +0x44 std::list sentinel
     unsigned count;         // +0x48 list size
     unsigned char f4c, f4d;   // +0x4c, +0x4d
-    char pad4e[0xa24 - 0x4e];
+    char pad_0x4e[0xa24 - 0x4e];
     void *setA24;           // +0xa24 hash/map (Find via 0x6f1530-style)
-    char pada28[0xa3c - 0xa28];
+    char pad_0xa28[0xa3c - 0xa28];
     unsigned char lim;      // +0xa3c
     unsigned char fa3d;     // +0xa3d
-    char pada3e[0xa64 - 0xa3e];
+    char pad_0xa3e[0xa64 - 0xa3e];
     AmHash_00505410 mapA64;          // +0xa64 hash map (fa74 = size)
     unsigned char fa78;     // +0xa78
-    char pada79[0xa80 - 0xa79];
+    char pad_0xa79[0xa80 - 0xa79];
     void *svc80;            // +0xa80 object, vtable slot 6 = Look(id)
-    char pada84[4];
+    char pad_0xada84[4];
     AmMapNode_00505410 *mapHead;     // +0xa88 std::map<IMsg*,AmAuto_00505410*> header
     int mapCount;           // +0xa8c
-    char pada90[4];
+    char pad_0xada90[4];
     AmNode_00505410 *listA94;        // +0xa94 std::list sentinel
 
     // methods (non-virtual unless noted)
@@ -73,7 +73,7 @@ struct cSC4AutomataManager_00505410 {
 };
 
 struct AmQ_00505410 { int F505330(); };
-struct AmP_00505410 { int pad[3]; AmQ_00505410 *q; char pad2[0x5c]; void *f6c; };
+struct AmP_00505410 { int pad[3]; AmQ_00505410 *q; char pad_0xad2[0x5c]; void *f6c; };
 struct AmLook_00505410 { virtual void d0_00505410(); virtual void d1_00505410(); virtual void d2_00505410(); virtual void d3_00505410(); virtual void d4_00505410(); virtual void d5_00505410(); virtual AmP_00505410 *Look(int id); };
 #pragma code_seg(".text$00505410")
 int cSC4AutomataManager_00505410::GetSourceBuildingCountForAutomataGroup(int id)

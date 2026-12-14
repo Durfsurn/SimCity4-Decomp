@@ -4,7 +4,7 @@ struct R65_0065B6B0 { int a, b, c, d; R65_0065B6B0 &operator=(const R65_0065B6B0
 struct C65_0065B6B0 {
     V8_0065B6B0(a) V8_0065B6B0(b) V8_0065B6B0(c) V8_0065B6B0(d) V8_0065B6B0(e) V8_0065B6B0(f) V8_0065B6B0(g) V8_0065B6B0(h) V8_0065B6B0(i) V8_0065B6B0(j)
     virtual void Place_0065B6B0(void* a, void* b);
-    char pad[0x124 - 4]; char m124[0xc]; char m130[0x24c - 0x130]; R65_0065B6B0 rect;
+    char pad_0x4[0x124 - 4]; char m124[0xc]; char m130[0x24c - 0x130]; R65_0065B6B0 rect;
     void ComputeY_0065B6B0();
     void SetRect(const R65_0065B6B0& r);
 };

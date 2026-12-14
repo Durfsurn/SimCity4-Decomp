@@ -1,8 +1,8 @@
 #pragma pack(push, 4)
 struct G287_A_005AA5D0 {
     virtual void v0_005AA5D0(); virtual void Step_005AA5D0(int a); virtual bool Done_005AA5D0();
-    char pad0[0x18-4]; int f18; char pad1[0x108-0x1c]; float dt; char pad2[0x120-0x10c]; double pos; char padp[8]; double rate; char pad3[0x188-0x138];
-    int f188; char pad4[4]; float timer; char pad5[0x22c-0x194]; char m22c; char pad6[0x254-0x22d]; int f254; char m258; char pad7[0x26c-0x259];
+    char pad_0x4[0x18-4]; int f18; char pad_0x1c[0x108-0x1c]; float dt; char pad_0x10c[0x120-0x10c]; double pos; char padp[8]; double rate; char pad_0x138[0x188-0x138];
+    int f188; char pad_0xad4[4]; float timer; char pad_0x194[0x22c-0x194]; char m22c; char pad_0x22d[0x254-0x22d]; int f254; char m258; char pad_0x259[0x26c-0x259];
     int a26c; int a270; int a274;
     void A(); void B();
     void Tick();

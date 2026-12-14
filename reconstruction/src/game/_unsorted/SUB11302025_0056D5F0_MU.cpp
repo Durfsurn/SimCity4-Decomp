@@ -1,8 +1,8 @@
 #include <vector>
-struct cSC4WatercraftWaypoint_0056D5F0 { float x, z; unsigned char flags; char pad[7]; };
+struct cSC4WatercraftWaypoint_0056D5F0 { float x, z; unsigned char flags; char pad_0xad[7]; };
 class cSC4Watercraft_0056D5F0 {
 public:
-    char pad[0x2a4];
+    char pad_0xad[0x2a4];
     std::vector<cSC4WatercraftWaypoint_0056D5F0> waypoints;
     unsigned char GetWaypointFlagBit_0056D5F0(int index);  // 0x005684C0
     bool TruncatePathAt(int index);

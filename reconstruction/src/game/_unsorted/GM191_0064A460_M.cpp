@@ -1,6 +1,6 @@
 struct G191V_0064A460 { float x, y, z; };
 struct G191_0064A460 {
-    char pad[0x34];
+    char pad_0xad[0x34];
     G191V_0064A460 pos;
     int cx, cz;
     void SetPosition(const G191V_0064A460 *p);

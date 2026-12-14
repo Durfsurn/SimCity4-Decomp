@@ -13,7 +13,7 @@ struct P_83F0 {
 };
 struct A_83F0 { virtual bool QI(unsigned, P_83F0 **); };
 struct L_83F0 { void push_back(P_83F0 *const &); };
-struct S_83F0 { char pad[0x10]; L_83F0 l; void F(A_83F0 *a); };
+struct S_83F0 { char pad_0xad[0x10]; L_83F0 l; void F(A_83F0 *a); };
 #pragma code_seg(".text$006583F0")
 void S_83F0::F(A_83F0 *a)
 {

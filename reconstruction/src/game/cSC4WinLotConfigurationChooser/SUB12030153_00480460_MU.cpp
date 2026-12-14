@@ -27,7 +27,7 @@ template <class T> struct AR845_00480460 {
 extern AR845_00480460<Obj845d_00480460> gObj845_00480460;
 extern Mgr845d_00480460 *gMgr845_00480460;
 struct CH845_00480460 : Chooser845d_00480460 {
-    char pad[0x12c - 4]; AR845_00480460<Win845d_00480460> w; AR845_00480460<Obj845d_00480460> g; Set845d_00480460 set; void *x138;
+    char pad_0x4[0x12c - 4]; AR845_00480460<Win845d_00480460> w; AR845_00480460<Obj845d_00480460> g; Set845d_00480460 set; void *x138;
     void PostInit();
 };
 #pragma code_seg(".text$00480460")

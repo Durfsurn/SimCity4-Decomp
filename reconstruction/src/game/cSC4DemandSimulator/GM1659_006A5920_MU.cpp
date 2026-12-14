@@ -53,7 +53,7 @@ struct MIt11_006A5920 { MN11_006A5920* n; MIt11_006A5920() {} MIt11_006A5920(con
 struct Map11_006A5920 { MN11_006A5920* hdr; void find(MIt11_006A5920*, const unsigned*); };
 extern Map11_006A5920 g_map11_006A5920;
 struct DMap11_006A5920 { Dem11_006A5920*& operator[](const unsigned&); };
-struct Sim11_006A5920 { char pad[0x50]; DMap11_006A5920 dm; void AddAgentEffect(unsigned id, bool add, float s); };
+struct Sim11_006A5920 { char pad_0xad[0x50]; DMap11_006A5920 dm; void AddAgentEffect(unsigned id, bool add, float s); };
 #pragma code_seg(".text$006A5920")
 void Sim11_006A5920::AddAgentEffect(unsigned id, bool add, float s)
 {

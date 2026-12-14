@@ -24,9 +24,9 @@ template <class T> struct Pool_007388C0 {
 };
 struct TS_007388C0_007388C0 : Fill<14> {
     virtual void Hide_007388C0(int id);   // 0x3c
-    char p4[0x15 - 4]; bool b15; char p16[0x98 - 0x16];
+    char pad_0x4[0x15 - 4]; bool b15; char pad_0x16[0x98 - 0x16];
     Pool_007388C0<Eb4_007388C0> a98;
-    SubArr_007388C0 sub; char pb0[0xc0 - 0xb0];
+    SubArr_007388C0 sub; char pad_0xb0[0xc0 - 0xb0];
     Pool_007388C0<E24_007388C0> c0;
     void SDSRemove_007388C0(unsigned id, void *p);   // 0x7382e0
     void Redisplay_007388C0(unsigned id);   // 0x737d40

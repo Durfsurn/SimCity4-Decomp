@@ -9,7 +9,7 @@ template <> struct Fill<0> {};
 
 struct cGZMessage { uint32_t type, data1, data2, data3; };
 
-struct lua_State { char pad0[0x10]; void *l_G; char pad1[0x2e - 0x14]; unsigned short nCcalls; };
+struct lua_State { char pad_0xad0[0x10]; void *l_G; char pad_0x14[0x2e - 0x14]; unsigned short nCcalls; };
 struct lua_Debug { int event; const char *name; const char *namewhat; const char *what; const char *source; int currentline; char rest[0x60 - 0x18]; };
 extern "C" {
 int lua_getstack(lua_State *L, int level, lua_Debug *ar);
@@ -18,7 +18,7 @@ int lua_yield(lua_State *L, int nresults);
 }
 typedef int (*lua_CFunction)(lua_State *L);
 
-struct sDbgCtx { char pad[0x49]; char flag; char pad2[2]; int line; };
+struct sDbgCtx { char pad_0xad[0x49]; char flag; char pad_0xad2[2]; int line; };
 
 // cSCLua slots (see LuaThreads.cpp)
 class cSCLua : public Fill<4>
@@ -323,10 +323,10 @@ typedef cRZSysServPtrGame<cIGZService000005A4, 0x5A4, 0xA417445E> cSvc5P;
 
 struct cI12c
 {
-	virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4();
+	virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void v4();
 	virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8();
 	virtual int s9(uint32_t);
-	virtual int s10(uint32_t);
+	virtual int vfn_0x28(uint32_t);
 	virtual void v11(); virtual void v12(); virtual void v13(); virtual void v14(); virtual void v15();
 	virtual void v16(); virtual void v17(); virtual void v18(); virtual void v19();
 	virtual bool s20(uint32_t, int, int, int, int *, int, int);
@@ -377,7 +377,7 @@ void Obj7::fn8AF840()
 	if (FLD(cI12c *, 0x12c)->s20(FLD(uint32_t, 0x138), 0, 0, 0, &FLD(int, 0x154), 0, 0))
 	{
 		while (FLD(int, 0x154) > 0)
-			FLD(int, 0x154) = FLD(cI12c *, 0x12c)->s10(FLD(uint32_t, 0x138));
+			FLD(int, 0x154) = FLD(cI12c *, 0x12c)->vfn_0x28(FLD(uint32_t, 0x138));
 	}
 	FLD(uint8_t, 0x161) = 1;
 }
@@ -394,7 +394,7 @@ void Obj7::fn8AF8A0()
 			return;
 		}
 		while (n > 0)
-			n = FLD(cI12c *, 0x12c)->s10(FLD(uint32_t, 0x138));
+			n = FLD(cI12c *, 0x12c)->vfn_0x28(FLD(uint32_t, 0x138));
 	}
 }
 

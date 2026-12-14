@@ -1,8 +1,8 @@
-struct G107N_0046BF70 { char pad[0x1c]; void *val; };
+struct G107N_0046BF70 { char pad_0xad[0x1c]; void *val; };
 struct G107_0046BF70 {
-    char pad[0x48];
+    char pad_0xad[0x48];
     G107N_0046BF70 *end;
-    char pad2[0x98 - 0x4c];
+    char pad_0x4c[0x98 - 0x4c];
     int key;
     void Find(G107N_0046BF70 **out, int k);
     void *GetActiveOccupant();

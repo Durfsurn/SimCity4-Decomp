@@ -28,7 +28,7 @@ struct IMgr {
 struct Rng {
     double Uni();
     double Range(double, double);
-    char pad[0xa2c];
+    char pad_0xad[0xa2c];
 };
 struct Fx { int Flags(int, int); };
 struct LNode { LNode* next; LNode* prev; int val; };
@@ -46,10 +46,10 @@ struct AutoMgr {
     virtual void Spawn2(int, int);
     V4 V4 V1
     virtual int OccId(Occ5*, int);
-    char p4[0x4c];
+    char pad_u1[0x4c];
     Rng rng;
-    IMgr* mgr; char pa80[0x14];
-    LNode* list; char pa98[0x20];
+    IMgr* mgr; char pad_0xa80[0x14];
+    LNode* list; char pad_0xa98[0x20];
     Fx fx;
     void Populate(Occ5*, int, int, int, float);
 };

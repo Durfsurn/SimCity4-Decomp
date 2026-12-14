@@ -6,7 +6,7 @@ struct Vec121_00724BF0 {
     void *&operator[](unsigned i) { return first[i]; }
 };
 struct C121_00724BF0 {
-    char pad[0x301c];
+    char pad_0xad[0x301c];
     Vec121_00724BF0 v;
     void Destroy();
 };

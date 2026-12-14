@@ -1,11 +1,11 @@
 //@@block 007409B0
 struct G151_R_007409B0_007409B0 { int x0, y0, x1, y1; };
-struct G151_C_007409B0_007409B0 { char pad[0x22]; unsigned short flags; };
+struct G151_C_007409B0_007409B0 { char pad_0xad[0x22]; unsigned short flags; };
 struct G151_I1_007409B0_007409B0 { virtual ~G151_I1_007409B0_007409B0(); };
 struct G151_I2_007409B0_007409B0 { virtual ~G151_I2_007409B0_007409B0(); };
 struct G151_B_007409B0_007409B0 : public G151_I1_007409B0_007409B0, public G151_I2_007409B0_007409B0 {
     typedef char (G151_B_007409B0_007409B0::*CellPredicate)(unsigned);
-    char pad[0x28 - 8]; int width; int height; char pad30[8]; int w; char pad2[0x6c-0x3c]; G151_C_007409B0_007409B0 *cells;
+    char pad_0x8[0x28 - 8]; int width; int height; char pad_0xad30[8]; int w; char pad_0x3c[0x6c-0x3c]; G151_C_007409B0_007409B0 *cells;
     G151_C_007409B0_007409B0 &At(int x, int y) { return cells[y * w + x]; }
     void Clear(const G151_R_007409B0_007409B0 &r, int m);
     char Test(unsigned i);
@@ -70,7 +70,7 @@ void G151_D_00742150::SaveObliterated()
 //@@block 007409B0
 struct G151_B_007409B0_007409B0_007409B0 : public G151_I1_007409B0_007409B0, public G151_I2_007409B0_007409B0 {
     typedef char (G151_B_007409B0_007409B0_007409B0::*CellPredicate)(unsigned);
-    char pad[0x28 - 8]; int width; int height; char pad30[8]; int w; char pad2[0x6c-0x3c]; G151_C_007409B0_007409B0 *cells;
+    char pad_0x8[0x28 - 8]; int width; int height; char pad_0xad30[8]; int w; char pad_0x3c[0x6c-0x3c]; G151_C_007409B0_007409B0 *cells;
     G151_C_007409B0_007409B0 &At(int x, int y) { return cells[y * w + x]; }
     void Clear(const G151_R_007409B0_007409B0 &r, int m);
     char Test(unsigned i);

@@ -1,5 +1,5 @@
 //@@block 0054ED10
-struct I54_0054ED10 { virtual void v0_0054ED10(); virtual int AddRef(); virtual int Release(); };
+struct I54_0054ED10 { virtual void vfn_0x0(); virtual int AddRef(); virtual int Release(); };
 struct R54_0054ED10 {
     I54_0054ED10* p;
     R54_0054ED10(const R54_0054ED10& o) : p(o.p) { if (p) p->AddRef(); }

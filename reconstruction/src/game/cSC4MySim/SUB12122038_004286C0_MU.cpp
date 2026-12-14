@@ -28,13 +28,13 @@ struct cSC4Advisor4286_004286C0
 };
 struct cSC4MySim4286_004286C0 : cSC4Advisor4286_004286C0
 {
-	char pad0[0xb0];
+	char pad_0xad0[0xb0];
 	std::list<sMySimEvent_004286C0> events;          // +0xb0
-	char padb4[0x200 - 0xb4];
+	char pad_0xb4[0x200 - 0xb4];
 	int today;                              // +0x200
-	char pad204[0x210 - 0x204];
+	char pad_0x204[0x210 - 0x204];
 	bool enabled;                           // +0x210
-	char pad211[3];
+	char pad_0xad211[3];
 	std::vector<sMySimSlot_004286C0> slots;          // +0x214
 	std::multimap<int, int> slotByKey;      // +0x220
 	int pad22c;

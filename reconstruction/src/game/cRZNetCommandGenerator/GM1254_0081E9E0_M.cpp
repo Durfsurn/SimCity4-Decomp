@@ -7,7 +7,7 @@ struct gm1254_M70_81E { char d[0x18]; ~gm1254_M70_81E(); };
 struct gm1254_I0_81E { virtual void x0(); };
 struct gm1254_I1_81E { virtual void x1(); };
 struct gm1254_D81E : gm1254_I0_81E, gm1254_I1_81E {
-    char pad8[8];
+    char pad_0xad8[8];
     gm1254_M10_81E m10;
     gm1254_M70_81E m70;
     gm1254_RP81E p88;

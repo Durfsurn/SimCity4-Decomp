@@ -8,7 +8,7 @@ struct St_0045F130 {
 };
 St_0045F130 *__cdecl F5d9fd0_0045F130(St_0045F130 *s, unsigned char c);
 struct T0045F130_0045F130 {
-    int p0; unsigned char b4; char pad[7];
+    int p0; unsigned char b4; char pad_0xad[7];
     int f0c, f10, f14, f18, n1, n2, f24, f28, f2c, f30; int **f34;
     bool S(St_0045F130 *s);
 };

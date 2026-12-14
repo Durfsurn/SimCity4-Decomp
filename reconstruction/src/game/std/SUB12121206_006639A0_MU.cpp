@@ -10,7 +10,7 @@ struct cIGZString : cStr_006639A0 { virtual void a1_006639A0(); cIGZString(const
 struct cRZStringBase_006639A0 : cIGZString { virtual void a2(); cRZStringBase_006639A0(const cStr_006639A0& s) : cIGZString(s) {} };
 struct cRZString : cRZStringBase_006639A0 { virtual void a3_006639A0(); unsigned rc; cRZString(const cStr_006639A0& s) : cRZStringBase_006639A0(s) { rc = 0; } };
 struct cRZStringArg_006639A0 { void* vt; cStr_006639A0 s; unsigned rc; };
-struct cSC4Thing_006639A0 { char pad[0x14]; int m14; };
+struct cSC4Thing_006639A0 { char pad_0xad[0x14]; int m14; };
 bool __cdecl CompareNames_006639A0(const cStr_006639A0* a, const cStr_006639A0* b);                   // 0x4B5CA0
 void __cdecl ApplyName_006639A0(cRZStringArg_006639A0* o, cSC4Thing_006639A0* t, int* x, const cAlloc_006639A0&, int);  // 0x5C7E50
 void __cdecl QueueName_006639A0(cSC4Thing_006639A0* t, cRZString s, int flags);               // 0x662C60

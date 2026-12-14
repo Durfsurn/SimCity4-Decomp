@@ -128,7 +128,7 @@ struct cISC4PowerPoleOccupant_VT_0064CE40 {        // interface of cSC4PowerPole
 #define F64_0064CE40(T, o) (*(T*)((char*)this + (o)))
 struct S8_64_0064CE40 { V1 V1 V1 virtual void Init3(); V1 virtual bool IsInit(); };
 struct S24_64_0064CE40 { V1 V1 V1 virtual void SetOcc(int a); };
-struct G43_64_0064CE40 { char pad[0xc]; int c; int d; };
+struct G43_64_0064CE40 { char pad_0xad[0xc]; int c; int d; };
 extern G43_64_0064CE40* g_b43dd8_0064CE40;
 extern char g_b46764_0064CE40;
 bool StaticInit64_0064CE40();

@@ -162,7 +162,7 @@ struct G224N_S_007B6FF0 {
     virtual void s144();
     virtual void s145();
     virtual void Notify(void *w, unsigned id, int f, int a, int b);
-    char pad[0xe0-4]; unsigned idx; char pad1[0xe8-0xe4]; unsigned val; G224N_El_007B6FF0 *b; G224N_El_007B6FF0 *e;
+    char pad_0x4[0xe0-4]; unsigned idx; char pad_0xe4[0xe8-0xe4]; unsigned val; G224N_El_007B6FF0 *b; G224N_El_007B6FF0 *e;
     void F_7b6d90(unsigned);
     void F_7b65d0();
     bool OnKeyDown(unsigned key, unsigned mods);

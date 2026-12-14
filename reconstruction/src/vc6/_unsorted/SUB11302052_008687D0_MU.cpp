@@ -1,11 +1,11 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
-struct MidiChannel_008687D0 { char pad[0x20]; unsigned short flags; char pad2[0x80 - 0x22]; };
+struct MidiChannel_008687D0 { char pad_0xad[0x20]; unsigned short flags; char pad_0x22[0x80 - 0x22]; };
 struct MidiDriver_008687D0 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     char state[0x64 - 0x1c];
     char seq[0xd8 - 0x64];
     void (__cdecl *reset)(void *state);
-    char pad2[0x100 - 0xdc];
+    char pad_0xdc[0x100 - 0xdc];
     int active;
 };
 extern MidiChannel_008687D0 *g_channels_B50AE4_008687D0;

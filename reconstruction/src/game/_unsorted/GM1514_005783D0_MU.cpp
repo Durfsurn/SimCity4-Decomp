@@ -67,7 +67,7 @@ struct G_5783D0_005783D0 { char p[0xf08]; char flag; };
 extern G_5783D0_005783D0 *g_b43cd8_005783D0;
 struct T_5783D0_005783D0 {
     V4 V4 V1 V1 V1 virtual void Notify();
-    char p4[0xbc];
+    char pad_u1[0xbc];
     int last;
     std::vector<E_5783D0_005783D0> v;
     bool Add(int a, int b, int c, Rc_5783D0_005783D0 *p, int d, bool f);

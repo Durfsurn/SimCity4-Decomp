@@ -1,6 +1,6 @@
 struct Obj_0072AE20 {
-    virtual void o00_0072AE20(); virtual void o01_0072AE20(); virtual void o02_0072AE20(); virtual void o03_0072AE20(); virtual void o04_0072AE20(); virtual void o05_0072AE20(); virtual void o06_0072AE20(); virtual void o07_0072AE20();
-    virtual void o08_0072AE20(); virtual void o09_0072AE20(); virtual void o0a_0072AE20(); virtual void o0b_0072AE20(); virtual void o0c_0072AE20(); virtual void o0d_0072AE20(); virtual void o0e_0072AE20(); virtual void o0f_0072AE20();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c();
+    virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void o0a_0072AE20(); virtual void o0b_0072AE20(); virtual void o0c_0072AE20(); virtual void o0d_0072AE20(); virtual void o0e_0072AE20(); virtual void o0f_0072AE20();
     virtual void o10_0072AE20(); virtual void o11_0072AE20(); virtual void o12_0072AE20(); virtual void o13_0072AE20(); virtual void o14_0072AE20(); virtual void o15_0072AE20(); virtual void o16_0072AE20(); virtual void o17_0072AE20();
     virtual void o18_0072AE20(); virtual void o19_0072AE20(); virtual void o1a_0072AE20(); virtual void o1b_0072AE20(); virtual void o1c_0072AE20(); virtual void o1d_0072AE20(); virtual void o1e_0072AE20(); virtual void o1f_0072AE20();
     virtual void o20_0072AE20();
@@ -10,9 +10,9 @@ struct Col_0072AE20 { Obj_0072AE20** b; Obj_0072AE20** e; Obj_0072AE20** c; Obj_
 struct Grid_0072AE20 { Col_0072AE20* b; Col_0072AE20* e; Col_0072AE20* c; Col_0072AE20& operator[](int i) { return b[i]; } };
 struct Rect_0072AE20 { int x0, y0, x1, y1; };
 struct Map_0072AE20 {
-    char pad[0x24];
+    char pad_0xad[0x24];
     int w, h;
-    char pad2[0x24];
+    char pad_0xad2[0x24];
     Grid_0072AE20 g;
     void F(int x, int y, float* a, float* b);
 };

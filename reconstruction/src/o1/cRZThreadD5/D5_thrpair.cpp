@@ -62,9 +62,9 @@ protected:
 #include <windows.h>
 struct cThreadInfoD5
 {
-	char pad0[8];
+	char pad_0xad0[8];
 	DWORD threadId;       // +8
-	char pad1[8];
+	char pad_0xad1[8];
 	std::string name;     // +0x14
 };
 

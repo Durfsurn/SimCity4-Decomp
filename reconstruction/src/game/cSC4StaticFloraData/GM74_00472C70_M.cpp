@@ -1,10 +1,10 @@
-struct G74R_Ref_00472C70 { virtual void v0(); virtual void v1(); virtual void Release(); };
+struct G74R_Ref_00472C70 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
 void __cdecl G74R_Free_0090CF63(void* p);
 void __cdecl G74R_Dtor_005E5620(void* p);
 struct G74R_Flora_00472C70 {
-	char pad[0x154];
+	char pad_0xad[0x154];
 	void* buf;
-	char pad2[0x168 - 0x154 - 4];
+	char pad_0xad2[0x168 - 0x154 - 4];
 	G74R_Ref_00472C70* ref; int pad3;
 	int refs;
 	int Release();

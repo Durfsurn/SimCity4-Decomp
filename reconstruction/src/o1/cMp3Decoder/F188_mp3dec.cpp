@@ -7,17 +7,17 @@ extern int gMp3SkipTab[];   // 0x00AD4D20
 
 struct cMp3Decoder
 {
-	char pad0[0x1244];
+	char pad_0xad0[0x1244];
 	short pcm[0x924];            // +0x1244
 	int frameBytes;              // +0x248C
 	unsigned char layerByte;     // +0x2490
-	char pad2491[7];
+	char pad_0xad2491[7];
 	int headerExtra;             // +0x2498
-	char pad249C[8];
+	char pad_0xad249c[8];
 	const unsigned char *frameStart;   // +0x24A4
-	char pad24A8[4];
+	char pad_0xad24a8[4];
 	int f24ac;                   // +0x24AC
-	char pad24B0[0x4A40 - 0x24B0];
+	char pad_0x24b0[0x4A40 - 0x24B0];
 	int channels;                // +0x4A40
 	const unsigned char *cur;    // +0x4A44
 	int avail;                   // +0x4A48

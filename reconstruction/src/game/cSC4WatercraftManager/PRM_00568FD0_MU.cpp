@@ -19,7 +19,7 @@ extern Cf0568_00568FD0* g_b43cf0_00568FD0;
 extern Cf4568_00568FD0* g_b43cf4_00568FD0;
 extern Cec568_00568FD0* g_b43cec_00568FD0;
 extern float g_b22a80_00568FD0;
-struct WM568_00568FD0 { char pad[0x44]; LN568_00568FD0* list; char ClearToLaunchBoat(int a1, int a2, int a3); };
+struct WM568_00568FD0 { char pad_0xad[0x44]; LN568_00568FD0* list; char ClearToLaunchBoat(int a1, int a2, int a3); };
 #pragma code_seg(".text$00568FD0")
 char WM568_00568FD0::ClearToLaunchBoat(int a1, int a2, int a3)
 {

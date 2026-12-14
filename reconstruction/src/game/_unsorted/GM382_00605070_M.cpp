@@ -8,7 +8,7 @@ extern T_00605070 *DAT_00b43cf4;
 struct S_00605070 {
     int p0;
     Sub_00605070 s4;
-    char pad[0x1d0 - 8];
+    char pad_0x8[0x1d0 - 8];
     W_00605070 w;
     void F(int arg);
 };

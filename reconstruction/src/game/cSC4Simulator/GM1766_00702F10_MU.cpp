@@ -8,7 +8,7 @@ struct Msg702_00702F10 {
     V4 V1 virtual void Set2c(int t); V4 virtual void Set40(int z); V4 virtual void Set54(int v);
     Msg702_00702F10(); // 0x9134D6
     static void *operator new(unsigned n); // 0x9133DA
-    char pad[0x28];
+    char pad_0xad[0x28];
 };
 struct Tgt702_00702F10 { V1 V1 V1 virtual bool Send(Msg702_00702F10 *m); };
 struct Node702_00702F10 { int color; Node702_00702F10 *parent; Node702_00702F10 *left; Node702_00702F10 *right; Tgt702_00702F10 *key; bool on; };
@@ -52,7 +52,7 @@ __forceinline void inc702_00702F10(Node702_00702F10 *&p) {
     p = n;
 }
 struct Sim702_00702F10 {
-    char pad0[0xb0]; int vals[(0xf0 - 0xb0) / 4]; Clk702_00702F10 clk; char padf4[0x114 - 0xf4];
+    char pad_0xad0[0xb0]; int vals[(0xf0 - 0xb0) / 4]; Clk702_00702F10 clk; char pad_0xf4[0x114 - 0xf4];
     Map702_00702F10 maps[(0x1b0 - 0x114) / 12];
     Node702_00702F10 *its[8];
     void F(int k);

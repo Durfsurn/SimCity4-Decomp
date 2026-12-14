@@ -1,12 +1,12 @@
 //@@block 00726360
 #include <vector>
 struct G726_00726360 {
-    char p0[0x2c];
+    char pad_u1[0x2c];
     int w;
     int h;
-    char p1[0x5c - 0x34];
+    char pad_0x34[0x5c - 0x34];
     int r;
-    char p2[0x74 - 0x60];
+    char pad_0x60[0x74 - 0x60];
     std::vector<std::vector<unsigned char> > rows;
     void Blend(int x, int y, int v);
 };

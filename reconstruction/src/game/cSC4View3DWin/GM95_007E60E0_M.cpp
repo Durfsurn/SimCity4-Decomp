@@ -2,8 +2,8 @@ struct G95Z_007E60E0 { virtual void d0_0(); virtual void d0_1(); virtual void d0
 struct G95N_007E60E0 { virtual void d0_0(); virtual void d0_1(); virtual void d0_2(); virtual void d0_3(); virtual void d0_4(); virtual void d0_5(); virtual void d0_6(); virtual void d0_7(); virtual void d0_8(); virtual void d0_9(); virtual void Notify(); };
 struct G95L_007E60E0 { void Fire(); };
 struct G95V_007E60E0 {
-    char pad0[0xf4]; G95Z_007E60E0 *zs; char pad1[0x154-0xf8]; G95N_007E60E0 *nt; char pad2[0x160-0x158]; G95L_007E60E0 lst; char pad3[0x178-0x161]; char sent;
-    char pad4[0x364-0x179]; int mn, mx;
+    char pad_0xad0[0xf4]; G95Z_007E60E0 *zs; char pad_0xf8[0x154-0xf8]; G95N_007E60E0 *nt; char pad_0x158[0x160-0x158]; G95L_007E60E0 lst; char pad_0x161[0x178-0x161]; char sent;
+    char pad_0x179[0x364-0x179]; int mn, mx;
     bool SetZoom(int z);
 };
 #pragma code_seg(".text$007E60E0")

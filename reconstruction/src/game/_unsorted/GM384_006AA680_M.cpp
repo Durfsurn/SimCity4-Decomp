@@ -6,7 +6,7 @@ struct G_006AA680 { D32(a) D16(b) D1(c) D1(d) D1(e) virtual bool M(int, int, int
 extern G_006AA680 *DAT_00b43d64;
 struct Sub_006AA680 { void *head; void *Find_006a9d10(int *key); };
 struct T_006AA680 {
-    char p[0x58]; Sub_006AA680 sub;
+    char pad_u1[0x58]; Sub_006AA680 sub;
     __int64 F(int a, int b);
 };
 #pragma code_seg(".text$006AA680")

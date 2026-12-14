@@ -2,7 +2,7 @@
 struct Z { unsigned a, b; void I_005ea080(); };
 struct Z2 : Z { int p3; char c0, c1, c2; };
 struct C {
-    Z z0; char p[0x14]; Z z1; int p2; Z2 z2;
+    Z z0; char pad_u1[0x14]; Z z1; int p2; Z2 z2;
     C *F();
 };
 #pragma code_seg(".text$006BFB20")

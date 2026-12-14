@@ -67,7 +67,7 @@ struct sStrCD5 { virtual void V0(); std::string s; uint32_t rc; sStrCD5(const ch
 
 // ---- cHtmlParserView model (names inferred) ----
 #define FLD(t, o) (*(t *)((char *)this + (o)))
-struct sTagSetD4 { char pad[12]; };
+struct sTagSetD4 { char pad_0xad[12]; };
 extern sTagSetD4 gTS_B624A4, gTS_B624B8, gTS_B624C4, gTS_B624D0, gTS_B624DC, gTS_B624E8, gTS_B624F4, gTS_B62500, gTS_B6250C, gTS_B62518;
 bool IsInTagSet(int tag, const sTagSetD4 &set);   // 0x008FEE4A (cdecl)
 
@@ -83,10 +83,10 @@ public:
 	virtual ~cHtmlSink();
 	virtual void Add(cHtmlItem *item);
 };
-struct cHtmlItemBlk : public cHtmlItem { cHtmlItemBlk(int kind, int idx); char pad[4]; };   // 0x908704, size 0x2c
+struct cHtmlItemBlk : public cHtmlItem { cHtmlItemBlk(int kind, int idx); char pad_0xad[4]; };   // 0x908704, size 0x2c
 struct cHtmlItemY : public cHtmlItem { cHtmlItemY(); };   // 0x8FED34, size 0x28
-struct cHtmlItemZ : public cHtmlItem { cHtmlItemZ(); void SetStr(cRZString *s); char pad[0x14]; };   // SetStr 0x8FE68F   // 0x8FEE14, size 0x3c
-struct cTagEntry { char pad[0x18]; int id; };
+struct cHtmlItemZ : public cHtmlItem { cHtmlItemZ(); void SetStr(cRZString *s); char pad_0xad[0x14]; };   // SetStr 0x8FE68F   // 0x8FEE14, size 0x3c
+struct cTagEntry { char pad_0xad[0x18]; int id; };
 struct cTagMap { cTagEntry *Find(const sStrCD5 *key); };   // 0x8FEAD9
 extern cTagMap gTagMap;   // 0xB624A4
 
@@ -96,16 +96,16 @@ template <> struct Fill4<0> {};
 template <int O> struct VCall0b : Fill4<O / 4> { virtual bool s() = 0; };
 struct cColorSvc : Fill4<0x88 / 4> { virtual unsigned MakeColor(long r, long g, long b) = 0; };
 cColorSvc *GetColorSvc();   // 0x913C1A
-struct cHtmlItemTd : public cHtmlItem { cHtmlItemTd(); void F9083C5(cRZString *s); void F8FE64E(cRZString *s); char pad[0x6c]; };   // ctor 0x908723, size 0x94
+struct cHtmlItemTd : public cHtmlItem { cHtmlItemTd(); void F9083C5(cRZString *s); void F8FE64E(cRZString *s); char pad_0xad[0x6c]; };   // ctor 0x908723, size 0x94
 struct cURL2
 {
 	cURL2();   // 0x8216E0
 	~cURL2();   // 0x8128A0
 	void Resolve(cRZString *rel, void *base);   // 0x823A90
 	cRZString *Get();   // 0x8216C0
-	char pad[0xc0];
+	char pad_0xad[0xc0];
 };
-struct cDocBg { char pad[0x40]; char flag; void F8FE5D1(unsigned *c); void F9081D2(cRZString *s); void F90820F(cRZString *s); void F90824C(cRZString *s); };
+struct cDocBg { char pad_0xad[0x40]; char flag; void F8FE5D1(unsigned *c); void F9081D2(cRZString *s); void F90820F(cRZString *s); void F90824C(cRZString *s); };
 class cHtmlParserView : public Fill4<0x40 / 4>
 {
 public:
@@ -294,7 +294,7 @@ struct sTagVec { sTag16 *b; sTag16 *e; sTag16 *eos; void PushBack(const sTag16 *
 extern sTagVec gTags;   // 0xB62524
 struct sStrB4 { void *vt; std::string s; unsigned rc; sStrB4(); };   // ctor 0x578390, dtor inline (vptr store 0xA80810)
 struct cFmt { cFmt(int k); char b[8]; };   // 0x44A490
-struct cHtmlImageItem : public cHtmlItem { cHtmlImageItem(); char pad[0x14]; };   // 0x90850E, size 0x3c
+struct cHtmlImageItem : public cHtmlItem { cHtmlImageItem(); char pad_0xad[0x14]; };   // 0x90850E, size 0x3c
 void RefSet(void *r, void *s);
 void ColorBox8D6CF0(void *surf, int a, int b, int c, int d, int col, int e);   // cdecl 0x8D6CF0
 

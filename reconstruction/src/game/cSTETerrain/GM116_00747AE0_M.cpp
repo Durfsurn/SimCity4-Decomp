@@ -1,11 +1,11 @@
-struct G116_N_00747AE0 { char pad[0x20]; float *arr; };
+struct G116_N_00747AE0 { char pad_0xad[0x20]; float *arr; };
 struct G116_T_00747AE0 {
     G116_N_00747AE0 *head;
     void Find00497520(G116_N_00747AE0 **out, int *key);
 };
 extern G116_T_00747AE0 DAT_00b4bd58;
 struct G116_00747AE0 {
-    char pad[0xbc];
+    char pad_0xad[0xbc];
     int idx;
     float BrushRadius(int key);
 };

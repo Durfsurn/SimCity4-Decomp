@@ -50,7 +50,7 @@ struct cSC4ViewInputControlPlayerDrive_00a9d9b0_VT_00565160 {        // vtable 0
 struct Pr_00565160 { V4 V1 V1 virtual void *f18(); };
 struct P { int m0; int m4; int m8; };
 struct T { P *Get(); };
-struct Grp_00565160 { char p[0xc]; T *mc; char p10[0x54]; P *m64;
+struct Grp_00565160 { char p[0xc]; T *mc; char pad_0x10[0x54]; P *m64;
     P *params() { if (m64) return m64; if (mc) return mc->Get(); return 0; } };
 struct Sub_00565160 { V4 V1 V1 V1 virtual unsigned kind(); };
 struct Av_00565160 {
@@ -79,7 +79,7 @@ bool __cdecl GetProp_00565160(void *, unsigned, unsigned *);
 SL_00565160 *__cdecl AEMS_00565160();
 char __cdecl SetWinEn_00565160(void *, int, bool);
 struct S {
-    char p0[0x1c]; Win *m1c; char p20[8]; char m28[8]; Av_00565160 *m30; Trk_00565160 *m34;
+    char pad_u1[0x1c]; Win *m1c; char pad_0x20[8]; char m28[8]; Av_00565160 *m30; Trk_00565160 *m34;
     void Stop(); void ShowUI_00565160(int); void Pause_00565160(bool);
     void Run(Occ_00565160 *occ, int);
 };

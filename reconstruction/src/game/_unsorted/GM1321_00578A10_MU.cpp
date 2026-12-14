@@ -23,9 +23,9 @@ struct Dis578_00578A10 : RZUnk578_00578A10, B578_00578A10 {
     int m40_00578A10;
     bool m44_00578A10;
     int m48_00578A10;
-    char pad4c[0x54];
+    char pad_0xad4c[0x54];
     std::vector<long> va0;
-    char padac[0xc];
+    char pad_0xadac[0xc];
     std::map<unsigned long, long> mb8;
     int mc4;
     std::vector<long> vc8;

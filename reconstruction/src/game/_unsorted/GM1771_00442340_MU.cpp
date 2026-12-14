@@ -16,13 +16,13 @@ struct PP_442_00442340 : P_442_00442340 {};
 struct L_442_00442340 : Fill_442_00442340<16> { virtual int V13() = 0; };
 struct M_442_00442340 : Fill_442_00442340<18> { virtual void V21(int a, int b, int c) = 0; };
 struct T_442_00442340 {
-    char pad[0x2c];
+    char pad_0xad[0x2c];
     M_442_00442340 *m2c;
     int m30;
     cRZAutoRefCount<U_442_00442340> m34;
     bool m38;
     bool m39;
-    char pad2[0x48 - 0x3a];
+    char pad_0x3a[0x48 - 0x3a];
     L_442_00442340 **m48;
     void FUN_00442200_00442340(int a, int v, int b, P_442_00442340 *p, P_442_00442340 *q);
     void FUN_00442340(P_442_00442340 *p);

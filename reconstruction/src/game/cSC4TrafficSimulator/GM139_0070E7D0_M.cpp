@@ -1,7 +1,7 @@
 struct G139S_0070E7D0 { virtual void p0(); virtual void p1(); virtual void p2(); virtual void p3(); virtual void p4(); virtual void p5(); virtual void p6(); virtual void p7(); virtual void Upd(); };
 extern const float DAT_00a9d8b0, DAT_00a81054;
 extern G139S_0070E7D0 *DAT_00b43d5c;
-struct G139V_0070E7D0 { char pad[0x41c]; unsigned char f41c; float f420; char pad2[0x6ec - 0x424]; float f6ec; unsigned f6f0; float f6f4; unsigned f6f8; char pad3[0x780 - 0x6fc]; float f780, f784; char pad4[0x790 - 0x788]; double d790, d798; char pad5[0xc54 - 0x7a0]; float fc54; bool F0070E7D0(int a); };
+struct G139V_0070E7D0 { char pad_0xad[0x41c]; unsigned char f41c; float f420; char pad_0x424[0x6ec - 0x424]; float f6ec; unsigned f6f0; float f6f4; unsigned f6f8; char pad_0x6fc[0x780 - 0x6fc]; float f780, f784; char pad_0x788[0x790 - 0x788]; double d790, d798; char pad_0x7a0[0xc54 - 0x7a0]; float fc54; bool F0070E7D0(int a); };
 #pragma code_seg(".text$0070E7D0")
 bool G139V_0070E7D0::F0070E7D0(int a)
 {

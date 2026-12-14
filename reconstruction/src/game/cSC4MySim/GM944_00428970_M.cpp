@@ -111,13 +111,13 @@ struct cISC4MySim_VT {        // interface of cSC4MySim, 69 slots (OpenSC4 ABI t
 typedef unsigned int uint;
 struct Holder { V4 V1 V1 V1 virtual void f1c(void*); };
 struct Reader {
-  void* m0; void* m4; Holder* m8; char mc; char padd[3]; int m10; char* m14; char pad2[0xc];
+  void* m0; void* m4; Holder* m8; char mc; char pad_0xadd[3]; int m10; char* m14; char pad_0xad2[0xc];
   void FUN_004084e0(void*, const char*, int);
   char FUN_00424a40(const char*);
   int FUN_004079a0(const char*);
 };
 struct Balloon { V4 V1 virtual void f14(int); virtual void f18(int); virtual void f1c(int); };
-struct Trip { char pad[0x14]; int m14; int m18; int m1c; int m20; int m24; };
+struct Trip { char pad_0xad[0x14]; int m14; int m18; int m1c; int m20; int m24; };
 extern const char* DAT_00b07d58;
 extern const char* DAT_00b07d5c;
 extern const char* DAT_00b07d60;
@@ -130,7 +130,7 @@ extern const char* DAT_00b07d78;
 extern const char* DAT_00b07d7c;
 void FUN_0090cf63(void*);
 struct cSC4MySim {
-  char pad[0x1f0]; void* m1f0; char pad1f4[0x18]; Trip* m20c; char pad210[0x28]; Balloon* m238; int m23c; int m240;
+  char pad_0xad[0x1f0]; void* m1f0; char pad_0xad1f4[0x18]; Trip* m20c; char pad_0xad210[0x28]; Balloon* m238; int m23c; int m240;
   char InitFromTuning();
 };
 #pragma code_seg(".text$00428970")

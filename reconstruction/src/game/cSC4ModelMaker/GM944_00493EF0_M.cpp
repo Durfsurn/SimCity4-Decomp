@@ -26,7 +26,7 @@ struct Filter : Base0 {
 };
 struct Zoom { Zoom(); virtual void a0(); virtual void AddRef(); int p[3]; };
 struct Maker {
-    char pad[0x5c];
+    char pad_0xad[0x5c];
     Filter* f5c; Filter* f60; Zoom* f64;
     void CreateOccupantFilters();
 };

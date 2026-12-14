@@ -4,7 +4,7 @@ typedef unsigned int uint;
 struct FV { float *b, *e, *c; char Erase(float *, float *); void Ins(float *, float *, float *, unsigned, unsigned); };
 struct VU { unsigned *first, *last; };
 struct Src { char *base; };
-struct Obj { char p0[0x160]; float f160; float f164; char p1[0x1b4 - 0x168]; FV v; };
+struct Obj { char pad_u1[0x160]; float f160; float f164; char pad_0x168[0x1b4 - 0x168]; FV v; };
 extern VU DAT_00b22d2c;
 extern char DAT_00aa0228[], DAT_00aa0220[], DAT_00aa000c[], DAT_00b024f4[];
 int __cdecl FUN_0067a660(VU *, Src *, int);

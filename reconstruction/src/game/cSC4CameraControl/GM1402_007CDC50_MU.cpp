@@ -27,7 +27,7 @@ struct Cam_007CDC50;
 struct ViewUtil_007CDC50 { void UpdateCameraPosition(Cam_007CDC50 *c); };
 extern ViewUtil_007CDC50 *DAT_00b43dd8_007CDC50;
 struct Cam_007CDC50 {
-    char p0[0xc]; int i0c; char p10[0xf0 - 0x10]; float f0, f4, f8, fc; ZR_007CDC50 z100, z108, z110;
+    char pad_u1[0xc]; int i0c; char pad_0x10[0xf0 - 0x10]; float f0, f4, f8, fc; ZR_007CDC50 z100, z108, z110;
     void SetCustomMagnification_007CDC50(float m);
     void SendPreViewChangeMessage_007CDC50(int a);
     void UpdateCameraZoomAndRotationParams_007CDC50();

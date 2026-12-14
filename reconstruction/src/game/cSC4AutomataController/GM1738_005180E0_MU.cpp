@@ -80,33 +80,33 @@ struct cISC4AutomataController_VT_005180E0 {        // interface of cSC4Automata
 };
 // ---- end generated types ----
 struct G228_St_005180E0_005180E0 {
- virtual void p0_005180E0();
- virtual void p1();
- virtual void p2_005180E0();
- virtual void p3_005180E0();
- virtual void p4_005180E0();
- virtual void p5_005180E0();
- virtual void p6_005180E0();
+ virtual void vfn_0x0();
+ virtual void vfn_0x4();
+ virtual void vfn_0x8();
+ virtual void vfn_0xc();
+ virtual void vfn_0x10();
+ virtual void vfn_0x14();
+ virtual void vfn_0x18();
  virtual void R16(unsigned short*);
- virtual void p8_005180E0();
+ virtual void vfn_0x20();
  virtual void R32(unsigned*);
- virtual void p10_005180E0();
- virtual void p11_005180E0();
+ virtual void vfn_0x28();
+ virtual void vfn_0x2c();
  virtual void RF(float*);
- virtual void p13_005180E0();
- virtual void p14_005180E0();
+ virtual void vfn_0x34();
+ virtual void vfn_0x38();
  virtual void RS(void*);
- virtual void p16_005180E0();
- virtual void p17_005180E0();
+ virtual void vfn_0x40();
+ virtual void vfn_0x44();
  virtual bool End();
 };
 #include <list>
 #include "cRZAutoRefCount.h"
-struct G228_Rc_005180E0_005180E0 { virtual void p0_005180E0(); virtual unsigned long AddRef(); virtual unsigned long Release(); };
+struct G228_Rc_005180E0_005180E0 { virtual void vfn_0x0(); virtual unsigned long AddRef(); virtual unsigned long Release(); };
 void __cdecl G228_RdI_005180E0_005180E0(G228_St_005180E0_005180E0*, unsigned id, void* out, int z);
 void __cdecl G228_Rd2_005180E0_005180E0(G228_St_005180E0_005180E0*, void*);
 struct G228_005180E0_005180E0 {
- char pad[8]; cRZAutoRefCount<G228_Rc_005180E0_005180E0> rc; char pad1[4]; char a10[0x14]; char a24[0x14]; unsigned u38, u3c; std::list<unsigned> l; unsigned cnt; char pad2[4]; float f4c, f50;
+ char pad_0xad[8]; cRZAutoRefCount<G228_Rc_005180E0_005180E0> rc; char pad_0xad1[4]; char a10[0x14]; char a24[0x14]; unsigned u38, u3c; std::list<unsigned> l; unsigned cnt; char pad_0xad2[4]; float f4c, f50;
  bool Read(G228_St_005180E0_005180E0* s);
 };
 #pragma code_seg(".text$005180E0")

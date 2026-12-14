@@ -11,13 +11,13 @@
 struct OD_005546E0 {
     int a0, a4, a8, ac, a10; float a14, a18, a1c, a20, a24, a28, a2c; int a30, a34; float a38;
     unsigned char b3c;
-    char p3d[3];
+    char pad_0x3d[3];
     float a40, a44; int a48, a4c, a50, a54, a58; float a5c;
     unsigned char FUN_0054e380();
 };
 extern int DAT_00a952e0_005546E0;
 struct EM_005546E0 { int FUN_00554160(int, int, int, void *); };
-struct S174_005546E0 { char pad[0xab8]; EM_005546E0 em; };
+struct S174_005546E0 { char pad_0xad[0xab8]; EM_005546E0 em; };
 struct PS_005546E0 { int FUN_00584250(OD_005546E0 *, int); };
 int FUN_00585110_005546E0();
 struct DQ1_005546E0 { void FUN_006db440(); };

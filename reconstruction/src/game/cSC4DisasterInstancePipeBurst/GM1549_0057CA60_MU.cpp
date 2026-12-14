@@ -13,7 +13,7 @@ struct IOccMgr_0057CA60_0057CA60 {
 extern IOccMgr_0057CA60_0057CA60 *DAT_00b43d0c_0057CA60;
 typedef std::vector<std::pair<int, int> > CellVec_0057CA60_0057CA60;
 struct cSC4DisasterInstancePipeBurst_0057CA60_0057CA60 {
-    char pad[0x20];
+    char pad_0xad[0x20];
     unsigned type;
     bool StartLeakAtPipe_0057CA60(IPipe_0057CA60_0057CA60 *p);
     IPipe_0057CA60_0057CA60 *GetPipeAtLocation_0057CA60(int x, int z)

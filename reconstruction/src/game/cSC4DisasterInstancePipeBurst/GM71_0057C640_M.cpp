@@ -1,6 +1,6 @@
 struct G71_N_0057C640 { G71_N_0057C640 *next; int pv; int a; };
 struct G71_0057C640 {
-	char pad[0x24]; int mode; G71_N_0057C640 *list;
+	char pad_0xad[0x24]; int mode; G71_N_0057C640 *list;
 	void M_57C5B0(void *p);
 	void Set(int *v);
 };

@@ -1,6 +1,6 @@
 #include <hash_map>
 #include <string>
-struct E7170_00587170 { int a; int v4; char pad[0x30]; };
+struct E7170_00587170 { int a; int v4; char pad_0xad[0x30]; };
 typedef std::hash_multimap<std::string, int> MM7170_00587170;
 struct C7170_00587170 { int a; MM7170_00587170 m; E7170_00587170* m18; int Find(const std::string& key, int id); };
 #pragma code_seg(".text$00587170")

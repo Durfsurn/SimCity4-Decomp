@@ -11,7 +11,7 @@ template <> struct Fill<0> {};
 // cRZScheduler (RZScheduler.cpp): flag at +9
 struct cSchedFlags
 {
-	char pad[9];
+	char pad_0xad[9];
 	bool refCounted;
 	bool IsRefCounted();
 	void SetRefCounted(bool enable);
@@ -32,7 +32,7 @@ void cSchedFlags::SetRefCounted(bool enable)
 // folded stubs (slots of several sound classes)
 struct cStubs
 {
-	char pad[5];
+	char pad_0xad[5];
 	bool b5;
 	uint32_t ReturnOne(uint32_t);
 	bool False4(uint32_t, uint32_t, uint32_t, uint32_t);

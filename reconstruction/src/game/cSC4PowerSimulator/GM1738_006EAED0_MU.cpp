@@ -226,8 +226,8 @@ void __cdecl G192Fl_006EAED0_006EAED0(void *p, int n);
 struct G192W_006EAED0_006EAED0 { G192Q_006EAED0_006EAED0 *p; G192W_006EAED0_006EAED0(G192Q_006EAED0_006EAED0 *x) : p(x) {} G192W_006EAED0_006EAED0(const G192W_006EAED0_006EAED0 &o) : p(o.p) {} G192Q_006EAED0_006EAED0 *operator->() const { return p; } };
 inline int Cells_6EAED0_006EAED0(G192Q_006EAED0_006EAED0 *const &q) { return q->V93() * q->V94(); }
 struct G192T_006EAED0_006EAED0 {
-  char pad0[0x16]; G192Q_006EAED0_006EAED0 *f18;
-  char pad1[0x2c4 - 0x1c]; void *f2c4, *f2c8; int f2cc; void *f2d0, *f2d4;
+  char pad_0xad0[0x16]; G192Q_006EAED0_006EAED0 *f18;
+  char pad_0x1c[0x2c4 - 0x1c]; void *f2c4, *f2c8; int f2cc; void *f2d0, *f2d4;
   void Init();
 };
 #pragma code_seg(".text$006EAED0")

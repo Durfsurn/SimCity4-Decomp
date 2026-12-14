@@ -6,9 +6,9 @@ struct G236R_0080E360 { void* a; bool b; G236R_0080E360() {} G236R_0080E360(cons
 struct G236Pr_0080E360 { unsigned key; G236O_0080E360* p; };
 struct G236T_0080E360 { G236R_0080E360 insert_0080E070(const unsigned* v); };
 G236F_0080E360 *__cdecl F90ddf1_0080E360();
-struct G236S_0080E360 { char pad0[8]; int f8; };
+struct G236S_0080E360 { char pad_0xad0[8]; int f8; };
 struct G236M_0080E360 {
-    char pad[0x30]; G236T_0080E360 tree;
+    char pad_0xad[0x30]; G236T_0080E360 tree;
     void Create(G236S_0080E360 *s);
 };
 #pragma code_seg(".text$0080E360")

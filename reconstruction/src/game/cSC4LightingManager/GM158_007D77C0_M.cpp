@@ -26,7 +26,7 @@ struct G158_007D77C0 {
   virtual void v21();
   virtual void v22();
   virtual G158V_007D77C0 Virt(const G158V_007D77C0 *in);
-  char pad[0x1d4 - 4];
+  char pad_0x4[0x1d4 - 4];
   char flag;
   float Sub6950(const G158P_007D77C0 *p);
   G158V_007D77C0 *Sub68b0(G158V_007D77C0 *out, const G158V_007D77C0 *in, float f);

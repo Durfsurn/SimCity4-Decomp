@@ -30,7 +30,7 @@ struct Q68_006C26D0 { V16 V8 V2 virtual int Get68(); };
 struct Sim_006C26D0 { V4 V2 V1 virtual Q68_006C26D0* GetQ(); };
 extern Sim_006C26D0* g_sim_006C26D0;     // 0xB43D5C
 struct LotSC_006C26D0 {
-    char pad[0x38]; int f38; int f3c; char pad2[0x7f - 0x40]; unsigned char f7f; unsigned char f80;
+    char pad[0x38]; int f38; int f3c; char pad_0x40[0x7f - 0x40]; unsigned char f7f; unsigned char f80;
     void SetCond(unsigned c);
 };
 #pragma code_seg(".text$006C26D0")

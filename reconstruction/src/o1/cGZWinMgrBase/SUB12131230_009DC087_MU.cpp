@@ -7,7 +7,7 @@ struct HT_9DC087_009DC087 {
 struct It_9DC087_009DC087 { Node_9DC087_009DC087 *cur; const HT_9DC087_009DC087 *ht_009DC087; It_9DC087_009DC087(Node_9DC087_009DC087 *n, const HT_9DC087_009DC087 *h) : cur(n), ht_009DC087(h) {}
     bool operator!=(const It_9DC087_009DC087 &o) const { return cur != o.cur; } bool operator==(const It_9DC087_009DC087 &o) const { return cur == o.cur; } };
 struct cGZWinMgrBase_009DC087 {
-    char pad[0x44];
+    char pad_0xad[0x44];
     HT_9DC087_009DC087 validSet;
     char IsWindowValid(cIGZWin *win);
 };

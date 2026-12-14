@@ -21,7 +21,7 @@ struct C1a_0054E5B0 {
     V16 virtual void SetDir_0054E5B0(int, V3a_0054E5B0*);
     V4 V4 V4 V1 virtual void SetFlag(int, int);
     V64 V4 V1 V1 V1 virtual void Slot102_0054E5B0(int, int);
-    char pad[0x3c]; V3a_0054E5B0 pos; V3a_0054E5B0 target; V3a_0054E5B0 dir;
+    char pad_0xad[0x3c]; V3a_0054E5B0 pos; V3a_0054E5B0 target; V3a_0054E5B0 dir;
     void F(const V3a_0054E5B0* p);
 };
 #pragma code_seg(".text$0054E5B0")

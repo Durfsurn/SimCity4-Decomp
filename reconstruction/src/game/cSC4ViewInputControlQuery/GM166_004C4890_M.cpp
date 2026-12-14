@@ -7,7 +7,7 @@ struct G166L_S_004C4890 : G166L_Fill_004C4890<0x14/4> { virtual G166L_Q_004C4890
 extern G166L_S_004C4890 *DAT_00b43d70;
 struct G166L_Obj_004C4890 : G166L_Fill_004C4890<0x78/4> {
     virtual void Range(int k, int *lo, int *hi);
-    char pad[0x78];
+    char pad_0xad[0x78];
     G166L_Fn_004C4890 *fn;
     static int Sub(G166L_Obj_004C4890 *o, int a, int b, int *out);
 };

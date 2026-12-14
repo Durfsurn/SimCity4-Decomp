@@ -106,12 +106,12 @@ struct cISC4CitySituationManager_VT_005256E0 {        // interface of cSC4CitySi
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
-struct Xf13_005256E0 { unsigned char f0, f1; char pad[2]; float m[9]; float p[3]; float s; };
+struct Xf13_005256E0 { unsigned char f0, f1; char pad_0xad[2]; float m[9]; float p[3]; float s; };
 struct Vec13_005256E0 { float x, y, z; };
 struct Cam13_005256E0 { V4 V4 V4 V1 V1 V1 virtual bool f15(int a); };
 struct Obj13_005256E0 { V4 V1 virtual bool f5(); virtual bool f6(); V4 V4 virtual void GetXf(Xf13_005256E0* t); };
 struct Obj13b_005256E0 { V4 V1 V1 V1 virtual void f7(Vec13_005256E0* v); };
-struct C13_005256E0 { char p[0x9f4]; Cam13_005256E0* c; char p2[0x54]; Obj13b_005256E0* b; char p3[0x4c]; Obj13_005256E0* o; bool f(Vec13_005256E0* out); };
+struct C13_005256E0 { char p[0x9f4]; Cam13_005256E0* c; char pad_u1[0x54]; Obj13b_005256E0* b; char pad_u2[0x4c]; Obj13_005256E0* o; bool f(Vec13_005256E0* out); };
 #pragma code_seg(".text$005256E0")
 bool C13_005256E0::f(Vec13_005256E0* out)
 {

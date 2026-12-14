@@ -23,7 +23,7 @@ bool FUN_005fd4f0_00706FC0(Props830_00706FC0 *, unsigned, float *);
 bool FUN_005fd390_00706FC0(Props830_00706FC0 *, unsigned, bool *);
 bool FUN_005fd450_00706FC0(Props830_00706FC0 *, unsigned, int *);
 struct TD830_00706FC0 {
-    char pad[0x40];
+    char pad_0xad[0x40];
     float f40;
     FP830_00706FC0 f44;
     float f4c;
@@ -33,7 +33,7 @@ struct TD830_00706FC0 {
     bool f6c;
     std::vector<unsigned long> v70;
     int f7c;
-    char pad80[0x118 - 0x80];
+    char pad_0x80[0x118 - 0x80];
     std::vector<unsigned long> v118;
     unsigned f124;
     void ReadSimulatorTunableValues();

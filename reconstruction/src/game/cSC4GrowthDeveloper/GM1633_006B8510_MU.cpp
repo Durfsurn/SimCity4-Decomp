@@ -27,10 +27,10 @@ extern char DAT_00b49070_006B8510;
 char FUN_005fd480_006B8510(Prop_006B8510*, int, int*);
 void* FUN_005e55e0_006B8510(unsigned);
 struct Dev_006B8510 {
-    char p0[0xc]; char mc; char p1[7];
+    char pad_u1[0xc]; char mc; char pad_u2[7];
     City_006B8510* m14; Msg_006B8510* m18; Unk_006B8510* m1c; Unk_006B8510* m20; Unk_006B8510* m24; Unk_006B8510* m28; Unk_006B8510* m2c; Prop_006B8510* m30;
-    char p34[0x10]; W_prmw_006B8510<unsigned char> m44; char p45[0xcc - 0x45];
-    W_prmw_006B8510<int> mcc; char pd0[4]; int md4; char pd8[4]; void* mdc; char pe0[0x10c - 0xe0];
+    char pad_0x34[0x10]; W_prmw_006B8510<unsigned char> m44; char pad_0x45[0xcc - 0x45];
+    W_prmw_006B8510<int> mcc; char pad_0xd0[4]; int md4; char pad_0xd8[4]; void* mdc; char pad_0xe0[0x10c - 0xe0];
     Grid_006B8510* m10c; Grid_006B8510* m110; Grid_006B8510* m114; Grid_006B8510* m118; Grid_006B8510* m11c; Grid_006B8510* m120;
     char FUN_006b78b0_006B8510();
     char FUN_006b8510(Prop_006B8510* a);

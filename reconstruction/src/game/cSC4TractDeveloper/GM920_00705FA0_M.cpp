@@ -4,9 +4,9 @@
 #define V1 virtual void VP(vslot,__COUNTER__)();
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
-struct N70 { char p[0x58]; int a; unsigned c5c; };
+struct N70 { char pad_u1[0x58]; int a; unsigned c5c; };
 struct M2_70 { N70* head; N70* Find(int*); };
-struct N70a { char p[0x14]; M2_70 m; };
+struct N70a { char pad_u2[0x14]; M2_70 m; };
 struct It70 { N70a* n; };
 struct M70 { N70a* head; void Find(It70*, unsigned*); };
 struct Y70 { V4 V4 V1 V1 V1 virtual int Shift(); };
@@ -14,7 +14,7 @@ struct X70 { V4 V4 V4 V1 virtual Y70* S13(); };
 struct G70 { V16 V16 virtual X70* S32(unsigned); };
 struct Q70 { V16 V16 V16 V4 V4 V1 virtual char S57(); };
 extern G70* g_b43d68;
-struct C70 { char p[0x1c]; Q70* q; char p2[0x17c - 0x20]; M70 m; int* Get(int x, int z, unsigned key); };
+struct C70 { char pad_u3[0x1c]; Q70* q; char pad_0x20[0x17c - 0x20]; M70 m; int* Get(int x, int z, unsigned key); };
 #pragma code_seg(".text$00705FA0")
 int* C70::Get(int x, int z, unsigned key)
 {

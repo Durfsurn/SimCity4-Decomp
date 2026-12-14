@@ -1,5 +1,5 @@
 struct G152X_0061BA90 { virtual void v0(); virtual void AddRef(); virtual void Release();
-    G152X_0061BA90 *Ctor_00915D6D(unsigned p); void Dtor_00915EB5(); char pad[0x14 - 4]; };
+    G152X_0061BA90 *Ctor_00915D6D(unsigned p); void Dtor_00915EB5(); char pad_0x4[0x14 - 4]; };
 struct G152L_0061BA90 { char b[0x14]; G152X_0061BA90 *Ctor_00915D6D(unsigned p); void Dtor_00915EB5(); };
 struct G152T_0061BA90 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual void a5();
     virtual void a6(); virtual void M1C(G152X_0061BA90 *x); };
@@ -8,7 +8,7 @@ struct G152P_0061BA90 { virtual void a0(); virtual void a1(); virtual void a2();
     virtual void Set(unsigned iid, G152X_0061BA90 *x, int f); };
 void *__cdecl G152New_005E55E0(unsigned n);
 struct G152C_0061BA90 {
-    char pad[0xc]; G152P_0061BA90 sub;
+    char pad_0xad[0xc]; G152P_0061BA90 sub;
     void Fn(unsigned lo, unsigned hi);
 };
 #pragma code_seg(".text$0061BA90")

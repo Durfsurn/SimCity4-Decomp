@@ -22,7 +22,7 @@ struct P76 {
   Edit76* p;
   __forceinline Edit76** PP() { if (p) { Edit76* q = p; p = 0; q->Release(); } return &p; }
 };
-struct Self76 { char pad[0x1c]; Own76* m1c; char FUN_0076a530(); };
+struct Self76 { char pad_0xad[0x1c]; Own76* m1c; char FUN_0076a530(); };
 #pragma code_seg(".text$0076A530")
 char Self76::FUN_0076a530()
 {

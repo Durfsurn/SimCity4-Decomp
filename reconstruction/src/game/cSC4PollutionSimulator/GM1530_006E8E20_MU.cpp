@@ -120,7 +120,7 @@ struct cISC4PropRequester_Pollution__VT_006E8E20 {        // interface of cSC4Po
 #define V4 V1 V1 V1 V1
 struct Msg10_006E8E20 { V4 virtual unsigned GetType();  V4 V1 virtual void* Get10(); V4 virtual int* Get15(); };
 struct Sim10_006E8E20 { void Daily(); void Begin(); void Monthly(); void OccChanged(void* o, bool added); void Update(); void ReadTun(); };
-struct Sub10_006E8E20 { char p[0x208]; bool flag; bool DoMessage(Msg10_006E8E20* m); };
+struct Sub10_006E8E20 { char pad_u1[0x208]; bool flag; bool DoMessage(Msg10_006E8E20* m); };
 #pragma code_seg(".text$006E8E20")
 bool Sub10_006E8E20::DoMessage(Msg10_006E8E20* m)
 {

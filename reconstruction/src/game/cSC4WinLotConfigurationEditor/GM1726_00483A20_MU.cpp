@@ -8,7 +8,7 @@
 #include <vector>
 struct W383k_00483A20 {
     D32_00483A20(va) D32_00483A20(vb) D16_00483A20(vc) D4_00483A20(vd) D1_00483A20(ve) virtual void Sel_00483A20(int a, int b);
-    char pad1[0x14c - 4]; int f14c; char pad2[0x19c - 0x150]; int state; std::vector<unsigned long> vec;
+    char pad_0x4[0x14c - 4]; int f14c; char pad_0x150[0x19c - 0x150]; int state; std::vector<unsigned long> vec;
     bool Chk_004832e0_00483A20(std::vector<unsigned long> *v, int z, int a, int b);
     void F(int a, int b);
 };

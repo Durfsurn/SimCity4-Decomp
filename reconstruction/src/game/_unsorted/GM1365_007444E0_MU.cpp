@@ -4,13 +4,13 @@
 #define V1 virtual void VP(vslot,__COUNTER__)();
 #define V4 V1 V1 V1 V1
 struct G26a_Cell_007444E0 { float h; float r[8]; };
-struct G26a_Grid_007444E0 { char p[0x18]; G26a_Cell_007444E0* cells; };
+struct G26a_Grid_007444E0 { char pad_u1[0x18]; G26a_Cell_007444E0* cells; };
 extern float g26a_k0625_007444E0;
 extern const float DAT_00ab3bdc_007444E0;
 __forceinline int G26a_Rnd_007444E0(float f) { float t = (f - 0.5f) + DAT_00ab3bdc_007444E0; int r = *(int*)&t - 0x4b400000; if (f == (float)(r + 1)) r = r + 1; return r; }
 struct G26a_T_007444E0 {
     V4 V4 V1 V1 V1 virtual bool Contains(float, float);
-    char p4[0x20]; G26a_Grid_007444E0* grid; char p28[0x10]; int w; char p3c[0x30]; G26a_Cell_007444E0* cells;
+    char pad_u2[0x20]; G26a_Grid_007444E0* grid; char pad_0x28[0x10]; int w; char pad_0x3c[0x30]; G26a_Cell_007444E0* cells;
     float Height(float x, float z);
 };
 #pragma code_seg(".text$007444E0")

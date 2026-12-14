@@ -45,7 +45,7 @@ template <class T, class U> inline bool operator!=(const A6DC_006AE170<T> &, con
 typedef std::list<G6DCO_6DC_006AE170 *, A6DC_006AE170<G6DCO_6DC_006AE170 *> > OL6DC_006AE170;
 struct C6AE_006AE170 {
     V16_006AE170(a) V1_006AE170(b0) V1_006AE170(b1) virtual bool Accept(G6DCO_6DC_006AE170 *o);
-    char pad[0x84]; OL6DC_006AE170 items;
+    char pad_0xad[0x84]; OL6DC_006AE170 items;
     int Collect(OL6DC_006AE170 *out);
 };
 #pragma code_seg(".text$006AE170")

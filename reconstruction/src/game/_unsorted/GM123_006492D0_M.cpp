@@ -1,6 +1,6 @@
 struct G123_I_006492D0 { virtual void v0(); virtual void AddRef(); virtual void Release(); };
 struct G123_PL_006492D0 {
-    char pad[0x4c];
+    char pad_0xad[0x4c];
     G123_I_006492D0 *p4c;
     G123_I_006492D0 *p50;
     bool b54;

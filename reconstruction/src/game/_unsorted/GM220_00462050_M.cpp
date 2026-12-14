@@ -3,7 +3,7 @@ extern char DAT_00b43cec[];
 struct G220_Row_00462050 { short *a, *b, *c; void Rs(unsigned n, const int *v); };
 struct G220_Vr_00462050 { G220_Row_00462050 *b, *e, *c; void Rs(unsigned n); };
 struct G220_T_00462050 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     int size, lg, w, h; float f28, f2c, f30, f34;
     G220_Vr_00462050 rows;
     void F(int n);

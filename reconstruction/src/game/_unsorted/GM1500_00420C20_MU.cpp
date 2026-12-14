@@ -16,8 +16,8 @@ struct Xf_420C20_00420C20 {
     }
 };
 struct B_420C20_00420C20 {
-    virtual void s0_00420C20(); virtual void s1(); virtual void s2(); virtual void s3_00420C20(); virtual void s4_00420C20();
-    virtual void s5_00420C20(); virtual void s6_00420C20(); virtual void s7_00420C20(); virtual void s8_00420C20();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10();
+    virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20();
     virtual void GetTransform(Xf_420C20_00420C20 *);
     virtual void SetTransform(Xf_420C20_00420C20 *);
 };
@@ -27,7 +27,7 @@ struct D_420C20_00420C20 : virtual B_420C20_00420C20 {
 };
 struct Own_420C20_00420C20 {
     void Place(float x, float y, float z, float alpha);
-    char pad[0x24];
+    char pad_0xad[0x24];
     D_420C20_00420C20 *obj;
 };
 #pragma code_seg(".text$00420C20")

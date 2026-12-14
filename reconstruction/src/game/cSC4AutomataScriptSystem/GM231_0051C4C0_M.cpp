@@ -7,7 +7,7 @@ struct G231Svc_0051C4C0 { virtual void v0(); virtual void v1(); virtual void v2(
 G231Svc_0051C4C0 *FUN_0090ddf1();
 extern int DAT_00b09a4c, DAT_00b09a48, DAT_00b09a50, DAT_00b09a54, DAT_00b09a58, DAT_00b09a5c, DAT_00b09a60;
 struct G231_0051C4C0 {
-  char pad[0x18]; G231X_0051C4C0 *p;
+  char pad_0xad[0x18]; G231X_0051C4C0 *p;
   bool Init();
 };
 #pragma code_seg(".text$0051C4C0")

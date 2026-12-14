@@ -2,7 +2,7 @@ struct G93Svc_00544860 { virtual void v0(); virtual void v1(); virtual void v2()
   virtual void Do(void *p, unsigned id); };
 extern G93Svc_00544860 *DAT_00b43ccc;
 struct G93Ped_00544860 {
-  char pad[0xc]; char a[0x28]; char on;
+  char pad_0xad[0xc]; char a[0x28]; char on;
   void Sub();
   bool Shut();
 };

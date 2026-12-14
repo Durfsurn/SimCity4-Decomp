@@ -7,7 +7,7 @@
 #define V64 V16 V16 V16 V16
 struct Cec6CF { V64 V16 V4 V4 V4 V1 virtual int W(); virtual int H(); };
 extern Cec6CF* g_b43cec;
-struct ND6CF { char pad[0x28]; int x; int y; bool Clamp(int* ox, int* oy); };
+struct ND6CF { char pad_0xad[0x28]; int x; int y; bool Clamp(int* ox, int* oy); };
 #pragma code_seg(".text$006CF1B0")
 bool ND6CF::Clamp(int* ox, int* oy)
 {

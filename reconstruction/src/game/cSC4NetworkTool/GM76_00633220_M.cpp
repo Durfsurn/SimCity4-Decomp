@@ -1,6 +1,6 @@
 struct G76S_00633220 { int Find_00647A20(void *a); };
 struct G76C_00633220 {
-	char pad[0x1c];
+	char pad_0xad[0x1c];
 	G76S_00633220 sub;
 	void Go_00633030(void *a);
 	void Run(void *a);

@@ -10,7 +10,7 @@ struct cISC4OccupantGroupSource_0050F930_0050F930 {
 };
 class cSC4AutomataManager_0050F930_0050F930 {
 public:
-    char pad[0xa64];
+    char pad_0xad[0xa64];
     GroupMap_0050F930_0050F930 groups;
     int pad2[2];
     cISC4OccupantGroupSource_0050F930_0050F930 *svc;

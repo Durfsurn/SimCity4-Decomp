@@ -122,12 +122,12 @@ struct cISC4PowerPoleOccupant_VT_00649A00 {        // interface of cSC4PowerPole
 };
 // ---- end generated types ----
 extern const float DAT_00b46760, DAT_00b4675c_00649A00;
-struct G221E_00649A00_00649A00 { char pad[0xc]; unsigned x, z; int a, b; char pad2[0x2c - 0x1c]; };
+struct G221E_00649A00_00649A00 { char pad_0xad[0xc]; unsigned x, z; int a, b; char pad_0x1c[0x2c - 0x1c]; };
 struct G221V_00649A00_00649A00 { float x, y, z; };
 struct BB_649_00649A00 { unsigned minx, minz, maxx, maxz; };
 struct G221_00649A00_00649A00 {
-    char pad0[0x98]; G221V_00649A00_00649A00 c; G221E_00649A00_00649A00 *begin, *end; char pad1[0xc8 - 0xac];
-    char dirty; char pad2[3]; unsigned minx, minz, maxx, maxz; char pad3[0x104 - 0xdc]; float h;
+    char pad_0xad0[0x98]; G221V_00649A00_00649A00 c; G221E_00649A00_00649A00 *begin, *end; char pad_0xac[0xc8 - 0xac];
+    char dirty; char pad_0xad2[3]; unsigned minx, minz, maxx, maxz; char pad_0xdc[0x104 - 0xdc]; float h;
     void GetBBox(G221V_00649A00_00649A00 *mn, G221V_00649A00_00649A00 *mx);
 };
 #pragma code_seg(".text$00649A00")

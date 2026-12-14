@@ -68,20 +68,20 @@ extern float g_e344[2], g_e34c_007DA7E0[3];
 extern Vec3_007DA7E0 g_cbc, g_cc8, g_cd4_007DA7E0;
 
 struct LightingMgr_007DA7E0 {
-    char p0[0x10];
+    char pad_u1[0x10];
     void *props;
-    char p14[0x14];
+    char pad_0x14[0x14];
     VecV3_007DA7E0 v28;
     VecF_007DA7E0 v34;
     VecV3_007DA7E0 v40;
-    char p4c[0x24];
+    char pad_0x4c[0x24];
     Vec3_007DA7E0 v70;
-    char p7c[0x10];
+    char pad_0x7c[0x10];
     Vec3_007DA7E0 v8c;
     Vec3_007DA7E0 v98;
-    char pa4[0x34];
+    char pad_0xa4[0x34];
     Vec3_007DA7E0 vd8;
-    char pe4[0x80];
+    char pad_0xe4[0x80];
     float f164;
     void ReadProperties();
 };

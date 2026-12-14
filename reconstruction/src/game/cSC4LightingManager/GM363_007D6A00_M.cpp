@@ -1,10 +1,10 @@
 extern const float DAT_00abb4f8;
 struct G363A_007D6A00 {
-	char pad0[0x148];
+	char pad_0xad0[0x148];
 	float scale;
-	char pad1[0x18c - 0x14c];
+	char pad_0x14c[0x18c - 0x14c];
 	float *data;
-	char pad2[0x1c8 - 0x190];
+	char pad_0x190[0x1c8 - 0x190];
 	int sx, sz, off;
 	float F(const float *p);
 };

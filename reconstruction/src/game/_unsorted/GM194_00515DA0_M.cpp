@@ -84,10 +84,10 @@ struct G194Q_00515DA0 {
     virtual bool S58(int a);
 };
 struct G194F_00515DA0 {
-    char pad[0x6c]; int *b6c; int *e70; char pad2[0x78-0x74]; int *b78; int *e7c;
+    char pad_0xad[0x6c]; int *b6c; int *e70; char pad_0x74[0x78-0x74]; int *b78; int *e7c;
 };
 struct G194_00515DA0 {
-    char pad[0xc]; G194Q_00515DA0 *cur; G194F_00515DA0 *f;
+    char pad_0xad[0xc]; G194Q_00515DA0 *cur; G194F_00515DA0 *f;
     bool M(G194Q_00515DA0 *q);
 };
 #pragma code_seg(".text$00515DA0")

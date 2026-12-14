@@ -1,5 +1,5 @@
 struct G178_A_004312C0 {
-	char pad[0x48];
+	char pad_0xad[0x48];
 	unsigned m48;
 	int m4C;
 	int m50;

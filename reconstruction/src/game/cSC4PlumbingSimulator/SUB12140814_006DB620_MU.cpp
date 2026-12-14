@@ -11,7 +11,7 @@ struct cIGZIStream_006DB620 {
     virtual bool GetUint32(unsigned long&);
     virtual bool GetSint64(__int64&);
 };
-struct IRef_006DB620 { virtual void a0_006DB620(); virtual void a1_006DB620(); virtual void Release(); };
+struct IRef_006DB620 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
 struct D689_006DB620 { long x[9]; float x24; bool x28; IRef_006DB620* x2c; };
 struct Rect689_006DB620 {
     long x0, y0_006DB620, x1, y1;

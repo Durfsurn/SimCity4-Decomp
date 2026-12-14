@@ -5,7 +5,7 @@ struct G63P_00579BD0 {
 	int Look_00579A20(int x);
 };
 struct G63S_00579BD0 {
-	char pad[8];
+	char pad_0xad[8];
 	void F(int x);
 };
 #pragma code_seg(".text$00579BD0")

@@ -1,7 +1,7 @@
 // NM 00695610: code bytes identical with the 0.0625f scale as a TU-static float (static float DAT_00b0d1dc = 0.0625f; same header static as gCellsPerUnit 0xB07F28). check.py UNPLACED: non-COMDAT .data static (tool limitation). Before: 10 diff lines; after: 0 (UNPLACED).
 static float DAT_00b0d1dc = 0.0625f;
 struct W_00695610_00695610 {
-    char pad[0x40];
+    char pad_0xad[0x40];
     int w, h;
     void F(float *in, int *out);
 };

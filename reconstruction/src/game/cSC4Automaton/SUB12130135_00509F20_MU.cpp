@@ -6,7 +6,7 @@ struct OS_509F20_00509F20 {
 };
 struct V3_509F20_00509F20 { float x, y, z; };
 void __cdecl WriteVec_5DA580_00509F20(OS_509F20_00509F20 *s, V3_509F20_00509F20 *v);
-struct Base_509F20_00509F20 { char pad[0x28]; bool BaseWrite_00509F20(OS_509F20_00509F20 *s); };
+struct Base_509F20_00509F20 { char pad_0xad[0x28]; bool BaseWrite_00509F20(OS_509F20_00509F20 *s); };
 struct W509F20_00509F20 : Base_509F20_00509F20 { V3_509F20_00509F20 a, b, c, d; bool Write(OS_509F20_00509F20 *s); };
 #pragma code_seg(".text$00509F20")
 bool W509F20_00509F20::Write(OS_509F20_00509F20 *s)

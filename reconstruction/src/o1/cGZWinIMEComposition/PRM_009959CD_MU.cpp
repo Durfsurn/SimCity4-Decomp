@@ -89,11 +89,11 @@ struct Host84_009959CD : Fill<0x84 / 4> { virtual void m84_009959CD(SrcPair_0099
 
 struct TextHost_009959CD : Host84_009959CD
 {
-	char pad[0x160 - 4];
+	char pad_0x4[0x160 - 4];
 	W_prmw_009959CD<int> f160;
-	char pad4[0x1a8 - 0x164];
+	char pad_0x164[0x1a8 - 0x164];
 	ObjC0_009959CD *p1a8;
-	char pad5[0x2c8 - 0x1ac];
+	char pad_0x1ac[0x2c8 - 0x1ac];
 	FileBuf_009959CD buf;
 	void f9959CD(SrcPair_009959CD *t);
 };

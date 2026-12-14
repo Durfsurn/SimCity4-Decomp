@@ -6,7 +6,7 @@
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
 void RZFree887_0060D410(void*);
-struct LotObj887_0060D410 { unsigned char type; unsigned char flags; char pad[0x32]; };
+struct LotObj887_0060D410 { unsigned char type; unsigned char flags; char pad_0xad[0x32]; };
 struct LotObjVec887_0060D410 { LotObj887_0060D410* b; LotObj887_0060D410* e; LotObj887_0060D410* c; };
 struct ILot887_0060D410 { V1 V1 V1 virtual void* GetOcc(); V1 virtual LotObjVec887_0060D410* GetObjs(); };
 struct UVec887_0060D410 { unsigned* b; unsigned* e; unsigned* c; __forceinline UVec887_0060D410() { b = 0; e = 0; c = 0; } __forceinline ~UVec887_0060D410() { if (b) RZFree887_0060D410(b); } };

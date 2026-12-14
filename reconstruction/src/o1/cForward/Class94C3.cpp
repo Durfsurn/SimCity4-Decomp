@@ -13,7 +13,7 @@ extern cIGZNameService *gNameService;   // 0x00B63588
 
 struct cHost
 {
-	char pad[0x8];
+	char pad_0xad[0x8];
 	cIGZUnknown *r8;
 	cIGZUnknown *rC;
 	cIGZUnknown *r10;
@@ -34,7 +34,7 @@ SLOTU(cIFwd54, 0xd8, void, (uint32_t))
 SLOTU(cIFwd47, 0xbc, void, (uint32_t))
 struct cForward
 {
-	char pad[0xc];
+	char pad_0xad[0xc];
 	cIGZUnknown *rC;
 	cIGZUnknown *r10;
 	uint32_t Fwd63();           // 0x0094C3CD

@@ -12,11 +12,11 @@ extern Gl_558_00558FA0* DAT_00b43d54_00558FA0;
 struct Look_558_00558FA0 { Obj_558_00558FA0* o; int a; int b; };
 struct Path_558_00558FA0 { Obj_558_00558FA0* o; int a; };
 struct Tr_53c_00558FA0 {
-    char pad0[0x204];
+    char pad_0xad0[0x204];
     std::deque<Look_558_00558FA0> q1;
-    char pad1[0x27c - 0x22c];
+    char pad_0x22c[0x27c - 0x22c];
     std::deque<Path_558_00558FA0> q2;
-    char pad2[0x2c8 - 0x2a4];
+    char pad_0x2a4[0x2c8 - 0x2a4];
     int m2c8;
     bool BaseChooseNewDestination_00545160_00558FA0();
     bool BaseChoose();

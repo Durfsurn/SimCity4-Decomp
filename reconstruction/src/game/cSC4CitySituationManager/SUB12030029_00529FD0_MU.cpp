@@ -3,7 +3,7 @@
 //@@block 00529FD0
 typedef std::hash_set<unsigned long> HM_00529FD0;
 struct Date_00529FD0 { int a[2]; void Ctor_00529FD0(); __forceinline Date_00529FD0() { Ctor_00529FD0(); } };
-struct Rnd_00529FD0 { char p[0x9c8]; void Ctor_00529FD0(int); __forceinline Rnd_00529FD0(int s) { Ctor_00529FD0(s); } };
+struct Rnd_00529FD0 { char pad_u1[0x9c8]; void Ctor_00529FD0(int); __forceinline Rnd_00529FD0(int s) { Ctor_00529FD0(s); } };
 struct H { H* a; H* b; };
 void* New(unsigned);
 struct L { H* n; __forceinline L() { n = 0; H* h = (H*)New(0x14); h->a = h; h->b = h; n = h; } };

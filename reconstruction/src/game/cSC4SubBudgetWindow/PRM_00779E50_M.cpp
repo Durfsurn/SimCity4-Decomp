@@ -11,7 +11,7 @@ struct Fac { V1 V1 virtual void rel(); virtual Wn* mk(); V1 V1 virtual void set(
 struct Cm { V1 V1 V1 virtual char get(unsigned, unsigned, Fac**); };
 Cm* FUN_0090ddf1();
 struct SB {
-  char p0[0xc]; Wn* m_c; char p1[0x10]; int m_20; int m_24; int m_28;
+  char pad_u1[0xc]; Wn* m_c; char pad_u2[0x10]; int m_20; int m_24; int m_28;
   char FUN_00779e50(Wn** out, int a, int b, int c);
 };
 #pragma code_seg(".text$00779E50")

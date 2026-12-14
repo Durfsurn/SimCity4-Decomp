@@ -247,8 +247,8 @@ struct V5_006B0660 { virtual int s0_006B0660(int,int,int,int,int); virtual int s
 #define VC5(o,n,a0,a1,a2,a3,a4) ((V5_006B0660*)(o))->s##n((int)(a0),(int)(a1),(int)(a2),(int)(a3),(int)(a4))
 
 struct Als6b_006B0660 { int a; int b; V1_006B0660 *strm; int d; Als6b_006B0660(int seg, unsigned g, unsigned i, int n); bool IsOpen(); ~Als6b_006B0660(); };
-struct Fl6b_006B0660 { V0_006B0660 *vt0; V0_006B0660 sub4; V1_006B0660 sub8; char pad[0x50]; Fl6b_006B0660(); static void *operator new(unsigned n); };
-struct Sim6b_006B0660 { char p[0x14]; V2_006B0660 *m14; bool LoadObliterated(int seg); };
+struct Fl6b_006B0660 { V0_006B0660 *vt0; V0_006B0660 sub4; V1_006B0660 sub8; char pad_0xad[0x50]; Fl6b_006B0660(); static void *operator new(unsigned n); };
+struct Sim6b_006B0660 { char pad_u1[0x14]; V2_006B0660 *m14; bool LoadObliterated(int seg); };
 #pragma code_seg(".text$006B0660")
 bool Sim6b_006B0660::LoadObliterated(int seg)
 {

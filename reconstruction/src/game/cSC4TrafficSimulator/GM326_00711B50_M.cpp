@@ -4,7 +4,7 @@ struct G215_Vec_00711B50 {
  static char* Cp(char* f, char* l, char* d) { if (f == l) return d; int n = l - f; return (char*)G215_Mem(d, f, n) + n; }
  void Clear() { e = (int*)Cp((char*)e, (char*)e, (char*)b); }
 };
-struct G215_Lot_00711B50 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void* Get(); };
+struct G215_Lot_00711B50 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void* Get(); };
 bool __cdecl G215_Prop_005ff510(void* h, unsigned id, G215_Vec_00711B50* v);
 #pragma code_seg(".text$00711B50")
 void __stdcall G215_F00711B50(G215_Lot_00711B50* lot, G215_Vec_00711B50* v)

@@ -2,7 +2,7 @@ struct G94U_00532F20 { virtual void v0(); virtual void AddRef(); virtual void Re
 struct G94S_00532F20 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void ReadU16(unsigned short *); };
 void __cdecl G94Q_00532F20(G94S_00532F20 *s, unsigned id, G94U_00532F20 **out, int z);
 struct G94F_00532F20 {
-  char pad[0x2d8]; G94U_00532F20 *p;
+  char pad_0xad[0x2d8]; G94U_00532F20 *p;
   bool ReadBase(G94S_00532F20 *s);
   bool Read(G94S_00532F20 *s);
 };

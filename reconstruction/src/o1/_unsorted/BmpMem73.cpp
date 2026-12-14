@@ -61,7 +61,7 @@ struct tBmpMem
 	void *vptr;
 	tUnk *target;     // +4
 	uint32_t f8;
-	char pad[0x40 - 0x0C];
+	char pad_0xc[0x40 - 0x0C];
 	uint8_t *data;           // +0x40
 	uint32_t size;           // +0x44
 	uint32_t pos;            // +0x48

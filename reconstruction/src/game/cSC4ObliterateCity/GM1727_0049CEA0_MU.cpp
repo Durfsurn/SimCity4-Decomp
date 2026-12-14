@@ -14,7 +14,7 @@ struct CellMap_49C_0049CEA0 {
 struct I38_49C_0049CEA0 { V4 V1 V1 virtual void s18(int, Rect_49C_0049CEA0*, int, int, int, int, int, int, int, int, int); };
 struct I34_49C_0049CEA0 { V4 V4 V1 V1 V1 virtual void s2c(Rect_49C_0049CEA0*, int, int, int, int, int, int, int, int, int); };
 struct Obl_49C_0049CEA0 {
-    char pad[0x2c]; int m2c; char pad2[4]; I34_49C_0049CEA0* m34; I38_49C_0049CEA0* m38;
+    char pad_0xad[0x2c]; int m2c; char pad_0xad2[4]; I34_49C_0049CEA0* m34; I38_49C_0049CEA0* m38;
     void F(const Rect_49C_0049CEA0* pr, bool flag);
 };
 #pragma code_seg(".text$0049CEA0")

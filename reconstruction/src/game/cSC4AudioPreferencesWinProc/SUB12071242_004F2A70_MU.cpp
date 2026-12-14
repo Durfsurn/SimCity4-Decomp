@@ -31,7 +31,7 @@ struct T_4f2_004F2A70 : Str_4f2_004F2A70, P2_4f2_004F2A70 {
     __forceinline ~T_4f2_004F2A70() {}
 };
 struct SL_4f2_004F2A70 : T_4f2_004F2A70 { int x0, x1, x2; SL_4f2_004F2A70(unsigned id, unsigned name, int f); };
-struct Ent_4f2_004F2A70 { char pad[0x1c]; T_4f2_004F2A70 dir; };
+struct Ent_4f2_004F2A70 { char pad_0xad[0x1c]; T_4f2_004F2A70 dir; };
 extern Ent_4f2_004F2A70 DAT_00b21a88_004F2A70[];
 bool FUN_00919e96_004F2A70(const T_4f2_004F2A70&);
 #pragma code_seg(".text$004F2A70")

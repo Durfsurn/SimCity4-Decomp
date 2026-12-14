@@ -9,11 +9,11 @@ struct W_0081AA00_0081AA00 { void* b; void* e; void* c; ~W_0081AA00_0081AA00() {
 struct C_0081AA00_0081AA00 {
     int f4;
     M_0081AA00_0081AA00 m8;
-    char pad10[0x1c - 0x10];
+    char pad_0x10[0x1c - 0x10];
     M_0081AA00_0081AA00 m1c;
-    char pad24[0x30 - 0x24];
+    char pad_0x24[0x30 - 0x24];
     M_0081AA00_0081AA00 m30;
-    char pad38[0x4c - 0x38];
+    char pad_0x38[0x4c - 0x38];
     V_0081AA00_0081AA00 m4c;
     W_0081AA00_0081AA00 m58;
     int f64;

@@ -3,7 +3,7 @@
 struct A_6163D0_006163D0 { int x, y; A_6163D0_006163D0 &operator=(const A_6163D0_006163D0 &o); };
 struct O6163D0_006163D0 { void f(); };
 struct G6163D0_006163D0 {
-    char pad[0x20];
+    char pad_0xad[0x20];
     std::vector<A_6163D0_006163D0> v20;
     std::vector<long> v2c;
     O6163D0_006163D0 o38;

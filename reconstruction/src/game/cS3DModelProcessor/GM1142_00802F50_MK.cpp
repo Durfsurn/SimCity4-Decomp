@@ -139,7 +139,7 @@ extern undefined PTR_FUN_00abd594;
 extern undefined PTR_PTR_00aa1f38;
 
 #pragma code_seg(".text$00802F50")
-struct O802 { char pad[0x2c]; short rc; };
+struct O802 { char pad_0xad[0x2c]; short rc; };
 __forceinline void cons802(O802 **p, O802 *const &v) { if (p) { O802 *e = v; *p = e; if (e) e->rc++; } }
 __forceinline O802 **ucopy802(O802 **f, O802 **l, O802 **r) { for (; f != l; ++f, ++r) cons802(r, *f); return r; }
 __forceinline O802 **ufill802(O802 **r, uint n, O802 **x) { for (; n > 0; --n, ++r) cons802(r, *x); return r; }

@@ -1,17 +1,17 @@
 //@@block 006BF0D0
 struct G177_Msg_006BF0D0_006BF0D0 {
-    virtual void v0_006BF0D0(); virtual void v1_006BF0D0(); virtual void v2_006BF0D0(); virtual void v3();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
     virtual unsigned GetType();
-    virtual void v5_006BF0D0(); virtual void v6_006BF0D0(); virtual void v7_006BF0D0(); virtual void v8_006BF0D0(); virtual void v9_006BF0D0();
-    virtual void v10_006BF0D0(); virtual void v11_006BF0D0(); virtual void v12_006BF0D0(); virtual void v13_006BF0D0(); virtual void v14_006BF0D0();
-    virtual void v15_006BF0D0(); virtual void v16_006BF0D0(); virtual void v17_006BF0D0(); virtual void v18_006BF0D0();
+    virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24();
+    virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38();
+    virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44(); virtual void vfn_0x48();
     virtual int GetData();
 };
 struct G177_P_006BF0D0_006BF0D0 { int vp; void Fn_006BE7B0(int a); };
 struct G177_S_006BF0D0_006BF0D0 {
-    char pad[0x30 - 0];
+    char pad_0x0[0x30 - 0];
     unsigned char f30;
-    char pad2[3];
+    char pad_0xad2[3];
     int f34;
     bool DoMessage(G177_Msg_006BF0D0_006BF0D0 *m);
 };

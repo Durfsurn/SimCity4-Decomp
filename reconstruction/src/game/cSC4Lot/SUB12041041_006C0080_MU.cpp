@@ -3,20 +3,20 @@
 #include <vector>
 #include <list>
 struct G696St_006C0080 {
-    virtual void v0_006C0080(); virtual void v1_006C0080(); virtual void v2_006C0080(); virtual void v3(); virtual void v4();
-    virtual void f14(unsigned char); virtual void v6_006C0080(); virtual void f1c(unsigned short);
-    virtual void v8_006C0080(); virtual void f24(int); virtual void v10_006C0080(); virtual void v11_006C0080(); virtual void f30(int);
-    virtual void v13_006C0080(); virtual void v14_006C0080(); virtual void v15_006C0080(); virtual void v16_006C0080(); virtual void v17_006C0080();
+    virtual void v0_006C0080(); virtual void v1_006C0080(); virtual void v2_006C0080(); virtual void vfn_0xc(); virtual void vfn_0x10();
+    virtual void f14(unsigned char); virtual void vfn_0x18(); virtual void f1c(unsigned short);
+    virtual void vfn_0x20(); virtual void f24(int); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void f30(int);
+    virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44();
     virtual char f48();
 };
 char __cdecl FUN_005d99a0_006C0080(G696St_006C0080 *, int);
 struct G696C_006C0080 { virtual void v0_006C0080(); virtual void v1_006C0080(); virtual void v2_006C0080(); virtual int fc(); };
 typedef std::map<int, unsigned short> G696M_006C0080;
-struct G696Trip_006C0080 { char FUN_0070e0b0(G696St_006C0080 *); char pad[0x10]; };
+struct G696Trip_006C0080 { char FUN_0070e0b0(G696St_006C0080 *); char pad_0xad[0x10]; };
 struct G696PH_006C0080 { char FUN_005fd990(G696St_006C0080 *); char a[0x18]; };
 struct G696Lot_006C0080 {
-    char p0[4]; G696PH_006C0080 m4;
-    unsigned char m1c, m1d, m1e, m1f; int m20, m24, m28; char p2c[4]; G696C_006C0080 *m30; int m34, m38; char p3c[0xc];
+    char pad_u1[4]; G696PH_006C0080 m4;
+    unsigned char m1c, m1d, m1e, m1f; int m20, m24, m28; char pad_0x2c[4]; G696C_006C0080 *m30; int m34, m38; char pad_0x3c[0xc];
     int m48, m4c; std::vector<G696M_006C0080> m50; G696M_006C0080 m5c;
     int m68, m6c, m70; char p74;
     unsigned char m75, m76, m77, m78, m79, m7a, m7b, m7c, m7d, m7e, m7f;

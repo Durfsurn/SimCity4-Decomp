@@ -21,7 +21,7 @@ class cISCValueEditView_0080E810_0066F740;
 void FUN_0066e430_0066F740(unsigned long key, cRZString* s);
 struct TS_0066F740_0066F740 {
     V32 V2 virtual cIGZWin* GetChildWindowFromID(unsigned long id);
-    char pad4[0xdc - 4];
+    char pad_0x4[0xdc - 4];
     unsigned long* keysBegin; unsigned long* keysEnd; unsigned long* keysCap;
     std::map<unsigned long, cRZAutoRefCount_0080E810_0066F740<cISCValueEditView_0080E810_0066F740> > views;
     cIValueEditView_0066F740* current;

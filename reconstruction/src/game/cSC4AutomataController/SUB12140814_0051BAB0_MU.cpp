@@ -1,7 +1,7 @@
 extern "C" double sqrt(double);
 #pragma intrinsic(sqrt)
 struct Ctl51B_0051BAB0;
-struct QI51B_0051BAB0 { char pad[8]; float x; char padc[4]; float z; char pad2[0x20 - 0x14]; char valid;
+struct QI51B_0051BAB0 { char pad_0xad[8]; float x; char pad_0xadc[4]; float z; char pad_0x14[0x20 - 0x14]; char valid;
     void InitQueuePoint(Ctl51B_0051BAB0 *c); };
 struct Mgr51B_0051BAB0 { QI51B_0051BAB0 *GetControllerQInfo(Ctl51B_0051BAB0 *c, bool create); };
 struct Sim51B_0051BAB0 {
@@ -14,10 +14,10 @@ struct Sim51B_0051BAB0 {
     virtual Mgr51B_0051BAB0 *GetAutomataControllerManager();
 };
 extern Sim51B_0051BAB0 *DAT_00b43cec_0051BAB0;
-struct Behavior51B_0051BAB0 { int type; float minTime; char pad[0x7c - 8]; };
-struct BehaviorList51B_0051BAB0 { char pad[0x38]; Behavior51B_0051BAB0 *begin; Behavior51B_0051BAB0 *end; };
+struct Behavior51B_0051BAB0 { int type; float minTime; char pad_0x8[0x7c - 8]; };
+struct BehaviorList51B_0051BAB0 { char pad_0xad[0x38]; Behavior51B_0051BAB0 *begin; Behavior51B_0051BAB0 *end; };
 struct AutomataController51B_0051BAB0 {
-    char pad[0xc]; Ctl51B_0051BAB0 *ctl; BehaviorList51B_0051BAB0 *behaviors;
+    char pad_0xad[0xc]; Ctl51B_0051BAB0 *ctl; BehaviorList51B_0051BAB0 *behaviors;
     Behavior51B_0051BAB0 *GetBehaviorTemplate(float t, float *pos);
 };
 #pragma code_seg(".text$0051BAB0")

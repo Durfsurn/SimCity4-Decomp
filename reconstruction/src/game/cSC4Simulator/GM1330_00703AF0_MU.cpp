@@ -2,7 +2,7 @@
 struct TN_00703AF0 { int a; TN_00703AF0 *par; TN_00703AF0 *left; TN_00703AF0 *right; int key; };
 struct It { TN_00703AF0 *n; It() {} It(const It &o) { n = o.n; } void F5d17c0(); };
 struct Tr_00703AF0 { TN_00703AF0 *head; int a, b; void F7037f0(It it); };
-struct K_00703AF0 { char pad[0x114]; Tr_00703AF0 tr[11]; char pad2[0x1b0 - 0x114 - 12 * 11]; It its[11]; bool Go(int key, int idx); };
+struct K_00703AF0 { char pad_0xad[0x114]; Tr_00703AF0 tr[11]; char pad_0xad2[0x1b0 - 0x114 - 12 * 11]; It its[11]; bool Go(int key, int idx); };
 #pragma code_seg(".text$00703AF0")
 bool K_00703AF0::Go(int key, int idx)
 {

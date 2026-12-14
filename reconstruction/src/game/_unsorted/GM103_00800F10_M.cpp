@@ -1,6 +1,6 @@
 struct G103J_V3_00800F10 { unsigned x, y, z; };
 struct G103J_00800F10 {
-	char pad[0x18];
+	char pad_0xad[0x18];
 	G103J_V3_00800F10 n;
 	G103J_00800F10 *SetNormal(const G103J_V3_00800F10 *v);
 };

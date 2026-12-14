@@ -40,11 +40,11 @@ __forceinline void EraseAll8_00626D30(V8_00626D30 *v) {
 struct Tool_00626D30 {
     V16 virtual void s16_00626D30(); virtual void s17_00626D30();
     char p4[0x14];
-    char b18; char p19[0x44 - 0x19];
-    IR_00626D30 *p44; IR_00626D30 *p48; IR_00626D30 *p4c; char p50[0x60 - 0x50];
-    V8_00626D30 v60; char p6c[0x118 - 0x6c];
-    V8_00626D30 v118; char p124[0x1f0 - 0x124];
-    Prev_00626D30 *p1f0; std::vector<unsigned long> v1f4; char p200[0x364 - 0x200];
+    char b18; char pad_0x19[0x44 - 0x19];
+    IR_00626D30 *p44; IR_00626D30 *p48; IR_00626D30 *p4c; char pad_0x50[0x60 - 0x50];
+    V8_00626D30 v60; char pad_0x6c[0x118 - 0x6c];
+    V8_00626D30 v118; char pad_0x124[0x1f0 - 0x124];
+    Prev_00626D30 *p1f0; std::vector<unsigned long> v1f4; char pad_0x200[0x364 - 0x200];
     IR_00626D30 *p364;
     char Shutdown();
 };

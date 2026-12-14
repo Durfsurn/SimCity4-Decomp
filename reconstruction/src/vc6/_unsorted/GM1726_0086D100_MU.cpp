@@ -1,5 +1,5 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
-typedef struct S { unsigned char n; char pad[3]; short v[1]; } S;
+typedef struct S { unsigned char n; char pad_0xad[3]; short v[1]; } S;
 void __cdecl FUN_0086be90_0086D100(int);
 void __cdecl FUN_0086c6d0_0086D100(int);
 #pragma code_seg(".text$0086D100")

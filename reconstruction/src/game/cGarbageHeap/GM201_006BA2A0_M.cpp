@@ -1,7 +1,7 @@
 struct G201R_006BA2A0 {
-    virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void d6();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18();
     virtual void Rd16(unsigned short *p);
-    virtual void d8();
+    virtual void vfn_0x20();
     virtual void Rd32(unsigned *p);
 };
 struct G201T_006BA2A0 {

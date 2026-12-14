@@ -15,7 +15,7 @@ struct V3_006C95E0 { float x, y, z; };
 struct Q_006C95E0 { V1(a0) virtual void AddRef(); V16(b) V16(c) V1(d0) V1(d1) V1(d2) virtual bool Find(L_006C95E0 *l, V3_006C95E0 *a, V3_006C95E0 *b, unsigned id, int n); };
 extern Q_006C95E0 *g_B43D0C;
 struct S_006C95E0 {
-	char pad[0x28];
+	char pad_0xad[0x28];
 	Q_006C95E0 *q;
 	B_006C95E0 *F(unsigned k, float x, float z);
 };

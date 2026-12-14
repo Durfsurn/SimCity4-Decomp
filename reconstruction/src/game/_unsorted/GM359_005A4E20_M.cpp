@@ -5,11 +5,11 @@ struct S140_005A4E20 { char b[4]; void D_004638B0(); };
 struct S_005A4E20 {
     int v0;
     B4_005A4E20 b4;
-    char p0[0x11c - 8];
+    char pad_0x8[0x11c - 8];
     H_005A4E20 h;
-    char p1[0x134 - 0x120];
+    char pad_0x120[0x134 - 0x120];
     void *f134;
-    char p2[0x140 - 0x138];
+    char pad_0x138[0x140 - 0x138];
     S140_005A4E20 s140;
     void Dtor();
 };

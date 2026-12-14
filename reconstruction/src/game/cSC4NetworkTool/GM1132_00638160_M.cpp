@@ -8,7 +8,7 @@ struct TNC878 {
 struct CI878 {
     char pad[0x10];
     char b10;
-    char pad2[7];
+    char pad_0xad2[7];
     TNC878 nb[14];
     unsigned char b50;
     void FUN_00647830();
@@ -21,9 +21,9 @@ extern unsigned char DAT_00aa8bd8[];
 struct NT878 {
     char pad[0x54];
     Row878 *rows;
-    char p2[8];
+    char pad_u1[8];
     Cell878 *cells;
-    char p3[0x10];
+    char pad_u2[0x10];
     int w, h, a, b;
     CI878 *FUN_00633220(int key);
     void AssignEdgeMajorTypes(int type);

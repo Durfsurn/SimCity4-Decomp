@@ -4,7 +4,6 @@
 #define V1 virtual void VP(vslot,__COUNTER__)();
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
-#define F(T,o) (*(T*)((char*)this+(o)))
 struct Ref { V1 V1 virtual void f2(); };
 struct Atm { V4 V1 V1 virtual void f6(void*, int); };
 struct Inp : Ref { V16 V1 virtual void f20(void*); };
@@ -18,17 +17,17 @@ Svc* __cdecl FUN_008793ec();
 void __cdecl FUN_005e5620(void*);
 extern Msg* DAT_00b43ccc;
 #pragma code_seg(".text$007435C0")
-struct TS_007435C0 { char FUN_007435c0(); };
+struct TS_007435C0 { char pad_0x0[0xc]; char f_0xc; char pad_0xd[0xf]; Ref* f_0x1c; Inp* f_0x20; Ref* f_0x24; char pad_0x28[0x44]; void* f_0x6c; char pad_0x70[0x70]; void* f_0xe0; char pad_0xe4[0x4]; View3D* f_0xe8; char f_0xec; char pad_0xed[0x3]; Ref* f_0xf0; Ref* f_0xf4; Ref* f_0xf8; Ref* f_0xfc; Ref* f_0x100; Ref* f_0x104;  char FUN_007435c0(); };
 char TS_007435C0::FUN_007435c0()
 {
-    if (F(char,0xc)) {
-        F(char,0xc) = 0;
+    if (f_0xc) {
+        f_0xc = 0;
         Atm* atm = FUN_00602600();
         if (atm) atm->f6((char*)this + 4, 0xc0);
-        if (F(Inp*,0x20)) {
-            F(Inp*,0x20)->f20((char*)this + 4);
-            F(Inp*,0x20)->f2();
-            F(Inp*,0x20) = 0;
+        if (f_0x20) {
+            f_0x20->f20((char*)this + 4);
+            f_0x20->f2();
+            f_0x20 = 0;
         }
         Msg* m = DAT_00b43ccc;
         if (m) {
@@ -58,22 +57,22 @@ char TS_007435C0::FUN_007435c0()
             c.p->f9(0xc4a6af5);
             c.p->f9(0xc4a6af6);
         }
-        if (F(Ref*,0xfc)) { F(Ref*,0xfc)->f2(); F(Ref*,0xfc) = 0; }
-        if (F(Ref*,0x104)) { F(Ref*,0x104)->f2(); F(Ref*,0x104) = 0; }
-        if (F(Ref*,0x100)) { F(Ref*,0x100)->f2(); F(Ref*,0x100) = 0; }
-        if (F(Ref*,0xf8)) { F(Ref*,0xf8)->f2(); F(Ref*,0xf8) = 0; }
-        if (F(Ref*,0xf4)) { F(Ref*,0xf4)->f2(); F(Ref*,0xf4) = 0; }
-        if (F(Ref*,0xf0)) { F(Ref*,0xf0)->f2(); F(Ref*,0xf0) = 0; }
-        if (F(View3D*,0xe8)) {
-            F(View3D*,0xe8)->FUN_007560f0();
-            F(View3D*,0xe8)->f2();
-            F(View3D*,0xe8) = 0;
-            F(char,0xec) = 0;
+        if (f_0xfc) { f_0xfc->f2(); f_0xfc = 0; }
+        if (f_0x104) { f_0x104->f2(); f_0x104 = 0; }
+        if (f_0x100) { f_0x100->f2(); f_0x100 = 0; }
+        if (f_0xf8) { f_0xf8->f2(); f_0xf8 = 0; }
+        if (f_0xf4) { f_0xf4->f2(); f_0xf4 = 0; }
+        if (f_0xf0) { f_0xf0->f2(); f_0xf0 = 0; }
+        if (f_0xe8) {
+            f_0xe8->FUN_007560f0();
+            f_0xe8->f2();
+            f_0xe8 = 0;
+            f_0xec = 0;
         }
-        if (F(Ref*,0x24)) { F(Ref*,0x24)->f2(); F(Ref*,0x24) = 0; }
-        if (F(Ref*,0x1c)) { F(Ref*,0x1c)->f2(); F(Ref*,0x1c) = 0; }
-        if (F(void*,0xe0)) { FUN_005e5620(F(void*,0xe0)); F(void*,0xe0) = 0; }
-        if (F(void*,0x6c)) { FUN_005e5620(F(void*,0x6c)); F(void*,0x6c) = 0; }
+        if (f_0x24) { f_0x24->f2(); f_0x24 = 0; }
+        if (f_0x1c) { f_0x1c->f2(); f_0x1c = 0; }
+        if (f_0xe0) { FUN_005e5620(f_0xe0); f_0xe0 = 0; }
+        if (f_0x6c) { FUN_005e5620(f_0x6c); f_0x6c = 0; }
         c.FUN_00562dd0();
     }
     return 1;

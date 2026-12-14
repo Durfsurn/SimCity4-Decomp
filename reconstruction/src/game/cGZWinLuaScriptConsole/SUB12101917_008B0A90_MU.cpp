@@ -58,7 +58,7 @@ template <> struct Fill<0> {};
 
 struct cGZMessage { uint32_t type, data1, data2, data3; };
 
-struct lua_State_008B0A90 { char pad0[0x10]; void *l_G; char pad1[0x2e - 0x14]; unsigned short nCcalls; };
+struct lua_State_008B0A90 { char pad_0xad0[0x10]; void *l_G; char pad_0x14[0x2e - 0x14]; unsigned short nCcalls; };
 struct lua_Debug_008B0A90 { int event; const char *name; const char *namewhat; const char *what; const char *source; int currentline; char rest[0x60 - 0x18]; };
 extern "C" {
 int lua_getstack_008B0A90(lua_State_008B0A90 *L, int level, lua_Debug_008B0A90 *ar);
@@ -67,7 +67,7 @@ int lua_yield_008B0A90(lua_State_008B0A90 *L, int nresults);
 }
 typedef int (*lua_CFunction)(lua_State_008B0A90 *L);
 
-struct sDbgCtx_008B0A90 { char pad[0x49]; char flag; char pad2[2]; int line; };
+struct sDbgCtx_008B0A90 { char pad_0xad[0x49]; char flag; char pad_0xad2[2]; int line; };
 
 // cSCLua_008B0A90 slots (see LuaThreads.cpp)
 class cSCLua_008B0A90 : public Fill<4>
@@ -506,7 +506,7 @@ void F8B28B0_008B0A90(cRZString *s);   // 0x008B28B0 (cdecl)
 struct cDbgWinD3_008B0A90 : W3_008B0A90
 {
 	cIX4_008B0A90 *f04;
-	char pad08[0x128 - 8];
+	char pad_0x8[0x128 - 8];
 	void *vt128;
 	cIMgrD3_008B0A90 *mgr;             // 12c
 	cRZAutoRefCount<cIObj130_008B0A90> src;   // 130
@@ -517,7 +517,7 @@ struct cDbgWinD3_008B0A90 : W3_008B0A90
 	cSub14c_008B0A90 s14c;             // 14c
 	L22_008B0A90 bps;                  // 150
 	int f154, f158, f15c;
-	bool b160, b161; char pad162[2];
+	bool b160, b161; char pad_0xad162[2];
 	int f164;
 
 	cFrameD3_008B0A90 *fr() { return (cFrameD3_008B0A90 *)&level; }
@@ -587,7 +587,7 @@ SL_008B0A90(cIUnkWin, 0x2c, void, (void *p))
 SL_008B0A90(cIMgrFind, 0x1c, int, (void *a, void *b))
 SL_008B0A90(cIMgrSel, 0x24, void, (int idx))
 
-struct sInfoX_008B0A90 { cIKey_008B0A90 *f0; char pad4[0x40 - 4]; int f40; char pad44[4]; char f48; char pad49[3]; int f4c; L20_008B0A90 l50; };
+struct sInfoX_008B0A90 { cIKey_008B0A90 *f0; char pad_0x4[0x40 - 4]; int f40; char pad_0xad44[4]; char f48; char pad_0xad49[3]; int f4c; L20_008B0A90 l50; };
 struct cSvcUnreg_008B0A90 : Fill<6> { virtual void Reg_008B0A90(void *p, uint32_t id) = 0; };   // +0x18
 
 struct cDbgWinX_008B0A90 : cDbgWinD3_008B0A90

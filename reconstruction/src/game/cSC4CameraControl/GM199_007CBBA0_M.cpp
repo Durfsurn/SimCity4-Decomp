@@ -7,7 +7,7 @@ struct G199S_007CBBA0 {
 };
 void G199R_005DA550(G199S_007CBBA0 *s, void *p);
 struct G199C_007CBBA0 {
-  char pad[5]; char f5; char pad2[0x3e]; char f44[0xbc]; int f100, f104, f108, f10c, f110, f114;
+  char pad_0xad[5]; char f5; char pad_0xad2[0x3e]; char f44[0xbc]; int f100, f104, f108, f10c, f110, f114;
   bool Read(G199S_007CBBA0 *s);
 };
 #pragma code_seg(".text$007CBBA0")

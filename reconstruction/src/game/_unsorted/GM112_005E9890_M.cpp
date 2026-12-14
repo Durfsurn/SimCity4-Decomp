@@ -1,13 +1,13 @@
 struct G112_S_005E9890 {
-    virtual void s0();
-    virtual void s1();
-    virtual void s2();
-    virtual void s3();
-    virtual void s4();
-    virtual void s5();
-    virtual void s6();
+    virtual void vfn_0x0();
+    virtual void vfn_0x4();
+    virtual void vfn_0x8();
+    virtual void vfn_0xc();
+    virtual void vfn_0x10();
+    virtual void vfn_0x14();
+    virtual void vfn_0x18();
     virtual void W(int n);
-    virtual void s8();
+    virtual void vfn_0x20();
     virtual void W2(int n);
     virtual void u0();
     virtual void u1();

@@ -109,13 +109,13 @@ struct cSTETerrain_00ab3d18_VT_00743FA0 {        // vtable 00ab3d18, 98 slots (O
     virtual int Save(int);   // +0x184
 };
 // ---- end generated types ----
-struct G158C_00743FA0_00743FA0 { float f; char pad[32]; };
-struct G158G_00743FA0_00743FA0 { char pad[0x18]; G158C_00743FA0_00743FA0 *cells; };
+struct G158C_00743FA0_00743FA0 { float f; char pad_0xad[32]; };
+struct G158G_00743FA0_00743FA0 { char pad_0xad[0x18]; G158C_00743FA0_00743FA0 *cells; };
 struct G158_00743FA0_00743FA0 {
-    char pad[0x24];
+    char pad_0xad[0x24];
     G158G_00743FA0_00743FA0 *g;
     unsigned w, h;
-    char pad2[8];
+    char pad_0xad2[8];
     unsigned stride;
     __forceinline bool In(unsigned x, unsigned y) { return x < w && y < h; }
     bool F(unsigned x, unsigned y);

@@ -18,9 +18,9 @@ extern HMgr_00537130* g_hmgr_00537130; extern HTerr_00537130* g_hterr_00537130;
 template <class T> __forceinline const T& HMax_00537130(const T& a, const T& b) { return a < b ? b : a; }
 template <class T> __forceinline const T& HMin_00537130(const T& a, const T& b) { return b < a ? b : a; }
 template <class T> __forceinline const T& HMin2_00537130(const T& a, const T& b) { return a < b ? a : b; }
-struct HAc_00537130 { char p0[0xd0]; HV3_00537130 vel; };
+struct HAc_00537130 { char pad_u1[0xd0]; HV3_00537130 vel; };
 struct Heli_00537130 {
-    char p0[0x40]; HV3_00537130 pos; char p1[0x1f4 - 0x4c]; float minAlt; char p2[0x254 - 0x1f8]; HAc_00537130* ac;
+    char pad_u2[0x40]; HV3_00537130 pos; char pad_0x4c[0x1f4 - 0x4c]; float minAlt; char pad_0x1f8[0x254 - 0x1f8]; HAc_00537130* ac;
     float GetAltitude_00537130(HV3_00537130* p);
     __forceinline float Ground_00537130(HTerr_00537130 *terr, HOcc_00537130 *occ, HV3_00537130 &p) { bool in = terr->Inside(p.x, p.z); float alt = GetAltitude_00537130(&p); float h = in ? occ->Height(1, p.x, p.z) : alt; return HMax_00537130(h, alt); } void AI_ControlHover_00537130(float alt, float dt); void Lift(float dt);
 };

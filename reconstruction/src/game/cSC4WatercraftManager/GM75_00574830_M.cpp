@@ -1,5 +1,5 @@
 struct G75_00574830 {
-	char p[0x10]; int n;
+	char pad_u1[0x10]; int n;
 	void Reserve(int);
 	void Other(void*, int);
 	void* Fn(void* out, int x);

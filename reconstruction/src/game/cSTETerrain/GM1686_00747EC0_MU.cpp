@@ -109,7 +109,7 @@ struct cSTETerrain_00ab3d18_VT_00747EC0 {        // vtable 00ab3d18, 98 slots (O
 };
 // ---- end generated types ----
 //@@block 00747EC0
-struct Brush_00747EC0 { int p0; char on; char p5[3]; float ang; char p0c[0x18]; unsigned int c[5]; char p38[0x28]; int i60; int i64; float rnd; int i6c; };
+struct Brush_00747EC0 { int p0; char on; char pad_u1[3]; float ang; char pad_0xc[0x18]; unsigned int c[5]; char pad_0x38[0x28]; int i60; int i64; float rnd; int i6c; };
 struct UVec_00747EC0 { unsigned int* b; unsigned int* e; unsigned int* c; };
 char __cdecl FUN_005fd4f0_00747EC0(void* p, unsigned int id, float* out);
 char __cdecl FUN_005ffcc0_00747EC0(void* p, unsigned int id, UVec_00747EC0* out);

@@ -26,12 +26,12 @@ struct Outer0_004239D0 { V16 V16 V16 V4 V1 V1 V1 virtual void s55_004239D0(); };
 struct Inner_004239D0 {
   V4 V4 V4 V1 V1 virtual void s14(int,int);
   virtual char Run(int);
-  char pad0[0x88-4];
+  char pad_0x4[0x88-4];
   int f88;
-  char pad1[0xdc-0x8c];
+  char pad_0x8c[0xdc-0x8c];
   unsigned fdc;
   IVec_004239D0 e0; IVec_004239D0 ec; IVec_004239D0 f8;
-  char pad2[0x194-0x104];
+  char pad_0x104[0x194-0x104];
   int f194;
 };
 struct Outer_004239D0 : Outer0_004239D0, Inner_004239D0 { char Run(int); };

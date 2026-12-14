@@ -11,7 +11,7 @@ void *__cdecl G143New_009133DA(unsigned n);
 void __cdecl G143Fn_00506850(int a, int b);
 extern G143S_00524E20 *DAT_00b43ccc;
 struct G143_00524E20 {
-    char pad[0xa98]; bool flag;
+    char pad_0xad[0xa98]; bool flag;
     void F(int a, bool b, int c);
 };
 #pragma code_seg(".text$00524E20")

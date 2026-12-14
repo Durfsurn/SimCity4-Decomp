@@ -8,7 +8,7 @@
 struct NVec3_00643E10 { float x, y, z; };
 struct NOcc_00643E10 { V16 V4 V4 virtual unsigned char GetIdx(); virtual bool IsFlipped(); V16 V4 V4 V4 V1 V1 virtual float Height(float x, float z); };
 struct NHeights_00643E10 { V4 V4 V4 virtual float Get(int id); };
-struct NCell_00643E10 { unsigned int x, z; char pad[0xa0]; int ids[4]; };
+struct NCell_00643E10 { unsigned int x, z; char pad_0xad[0xa0]; int ids[4]; };
 struct NTbl_00643E10 { int a, b, c; float* off; };
 void __cdecl AddSupportColumnToOccupant_00643E10(NOcc_00643E10* o, NVec3_00643E10* a, NVec3_00643E10* b, bool flip);
 struct cSC4NetworkTool_00643E10 { void AddSupportPylon(NOcc_00643E10* occ, NTbl_00643E10** tbl, NCell_00643E10* cell); };

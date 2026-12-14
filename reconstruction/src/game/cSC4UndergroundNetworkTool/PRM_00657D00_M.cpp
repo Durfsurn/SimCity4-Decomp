@@ -11,7 +11,7 @@ struct W_00657D00 {
 };
 struct N_00657D00 { N_00657D00 *next; N_00657D00 *prev; W_00657D00 *val; };
 struct S_00657D00 {
-    char pad[8]; N_00657D00 *head;
+    char pad_0xad[8]; N_00657D00 *head;
     bool F();
 };
 #pragma code_seg(".text$00657D00")

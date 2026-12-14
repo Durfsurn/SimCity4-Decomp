@@ -99,9 +99,9 @@ struct tAutomatonPtrHash_510040_00510040 {
 typedef std::hash_set<cISC4Automaton_00510040 *, tAutomatonPtrHash_510040_00510040> ASet_510040_00510040;
 typedef std::hash_map<unsigned long, ASet_510040_00510040> GMap_510040_00510040;
 struct cSC4AutomataManager_510040_00510040 {
-    char p0[0x44];
+    char pad_u1[0x44];
     std::list<cISC4Automaton_00510040 *> all;
-    char p1[0xa50 - 0x48];
+    char pad_0x48[0xa50 - 0x48];
     GMap_510040_00510040 groups;
     bool GetInstancesOfGroup(unsigned long group, ASet_510040_00510040 &out);
 };

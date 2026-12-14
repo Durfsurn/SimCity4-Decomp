@@ -40,11 +40,11 @@ struct cTargetF : Fill<0x34 / 4>
 class cGfxWin
 {
 public:
-	char pad[0x20 - 4];
+	char pad_0x4[0x20 - 4];
 	int height;   // +0x20
-	char pad2[0x3c - 0x24];
+	char pad_0x24[0x3c - 0x24];
 	uint32_t f3c;
-	char pad3[0x78 - 0x40];
+	char pad_0x40[0x78 - 0x40];
 	cTargetF *t78;
 	virtual void v0();
 	bool Blit(int a, const sRectF *r, int c, int d);   // 0x00826AD0

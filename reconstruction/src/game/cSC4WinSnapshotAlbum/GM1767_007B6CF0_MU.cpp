@@ -4,7 +4,7 @@
 #include "models/RZString.h"
 #include <vector>
 struct Album_7B6_007B6CF0 {
-    char pad[0x54];
+    char pad_0xad[0x54];
     std::vector<cRZString> v;
     bool convert_album_directory_name_to_album_index(const cRZString &name, unsigned *out);
 };

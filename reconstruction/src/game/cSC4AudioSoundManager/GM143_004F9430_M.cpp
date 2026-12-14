@@ -1,5 +1,5 @@
 struct G143Msg_004F9430 {
-    virtual void m0(); virtual void m1(); virtual void m2(); virtual void m3();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
     virtual unsigned GetType();
 };
 struct G143P_004F9430 {
@@ -9,7 +9,7 @@ struct G143P_004F9430 {
     bool D_004F9250();
 };
 struct G143_004F9430 {
-    char pad[0xc];
+    char pad_0xad[0xc];
     bool F(G143Msg_004F9430 *m);
 };
 #pragma code_seg(".text$004F9430")

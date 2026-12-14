@@ -1,6 +1,6 @@
 //@@block 0066B630
 extern char PTR_PTR_00aab098, PTR_FUN_00aadee8, PTR_FUN_00aadec0, PTR_FUN_00aadeb0;
-struct Base_0066B630 { char pad[0x100]; Base_0066B630(); };
+struct Base_0066B630 { char pad_0xad[0x100]; Base_0066B630(); };
 struct B100_0066B630 { void *vt; __forceinline B100_0066B630() { vt = &PTR_PTR_00aab098; } };
 struct S_0066B630 : Base_0066B630, B100_0066B630 {
     volatile int a, b, c;

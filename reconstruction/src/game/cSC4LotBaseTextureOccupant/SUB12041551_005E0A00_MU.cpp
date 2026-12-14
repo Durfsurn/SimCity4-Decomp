@@ -1,7 +1,7 @@
 #include <vector>
 #include <utility>
-struct G994_Cell_005E0A00 { int a; unsigned char x4, x5; char pad[5]; unsigned char xb; int c; };
-struct G994_LBTO_005E0A00 { char pad[0x54]; std::vector<G994_Cell_005E0A00> cells; int GetCellCoverage(std::vector<std::pair<int,int> >& pts, std::vector<bool>* bv); };
+struct G994_Cell_005E0A00 { int a; unsigned char x4, x5; char pad_0xad[5]; unsigned char xb; int c; };
+struct G994_LBTO_005E0A00 { char pad_0xad[0x54]; std::vector<G994_Cell_005E0A00> cells; int GetCellCoverage(std::vector<std::pair<int,int> >& pts, std::vector<bool>* bv); };
 #pragma code_seg(".text$005E0A00")
 int G994_LBTO_005E0A00::GetCellCoverage(std::vector<std::pair<int,int> >& pts, std::vector<bool>* bv)
 {

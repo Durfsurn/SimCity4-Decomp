@@ -16,7 +16,7 @@ extern G200S_007104A0 *DAT_00b43d8c;
 extern int DAT_00ab31a8[];
 extern int DAT_00ab322c[];
 struct G200_007104A0 {
-    char pad[0x18c]; int x0, y0, x1, y1;
+    char pad_0xad[0x18c]; int x0, y0, x1, y1;
     unsigned short *Cell_0070F970(int x, int y);
     int Get(int a, int x, int y);
 };

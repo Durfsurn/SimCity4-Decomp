@@ -9,7 +9,7 @@ struct G106V_00685660 {
 	virtual void v56(int x, int y);
 	virtual void v57(); virtual void v58(); virtual void v59();
 	virtual void GetPos(int* a, int* b);
-	char pad[0xf4 - 4];
+	char pad_0x4[0xf4 - 4];
 	int ox, oy;
 	bool Check_0099BE0A();
 	bool OnMouseMove(int a, int b, int c);

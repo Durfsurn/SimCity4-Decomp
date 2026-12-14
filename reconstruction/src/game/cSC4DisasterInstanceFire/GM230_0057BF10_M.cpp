@@ -46,13 +46,13 @@ struct G230R_D_0057BF10 {
     void Fn_0057BEA0();
 };
 struct G230R_S_0057BF10 {
-    char pad[0x28]; G230R_T_0057BF10 t; char pad1[0x78 - 0x29];
+    char pad_0xad[0x28]; G230R_T_0057BF10 t; char pad_0x29[0x78 - 0x29];
     int f78;
-    char pad2[0xc0 - 0x7c];
+    char pad_0x7c[0xc0 - 0x7c];
     unsigned fc0;
-    char pad3[4];
+    char pad_0xad3[4];
     int fc8, fcc;
-    char pad4[0xd8 - 0xd0];
+    char pad_0xd0[0xd8 - 0xd0];
     int* fd8;
     void Update_0057BF10();
 };

@@ -14,7 +14,7 @@ struct Ent {
 };
 bool FUN_005d9730(IStream*, unsigned, void*, int);
 struct HMap { int x; void*& Get(const ushort&); };
-struct Mgr { void* vt; HMap m4; char p8[0x48]; HMap m50; bool Read(IStream* s); };
+struct Mgr { void* vt; HMap m4; char pad_u1[0x48]; HMap m50; bool Read(IStream* s); };
 #pragma code_seg(".text$0060DAC0")
 bool Mgr::Read(IStream* s)
 {

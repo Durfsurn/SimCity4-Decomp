@@ -96,7 +96,7 @@ char FUN_005fd450_006A07A0(PHolder_006A07A0*, unsigned, int*);
 char FUN_005fd4f0_006A07A0(PHolder_006A07A0*, unsigned, float*);
 extern PRes_006A07A0* DAT_00b43ca8_006A07A0;
 struct CSim_006A07A0 {
-    char p0[0xd8];
+    char pad_u1[0xd8];
     int md8;
     PCurve_006A07A0 mdc;
     PCurve_006A07A0 mec[3];

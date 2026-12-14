@@ -3,10 +3,10 @@ struct G199R_00655F10 { virtual void G199R_00655F10_s0(); virtual void G199R_006
 extern G199R_00655F10 *DAT_00b43dd0;
 int G199F_006240D0(int a, int b, int c, char *d, int e);
 struct G199VB_00655F10 { int vbx; };
-struct G199PD_00655F10 { char pad4[0x2b]; unsigned char f2f; char pad30[0xc]; };
+struct G199PD_00655F10 { char pad_0xad4[0x2b]; unsigned char f2f; char pad_0xad30[0xc]; };
 struct G199T_00655F10 : G199V_00655F10, G199PD_00655F10, virtual G199VB_00655F10 {
-  char pad40[0x28]; int f68; char pad6c[4];
-  int f70[12]; char pad_a0[0xc8 - 0xa0]; int fc8; char padcc[0x17c - 0xcc]; char f17c; char pad17d[3]; int f180[3]; int f18c[3];
+  char pad_0xad40[0x28]; int f68; char pad_0xad6c[4];
+  int f70[12]; char pad_a0[0xc8 - 0xa0]; int fc8; char pad_0xcc[0x17c - 0xcc]; char f17c; char pad_0xad17d[3]; int f180[3]; int f18c[3];
   void M_006555E0(int a, int b, void *p);
   void F();
 };

@@ -1,7 +1,7 @@
 struct G101R_00466EC0 { virtual void v0(); virtual void v1(); virtual void Release(); };
 struct G101B_00466EC0 { ~G101B_00466EC0(); };
 struct G101F_00466EC0 : G101B_00466EC0 {
-    char pad[0x2c - 1]; G101R_00466EC0 *a; G101R_00466EC0 *b;
+    char pad_0x1[0x2c - 1]; G101R_00466EC0 *a; G101R_00466EC0 *b;
     void Dtor();
 };
 #pragma code_seg(".text$00466EC0")

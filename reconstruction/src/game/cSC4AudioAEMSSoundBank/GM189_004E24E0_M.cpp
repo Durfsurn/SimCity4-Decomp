@@ -1,7 +1,7 @@
 struct G189I_004E24E0 { virtual void p0(); virtual void p1(); virtual void Release(); virtual void p3(); virtual void p4(); virtual bool V5(); };
 bool FUN_005f9670(const int *v, G189I_004E24E0 **out, int z);
 struct G189S_004E24E0 {
-    char pad[0x14]; int a, b, c;
+    char pad_0xad[0x14]; int a, b, c;
     bool L_004E2490(G189I_004E24E0 *o);
     bool F(const int *v);
 };

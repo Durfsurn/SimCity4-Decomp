@@ -7,7 +7,7 @@ struct Dev_0082B120 {
   virtual bool Va4(); virtual void k4_0082B120(); virtual void Vac(); virtual void l0_0082B120(); virtual void l1_0082B120();
   virtual void Vb8(void *r, bool b);
 };
-struct C { char p0[0x10]; Dev_0082B120 *d; int m14; char p18[0x10]; int depth; char p2c[4]; char rc[0x18]; char p48; bool m49;
+struct C { char pad_u1[0x10]; Dev_0082B120 *d; int m14; char pad_0x18[0x10]; int depth; char pad_0x2c[4]; char rc[0x18]; char p48; bool m49;
   bool Begin(unsigned flags); };
 #pragma code_seg(".text$0082B120")
 bool C::Begin(unsigned flags)

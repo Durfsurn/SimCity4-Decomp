@@ -5,7 +5,7 @@ struct TA286 { N286_0046D730* head; unsigned size; void Erase(N286_0046D730* n);
 struct TB286 { N286_0046D730* head; unsigned size; void Erase(N286_0046D730* n); };
 struct Base286_0046D730 { char Dtor(); };
 struct S286_0046D730 {
-    void* vt0; Base286_0046D730 b4; char pad[0x48 - 5]; TB286 t48; int pad50; TA286 t54;
+    void* vt0; Base286_0046D730 b4; char pad_0x5[0x48 - 5]; TB286 t48; int pad50; TA286 t54;
     char Dtor();
 };
 struct L286 { void Dtor(); };

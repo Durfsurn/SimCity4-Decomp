@@ -2,7 +2,7 @@
 extern "C" double __cdecl tan(double);
 extern "C" double __cdecl atan(double);
 #pragma intrinsic(tan, atan)
-struct Cm_00567080_00567080 { char pad[0x35c]; float a35c, a360; char pad2[0x3bc - 0x364]; float a3bc, a3c0; char pad3[0xdac - 0x3c4]; int dac; float Fn(float *p); };
+struct Cm_00567080_00567080 { char pad_0xad[0x35c]; float a35c, a360; char pad_0x364[0x3bc - 0x364]; float a3bc, a3c0; char pad_0x3c4[0xdac - 0x3c4]; int dac; float Fn(float *p); };
 #pragma code_seg(".text$00567080")
 float Cm_00567080_00567080::Fn(float *p)
 {

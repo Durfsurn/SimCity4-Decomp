@@ -1,7 +1,7 @@
-struct G172Tgt_005C45A0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5();
+struct G172Tgt_005C45A0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();
     virtual void Set(unsigned id, const char* s, int z); };
 struct G172Rc_005C45A0 { G172Tgt_005C45A0* p; void Dtor(); };
-struct G172Svc_005C45A0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4();
+struct G172Svc_005C45A0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10();
     virtual void Get(unsigned a, unsigned b, G172Rc_005C45A0* out); };
 G172Svc_005C45A0* FUN_008793ec();
 struct G172Sub_005C45A0 { void Init(void* owner, int z); };
@@ -13,7 +13,7 @@ extern const char DAT_00aa17c8[];
 extern const char DAT_00aa17b8[];
 extern const char DAT_00aa17a8[];
 struct G172H_005C45A0 {
-    char p[8]; bool inited; char p2[3]; G172Sub_005C45A0 sub;
+    char p[8]; bool inited; char pad_u1[3]; G172Sub_005C45A0 sub;
     bool F();
 };
 #pragma code_seg(".text$005C45A0")

@@ -1,11 +1,11 @@
 #include <string>
 #include <vector>
 struct K_0059E4D0_0059E4D0 { int a, b, c; K_0059E4D0_0059E4D0() {} K_0059E4D0_0059E4D0(const K_0059E4D0_0059E4D0& o) : a(o.a), b(o.b), c(o.c) {} };
-struct Sink_0059E4D0_0059E4D0 { virtual void a0_0059E4D0(); virtual void a1_0059E4D0(); virtual void a2(); virtual void a3_0059E4D0(); virtual void a4_0059E4D0(); virtual void a5_0059E4D0(); virtual void a6_0059E4D0(); virtual void a7_0059E4D0(); virtual void a8(); virtual void a9_0059E4D0(); virtual void a10_0059E4D0(); virtual void a11_0059E4D0(); virtual void a12_0059E4D0(); virtual void a13_0059E4D0(); virtual void a14_0059E4D0();
+struct Sink_0059E4D0_0059E4D0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38();
     virtual void Set(const char *, std::vector<K_0059E4D0_0059E4D0> *); };
 struct Nm_0059E4D0_0059E4D0 { int a; std::string s; int b; Nm_0059E4D0_0059E4D0(const char* p) : s(p) {} Nm_0059E4D0_0059E4D0& operator=(const Nm_0059E4D0_0059E4D0& o) { s = o.s; return *this; } };
 struct cLightEffectCommand_0059E4D0 {
-    char pad0[0x90]; Sink_0059E4D0_0059E4D0* m90; char pad94[0x400 - 0x94]; Nm_0059E4D0_0059E4D0 name;
+    char pad_0xad0[0x90]; Sink_0059E4D0_0059E4D0* m90; char pad_0x94[0x400 - 0x94]; Nm_0059E4D0_0059E4D0 name;
     std::vector<K_0059E4D0_0059E4D0> keys; std::vector<float> vals;
 };
 extern K_0059E4D0_0059E4D0 g_key_b0a518_0059E4D0;

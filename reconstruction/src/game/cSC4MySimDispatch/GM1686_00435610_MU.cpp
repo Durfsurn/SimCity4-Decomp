@@ -162,8 +162,8 @@ struct Buf938_00435610 { int p; void Assign(int occ); };
 struct Tag938_00435610 { Tag938_00435610() {} };
 struct Str938_00435610 { int b; int e; void Assign(int b, int e, const Tag938_00435610 &d); };
 struct Ms938_00435610 {
-  char pad0[0x10]; char m10; char pad1[0x34 - 0x11]; int m34; char pad2[0x3c - 0x38]; int m3c; char pad3[0x48 - 0x40]; unsigned m48;
-  char pad4[0xfc - 0x4c]; Buf938_00435610 mfc; int *m100; char pad5[0x108 - 0x104]; Str938_00435610 m108; char pad6[0x118 - 0x110]; int m118;
+  char pad_0xad0[0x10]; char m10; char pad_0x11[0x34 - 0x11]; int m34; char pad_0x38[0x3c - 0x38]; int m3c; char pad_0x40[0x48 - 0x40]; unsigned m48;
+  char pad_0x4c[0xfc - 0x4c]; Buf938_00435610 mfc; int *m100; char pad_0x104[0x108 - 0x104]; Str938_00435610 m108; char pad_0x110[0x118 - 0x110]; int m118;
   void Notify(int id, unsigned o, unsigned n, int z);
   char Untrack_00435610();
   int GetOcc_00435610();

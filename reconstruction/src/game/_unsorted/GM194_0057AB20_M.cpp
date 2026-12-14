@@ -17,7 +17,7 @@ extern G194W_0057AB20 *g_B207E4;
 struct G194N_0057AB20 { G194N_0057AB20 *next, *prev; G194I_0057AB20 *val; };
 struct G194R_0057AB20 { int F_009136b1(int n); };
 struct G194_0057AB20 {
-    char pad0[0x18]; G194R_0057AB20 rng; char pad[0xec - 0x19];
+    char pad_0xad0[0x18]; G194R_0057AB20 rng; char pad_0x19[0xec - 0x19];
     G194N_0057AB20 *head;
     void M(G194I_0057AB20 *a);
 };

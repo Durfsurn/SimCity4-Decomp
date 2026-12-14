@@ -24,9 +24,9 @@ void FUN_005da4f0_00728F40(IStream_00728F40*, void*);
 bool FUN_005da2a0_00728F40(IStream_00728F40*, void*);
 void FUN_0090cf63_00728F40(void*);
 struct WeatherSim_00728F40 {
-  char pad0[0xc];
+  char pad_0xad0[0xc];
   char m0c;
-  char pad0d[0x13];
+  char pad_0xad0d[0x13];
   int m20, m24;
   float m28, m2c, m30, m34, m38, m3c;
   int m40, m44, m48, m4c, m50, m54;

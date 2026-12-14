@@ -1,19 +1,19 @@
 //@@block 0049E370
 struct X397b {
-    virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4();
-    virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9();
-    virtual void v10(); virtual void v11(); virtual void v12(); virtual void v13(); virtual void v14();
-    virtual void v15(); virtual void v16(); virtual void v17();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10();
+    virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24();
+    virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38();
+    virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44();
     virtual void q(int, int, float *, float *);
-    virtual void w19(); virtual void w20(); virtual void w21(); virtual void w22(); virtual void w23();
-    virtual void w24(); virtual void w25(); virtual void w26(); virtual void w27(); virtual void w28();
-    virtual void w29(); virtual void w30(); virtual void w31(); virtual void w32(); virtual void w33();
-    virtual void w34(); virtual void w35(); virtual void w36(); virtual void w37(); virtual void w38();
-    virtual void w39(); virtual void w40(); virtual void w41();
+    virtual void vfn_0x4c(); virtual void vfn_0x50(); virtual void vfn_0x54(); virtual void vfn_0x58(); virtual void vfn_0x5c();
+    virtual void vfn_0x60(); virtual void vfn_0x64(); virtual void vfn_0x68(); virtual void vfn_0x6c(); virtual void vfn_0x70();
+    virtual void vfn_0x74(); virtual void vfn_0x78(); virtual void vfn_0x7c(); virtual void vfn_0x80(); virtual void vfn_0x84();
+    virtual void vfn_0x88(); virtual void vfn_0x8c(); virtual void vfn_0x90(); virtual void vfn_0x94(); virtual void vfn_0x98();
+    virtual void vfn_0x9c(); virtual void vfn_0xa0(); virtual void vfn_0xa4();
     virtual bool r42(int, int, float *, float *, int);
 };
 struct Y397b : X397b {
-    char pad[8]; char ok; char pad1[0x1f]; int w; int h;
+    char pad_0xad[8]; char ok; char pad_0xad1[0x1f]; int w; int h;
     bool F(int a1, int a2, int *p, int *qq, int a5);
 };
 #pragma code_seg(".text$0049E370")

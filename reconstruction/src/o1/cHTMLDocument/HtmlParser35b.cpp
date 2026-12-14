@@ -133,7 +133,7 @@ public:
 };
 struct cDocLike
 {
-	char pad[0xd8];
+	char pad_0xad[0xd8];
 	cIfaceD8 sub;
 };
 class cHtmlAreaItem : public cHtmlItem
@@ -146,7 +146,7 @@ class cHtmlImgItem : public cHtmlItem
 {
 public:
 	cHtmlImgItem();    // 0x008FE60D
-	char pad[4];
+	char pad_0xad[4];
 	int &align() { return *(int *)((char *)this + 0x1c); }
 	int &size() { return *(int *)((char *)this + 0x20); }
 	int &value() { return *(int *)((char *)this + 0x24); }
@@ -167,7 +167,7 @@ public:
 	void Resolve(cRZString *rel, cBrowserString *base);   // 0x00823A90
 	cRZString *Get();   // 0x008216C0
 	~cURL();   // 0x008128A0
-	char pad[0xc0];
+	char pad_0xad[0xc0];
 };
 class cViewVt
 {
@@ -182,14 +182,14 @@ class cHtmlImageItem : public cHtmlItem
 {
 public:
 	cHtmlImageItem();   // 0x0090850E
-	char pad[0x3c - 0x28];
+	char pad_0x28[0x3c - 0x28];
 	cBrowserString *SetAlt(const cBrowserString &s);   // 0x00900519
 };
 class cHtmlLinkItem : public cHtmlItem
 {
 public:
 	cHtmlLinkItem();   // 0x0090856D
-	char pad[4];
+	char pad_0xad[4];
 };
 class cHtmlMetaItem : public cHtmlItem
 {
@@ -208,9 +208,9 @@ extern int gHtml62490, gHtml62494, gHtml62498, gHtml6249c;
 class cHtmlParserView
 {
 public:
-	char pad0[0x28];
+	char pad_0xad0[0x28];
 	bool dirty;           // +0x28
-	char pad1[0xe8 - 0x29];
+	char pad_0x29[0xe8 - 0x29];
 	int state;            // +0xE8
 
 	void Step(int flag);                   // 0x00905CF0

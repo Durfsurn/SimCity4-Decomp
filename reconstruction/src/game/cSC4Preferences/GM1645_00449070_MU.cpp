@@ -6,7 +6,7 @@ struct PrefPaths_00449070 {
     __forceinline PrefPaths_00449070() { n = 0; RZMemSet_00449070(b, 0, 0x200); RZMemSet_00449070(a, 0, 0x200); }
 };
 struct PrefG1_00449070 {
-    char b474; char p475[3]; char buf478[16]; char buf488[16]; char b498; char p499[3];
+    char b474; char pad_0x475[3]; char buf478[16]; char buf488[16]; char b498; char pad_0x499[3];
     char b49c; int i4a0;
     __forceinline PrefG1_00449070() {
         b474 = 0; b498 = 0;
@@ -25,7 +25,7 @@ struct PrefGame_00449070 {
     }
 };
 struct PrefName_00449070 {
-    char buf[0x40]; int x; int y; char c0; char c1; char p06[2];
+    char buf[0x40]; int x; int y; char c0; char c1; char pad_0x6[2];
     __forceinline PrefName_00449070() { x = 0x80000000; y = 0x80000000; c0 = 1; c1 = 1; RZMemSet_00449070(buf, 0, 0x40); }
 };
 struct PrefGfx_00449070 {

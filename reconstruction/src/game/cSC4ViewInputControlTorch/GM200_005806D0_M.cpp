@@ -3,7 +3,7 @@ struct G200E_005806D0 { virtual void v0(); virtual void v1(); virtual void v2();
     virtual void Set(const char *s, G200O_005806D0 **pp); };
 extern G200E_005806D0 *DAT_00b43d1c;
 struct G200_005806D0 {
-    char pad[0x30]; G200O_005806D0 *obj; char pad2[0x60 - 0x34]; bool active;
+    char pad_0xad[0x30]; G200O_005806D0 *obj; char pad_0x34[0x60 - 0x34]; bool active;
     void Send(unsigned id, int a, int b, int c);
     void Activate(bool on);
 };

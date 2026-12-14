@@ -18,7 +18,7 @@ struct G37D {
     virtual void V20();
     char pad[0xe8 - 4];
     char f;
-    char pad2[0x4c - 0x45];
+    char pad_0x45[0x4c - 0x45];
     bool F(char c);
 };
 #pragma code_seg(".text$006B3B60")

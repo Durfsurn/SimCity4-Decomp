@@ -1,10 +1,10 @@
 struct IMutex_0049E5E0 { virtual void s0_0049E5E0(); virtual void Lock(); virtual void Unlock(); };
-struct IFilter_0049E5E0 { virtual void s0_0049E5E0(); virtual void s1(); virtual void s2(); virtual bool Accept(void*); };
+struct IFilter_0049E5E0 { virtual void s0_0049E5E0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual bool Accept(void*); };
 struct IObj_0049E5E0 { virtual void s0_0049E5E0(); virtual void AddRef(); };
 struct Node_0049E5E0 { Node_0049E5E0* next; Node_0049E5E0* prev; unsigned int val; };
 struct Row_0049E5E0 { void** begin; void** end; void** cap; };
 struct Grid_0049E5E0 {
-  char pad0[0xc]; char enabled; char pad1[7]; IMutex_0049E5E0 mutex; char pad2[0x38-0x18]; Row_0049E5E0* rows;
+  char pad_0xad0[0xc]; char enabled; char pad_0xad1[7]; IMutex_0049E5E0 mutex; char pad_0x18[0x38-0x18]; Row_0049E5E0* rows;
   bool Find(IObj_0049E5E0** out, int x, int y, IFilter_0049E5E0* filter);
 };
 struct Guard_0049E5E0 { IMutex_0049E5E0* m; Guard_0049E5E0(IMutex_0049E5E0* p) : m(p) { m->Lock(); } ~Guard_0049E5E0() { m->Unlock(); } };

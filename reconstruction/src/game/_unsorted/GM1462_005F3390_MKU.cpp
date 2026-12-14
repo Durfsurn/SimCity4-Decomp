@@ -2,7 +2,7 @@ extern const float DAT_00aa51b4_005F3390;
 //@@block 005F3390
 struct R5F_005F3390 { int a, b, c, d; };
 struct El5F_005F3390 { virtual void Del(int); short ref; short p6; R5F_005F3390 q; };
-struct Qg5F_005F3390 { char p0[0xc]; float sc; char Remove(El5F_005F3390 *); char Add(El5F_005F3390 *, int); };
+struct Qg5F_005F3390 { char pad_u1[0xc]; float sc; char Remove(El5F_005F3390 *); char Add(El5F_005F3390 *, int); };
 __forceinline int Rd5F_005F3390(float f) { float t = (f - 0.5f) + DAT_00aa51b4_005F3390; return *(int *)&t - 0x4b400000; }
 #pragma code_seg(".text$005F3390")
 char __fastcall FUN_005f3390_005F3390(Qg5F_005F3390 *s, int, El5F_005F3390 *e, float *r, int arg)

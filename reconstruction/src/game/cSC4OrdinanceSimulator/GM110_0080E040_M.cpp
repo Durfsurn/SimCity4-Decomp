@@ -1,10 +1,10 @@
-struct G110N_0080E040 { char pad[0x14]; int val; };
+struct G110N_0080E040 { char pad_0xad[0x14]; int val; };
 struct G110T_0080E040 {
     G110N_0080E040 *head;
     void Find00497520(G110N_0080E040 **out, int *key);
 };
 struct G110_0080E040 {
-    char pad[0x30];
+    char pad_0xad[0x30];
     G110T_0080E040 t;
     int M(int id);
 };

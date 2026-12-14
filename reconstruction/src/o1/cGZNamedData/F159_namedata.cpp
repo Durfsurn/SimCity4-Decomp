@@ -59,7 +59,7 @@ public:
 	uint32_t CopyOut(const cIGZString &name, cIGZSink **sinks, uint32_t count);   // 0x00894198
 	bool HasData(const cIGZString &name, cIGZSink *sink);                         // 0x0089423C
 
-	char pad[0x4c - 4];
+	char pad_0x4[0x4c - 4];
 	std::map<cRZString, std::vector<sEntry>, LR> map;   // +0x4C
 };
 

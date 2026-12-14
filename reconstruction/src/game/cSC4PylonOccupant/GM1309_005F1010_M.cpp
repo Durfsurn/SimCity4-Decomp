@@ -6,7 +6,7 @@ struct G197_CityF_005F1010 {  virtual void d0(); virtual void d1(); virtual void
 extern G197_CityF_005F1010* DAT_00b43cec;
 extern G197_Rend_005F1010* DAT_00b43dd0;
 struct VB_005F1010 { int x; };
-struct PB_005F1010 { char pad[8]; char a8[0x2f]; unsigned char fl; char pad2[8]; };
+struct PB_005F1010 { char pad_0xad[8]; char a8[0x2f]; unsigned char fl; char pad_0xad2[8]; };
 struct G197_Pylon_005F1010 : PB_005F1010, virtual VB_005F1010 {
     bool F(unsigned char want);
 };

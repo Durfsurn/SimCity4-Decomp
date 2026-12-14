@@ -1,6 +1,6 @@
 void *__cdecl FUN_0090cf54(unsigned);
 struct G57_007A61E0N_007A61E0 { G57_007A61E0N_007A61E0 *next, *prev; int val; };
-struct G57_007A61E0 { char pad[0x9c8]; G57_007A61E0N_007A61E0 **head; void F7a5610(); void W007A61E0(int v); };
+struct G57_007A61E0 { char pad_0xad[0x9c8]; G57_007A61E0N_007A61E0 **head; void F7a5610(); void W007A61E0(int v); };
 #pragma code_seg(".text$007A61E0")
 void G57_007A61E0::W007A61E0(int v)
 {

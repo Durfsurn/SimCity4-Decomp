@@ -69,10 +69,10 @@ struct cIGZWinBtn_00795A00 { V4 V4 V1 V1 virtual bool IsOn(); };              //
 struct cIGZWinX_00795A00 { V64 V4 V4 V1 virtual const cIGZString *GetCaption(); };  // +0x124
 struct cIGZWinField_00795A00 { V4 V1 virtual cIGZWinX_00795A00 *GetWin(); };           // +0x14
 struct cSC4WinAnimationRecorder_00795A00 {
-	char p0[0xe0]; cIGZWinField_00795A00 *name; char pe4[0xf8 - 0xe4]; cIGZWinField_00795A00 *rate; char pfc[0x110 - 0xfc];
-	cIGZWinField_00795A00 *time; char p114[0x134 - 0x114]; cIGZWinBtn_00795A00 *deleteBitmaps; char p138[4]; cIGZWinText_00795A00 *outputType;
-	char p140[0x150 - 0x140]; cRZString iniPath; char p164[0x178 - 0x164]; cRZString outputDir; char p18c[0x1a8 - 0x18c];
-	cRZString gxDir; char p1bc[0x1c0 - 0x1bc]; int run;
+	char pad_u1[0xe0]; cIGZWinField_00795A00 *name; char pad_0xe4[0xf8 - 0xe4]; cIGZWinField_00795A00 *rate; char pad_0xfc[0x110 - 0xfc];
+	cIGZWinField_00795A00 *time; char pad_0x114[0x134 - 0x114]; cIGZWinBtn_00795A00 *deleteBitmaps; char pad_0x138[4]; cIGZWinText_00795A00 *outputType;
+	char pad_0x140[0x150 - 0x140]; cRZString iniPath; char pad_0x164[0x178 - 0x164]; cRZString outputDir; char pad_0x18c[0x1a8 - 0x18c];
+	cRZString gxDir; char pad_0x1bc[0x1c0 - 0x1bc]; int run;
 	bool SaveSettings();
 };
 #pragma code_seg(".text$00795A00")

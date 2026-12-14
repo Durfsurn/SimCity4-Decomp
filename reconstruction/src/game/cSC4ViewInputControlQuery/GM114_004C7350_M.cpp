@@ -1,5 +1,5 @@
 typedef unsigned int u32;
-struct G114H_004C7350 { virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4(); virtual void s5(); virtual void s6(); virtual void s7();
+struct G114H_004C7350 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c();
  virtual void Get(u32 d, int *out, int z); };
 extern char DAT_00b43d78[];
 bool FUN_004c6d50(u32 a, u32 b, long long c);

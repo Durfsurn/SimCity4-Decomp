@@ -38,7 +38,7 @@ struct Obj_1350_00419520_00419520 { virtual void v0_00419520_00419520(); virtual
 struct Adv_1350_00419520_00419520 {
     V16 V4 V1 V1
     virtual int TypeOf_00419520_00419520(int x);
-    char p4[0x58 - 4];
+    char pad_0x4[0x58 - 4];
     Lua_1350_00419520_00419520 *lua;
     bool SetLocalValue(const char *name, double v, Obj_1350_00419520_00419520 *o);
 };

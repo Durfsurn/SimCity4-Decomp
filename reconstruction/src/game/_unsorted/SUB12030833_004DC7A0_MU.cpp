@@ -23,14 +23,14 @@ bool __cdecl WriteSerializable_004DC7A0(cIGZOStream_004DC7A0*, cISerializable_00
 struct ZKey_004DC7A0 { bool a, b; bool operator<(const ZKey_004DC7A0& o) const { return a < o.a || (a == o.a && b < o.b); } };
 typedef std::map<ZKey_004DC7A0, unsigned long> ZMap_004DC7A0;
 struct ZoneMgr_004DC7A0 {
-    char p0[0x14];
+    char pad_u1[0x14];
     cISerializable_004DC7A0* obj14; cISerializable_004DC7A0* obj18; cISerializable_004DC7A0* obj1c; cISerializable_004DC7A0* obj20; cISerializable_004DC7A0* obj24;
-    char p28[0x40 - 0x28];
+    char pad_0x28[0x40 - 0x28];
     cISerializable_004DC7A0* obj40;
     long a44[16]; long a84[16]; long ac4[16];
     long v104, v108, v10c, v110;
     long a114[16]; long a154[16];
-    char p194[0x1d8 - 0x194];
+    char pad_0x194[0x1d8 - 0x194];
     __int64 q1d8[16]; __int64 q258[16];
     unsigned long u2d8[16]; unsigned long u318[16];
     bool b358;

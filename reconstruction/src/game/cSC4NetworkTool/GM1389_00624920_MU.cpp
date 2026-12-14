@@ -20,7 +20,7 @@ struct T624_00624920 {
     virtual void v6_00624920(); virtual void v7_00624920(); virtual void v8_00624920(); virtual void v9_00624920(); virtual void v10_00624920(); virtual void v11_00624920();
     virtual void v12_00624920(); virtual void v13_00624920(); virtual void v14_00624920(); virtual void v15_00624920(); virtual void v16_00624920();
     virtual void Done_00624920();
-    char pad[0x20c]; int f210;
+    char pad_0xad[0x20c]; int f210;
     void F();
 };
 #pragma code_seg(".text$00624920")

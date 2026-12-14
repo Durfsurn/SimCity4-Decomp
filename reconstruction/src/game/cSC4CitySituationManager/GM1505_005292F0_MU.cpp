@@ -25,7 +25,7 @@ struct V3_529_005292F0 { float x, y, z; V3_529_005292F0() {} V3_529_005292F0(flo
 extern float DAT_00b227e0_005292F0;
 struct Auto529_005292F0 : Ref529_005292F0 {};
 struct Grp529_005292F0 { unsigned int GetSourceBuildingGroupId(); };
-struct Occ529_005292F0 { char p0[0xc]; Grp529_005292F0* mc; char p10[0x6c - 0x10]; unsigned int m6c; };
+struct Occ529_005292F0 { char pad_u1[0xc]; Grp529_005292F0* mc; char pad_0x10[0x6c - 0x10]; unsigned int m6c; };
 struct OccMgr529_005292F0 { P4_005292F0(a) P1_005292F0(b0) P1_005292F0(b1) virtual Occ529_005292F0* Get(unsigned int); };
 struct App529_005292F0 { P32_005292F0(a) P8_005292F0(b) P8_005292F0(c) virtual OccMgr529_005292F0* GetOccMgr(); };
 extern App529_005292F0* DAT_00b43cec_005292F0;
@@ -36,7 +36,7 @@ struct Sim529_005292F0 : Ref529_005292F0 {
     virtual bool Find(unsigned int, V3_529_005292F0*, int, float, V3_529_005292F0*, unsigned int, int);
 };
 struct Mgr529_005292F0 {
-    char p0[0x9f8]; std::vector<Sim529_005292F0*> m9f8;
+    char pad_u2[0x9f8]; std::vector<Sim529_005292F0*> m9f8;
     Bld529_005292F0* FindOccupantByGroup_005292F0(unsigned int);
     Auto529_005292F0* CreateAutomatonForPlayerDrive(std::vector<unsigned int>& ids);
 };

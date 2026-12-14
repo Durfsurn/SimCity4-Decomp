@@ -8,10 +8,10 @@
 struct Base { virtual void v0(); virtual void AddRef(); virtual void Release(); };
 struct Tgt { V4 V4 virtual void Get8(int*); };
 struct Follow : Base { V1 V1 virtual Tgt* Get5(); };
-struct Cam { char p[0x108]; int m108; bool SetZoom(float); bool SetTarget(int*); };
+struct Cam { char pad_u1[0x108]; int m108; bool SetZoom(float); bool SetTarget(int*); };
 struct View { V16 virtual Cam* GetCam(); };
-struct Opt { char p[0x4bc]; char m4bc; };
-struct App { char p[0xc]; Opt* mC; };
+struct Opt { char pad_u2[0x4bc]; char m4bc; };
+struct App { char pad_u3[0xc]; Opt* mC; };
 extern Follow* DAT_00b21b8c;
 extern View* DAT_00b43dd0;
 extern App* DAT_00b43cc4;

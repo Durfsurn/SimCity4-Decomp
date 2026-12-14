@@ -133,7 +133,7 @@ struct G224D_S_00487100 {
     virtual void s59();
     virtual void s60();
     virtual void Pos(G224D_O_00487100 *o, int *x, int *y);
-    char pad[0x138-4];
+    char pad_0x4[0x138-4];
     G224D_P_00487100 *p;
     bool SetUserTarget(int x, int y, int z);
     void F_486770(int,int,int);

@@ -3,13 +3,13 @@ struct G173_I_0073D7F0 {
     virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7();
     virtual void v8();
     virtual int Idx(int a, int b);
-    char pad[0x6c - 4];
+    char pad_0x4[0x6c - 4];
     char *arr;
-    char pad2[0x7c - 0x70];
+    char pad_0x70[0x7c - 0x70];
     float lim;
 };
 struct G173_0073D7F0 {
-    char pad[0x14];
+    char pad_0xad[0x14];
     G173_I_0073D7F0 *o;
     char *tab;
     int Get(int a, int b);

@@ -3,7 +3,7 @@
 struct G1748P_57CB30 { void *p; ~G1748P_57CB30() { if (p) RZSTLFree(p); } };
 struct G1748E_57CB30 { int count; G1748P_57CB30 b; };
 struct G1748V_57CB30 {
-    char pad[0x34];
+    char pad_0xad[0x34];
     std::list<G1748E_57CB30> l;
     void Handle(G1748P_57CB30 *b);
     void F();

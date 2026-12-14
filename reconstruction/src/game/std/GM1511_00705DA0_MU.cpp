@@ -7,13 +7,13 @@
 #define V16 V4 V4 V4 V4
 struct BVSrc_00705DA0 { V16 V4 V1 virtual void GetBits(std::vector<bool> &out); };
 struct BVObj_00705DA0 {
-    char pad0[0x10];
+    char pad_0xad0[0x10];
     long f10;
-    char pad1[0x70 - 0x14];
+    char pad_0x14[0x70 - 0x14];
     int *a70;
-    char pad2[0x7c - 0x74];
+    char pad_0x74[0x7c - 0x74];
     int *a7c;
-    char pad3[0x88 - 0x80];
+    char pad_0x80[0x88 - 0x80];
     int *a88;
 };
 #pragma code_seg(".text$00705DA0")

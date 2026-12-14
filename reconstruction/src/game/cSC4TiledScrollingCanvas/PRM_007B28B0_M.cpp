@@ -13,7 +13,7 @@ struct G991_P { virtual bool QI(unsigned, void*); virtual void AddRef(); virtual
 struct G991_Win { virtual bool QI(unsigned, void*); V8 V1 virtual int GetHeight(); };
 struct G991_W28 { V8 virtual G991_Win* GetWin(); };
 struct G991_R30 { V64 V8 V2 virtual void SetViewport(int, int, int, int); V1 virtual void GetViewport(G991_Rect*); };
-struct G991_Ctx { char pad[0x28]; G991_W28* m28; int m2c; G991_R30* m30; void SetDefaultRenderStateUnilaterally(); };
+struct G991_Ctx { char pad_0xad[0x28]; G991_W28* m28; int m2c; G991_R30* m30; void SetDefaultRenderStateUnilaterally(); };
 struct G991_Gfx { V16 V8 virtual void Unlock(); V1 virtual void Lock(); };
 extern G991_Gfx* g991_gfx;
 struct G991_Canvas { void Render(G991_Win*, int, int); bool Update(G991_Ctx*); };

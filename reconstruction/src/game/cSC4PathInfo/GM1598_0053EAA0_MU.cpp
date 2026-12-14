@@ -90,7 +90,7 @@ struct cISC4PathInfo_VT_0053EAA0 {        // interface of cSC4PathInfo, 41 slots
 #include <hash_set>
 union K53_0053EAA0 { unsigned long v; struct { unsigned lo : 16; unsigned mid : 8; unsigned hi : 8; } b; };
 struct C53_0053EAA0 {
-    char p0[0x1c];
+    char pad_u1[0x1c];
     std::hash_set<unsigned long> m;
     int F(int, unsigned char, unsigned char);
 };

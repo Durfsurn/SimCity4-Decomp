@@ -10,11 +10,11 @@ struct G229K_List_0049D0E0 { G229K_Node_0049D0E0 *h; void Dtor_00413FE0(); };
 struct G229K_Pt_0049D0E0 { int x, y; };
 struct G229K_Rect_0049D0E0 { int a, b, c, d; };
 struct G229K_Grid_0049D0E0 {
-    virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11(); virtual void v12(); virtual void v13(); virtual void v14(); virtual void v15(); virtual void v16(); virtual void v17(); virtual void v18(); virtual void v19(); virtual void v20(); virtual void v21(); virtual void v22(); virtual void v23(); virtual void v24(); virtual void v25(); virtual void v26(); virtual void v27(); virtual void v28(); virtual void v29(); virtual void v30(); virtual void v31(); virtual void v32(); virtual void v33(); virtual void v34(); virtual void v35(); virtual void v36(); virtual void v37(); virtual void v38(); virtual void v39();  virtual void Query(G229K_List_0049D0E0* l, G229K_Pt_0049D0E0* p1, G229K_Pt_0049D0E0* p2, int f, int one);
-    virtual void v41(); virtual void v42(); virtual void v43(); virtual void v44(); virtual void v45(); virtual void v46(); virtual void v47();  virtual void Free48(G229K_List_0049D0E0* l);
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44(); virtual void vfn_0x48(); virtual void vfn_0x4c(); virtual void vfn_0x50(); virtual void vfn_0x54(); virtual void vfn_0x58(); virtual void vfn_0x5c(); virtual void vfn_0x60(); virtual void vfn_0x64(); virtual void vfn_0x68(); virtual void vfn_0x6c(); virtual void vfn_0x70(); virtual void vfn_0x74(); virtual void vfn_0x78(); virtual void vfn_0x7c(); virtual void vfn_0x80(); virtual void vfn_0x84(); virtual void vfn_0x88(); virtual void vfn_0x8c(); virtual void vfn_0x90(); virtual void vfn_0x94(); virtual void vfn_0x98(); virtual void vfn_0x9c();  virtual void Query(G229K_List_0049D0E0* l, G229K_Pt_0049D0E0* p1, G229K_Pt_0049D0E0* p2, int f, int one);
+    virtual void vfn_0xa4(); virtual void vfn_0xa8(); virtual void vfn_0xac(); virtual void vfn_0xb0(); virtual void vfn_0xb4(); virtual void vfn_0xb8(); virtual void vfn_0xbc();  virtual void vfn_0xc0(G229K_List_0049D0E0* l);
 };
 struct G229K_Obl_0049D0E0 {
-    char pad[0x2c]; int f2c; G229K_Grid_0049D0E0* grid;
+    char pad_0xad[0x2c]; int f2c; G229K_Grid_0049D0E0* grid;
     char Occ_0049D0E0(const G229K_Rect_0049D0E0* r);
 };
 #pragma code_seg(".text$0049D0E0")
@@ -39,7 +39,7 @@ char G229K_Obl_0049D0E0::Occ_0049D0E0(const G229K_Rect_0049D0E0* r)
     p1.x = r->a; p1.y = r->b; p2.x = r->c; p2.y = r->d;
     grid->Query(&l, &p1, &p2, f2c, 1);
     bool empty = l.h->next == l.h;
-    grid->Free48(&l);
+    grid->vfn_0xc0(&l);
     l.Dtor_00413FE0();
     return !empty;
 }

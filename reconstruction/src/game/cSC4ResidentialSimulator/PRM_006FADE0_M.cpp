@@ -1,5 +1,5 @@
 struct G123_Sim_006FADE0 {
-    char pad0[0x19c];
+    char pad_0xad0[0x19c];
     char vec19c[0xc];
     unsigned *begin;
     unsigned *end;

@@ -1,6 +1,6 @@
 struct G87_R_004D7790 { virtual void v0(); virtual void v1(); virtual void Release_004D7790(); };
 struct G87_C_004D7790 {
-	char pad[4]; char f4; char pad2[0x23]; G87_R_004D7790 *r;
+	char pad_0xad[4]; char f4; char pad_0xad2[0x23]; G87_R_004D7790 *r;
 	void Base_005FAFD0();
 	bool Shut_004D7790();
 };

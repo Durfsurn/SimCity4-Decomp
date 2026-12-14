@@ -1,5 +1,5 @@
 struct E_00615360 { int f0, f1, f2, f3, f4; };
-struct LK_00615360 { virtual void v0(); virtual void Lock(); virtual void Unlock(); };
+struct LK_00615360 { virtual void vfn_0x0(); virtual void Lock(); virtual void Unlock(); };
 struct AL_00615360 { void *Alloc_005b9fc0(unsigned n); };
 E_00615360 *__cdecl FUN_005f51b0(E_00615360 *f, E_00615360 *l, E_00615360 *d, char *tag);
 E_00615360 *__cdecl FUN_0063bfa0(E_00615360 *d, unsigned n, const E_00615360 *x, char *tag);

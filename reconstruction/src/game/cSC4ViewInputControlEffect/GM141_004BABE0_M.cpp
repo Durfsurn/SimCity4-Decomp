@@ -1,5 +1,5 @@
 struct G141I_004BABE0 {
-    virtual int Q0();
+    virtual int vfn_0x0();
     virtual int AddRef();
     virtual int Release();
 };
@@ -16,11 +16,11 @@ struct G141R_004BABE0 {
     }
 };
 struct G141C_004BABE0 {
-    char pad0[4];
+    char pad_0xad0[4];
     bool inited;
-    char pad1[0x29 - 5];
+    char pad_0x5[0x29 - 5];
     char flag29;
-    char pad2[0x70 - 0x2a];
+    char pad_0x2a[0x70 - 0x2a];
     G141R_004BABE0 mgr;
     bool Init();
     void Base();

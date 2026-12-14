@@ -2,12 +2,12 @@
 #define D16(x) D4(x##0) D4(x##1) D4(x##2) D4(x##3)
 struct Sub34_00534E20 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void F18(int); virtual void F1c(int); };
 struct Dg34_00534E20 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void Fn(int); };
-struct St34_00534E20 { int f0; int f4; char p0[0xcc]; float fd4; char p1[0x70]; float f148; char p2[0x80]; int f1cc; };
+struct St34_00534E20 { int f0; int f4; char pad_u1[0xcc]; float fd4; char pad_u2[0x70]; float f148; char pad_u3[0x80]; int f1cc; };
 Dg34_00534E20 *__cdecl FUN_00602640();
 struct H34_00534E20 {
     D16(a) D16(b) D16(c) D16(d) D4(e) D4(f) D4(g) virtual void h();
     virtual void Fn77(bool);
-    char p0[0x1e8 - 4]; char flag; char p1[0x22c - 0x1e9]; Sub34_00534E20 s22c; char p2[0x10]; Sub34_00534E20 s240; char p3[0x10]; St34_00534E20 *st;
+    char pad_0x4[0x1e8 - 4]; char flag; char pad_0x1e9[0x22c - 0x1e9]; Sub34_00534E20 s22c; char pad_u4[0x10]; Sub34_00534E20 s240; char pad_u5[0x10]; St34_00534E20 *st;
     void Run();
 };
 #pragma code_seg(".text$00534E20")

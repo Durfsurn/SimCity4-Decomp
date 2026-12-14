@@ -1,4 +1,4 @@
-struct G14Sim { char p[0x3c]; int cur; char pad[4]; char en; 
+struct G14Sim { char pad_u1[0x3c]; int cur; char pad_0xad[4]; char en; 
  void Set2(int);
  bool Set(int v); };
 #pragma code_seg(".text$007026D0")

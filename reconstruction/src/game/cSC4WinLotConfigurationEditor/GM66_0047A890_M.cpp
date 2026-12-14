@@ -1,6 +1,6 @@
 bool __cdecl gm66_99be0a_0047A890();
 struct G66E_0047A890 {
-    char pad[0x1b8];
+    char pad_0xad[0x1b8];
     char f;
     bool F(int a, int b, int c);
     void G();

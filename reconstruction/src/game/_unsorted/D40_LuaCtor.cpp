@@ -47,7 +47,7 @@ template <> struct Fill<0> {};
 
 struct cGZMessage { uint32_t type, data1, data2, data3; };
 
-struct lua_State { char pad0[0x10]; void *l_G; char pad1[0x2e - 0x14]; unsigned short nCcalls; };
+struct lua_State { char pad0[0x10]; void *l_G; char pad_0x14[0x2e - 0x14]; unsigned short nCcalls; };
 struct lua_Debug { int event; const char *name; const char *namewhat; const char *what; const char *source; int currentline; char rest[0x60 - 0x18]; };
 extern "C" {
 int lua_getstack(lua_State *L, int level, lua_Debug *ar);
@@ -56,7 +56,7 @@ int lua_yield(lua_State *L, int nresults);
 }
 typedef int (*lua_CFunction)(lua_State *L);
 
-struct sDbgCtx { char pad[0x49]; char flag; char pad2[2]; int line; };
+struct sDbgCtx { char pad_0xad[0x49]; char flag; char pad_0xad2[2]; int line; };
 
 // cSCLua slots (see LuaThreads.cpp)
 class cSCLua : public Fill<4>
@@ -442,7 +442,7 @@ struct cLuaRegD3
 #pragma code_seg()
 
 // ---- 0x8B6480 cSCLuaClass2BD13FB4 constructor (inferred layout)
-struct cRZUnknownD3 { cRZUnknownD3(); char pad[8]; };         // 0x0090DA1E
+struct cRZUnknownD3 { cRZUnknownD3(); char pad_0xad[8]; };         // 0x0090DA1E
 struct cVecInitD3 { void Ctor(unsigned n); };                // 0x008B62A0 (this = +0x14)
 struct cHtD3 { void InitBuckets(unsigned n); };               // 0x00829BC0
 struct cSCLuaClass2BD13FB4 : cRZUnknownD3

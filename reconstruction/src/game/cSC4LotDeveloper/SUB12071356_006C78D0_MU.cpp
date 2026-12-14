@@ -1,6 +1,6 @@
 struct cRZRandom_006C78D0 { unsigned RandomUint32Uniform(unsigned); };
 extern cRZRandom_006C78D0 g_rng_6C78_006C78D0;
-struct X_6C78_006C78D0 { virtual void p1(); virtual void p2_006C78D0(); virtual void p3_006C78D0(); virtual unsigned Type(); virtual void p4_006C78D0(); virtual void p5_006C78D0(); virtual void p6_006C78D0(); virtual void p7_006C78D0(); virtual void p8_006C78D0(); virtual void p9_006C78D0(); virtual void p10_006C78D0(); virtual unsigned char Kind(); };
+struct X_6C78_006C78D0 { virtual void p1(); virtual void p2_006C78D0(); virtual void p3_006C78D0(); virtual unsigned Type(); virtual void p4_006C78D0(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual unsigned char Kind(); };
 struct Y_6C78_006C78D0 { virtual void p11_006C78D0(); virtual void p12_006C78D0(); virtual void p13_006C78D0(); virtual void p14_006C78D0(); virtual void p15_006C78D0(); virtual void p16_006C78D0(); virtual void p17_006C78D0(); virtual void Get(int*, int*); };
 struct YM_6C78_006C78D0 { virtual void p18_006C78D0(); virtual void p19_006C78D0(); virtual void p20_006C78D0(); virtual void p21_006C78D0(); virtual void p22_006C78D0(); virtual void p23_006C78D0(); virtual void p24_006C78D0(); virtual void p25_006C78D0(); virtual Y_6C78_006C78D0* Find(unsigned); };
 extern YM_6C78_006C78D0* DAT_00b43d18_006C78D0;

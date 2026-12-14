@@ -1,4 +1,4 @@
-struct G22T { char pad[0x28]; unsigned w; unsigned h; unsigned char Nb(int x, int y); };
+struct G22T { char pad_0xad[0x28]; unsigned w; unsigned h; unsigned char Nb(int x, int y); };
 #pragma code_seg(".text$00741710")
 unsigned char G22T::Nb(int x, int y)
 {

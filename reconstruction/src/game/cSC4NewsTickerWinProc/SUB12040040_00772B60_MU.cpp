@@ -25,16 +25,16 @@ struct Inner_772B60_00772B60 { V16 V16 V16 V4 V1 V1 virtual void Place(const Rec
 struct P3c_772B60_00772B60 { V1 V1 V1 virtual Inner_772B60_00772B60* Get(); };
 struct Ticker_00772B60 {
     V4 V1 V1 V1 virtual void B(WW_772B60_00772B60*); virtual void A(WW_772B60_00772B60*); virtual void C(); virtual void E();
-    char p4[0x10 - 4];
+    char pad_0x4[0x10 - 4];
     Tm_772B60_00772B60 timer;
-    char p14[0x3c - 0x14];
+    char pad_0x14[0x3c - 0x14];
     P3c_772B60_00772B60* m3c;
     std::list<ItemRef_772B60_00772B60> items;
-    char p44[0x5c - 0x44];
+    char pad_0x44[0x5c - 0x44];
     unsigned m5c;
-    char p60[4];
+    char pad_0x60[4];
     Rect_772B60_00772B60 rect;
-    char p74[4];
+    char pad_0x74[4];
     int m78;
     int m7c;
     unsigned m80;

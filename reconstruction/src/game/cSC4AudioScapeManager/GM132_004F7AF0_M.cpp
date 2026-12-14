@@ -1,6 +1,6 @@
 struct G132O_Sub_004F7AF0 { virtual void v0(); virtual void Lock(); virtual void Unlock(); };
 struct G132O_004F7AF0 {
- char pad[0x44];
+ char pad_0xad[0x44];
  G132O_Sub_004F7AF0 sub;
  bool Check004F58B0(unsigned id, unsigned *p);
  bool Real004F6E60(unsigned, int, int, int*, int, int);

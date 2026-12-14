@@ -6,11 +6,11 @@ struct Curve_7BED10_007BED10 { float Eval(float x); };   // 0x5F4250
 struct C_7BED10_007BED10 {
     int vt;
     Sub_7BED10_007BED10 s;
-    char pad[0xe4 - 8];
+    char pad_0x8[0xe4 - 8];
     float e4;
     float e8;
     float ec;
-    char pad2[0xf8 - 0xf0];
+    char pad_0xf0[0xf8 - 0xf0];
     Curve_7BED10_007BED10 curve;
     void Update(float x);
 };

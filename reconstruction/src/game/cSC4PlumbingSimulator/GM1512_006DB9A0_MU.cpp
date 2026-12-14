@@ -39,19 +39,19 @@ struct ISinks_006DB9A0_006DB9A0 {
     virtual ISink_006DB9A0_006DB9A0 *GetSink(int which);        // +0x50
 };
 struct Sim_006DB9A0_006DB9A0 {
-    char p0[0x88];
+    char pad_u1[0x88];
     unsigned char *grid;         // +0x88
     int stride;                  // +0x8c
-    char p90[0xa4 - 0x90];
+    char pad_0x90[0xa4 - 0x90];
     ISinks_006DB9A0_006DB9A0 *sinks;      // +0xa4
-    char pa8[0xc4 - 0xa8];
+    char pad_0xa8[0xc4 - 0xa8];
     bool dirty;                  // +0xc4
-    char pc5[0x170 - 0xc5];
+    char pad_0xc5[0x170 - 0xc5];
     LNode_006DB9A0_006DB9A0 *list;        // +0x170
     int count;                   // +0x174
     int count178;                // +0x178
     int count17c;                // +0x17c
-    char p180[0x1c0 - 0x180];
+    char pad_0x180[0x1c0 - 0x180];
     float scale;                 // +0x1c0
     void UpdateOccupant(cOcc_006DB9A0_006DB9A0 *occ, bool add);
 };

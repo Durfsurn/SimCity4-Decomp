@@ -78,7 +78,7 @@ struct Win4_004BEEF0 {
   virtual void Vis(int);
   V4 V2
   virtual void Color(int, int, int);
-  char pad[0xd4];
+  char pad_0xad[0xd4];
   Flags4_004BEEF0 flags;
   Win4_004BEEF0* FUN_0099b6a5();
 };
@@ -121,9 +121,9 @@ void __cdecl FUN_0090f574_004BEEF0(RZ4_004BEEF0*, const char*, ...);
 unsigned __cdecl FUN_0090fcef_004BEEF0(char*);
 extern Mgr4_004BEEF0* DAT_00b43ce0_004BEEF0;
 struct Ctl4_004BEEF0 {
-  char p0[0x4c];
+  char pad_u1[0x4c];
   Reg4_004BEEF0* reg;
-  char p1[4];
+  char pad_u2[4];
   std::hash_set<unsigned> set;
   unsigned Pick(unsigned cur);
 };

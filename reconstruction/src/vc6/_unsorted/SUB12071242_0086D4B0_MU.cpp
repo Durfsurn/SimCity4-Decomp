@@ -1,6 +1,6 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
 typedef struct Node86_0086D4B0 { char pad[0x18]; short type; } Node86_0086D4B0;
-typedef struct Ent86_0086D4B0 { int f0; int f4; Node86_0086D4B0 *a; Node86_0086D4B0 *b; Node86_0086D4B0 *c; int f14; int f18; char pad[0xd4 - 0x1c]; int list; char pad2[0x104 - 0xd8]; } Ent86_0086D4B0;
+typedef struct Ent86_0086D4B0 { int f0; int f4; Node86_0086D4B0 *a; Node86_0086D4B0 *b; Node86_0086D4B0 *c; int f14; int f18; char pad[0xd4 - 0x1c]; int list; char pad_0xd8[0x104 - 0xd8]; } Ent86_0086D4B0;
 typedef struct Dst86_0086D4B0 { short f0; short id; int data; } Dst86_0086D4B0;
 typedef struct Src86_0086D4B0 { short f0; short id; unsigned char b4; unsigned char b5; short pad; int f8; int fc; int f10; int f14; int f18; } Src86_0086D4B0;
 extern Ent86_0086D4B0 *DAT_00b50900_0086D4B0;

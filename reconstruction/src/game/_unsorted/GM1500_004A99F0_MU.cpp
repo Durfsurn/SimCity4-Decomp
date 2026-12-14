@@ -10,12 +10,12 @@ struct Occ_4A99F0_004A99F0 {
 struct S_004A9720_004A99F0 {
     void F_004A99F0(void);
     void SetLocation(int x, int y, bool update);
-    char pad0[0x14];
+    char pad_0xad0[0x14];
     int x;
     int y;
-    char pad1c[0xa0 - 0x1c];
+    char pad_0x1c[0xa0 - 0x1c];
     bool dirty;
-    char padA1[0x18c - 0xa1];
+    char pad_0xa1[0x18c - 0xa1];
     std::list<Occ_4A99F0_004A99F0 *> a;
     std::list<Occ_4A99F0_004A99F0 *> b;
 };

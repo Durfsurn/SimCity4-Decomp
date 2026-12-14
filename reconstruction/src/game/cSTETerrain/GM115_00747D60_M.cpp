@@ -1,5 +1,5 @@
 struct G115D_00747D60 { int d[10]; };
-struct G115N_00747D60 { char pad[0x4c]; G115D_00747D60 data; };
+struct G115N_00747D60 { char pad_0xad[0x4c]; G115D_00747D60 data; };
 struct G115M_00747D60 {
 	G115N_00747D60 *head;
 	void Find_00497520(G115N_00747D60 **out, const unsigned *key);

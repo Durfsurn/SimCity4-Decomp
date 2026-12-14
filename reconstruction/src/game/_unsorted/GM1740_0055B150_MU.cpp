@@ -17,7 +17,7 @@ struct Rand11_0055B150 { int RandomSint32RangeUniform(int, int); };
 extern Rand11_0055B150 DAT_00b21d78_0055B150;
 extern int DAT_00b21d0c, DAT_00b21d10, DAT_00b22964_0055B150;
 extern char vt_a9c938[], vt_a9c8b0[], vt_a9c894[], vt_a9c830[], vt_a9c818[], vt_a9c808_0055B150[];
-struct Base11_0055B150 { Base11_0055B150(int, V3_11_0055B150); char p[0x80]; float f80; char p2[0x1a0 - 0x84]; Tween11_0055B150 tw; char p3[0x2b8 - 0x1b0]; };
+struct Base11_0055B150 { Base11_0055B150(int, V3_11_0055B150); char pad_u1[0x80]; float f80; char pad_0x84[0x1a0 - 0x84]; Tween11_0055B150 tw; char pad_0x1b0[0x2b8 - 0x1b0]; };
 struct C11_0055B150 : Base11_0055B150 { char f2b8; int f2bc, f2c0, f2c4; C11_0055B150(int a, V3_11_0055B150 v); };
 #pragma code_seg(".text$0055B150")
 C11_0055B150::C11_0055B150(int a, V3_11_0055B150 v) : Base11_0055B150(a, v)

@@ -1,6 +1,6 @@
 struct G171_M_007EC740 { int a, b; unsigned id; };
 struct G171_T_007EC740 {
-  char pad[0x20c]; char d20c[8]; char d214[8]; char d21c[8];
+  char pad_0xad[0x20c]; char d20c[8]; char d214[8]; char d21c[8];
   void F6DA0(int z);
   void F5C10(unsigned a, unsigned b, int c, unsigned d);
   void F6EE0(int a, unsigned b, unsigned c, unsigned d, void *e);

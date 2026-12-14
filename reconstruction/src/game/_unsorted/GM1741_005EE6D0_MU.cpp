@@ -117,14 +117,14 @@ struct G177_I_005EE6D0_005EE6D0 {
 };
 struct P2_6D0_005EE6D0 { float x, z; void Set(const float &a, const float &b) { x = a; z = b; } };
 struct G177_D_005EE6D0_005EE6D0 {
-    char pad[0x34];
+    char pad_0xad[0x34];
     float f34, f38, f3c, f40, f44, f48;
-    char pad2[0x60 - 0x4c];
+    char pad_0x4c[0x60 - 0x4c];
     int f60;
-    char pad3[0x70 - 0x64];
+    char pad_0x64[0x70 - 0x64];
     int f70;
     P2_6D0_005EE6D0 f74;
-    char pad4[0x90 - 0x7c];
+    char pad_0x7c[0x90 - 0x7c];
     G177_I_005EE6D0_005EE6D0 *f90;
     void SetPosition(const G177_V3_005EE6D0_005EE6D0 *p);
 };

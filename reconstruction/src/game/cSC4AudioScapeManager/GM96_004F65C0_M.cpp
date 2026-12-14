@@ -1,7 +1,7 @@
 struct G96Lk_004F65C0 { virtual void d0(); virtual void Enter(); virtual void Leave(); };
-struct G96It_004F65C0 { char pad[0x18]; int id; bool Do(); };
+struct G96It_004F65C0 { char pad_0xad[0x18]; int id; bool Do(); };
 struct G96Nd_004F65C0 { G96Nd_004F65C0 *next; int p; G96It_004F65C0 *it; };
-struct G96M_004F65C0 { char pad[0x44]; G96Lk_004F65C0 lk; char pad2[0x54 - 0x48]; G96Nd_004F65C0 *head; bool Find(int id); };
+struct G96M_004F65C0 { char pad_0xad[0x44]; G96Lk_004F65C0 lk; char pad_0x48[0x54 - 0x48]; G96Nd_004F65C0 *head; bool Find(int id); };
 #pragma code_seg(".text$004F65C0")
 bool G96M_004F65C0::Find(int id)
 {

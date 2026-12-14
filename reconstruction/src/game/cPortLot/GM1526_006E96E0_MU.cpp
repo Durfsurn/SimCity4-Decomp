@@ -4,8 +4,8 @@
 #define V1 virtual void VP(vslot,__COUNTER__)();
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
-struct Ent32_6E9_006E96E0 { char pad[0x10]; unsigned m10; char pad2[0xc]; };
-struct PP_6E9_006E96E0 { char pad[0xc]; unsigned count; char pad2[4]; Ent32_6E9_006E96E0* arr; };
+struct Ent32_6E9_006E96E0 { char pad_0xad[0x10]; unsigned m10; char pad_0xad2[0xc]; };
+struct PP_6E9_006E96E0 { char pad_0xad[0xc]; unsigned count; char pad_0xad2[4]; Ent32_6E9_006E96E0* arr; };
 struct Lot_6E9_006E96E0 { V16 V16 V1 virtual int s84(); };
 struct cPortLot_006E96E0;
 struct Arg_6E9_006E96E0 { V4 V4 V4 virtual unsigned s30(cPortLot_006E96E0*); };

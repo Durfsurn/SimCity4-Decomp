@@ -20,7 +20,7 @@ struct IR_799F50_00799F50 { virtual void r0_00799F50(); virtual void AddRef(); v
 struct RP_799F50_00799F50 { IR_799F50_00799F50 *p; ~RP_799F50_00799F50() { if (p) p->Release(); } };
 struct C_799F50_00799F50 : I0_799F50_00799F50, B_799F50_00799F50 {
     S_799F50_00799F50 s1, s2;
-    char pad[0x130 - 0x11c];
+    char pad_0x11c[0x130 - 0x11c];
     RP_799F50_00799F50 r0_00799F50, r1, r2, r3, r4, r5, r6;
     virtual void c0_00799F50();
     ~C_799F50_00799F50();

@@ -102,7 +102,7 @@ extern undefined DAT_00b4c670;
 struct B1 { int b1; };
 struct B2 { int b2; };
 struct G : B1, B2 {
-  char p[0x20]; int xmax; int zmax; int a30; int a34; int w; unsigned h;
+  char pad_u1[0x20]; int xmax; int zmax; int a30; int a34; int w; unsigned h;
   char q[0x6c - 0x40]; char* cells;
 };
 typedef char (G::*PMF)(int);

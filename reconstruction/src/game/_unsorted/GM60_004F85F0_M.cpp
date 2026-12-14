@@ -1,7 +1,7 @@
-struct G60_Obj_004F85F0 { int rc; int key; char pad[0x48]; int f50; };
+struct G60_Obj_004F85F0 { int rc; int key; char pad_0xad[0x48]; int f50; };
 struct G60_Node_004F85F0 { G60_Node_004F85F0 *next; G60_Node_004F85F0 *prev; G60_Obj_004F85F0 *obj; };
 struct G60_004F85F0 {
-	char pad[0x48]; G60_Node_004F85F0 *head;
+	char pad_0xad[0x48]; G60_Node_004F85F0 *head;
 	bool M(int key, G60_Obj_004F85F0 **out);
 };
 #pragma code_seg(".text$004F85F0")

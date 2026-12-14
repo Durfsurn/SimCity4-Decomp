@@ -4,10 +4,10 @@ struct cS3DVector3_007FC480_007FC480 {
     cS3DVector3_007FC480_007FC480& operator=(const cS3DVector3_007FC480_007FC480& o) { x = o.x; y = o.y; z = o.z; return *this; }
 };
 struct cObj_007FC480_007FC480 {
-    char pad[0x38];
+    char pad_0xad[0x38];
     unsigned char changeCount;
     unsigned char flags;
-    char pad2[0x60 - 0x3a];
+    char pad_0x3a[0x60 - 0x3a];
     cS3DVector3_007FC480_007FC480 vec;
     int SetVector(const cS3DVector3_007FC480_007FC480& p);
 };

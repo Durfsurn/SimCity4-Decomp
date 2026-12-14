@@ -251,10 +251,10 @@ template <class T> struct cRefS { T *p; operator T *() const { return p; } };
 struct cVS { void *vt; cRefS<void> value; };
 
 // the property maps the factory creates (constructors only; 0x28 or 0x114 bytes)
-struct cMapA : public cIGZUnknown { cMapA(const cKey3 *key); virtual bool QueryInterface(uint32_t, void **); virtual uint32_t AddRef(); virtual uint32_t Release(); char pad[0x24]; };   // 0x009396D8 (key 0xEBFEE345 / 0xEBFEE349)
-struct cMapB : public cIGZUnknown { cMapB(const cKey3 *key); virtual bool QueryInterface(uint32_t, void **); virtual uint32_t AddRef(); virtual uint32_t Release(); char pad[0x110]; };   // 0x009402A1 (key 0xA3CD96CF)
-struct cMapC : public cIGZUnknown { cMapC(const cKey3 *key); virtual bool QueryInterface(uint32_t, void **); virtual uint32_t AddRef(); virtual uint32_t Release(); char pad[0x24]; };   // 0x0094048B (key 0x7B1ACFCD)
-struct cMapD : public cIGZUnknown { cMapD(const cKey3 *key); virtual bool QueryInterface(uint32_t, void **); virtual uint32_t AddRef(); virtual uint32_t Release(); char pad[0x24]; };   // 0x00939750 (keys 0x0B8D821A, 0x0B9EB87E)
+struct cMapA : public cIGZUnknown { cMapA(const cKey3 *key); virtual bool QueryInterface(uint32_t, void **); virtual uint32_t AddRef(); virtual uint32_t Release(); char pad_0xad[0x24]; };   // 0x009396D8 (key 0xEBFEE345 / 0xEBFEE349)
+struct cMapB : public cIGZUnknown { cMapB(const cKey3 *key); virtual bool QueryInterface(uint32_t, void **); virtual uint32_t AddRef(); virtual uint32_t Release(); char pad_0xad[0x110]; };   // 0x009402A1 (key 0xA3CD96CF)
+struct cMapC : public cIGZUnknown { cMapC(const cKey3 *key); virtual bool QueryInterface(uint32_t, void **); virtual uint32_t AddRef(); virtual uint32_t Release(); char pad_0xad[0x24]; };   // 0x0094048B (key 0x7B1ACFCD)
+struct cMapD : public cIGZUnknown { cMapD(const cKey3 *key); virtual bool QueryInterface(uint32_t, void **); virtual uint32_t AddRef(); virtual uint32_t Release(); char pad_0xad[0x24]; };   // 0x00939750 (keys 0x0B8D821A, 0x0B9EB87E)
 // counted reference (constructor 0x0096E773 adds a reference; no null check on release)
 template <class T> struct cH12Held
 {
@@ -323,7 +323,7 @@ public:
 	virtual uint32_t Release();
 	virtual bool Read(cIIn *a, cIDst *dst);
 	virtual bool Write(cIOut *a, cIEnum *b, uint32_t unused);
-	char pad[0x50];
+	char pad_0xad[0x50];
 };
 // the primary interface of the property maps (Set at slot 3, a load at slot 12)
 struct cIMapX : public cIGZUnknown

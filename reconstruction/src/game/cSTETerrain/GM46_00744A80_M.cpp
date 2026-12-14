@@ -1,9 +1,9 @@
-struct G46N_00744A80_E { char pad[0x18]; float *tab; };
+struct G46N_00744A80_E { char pad_0xad[0x18]; float *tab; };
 extern const float DAT_00a81054;
 struct G46N_00744A80 {
-  char pad[0x24];
+  char pad_0xad[0x24];
   G46N_00744A80_E *e;
-  char pad2[0x5c - 0x28];
+  char pad_0x28[0x5c - 0x28];
   unsigned count;
   float Get(unsigned i);
 };

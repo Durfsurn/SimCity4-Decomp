@@ -1,6 +1,6 @@
 struct G145E_00577770 { int a, b, c, d, e; };
 struct G145_00577770 {
-    char pad[0xc8];
+    char pad_0xad[0xc8];
     int cur;
     G145E_00577770 *begin;
     G145E_00577770 *end;

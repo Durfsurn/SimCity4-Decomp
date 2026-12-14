@@ -19,7 +19,7 @@ struct G234N_0046C4B0 {
 	}
 };
 struct G234_0046C4B0 {
-	char p0[0x48]; G234N_0046C4B0* tree; char p1[0x54 - 0x4c]; G234M_0046C4B0 map;
+	char pad_u1[0x48]; G234N_0046C4B0* tree; char pad_0x4c[0x54 - 0x4c]; G234M_0046C4B0 map;
 	int Do(int x, int y);
 };
 #pragma code_seg(".text$0046C4B0")

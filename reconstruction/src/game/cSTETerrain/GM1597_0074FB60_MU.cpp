@@ -110,8 +110,8 @@ struct cSTETerrain_00ab3d18_VT_0074FB60 {        // vtable 00ab3d18, 98 slots (O
 };
 // ---- end generated types ----
 struct R74FB60_0074FB60 { virtual void a(); virtual void b(); virtual void Release(); };
-struct El74FB60_0074FB60 { int a, b; R74FB60_0074FB60 *p; char pad[0x4c - 12]; };
-struct Nd74FB60_0074FB60 { int c; Nd74FB60_0074FB60 *parent; Nd74FB60_0074FB60 *left; Nd74FB60_0074FB60 *right; char pad[0x2c - 0x10]; El74FB60_0074FB60 *vb; El74FB60_0074FB60 *ve; };
+struct El74FB60_0074FB60 { int a, b; R74FB60_0074FB60 *p; char pad_0xc[0x4c - 12]; };
+struct Nd74FB60_0074FB60 { int c; Nd74FB60_0074FB60 *parent; Nd74FB60_0074FB60 *left; Nd74FB60_0074FB60 *right; char pad_0x10[0x2c - 0x10]; El74FB60_0074FB60 *vb; El74FB60_0074FB60 *ve; };
 struct Mp74FB60_0074FB60 { Nd74FB60_0074FB60 *head; unsigned size; long Erase_74F800(Nd74FB60_0074FB60 *n); };
 extern Mp74FB60_0074FB60 g74FB60_0074FB60;
 inline Nd74FB60_0074FB60 *Next74FB60_0074FB60(Nd74FB60_0074FB60 *x)

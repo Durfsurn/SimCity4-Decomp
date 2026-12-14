@@ -1,9 +1,9 @@
-struct R94_004EA270 { virtual void v0_004EA270(); virtual void v1_004EA270(); virtual void v2_004EA270(); virtual void v3(); virtual void v4(); virtual void v5_004EA270();
+struct R94_004EA270 { virtual void v0_004EA270(); virtual void v1_004EA270(); virtual void v2_004EA270(); virtual void v3(); virtual void v4(); virtual void vfn_0x14();
     virtual void *q();
 };
 struct L94_004EA270 { virtual void v0_004EA270(); virtual void v1_004EA270(); virtual void v2_004EA270(); virtual void v3(); virtual void v4();
     virtual bool rm(R94_004EA270 *r); };
-struct T94_004EA270 { char pad[0x118]; L94_004EA270 *list; int cnt; void h8bf0(R94_004EA270 *, int); void ha080(R94_004EA270 *, int); };
+struct T94_004EA270 { char pad_0xad[0x118]; L94_004EA270 *list; int cnt; void h8bf0(R94_004EA270 *, int); void ha080(R94_004EA270 *, int); };
 char __cdecl FUN_005fd390_004EA270(void *p, unsigned id, char *out);
 char __cdecl FUN_005fd480_004EA270(void *o, unsigned id, int *out);
 #pragma code_seg(".text$004EA270")

@@ -1,5 +1,5 @@
 //@@block 0065ED00
-struct N432 { char pad0[4]; N432 *parent, *left, *right; char val[1]; };
+struct N432 { char pad_0xad0[4]; N432 *parent, *left, *right; char val[1]; };
 struct T432 { N432 *hdr; };
 struct O432 { void f(void *out, void *val); };
 #pragma code_seg(".text$0065ED00")

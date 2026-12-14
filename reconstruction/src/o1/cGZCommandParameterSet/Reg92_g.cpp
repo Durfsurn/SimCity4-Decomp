@@ -69,7 +69,7 @@ int cMapAF83::NextKey(unsigned k)
 
 struct cMapBF83
 {
-	char pad[0x24];
+	char pad_0xad[0x24];
 	TreeF83 t;      // +0x24
 	bool GetStrs(unsigned k, cIGZString *a, cIGZString *b);   // 0x0092A1F6
 };

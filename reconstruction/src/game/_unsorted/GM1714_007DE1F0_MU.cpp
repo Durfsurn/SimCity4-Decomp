@@ -5,7 +5,7 @@
 #include <ctype.h>
 struct Ent7_007DE1F0_007DE1F0 { int k; std::string a; std::string b; int d; };
 struct Own7_007DE1F0_007DE1F0 {
-    char pad[0xc]; std::vector<Ent7_007DE1F0_007DE1F0> v;
+    char pad_0xad[0xc]; std::vector<Ent7_007DE1F0_007DE1F0> v;
     int Find(const char *name);
 };
 #pragma code_seg(".text$007DE1F0")

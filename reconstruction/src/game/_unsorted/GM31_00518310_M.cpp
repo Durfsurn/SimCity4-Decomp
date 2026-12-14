@@ -1,5 +1,5 @@
 struct G31Obj { char pad[0xa8]; float f; };
-struct G31P { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(int); };
+struct G31P { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(int); };
 struct G31Y { int pad[4]; G31Obj *o; float F518310(); void F82ABE0(); };
 extern const float DAT_00a81054;
 #pragma code_seg(".text$00518310")

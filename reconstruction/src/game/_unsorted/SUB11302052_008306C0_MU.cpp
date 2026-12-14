@@ -9,9 +9,9 @@ struct cObj830690_008306C0 {
     virtual int QueryInterface(unsigned iid, void **out);
     int mRefCount;
     cIGZUnknown *m8;
-    char p0c[0x18];
+    char pad_0xc[0x18];
     cIGZUnknown *m24;
-    char p28[0x88];
+    char pad_0x28[0x88];
     cOwned_008306C0 *mB0;
     int Release();
     __forceinline ~cObj830690_008306C0()

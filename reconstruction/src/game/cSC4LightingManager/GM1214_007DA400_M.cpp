@@ -464,15 +464,15 @@ struct gm1214_B1 { virtual void b0(); };
 struct gm1214_ARef { int *p; __forceinline ~gm1214_ARef() { if (p) { VC0(p,2); } } };
 struct gm1214_C7DA400 : gm1214_B0, gm1214_B1
 {
-    char pad08[8];
+    char pad_0xad08[8];
     gm1214_ARef r10;
     gm1214_ARef r14;
     gm1214_ARef r18;
-    char pad1c[0xc];
+    char pad_0xad1c[0xc];
     std::vector<int> v28;
     std::vector<int> v34;
     std::vector<int> v40;
-    char pad4c[0x18c - 0x4c];
+    char pad_0x4c[0x18c - 0x4c];
     std::vector<int> v18c;
     std::vector<int> v198;
     ~gm1214_C7DA400();

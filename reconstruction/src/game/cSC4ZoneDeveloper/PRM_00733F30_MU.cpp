@@ -7,11 +7,11 @@ struct G110I_00733F30_00733F30 {
     virtual bool S34(int a);
 };
 struct G110_00733F30_00733F30 {
-    char pad[0x40];
+    char pad_0xad[0x40];
     G110I_00733F30_00733F30 *f40;
-    char pad2[0x99 - 0x44];
+    char pad_0x44[0x99 - 0x44];
     char f99;
-    char pad3[0xa0 - 0x9a];
+    char pad_0x9a[0xa0 - 0x9a];
     unsigned fa0;
     int pada;
     int fa8;

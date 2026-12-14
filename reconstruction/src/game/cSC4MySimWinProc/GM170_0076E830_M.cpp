@@ -10,7 +10,7 @@ struct G170U_Obj_0076E830 {
   void Fn7766a0();
 };
 struct G170U_H_0076E830 {
-  char pad[0x10]; G170U_S0_0076E830 *s0; char p2[0x30 - 0x14]; G170U_Obj_0076E830 *obj;
+  char pad_0xad[0x10]; G170U_S0_0076E830 *s0; char pad_0x14[0x30 - 0x14]; G170U_Obj_0076E830 *obj;
   void F0076E830(int a);
 };
 #pragma code_seg(".text$0076E830")

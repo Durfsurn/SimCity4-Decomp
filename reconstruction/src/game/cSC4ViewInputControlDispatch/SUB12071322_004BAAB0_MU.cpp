@@ -1,16 +1,16 @@
 extern char PTR_FUN_00a9023c_004BAAB0;
 extern char PTR_FUN_00a90224_004BAAB0;
 struct cIGZUnknown { virtual int QueryInterface(unsigned, void**); virtual int AddRef(); virtual int Release(); };
-struct cIView_004BAAB0 { virtual void s0_004BAAB0(); virtual void s1(); virtual void s2(); virtual void s3_004BAAB0(); virtual void s4_004BAAB0(); virtual void s5_004BAAB0(); virtual void s6_004BAAB0(); virtual void s7_004BAAB0();
-    virtual void s8_004BAAB0(); virtual void s9_004BAAB0(); virtual void s10_004BAAB0(); virtual void s11_004BAAB0(); virtual void s12_004BAAB0(); virtual void s13_004BAAB0(); virtual void s14_004BAAB0(); virtual void s15_004BAAB0();
+struct cIView_004BAAB0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c();
+    virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c();
     virtual void SetRotation(int r); };
-struct cIApp_004BAAB0 { virtual void s0_004BAAB0(); virtual void s1(); virtual void s2(); virtual void s3_004BAAB0(); virtual void s4_004BAAB0(); virtual void s5_004BAAB0(); virtual void s6_004BAAB0(); virtual void s7_004BAAB0();
-    virtual void s8_004BAAB0(); virtual void s9_004BAAB0(); virtual void s10_004BAAB0(); virtual void s11_004BAAB0(); virtual void s12_004BAAB0(); virtual void s13_004BAAB0(); virtual void s14_004BAAB0(); virtual void s15_004BAAB0();
-    virtual void s16_004BAAB0(); virtual void s17_004BAAB0(); virtual void s18_004BAAB0(); virtual void s19_004BAAB0(); virtual void s20_004BAAB0(); virtual void s21_004BAAB0(); virtual void s22_004BAAB0(); virtual void s23_004BAAB0();
-    virtual void s24_004BAAB0(); virtual void s25_004BAAB0(); virtual void s26_004BAAB0(); virtual void s27_004BAAB0(); virtual void s28_004BAAB0(); virtual void s29_004BAAB0(); virtual void s30_004BAAB0(); virtual void s31_004BAAB0();
-    virtual void s32_004BAAB0(); virtual void s33_004BAAB0(); virtual void s34_004BAAB0(); virtual void s35_004BAAB0(); virtual void s36_004BAAB0(); virtual void s37_004BAAB0(); virtual void s38_004BAAB0();
+struct cIApp_004BAAB0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c();
+    virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c();
+    virtual void vfn_0x40(); virtual void vfn_0x44(); virtual void vfn_0x48(); virtual void vfn_0x4c(); virtual void vfn_0x50(); virtual void vfn_0x54(); virtual void vfn_0x58(); virtual void vfn_0x5c();
+    virtual void vfn_0x60(); virtual void vfn_0x64(); virtual void vfn_0x68(); virtual void vfn_0x6c(); virtual void vfn_0x70(); virtual void vfn_0x74(); virtual void vfn_0x78(); virtual void vfn_0x7c();
+    virtual void vfn_0x80(); virtual void vfn_0x84(); virtual void vfn_0x88(); virtual void vfn_0x8c(); virtual void vfn_0x90(); virtual void vfn_0x94(); virtual void vfn_0x98();
     virtual cIView_004BAAB0* GetView(); };
-struct cIMsgServer_004BAAB0 { virtual void s0_004BAAB0(); virtual void s1(); virtual void s2(); virtual void s3_004BAAB0(); virtual void s4_004BAAB0();
+struct cIMsgServer_004BAAB0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10();
     virtual bool AddNotification(void* target, unsigned id); };
 extern cIApp_004BAAB0* DAT_00b43cec_004BAAB0;
 extern cIMsgServer_004BAAB0* DAT_00b43ccc_004BAAB0;
@@ -23,9 +23,9 @@ struct cCursorObj_004BAAB0 {
     cCursorObj_004BAAB0() { Base5ea080_004BAAB0(); *(void**)this = &PTR_FUN_00a9023c_004BAAB0; ((void**)this)[1] = &PTR_FUN_00a90224_004BAAB0; }
 };
 struct cSC4ViewInputControlCityScroll_004BAAB0 {
-    void* vt; char initialized; char p5[7]; unsigned mc; unsigned m10; char p14[0x28 - 0x14];
-    char target[4]; int rotation; char p30[0x40 - 0x30]; cPair5_004BAAB0 m40; char p48[0x58 - 0x48]; unsigned m58;
-    char p5c[0x74 - 0x5c]; char m74; char p75[3]; cIGZUnknown* m78;
+    void* vt; char initialized; char pad_u1[7]; unsigned mc; unsigned m10; char pad_0x14[0x28 - 0x14];
+    char target[4]; int rotation; char pad_0x30[0x40 - 0x30]; cPair5_004BAAB0 m40; char pad_0x48[0x58 - 0x48]; unsigned m58;
+    char pad_0x5c[0x74 - 0x5c]; char m74; char pad_0x75[3]; cIGZUnknown* m78;
     bool M5fb1d0_004BAAB0();
     void M4ba8b0_004BAAB0();
     bool Init();

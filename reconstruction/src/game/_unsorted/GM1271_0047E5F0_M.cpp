@@ -1,6 +1,6 @@
 //@@block 0047E5F0
 struct G1271_A47E { G1271_A47E() {} };
-struct G1271_S47E { char pad[12]; void Init_004089B0(G1271_S47E *p, unsigned a, unsigned b, const G1271_A47E &r); };
+struct G1271_S47E { char pad_0xad[12]; void Init_004089B0(G1271_S47E *p, unsigned a, unsigned b, const G1271_A47E &r); };
 struct G1271_W47E { void *vt; };
 struct G1271_I47E : G1271_W47E, G1271_S47E { int f10; int f14; int f18; };
 struct G1271_O47E { int a, b, c, d; G1271_I47E in;

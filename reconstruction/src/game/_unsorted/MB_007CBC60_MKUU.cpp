@@ -1,5 +1,5 @@
 struct G128C_007CBC60_007CBC60_007CBC60 {
-  char pad[0x50]; float vx, vy, vz;
+  char pad_0xad[0x50]; float vx, vy, vz;
   bool Set(const float *v);
 };
 inline bool G128NaN_007CBC60_007CBC60_007CBC60(float f)

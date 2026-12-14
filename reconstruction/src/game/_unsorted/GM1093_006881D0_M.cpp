@@ -171,11 +171,11 @@ void __cdecl Line_66DF60(int x, int y, void *p, unsigned id, Str *s, int f);
 extern char VT_00A80810;
 struct S_006881D0 {
 	V64 V4 virtual void SetFlag(unsigned f, int v);
-	char pad[0xdc - 4];
+	char pad_0x4[0xdc - 4];
 	M m;
-	char pad2[0xf0 - 0xe0];
+	char pad_0xe0[0xf0 - 0xe0];
 	int mf0;
-	char pad3[8];
+	char pad_0xad3[8];
 	int mfc;
 	char InitFlag();
 	char InitBase();

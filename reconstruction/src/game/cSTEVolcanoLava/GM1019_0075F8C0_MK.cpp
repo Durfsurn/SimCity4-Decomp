@@ -21,8 +21,8 @@ struct ATM_G { V4 V1 virtual char Reg(void* p, int f); };
 ATM_G* FUN_00602600();
 extern Disp_G* DAT_00b43dd0;
 struct Lava_G {
-    char pad0[0xc]; int mc; char m10; char m11; char m12; char m13; Ter_G* ter; int m18; float m1c; char pad20[0x2c];
-    R4_G r4c; R4_G r5c; char pad6c[0x24]; int m90;
+    char pad_0xad0[0xc]; int mc; char m10; char m11; char m12; char m13; Ter_G* ter; int m18; float m1c; char pad_0xad20[0x2c];
+    R4_G r4c; R4_G r5c; char pad_0xad6c[0x24]; int m90;
     void F75f3d0(int x, int y);
     void F(float x, float y, float r, char f);
 };

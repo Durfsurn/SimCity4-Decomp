@@ -1,6 +1,6 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
 struct G126A_00867500_00867500 { int w[0x26]; };
-struct G126O_00867500_00867500 { char p0[8]; short s8; char p1[0x12]; char b1c; char p2[0x0f]; char b2c; char p3[0x6b]; };
+struct G126O_00867500_00867500 { char pad_u1[8]; short s8; char pad_u2[0x12]; char b1c; char pad_u3[0x0f]; char b2c; char pad_u4[0x6b]; };
 struct G126B_00867500_00867500 { int w[0x34]; };
 extern int DAT_00b508dc_00867500;
 extern int DAT_00b508e0_00867500;

@@ -23,7 +23,7 @@ struct G199G_005058A0_005058A0 {
 };
 extern G199G_005058A0_005058A0 *DAT_00b43cec_005058A0;
 struct G199A_005058A0_005058A0 {
-  char pad[0xc]; G199T_005058A0_005058A0 f0c;
+  char pad_0xad[0xc]; G199T_005058A0_005058A0 f0c;
   int GetAnimOffsetByName(int name);
 };
 #pragma code_seg(".text$005058A0")

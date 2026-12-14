@@ -16,19 +16,19 @@ struct Q5B_Ob_005BFD70 { W1 W1 virtual char f2(); };
 struct Q5B_C_005BFD70 { Q5B_Msg_005BFD70 *FUN_009134d6(); };
 void *FUN_009133da_005BFD70(int);
 extern Q5B_Mgr_005BFD70 *DAT_00b43ccc_005BFD70_005BFD70;
-struct Q5B_E_005BFD70 { char p[0x38]; Q5B_Ob_005BFD70 *ob; char q[4]; unsigned fl; bool Skip() const { return (fl >> 2) & 1; } };
+struct Q5B_E_005BFD70 { char pad_u1[0x38]; Q5B_Ob_005BFD70 *ob; char q[4]; unsigned fl; bool Skip() const { return (fl >> 2) & 1; } };
 struct Q5B_005BFD70 {
     virtual void q0_005BFD70(); virtual void q1_005BFD70(); virtual void q2_005BFD70(); virtual void q3_005BFD70();
     virtual void f4(int);
-    char p0[0x1c];
+    char pad_u2[0x1c];
     int i20;
     char b24;
     char b25;
-    char p1[2];
+    char pad_u3[2];
     unsigned f28;
     int i2c;
     int i30;
-    char p2[0x114 - 0x34];
+    char pad_0x34[0x114 - 0x34];
     Q5B_E_005BFD70 *begin;
     Q5B_E_005BFD70 *end;
     bool Bit(int n) const { return (f28 >> n) & 1; }

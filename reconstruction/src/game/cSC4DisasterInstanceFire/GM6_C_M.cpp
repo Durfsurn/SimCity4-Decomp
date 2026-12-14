@@ -2,7 +2,7 @@
 struct g6Occ { virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4(); virtual void *GetOccupant(); };
 struct g6FNode { g6FNode *next, *prev; g6Occ *fire; };
 struct cDisasterFire6 {
-	char pad[0xe0];
+	char pad_0xad[0xe0];
 	g6FNode *list;      // sentinel node
 	g6Occ *LookupFireFromTarget(void *target);
 };
@@ -25,7 +25,7 @@ struct g6Sub { virtual void s0(); virtual void s1(); virtual void s2(); virtual 
 	virtual void s6(); virtual void s7(); virtual void s8(); virtual void s9(); virtual void s10();
 	virtual g6Win *GetWin(); };
 struct cWinMapView6 {
-	char pad[8];
+	char pad_0xad[8];
 	g6Sub sub;
 	void ShowSmallWindow();
 };

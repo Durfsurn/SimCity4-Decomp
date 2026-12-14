@@ -6,7 +6,7 @@
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
 #define F(T,o) (*(T*)((char*)this+(o)))
-struct WcMat { char a, b; char pad[2]; float m[9]; float t[3]; float s; };
+struct WcMat { char a, b; char pad_0xad[2]; float m[9]; float t[3]; float s; };
 struct WcEffect { V1 V1 V1 virtual void Stop(int); V1 virtual char IsDone(); V1 V1 virtual void Update(WcMat*); };
 struct WcTween { float cur; float rate; float a; float b; float GetCurrent(); };
 struct Watercraft {

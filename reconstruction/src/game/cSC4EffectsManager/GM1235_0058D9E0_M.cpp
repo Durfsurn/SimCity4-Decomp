@@ -2,8 +2,8 @@
 struct G308_Ch { virtual bool QI(unsigned id, void **out); };
 struct G308_P { virtual bool QI(unsigned id, void **out); virtual void AddRef(); };
 struct G308_B1 { int x; };
-struct G308_B2 { char p[0x8c]; };
-struct G308_B3 { char p[0xd98 - 0x94]; G308_Ch *child; };
+struct G308_B2 { char pad_u1[0x8c]; };
+struct G308_B3 { char pad_0x94[0xd98 - 0x94]; G308_Ch *child; };
 struct G308_C : G308_P, G308_B1, G308_B2, G308_B3 {
     bool QI(unsigned id, void **out);
 };

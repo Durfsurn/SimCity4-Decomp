@@ -71,12 +71,12 @@ virtual void d67();
 virtual void Notify(int a, int b, G195R_006B96E0 *r, int c);
 };
 struct G195E_006B96E0 {
-    char pad[0xc]; G195R_006B96E0 *rc;
+    char pad_0xad[0xc]; G195R_006B96E0 *rc;
     bool Q_006BAE30();
     void R_006BB830();
 };
 struct G195Z_006B96E0 {
-    char pad[0x24];
+    char pad_0xad[0x24];
     G195Disp_006B96E0 *disp;
     void Fill_006B9360(G195E_006B96E0 *e, G195R_006B96E0 *r, G195R_006B96E0 *b, int c, int d);
     void Add_006B9600(G195E_006B96E0 *e, int f);

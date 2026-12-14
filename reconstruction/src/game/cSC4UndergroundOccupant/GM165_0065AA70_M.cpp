@@ -1,8 +1,8 @@
 extern const float DAT_00b0cfd8;
 struct G165_0065AA70 {
-    char pad0[0xfc];
+    char pad_0xad0[0xfc];
     unsigned mode;
-    char pad2[0x25c-0x100];
+    char pad_0x100[0x25c-0x100];
     float ceil;
     void GetCeiling(float *out, char *flag, int idx);
 };

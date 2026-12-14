@@ -77,7 +77,7 @@ struct G223O_00518950_00518950 {
 struct G223Sub_00518950_00518950 { void Add_00517B70(G223O_00518950_00518950 *o); };
 typedef std::hash_map<unsigned long, std::list<G223O_00518950_00518950*> > M223_00518950;
 struct G223_00518950_00518950 {
-    char pad[0x1c]; G223Sub_00518950_00518950 sub; char pad2[0x58 - 0x1c - 1]; M223_00518950 m;
+    char pad_0xad[0x1c]; G223Sub_00518950_00518950 sub; char pad_0xad2[0x58 - 0x1c - 1]; M223_00518950 m;
     void F();
 };
 #pragma code_seg(".text$00518950")

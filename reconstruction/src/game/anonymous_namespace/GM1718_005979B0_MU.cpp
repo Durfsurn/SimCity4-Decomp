@@ -3,8 +3,8 @@ struct A9Arg_005979B0 { int d[5]; };
 typedef std::vector<A9Arg_005979B0> A9Vec_005979B0;
 struct V3f_005979B0 { float x, y, z; };
 struct Eff_005979B0 {
-    char p0[0xf0]; unsigned flags;
-    char pf4[0x264 - 0xf4]; float f264, f268, f26c, f270, f274, f278, f27c, f280, f284;
+    char pad_u1[0xf0]; unsigned flags;
+    char pad_0xf4[0x264 - 0xf4]; float f264, f268, f26c, f270, f274, f278, f27c, f280, f284;
 };
 extern std::vector<unsigned long> g_b22d2c_005979B0;
 bool __cdecl FindSwitch_005979B0(std::vector<unsigned long> *out, A9Vec_005979B0 *args, const char *name, int n);

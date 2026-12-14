@@ -3,7 +3,7 @@ struct G85B_006BF5C0 { virtual void d0(); virtual void d1(); virtual void d2(); 
 struct G85A_006BF5C0 { virtual void e0(); virtual void e1(); virtual void e2(); virtual void e3(); virtual void e4(); virtual void e5(); virtual void e6(); virtual void e7(); virtual void e8(); virtual void e9(); virtual void e10(); virtual void e11(); virtual void e12(); virtual void e13(); virtual void e14(); virtual void e15(); virtual void e16(); virtual void e17(); virtual void e18(); virtual void e19(); virtual void e20(); virtual void e21(); virtual void e22(); virtual void e23(); virtual void e24(); virtual void e25(); virtual void e26(); virtual void e27(); virtual void e28(); virtual void e29(); virtual void e30(); virtual void e31(); virtual void e32(); virtual void e33(); virtual void e34(); virtual void e35(); virtual G85B_006BF5C0 *B(); };
 extern G85A_006BF5C0 *DAT_00b43d68;
 struct G85_006BF5C0 {
-	char pad[0x24]; float f24, f28, f2c;
+	char pad_0xad[0x24]; float f24, f28, f2c;
 	void M(float a);
 };
 #pragma code_seg(".text$006BF5C0")

@@ -1,4 +1,4 @@
-struct G42D { char pad[0x30]; int v; bool F(unsigned char *a, unsigned char *b2, unsigned char *c, unsigned char *d); };
+struct G42D { char pad_0xad[0x30]; int v; bool F(unsigned char *a, unsigned char *b2, unsigned char *c, unsigned char *d); };
 #pragma code_seg(".text$00826680")
 bool G42D::F(unsigned char *a, unsigned char *b2, unsigned char *c, unsigned char *d)
 {

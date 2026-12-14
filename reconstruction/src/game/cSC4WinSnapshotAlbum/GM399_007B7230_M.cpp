@@ -6,7 +6,7 @@ struct Str_7B7230_007B7230 { void *vt; char *b, *e, *c; int z; };
 extern char DAT_00ab9bf0[];
 int __cdecl FUN_0090f574(Str_7B7230_007B7230 *s, const char *fmt, ...);
 struct Ob_7B7230_007B7230 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void V4(Str_7B7230_007B7230 *); };
-struct T_7B7230_007B7230 { char p0[0x2c]; Ob_7B7230_007B7230 *o; void F(unsigned a, unsigned b); };
+struct T_7B7230_007B7230 { char pad_u1[0x2c]; Ob_7B7230_007B7230 *o; void F(unsigned a, unsigned b); };
 #pragma code_seg(".text$007B7230")
 void T_7B7230_007B7230::F(unsigned a, unsigned b)
 {

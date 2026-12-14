@@ -181,7 +181,7 @@ struct List_004E6A70 {
     }
 };
 struct Layer_004E6A70 {
-    char p0[0x214];
+    char pad_u1[0x214];
     List_004E6A70 a, b, c;
     void RemoveAll();
 };

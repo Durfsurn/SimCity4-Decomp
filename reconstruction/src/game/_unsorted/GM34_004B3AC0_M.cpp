@@ -14,7 +14,7 @@ void *__cdecl New90cf54(u32);
 struct G73DD20 { Node7 *h; G73DD20 *C(int); };
 struct H7DDE60 { char p[0xc]; char *arr; void S(int i, char v); };
 void F816cc0();
-struct J816D90 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void V3(int); void D(); };
+struct J816D90 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void vfn_0xc(int); void D(); };
 #pragma code_seg(".text$004B3AC0")
 u32 A4B3AC0::G(int a, int b) { return tab[(b << sh) + a]; }
 #pragma code_seg()

@@ -17,15 +17,15 @@ struct cSC4NetworkLotConfiguration499_00499E00 : cIGZUnknown499_00499E00 {
     virtual unsigned AddRef();
     virtual unsigned Release();
     virtual bool Init();
-    char pad[0x68];
+    char pad_0xad[0x68];
 };
 struct Mgr499_00499E00 { V16 V16 V4 V4 V1 V1 virtual cIGZUnknown499_00499E00* Get42(); };
 struct NetMgr499_00499E00 { V4 V1 virtual cIGZUnknown499_00499E00* Make(int, int); };
 extern Mgr499_00499E00* DAT_00b43cec_00499E00;
 NetMgr499_00499E00* FUN_00602680_00499E00();
-struct LotEdA499_00499E00 { virtual void a0_00499E00(); char pad[0xd4]; };
-struct LotEdB499_00499E00 { virtual void b0_00499E00(); char pad[0x4c]; };
-struct LotEdC499_00499E00 { virtual void c0_00499E00(); char pad[0xbc]; };
+struct LotEdA499_00499E00 { virtual void a0_00499E00(); char pad_0xad[0xd4]; };
+struct LotEdB499_00499E00 { virtual void b0_00499E00(); char pad_0xad[0x4c]; };
+struct LotEdC499_00499E00 { virtual void c0_00499E00(); char pad_0xad[0xbc]; };
 struct cSC4WinLotConfigurationEditor499_00499E00 : LotEdA499_00499E00, LotEdB499_00499E00, LotEdC499_00499E00 {
     cSC4WinLotConfigurationEditor499_00499E00();
 };

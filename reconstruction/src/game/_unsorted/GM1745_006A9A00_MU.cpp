@@ -4,7 +4,7 @@ struct T405k_006A9A00 {
     virtual const float *Rate();
     void G(); // 0x6A9980
 };
-struct C6A_006A9A00 { char pad[0x38]; __int64 t; __int64 out; char p2[0x5c-0x48]; bool fixed; char p3[3]; T405k_006A9A00 *src;
+struct C6A_006A9A00 { char pad_0xad[0x38]; __int64 t; __int64 out; char pad_0x48[0x5c-0x48]; bool fixed; char pad_u1[3]; T405k_006A9A00 *src;
   void Set(__int64 v); };
 #pragma code_seg(".text$006A9A00")
 void C6A_006A9A00::Set(__int64 v)

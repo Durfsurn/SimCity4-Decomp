@@ -3,7 +3,7 @@ struct G172M_0050EB20 : virtual G172VB_0050EB20 { virtual void f0(); };
 struct G172PH_0050EB20 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual void a5(); virtual G172PH_0050EB20* Holder(); };
 bool FUN_005fd5b0(G172PH_0050EB20* h, unsigned id, void* key);
 struct G172A_0050EB20 {
-    char p[4]; G172PH_0050EB20 ph;
+    char pad_u1[4]; G172PH_0050EB20 ph;
     G172M_0050EB20* Add(void* key);
     bool F(int which, G172M_0050EB20** out);
 };

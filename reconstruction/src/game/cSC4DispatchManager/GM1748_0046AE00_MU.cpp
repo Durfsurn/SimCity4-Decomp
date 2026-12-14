@@ -7,7 +7,7 @@ struct G1748P_46AE00_0046AE00 {
     ~G1748P_46AE00_0046AE00() { if (p) p->Release(); }
 };
 struct G1748C_46AE00_0046AE00 {
-    char pad[0x40];
+    char pad_0xad[0x40];
     std::vector<G1748P_46AE00_0046AE00> v;
     void Push(G1748R_46AE00_0046AE00 *s);
 };

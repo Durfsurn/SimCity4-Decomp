@@ -34,10 +34,10 @@ template <class T> struct ARef_00429080_00425BD0 {
 };
 struct NameSrc_00425BD0 { V4 V4 virtual const IStr_00425BD0 *Name(); };
 struct MySim_00425BD0 {
-  char p0[8]; NameSrc_00425BD0 names; char pc[0xb4]; int state; void *home; char pc8[0x18]; void *job; char pe4[0x28];
-  long wealth; unsigned short generation; unsigned char zodiac; unsigned char isMale; char p114[0x14];
-  unsigned char age; char p129[0x2f]; unsigned char retired; char p159[3]; unsigned lastDisaster; int m160;
-  int top; char p168[0x88]; Lua_00425BD0 *L;
+  char pad_u1[8]; NameSrc_00425BD0 names; char pad_u2[0xb4]; int state; void *home; char pad_0xc8[0x18]; void *job; char pad_0xe4[0x28];
+  long wealth; unsigned short generation; unsigned char zodiac; unsigned char isMale; char pad_0x114[0x14];
+  unsigned char age; char pad_0x129[0x2f]; unsigned char retired; char pad_0x159[3]; unsigned lastDisaster; int m160;
+  int top; char pad_0x168[0x88]; Lua_00425BD0 *L;
   void UpdateQuickVariables();
   void FUN_00427770_00425BD0(int a, int b, int c, int d, int e);
 };

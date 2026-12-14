@@ -1,11 +1,11 @@
 #include <vector>
 struct Fmt881_00794ED0 { int a; int b; __forceinline Fmt881_00794ED0(int x, int y) { a = x; b = y; } __forceinline Fmt881_00794ED0(const Fmt881_00794ED0& o) { a = o.a; b = o.b; } };
-struct Bmp881_00794ED0 { virtual void v0_00794ED0(); virtual void v1_00794ED0(); virtual void Release(); virtual bool Init(int w, int h, Fmt881_00794ED0 f); };
-struct GS881_00794ED0 { virtual void v0_00794ED0(); virtual void v1_00794ED0(); virtual void v2_00794ED0(); virtual bool Create(Bmp881_00794ED0** out); };
+struct Bmp881_00794ED0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); virtual bool Init(int w, int h, Fmt881_00794ED0 f); };
+struct GS881_00794ED0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual bool Create(Bmp881_00794ED0** out); };
 GS881_00794ED0* RZGS881_00794ED0();
 struct R881_00794ED0 { int l, t, r, bo; int W() const { return r - l; } int H() const { return bo - t; } };
 struct Rec881_00794ED0 {
-  char p0[0x170]; unsigned m170; unsigned m174; char p1[0x1d0 - 0x178];
+  char pad_u1[0x170]; unsigned m170; unsigned m174; char pad_0x178[0x1d0 - 0x178];
   unsigned m1d0; R881_00794ED0 rc; std::vector<Bmp881_00794ED0*> bm;
   char DestroyInternalBitmaps_00794ED0();
   char CreateInternalBitmaps();

@@ -5,7 +5,7 @@ struct G146V_00724F70_00724F70 {
     void Ovf(void **pos, void **val, char *tag, int n, int f);
 };
 struct G146T_00724F70_00724F70 {
-    char pad0[0x301c]; G146V_00724F70_00724F70 v; char *s0, *s1; int z;
+    char pad_0xad0[0x301c]; G146V_00724F70_00724F70 v; char *s0, *s1; int z;
     G146T_00724F70_00724F70 *Init();
 };
 #pragma code_seg(".text$00724F70")

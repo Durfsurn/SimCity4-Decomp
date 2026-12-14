@@ -3,7 +3,7 @@ struct G91Z_0064F570_0064F570 { virtual void p0_0064F570(); virtual void p1(); v
 extern G91Z_0064F570_0064F570 *DAT_00b43d14_0064F570;
 struct G91Pt_0064F570_0064F570 { unsigned x, y; };
 struct G91_0064F570_0064F570 {
-    char pad[0x118]; std::vector<G91Pt_0064F570_0064F570> v;
+    char pad_0xad[0x118]; std::vector<G91Pt_0064F570_0064F570> v;
     void Base_0062BF60_0064F570(int r, void *s);
     void Fail(int r, void *s);
 };

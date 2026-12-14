@@ -1,5 +1,5 @@
 struct I_0066ED80 { void Init(I_0066ED80 *src, int a, int b, int *loc); };
-struct Str_0066ED80 { unsigned vt; I_0066ED80 impl[1]; char pad[8]; unsigned z; };
+struct Str_0066ED80 { unsigned vt; I_0066ED80 impl[1]; char pad_0xad[8]; unsigned z; };
 struct V_0066ED80 { void Copy(V_0066ED80 *s); };
 struct C_0066ED80 {
 	unsigned w0, w1, w2, w3;

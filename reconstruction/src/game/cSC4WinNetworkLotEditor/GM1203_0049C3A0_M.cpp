@@ -39,7 +39,7 @@ struct LV_49C3 {
 struct D_49C3 { int p0; LV_49C3 v; int m10; int m14; };
 struct AR_49C3 { LC_49C3* b; };
 struct S_49C3 { V1 V1 V1 virtual int F3(); virtual void F4(int*); V16 V1 virtual int F22(); virtual AR_49C3* F23(); };
-struct T_49C3 { char p[0x190]; S_49C3* src; char p2[0x1ec - 0x194]; D_49C3* dst; void F(); };
+struct T_49C3 { char p[0x190]; S_49C3* src; char pad_0x194[0x1ec - 0x194]; D_49C3* dst; void F(); };
 #pragma code_seg(".text$0049C3A0")
 void T_49C3::F()
 {

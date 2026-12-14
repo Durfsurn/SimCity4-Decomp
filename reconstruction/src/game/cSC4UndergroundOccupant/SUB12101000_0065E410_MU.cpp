@@ -5,7 +5,7 @@ struct Vtx16_0065E410 { int x, y, z; unsigned char c[4]; int u, v; };
 struct C16_0065E410 {
     V10_0065E410(0) V10_0065E410(1) V10_0065E410(2) V10_0065E410(3) V10_0065E410(4) V10_0065E410(5) V10_0065E410(6) V10_0065E410(7) V10_0065E410(8) V10_0065E410(9)
     virtual void Upd_0065E410(int);
-    char p[0x9c - 4]; Vtx16_0065E410 src[4]; char p2[0x1b4 - 0xfc]; std::vector<Vtx16_0065E410> verts;
+    char pad_0x4[0x9c - 4]; Vtx16_0065E410 src[4]; char pad_0xfc[0x1b4 - 0xfc]; std::vector<Vtx16_0065E410> verts;
     void F(bool flag);
 };
 #pragma code_seg(".text$0065E410")

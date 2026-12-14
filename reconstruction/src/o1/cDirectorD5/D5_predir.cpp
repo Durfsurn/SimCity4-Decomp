@@ -110,7 +110,7 @@ extern const char gPrefixD5[];   // 0x00B169DC
 
 struct cSndIniD5
 {
-	char pad[0x54];
+	char pad_0xad[0x54];
 	cRZString prefix;     // +0x54
 	bool LoadResourceSpec(int id, const cRZString *spec);
 };

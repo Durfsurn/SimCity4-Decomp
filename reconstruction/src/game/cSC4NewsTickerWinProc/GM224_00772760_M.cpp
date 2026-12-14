@@ -1,7 +1,7 @@
 struct G224B_N_00772760 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void Reg(void*, unsigned); virtual void Unreg(void*, unsigned); };
 extern G224B_N_00772760 *DAT_00b43ccc;
 struct G224B_S_00772760 {
-    char pad[0xd]; bool on;
+    char pad_0xad[0xd]; bool on;
     void F(bool reg);
 };
 #pragma code_seg(".text$00772760")

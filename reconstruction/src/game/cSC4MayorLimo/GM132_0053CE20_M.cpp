@@ -13,7 +13,7 @@ void __cdecl G132S_Free0090cf63(void *p);
 struct G132S_0053CE20 {
  int pad;
  G132S_Sub_0053CE20 sub;
- char pad2[0x2b8-8];
+ char pad_0x8[0x2b8-8];
  int a; float b; float c;
  void Base0055b9b0();
  bool Init();

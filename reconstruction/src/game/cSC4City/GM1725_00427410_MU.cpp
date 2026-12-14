@@ -3,7 +3,7 @@
 #include <list>
 struct G1725BRec3_00427410 { int a, b, c; };
 struct G1725MySim_00427410 {
-    char pad[0x15c]; G1725BRec3_00427410 *recs; char p2[0x174 - 0x160];
+    char pad_0xad[0x15c]; G1725BRec3_00427410 *recs; char pad_0x160[0x174 - 0x160];
     std::list<int> balloon; std::list<int> balloonEvent;
     int GetCurrentBalloonAdvice(); int GetCurrentBalloonEventAdvice();
 };

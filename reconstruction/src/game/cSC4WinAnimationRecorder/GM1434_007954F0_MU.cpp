@@ -578,7 +578,7 @@ struct G461d_B_007954F0 {
 };
 struct G461d_S_007954F0 { undefined **vt; G461d_B_007954F0 s; int x; };
 struct G461d_I_007954F0 {
-  char pad[0x3c];
+  char pad_0xad[0x3c];
   void FUN_0091cee3(void *);
   unsigned char FUN_0091cbb3(G461d_S_007954F0 *, G461d_S_007954F0 *, G461d_S_007954F0 *);
   char FUN_0091c8d2(G461d_S_007954F0 *, G461d_S_007954F0 *, int *);

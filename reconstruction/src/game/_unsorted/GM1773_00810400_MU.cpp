@@ -3,11 +3,11 @@ extern "C" void FUN_0090cf63_00810400(void *);
 struct Obj_810_00810400 { virtual void v0_00810400(); virtual void v1_00810400(); virtual void Release(); };
 struct Ref_810_00810400 { Obj_810_00810400 *p; ~Ref_810_00810400() { if (p) p->Release(); } };
 struct Vec_810_00810400 { void *s, *f, *e; ~Vec_810_00810400() { if (s) FUN_0090cf63_00810400(s); } };
-struct MA_810_00810400 { char pad[0x18]; ~MA_810_00810400(); };
-struct MB_810_00810400 { char pad[0x28]; ~MB_810_00810400(); };
-struct MC_810_00810400 { char pad[0x70]; ~MC_810_00810400(); };
+struct MA_810_00810400 { char pad_0xad[0x18]; ~MA_810_00810400(); };
+struct MB_810_00810400 { char pad_0xad[0x28]; ~MB_810_00810400(); };
+struct MC_810_00810400 { char pad_0xad[0x70]; ~MC_810_00810400(); };
 struct VB_810_00810400 { virtual void vb0_00810400(); virtual void vb1_00810400(); virtual void vb2_00810400(); virtual void vb3_00810400(); };
-struct B0_810_00810400 { virtual ~B0_810_00810400(); char pad[0xd8 - 4]; };
+struct B0_810_00810400 { virtual ~B0_810_00810400(); char pad_0x4[0xd8 - 4]; };
 struct D_810_00810400 : B0_810_00810400, virtual VB_810_00810400 {
     int fdc;
     MA_810_00810400 me0;

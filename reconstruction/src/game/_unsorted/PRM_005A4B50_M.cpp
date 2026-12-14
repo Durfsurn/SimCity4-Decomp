@@ -9,7 +9,7 @@ struct R_5A4B50 {
 struct D_5A4B50 {
     unsigned a, b;
     unsigned char c, d;
-    char pad[2];
+    char pad_0xad[2];
     int e;
     char v1[12], v2[12], v3[12], v4[12], v5[12];
     int f1, f2, f3, f4;

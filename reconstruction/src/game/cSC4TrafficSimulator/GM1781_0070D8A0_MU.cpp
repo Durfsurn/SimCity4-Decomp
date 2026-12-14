@@ -9,10 +9,10 @@ struct G998_P_0070D8A0 { V4 V4 V4 virtual void Set(unsigned __int64); };
 struct G998_C_0070D8A0 { V16 V4 virtual G998_P_0070D8A0* Get(int); };
 __forceinline unsigned G998_R_0070D8A0(float f) { float t = f + 12582912.0f; return *(unsigned*)&t + 0xb4c00000; }
 struct G998_Y_0070D8A0 {
-    char p0[0x724]; G998_C_0070D8A0* m724; char p1[0x740 - 0x728]; unsigned m740; unsigned m744; unsigned m748; unsigned m74c;
-    char p2[0x758 - 0x750]; unsigned m758; char p3[0x768 - 0x75c]; unsigned m768; unsigned m76c; unsigned m770;
-    char p4[0xb54 - 0x774]; float mb54; float mb58; float mb5c; float mb60; char p5[0xb6c - 0xb64]; float mb6c;
-    char p6[0xb7c - 0xb70]; float mb7c; float mb80; float mb84;
+    char pad_u1[0x724]; G998_C_0070D8A0* m724; char pad_0x728[0x740 - 0x728]; unsigned m740; unsigned m744; unsigned m748; unsigned m74c;
+    char pad_0x750[0x758 - 0x750]; unsigned m758; char pad_0x75c[0x768 - 0x75c]; unsigned m768; unsigned m76c; unsigned m770;
+    char pad_0x774[0xb54 - 0x774]; float mb54; float mb58; float mb5c; float mb60; char pad_0xb64[0xb6c - 0xb64]; float mb6c;
+    char pad_0xb70[0xb7c - 0xb70]; float mb7c; float mb80; float mb84;
     void Update();
 };
 #pragma code_seg(".text$0070D8A0")

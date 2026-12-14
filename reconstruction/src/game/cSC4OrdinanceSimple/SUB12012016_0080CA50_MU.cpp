@@ -2,7 +2,7 @@
 extern "C" double __cdecl fabs(double);
 #pragma intrinsic(fabs)
 struct G78_0080CA50_0080CA50 {
-	char pad[0x70]; __int64 a70; __int64 a78; char pad2[0x92 - 0x80]; bool on; char pad3[5]; __int64 a98;
+	char pad_0xad[0x70]; __int64 a70; __int64 a78; char pad_0x80[0x92 - 0x80]; bool on; char pad_0xad3[5]; __int64 a98;
 	bool SetOn(bool v);
 };
 inline float Abs0080CA50_0080CA50(float x) { return (float)fabs(x); }

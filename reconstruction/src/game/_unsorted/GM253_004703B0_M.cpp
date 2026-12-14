@@ -1,4 +1,4 @@
-struct G253S_004703B0 { int f0; int f4; int f8; char f12; char p13[3]; int f16; };
+struct G253S_004703B0 { int f0; int f4; int f8; char f12; char pad_0x13[3]; int f16; };
 #pragma code_seg(".text$004703B0")
 G253S_004703B0* __cdecl G253F_004703B0(G253S_004703B0* f, G253S_004703B0* l, G253S_004703B0* d)
 {

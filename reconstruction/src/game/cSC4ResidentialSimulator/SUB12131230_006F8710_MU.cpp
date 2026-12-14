@@ -15,8 +15,8 @@ struct Info8710_006F8710 { float a; StationInfo_006F8710 s; Info8710_006F8710() 
 extern int g_b0d440_006F8710;
 struct cSC4ResidentialSimulator_006F8710 {
     V16 V4 virtual void GetRatings_006F8710(Occ8710_006F8710*, float*, Info8710_006F8710*, bool);
-    char p0[0xcc]; Chk8710_006F8710* md0; char p1[8]; float mdc; char p2[8];
-    Curve8710_006F8710 ce8; Curve8710_006F8710 c108; char p3[0x14]; float m13c; char p4[8];
+    char pad_u1[0xcc]; Chk8710_006F8710* md0; char pad_u2[8]; float mdc; char pad_u3[8];
+    Curve8710_006F8710 ce8; Curve8710_006F8710 c108; char pad_u4[0x14]; float m13c; char pad_u5[8];
     Curve8710_006F8710 c148; Curve8710_006F8710 c168;
     bool IsBuildingOnStrike_006F8710(Occ8710_006F8710*);
     void GetOccupantEfficiencyRatings(Occ8710_006F8710*, float*, float*, bool, bool);

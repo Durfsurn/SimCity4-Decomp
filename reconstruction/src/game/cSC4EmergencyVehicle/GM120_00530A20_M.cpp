@@ -1,8 +1,8 @@
 void *__cdecl G120_Alloc_0090CF54(unsigned);
 struct G120_00530A20 {
-    char pad[0xc];
+    char pad_0xad[0xc];
     void **node;
-    char pad2[0x20 - 0x10];
+    char pad_0x10[0x20 - 0x10];
     void **map;
     void Reserve_004321B0(unsigned n, bool b);
     void M(unsigned n);

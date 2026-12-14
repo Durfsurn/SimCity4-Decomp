@@ -9,7 +9,7 @@ struct LM_53c { V4 V1 V1 virtual void* Get(int, int, int); };
 struct Ter_53c { V64 V16 V4 V4 V4 V1 V1 V1 virtual void ToCell(float, float, int*, int*); };
 struct Tr_53c {
     V16 V4 V4 V4 V1 V1 V1 virtual bool F31(int); V16 V4 virtual void F52(int, int, float, int, int, unsigned, int); V4 V1 V1 virtual int F59();
-    char p4[0x1f0]; unsigned char m1f4; char p1f5[0x6f]; float m264; float m268; float m26c;
+    char pad_u1[0x1f0]; unsigned char m1f4; char pad_0x1f5[0x6f]; float m264; float m268; float m26c;
     bool BaseChoose();
     bool ChooseNewDestination();
 };

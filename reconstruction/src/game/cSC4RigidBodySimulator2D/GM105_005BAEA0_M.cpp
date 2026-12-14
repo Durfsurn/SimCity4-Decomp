@@ -1,7 +1,7 @@
-struct G105_Nd_005BAEA0 { G105_Nd_005BAEA0* next; G105_Nd_005BAEA0* prev; char pad[0x7e - 8]; char flag; };
-struct G105_Ob_005BAEA0 { char pad[3]; unsigned char tag; };
+struct G105_Nd_005BAEA0 { G105_Nd_005BAEA0* next; G105_Nd_005BAEA0* prev; char pad_0x8[0x7e - 8]; char flag; };
+struct G105_Ob_005BAEA0 { char pad_0xad[3]; unsigned char tag; };
 struct G105_L_005BAEA0 { G105_Nd_005BAEA0* head; };
-struct G105_A_005BAEA0 { virtual void v0(); virtual void Del(void* p); };
+struct G105_A_005BAEA0 { virtual void vfn_0x0(); virtual void Del(void* p); };
 extern G105_A_005BAEA0* DAT_00b62674[];
 void G105_Free_009f015b(void* p);
 struct G105_S_005BAEA0 {

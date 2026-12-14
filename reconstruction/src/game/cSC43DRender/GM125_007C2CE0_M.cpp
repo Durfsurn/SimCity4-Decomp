@@ -5,13 +5,13 @@ struct G125R_007C2CE0 {
     virtual void A();
     virtual void B();
     virtual void C();
-    char pad0[0x4c - 4 - 0];
+    char pad_0xad0[0x4c - 4 - 0];
     char f4c;
-    char pad1[0x8c - 0x4d];
+    char pad_0x4d[0x8c - 0x4d];
     G125H_007C2CE0 *h;
-    char pad2[0xdc - 0x90];
+    char pad_0x90[0xdc - 0x90];
     int st;
-    char pad3[0x11c - 0xe0];
+    char pad_0xe0[0x11c - 0xe0];
     G125Z_007C2CE0 *z;
     bool F();
 };

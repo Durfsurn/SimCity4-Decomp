@@ -9,16 +9,16 @@
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
 void rzfree_00578BA0(void*);
-struct Info { char p[0x1c]; unsigned flags; };
+struct Info { char pad_u1[0x1c]; unsigned flags; };
 struct Occ_00578BA0 { virtual char QI(unsigned, Occ_00578BA0**); V1 virtual void Release(); V1 V1 V1 virtual int f6(); virtual int f7(); V1 V1 virtual Occ_00578BA0* f10(); virtual Info* f11(); virtual cIGZString* f12(); };
 struct BI_00578BA0 { cRZString name; __int64 val; BI_00578BA0(); };
-struct BIV_00578BA0 { char p[0x10]; void push(const BI_00578BA0&); };
+struct BIV_00578BA0 { char pad_u2[0x10]; void push(const BI_00578BA0&); };
 struct Stat_00578BA0 { int cnt; int pad; __int64 cost; };
 struct G_00578BA0 { V16 V4 V1 V1 virtual char f22(); };
 extern G_00578BA0* DAT_00b43cec_00578BA0;
 extern __int64 DAT_00b0a1c0_00578BA0;
 char GetProp_00578BA0(int, unsigned, __int64*);
-struct DLayer_00578BA0 { char p0[0x50]; int m50; int p54; __int64 m58; Stat_00578BA0 s0, s1, s2, s3; BIV_00578BA0 bv;
+struct DLayer_00578BA0 { char pad_u3[0x50]; int m50; int p54; __int64 m58; Stat_00578BA0 s0, s1, s2, s3; BIV_00578BA0 bv;
   void DoOnOccupantRemoval(Occ_00578BA0*); };
 #pragma code_seg(".text$00578BA0")
 void DLayer_00578BA0::DoOnOccupantRemoval(Occ_00578BA0* po)

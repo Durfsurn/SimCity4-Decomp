@@ -15,7 +15,7 @@ struct InputStream {
 	void *nonRamID;                 // +8
 	unsigned char byteBuf;          // +0xC
 	unsigned char cache[512];       // +0xD
-	unsigned char pad20D[3];
+	unsigned char pad_0xad20d[3];
 	unsigned long cacheRemaining;   // +0x210
 	unsigned long cacheCount;       // +0x214
 	unsigned long cachePos;         // +0x218
@@ -38,7 +38,7 @@ long FixMul_8A1C52(long a, long b);
 struct DirEntry { tsiMemObject *mem; long tag; long checkSum; long offset; long length; };
 struct TableDir { tsiMemObject *mem; long version; unsigned short numTables; short a, b, c; DirEntry **entries; };
 struct sfntLoca { tsiMemObject *mem; long *offsets; long n; short fmt; };
-struct T1Obj2 { char pad[0x30]; short v30; };
+struct T1Obj2 { char pad_0xad[0x30]; short v30; };
 struct MaxpTab { tsiMemObject *mem; long version; unsigned short numGlyphs; };
 struct LocaTab { tsiMemObject *mem; long *offs; long n; };
 struct HeadTab {
@@ -47,43 +47,43 @@ struct HeadTab {
 };
 struct sfntClass {
 	TableDir *dir;                  // +0
-	char pad04[0x18];
+	char pad_0xad04[0x18];
 	unsigned short unitsPerEm;      // +0x1c
 	short pad1e;
 	T1Obj2 *t1;                     // +0x20
-	char pad24[0x3c - 0x24];
+	char pad_0x24[0x3c - 0x24];
 	HeadTab *head;                  // +0x3c
 	MaxpTab *maxp;                  // +0x40
 	LocaTab *loca;                  // +0x44
-	char pad48[0x74 - 0x48];
+	char pad_0x48[0x74 - 0x48];
 	unsigned short platformID;      // +0x74
 	unsigned short specificID;      // +0x76
-	char pad78[0x7c - 0x78];
+	char pad_0x78[0x7c - 0x78];
 	long f7c;
 	short f80, f82;
-	char pad84[0xc8 - 0x84];
+	char pad_0x84[0xc8 - 0x84];
 	tsiMemObject *mem;              // +0xC8
-	char padcc[4];
+	char pad_0xadcc[4];
 	long numGlyphs;                 // +0xD0
 	long fd4;
 };
 struct T2K {
 	unsigned long stamp1;           // +0
 	tsiMemObject *mem;              // +4
-	char pad08[0x10];
+	char pad_0xad08[0x10];
 	long f18, pad1c, f20, f24;
-	char pad28[8];
+	char pad_0xad28[8];
 	long f30, f34, f38, f3c, f40, f44, f48, f4c, f50, f54;
 	long f58, f5c;
 	short f60, f62;
-	char pad64[0x104 - 0x64];
+	char pad_0x64[0x104 - 0x64];
 	long f104;
 	short f108;
-	char pad10a[0x118 - 0x10a];
+	char pad_0x10a[0x118 - 0x10a];
 	long f118, f11c;
-	char pad120[0x168 - 0x120];
+	char pad_0x120[0x168 - 0x120];
 	long f168, f16c;
-	char pad170[0x180 - 0x170];
+	char pad_0x170[0x180 - 0x170];
 	sfntClass *font;                // +0x180
 	long f184;
 	unsigned long stamp2;           // +0x188

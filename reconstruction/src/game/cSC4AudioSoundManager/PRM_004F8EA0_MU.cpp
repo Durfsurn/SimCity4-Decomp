@@ -5,7 +5,7 @@ struct G133V_004F8EA0_004F8EA0 { float x, y, z;
     G133V_004F8EA0_004F8EA0(const G133V_004F8EA0_004F8EA0 &o) : x(o.x), y(o.y), z(o.z) {}
     G133V_004F8EA0_004F8EA0 operator-(const G133V_004F8EA0_004F8EA0 &o) const { return G133V_004F8EA0_004F8EA0(x - o.x, y - o.y, z - o.z); }
 };
-struct G133O_004F8EA0_004F8EA0 { char pad[0x3c]; G133V_004F8EA0_004F8EA0 mn, mx; };
+struct G133O_004F8EA0_004F8EA0 { char pad_0xad[0x3c]; G133V_004F8EA0_004F8EA0 mn, mx; };
 extern G133O_004F8EA0_004F8EA0 *DAT_00b43dd8_004F8EA0;
 struct G133T_004F8EA0_004F8EA0 { void Update(); void G133F_004f8920_004F8EA0(G133V_004F8EA0_004F8EA0 *size, G133V_004F8EA0_004F8EA0 *mn); };
 #pragma code_seg(".text$004F8EA0")

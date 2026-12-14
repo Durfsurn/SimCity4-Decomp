@@ -1,4 +1,4 @@
-struct G99W_Slot_00652E00 { G99W_Slot_00652E00 *next; char pad[0x2d4]; };
+struct G99W_Slot_00652E00 { G99W_Slot_00652E00 *next; char pad_0xad[0x2d4]; };
 struct G99V_Page_00652E00 { int a, b; G99W_Slot_00652E00 *head; int cnt; int d; };
 G99V_Page_00652E00 *__cdecl Get99_0090D8E0(int n);
 struct G99X_00652E00 { static G99V_Page_00652E00 *PoolNewPage(); };

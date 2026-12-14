@@ -5,7 +5,7 @@ struct G112_Vec_004B27E0 {
     G112_Node_004B27E0 *&at(unsigned i) { return b[i]; }
 };
 struct G112_004B27E0 {
-    char pad[0x2c];
+    char pad_0xad[0x2c];
     G112_Vec_004B27E0 bk;
     G112_Node_004B27E0 *Find(unsigned k) {
         G112_Node_004B27E0 *p = bk.at(k % bk.sz());

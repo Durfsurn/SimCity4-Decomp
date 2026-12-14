@@ -1,9 +1,9 @@
-struct G178_N_007183B0 { char pad0[6]; char t6; char pad7[5]; short sC, sE, s10, s12; G178_N_007183B0 *next; };
+struct G178_N_007183B0 { char pad_0xad0[6]; char t6; char pad_0xad7[5]; short sC, sE, s10, s12; G178_N_007183B0 *next; };
 struct G178_R_007183B0 { G178_N_007183B0 **cells; int a, b; };
 struct G178_C_007183B0 {
-	char pad0[0x7c];
+	char pad_0xad0[0x7c];
 	char *m7c;
-	char pad80[0x194 - 0x80];
+	char pad_0x80[0x194 - 0x80];
 	int w;
 	int h;
 	void Pre();

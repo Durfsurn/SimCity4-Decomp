@@ -58,7 +58,7 @@ struct cRZSystemService_004E1C20 : SvA_4E1C20_004E1C20, SvB_4E1C20_004E1C20 {
     cRZSystemService_004E1C20(unsigned id, int prio);
 };
 struct Audio_4E1C20_004E1C20 : IA_4E1C20_004E1C20, IB_4E1C20_004E1C20, IC_4E1C20_004E1C20, cRZSystemService_004E1C20 {
-    std::vector<E4_4E1C20_004E1C20 *> v28; int f34, f38, f3c_004E1C20; char p40[0xd0];
+    std::vector<E4_4E1C20_004E1C20 *> v28; int f34, f38, f3c_004E1C20; char pad_0x40[0xd0];
     struct G__004E1C20 { float a, b; int c; __forceinline G__004E1C20() : a(1.0f), b(1.0f), c(0x25) {} } f110; RC2_4E1C20_004E1C20 curve;
     int f12c_004E1C20, f130_004E1C20, f134_004E1C20; std::list<int> f138; float f13c_004E1C20, f140; std::vector<int> f144;
     Audio_4E1C20_004E1C20();

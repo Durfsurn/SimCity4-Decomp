@@ -54,7 +54,7 @@ extern ITerr887_004BBC80* g_b43d60_004BBC80;
 extern void* g_b43cb8_004BBC80;
 struct Flora887_004BBC80 {
   V16 V4 V4 V4 virtual void SetCursor(unsigned);
-  char pad0[0x1c - 8]; IView887_004BBC80* m1c; char pad1[0x28 - 0x20]; int m28; IFlora887_004BBC80* m2c; bool hit; bool m31; char pad2[0x38 - 0x32];
+  char pad_0x8[0x1c - 8]; IView887_004BBC80* m1c; char pad_0x20[0x28 - 0x20]; int m28; IFlora887_004BBC80* m2c; bool hit; bool m31; char pad_0x32[0x38 - 0x32];
   __int64 m38; __int64 m40; char m48;
   bool OnMouseMove(int x, int y, unsigned flags);
 };

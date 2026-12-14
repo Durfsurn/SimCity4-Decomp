@@ -107,7 +107,7 @@ public:
 	virtual bool OpenAs(cIGZPersistDBSerialRecord *record, uint32_t format);
 	virtual bool OpenNewText(cIGZPersistDBSerialRecord *record);
 	virtual bool OpenNewBinary(cIGZPersistDBSerialRecord *record);
-	char pad[0x1c];
+	char pad_0xad[0x1c];
 };
 
 class cIGZPropertyHolder : public cIGZUnknown

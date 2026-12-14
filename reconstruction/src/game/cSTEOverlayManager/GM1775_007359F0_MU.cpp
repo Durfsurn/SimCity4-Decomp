@@ -22,7 +22,7 @@ struct B1_Mat_007359F0 { B1_F4_007359F0 r0; B1_F4_007359F0 r[3];
     }
 };
 struct B1_R_007359F0 { void FUN_004664a0(); };
-struct B1_Ref_007359F0 { virtual void q0_007359F0(); virtual void AddRef(); };
+struct B1_Ref_007359F0 { virtual void vfn_0x0(); virtual void AddRef(); };
 struct B1_Obj_007359F0 {
     int a; int b; char c; short d; B1_Q_007359F0 q;
     B1_Mat_007359F0 m1; B1_Mat_007359F0 m2;

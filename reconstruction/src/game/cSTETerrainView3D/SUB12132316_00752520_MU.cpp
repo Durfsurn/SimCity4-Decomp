@@ -1,8 +1,8 @@
 struct G202V_00752520_00752520 { float x, y, z; unsigned char c0, c1, c2, c3; float u, v; int p, q; };
 struct G202I_00752520_00752520 {
-    virtual void v0_00752520(); virtual void v1_00752520(); virtual void v2_00752520(); virtual void v3();
-    virtual void v4(); virtual void v5_00752520(); virtual void v6_00752520(); virtual void v7_00752520();
-    virtual void v8_00752520(); virtual void v9_00752520(); virtual void v10_00752520(); virtual void v11_00752520();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
+    virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c();
+    virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c();
     virtual void M(void* a, int b, void* c, int d);
 };
 extern unsigned DAT_00b4c754_00752520;

@@ -1,6 +1,6 @@
-struct G56N_0051CF90 { char pad[0x10]; int v; };
+struct G56N_0051CF90 { char pad_0xad[0x10]; int v; };
 struct G56S_0051CF90 { G56N_0051CF90 *F0051C9F0(char *p); };
-struct G56C_0051CF90 { char pad[0x8c]; G56S_0051CF90 s; int F0051CF90(char *p); };
+struct G56C_0051CF90 { char pad_0xad[0x8c]; G56S_0051CF90 s; int F0051CF90(char *p); };
 #pragma code_seg(".text$0051CF90")
 int G56C_0051CF90::F0051CF90(char *p)
 {

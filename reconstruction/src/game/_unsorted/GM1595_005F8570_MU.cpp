@@ -126,7 +126,7 @@ typedef struct _iobuf_005F8570 FILE; typedef int BOOL; typedef struct _tiddata_0
 struct IR_005F8570 { virtual int s0_005F8570(); virtual int s1(); virtual void Rel(); };
 struct B5E_005F8570 { void M_005e8c40(); };
 struct C5F_005F8570 {
-  char pad[0x6c]; int vt; int f70; char pad2[0x3c]; IR_005F8570 *p0; IR_005F8570 *p1; IR_005F8570 *p2;
+  char pad_0xad[0x6c]; int vt; int f70; char pad_0xad2[0x3c]; IR_005F8570 *p0; IR_005F8570 *p1; IR_005F8570 *p2;
 
 };
 extern undefined4 PTR_FUN_00a80810_005F8570[];
@@ -137,8 +137,8 @@ struct S5_005F8570 { int vt; Bf5_005F8570 b; ~S5_005F8570() { vt = (int)PTR_FUN_
 struct X4_005F8570 { int a; };
 struct Y8_005F8570 { int a, b; };
 struct Mid5_005F8570 : Y8_005F8570, B5E_005F8570 { };
-struct Bs5_005F8570 : X4_005F8570, Mid5_005F8570 { char pad[0x6c - 12]; ~Bs5_005F8570(); };
-struct D5_005F8570 : Bs5_005F8570 { S5_005F8570 s; char pad2[0x3c]; AR5_005F8570 p0, p1, p2; ~D5_005F8570(); };
+struct Bs5_005F8570 : X4_005F8570, Mid5_005F8570 { char pad_0xc[0x6c - 12]; ~Bs5_005F8570(); };
+struct D5_005F8570 : Bs5_005F8570 { S5_005F8570 s; char pad_0xad2[0x3c]; AR5_005F8570 p0, p1, p2; ~D5_005F8570(); };
 inline Bs5_005F8570::~Bs5_005F8570() { static_cast<B5E_005F8570 *>(static_cast<Mid5_005F8570 *>(this))->M_005e8c40(); }
 #pragma code_seg(".text$005F8570")
 D5_005F8570::~D5_005F8570()

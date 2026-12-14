@@ -3,12 +3,12 @@ struct G1749T_00624F00_00624F00 {
     void Get_00624D20(int** out, unsigned char* p);
 };
 struct G1749C_00624F00_00624F00 {
-    char p0[0x18];
+    char pad_u1[0x18];
     int x0, y0;
-    char p1[0xb8 - 0x20];
+    char pad_0x20[0xb8 - 0x20];
     std::vector<unsigned char> v;
     unsigned w;
-    char p3[0xd0 - 0xc8];
+    char pad_0xc8[0xd0 - 0xc8];
     G1749T_00624F00_00624F00 tbl;
     int* F(int x, int y);
 };

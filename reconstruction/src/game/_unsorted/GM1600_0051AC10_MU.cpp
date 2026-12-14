@@ -8,7 +8,7 @@ struct E_51a_0051AC10 { V1 V1 virtual void Release(); V1 virtual void F4(); };
 typedef std::hash_map<unsigned long, std::list<E_51a_0051AC10*> > M_51a_0051AC10;
 void* __cdecl Copy_51a_0051AC10(void*, void*, void*, char*, int);
 void __cdecl Destroy_51a_0051AC10(void*, void*, char*);
-struct X_51a_0051AC10 { char p0[0x1c]; void* m1c; void* m20; char p24[0x34]; M_51a_0051AC10 m58; void F(); };
+struct X_51a_0051AC10 { char pad_u1[0x1c]; void* m1c; void* m20; char pad_0x24[0x34]; M_51a_0051AC10 m58; void F(); };
 #pragma code_seg(".text$0051AC10")
 void X_51a_0051AC10::F()
 {

@@ -1,6 +1,6 @@
 struct G170X_R4_0074F0E0 { int l, t, r, b; G170X_R4_0074F0E0() {} G170X_R4_0074F0E0(const G170X_R4_0074F0E0 &o) { l = o.l; t = o.t; r = o.r; b = o.b; } };
-struct G170X_Rec_0074F0E0 { char pad[0x14]; unsigned char flag; char p2[0x20 - 0x15]; int f20; G170X_R4_0074F0E0 rc; };
-struct G170X_Node_0074F0E0 { char pad[0x14]; char data; };
+struct G170X_Rec_0074F0E0 { char pad_0xad[0x14]; unsigned char flag; char pad_0x15[0x20 - 0x15]; int f20; G170X_R4_0074F0E0 rc; };
+struct G170X_Node_0074F0E0 { char pad_0xad[0x14]; char data; };
 struct G170X_Map_0074F0E0 { G170X_Node_0074F0E0 *head; void Find497520(G170X_Node_0074F0E0 **out, int *key); };
 extern G170X_Map_0074F0E0 DAT_00b4bd58;
 extern G170X_R4_0074F0E0 DAT_00b0d698;

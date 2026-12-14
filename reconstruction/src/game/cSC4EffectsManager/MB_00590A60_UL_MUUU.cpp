@@ -18,13 +18,13 @@ template <class T> struct ARef59_00590A60_00590A60_00590A60 {
 struct IRef59_00590A60_00590A60_00590A60 { virtual bool QueryInterface(unsigned int, void **); virtual int AddRef(); virtual int Release(); };
 struct Pooled59_00590A60_00590A60_00590A60 : IRef59_00590A60_00590A60_00590A60 {
     Pooled59_00590A60_00590A60_00590A60();
-    char pad[0x148 - 4]; ARef59_00590A60_00590A60_00590A60<IRef59_00590A60_00590A60_00590A60> owner;
+    char pad_0x4[0x148 - 4]; ARef59_00590A60_00590A60_00590A60<IRef59_00590A60_00590A60_00590A60> owner;
 };
 class Pool59_00590A60_00590A60_00590A60 : public IRef59_00590A60_00590A60_00590A60 {
 public:
     Pooled59_00590A60_00590A60_00590A60 *Acquire();
-    char pad[0xb94 - 4]; std::vector<ARef59_00590A60_00590A60_00590A60<Pooled59_00590A60_00590A60_00590A60> > objs; std::vector<unsigned long> used;
-    char padbac[0xbb8 - 0xbac]; std::vector<unsigned long> freeIdx;
+    char pad_0x4[0xb94 - 4]; std::vector<ARef59_00590A60_00590A60_00590A60<Pooled59_00590A60_00590A60_00590A60> > objs; std::vector<unsigned long> used;
+    char pad_0xbac[0xbb8 - 0xbac]; std::vector<unsigned long> freeIdx;
 };
 #pragma code_seg(".text$00590A60")
 Pooled59_00590A60_00590A60_00590A60 *Pool59_00590A60_00590A60_00590A60::Acquire()

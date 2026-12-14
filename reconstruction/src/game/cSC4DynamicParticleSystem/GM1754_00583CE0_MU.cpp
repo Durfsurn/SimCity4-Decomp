@@ -12,7 +12,7 @@ struct X00583CE0_00583CE0 {
         m.SetIdentity(); s = 1.0f; t.x = 0.0f; t.y = 0.0f; t.z = 0.0f; b1_00583CE0 = false; b0_00583CE0 = false;
     }
 };
-struct O00583CE0_00583CE0 { int a0; int a4_00583CE0; char pad[0x10]; X00583CE0_00583CE0 x; O00583CE0_00583CE0(); };
+struct O00583CE0_00583CE0 { int a0; int a4_00583CE0; char pad_0xad[0x10]; X00583CE0_00583CE0 x; O00583CE0_00583CE0(); };
 #pragma code_seg(".text$00583CE0")
 O00583CE0_00583CE0::O00583CE0_00583CE0() : a4_00583CE0(0)
 {

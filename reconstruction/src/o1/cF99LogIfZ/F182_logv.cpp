@@ -178,9 +178,9 @@ struct cF99LogPrim
 	void VLog(const char *group, int level, const char *fmt, char *ap);   // 0x00934F88
 	void Log3(const char *group, int level, const char *msg);   // 0x00934A6E
 	bool Flush(u32);   // 0x00934F05
-	unsigned char pad[0x24];
+	unsigned char pad_0xad[0x24];
 	cF99RecList q;   // +0x24
-	unsigned char pad28[0x48 - 0x28];
+	unsigned char pad_0x28[0x48 - 0x28];
 	cF99LockI *lockVp;   // +0x48 (object with vtable)
 };
 
@@ -193,13 +193,13 @@ struct cF99LogIfZ
 	void LogG(const char *group, const char *fmt, ...);               // 0x00935148
 	void LogL(const char *group, int level, const char *fmt, ...);    // 0x009351B8
 
-	unsigned char pad4[8];
+	unsigned char pad_0xad4[8];
 	cF99BeList backends;       // +0x0C
 	cF99TNode *treeHeader;     // +0x10
-	unsigned char pad14[8];
+	unsigned char pad_0xad14[8];
 	int defLevel;              // +0x1C
 	bool inited;               // +0x20
-	unsigned char pad21[3];
+	unsigned char pad_0xad21[3];
 	cF99StrSet2 *set;          // +0x24
 	cNameSet *names;           // +0x28
 	cF99LockI *lockVp;         // +0x2C

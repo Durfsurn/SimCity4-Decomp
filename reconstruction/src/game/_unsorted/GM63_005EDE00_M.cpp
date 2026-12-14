@@ -1,5 +1,5 @@
 struct G63O_005EDE00 {
-	char pad[0x34]; float minx, miny, minz, maxx, maxy, maxz;
+	char pad_0xad[0x34]; float minx, miny, minz, maxx, maxy, maxz;
 	void F(const float *v);
 };
 #pragma code_seg(".text$005EDE00")

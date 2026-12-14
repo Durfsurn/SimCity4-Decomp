@@ -63,16 +63,16 @@ struct U47_0047DC20 { virtual void a0_0047DC20(); virtual void a1_0047DC20(); vi
 struct Ref47_0047DC20 { U47_0047DC20 *p; ~Ref47_0047DC20() { if (p) p->Release(); } };
 struct Buf47_0047DC20 { void *b, *e, *c; ~Buf47_0047DC20() { if (b) FUN_0090cf63_0047DC20(b); } };
 struct Str47_0047DC20 { void *vt; void *b, *e, *c; int rc; ~Str47_0047DC20() { vt = PTR_FUN_00a80810_0047DC20; if (b) FUN_0090cf63_0047DC20(b); } };
-struct B47_0047DC20 { char pad[0x134]; ~B47_0047DC20(); };
+struct B47_0047DC20 { char pad_0xad[0x134]; ~B47_0047DC20(); };
 struct D47_0047DC20 : B47_0047DC20 {
     Ref47_0047DC20 r134, r138, r13c, r140, r144, r148, r14c, r150, r154, r158, r15c, r160;
-    char p164[0x174 - 0x164];
+    char pad_0x164[0x174 - 0x164];
     cRZString_47DC20_0047DC20 s;
-    char p188[0x190 - 0x188];
+    char pad_0x188[0x190 - 0x188];
     Ref47_0047DC20 r190;
-    char p194[0x1a0 - 0x194];
+    char pad_0x194[0x1a0 - 0x194];
     Buf47_0047DC20 v1a0;
-    char p1ac[0x1c4 - 0x1ac];
+    char pad_0x1ac[0x1c4 - 0x1ac];
     Buf47_0047DC20 v1c4;
     Buf47_0047DC20 v1d0;
     ~D47_0047DC20();

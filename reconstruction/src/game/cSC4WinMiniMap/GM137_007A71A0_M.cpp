@@ -1,13 +1,13 @@
 struct G137Svc_007A71A0 {
-    virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4(); virtual void s5();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();
     virtual void Remove(void* sink, unsigned msg);
 };
 extern G137Svc_007A71A0* DAT_00b43ccc;
 struct G137Mini_007A71A0 {
-    char pad[0xdc];
+    char pad_0xad[0xdc];
     char sink[4];
     unsigned flags;
-    char pad2[0x101 - 0xe4];
+    char pad_0xe4[0x101 - 0xe4];
     char hooked;
     void Unhook();
 };

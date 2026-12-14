@@ -191,7 +191,7 @@ struct Tex712 { V16 V4 V4 V4 V1 virtual void Blit(void *, Rect712 *, char *, int
 struct Buf712 {
     int f0;
     void *f4;
-    char pad[0x28];
+    char pad_0xad[0x28];
     Buf712(int, unsigned, unsigned, int, int);
     ~Buf712();
 };
@@ -214,7 +214,7 @@ struct Sim712 {
 };
 extern Sim712 *DAT_00b43dbc;
 struct VC712 {
-    char p0[0xc];
+    char pad_u1[0xc];
     Win712 win;
     char p1[0x18c - 0x10];
     Win712 *f18c;

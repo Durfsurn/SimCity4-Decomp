@@ -1,6 +1,6 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
-struct Ch7_00867D30 { char p0[0x20]; unsigned char flags; char p1[0x5d]; unsigned short w7e; };
-struct Dr7_00867D30 { char p0[0xb8]; int h; char p1[0x20]; void (*fn)(int, int); char p2[0x24]; };
+struct Ch7_00867D30 { char pad_u1[0x20]; unsigned char flags; char pad_u2[0x5d]; unsigned short w7e; };
+struct Dr7_00867D30 { char pad_u3[0xb8]; int h; char pad_u4[0x20]; void (*fn)(int, int); char pad_u5[0x24]; };
 extern Ch7_00867D30 *g_b50ae4_00867D30;
 extern Dr7_00867D30 *g_b50900_00867D30;
 #pragma code_seg(".text$00867D30")

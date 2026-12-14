@@ -99,7 +99,7 @@ struct I_553 { virtual void v0(); virtual void AddRef(); virtual void Release();
 struct E_553 { I_553 *p; int a; char b; };
 struct It_553 { E_553 *cur; E_553 *first; E_553 *last; E_553 **node;
     void Setnode(E_553 **n) { node = n; first = *n; last = first + 10; } };
-struct D_553 { char pad[0x10]; It_553 fin; E_553 **map; unsigned msize; void M8ec5b0(int, int); };
+struct D_553 { char pad_0xad[0x10]; It_553 fin; E_553 **map; unsigned msize; void M8ec5b0(int, int); };
 void __fastcall FUN_00553780(D_553 *d, int _edx, E_553 *v)
 {
     E_553 t;

@@ -405,7 +405,7 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 
 int FID_conflict___time32(...);
 #pragma code_seg(".text$008151B0")
-struct T815_Thr { char pad[8]; void Init(); void Start(void *fn, int arg); void Fini(); };
+struct T815_Thr { char pad_0xad[8]; void Init(); void Start(void *fn, int arg); void Fini(); };
 struct T815_Vec { int b, e, c; void Assign(int b0, int e0, char *al); };
 struct T815_Obj { void *vt; T815_Vec v; int x; };
 struct T815_Str { void Assign(void *a, void *b); };

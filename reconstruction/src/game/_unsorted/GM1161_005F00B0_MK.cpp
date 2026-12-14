@@ -124,7 +124,7 @@ void __cdecl Free_0090cf63(void *p);
 extern char PTR_FUN_00a80810[];
 struct This836l {
 	V4 V1 V1 virtual void M18(char v);
-	char p4[8]; char fc[0x5b]; unsigned char f67; char p68[4]; O836l *f6c; char f70[4]; char *f74; char *f78; char p7c[8]; char f84;
+	char pad_u1[8]; char fc[0x5b]; unsigned char f67; char pad_0x68[4]; O836l *f6c; char f70[4]; char *f74; char *f78; char pad_0x7c[8]; char f84;
 	void Run();
 };
 __forceinline void Set836l(O836l *&f, O836l *p)

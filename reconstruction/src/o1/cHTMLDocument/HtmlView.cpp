@@ -59,10 +59,10 @@ struct cHtmlView
 {
 	char pad[0x2c];
 	cBigWin *win2C;
-	char pad2[0xc8 - 0x30];
+	char pad_0x30[0xc8 - 0x30];
 	cHtmlChild **childrenBegin;   // +0xC8
 	cHtmlChild **childrenEnd;     // +0xCC
-	char pad3[0x1a4 - 0xd0];
+	char pad_0xd0[0x1a4 - 0xd0];
 	cHtmlSvc *svc;                // +0x1A4
 	void F71C(int a, int b);      // 0x008FE71C
 	void F6D0();                  // 0x008FE6D0

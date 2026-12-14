@@ -1,5 +1,5 @@
 //@@block 00578760
-struct S578 { int b, e; char pad[12]; void Asg(int, int, void *); };
+struct S578 { int b, e; char pad_0xad[12]; void Asg(int, int, void *); };
 struct E578 {
     int p0; S578 s; int x, y;
     E578 &operator=(const E578 &o)

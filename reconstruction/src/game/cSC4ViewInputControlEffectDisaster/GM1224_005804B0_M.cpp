@@ -407,7 +407,7 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 #define VC5(o,n,a0,a1,a2,a3,a4) ((V5*)(o))->s##n((int)(a0),(int)(a1),(int)(a2),(int)(a3),(int)(a4))
 
 struct gm1224_RP { V0 *p; ~gm1224_RP() { if (p) p->s2(); } };
-struct gm1224_Eff { virtual ~gm1224_Eff(); char pad[0xa8]; };
+struct gm1224_Eff { virtual ~gm1224_Eff(); char pad_0xad[0xa8]; };
 struct gm1224_Dis : gm1224_Eff
 {
     gm1224_RP fac;

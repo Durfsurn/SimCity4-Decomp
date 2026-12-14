@@ -4,9 +4,9 @@ struct gm1274_WA_7018F0 { virtual void a0(); };
 struct gm1274_WB_7018F0 { virtual void b0(); };
 struct gm1274_WC_7018F0 { virtual void c0(); };
 struct gm1274_W_7018F0 : gm1274_WA_7018F0, gm1274_WB_7018F0, gm1274_WC_7018F0 {
-    char pad10[0x18 - 0x10]; unsigned f18; char pad1c[0x34 - 0x1c];
+    char pad_0x10[0x18 - 0x10]; unsigned f18; char pad_0x1c[0x34 - 0x1c];
     int f34, f38, f3c, f40, f44;
-    char pad48[0x64 - 0x48];
+    char pad_0x48[0x64 - 0x48];
     gm1274_W_7018F0();
 };
 struct __declspec(novtable) gm1274_M_7018F0 : gm1274_I0_7018F0, gm1274_W_7018F0 {

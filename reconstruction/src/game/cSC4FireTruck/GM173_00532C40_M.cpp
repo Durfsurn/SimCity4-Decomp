@@ -75,9 +75,9 @@ extern int DAT_00b09b18;
 extern G173_G_00532C40 *DAT_00b43cec;
 void *__cdecl GlobalHeapAlloc_00544890(int n);
 struct G173_00532C40 {
-    char pad[0x2c4];
+    char pad_0xad[0x2c4];
     int f2c4;
-    char pad2[0x2e0 - 0x2c8];
+    char pad_0x2c8[0x2e0 - 0x2c8];
     G173_C_00532C40 *c;
     void Do();
 };

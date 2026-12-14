@@ -20,7 +20,7 @@ struct V3_00567ED0 {
     void Normalize() { float inv = DAT_00b0a18c_00567ED0 / Length(); x *= inv; y *= inv; z *= inv; }
 };
 struct V567_00567ED0 {
-    char pad[0x58];
+    char pad_0xad[0x58];
     V3_00567ED0 v;
     int F(V3_00567ED0 a);
     int G_00567ED0(float ax, float ay, float az);

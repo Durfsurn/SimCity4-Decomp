@@ -11,7 +11,7 @@ extern G_006AC460_006AC460 *DAT_00b43d68_006AC460;
 struct T_006AC460_006AC460 { char buf[sizeof(cRZString)]; char buf0[12]; cRZString *Make(int, int, int); };
 struct Sub_006AC460_006AC460 { D8_006AC460(a) D4_006AC460(b) D1_006AC460(c) virtual void V13(X_006AC460_006AC460 *); };
 struct W_006AC460_006AC460 {
-    char pad[0xc];
+    char pad_0xad[0xc];
     Sub_006AC460_006AC460 sub;
     std::string f10;
     int rc;

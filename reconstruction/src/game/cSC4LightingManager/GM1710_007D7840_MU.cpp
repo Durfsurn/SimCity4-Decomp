@@ -19,7 +19,7 @@ inline char ToByte4_007D7840(float f)
 }
 struct C4_007D7840 {
     V16 V4 V1 V1 V1 virtual V3_7D7840_007D7840 GetCol_007D7840(const V3_7D7840_007D7840&);
-    char pad[0x1d4 - 4]; char enabled;
+    char pad_0x4[0x1d4 - 4]; char enabled;
     float ShadowDepth_007D7840(int);
     V3_7D7840_007D7840 Bend_007D7840(const V3_7D7840_007D7840& n, float d);
     void GetColor(int a, const V3_7D7840_007D7840& n, char* r, char* g, char* b);

@@ -1,8 +1,8 @@
 //@@block 0047B420
-struct G125E_0047B420_0047B420 { char type; char pad[0x1e]; int val; char pad2[0x10]; };
-struct G125V_0047B420_0047B420 { char pad[0x90]; G125E_0047B420_0047B420 *b; G125E_0047B420_0047B420 *e; long size() const { return e - b; } G125E_0047B420_0047B420 &at(int i) { return b[i]; } };
+struct G125E_0047B420_0047B420 { char type; char pad_0xad[0x1e]; int val; char pad_0xad2[0x10]; };
+struct G125V_0047B420_0047B420 { char pad_0xad[0x90]; G125E_0047B420_0047B420 *b; G125E_0047B420_0047B420 *e; long size() const { return e - b; } G125E_0047B420_0047B420 &at(int i) { return b[i]; } };
 struct G125W_0047B420_0047B420 {
-    char pad[0x190];
+    char pad_0xad[0x190];
     G125V_0047B420_0047B420 *v;
     int F();
 };

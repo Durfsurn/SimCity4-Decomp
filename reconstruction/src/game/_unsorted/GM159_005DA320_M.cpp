@@ -1,6 +1,6 @@
 struct G159_St_005DA320 {
-    virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3();
-    virtual void R1(unsigned char*); virtual void s5(); virtual void s6(); virtual void s7();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
+    virtual void R1(unsigned char*); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c();
     virtual void R4(float*);
 };
 struct G159_V4_005DA320 { float x, y, z, w; void Rd(G159_St_005DA320* s) { s->R4(&x); s->R4(&y); s->R4(&z); s->R4(&w); } };

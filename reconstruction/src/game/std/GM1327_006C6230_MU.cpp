@@ -8,14 +8,14 @@
 struct K16_006C6230 { float a, b, c; };
 struct R16_006C6230 { V16 V4 V4 V4 virtual void s28(int); };
 struct Mg16_006C6230 { V16 V4 V4 V1 V1 virtual R16_006C6230* s26(void*, K16_006C6230*, int); };
-struct E16_006C6230 { char p[0x24]; int f24; char p2[0x34 - 0x28]; };
+struct E16_006C6230 { char pad_u1[0x24]; int f24; char pad_0x28[0x34 - 0x28]; };
 struct EV16_006C6230 { E16_006C6230* b; };
 struct X16_006C6230 { V16 V4 V1 V1 V1 virtual EV16_006C6230* s23(); };
 struct Lot16_006C6230 { V4 V4 V1 virtual X16_006C6230* s9(); };
 extern float g16_b49aec_006C6230;
 struct C16_006C6230 {
     V16 V16 V4 V1 V1 V1 virtual void s39_006C6230(Lot16_006C6230*, X16_006C6230*, E16_006C6230*, K16_006C6230*, int*);
-    char p[0x2c]; Mg16_006C6230* f30;
+    char pad_u2[0x2c]; Mg16_006C6230* f30;
     R16_006C6230* F(Lot16_006C6230* lot, int idx, void* t);
 };
 #pragma code_seg(".text$006C6230")

@@ -93,7 +93,7 @@ struct Prop_006B12D0 { V4 V1 virtual Val_006B12D0* Get(); };
 struct Holder_006B12D0 { V1 V1 V1 virtual char Has(unsigned); V4 virtual void GetP(unsigned, void*); virtual Prop_006B12D0* Find(unsigned); };
 struct Reg_006B12D0 { V1 V1 V1 virtual void Get(unsigned, unsigned, Ex_006B12D0**, int, int); };
 struct FloraData_006B12D0 {
-    int id; int x4; int x8; char xc; char pad0[3];
+    int id; int x4; int x8; char xc; char pad_0xad0[3];
     int m[14];
     int x48; int x4c;
     unsigned char x50[16][16];
@@ -101,7 +101,7 @@ struct FloraData_006B12D0 {
     UVec_006B12D0 x154;
     int x160; int x164;
     Ex_006B12D0* x168;
-    unsigned char f; char pad1[3];
+    unsigned char f; char pad_0xad1[3];
     int x170; int pad2;
     void FUN_00472c70();
 };

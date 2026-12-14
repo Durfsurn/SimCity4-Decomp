@@ -12,8 +12,8 @@ struct Chk8710_006F85F0 { V16 V16 V16 V1 V1 V1 virtual bool Lookup(PH_006F85F0*,
 struct Info8710_006F85F0 { float a; StationInfo_006F85F0 s; Info8710_006F85F0() : a(0) {} };
 struct cSC4ResidentialSimulator_006F85F0 {
     V16 V4 virtual void GetRatings_006F85F0(Occ8710_006F85F0*, SC4Percentage_006F85F0*, Info8710_006F85F0*, bool);
-    char p0[0xcc]; Chk8710_006F85F0* md0; char p1[8]; float mdc; char p2[8];
-    Curve8710_006F85F0 ce8; Curve8710_006F85F0 c108; char p3[0x14]; float m13c; char p4[8];
+    char pad_u1[0xcc]; Chk8710_006F85F0* md0; char pad_u2[8]; float mdc; char pad_u3[8];
+    Curve8710_006F85F0 ce8; Curve8710_006F85F0 c108; char pad_u4[0x14]; float m13c; char pad_u5[8];
     Curve8710_006F85F0 c148; Curve8710_006F85F0 c168;
     SC4Percentage_006F85F0 GetBaseStaffEfficiency(Occ8710_006F85F0* occ, bool school);
 };

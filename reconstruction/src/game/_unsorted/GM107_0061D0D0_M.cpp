@@ -3,7 +3,7 @@ struct G107S_0061D0D0 { virtual void v0(); virtual void v1(); virtual void v2();
 struct G107_0061D0D0 {
     virtual void v0();
     G107S_0061D0D0 sub;
-    char pad[0x1c4 - 8];
+    char pad_0x8[0x1c4 - 8];
     G107R_0061D0D0 *a, *b;
     bool BaseShutdown();
     bool Shutdown();

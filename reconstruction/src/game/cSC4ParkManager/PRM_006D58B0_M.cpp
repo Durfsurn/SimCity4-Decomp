@@ -10,7 +10,7 @@ struct N14Tgt { V16 V16 V4 virtual void SetState(int); };
 struct N14Src { V4 V4 V1 V1 virtual float* Get(); };
 struct N14Curve { int p[4]; float GetOutputValue(float); };
 struct N14Rand { double RandomDoubleUniform(); };
-struct N14Obj { char p[0x15]; bool m15; char pp[2]; N14Node* m18; N14Node* m1c; char p2[0xc]; N14Src* m2c; int m30; float m34; N14Curve m38; N14Rand m48;
+struct N14Obj { char p[0x15]; bool m15; char pp[2]; N14Node* m18; N14Node* m1c; char pad_u1[0xc]; N14Src* m2c; int m30; float m34; N14Curve m38; N14Rand m48;
   N14Tgt* Find(int); void Fire(); void Tick(); };
 #pragma code_seg(".text$006D58B0")
 void N14Obj::Tick()

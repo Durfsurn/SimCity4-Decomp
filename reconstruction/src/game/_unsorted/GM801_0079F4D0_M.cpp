@@ -11,7 +11,7 @@ struct TObj { V1 V1 virtual void Release(); };
 struct TMgr { V4 V4 V4 virtual void Get(TKey*, int, TObj**, int); };
 struct TCfg { V64 V16 V4 V4 V4 V1 virtual int Width(); virtual int Height(); };
 struct TGrid { V16 virtual char Test(int, int); };
-struct TCamInfo { char pad[0x10c]; int f10c; };
+struct TCamInfo { char pad_0xad[0x10c]; int f10c; };
 struct TCam { V16 virtual TCamInfo* Info(); };
 struct TP { V4 V4 V1 virtual uint Value(); };
 extern TCfg* DAT_00b43cec;

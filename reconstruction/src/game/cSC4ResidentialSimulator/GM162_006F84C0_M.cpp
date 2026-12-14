@@ -130,10 +130,10 @@ struct G162C_006F84C0 {
   virtual void d49();
   virtual G162A_006F84C0 *M50();
 };
-struct G162St_006F84C0 { char pad[0x44]; bool f44; char pad1[3]; int f48; char pad2[0x5c - 0x4c]; int f5c; };
+struct G162St_006F84C0 { char pad_0xad[0x44]; bool f44; char pad_0xad1[3]; int f48; char pad_0x4c[0x5c - 0x4c]; int f5c; };
 extern G162S_006F84C0 *DAT_00b43ccc;
 struct G162X_006F84C0 {
-  char pad[0x18]; G162C_006F84C0 *c;
+  char pad_0xad[0x18]; G162C_006F84C0 *c;
   bool F(G162St_006F84C0 *s, int v);
 };
 #pragma code_seg(".text$006F84C0")

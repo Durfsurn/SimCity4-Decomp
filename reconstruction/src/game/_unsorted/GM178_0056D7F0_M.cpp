@@ -26,7 +26,7 @@ struct G178_F_0056D7F0 {
 	char m14;
 	short m16, m18;
 	G178_E_0056D7F0 e1c;
-	char pad[0x28 - 0x1c - 4];
+	char pad_0xad[0x28 - 0x1c - 4];
 	G178_E_0056D7F0 e28;
 	G178_F_0056D7F0 &operator=(const G178_F_0056D7F0 &o);
 };

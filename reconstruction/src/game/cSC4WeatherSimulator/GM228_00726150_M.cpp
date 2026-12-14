@@ -1,8 +1,8 @@
 struct G228_00726150 {
-	char pad0[0x10]; char on;
-	char pad1[0x3c - 0x11];
+	char pad_0xad0[0x10]; char on;
+	char pad_0x11[0x3c - 0x11];
 	float sx, sy, w, h;
-	char pad2[0xdc - 0x4c];
+	char pad_0x4c[0xdc - 0x4c];
 	unsigned char **tab;
 	unsigned Get(float x, float y);
 };

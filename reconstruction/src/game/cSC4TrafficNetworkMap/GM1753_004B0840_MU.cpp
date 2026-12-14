@@ -9,13 +9,13 @@
 #define V64 V16 V16 V16 V16
 template <class T> struct W_prmw_004B0840 { T v; W_prmw_004B0840() {} W_prmw_004B0840(T x) : v(x) {} operator T &() { return v; } operator const T &() const { return v; } W_prmw_004B0840 &operator=(T x) { v = x; return *this; } };
 struct IUnk_4B_004B0840 { virtual void QI_004B0840(); virtual void AddRef(); virtual void Release(); };
-struct E_4B_004B0840 { bool f; char pad[0x13]; };
-struct Val_4B_004B0840 { int a; E_4B_004B0840 e[4]; char pad[0xc]; std::list<IUnk_4B_004B0840*> l; W_prmw_004B0840<bool> dirty; };
-struct Obj_4B_004B0840 { unsigned id; char pad[0x50]; Obj_4B_004B0840* next; };
+struct E_4B_004B0840 { bool f; char pad_0xad[0x13]; };
+struct Val_4B_004B0840 { int a; E_4B_004B0840 e[4]; char pad_0xad[0xc]; std::list<IUnk_4B_004B0840*> l; W_prmw_004B0840<bool> dirty; };
+struct Obj_4B_004B0840 { unsigned id; char pad_0xad[0x50]; Obj_4B_004B0840* next; };
 typedef std::hash_map<unsigned, Val_4B_004B0840> HM_4B_004B0840;
 struct Own_4B_004B0840 {
     V4 V4 V4 V1 V1 virtual Obj_4B_004B0840* GetObjs_004B0840(int, int);
-    char pad[0x24];
+    char pad_0xad[0x24];
     HM_4B_004B0840 m;
     void FUN_004b0840(IUnk_4B_004B0840* p, int a, int b);
     void FUN_004ae850_004B0840(unsigned key, Val_4B_004B0840* v, int z);

@@ -13,7 +13,7 @@ struct KeySrc_4B34A0_004B34A0_s006F2A60 { V4 V4 V1 V1 V1 virtual void GetKey(Key
 struct Occ_4B34A0_004B34A0_s006F2A60 { V1 V1 virtual void Release(); V16 V16 V4 V4 V4 V1 virtual KeySrc_4B34A0_004B34A0_s006F2A60 *GetSrc(); };
 typedef std::hash_map<unsigned long, std::vector<Occ_4B34A0_004B34A0_s006F2A60 *> > Map_4B34A0_004B34A0;
 struct Mgr_4B34A0_004B34A0_s006F2A60 {
-    char p0[0xa70];
+    char pad_u1[0xa70];
     Map_4B34A0_004B34A0 map;
     void Remove(Occ_4B34A0_004B34A0_s006F2A60 *o, Key_4B34A0_004B34A0_s006F2A60 *k);
 };

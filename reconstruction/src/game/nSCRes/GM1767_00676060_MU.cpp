@@ -1,4 +1,4 @@
-struct N388c_00676060 { char c; char p[3]; N388c_00676060 *par; N388c_00676060 *left; N388c_00676060 *right; };
+struct N388c_00676060 { char c; char pad_u1[3]; N388c_00676060 *par; N388c_00676060 *left; N388c_00676060 *right; };
 inline N388c_00676060 *Inc388c_00676060(N388c_00676060 *x)
 {
     if (x->right != 0) {

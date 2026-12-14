@@ -1,6 +1,6 @@
 struct G182_S_005D7B50 { virtual void a(); virtual void b(); virtual void c(); virtual void Del(int f); };
 struct G182_005D7B50 {
-  char p[8];
+  char pad_u1[8];
   G182_S_005D7B50 sub;
   char q[0x24 - 8 - 4];
   int cnt;

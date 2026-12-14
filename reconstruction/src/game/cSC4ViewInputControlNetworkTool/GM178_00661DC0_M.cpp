@@ -60,12 +60,12 @@ struct G178_F_00661DC0 : G178_R_00661DC0 { virtual void M0C(); virtual void v4()
 struct G178_M_00661DC0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void M18(void *p, unsigned id); };
 struct G178_Sub_00661DC0 { int x; void Clr(); };
 struct G178_C_00661DC0 {
-	char pad0[4]; char f4; char pad5[0x1c - 5];
+	char pad_0xad0[4]; char f4; char pad_0x5[0x1c - 5];
 	G178_A_00661DC0 *m1C;
-	char pad20[8];
+	char pad_0xad20[8];
 	int m28;
 	G178_R_00661DC0 *m2C;
-	char pad30[0xc];
+	char pad_0xad30[0xc];
 	G178_B_00661DC0 *m3C_;
 	G178_B_00661DC0 *m40;
 	G178_Sub_00661DC0 s44;

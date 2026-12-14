@@ -159,9 +159,9 @@ struct Tw_545_00545F20 {
     __forceinline void SetTarget(float v) { if (v != target) { cur = GetCurrent_00545F20(); target = v; a = 0; b = 0; } }
 };
 struct Ped_545_00545F20 {
-    void* vt0; void* vt4; void* vt8; void* vtc; char p10[0x10]; void* vt20; int p24; float m28; char p2c[0xc];
-    void* vt38; char p3c[0x44]; float m80; char p84[0x11c]; Tw_545_00545F20 tw; char p1b0[0xa4];
-    int m254; char m258; char p259[3]; int m25c; int m260; int m264; int m268; float m26c;
+    void* vt0; void* vt4; void* vt8; void* vtc; char pad_0x10[0x10]; void* vt20; int p24; float m28; char pad_0x2c[0xc];
+    void* vt38; char pad_0x3c[0x44]; float m80; char pad_0x84[0x11c]; Tw_545_00545F20 tw; char pad_0x1b0[0xa4];
+    int m254; char m258; char pad_0x259[3]; int m25c; int m260; int m264; int m268; float m26c;
     Ped_545_00545F20* ctor(int a, V3_545_00545F20 v);
 };
 extern "C" const float DAT_00a9a3fc_00545F20;

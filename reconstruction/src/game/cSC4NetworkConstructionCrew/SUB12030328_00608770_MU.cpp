@@ -61,7 +61,7 @@ struct G2Crew_00608770
     int p10;
     char p14;
     bool registered;
-    char p16[0x2c - 0x16];
+    char pad_0x16[0x2c - 0x16];
     std::list<G2Occ_00608770 *> occs;
     std::vector<G2Seg_00608770> segs;
     std::vector<G2Pt_00608770> pts;

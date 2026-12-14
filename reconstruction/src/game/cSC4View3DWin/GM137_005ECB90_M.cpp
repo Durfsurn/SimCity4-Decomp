@@ -1,12 +1,12 @@
 struct G137S_005ECB90 {
 	virtual void s0(); virtual void Init();
-	virtual void s2(); virtual void s3(); virtual void s4();
+	virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10();
 	virtual void Do(void* p, int n);
 };
 G137S_005ECB90* G137Get_00602600();
 struct G137P_005ECB90 {
 	virtual void s0(); virtual void AddRef();
-	char pad[0x8 - 4];
+	char pad_0x4[0x8 - 4];
 	char pad2[0x8c - 8];
 	float f1, f2, f3;
 	char mode, hooked, done;

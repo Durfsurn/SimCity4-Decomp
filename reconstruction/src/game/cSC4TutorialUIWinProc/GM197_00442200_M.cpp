@@ -5,7 +5,7 @@ struct G197M_00442200 { G197O_00442200 *Ctor_009134D6(); };
 void *__cdecl G197New_009133DA(unsigned n);
 extern G197S_00442200 *DAT_00b43ccc;
 struct G197W_00442200 {
-    char pad[0xc]; char x;
+    char pad_0xad[0xc]; char x;
     void F(int a, int b, int c, void* d, void* e);
 };
 #pragma code_seg(".text$00442200")

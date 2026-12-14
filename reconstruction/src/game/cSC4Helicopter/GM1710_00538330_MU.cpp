@@ -26,7 +26,7 @@ extern A2_00538330* g_b43cf4_00538330;
 extern const float g_a9412c_00538330;
 struct Heli_00538330 {
     V16 V16 V16 V4 V4 V1 virtual int s57_00538330(int);
-    char p4[0x3c]; Pos_00538330 pos; char p4c[0x1d8]; Fx_00538330* fx1; Fx_00538330* fx2; Obj_00538330 o22c; char p230[0x10]; Obj_00538330 o240; char p244[0x10]; Bx_00538330* x254;
+    char pad_u1[0x3c]; Pos_00538330 pos; char pad_0x4c[0x1d8]; Fx_00538330* fx1; Fx_00538330* fx2; Obj_00538330 o22c; char pad_0x230[0x10]; Obj_00538330 o240; char pad_0x244[0x10]; Bx_00538330* x254;
     float Alt_00538330(Pos_00538330*);
     void Base();
     void Up();

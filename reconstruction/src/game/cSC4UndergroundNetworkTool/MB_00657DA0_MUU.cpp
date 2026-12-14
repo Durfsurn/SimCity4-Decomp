@@ -8,8 +8,8 @@
 struct UN7Ref_00657DA0_00657DA0 { V1 V1 virtual void Release(); };
 struct UN7P_00657DA0_00657DA0 { float lo, hi; };
 struct UN7Q_00657DA0_00657DA0 { float a, b; };
-struct UN7Cell_00657DA0_00657DA0 { int x; int z; unsigned int flags; UN7Ref_00657DA0_00657DA0* ref; unsigned char m10; char p11[3]; int m14;
-    char p18[0x51 - 0x18]; unsigned char m51, m52, m53, m54, m55, m56; char p57;
+struct UN7Cell_00657DA0_00657DA0 { int x; int z; unsigned int flags; UN7Ref_00657DA0_00657DA0* ref; unsigned char m10; char pad_0x11[3]; int m14;
+    char pad_0x18[0x51 - 0x18]; unsigned char m51, m52, m53, m54, m55, m56; char p57;
     float a[4]; UN7P_00657DA0_00657DA0 p[4]; UN7Q_00657DA0_00657DA0 q[4]; int idx[5];
     void FUN_00647850();
     UN7Cell_00657DA0_00657DA0* FUN_00632d50(const UN7Cell_00657DA0_00657DA0&); };

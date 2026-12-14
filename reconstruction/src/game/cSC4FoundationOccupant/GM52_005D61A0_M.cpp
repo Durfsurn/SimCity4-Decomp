@@ -1,4 +1,4 @@
-struct G52_005D61A0 { char pad[0x59]; unsigned char v; bool Set(int x); };
+struct G52_005D61A0 { char pad_0xad[0x59]; unsigned char v; bool Set(int x); };
 #pragma code_seg(".text$005D61A0")
 bool G52_005D61A0::Set(int x)
 {

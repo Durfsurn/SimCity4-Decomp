@@ -109,7 +109,7 @@ struct V3_2220_007C2220 { float x, y, z; V3_2220_007C2220(float a, float b, floa
 struct Cam_2220_007C2220 { char GetEyeRay(float *pt, V3_2220_007C2220 *o, V3_2220_007C2220 *d); };
 struct S_2220_007C2220 {
     V64 virtual char F64_007C2220(int, int, V3_2220_007C2220 *, V3_2220_007C2220 *, int, int);
-    char pad[0x88 - 4]; Cam_2220_007C2220 *cam;
+    char pad_0x4[0x88 - 4]; Cam_2220_007C2220 *cam;
     char Pick(int a1, int a2, int a3, int a4);
 };
 #pragma code_seg(".text$007C2220")

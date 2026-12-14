@@ -154,11 +154,11 @@ struct cSC4View3DWin_00abcbc0_VT {        // vtable 00abcbc0, 151 slots (OpenSC4
 };
 // ---- end generated types ----
 //@@block 007EDCD0
-struct Item879 { virtual void v0(); virtual void v1(); virtual void Release(); };
+struct Item879 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
 struct Nd879 { char color; char p[3]; Nd879* parent; Nd879* left; Nd879* right; int key; Item879* val; };
 struct Map879 { Nd879* h; unsigned n; int pad; char Erase(Nd879*); };
 struct CV879 {
-    virtual void v0(); virtual void AddRef(); virtual void Release(); virtual void v3(); virtual void Add(Item879*);
+    virtual void vfn_0x0(); virtual void AddRef(); virtual void Release(); virtual void vfn_0xc(); virtual void Add(Item879*);
     CV879* Ctor();
 };
 void* __cdecl FUN_0090cf54(unsigned);

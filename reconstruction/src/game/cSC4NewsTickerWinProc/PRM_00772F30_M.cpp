@@ -11,7 +11,7 @@ struct O_772F30 { V1 virtual void AddRef(); virtual void Release(); V4 virtual i
 struct N_772F30 { N_772F30 *next; N_772F30 *prev; O_772F30 *val; };
 void *FUN_0090cf54(unsigned);
 struct S_772F30 {
-    char p0[0x40];
+    char pad_u1[0x40];
     N_772F30 *list;
     void FUN_00772f30(O_772F30 *p);
 };

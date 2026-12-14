@@ -9,7 +9,7 @@ int __cdecl SKT_Conv_0081FED0(int e);
 struct SKT_Sock_0081FED0 {
 	virtual void v0(); virtual void v1(); virtual void v2();
 	virtual void S0C();
-	char pad[4]; unsigned sock; char pad2[0x44 - 12]; int code; int native; char pad3[0x5c - 0x4c]; int st;
+	char pad_0xad[4]; unsigned sock; char pad_0xc[0x44 - 12]; int code; int native; char pad_0x4c[0x5c - 0x4c]; int st;
 	bool F_008207F0(unsigned char on);
 	bool F_00820990(unsigned char on);
 	bool F_00820940(unsigned char on);
@@ -280,7 +280,7 @@ int __cdecl SKT_Conv_0081FED0(int e);
 struct G211_Sock_00820890 {
 	virtual void v0(); virtual void v1(); virtual void v2();
 	virtual void S0C();
-	char pad[4]; unsigned sock; char pad2[0x44 - 12]; int code; int native;
+	char pad_0xad[4]; unsigned sock; char pad_0xc[0x44 - 12]; int code; int native;
 	bool F_00820890(bool on, unsigned short t);
 };
 
@@ -308,7 +308,7 @@ int __cdecl SKT_Conv_0081FED0(int e);
 struct G211_Sock_00821010 {
 	virtual void v0(); virtual void v1(); virtual void v2();
 	virtual void S0C();
-	char pad[4]; int sock; char pad2[0x44 - 12]; int code; int native;
+	char pad_0xad[4]; int sock; char pad_0xc[0x44 - 12]; int code; int native;
 	bool F_00821010(char* buf, int* len);
 };
 
@@ -352,7 +352,7 @@ struct G226_Addr { int a, b, c, d; };
 struct G226_Sock3 {
 	virtual void v0(); virtual void v1(); virtual void v2();
 	virtual void S0C();
-	char pad[4]; unsigned sock; char pad1[4]; char bound; char pad1b; G226_Addr addr; char pad2[0x44 - 0x22]; int code; int native;
+	char pad_0xad[4]; unsigned sock; char pad_0xad1[4]; char bound; char pad1b; G226_Addr addr; char pad_0x22[0x44 - 0x22]; int code; int native;
 	bool F_008204E0(const G226_Addr* a);
 };
 #pragma pack(pop)
@@ -382,7 +382,7 @@ struct G226_FD { unsigned count; unsigned fd[64]; };
 struct G226_Sock4 {
 	virtual void v0(); virtual void v1(); virtual void v2();
 	virtual void S0C();
-	char pad[4]; unsigned sock; char pad2[0x44 - 12]; int code; int native;
+	char pad_0xad[4]; unsigned sock; char pad_0xc[0x44 - 12]; int code; int native;
 	bool F_00820760(unsigned ms);
 };
 
@@ -419,7 +419,7 @@ int __cdecl SKT_Conv_0081FED0(int e);
 struct G226_Sock {
 	virtual void v0(); virtual void v1(); virtual void v2();
 	virtual void S0C();
-	char pad[4]; unsigned sock; char pad2[0x44 - 12]; int code; int native;
+	char pad_0xad[4]; unsigned sock; char pad_0xc[0x44 - 12]; int code; int native;
 	bool F_00820A80(unsigned char on);
 	bool F_008209E0(int v);
 	bool F_00820A30(int v);
@@ -458,7 +458,7 @@ int __cdecl SKT_Conv_0081FED0(int e);
 struct G226_Sock2 {
 	virtual void v0(); virtual void v1(); virtual void v2();
 	virtual void S0C();
-	char pad[4]; unsigned sock; char pad2[0x44 - 12]; int code; int native;
+	char pad_0xad[4]; unsigned sock; char pad_0xc[0x44 - 12]; int code; int native;
 	bool F_00821500(unsigned* out, void* addr, bool* got);
 };
 
@@ -493,7 +493,7 @@ int __cdecl SKT_Conv_0081FED0(int e);
 struct SKT_Sock_00821450 {
 	virtual void v0(); virtual void v1(); virtual void v2();
 	virtual void S0C();
-	char pad[4]; unsigned sock; char pad2[0x44 - 12]; int code; int native; char pad3[0x5c - 0x4c]; int st;
+	char pad_0xad[4]; unsigned sock; char pad_0xc[0x44 - 12]; int code; int native; char pad_0x4c[0x5c - 0x4c]; int st;
 	bool F_008207F0(unsigned char on);
 	bool F_00820990(unsigned char on);
 	bool F_00820940(unsigned char on);
@@ -545,7 +545,7 @@ int __cdecl SKT_Conv_0081FED0(int e);
 struct G253_Sock_00820B70 {
 	virtual void v0(); virtual void v1(); virtual void v2();
 	virtual void S0C();
-	char pad[4]; unsigned sock; char pad2[0x44 - 12]; int code; int native;
+	char pad_0xad[4]; unsigned sock; char pad_0xc[0x44 - 12]; int code; int native;
 	bool F(bool* out);
 };
 
@@ -572,7 +572,7 @@ int __cdecl SKT_Conv_0081FED0(int e);
 struct G253_Sock_00820C60 {
 	virtual void v0(); virtual void v1(); virtual void v2();
 	virtual void S0C();
-	char pad[4]; unsigned sock; char pad2[0x44 - 12]; int code; int native;
+	char pad_0xad[4]; unsigned sock; char pad_0xc[0x44 - 12]; int code; int native;
 	bool F(bool* out);
 };
 
@@ -599,7 +599,7 @@ int __cdecl SKT_Conv_0081FED0(int e);
 struct G253_Sock_00820BE0 {
 	virtual void v0(); virtual void v1(); virtual void v2();
 	virtual void S0C();
-	char pad[4]; unsigned sock; char pad2[0x44 - 12]; int code; int native;
+	char pad_0xad[4]; unsigned sock; char pad_0xc[0x44 - 12]; int code; int native;
 	bool F(bool* out, int* ling);
 };
 
@@ -627,7 +627,7 @@ int __cdecl SKT_Conv_0081FED0(int e);
 struct G253_Sock_00820CD0 {
 	virtual void v0(); virtual void v1(); virtual void v2();
 	virtual void S0C();
-	char pad[4]; unsigned sock; char pad2[0x44 - 12]; int code; int native;
+	char pad_0xad[4]; unsigned sock; char pad_0xc[0x44 - 12]; int code; int native;
 	bool F(bool* out);
 };
 
@@ -654,7 +654,7 @@ int __cdecl SKT_Conv_0081FED0(int e);
 struct G253_Sock_00820EE0 {
 	virtual void v0(); virtual void v1(); virtual void v2();
 	virtual void S0C();
-	char pad[4]; unsigned sock; char pad2[0x44 - 12]; int code; int native;
+	char pad_0xad[4]; unsigned sock; char pad_0xc[0x44 - 12]; int code; int native;
 	bool F(bool* out);
 };
 
@@ -681,7 +681,7 @@ int __stdcall SKT_WSAGetLastError_00823EFA();
 struct SKT_Sock {
 	virtual void v0(); virtual void v1(); virtual void v2();
 	virtual void S0C();
-	char pad[4]; unsigned sock; char pad2[0x44 - 12]; int code; int native;
+	char pad_0xad[4]; unsigned sock; char pad_0xc[0x44 - 12]; int code; int native;
 	bool F_00820840(unsigned char on);
 	bool F_00820FB0(char* out);
 };
@@ -719,7 +719,7 @@ struct TV_008206D0 { long sec, usec; };
 struct FS_008206D0 { unsigned count; unsigned arr[64]; };
 struct Sock_008206D0 {
     virtual void v0(); virtual void v1();
-    char pad[4]; unsigned sock; char pad2[0x44 - 12]; int code; int native;
+    char pad_0xad[4]; unsigned sock; char pad_0xc[0x44 - 12]; int code; int native;
     bool Poll(unsigned ms);
 };
 #pragma code_seg()
@@ -761,7 +761,7 @@ bool Sock_008206D0::Poll(unsigned ms)
 struct SKT_Sock_008210A0 {
 	virtual void v0(); virtual void v1(); virtual void v2();
 	virtual void S0C();
-	char pad[4]; unsigned sock; char pad2[0x44 - 12]; int code; int native; char pad3[0x5c - 0x4c]; int st;
+	char pad_0xad[4]; unsigned sock; char pad_0xc[0x44 - 12]; int code; int native; char pad_0x4c[0x5c - 0x4c]; int st;
 	bool F_008207F0(unsigned char on);
 	bool F_00820990(unsigned char on);
 	bool F_00820940(unsigned char on);
@@ -1089,7 +1089,7 @@ int __stdcall SKT_WSAGetLastError_008211A0();
 struct SKT_Sock_008211A0 {
 	virtual void v0(); virtual void v1(); virtual void v2();
 	virtual void S0C();
-	char pad[4]; unsigned sock; char pad2[0x44 - 12]; int code; int native;
+	char pad_0xad[4]; unsigned sock; char pad_0xc[0x44 - 12]; int code; int native;
 	bool F_008211A0(char* buf, int* len);
 };
 #pragma code_seg(".text$008211A0")
@@ -1125,7 +1125,7 @@ int __stdcall gm1273_getpeername_00823F42_00820590(unsigned s, void *name, int *
 struct gm1273_Sock_00820590 {
 	virtual void v0(); virtual void v1(); virtual void v2();
 	virtual void S0C();
-	char pad[4]; unsigned sock; char pad2[0x44 - 12]; int code; int native;
+	char pad_0xad[4]; unsigned sock; char pad_0xc[0x44 - 12]; int code; int native;
 	bool F_00820590(void *addr, unsigned *s);
 };
 #pragma code_seg(".text$00820590")
@@ -1148,7 +1148,7 @@ struct fd_set_008205E0 { unsigned fd_count; SOCKET_008205E0 fd_array[64]; };
 extern "C" int __stdcall select(int n, fd_set_008205E0 *r, fd_set_008205E0 *w, fd_set_008205E0 *e, const timeval_008205E0 *t);
 extern "C" int __stdcall WSAGetLastError_008205E0(void);
 extern "C" int __stdcall ioctlsocket_008205E0(SOCKET_008205E0 s, long cmd, unsigned long *arg);
-struct Sock_008205E0 { char p0[8]; SOCKET_008205E0 s; char p0c[0x38]; int code; int native;
+struct Sock_008205E0 { char pad_u1[8]; SOCKET_008205E0 s; char pad_0xc[0x38]; int code; int native;
   bool Avail(unsigned long *out, unsigned ms); };
 #pragma code_seg(".text$008205E0")
 bool Sock_008205E0::Avail(unsigned long *out, unsigned ms)

@@ -2,18 +2,18 @@
 #pragma intrinsic(strlen)
 struct G193I_00589070 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void AddRef(); };
 struct G193Str_00589070 { char *b; char *e; char *c; void FUN_0044d3a0(const char *f, const char *l); };
-struct G193Node_00589070 { char pad[0x10]; int idx; };
+struct G193Node_00589070 { char pad_0xad[0x10]; int idx; };
 struct G193Tab_00589070 {
-	char pad[0x14];
+	char pad_0xad[0x14];
 	G193I_00589070 **vec;
 	G193Node_00589070 *FUN_0051c9f0(G193Str_00589070 *s);
 };
 int __cdecl FUN_009f0543(int c);
 char *__cdecl FUN_00586ac0(char *f, char *l, char *r, int (__cdecl *fn)(int));
 struct G193_00589070 {
-	char pad[0xc4];
+	char pad_0xad[0xc4];
 	char *m_c4;
-	char pad2[0x10c - 0xc8];
+	char pad_0xc8[0x10c - 0xc8];
 	G193Str_00589070 s;
 	bool Get(const char *name, int idx, G193I_00589070 **pp);
 };

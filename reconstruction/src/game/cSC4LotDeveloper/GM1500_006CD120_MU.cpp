@@ -17,16 +17,16 @@ bool __cdecl SC4ReadGZSerializable_6CD120_006CD120(IStream_6CD120_006CD120 *s, u
 IStream_6CD120_006CD120 *__cdecl ReadBool_6CD120_006CD120(IStream_6CD120_006CD120 *s, bool *b);
 struct Sim_6CD120_006CD120 {
     bool Read(IStream_6CD120_006CD120 *s);
-    char pad0[0x38];
+    char pad_0xad0[0x38];
     short a;
-    char pad3a[2];
+    char pad_0xad3a[2];
     float b;
     float c;
-    char pad44[0x5c - 0x44];
+    char pad_0x44[0x5c - 0x44];
     std::deque<Occ_6CD120_006CD120 *> occ;
     std::deque<Occ_6CD120_006CD120 *>::iterator cursor;
     unsigned int flag;
-    char pad98[4];
+    char pad_0xad98[4];
     int count;
     bool active;
 };

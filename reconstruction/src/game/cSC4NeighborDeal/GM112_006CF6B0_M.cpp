@@ -4,7 +4,7 @@ struct G112_Conn_006CF6B0 {
 };
 struct G112_Node_006CF6B0 { G112_Node_006CF6B0 *next; G112_Node_006CF6B0 *prev; G112_Conn_006CF6B0 *val; };
 struct G112_006CF6B0 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     G112_Node_006CF6B0 *list;
     G112_Conn_006CF6B0 *FindConnection(int t, int x, int z);
 };

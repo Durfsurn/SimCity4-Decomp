@@ -210,7 +210,7 @@ struct Place
 
 struct AgentSim2
 {
-	char pad[0x14];
+	char pad_0xad[0x14];
 	void OnMsgA(MsgA *m);
 	void Bcast2a(MsgQ *m);
 	void Bcast2b(MsgQ *m);

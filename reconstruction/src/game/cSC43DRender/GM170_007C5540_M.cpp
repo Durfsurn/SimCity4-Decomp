@@ -1,9 +1,9 @@
-struct G170J_Msg_007C5540 { char pad[6]; unsigned short fl; };
-struct G170J_Lim_007C5540 { char pad[0x184]; int l184; char p2[0x1ac - 0x188]; int l1ac; char p3[0x1d4 - 0x1b0]; int l1d4; };
-struct G170J_Mid_007C5540 { char pad[0x18]; G170J_Lim_007C5540 *lim; };
-struct G170J_Cur_007C5540 { char pad[0x14]; int val; };
+struct G170J_Msg_007C5540 { char pad_0xad[6]; unsigned short fl; };
+struct G170J_Lim_007C5540 { char pad_0xad[0x184]; int l184; char pad_0x188[0x1ac - 0x188]; int l1ac; char pad_0x1b0[0x1d4 - 0x1b0]; int l1d4; };
+struct G170J_Mid_007C5540 { char pad_0xad[0x18]; G170J_Lim_007C5540 *lim; };
+struct G170J_Cur_007C5540 { char pad_0xad[0x14]; int val; };
 struct G170J_R_007C5540 {
-  char pad[0x48]; G170J_Mid_007C5540 *mid; char p2[0x11c - 0x4c]; G170J_Cur_007C5540 *cur;
+  char pad_0xad[0x48]; G170J_Mid_007C5540 *mid; char pad_0x4c[0x11c - 0x4c]; G170J_Cur_007C5540 *cur;
   bool F007C5540(G170J_Msg_007C5540 *m);
 };
 #pragma code_seg(".text$007C5540")

@@ -16,7 +16,7 @@ struct W1316_005D3800_005D3800 : VO3D_1316_005D3800_005D3800 {
     int fc;
     T1316_005D3800_005D3800 t10;
     T1316_005D3800_005D3800 t1c;
-    int f28, f2c; char f30, f31; char pad32[2];
+    int f28, f2c; char f30, f31; char pad_0xad32[2];
     RP1316_005D3800_005D3800 p34;
     P1316_005D3800_005D3800 p38;
     virtual void a0_005D3800(); virtual void s7();

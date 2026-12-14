@@ -14,7 +14,7 @@ struct B079_0079DB60 { int x; };
 struct D79_0079DB60 : B079_0079DB60, Str79_0079DB60 {};
 struct I79_0079DB60 { V16 virtual void Get(D79_0079DB60* d); };
 struct X79_0079DB60 {
-    char pad[0xd8]; I79_0079DB60* v; D79_0079DB60 d;
+    char pad_0xad[0xd8]; I79_0079DB60* v; D79_0079DB60 d;
     void F(D79_0079DB60& o);
 };
 #pragma code_seg(".text$0079DB60")

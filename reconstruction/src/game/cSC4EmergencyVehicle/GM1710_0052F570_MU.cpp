@@ -34,7 +34,7 @@ struct G998_EV_0052F570 {
     V4 V1 V1 V1 virtual void SetSpd_0052F570(float, float);
     V16 V1 virtual void Go_0052F570(int, int, float, int, int, int, int);
     V16 V16 V1 virtual bool Busy_0052F570();
-    char p0[0x3c]; G998_V3_0052F570 m40; char p1[0x1b0 - 0x4c]; G998_Tw_0052F570 m1b0; char p2[0x2c4 - 0x1b1]; G998_Tgt_0052F570* m2c4; unsigned char m2c8;
+    char pad_u1[0x3c]; G998_V3_0052F570 m40; char pad_0x4c[0x1b0 - 0x4c]; G998_Tw_0052F570 m1b0; char pad_0x1b1[0x2c4 - 0x1b1]; G998_Tgt_0052F570* m2c4; unsigned char m2c8;
     bool DoTeleportTick(float dt);
 };
 template <class T> inline T *W_addr_0052F570(T &r) { return &r; }

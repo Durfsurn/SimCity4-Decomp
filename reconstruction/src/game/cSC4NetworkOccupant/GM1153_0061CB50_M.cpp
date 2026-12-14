@@ -174,9 +174,9 @@ struct G118Sec_0061CB50 {
     bool Base5e8c90();
 };
 struct G118Occ_0061CB50 : G118Pri_0061CB50, G118Sec_0061CB50 {
-    char pad4[0x4c - 8];
+    char pad_0x8[0x4c - 8];
     int f4c;
-    char pad5[0x13c - 0x50];
+    char pad_0x50[0x13c - 0x50];
     unsigned f13c;
     bool Init();
 };

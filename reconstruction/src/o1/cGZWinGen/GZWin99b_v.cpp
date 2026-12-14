@@ -80,10 +80,10 @@ public:
 	virtual void sa0();
 	virtual unsigned ma4();
 	virtual unsigned ma8();
-	char pad[0xf8 - 4];
+	char pad_0x4[0xf8 - 4];
 	unsigned f0f8;
 	unsigned char f0fc[4];
-	char pad2[0x10c - 0x100];
+	char pad_0x100[0x10c - 0x100];
 	cIMsgSink *sink;
 	bool IsInit99BC31();
 	void Init99C2C3();

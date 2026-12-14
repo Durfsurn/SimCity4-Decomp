@@ -36,7 +36,7 @@ struct BaseA_005A08E0 { int a; };
 struct BaseB_005A08E0 { char* b; char* e; char* c; };
 struct Blk_005A08E0 : BaseA_005A08E0, BaseB_005A08E0 {};
 struct Ctx_005A08E0 {
-    char p0[0x90]; Lights_005A08E0* lights; char p1[0x430 - 0x94]; Blk_005A08E0 blk; char p2[0x458 - 0x440]; EVec_005A08E0 eff;
+    char pad_u1[0x90]; Lights_005A08E0* lights; char pad_0x94[0x430 - 0x94]; Blk_005A08E0 blk; char pad_0x440[0x458 - 0x440]; EVec_005A08E0 eff;
 };
 #pragma code_seg(".text$005A08E0")
 void __stdcall ParseEffectLight_005A08E0(Args_005A08E0* args, Ctx_005A08E0* ctx)

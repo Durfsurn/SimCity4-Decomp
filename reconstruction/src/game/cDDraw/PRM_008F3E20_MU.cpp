@@ -47,9 +47,9 @@ struct sDevMode_008F3E20
 	char name[0x24];
 	uint16_t dmSize, dmDriverExtra;
 	uint32_t dmFields;
-	char pad[0x68 - 0x2c];
+	char pad_0x2c[0x68 - 0x2c];
 	uint32_t bpp, pelsW, pelsH;
-	char pad2[0x28];
+	char pad_0xad2[0x28];
 };
 struct sSurf_008F3E20
 {
@@ -129,7 +129,7 @@ public:
 	int h;
 	bool modeChanged;
 	bool ddLoaded;
-	char pad2E[0x2];
+	char pad_0xad2e[0x2];
 	void* hmod;
 	void* hdd;
 	void* pOpen;
@@ -239,7 +239,7 @@ struct sDDSD_008F3E20
 	uint32_t caps;
 };
 struct sRect_008F3E20 { int l, t, r, b; };
-struct sDDCaps_008F3E20 { uint32_t dwSize, dwCaps; char pad[0x17c - 8]; };
+struct sDDCaps_008F3E20 { uint32_t dwSize, dwCaps; char pad_0x8[0x17c - 8]; };
 struct sDDPF_008F3E20 { uint32_t size, flags, fourcc, bpp, r, g, b, a; };
 
 class cDDraw_008F3E20 : public cBackBufIf_008F3E20, public cRZRefCount

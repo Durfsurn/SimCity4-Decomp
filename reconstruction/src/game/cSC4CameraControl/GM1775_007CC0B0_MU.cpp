@@ -13,7 +13,7 @@ struct Mgr_007CC0B0_007CC0B0 { D4_007CC0B0(a) D1_007CC0B0(b) virtual void Q(unsi
 Mgr_007CC0B0_007CC0B0 *__cdecl Mgr_008793EC_007CC0B0();
 void *__cdecl Alloc_009133DA_007CC0B0(unsigned n);
 struct S_007CC0B0_007CC0B0 {
-    char pad[0x100];
+    char pad_0xad[0x100];
     int a[4];
     int b[4];
     void F(int mode);

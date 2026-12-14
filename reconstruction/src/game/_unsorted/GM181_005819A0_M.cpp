@@ -1,12 +1,12 @@
-struct G181_005819A0_S_005819A0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5();
+struct G181_005819A0_S_005819A0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();
   virtual void Sub(void* p, unsigned id); };
 extern G181_005819A0_S_005819A0* DAT_00b43ccc;
 struct G181_005819A0 {
-  char pad[4];
+  char pad_0xad[4];
   int f4;
-  char pad2[0x18];
+  char pad_0xad2[0x18];
   char f20;
-  char pad3[2];
+  char pad_0xad3[2];
   char f23;
   void M(int unused);
 };

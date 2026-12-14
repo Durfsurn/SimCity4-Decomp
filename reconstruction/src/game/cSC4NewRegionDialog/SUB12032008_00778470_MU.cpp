@@ -46,7 +46,7 @@ struct SysServPtr859_00778470 {
 };
 bool __cdecl IsFileNameValid859_00778470(ZRS_00778470_00778470*, int);
 void __cdecl GenericNotificationDialog859_00778470(SLStr859_00778470*, SLStr859_00778470*);
-struct Dlg859_00778470 { char p0[0xc]; Root859_00778470* mc; bool NameConflicts_00778470(ZRS_00778470_00778470*); Btn859_00778470* GetBtnControl_00778470(unsigned); void GZOnOK(); };
+struct Dlg859_00778470 { char pad_u1[0xc]; Root859_00778470* mc; bool NameConflicts_00778470(ZRS_00778470_00778470*); Btn859_00778470* GetBtnControl_00778470(unsigned); void GZOnOK(); };
 #pragma code_seg(".text$00778470")
 void Dlg859_00778470::GZOnOK()
 {

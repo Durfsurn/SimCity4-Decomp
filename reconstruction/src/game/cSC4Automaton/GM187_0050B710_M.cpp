@@ -1,6 +1,6 @@
 struct G187O_0050B710 { int a; int key; };
 struct G187Q_0050B710 {
-    char pad[0xb4];
+    char pad_0xad[0xb4];
     G187O_0050B710** b; G187O_0050B710** e;
     G187O_0050B710* Fn(int k);
 };

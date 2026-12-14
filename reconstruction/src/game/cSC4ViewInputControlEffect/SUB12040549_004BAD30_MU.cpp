@@ -10,19 +10,19 @@ struct Snd4B_004BAD30 { virtual void s0_004BAD30(); virtual void s1(); virtual v
 #pragma code_seg(".text$004BAD30")
 struct V3B_004BAD30 { float x, y, z; V3B_004BAD30& operator=(const Vec4B_004BAD30& o){ x=o.x; y=o.y; z=o.z; return *this; } };
 struct Ev4B_004BAD30 {
-    unsigned char count; unsigned char flags; char pad[0x28 - 2]; V3B_004BAD30 pos;
+    unsigned char count; unsigned char flags; char pad_0x2[0x28 - 2]; V3B_004BAD30 pos;
     void Set(const Vec4B_004BAD30 &p) { pos = p; flags |= 1; count++; }
 };
 struct Eff4B_004BAD30 { virtual void s0_004BAD30(); virtual void s1(); virtual void s2(); virtual void Start(int a); virtual void Stop(int a); virtual bool IsRunning();
     virtual void s6_004BAD30(); virtual void s7_004BAD30(); virtual void OnEvent(Ev4B_004BAD30 *ev); };
 struct Ctl4B_004BAD30 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     View4B_004BAD30 *view;
-    char pad20[0x28 - 0x20];
+    char pad_0x20[0x28 - 0x20];
     bool f28; bool f29; bool f2a; char pad2b;
     Vec4B_004BAD30 pos;
     Ev4B_004BAD30 ev;
-    char pad6c[0x8f - 0x6c];
+    char pad_0x6c[0x8f - 0x6c];
     bool f8f;
     Snd4B_004BAD30 *s90; Snd4B_004BAD30 *s94; int f98; Eff4B_004BAD30 *e9c; Eff4B_004BAD30 *ea0;
     bool OnMouseMove(int x, int z, unsigned int keys);

@@ -1,4 +1,4 @@
-struct Obj005D30B0_005D30B0 { virtual void d0(); virtual void AddRef(); };
+struct Obj005D30B0_005D30B0 { virtual void vfn_0x0(); virtual void AddRef(); };
 struct Sub005D30B0_005D30B0 { int a,b,c; void Init_005D2EB0(const Sub005D30B0_005D30B0* o); };
 struct V005D30B0_005D30B0 { unsigned key; int f4, f8; Sub005D30B0_005D30B0 s; };
 struct N005D30B0_005D30B0 { int color; N005D30B0_005D30B0* parent; N005D30B0_005D30B0* left; N005D30B0_005D30B0* right; V005D30B0_005D30B0 val; };

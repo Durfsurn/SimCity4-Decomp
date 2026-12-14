@@ -10,7 +10,7 @@ struct It12 { N12* n; It12(N12* x) : n(x) {} It12(const It12& o) : n(o.n) {} };
 struct L12 { N12* head; It12 erase(It12 pos); };
 struct M12 { void* header; void* find(K12* k); unsigned erase(K12* k); };
 struct Out12 { V4 V4 V4 V1 virtual void Changed(); };
-struct Self12 { char pad[0x10]; L12 list; M12 map; bool Remove(Obj12* p, bool notify); };
+struct Self12 { char pad_0xad[0x10]; L12 list; M12 map; bool Remove(Obj12* p, bool notify); };
 void __cdecl FUN_006678c0(unsigned m);
 #pragma code_seg(".text$00668D70")
 bool Self12::Remove(Obj12* p, bool notify)

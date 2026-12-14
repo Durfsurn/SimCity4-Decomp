@@ -1,11 +1,11 @@
 struct CS_GCD0_005C0CD0 { virtual void f0_005C0CD0(); virtual void Lock(); virtual void Unlock(); };
-struct Own_GCD0_005C0CD0 { bool busy; char pad[0x0f]; CS_GCD0_005C0CD0 cs; };
+struct Own_GCD0_005C0CD0 { bool busy; char pad_0xad[0x0f]; CS_GCD0_005C0CD0 cs; };
 struct Holder_GCD0_005C0CD0 { CS_GCD0_005C0CD0 *c; Holder_GCD0_005C0CD0(CS_GCD0_005C0CD0 *p) : c(p) { c->Lock(); } ~Holder_GCD0_005C0CD0() { c->Unlock(); } };
 
 struct S_GCD0_005C0CD0 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     unsigned m18;
-    char pad2[0x28 - 0x1c];
+    char pad_0x1c[0x28 - 0x1c];
     Own_GCD0_005C0CD0 *m28;
     bool Set(unsigned v);
 };

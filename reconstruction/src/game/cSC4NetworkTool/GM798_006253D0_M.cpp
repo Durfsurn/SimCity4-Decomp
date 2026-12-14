@@ -4,7 +4,7 @@ struct Key { int a; unsigned b, c; };
 struct Ini { char buf[0x3c]; void open(IFile *f); void close(); };
 struct RNode { char _0[4]; RNode *parent; RNode *left; RNode *right; };
 struct RMap { RNode *head; int size; void eraseSub(RNode *n); };
-struct TI { int x; char pad[0x110]; };
+struct TI { int x; char pad_0xad[0x110]; };
 extern TI g_b453c4[13];
 extern RMap g_b466d0;
 extern char g_b0b544[], g_b0b550[], g_b0b538[], g_b452b0[];

@@ -193,7 +193,7 @@ extern char g_endName_00980F87[];          // 0x00AD9FE4
 struct cIoBuf_00980F87
 {
 	void *vptr;
-	char pad[12];
+	char pad_0xad[12];
 	cIoBuf_00980F87 *InitText_00980F87(cIGZPropertyRecord_00980F87 *record);     // 0x0097EE84 (cGZPropertyTextIO)
 	cIoBuf_00980F87 *InitRecord_00980F87(cIGZPropertyRecord_00980F87 *record);   // 0x0097EB78 (cGZPropertyRecordIO)
 };
@@ -300,13 +300,13 @@ bool cGZPropertyFile_00980F87::NAME(cGZPropertyHeader_00980F87 const *h, T const
 struct cTextIoV_00980F87
 {
 	void *vptr;
-	char pad[12];
+	char pad_0xad[12];
 	cTextIoV_00980F87(cIGZPropertyRecord_00980F87 *record);     // 0x0097EE84
 };
 struct cRecIoV_00980F87
 {
 	void *vptr;
-	char pad[12];
+	char pad_0xad[12];
 	cRecIoV_00980F87(cIGZPropertyRecord_00980F87 *record);   // 0x0097EB78
 };
 #pragma code_seg(".text$00980F87")

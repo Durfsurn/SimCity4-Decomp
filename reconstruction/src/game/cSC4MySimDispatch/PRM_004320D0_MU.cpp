@@ -11,11 +11,11 @@ struct cSC4MySimDispatch_VT_004320D0 {        // vtable 00a857a4, 6 slots (OpenS
 };
 // ---- end generated types ----
 struct G123_Dsp_004320D0_004320D0 {
-    char pad0[0x34];
+    char pad_0xad0[0x34];
     int cnt;
-    char pad1[0x48 - 0x38];
+    char pad_0x38[0x48 - 0x38];
     unsigned flags;
-    char pad2[4];
+    char pad_0xad2[4];
     W_prmw_004320D0<unsigned> f50;
     void Notify_00431A30_004320D0(unsigned id, unsigned a, unsigned b, int c);
     bool Has_004320D0(unsigned m) { return (flags & m) == m; }

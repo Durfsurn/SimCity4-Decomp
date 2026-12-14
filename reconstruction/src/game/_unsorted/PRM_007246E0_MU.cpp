@@ -1,4 +1,4 @@
-struct N007246E0_007246E0 { char pad[0x13]; N007246E0_007246E0 *next; };
+struct N007246E0_007246E0 { char pad_0xad[0x13]; N007246E0_007246E0 *next; };
 struct L007246E0_007246E0 { N007246E0_007246E0 *head; void Free(N007246E0_007246E0 *n); void Erase(N007246E0_007246E0 *n); };
 #pragma code_seg(".text$007246E0")
 void L007246E0_007246E0::Erase(N007246E0_007246E0 *n)

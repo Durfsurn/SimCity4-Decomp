@@ -30,9 +30,9 @@ char FUN_005fd390_0080CDE0(void*, unsigned int, void*);
 int FUN_0090f574_0080CDE0(void*, const char*, ...);
 struct TS_0080CDE0_0080CDE0 {
   V16 V4 V4 V4 V1 V1 virtual void a30_0080CDE0(void*);
-  int p4; char props[0x14]; int f1c; char p20[0x18]; int f38;
-  int v3c; char* f40; char* f44; char p48[8];
-  int v50; char* f54; char* f58; char p5c[8];
+  int p4; char props[0x14]; int f1c; char pad_0x20[0x18]; int f38;
+  int v3c; char* f40; char* f44; char pad_0x48[8];
+  int v50; char* f54; char* f58; char pad_0x5c[8];
   int f64; int f68[2]; int f70[2]; int f78[2]; int f80[2]; int f88; int f8c; int f90;
   char FUN_0080cde0(void* stream);
 };

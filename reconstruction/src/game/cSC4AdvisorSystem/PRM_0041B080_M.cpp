@@ -603,7 +603,7 @@ struct K41B_Str { int vt; K41B_SS s; int x;
   __forceinline ~K41B_Str() { vt = 0xa80810; if (s.b) k41b_free(s.b); }
   void Trim(); char* c_str(); int Strlen(); K41B_Tok* Right(K41B_Tok*, int); void Assign(K41B_Tok*);
 };
-struct K41B_T { char pad[0x58]; void* f58; char DoLink(void* obj); };
+struct K41B_T { char pad_0xad[0x58]; void* f58; char DoLink(void* obj); };
 #pragma code_seg(".text$0041B080")
 char K41B_T::DoLink(void* obj)
 {

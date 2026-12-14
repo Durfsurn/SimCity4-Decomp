@@ -39,7 +39,7 @@ struct FiltAE_006AEE90 : FiltBaseAE_006AEE90 {
 struct PtAE_006AEE90 { int x, z; };
 struct MgrAE_006AEE90 { V16 V16 V4 V4 virtual void Find(ListAE_006AEE90*, PtAE_006AEE90*, PtAE_006AEE90*, FiltAE_006AEE90*, int); };
 struct A1_Sim_006AEE90 {
-    char pad0[0x50]; MgrAE_006AEE90* mgr; char pad54[0x8c - 0x54]; int cell;
+    char pad_0xad0[0x50]; MgrAE_006AEE90* mgr; char pad_0x54[0x8c - 0x54]; int cell;
     unsigned char Score_006AEE90(OccAE_006AEE90*);
     char FUN_006aee90(int x, int z);
 };

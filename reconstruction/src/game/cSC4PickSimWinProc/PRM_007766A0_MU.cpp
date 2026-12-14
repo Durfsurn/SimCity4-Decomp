@@ -34,8 +34,8 @@ void G175_Er2_007766A0_007766A0(int a, int b, char *t);
 void G175_Free_007766A0_007766A0(int p);
 struct G175_T_007766A0_007766A0 {
 	virtual void d0_007766A0(); virtual void AddRef(); virtual void Release();
-	int pad[3]; G175_A_007766A0_007766A0 *a; int p14; char pad2[0x24 - 0x18]; char f24;
-	char pad3[0x4c - 0x25]; G175_D_007766A0_007766A0 *d; int l50; int l54;
+	int pad[3]; G175_A_007766A0_007766A0 *a; int p14; char pad_0x18[0x24 - 0x18]; char f24;
+	char pad_0x25[0x4c - 0x25]; G175_D_007766A0_007766A0 *d; int l50; int l54;
 	void F();
 };
 #pragma code_seg(".text$007766A0")

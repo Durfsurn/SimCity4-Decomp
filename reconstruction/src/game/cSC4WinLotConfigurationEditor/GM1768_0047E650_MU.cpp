@@ -25,7 +25,7 @@ extern long DAT_00b43dc8_0047E650;
 struct K3_0047E650 { int a, b, c; K3_0047E650() {} K3_0047E650(int x, int y, int z) : a(x), b(y), c(z) {} };
 Win* __cdecl FUN_005f9390_0047E650(K3_0047E650*, int, unsigned);
 struct IV_0047E650 { unsigned* b; unsigned* e; unsigned* c; unsigned size() const { return e - b; } char FUN_006bdf10(int, int*); };
-struct Obj_0047E650 { char pad[0x28]; IV_0047E650 ids; };
+struct Obj_0047E650 { char pad_0xad[0x28]; IV_0047E650 ids; };
 struct Ed_0047E650 {
     void *vt; Kid_0047E650* k;
     void FUN_0047e650(Obj_0047E650* o);

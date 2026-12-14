@@ -143,12 +143,12 @@ struct cF99LogIfX
 	void Add(const char *name, cF99Be *be);   // slot 3 (0x00934D4B), bound by address
 	void Dump(cF99Out *out);   // 0x00933FAA
 
-	unsigned char pad4[8];
+	unsigned char pad_0xad4[8];
 	cF99ListB backends;        // +0x0C
 	void *treeHeader;          // +0x10
 	unsigned char treeRest[8];
 	int defLevel;              // +0x1C
-	unsigned char pad20[0x2C - 0x20];
+	unsigned char pad_0x20[0x2C - 0x20];
 	cF99LockObj lock;          // +0x2C
 };
 struct cF99LogD : public cF99LogBaseD, public cF99LogIfX {};

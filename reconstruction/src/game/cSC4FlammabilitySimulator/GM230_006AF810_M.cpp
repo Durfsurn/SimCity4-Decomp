@@ -20,8 +20,8 @@ struct G230F_S_006AF810 { virtual void s0(); virtual void s1(); virtual void s2(
 extern G230F_S_006AF810 *DAT_00b43dc0;
 unsigned __cdecl G230F_Copy_006143E0(unsigned a, unsigned b, unsigned c, void* d, int e);
 struct G230F_C_006AF810 {
-    char pad[0x40]; G230F_L_006AF810 *l;
-    char pad2[0x60 - 0x44]; unsigned char f60; char pad3[7];
+    char pad_0xad[0x40]; G230F_L_006AF810 *l;
+    char pad_0x44[0x60 - 0x44]; unsigned char f60; char pad_0xad3[7];
     int f68; int f6c; unsigned f70; unsigned f74;
     void Fn_006AF810();
     void Fn_006AE940();

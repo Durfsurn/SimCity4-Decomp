@@ -4,7 +4,7 @@ struct N121_006F6250 { N121_006F6250 *next, *prev; O121_006F6250 *val; };
 struct L121_006F6250 { N121_006F6250 *head; N121_006F6250 *end() { return head; } N121_006F6250 *find(O121_006F6250 *o) { N121_006F6250 *n = head->next; for (; n != head; n = n->next) if (n->val == o) return n; return n; } };
 struct C121_006F6250 {
     virtual void w0(); virtual void w1(); virtual void w2(); virtual void w3(); virtual void w4(); virtual void w5(); virtual void w6(); virtual void w7(); virtual void w8(); virtual void w9(); virtual void w10(); virtual void w11(); virtual void w12(); virtual void w13(); virtual void Pos(O121_006F6250 *o, V121_006F6250 *v);
-    char pad[0x80 - 4];
+    char pad_0x4[0x80 - 4];
     L121_006F6250 lst;
     void F_006F6110(int x, int y, int z);
     void F(O121_006F6250 *o);

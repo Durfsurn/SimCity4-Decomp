@@ -33,7 +33,7 @@ struct cSC4GlyphTextureManager_00aa2ad4_VT_005D8A00 {        // vtable 00aa2ad4,
 };
 // ---- end generated types ----
 struct Rel5_005D8A00 { virtual void a0_005D8A00(); virtual void a1_005D8A00(); virtual void Release(); };
-struct Ob5b_005D8A00 { virtual void a0_005D8A00(); virtual void a1_005D8A00(); virtual void Release(); char pad[0x38 - 4]; Rel5_005D8A00 *f38; };
+struct Ob5b_005D8A00 { virtual void a0_005D8A00(); virtual void a1_005D8A00(); virtual void Release(); char pad_0x4[0x38 - 4]; Rel5_005D8A00 *f38; };
 struct N5_005D8A00 { int c; N5_005D8A00 *parent, *left, *right; int key[6]; Ob5b_005D8A00 *o; };
 struct It5_005D8A00 {
     N5_005D8A00 *node;
@@ -62,7 +62,7 @@ struct Gs_005D8A00 { virtual void a0_005D8A00(); virtual void a1_005D8A00(); vir
 Gs_005D8A00 *__cdecl FUN_00913bc3_005D8A00();
 struct P5_005D8A00 { virtual void p0_005D8A00(); };
 struct A5_005D8A00 { virtual bool F(); };
-struct X5_005D8A00 { virtual void x0(); char pad[0x14]; };
+struct X5_005D8A00 { virtual void x0(); char pad_0xad[0x14]; };
 struct B5_005D8A00 { virtual void b0_005D8A00(); };
 struct Mgr5_005D8A00 : P5_005D8A00, A5_005D8A00, X5_005D8A00, B5_005D8A00 {
     int f24;

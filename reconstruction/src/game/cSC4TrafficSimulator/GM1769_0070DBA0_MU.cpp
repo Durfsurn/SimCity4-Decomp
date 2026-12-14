@@ -122,17 +122,17 @@ struct G995b_Msg_0070DBA0 {
     virtual void SetVoid1(void*);
     V16 V4
     virtual void SetVoid2(void*);
-    char pad[0x28];
+    char pad_0xad[0x28];
 };
 struct G995b_Disp_0070DBA0 { V4 virtual void Post(G995b_Msg_0070DBA0*, int); };
 struct G995b_Src_0070DBA0 { V4 V4 V1 V1 virtual float* GetLevel(); };
 struct G995b_Rand_0070DBA0 { double RandomDoubleUniform(); };
 //<<
 struct G995b_Traffic_0070DBA0 {
-    char p0[0x18]; G995b_Disp_0070DBA0 *disp; char p1[0x414 - 0x1c]; bool b414; char p415[3]; float f418;
-    char p2[0x6fc - 0x41c]; G995b_Rand_0070DBA0 *rnd; char p3[0x728 - 0x700]; G995b_Src_0070DBA0 *src;
-    char p4[0x778 - 0x72c]; __int64 cnt; char p5[0x7a4 - 0x780]; int state; unsigned n7a8;
-    char p6[0xb94 - 0x7ac]; float thr1; float thr2; unsigned nb9c; float kba0;
+    char pad_u1[0x18]; G995b_Disp_0070DBA0 *disp; char pad_0x1c[0x414 - 0x1c]; bool b414; char pad_0x415[3]; float f418;
+    char pad_0x41c[0x6fc - 0x41c]; G995b_Rand_0070DBA0 *rnd; char pad_0x700[0x728 - 0x700]; G995b_Src_0070DBA0 *src;
+    char pad_0x72c[0x778 - 0x72c]; __int64 cnt; char pad_0x780[0x7a4 - 0x780]; int state; unsigned n7a8;
+    char pad_0x7ac[0xb94 - 0x7ac]; float thr1; float thr2; unsigned nb9c; float kba0;
     void UpdateStrikes();
 };
 #pragma code_seg(".text$0070DBA0")

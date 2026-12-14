@@ -1,11 +1,11 @@
 struct G193T_006BD810 { float FUN_005f4250(float x); };
 struct G193_006BD810 {
-	char pad[0x60];
+	char pad_0xad[0x60];
 	float f60, f64, f68;
 	int i6c;
-	char pad2[0x84 - 0x70];
+	char pad_0x70[0x84 - 0x70];
 	G193T_006BD810 *t84;
-	char pad3[0x98 - 0x88];
+	char pad_0x88[0x98 - 0x88];
 	float f98;
 	unsigned char Lookup(float x);
 };

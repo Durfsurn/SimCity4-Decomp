@@ -1,10 +1,10 @@
 //@@block 0075DA90
 extern "C" double __stdcall sqrt(double);
 #pragma intrinsic(sqrt)
-struct Ter_F_0075DA90 { char pad[0x84]; int offs[8]; unsigned char GetNeighbors(int x, int y); };
+struct Ter_F_0075DA90 { char pad_0xad[0x84]; int offs[8]; unsigned char GetNeighbors(int x, int y); };
 struct Cell9_F_0075DA90 { float h; float rest[8]; };
 struct Lava_F_0075DA90 {
-    char pad0[0x14]; Ter_F_0075DA90* ter; char pad1[0x20]; int w; char pad2[0xc]; float* lava; char pad3[0x40]; Cell9_F_0075DA90* cells;
+    char pad_0xad0[0x14]; Ter_F_0075DA90* ter; char pad_0xad1[0x20]; int w; char pad_0xad2[0xc]; float* lava; char pad_0xad3[0x40]; Cell9_F_0075DA90* cells;
     int F(int cell);
 };
 #pragma code_seg(".text$0075DA90")

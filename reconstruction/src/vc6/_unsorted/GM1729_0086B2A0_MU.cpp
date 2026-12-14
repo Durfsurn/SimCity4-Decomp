@@ -1,5 +1,5 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
-struct G22Hd_0086B2A0 { char pad[8]; int a; int b; };
+struct G22Hd_0086B2A0 { char pad_0xad[8]; int a; int b; };
 struct E86B_0086B2A0 { G22Hd_0086B2A0 *h; int x; };
 extern bool DAT_00b50a78_0086B2A0;
 extern E86B_0086B2A0 *DAT_00b50ae8_0086B2A0;

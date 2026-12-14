@@ -1,7 +1,7 @@
 struct Obj_00741DE0 { char d; };
-struct E_00741DE0 { char p[0x22]; unsigned short flags; };
+struct E_00741DE0 { char pad_u1[0x22]; unsigned short flags; };
 struct C_00741DE0 {
-	char p[0x5c]; unsigned count; char p2[0xc]; E_00741DE0 *arr;
+	char pad_u2[0x5c]; unsigned count; char pad_u3[0xc]; E_00741DE0 *arr;
 	void M(char (Obj_00741DE0::*fn)(unsigned), int off, unsigned short mask);
 };
 #pragma code_seg(".text$00741DE0")

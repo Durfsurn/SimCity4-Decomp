@@ -177,14 +177,14 @@ virtual void G132AC_G_d5();
 virtual void G132AC_G_d6();
 virtual void G132AC_G_d7();
 virtual void G132AC_G_d8();
-virtual void V9(int a, G132AC_Y_00764850 *y, int b);
+virtual void vfn_0x24(int a, G132AC_Y_00764850 *y, int b);
 };
 G132AC_G_00764850 *__cdecl G132AC_F913C46();
 struct G132AC_00764850 {
  virtual void v0();
- char pad[0xc];
+ char pad_0xad[0xc];
  G132AC_P_00764850 *p10; G132AC_Q_00764850 *p14;
- char pad2[0x150-0x18];
+ char pad_0x18[0x150-0x18];
  float f[12];
  void Cancel();
 };
@@ -195,6 +195,6 @@ void G132AC_00764850::Cancel()
  for (int i = 0; i < 12; i++)
   p14->V37(i, f[i] * 0.1f);
  y->V68(1, 0);
- G132AC_F913C46()->V9(0xf, y, 0);
+ G132AC_F913C46()->vfn_0x24(0xf, y, 0);
 }
 #pragma code_seg()

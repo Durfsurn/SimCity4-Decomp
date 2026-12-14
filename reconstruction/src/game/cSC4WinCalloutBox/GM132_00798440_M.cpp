@@ -160,7 +160,7 @@ G132Q_G_00798440 *__cdecl G132Q_Get913C1A();
 struct G132Q_00798440 {
  virtual void v0();
  G132Q_Sub_00798440 sub;
- char pad[0x12c-8];
+ char pad_0x8[0x12c-8];
  unsigned flags;
  int pad2;
  G132Q_Img_00798440 *icon;

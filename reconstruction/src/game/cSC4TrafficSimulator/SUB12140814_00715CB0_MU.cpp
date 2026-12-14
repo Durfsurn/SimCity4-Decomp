@@ -9,9 +9,9 @@ struct cISC4Lot_00715CB0 { virtual void v00_00715CB0(); virtual void v04_00715CB
 struct cIResMgr_00715CB0 { virtual void v00_00715CB0(); virtual void v04_00715CB0(); virtual void v08_00715CB0(); virtual void v0c_00715CB0(); virtual void v10_00715CB0(); virtual void v14_00715CB0(); virtual cISC4Occupant_00715CB0 *Get(unsigned a, unsigned b, int c); };
 struct SwitchInfo_00715CB0 {
     cISC4Lot_00715CB0 *lot;
-    char pad4[0xc];
+    char pad_0xad4[0xc];
     unsigned char flags;
-    char pad11[0xb];
+    char pad_0xad11[0xb];
     V317b_00715CB0 rules;
     unsigned short mask;
 };

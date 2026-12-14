@@ -1,6 +1,6 @@
 struct Q_7D3B10_007D3B10 { int x, y, z; };
 struct T_7D3B10_007D3B10 {
-    int a0, a1, a2, a3, a4, a5; Q_7D3B10_007D3B10 q; char c; char pad[3];
+    int a0, a1, a2, a3, a4, a5; Q_7D3B10_007D3B10 q; char c; char pad_0xad[3];
     int b0, b1, b2, b3, b4, b5, b6, b7, b8, b9, b10, b11, b12, b13, b14, b15;
     T_7D3B10_007D3B10 *Assign(const T_7D3B10_007D3B10 *p);
 };

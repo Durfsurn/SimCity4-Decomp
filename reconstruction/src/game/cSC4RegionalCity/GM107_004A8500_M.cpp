@@ -1,10 +1,10 @@
-struct G107N_004A8500 { char pad[0x14]; unsigned val; };
+struct G107N_004A8500 { char pad_0xad[0x14]; unsigned val; };
 struct G107M_004A8500 {
     G107N_004A8500 *end;
     void Find(G107N_004A8500 **out, const unsigned *k);
 };
 struct G107_004A8500 {
-    char pad[0x3c];
+    char pad_0xad[0x3c];
     G107M_004A8500 m;
     unsigned GetPopulation(unsigned id);
 };

@@ -9,7 +9,7 @@ struct G113T_0048A3F0_0048A3F0 {
     G113It_0048A3F0_0048A3F0 find(const int &k);
 };
 struct G113S_0048A3F0_0048A3F0 {
-    char pad[0x20]; G113T_0048A3F0_0048A3F0 t;
+    char pad_0xad[0x20]; G113T_0048A3F0_0048A3F0 t;
     void Unreg(int key);
 };
 #pragma code_seg(".text$0048A3F0")

@@ -50,7 +50,7 @@ struct Ob_6A2C_006A2C80 { V16 virtual void F16(float); };
 typedef std::map<unsigned, unsigned short> SM_006A2C80;
 struct R_6A2C_006A2C80 { int m0; int p4, p8; std::vector<SM_006A2C80> v; };
 struct M_6A2C_006A2C80 { V16 V4 V4 V4 V1 V1 virtual unsigned F30(int, int); V4 V4 virtual R_6A2C_006A2C80* F39(int); };
-struct T_6A2C_006A2C80 { char p[0x3c]; M_6A2C_006A2C80* m3c; char p40[0x50 - 0x40]; std::map<unsigned, Ob_6A2C_006A2C80*> m50; void F(int k, int a2, char add); };
+struct T_6A2C_006A2C80 { char pad_u1[0x3c]; M_6A2C_006A2C80* m3c; char pad_0x40[0x50 - 0x40]; std::map<unsigned, Ob_6A2C_006A2C80*> m50; void F(int k, int a2, char add); };
 #pragma code_seg(".text$006A2C80")
 void T_6A2C_006A2C80::F(int k, int a2, char add)
 {

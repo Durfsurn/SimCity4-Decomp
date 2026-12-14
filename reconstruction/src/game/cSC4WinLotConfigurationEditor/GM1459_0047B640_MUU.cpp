@@ -1,7 +1,7 @@
 //@@block 0047B640
-struct K3Lot_0047B640_0047B640 { char pad[0x20]; unsigned char w, h; };
-struct K3Box_0047B640_0047B640 { char pad[0x10]; float x0, z0, x1, z1; };
-struct K3Ed_0047B640_0047B640 { char pad[0x190]; K3Lot_0047B640_0047B640 *lot; int IsWithin(K3Box_0047B640_0047B640 *b, char alt); };
+struct K3Lot_0047B640_0047B640 { char pad_0xad[0x20]; unsigned char w, h; };
+struct K3Box_0047B640_0047B640 { char pad_0xad[0x10]; float x0, z0, x1, z1; };
+struct K3Ed_0047B640_0047B640 { char pad_0xad[0x190]; K3Lot_0047B640_0047B640 *lot; int IsWithin(K3Box_0047B640_0047B640 *b, char alt); };
 #pragma code_seg(".text$0047B640")
 int K3Ed_0047B640_0047B640::IsWithin(K3Box_0047B640_0047B640 *b, char alt)
 {

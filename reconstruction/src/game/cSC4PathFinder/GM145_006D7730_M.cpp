@@ -1,5 +1,5 @@
 struct G145Nd_006D7730 {
-    unsigned key; int f4; int f8; int fc; char b10; char b11; char pad[6]; G145Nd_006D7730 *next; unsigned bucket; char pad2[4];
+    unsigned key; int f4; int f8; int fc; char b10; char b11; char pad_0xad[6]; G145Nd_006D7730 *next; unsigned bucket; char pad_0xad2[4];
 };
 struct G145V_006D7730 {
     char **begin; char **end;

@@ -1,6 +1,6 @@
 //@@block 00473CE0
 typedef unsigned int uint;
-struct Cb { int (*fn)(void*, uint, uint, void*); void* arg; char pad[32]; unsigned char flags; };
+struct Cb { int (*fn)(void*, uint, uint, void*); void* arg; char pad_0xad[32]; unsigned char flags; };
 struct Ex { int a[5]; };
 void __fastcall FUN_009166d4(Ex* c);
 void __fastcall FUN_00915eb5(Ex* c);

@@ -16,7 +16,7 @@ virtual void G132AD_O_d13();
 virtual void G132AD_O_d14();
 virtual void G132AD_O_d15();
 virtual void V16(int a);
- char pad[0x2c-4];
+ char pad_0x4[0x2c-4];
  G132AD_O_00475AA0 *Ctor009134D6();
 };
 struct G132AD_G_00475AA0 {

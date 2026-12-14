@@ -11,7 +11,7 @@ struct G64_T_00641C40 {
 };
 struct G64_K_00641C40 { int a, b; };
 struct G64_P_00641C40 { G64_K_00641C40 k; G64_T_00641C40 v; __forceinline G64_P_00641C40(const G64_K_00641C40& kk, const G64_T_00641C40& vv) : k(kk), v(vv) {} __forceinline ~G64_P_00641C40() {} };
-struct G64_Node_00641C40 { char p[0x10]; G64_K_00641C40 k; G64_T_00641C40 v; };
+struct G64_Node_00641C40 { char pad_u1[0x10]; G64_K_00641C40 k; G64_T_00641C40 v; };
 struct G64_It_00641C40 { G64_Node_00641C40* n; G64_It_00641C40(G64_Node_00641C40* x) : n(x) {} G64_It_00641C40(const G64_It_00641C40& o) : n(o.n) {} G64_It_00641C40& operator=(const G64_It_00641C40& o) { n = o.n; return *this; } };
 struct G64_Map_00641C40 {
     G64_Node_00641C40* hdr;

@@ -1,7 +1,7 @@
 struct G148_I_0080DAE0 {
-    virtual void i0(); virtual void i1(); virtual void i2(); virtual void i3(); virtual void i4(); virtual void i5();
-    virtual void i6(); virtual void i7(); virtual void i8(); virtual void i9(); virtual void i10(); virtual void i11();
-    virtual void i12(); virtual void i13(); virtual void i14(); virtual void i15(); virtual void i16();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();
+    virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c();
+    virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40();
     virtual bool Avail();
 };
 struct G148_N_0080DAE0 {
@@ -11,7 +11,7 @@ struct G148_N_0080DAE0 {
     G148_I_0080DAE0* val;
 };
 struct G148_C_0080DAE0 {
-    char pad[0x30];
+    char pad_0xad[0x30];
     G148_N_0080DAE0* hdr;
     int F();
 };

@@ -12,7 +12,7 @@ template <class T> __forceinline const T &maxref_006BF6A0(const T &a, const T &b
 __forceinline int FastRound_006BF6A0(float f) { f += 12582912.0f; return *(int *)&f - 0x4b400000; }
 struct cSC4Lot_006BF6A0 {
     virtual void f0_006BF6A0(); virtual void f1(); virtual void f2(); virtual int GetID();
-    char pad[0x6c - 4]; float jobs[3];
+    char pad_0x4[0x6c - 4]; float jobs[3];
     void UpdateJobs();
 };
 __forceinline float Ratio_006BF6A0(float a, float b) { return a / b; }

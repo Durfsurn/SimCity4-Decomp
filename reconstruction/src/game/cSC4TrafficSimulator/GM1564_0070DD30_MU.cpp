@@ -105,7 +105,7 @@ struct G199T_0070DD30_0070DD30 { virtual void a0_0070DD30(); virtual void a1_007
 struct G199S_0070DD30_0070DD30 { virtual void b0_0070DD30(); virtual void b1_0070DD30(); virtual void b2_0070DD30(); virtual void b3_0070DD30(); virtual void b4_0070DD30(); virtual void b5_0070DD30(); virtual void b6_0070DD30(); virtual void b7_0070DD30(); virtual void b8_0070DD30(); virtual void b9_0070DD30(); virtual void b10_0070DD30(); virtual void b11_0070DD30(); virtual void b12_0070DD30(); virtual void b13_0070DD30(); virtual void b14_0070DD30(); virtual void b15_0070DD30(); virtual void b16_0070DD30(); virtual void b17_0070DD30(); virtual void b18_0070DD30(); virtual void b19_0070DD30(); virtual void b20_0070DD30(); virtual void b21_0070DD30(); virtual void b22_0070DD30(); virtual void b23_0070DD30(); virtual void b24_0070DD30(); virtual void b25_0070DD30(); virtual void b26_0070DD30(); virtual void b27_0070DD30(); virtual void b28_0070DD30(); virtual void b29_0070DD30(); virtual void b30_0070DD30(); virtual void b31_0070DD30(); virtual void b32_0070DD30(); virtual void b33_0070DD30(); virtual void b34_0070DD30(); virtual void b35_0070DD30(); virtual void b36_0070DD30(); virtual void b37_0070DD30(); virtual G199T_0070DD30_0070DD30 *Get(int i); };
 G199S_0070DD30_0070DD30 *G199G_00913D7A_0070DD30();
 struct G199H_0070DD30_0070DD30 {
-  char pad[0x28]; int f28, f2c;
+  char pad_0xad[0x28]; int f28, f2c;
   void F(int *px, int *py, bool flip);
 };
 #pragma code_seg(".text$0070DD30")

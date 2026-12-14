@@ -5,7 +5,7 @@ struct S8 { void *vp; void *vc; char flag; void Close(); };
 struct H28_0057CF40 { char c; void Clean(); };
 struct H34_0057CF40 { char *p; void Clean(); };
 struct O57_0057CF40 {
-    void *v0; int f4; S8 s8; char pad1[0x28 - 0x14]; H28_0057CF40 h28; char pad2[0x34 - 0x29]; H34_0057CF40 h34;
+    void *v0; int f4; S8 s8; char pad_0x14[0x28 - 0x14]; H28_0057CF40 h28; char pad_0x29[0x34 - 0x29]; H34_0057CF40 h34;
     void F();
     void BaseDtor_0057CF40();
 };

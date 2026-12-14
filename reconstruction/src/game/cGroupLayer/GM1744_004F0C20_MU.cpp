@@ -34,7 +34,7 @@ struct Clu_004F0C20 {
 };
 typedef std::list<Clu_004F0C20 *, A4F0_004F0C20<Clu_004F0C20 *> > CL_004F0C20;
 struct CluMgr_004F0C20 {
-    char pad[0x1c]; CL_004F0C20 list; int count; float defR;
+    char pad_0xad[0x1c]; CL_004F0C20 list; int count; float defR;
     void Add(float *p, float r);
 };
 #pragma code_seg(".text$004F0C20")

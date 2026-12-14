@@ -18,7 +18,7 @@ struct G166A_Reg_006E3770 {
 extern G166A_Reg_006E3770 *DAT_00b43da0;
 extern float DAT_00b49bc4;
 struct G166A_Sim_006E3770 : G166A_Base_006E3770 {
-    char pad[0x228 - 4];
+    char pad_0x4[0x228 - 4];
     float base;
     bool Eff(unsigned id, float *out);
 };

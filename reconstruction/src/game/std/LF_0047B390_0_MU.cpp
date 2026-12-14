@@ -1,10 +1,10 @@
 //@@block 0047B390
-struct G129_D_0047B390_0047B390 { char pad[0x20]; unsigned char w; unsigned char h; };
+struct G129_D_0047B390_0047B390 { char pad_0xad[0x20]; unsigned char w; unsigned char h; };
 extern const float DAT_00a81054_0047B390;
 struct G129_C_0047B390_0047B390 {
-    char pad[0x190];
+    char pad_0xad[0x190];
     G129_D_0047B390_0047B390* d;
-    char pad2[0x1ac - 0x194];
+    char pad_0x194[0x1ac - 0x194];
     float scale;
     void F(int* out);
 };

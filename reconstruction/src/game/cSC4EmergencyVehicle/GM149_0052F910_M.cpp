@@ -239,7 +239,7 @@ struct G149Veh_0052F910 {
     virtual void v190();
     virtual void v191();
     virtual unsigned Get300();
-    char pad[0x2c8 - 4];
+    char pad_0x4[0x2c8 - 4];
     unsigned char f2c8;
     void Send();
 };

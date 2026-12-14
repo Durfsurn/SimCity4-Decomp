@@ -28,7 +28,7 @@ typedef std::map<unsigned, Info836h_00672F70> InfoMap836h_00672F70;
 extern InfoMap836h_00672F70 g_info836h_00672F70;
 bool __cdecl GetValueEditor_00672d60_00672F70(unsigned key, int a, unsigned id, Ed836h_00672F70 **out);
 struct This836h_00672F70 {
-    char p0[0xd8]; int fd8; char pdc[0xc];
+    char pad_u1[0xd8]; int fd8; char pad_0xdc[0xc];
     std::map<unsigned, Ref836h_00672F70<Ed836h_00672F70> > map;
     void Map(int a, int b, int c, int d);
 };

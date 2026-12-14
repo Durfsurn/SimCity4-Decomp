@@ -352,10 +352,10 @@ struct RP_5D8290 { V0 *p; ~RP_5D8290() { if (p) p->s2(); } };
 struct Str_5D8290 { void *p; ~Str_5D8290() { if (p) FUN_0090cf63(p); } };
 struct Obj_5D8290 { const void *vt; Str_5D8290 s; ~Obj_5D8290() { vt = g8290_vt_a80810; } };
 struct D_5D8290 {
-    char pad[8];
+    char pad_0xad[8];
     RP_5D8290 f0c;
     Obj_5D8290 f10;
-    char pad2[0xc];
+    char pad_0xad2[0xc];
     RP_5D8290 f24;
     virtual ~D_5D8290() {}
     D_5D8290 *DelDtor(byte flags);

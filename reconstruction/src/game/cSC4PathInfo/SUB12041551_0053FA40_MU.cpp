@@ -90,9 +90,9 @@ struct cISC4PathInfo_VT_0053FA40 {        // interface of cSC4PathInfo_0053FA40,
 #include <hash_map>
 #include <vector>
 struct cRZRandom_0053FA40 { unsigned RandomUint32UniformMax(unsigned); };
-struct PathRec_0053FA40 { char pad[0xc]; unsigned mC; };
+struct PathRec_0053FA40 { char pad_0xad[0xc]; unsigned mC; };
 struct cSC4PathInfo_0053FA40 {
-    char pad[0x1b];
+    char pad_0xad[0x1b];
     std::hash_map<unsigned long, PathRec_0053FA40> paths;
     PathRec_0053FA40* GetRandomPath(int a, unsigned char b, unsigned char c, cRZRandom_0053FA40* rng, unsigned* out);
 };

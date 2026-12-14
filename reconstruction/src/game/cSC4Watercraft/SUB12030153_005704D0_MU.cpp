@@ -88,7 +88,7 @@ extern "C" double sqrt(double);
 template <class T> struct W_prmw_005704D0 { T v; W_prmw_005704D0() {} W_prmw_005704D0(T x) : v(x) {} operator T &() { return v; } operator const T &() const { return v; } W_prmw_005704D0 &operator=(T x) { v = x; return *this; } };
 struct Vec3_005704D0 { float x, y, z; Vec3_005704D0() {} Vec3_005704D0(float a, float b, float c) : x(a), y(b), z(c) {} };
 struct IStation_005704D0 { V1 V1 virtual void Release(); V4 V4 V4 virtual void GetPos(Vec3_005704D0 *p); };
-struct StInfo_005704D0 { IStation_005704D0 *p; void *buf; char pad[0x2c]; };
+struct StInfo_005704D0 { IStation_005704D0 *p; void *buf; char pad_0xad[0x2c]; };
 void __cdecl FUN_0090cf63_005704D0(void *p);
 struct WMgr_005704D0 {
     bool RequestBerth(IStation_005704D0 *s, void *w);
@@ -106,7 +106,7 @@ __forceinline float Dist_005704D0(const Vec3_005704D0 &a, const Vec3_005704D0 &b
 struct Watercraft_005704D0 {
     V16 V16 V16 V4 virtual void SetState_005704D0(int s, int a, float b, int c, int d, bool e, int f);
     virtual void Dock_005704D0(); V4 V1 virtual int GetState_005704D0();
-    char p4[0x40 - 4]; Vec3_005704D0 pos; char p4c[0x3d4 - 0x4c]; W_prmw_005704D0<float> range;
+    char pad_0x4[0x40 - 4]; Vec3_005704D0 pos; char pad_0x4c[0x3d4 - 0x4c]; W_prmw_005704D0<float> range;
     StInfo_005704D0 *Ferry_OtherStationInformation_005704D0(StInfo_005704D0 *out);
     void Ferry_DockRequests();
 };

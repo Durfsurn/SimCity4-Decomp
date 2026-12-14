@@ -1,6 +1,6 @@
 struct G106R_0082FED0 { int a, b, c, d, e, f; };
 struct G106D_0082FED0 {
-	char pad[0x78];
+	char pad_0xad[0x78];
 	G106R_0082FED0 r;
 	bool LockTarget(G106R_0082FED0* out, int unused);
 };

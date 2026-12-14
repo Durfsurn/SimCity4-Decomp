@@ -22,11 +22,11 @@ struct SVec12 {
   __forceinline void clear() { erase(b, e); }
 };
 struct LNode { LNode* next; LNode* prev; int data; };
-struct INode : RBN { int key; char pad[0x48 - 0x14]; LNode* l1; SVec12 v1; char pad2[0x88 - 0x58]; LNode* l2; SVec12 v2; };
+struct INode : RBN { int key; char pad_0x14[0x48 - 0x14]; LNode* l1; SVec12 v1; char pad_0x58[0x88 - 0x58]; LNode* l2; SVec12 v2; };
 struct IMap { RBN* hdr; };
 struct ONode : RBN { int key; IMap m; };
 struct Mgr887 {
-  char pad[0x17c];
+  char pad_0xad[0x17c];
   RBN* hdr;
   void Fn(int*);
   void ClearAll();

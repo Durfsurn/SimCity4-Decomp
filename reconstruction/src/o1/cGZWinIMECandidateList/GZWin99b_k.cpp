@@ -69,18 +69,18 @@ typedef cRZSysServPtrGame<cISvcA, 0xC1085722, 0x64063387> tSvcA;
 
 struct WinX
 {
-	char pad[0xc];
+	char pad_0xad[0xc];
 	cISvcAOwner *owner;
-	char pad2[0x2bc - 0x10];
+	char pad_0x10[0x2bc - 0x10];
 	RefH r2bc;
 	RefH r2c0;
 	void f994005();
 };
 struct WinY
 {
-	char pad[8];
+	char pad_0xad[8];
 	cISvcAOwner *owner;
-	char pad2[0x148 - 0xc];
+	char pad_0xc[0x148 - 0xc];
 	RefH r148;
 	void f99490C();
 };

@@ -70,7 +70,7 @@ virtual void s12(void *);
 };
 struct Rdr { int a, b; St *st; unsigned short ver; Rdr(void *, unsigned, unsigned, int); bool Ok(); ~Rdr(); };
 struct Arr { char *data; void Resize(unsigned); };
-struct O { char p[0x18]; Arr arr; int F(void *); };
+struct O { char pad_u1[0x18]; Arr arr; int F(void *); };
 void FUN_005da550(St *, void *);
 #pragma code_seg(".text$00740060")
 bool __fastcall FUN_00740060(O *self, int _edx, void *strm)

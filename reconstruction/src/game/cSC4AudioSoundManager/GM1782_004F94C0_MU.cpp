@@ -9,7 +9,7 @@ struct ID { V1 V1 virtual void Release(); V1 virtual int S4(int); };
 struct Snd_004F94C0;
 struct PP_004F94C0 { bool F9100(Snd_004F94C0*); };
 struct LN_004F94C0 { LN_004F94C0* next; LN_004F94C0* prev; Snd_004F94C0* val; };
-struct Snd_004F94C0 { int refc; char p4[8]; IC_004F94C0* fc; ID* f10; char p14[0x38]; LN_004F94C0* f4c; PP_004F94C0* f50; unsigned char F9150(); char Pause(int); void F88d0(); };
+struct Snd_004F94C0 { int refc; char pad_u1[8]; IC_004F94C0* fc; ID* f10; char pad_0x14[0x38]; LN_004F94C0* f4c; PP_004F94C0* f50; unsigned char F9150(); char Pause(int); void F88d0(); };
 struct HN_004F94C0 { HN_004F94C0* next; unsigned key; Snd_004F94C0* val; };
 struct HT_004F94C0;
 struct It { HN_004F94C0* n; HT_004F94C0* t; It(HN_004F94C0* a, HT_004F94C0* b) : n(a), t(b) {} };
@@ -20,7 +20,7 @@ struct HT_004F94C0 { int f0; BV94_004F94C0 bk; unsigned num;
   It end() { return It(0, this); }
   void erase(const It&); };
 extern "C" void FUN_0090cf63_004F94C0(void*);
-struct SM_004F94C0 { char p0[0x34]; HT_004F94C0 ht; LN_004F94C0* f48; int f4c; W_prmw_004F94C0<int> p50; int f54; int f58; bool Stop(unsigned id, bool now); };
+struct SM_004F94C0 { char pad_u2[0x34]; HT_004F94C0 ht; LN_004F94C0* f48; int f4c; W_prmw_004F94C0<int> p50; int f54; int f58; bool Stop(unsigned id, bool now); };
 #pragma code_seg(".text$004F94C0")
 bool SM_004F94C0::Stop(unsigned id, bool now)
 {

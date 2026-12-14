@@ -20,7 +20,7 @@ extern "C" char* FUN_0090cf54(unsigned);
 extern "C" void FUN_0090cf63(void*);
 extern "C" void FUN_0090f574(F8Str*, const char*, int);
 struct F8Crew {
-    char pad0[0x28]; int m_28;
+    char pad_0xad0[0x28]; int m_28;
     int GetEdge(F8PieceX*, void*);
     int SearchForEdge(F8PieceX*, int, int);
     char GetPathMidpoint(F8PieceX* piece, void* p2, void* p3, void* out, int* mid, char flip);

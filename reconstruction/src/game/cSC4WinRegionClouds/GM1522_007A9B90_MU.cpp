@@ -1,6 +1,6 @@
 //@@block 007A9B90
 #include <list>
-class cRZTimer_007A9B90 { public: ~cRZTimer_007A9B90(); char pad[0x3c]; };
+class cRZTimer_007A9B90 { public: ~cRZTimer_007A9B90(); char pad_0xad[0x3c]; };
 class TexB_007A9B90 { public: int Release(); };
 struct TexPtr7A9B90_007A9B90 { TexB_007A9B90 *p; ~TexPtr7A9B90_007A9B90() { if (p) p->Release(); } };
 class cGZWin {
@@ -9,7 +9,7 @@ public:
     virtual bool Shutdown();
     bool IsInitialized();
     unsigned int SetInitialized(bool);
-    char pad[0xd4];
+    char pad_0xad[0xd4];
 };
 class cSC4WinRegionClouds_007A9B90 : public cGZWin {
 public:

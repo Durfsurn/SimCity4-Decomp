@@ -4,7 +4,7 @@ struct IS111_005E9AF0 { virtual void a0(); virtual void a1(); virtual void a2();
     virtual bool IsOk(); };
 void __cdecl Wr111_005D9FD0(IS111_005E9AF0 *s, unsigned char v);
 struct A111_005E9AF0 {
-    char pad[8]; unsigned char r, g, b;
+    char pad_0xad[8]; unsigned char r, g, b;
     bool Write(IS111_005E9AF0 *s);
 };
 #pragma code_seg(".text$005E9AF0")

@@ -1,6 +1,6 @@
 //@@block 00699C50
 #include <hash_set>
-struct Filt_699_00699C50 { virtual void a0_00699C50(); virtual void a1_00699C50(); virtual void a2(); virtual bool Accept(unsigned long id); };
+struct Filt_699_00699C50 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual bool Accept(unsigned long id); };
 extern std::hash_set<unsigned long> g_ids_B48548_00699C50;
 struct Flora_699_00699C50 {
     int GetIds(std::hash_set<unsigned long> *out, Filt_699_00699C50 *filter);

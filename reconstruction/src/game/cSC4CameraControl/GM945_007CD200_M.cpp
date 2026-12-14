@@ -9,7 +9,7 @@ struct Fw { V4 V1 virtual bool GetSS(unsigned, unsigned, void**); };
 Fw* FUN_008793ec();
 struct Msg : Base {
     V1 V1 virtual void SetType(unsigned); V4 V1 V1 virtual void Set12(void*); V4 virtual void Set17(void*);
-    char pad[0x28];
+    char pad_0xad[0x28];
     Msg();
     static void* operator new(unsigned);
 };
@@ -22,8 +22,8 @@ struct SP7CD {
 struct VU { void UpdateCameraPosition(void*); };
 extern VU* DAT_00b43dd8;
 struct CC {
-    void* vt; char m4; char p5[7]; Cam* mC; char p10[0xf0]; int m100[4]; int m110[4]; char p120[0xc];
-    int m12c; int m130; char p134[0x18]; int m14c; int m150;
+    void* vt; char m4; char pad_u1[7]; Cam* mC; char pad_0x10[0xf0]; int m100[4]; int m110[4]; char pad_0x120[0xc];
+    int m12c; int m130; char pad_0x134[0x18]; int m14c; int m150;
     void UZ(); void UP(); void USB();
     void SetCam(Cam* c);
 };

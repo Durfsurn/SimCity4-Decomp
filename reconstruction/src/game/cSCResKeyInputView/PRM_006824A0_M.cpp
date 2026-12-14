@@ -17,7 +17,7 @@ struct G6_Win2 { V16 V16 V16 V4 V1 virtual void Fd4(int, int); };
 struct G6_Win { V1 V1 V1 virtual G6_Win2* F0c(); };
 struct G6_WCM { V4 V4 V1 V1 virtual G6_Win* Create(int, int, G6_Str*, G6_Obj*, int, int); };
 G6_WCM* FUN_00913c72();
-struct G6_Buf { char p0[4]; G6_Obj* f4; char rest[0x30 - 8]; G6_Buf(int, int, int, int, int); ~G6_Buf(); };
+struct G6_Buf { char pad_u1[4]; G6_Obj* f4; char rest[0x30 - 8]; G6_Buf(int, int, int, int, int); ~G6_Buf(); };
 struct G6_View { void createButton(G6_Win** out, int a, int b, int id); };
 #pragma code_seg(".text$006824A0")
 void G6_View::createButton(G6_Win** out, int a, int b, int id)

@@ -31,8 +31,8 @@ extern City745_00645370 *DAT_00b43cec_00645370;
 extern int DAT_00aa9048_00645370[];
 Tv745_00645370 *FUN_00602160_00645370();
 struct Tool745_00645370 {
-    char pad[0x14]; Net745_00645370 *f14; Snd745_00645370 *f18; Occ745_00645370 *f1c; char pad20[5]; char f25; char pad26[3]; bool f29; char pad2a; bool f2b;
-    char pad2c[0x44 - 0x2c]; char f44[0x20]; int f64; char pad68[8]; int f70; char pad74[0xc]; int f80; char pad84[0x130 - 0x84]; Hl745_00645370 *f130;
+    char pad_0xad[0x14]; Net745_00645370 *f14; Snd745_00645370 *f18; Occ745_00645370 *f1c; char pad_0xad20[5]; char f25; char pad_0xad26[3]; bool f29; char pad2a; bool f2b;
+    char pad_0x2c[0x44 - 0x2c]; char f44[0x20]; int f64; char pad_0xad68[8]; int f70; char pad_0xad74[0xc]; int f80; char pad_0x84[0x130 - 0x84]; Hl745_00645370 *f130;
     void F();
 };
 #pragma code_seg(".text$00645370")

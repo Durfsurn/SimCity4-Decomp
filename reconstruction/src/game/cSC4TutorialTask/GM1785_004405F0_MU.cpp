@@ -19,7 +19,7 @@ struct TT895_004405F0 {
     virtual void M44_004405F0(int a, int b, int c, int d);   // +0x44
     D(18) D(19) D(20) D(21) D(22) D(23) D(24) D(25)
     virtual void M68_004405F0(void *p);                      // +0x68
-    char pad[0x9c - 4];
+    char pad_0x4[0x9c - 4];
     bool f9c;
     int fa0;
     char fa4[0x10];

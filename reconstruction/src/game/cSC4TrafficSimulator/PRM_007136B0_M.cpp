@@ -8,11 +8,11 @@ struct G166P_Grid_007136B0 {
     virtual G166P_Cell_007136B0 *At(int x, int y, int z);
 };
 extern G166P_Grid_007136B0 *DAT_00b43d08;
-struct G166P_Req_007136B0 { char pad[0x18]; unsigned need; unsigned char cls; char pad2[3]; short x, y; };
+struct G166P_Req_007136B0 { char pad_0xad[0x18]; unsigned need; unsigned char cls; char pad_0xad2[3]; short x, y; };
 struct G166P_L0_007136B0 : G166P_Fill_007136B0<G166P_Z_007136B0, 0x50/4> {};
 struct G166P_Obj_007136B0 : G166P_L0_007136B0 {
     virtual int V50(int cell, unsigned c);
-    char pad[0x18c - 4];
+    char pad_0x4[0x18c - 4];
     int minx, miny, maxx, maxy;
     int Lookup_007114E0(int a, int x, int y);
     unsigned Cap_0070DFF0(int cell, unsigned c);

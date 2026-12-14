@@ -67,7 +67,7 @@ extern Mgr6F_006F1270* g_b43d0c_006F1270;
 extern Ter6F_006F1270* g_b43cf4_006F1270;
 __forceinline float Abs6F_006F1270(float x) { int i = *(int*)&x & 0x7fffffff; return *(float*)&i; }
 __forceinline const float& Max6F_006F1270(const float& a, const float& b) { return a < b ? b : a; }
-struct PD6F_006F1270 { char pad[0xa6c]; LN6F_006F1270* list; void UpdateSignpostHeights(int); };
+struct PD6F_006F1270 { char pad_0xad[0xa6c]; LN6F_006F1270* list; void UpdateSignpostHeights(int); };
 #pragma code_seg(".text$006F1270")
 void PD6F_006F1270::UpdateSignpostHeights(int)
 {

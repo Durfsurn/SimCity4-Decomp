@@ -1,8 +1,8 @@
-struct G105_S_005AC190 { virtual void v0(); virtual void Stop(int a); };
+struct G105_S_005AC190 { virtual void vfn_0x0(); virtual void Stop(int a); };
 struct G105_E_005AC190 {
-	char pad[0x18];
+	char pad_0xad[0x18];
 	int busy;
-	char pad2[0x278 - 0x1c];
+	char pad_0x1c[0x278 - 0x1c];
 	G105_S_005AC190* s;
 	void Base_005b21e0(int a);
 	void Stop(int a);

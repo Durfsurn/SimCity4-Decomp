@@ -53,8 +53,8 @@ extern M69_0069EF90 *DAT_00b43ccc_0069EF90;
 extern G69_0069EF90 *DAT_00b43cec_0069EF90;
 extern G69_0069EF90 *DAT_00b43d68_0069EF90;
 struct C69_0069EF90 {
-    void *vt; char m4[8]; char m0c; char pad0d[7]; G69_0069EF90 *m14; G69_0069EF90 *m18; M69_0069EF90 *m1c; char pad20[8];
-    R69_0069EF90 *m28; R69_0069EF90 *m2c; unsigned char m30; char pad31[3]; G69_0069EF90 *m34; G69_0069EF90 *m38;
+    void *vt; char m4[8]; char m0c; char pad_0xad0d[7]; G69_0069EF90 *m14; G69_0069EF90 *m18; M69_0069EF90 *m1c; char pad_0xad20[8];
+    R69_0069EF90 *m28; R69_0069EF90 *m2c; unsigned char m30; char pad_0xad31[3]; G69_0069EF90 *m34; G69_0069EF90 *m38;
     bool Init();
 };
 #pragma code_seg(".text$0069EF90")

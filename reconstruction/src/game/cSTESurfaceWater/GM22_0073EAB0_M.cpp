@@ -1,4 +1,4 @@
-struct G22Sw { char pad[0x34]; bool f; void Sub(int a, int b, int c, int d); unsigned long long Rain(int a, int b, int c, int d); };
+struct G22Sw { char pad_0xad[0x34]; bool f; void Sub(int a, int b, int c, int d); unsigned long long Rain(int a, int b, int c, int d); };
 #pragma code_seg(".text$0073EAB0")
 unsigned long long G22Sw::Rain(int a, int b, int c, int d)
 {

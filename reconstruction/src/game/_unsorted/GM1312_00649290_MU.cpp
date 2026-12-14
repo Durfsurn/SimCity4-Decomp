@@ -239,7 +239,7 @@ extern undefined PTR_PTR_00aa9b40_00649290;
 
 
 #pragma code_seg(".text$00649290")
-struct I_00649290_00649290 { virtual void v0_00649290(); virtual void AddRef(); };
+struct I_00649290_00649290 { virtual void vfn_0x0(); virtual void AddRef(); };
 void __fastcall FUN_00649290_00649290(int arg1, int _edx, undefined4 *arg2, undefined4 *arg3, undefined1 *arg4)
 {
   if (*(I_00649290_00649290 **)(arg1 + 0x4c) != 0) {

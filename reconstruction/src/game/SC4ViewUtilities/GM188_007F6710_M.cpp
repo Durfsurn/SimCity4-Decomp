@@ -1,4 +1,4 @@
-struct G188V_007F6710 { char pad[0x448]; float s1, c1, s2, c2;
+struct G188V_007F6710 { char pad_0xad[0x448]; float s1, c1, s2, c2;
   void F(float *p); };
 #pragma code_seg(".text$007F6710")
 void G188V_007F6710::F(float *p){

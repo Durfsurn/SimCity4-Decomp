@@ -4,7 +4,7 @@ struct I6a5_006A52D0 {
     virtual void v0_006A52D0(); virtual void AddRef(); virtual void Release(); virtual void v3();
     virtual void Shutdown(); virtual void v5_006A52D0(); virtual unsigned long GetID();
 };
-struct C6a5_006A52D0 { char pad[0x50]; std::map<unsigned long, I6a5_006A52D0 *> m; bool F(I6a5_006A52D0 *x); };
+struct C6a5_006A52D0 { char pad_0xad[0x50]; std::map<unsigned long, I6a5_006A52D0 *> m; bool F(I6a5_006A52D0 *x); };
 #pragma code_seg(".text$006A52D0")
 bool C6a5_006A52D0::F(I6a5_006A52D0 *x)
 {

@@ -1,8 +1,8 @@
 struct G182W_0064DAE0;
 struct G182Q_0064DAE0 { void Sub_0064DA00(G182W_0064DAE0* w, int z); };
-struct G182E_0064DAE0 { G182Q_0064DAE0* p; char pad[0x28]; };
+struct G182E_0064DAE0 { G182Q_0064DAE0* p; char pad_0xad[0x28]; };
 struct G182W_0064DAE0 {
-	char pad[0xac];
+	char pad_0xad[0xac];
 	G182E_0064DAE0* first;
 	G182E_0064DAE0* last;
 	void Break_0064A560(G182E_0064DAE0* e, int d);

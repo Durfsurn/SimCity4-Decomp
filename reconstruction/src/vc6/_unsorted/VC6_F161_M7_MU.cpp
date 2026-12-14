@@ -6,17 +6,17 @@ class MssSrc_00873070 {
 public:
 	MssSrc_00873070();                          // 0x8720D0 (defined elsewhere)
 };
-struct SRC_00873070 { int f0; char pad[0xc - 4]; int f0c, f10, f14; char pad18[4]; int f1c; char pad20[4]; int f24; };
+struct SRC_00873070 { int f0; char pad_0x4[0xc - 4]; int f0c, f10, f14; char pad_0xad18[4]; int f1c; char pad_0xad20[4]; int f24; };
 struct RDA_00873070 {
 	int proc, rel;
-	char pad[0x1c - 8];
+	char pad_0x8[0x1c - 8];
 	MssSrc_00873070 *src;           // +0x1c
 	int f20, f24, f28, f2c, f30;
 	char b34;
 };
 struct RDB_00873070 {
 	int proc, rel;
-	char pad[0x1c - 8];
+	char pad_0x8[0x1c - 8];
 	MssSrc_00873070 *src;           // +0x1c
 	int f20, f24, f28, f2c, f30, f34, f38;
 };

@@ -221,7 +221,7 @@ extern undefined PTR_PTR_00a81174;
 #pragma code_seg(".text$006B8C70")
 struct R6B8C70 { virtual void a0(); virtual void a1(); virtual void Release(); virtual void a3();
   virtual void a4(); virtual void a5(); virtual void a6(); virtual int Get1C(); };
-struct M6B8C70 { virtual void a0(); virtual void a1(); virtual void a2();
+struct M6B8C70 { virtual void a0(); virtual void a1(); virtual void vfn_0x8();
   virtual bool Get(int *key, unsigned id, R6B8C70 **out, int a, int b); };
 void  FUN_006b8c70()
 {

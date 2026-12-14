@@ -8,8 +8,8 @@ struct G_00580660 { D32(a) D32(b) D4(c) D4(d) virtual P_00580660 *Get(); };
 extern G_00580660 *DAT_00b43cec;
 struct S68_00580660 { void F_008905c4(); };
 struct T_00580660 {
-    char p0[4]; char f4; char p5[7]; unsigned fc, f10;
-    char p14[0x18]; char f2c[0x34]; char f60; char p61[7]; S68_00580660 s68;
+    char pad_u1[4]; char f4; char pad_u2[7]; unsigned fc, f10;
+    char pad_0x14[0x18]; char f2c[0x34]; char f60; char pad_0x61[7]; S68_00580660 s68;
     void A_005fb1d0();
     void B_00580550(unsigned, unsigned, unsigned, unsigned);
     bool F();

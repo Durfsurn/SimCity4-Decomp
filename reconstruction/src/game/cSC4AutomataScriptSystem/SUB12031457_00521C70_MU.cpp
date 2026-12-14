@@ -100,11 +100,11 @@ struct Str_00521C70 {
 };
 struct Lua_00521C70 { V4 V4 V1 V1 V1 virtual void Pop(int); V4 V4 V4 virtual const char* ToString(int); };
 struct LuaRef_00521C70 {
-    int f0; cRZString s; long idx; char done; char pad[3];
+    int f0; cRZString s; long idx; char done; char pad_0xad[3];
     LuaRef_00521C70(Lua_00521C70*, int);
 };
 struct LuaIt_00521C70 {
-    int f0; cRZString s; int idx; char done; char pad[3];
+    int f0; cRZString s; int idx; char done; char pad_0xad[3];
     LuaIt_00521C70(Lua_00521C70*, const char*);
     void Begin();
     void Next();
@@ -118,7 +118,7 @@ void* __cdecl New5_00521C70(unsigned);
 extern const char* gGroupName_00521C70;
 struct G_00521C70 {
     V1 virtual void AddRef();
-    char pad[0x50];
+    char pad_0xad[0x50];
     W_prmw_00521C70<int> trailers; int kph0; unsigned kph1; void* air; void* pd; unsigned img; unsigned src;
 };
 struct IV_00521C70 { int* b; int* e; int* c; };
@@ -127,7 +127,7 @@ struct InsRes_00521C70 { void* n; void* t; char inserted; };
 struct GroupHash_00521C70 { int a[4]; unsigned count; void Resize(int); void Insert(InsRes_00521C70*, Pair*);
     __forceinline InsRes_00521C70* InsertUnique(InsRes_00521C70* r, Pair* p) { Resize(count + 1); Insert(r, p); return r; } };
 struct Sys_00521C70 {
-    char pad0[0x18]; Lua_00521C70* lua; char pad1[0x44]; GroupHash_00521C70 ht;
+    char pad_0xad0[0x18]; Lua_00521C70* lua; char pad_0xad1[0x44]; GroupHash_00521C70 ht;
     G_00521C70* ImportSingle_00521C70(cRZString*, int);
     char ImportAir_00521C70(int, void*);
     char ImportHeli_00521C70(int, void*);

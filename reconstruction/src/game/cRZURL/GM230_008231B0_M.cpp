@@ -1,8 +1,8 @@
 struct G230V_S_008231B0 { char d[0x14]; void Set_004425C0(int p, int n); };
 struct G230V_U_008231B0 {
-    char f0; char ok; char pad[2];
+    char f0; char ok; char pad_0xad[2];
     int type;
-    char pad2[0x20 - 8];
+    char pad_0x8[0x20 - 8];
     G230V_S_008231B0 s[7];
     char s7raw[0x10];
     int fbc;

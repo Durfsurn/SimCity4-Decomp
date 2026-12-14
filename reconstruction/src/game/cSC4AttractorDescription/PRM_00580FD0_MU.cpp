@@ -10,13 +10,13 @@ struct RS_00580FD0 { int vt; char* p; int a, b; RS_00580FD0(int); int _pad_prm[1
 struct ARB_00580FD0 { void* p; void Assign(void*); };
 struct Res_00580FD0 { V4 V1 virtual void* S5(Obj_00580FD0*, RS_00580FD0*, int); V4 virtual void S10(RS_00580FD0*, Obj_00580FD0*, int); V4 virtual void S15(Obj_00580FD0*); };
 struct Svc_00580FD0 { V16 V16 V4 V4 V4 V1 V1 V1 virtual Res_00580FD0* S47(); };
-struct Cfg_00580FD0 { char p[0xc]; int fc; char p10[8]; char f18; };
+struct Cfg_00580FD0 { char p[0xc]; int fc; char pad_0x10[8]; char f18; };
 extern Mgr_00580FD0* g_b43d0c_00580FD0;
 extern Svc_00580FD0* g_b43cec_00580FD0;
 extern "C" void* FUN_005e55e0_00580FD0(unsigned);
 extern "C" void FUN_0090cf63_00580FD0(void*);
 struct X {
-	char p0[0xc]; Cfg_00580FD0* fc; char f10[0xc]; char f1c; char p1d[3]; int f20; Obj_00580FD0* f24; ARB_00580FD0 f28;
+	char pad_u1[0xc]; Cfg_00580FD0* fc; char f10[0xc]; char f1c; char pad_0x1d[3]; int f20; Obj_00580FD0* f24; ARB_00580FD0 f28;
 	void Start(int);
 };
 #pragma code_seg(".text$00580FD0")

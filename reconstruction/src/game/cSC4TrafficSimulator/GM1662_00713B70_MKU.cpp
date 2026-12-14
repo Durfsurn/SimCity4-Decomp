@@ -536,16 +536,16 @@ struct V5_00713B70 { virtual int s0_00713B70(int,int,int,int,int); virtual int s
 struct TC_0060d170_2_00713B70 { int FUN_0060d170_00713B70(int,int); };
 struct LA71_00713B70 { LA71_00713B70* next; LA71_00713B70* prev; unsigned short id; };
 struct LB71_00713B70 { LB71_00713B70* next; LB71_00713B70* prev; short x, y, x2, y2; };
-struct Sub71_00713B70 { unsigned char hi, lo; char pad[0xe]; LA71_00713B70* la; LB71_00713B70* lb; };
+struct Sub71_00713B70 { unsigned char hi, lo; char pad_0xad[0xe]; LA71_00713B70* la; LB71_00713B70* lb; };
 struct Val71_00713B70 { int p0, p4; Sub71_00713B70 sub; };
 struct HN71_00713B70 { HN71_00713B70* next; unsigned short key; Val71_00713B70* val; };
 struct HIt71_00713B70 { HN71_00713B70* node; void* ht; };
-struct HT71_00713B70 { HIt71_00713B70* find(HIt71_00713B70*, unsigned short const*); char pad[0x14]; };
+struct HT71_00713B70 { HIt71_00713B70* find(HIt71_00713B70*, unsigned short const*); char pad_0xad[0x14]; };
 struct Net71_00713B70 {
     char p0[0xdc];
     HT71_00713B70 hdc;
     HT71_00713B70 hf0;
-    char p104[0x18c - 0x104];
+    char pad_0x104[0x18c - 0x104];
     int bx0, by0, bx1, by1;
     void* Find(int x1, int y1, int x2, int y2);
 };

@@ -1,6 +1,6 @@
 extern const float K_00A84D2C;
 struct C_005DED20 {
-    char p[0x34]; float a[3]; float b[3];
+    char pad_u1[0x34]; float a[3]; float b[3];
     void M(float *o);
 };
 #pragma code_seg(".text$005DED20")

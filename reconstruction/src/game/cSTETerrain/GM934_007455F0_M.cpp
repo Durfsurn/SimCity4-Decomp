@@ -1,5 +1,5 @@
 //@@block 007455F0
-struct IO286 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11(); virtual void Do(void* p); };
+struct IO286 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void Do(void* p); };
 struct Ar286 {
     int a, b; IO286* io; short kind; short pad;
     Ar286(void* s, unsigned id1, unsigned id2, int f);
@@ -11,7 +11,7 @@ void __stdcall Arr286_41d490(void* p, unsigned sz, unsigned n, void (__cdecl* d)
 void* __cdecl Fill286_90ffb1(void* p, int v, unsigned n);
 void __cdecl Dtor286_741950(void*);
 struct S286_007455F0 {
-    char pad[0x5c]; unsigned cnt; char pad2[0xc]; char* arr;
+    char pad[0x5c]; unsigned cnt; char pad_0xad2[0xc]; char* arr;
     bool Load(void* src);
 };
 #pragma code_seg(".text$007455F0")

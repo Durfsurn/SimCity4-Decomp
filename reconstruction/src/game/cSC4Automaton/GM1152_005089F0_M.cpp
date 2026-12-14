@@ -10,11 +10,11 @@ struct I5089It { V4 V4 V1 V1 V1 virtual int B11(); virtual int A12(); V1 V1 virt
 extern I5089G *DAT_00b43d5c;
 struct C5089 {
     V64 V16 V16 V4 V1 V1 virtual void F102(int, int);
-    char pad[0x110 - 4];
+    char pad_0x4[0x110 - 4];
     I5089It **b, **e;
-    char pad2[0x188 - 0x118];
+    char pad_0x118[0x188 - 0x118];
     void **lst;
-    char pad3[0x1c0 - 0x18c];
+    char pad_0x18c[0x1c0 - 0x18c];
     float t;
     char Tick(float dt);
 };

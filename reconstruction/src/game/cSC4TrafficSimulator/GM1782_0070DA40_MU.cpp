@@ -8,8 +8,8 @@ struct AProp_0070DA40 { V4 V1 V1 V1 virtual void Init(int a, int b); V4 virtual 
 struct AMgr_0070DA40 { V16 V1 virtual AProp_0070DA40 *Create(int t, int f); V1 V1 virtual AProp_0070DA40 *Get(int t); };
 __forceinline unsigned FRound_0070DA40(float f) { float t = f + 12582912.0f; return *(int *)&t - 0x4b400000; }
 struct AObj_0070DA40 {
-    char p0[0x728]; AMgr_0070DA40 *mgr; char p72c[0x744 - 0x72c]; unsigned u744; char p748[0x75c - 0x748];
-    unsigned u75c, u760, u764; char p768[0xb58 - 0x768]; float fb58; char pb5c[0xb70 - 0xb5c];
+    char pad_u1[0x728]; AMgr_0070DA40 *mgr; char pad_0x72c[0x744 - 0x72c]; unsigned u744; char pad_0x748[0x75c - 0x748];
+    unsigned u75c, u760, u764; char pad_0x768[0xb58 - 0x768]; float fb58; char pad_0xb5c[0xb70 - 0xb5c];
     float fb70, fb74, fb78;
     void Apply();
 };

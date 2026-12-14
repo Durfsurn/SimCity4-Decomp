@@ -12,9 +12,9 @@ struct cSC4NetworkTypeInfo_00623310 {
     unsigned id18;            // 18
     int n1C;                  // 1c
     int n20;                  // 20
-    char pad24[0x75 - 0x24];
+    char pad_0x24[0x75 - 0x24];
     bool isStreet;            // 75
-    char pad76[0x100 - 0x76];
+    char pad_0x76[0x100 - 0x76];
 
     void Reset();                                                    // 0x6421D0
     void AddKey(const cSC4BridgeKey_00623310 *k, int a, int b);               // 0x63D360

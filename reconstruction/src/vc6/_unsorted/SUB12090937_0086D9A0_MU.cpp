@@ -1,5 +1,5 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
-struct V_0086D9A0 { char p0[0x10]; int f10; int f14; char p18[4]; unsigned short f1c; char p1e[0x5e - 0x1e]; unsigned short f5e; char p60[0x7e - 0x60]; unsigned short f7e; };
+struct V_0086D9A0 { char pad_u1[0x10]; int f10; int f14; char pad_0x18[4]; unsigned short f1c; char pad_0x1e[0x5e - 0x1e]; unsigned short f5e; char pad_0x60[0x7e - 0x60]; unsigned short f7e; };
 extern V_0086D9A0 *g_b50ae4_0086D9A0;
 extern unsigned char g_b50a78_0086D9A0;
 int FUN_0086c810_0086D9A0(int h);

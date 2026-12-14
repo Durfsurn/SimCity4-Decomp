@@ -17,7 +17,7 @@ struct G1778Msg_007E8090_007E8090 : cIGZUnknown {
 struct G1778MsgBase_007E8090_007E8090 : G1778Msg_007E8090_007E8090 {
 	G1778MsgBase_007E8090_007E8090(); // 0x009134D6
 	static void *operator new(unsigned int n); // 0x009133DA
-	char pad[0x2c - 4];
+	char pad_0x4[0x2c - 4];
 };
 struct G1778MsgImpl_007E8090_007E8090 : G1778MsgBase_007E8090_007E8090 {
 	cIGZUnknown *obj;

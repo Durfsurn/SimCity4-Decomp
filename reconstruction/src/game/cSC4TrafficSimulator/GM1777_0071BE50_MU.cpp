@@ -39,9 +39,9 @@ inline void Erase838_0071BE50(L838_0071BE50::iterator it) {
     if (n->_M_data.v.b) FUN_0090cf63_0071BE50(n->_M_data.v.b);
     FUN_0090cf63_0071BE50(n);
 }
-struct Pt8_838_0071BE50 { unsigned char f0, f1, f2, f3, f4, f5; char pad[10]; L838_0071BE50 links; };
+struct Pt8_838_0071BE50 { unsigned char f0, f1, f2, f3, f4, f5; char pad_0xad[10]; L838_0071BE50 links; };
 struct PF8_838_0071BE50 { bool F(int, int, int, int, int *, VecU8_838_0071BE50 *, VecU8_838_0071BE50 *); }; // 0x725170
-struct W8_838_0071BE50 { char pad[0x108]; PF8_838_0071BE50 *f108; void Link(Pt8_838_0071BE50 *a, Pt8_838_0071BE50 *b); };
+struct W8_838_0071BE50 { char pad_0xad[0x108]; PF8_838_0071BE50 *f108; void Link(Pt8_838_0071BE50 *a, Pt8_838_0071BE50 *b); };
 #pragma code_seg(".text$0071BE50")
 void W8_838_0071BE50::Link(Pt8_838_0071BE50 *a, Pt8_838_0071BE50 *b)
 {

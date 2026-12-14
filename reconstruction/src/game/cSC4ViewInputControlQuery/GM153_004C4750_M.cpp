@@ -84,7 +84,7 @@ struct G153_004C4750 {
     virtual void c70();
     virtual void c74();
     virtual void Bounds(int k, int *lo, int *hi);
-    char pad[0x74 - 4];
+    char pad_0x4[0x74 - 4];
     G153Fv_004C4750 *f74;
 };
 extern G153Svc_004C4750 *DAT_00b43da4;

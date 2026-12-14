@@ -62,14 +62,14 @@ struct G223O_00657860_00657860 {
   virtual void Mec(int *a, int *b);
 };
 struct G223Cell_00657860_00657860 {
-    char p0[0xc]; G223O_00657860_00657860 *o; char p1[0x53 - 0x10]; bool f53; char p2[2]; bool f56; bool f57;
-    char p3[0xa8 - 0x58]; int a[4]; int idx;
+    char pad_u1[0xc]; G223O_00657860_00657860 *o; char pad_0x10[0x53 - 0x10]; bool f53; char pad_u2[2]; bool f56; bool f57;
+    char pad_0x58[0xa8 - 0x58]; int a[4]; int idx;
 };
 struct G223Sol_00657860_00657860 { unsigned v, b, c; };
 struct G223Sat_00657860_00657860 { void Eq_0065FDB0(int a, int b); };
 struct G223_00657860_00657860 {
-    char p0[0x98]; G223Sol_00657860_00657860 *sb;
-    char p1[0x124 - 0x9c]; G223Sat_00657860_00657860 sat;
+    char pad_u3[0x98]; G223Sol_00657860_00657860 *sb;
+    char pad_0x9c[0x124 - 0x9c]; G223Sat_00657860_00657860 sat;
     G223Cell_00657860_00657860 *Get_00633220_00657860(unsigned id);
     void F(unsigned id);
 };

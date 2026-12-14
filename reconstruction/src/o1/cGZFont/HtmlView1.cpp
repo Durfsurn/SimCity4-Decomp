@@ -56,7 +56,7 @@ protected:
 
 
 struct cHashT { void *Find(const uint32_t *key); };   // 0x00968CD9 (hashtable::_M_find)
-struct cFontCache { char pad[0x18]; cHashT table; };
+struct cFontCache { char pad_0xad[0x18]; cHashT table; };
 
 class cHtmlView
 {
@@ -124,10 +124,10 @@ public:
 	virtual void s60();
 	virtual void *Load(uint32_t key, cFontCache *cache);
 
-	char pad[0x0c - 4];
+	char pad_0x4[0x0c - 4];
 	cRZString m0c;       // +0x0C
 	cRZString m20;       // +0x20 (0x20..0x34)
-	char pad2[0x40 - 0x34];
+	char pad_0x34[0x40 - 0x34];
 	uint32_t flags40;
 	int m44;
 	int m48;

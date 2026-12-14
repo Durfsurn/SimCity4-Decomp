@@ -1,8 +1,8 @@
-struct G179_O_0077C5E0 { virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void d6(); virtual void d7(); virtual void d8(); virtual void d9(); virtual void d10(); virtual void Op(void* e, int f); };
+struct G179_O_0077C5E0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void Op(void* e, int f); };
 struct G179_E8_0077C5E0 { int a; G179_O_0077C5E0* o; };
 struct G179_E12_0077C5E0 { int a; int b; int c; };
 struct G179_C_0077C5E0 {
-    char pad0[0x24]; int flag; char pad1[0x38 - 0x28]; G179_E8_0077C5E0 *b1; G179_E8_0077C5E0 *e1; char pad2[0x44 - 0x40]; G179_E12_0077C5E0 *b2; G179_E12_0077C5E0 *e2;
+    char pad_0xad0[0x24]; int flag; char pad_0x28[0x38 - 0x28]; G179_E8_0077C5E0 *b1; G179_E8_0077C5E0 *e1; char pad_0x40[0x44 - 0x40]; G179_E12_0077C5E0 *b2; G179_E12_0077C5E0 *e2;
     void F7BC90(int a, int b, int c);
     void Restore(int unused);
 };

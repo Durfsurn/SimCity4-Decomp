@@ -1,6 +1,6 @@
 struct G68T_006849E0 { bool H_00684720(int a); };
 struct G68_006849E0 {
-	char pad[8];
+	char pad_0xad[8];
 	bool OnCmd(unsigned id, int a);
 };
 #pragma code_seg(".text$006849E0")

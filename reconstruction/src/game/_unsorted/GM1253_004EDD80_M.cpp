@@ -12,7 +12,7 @@ struct gm1253_D_D {
     void *vt0, *vt4;
     int m8;
     gm1253_D_S sc;
-    char pad20[0x24 - 0x20];
+    char pad_0x20[0x24 - 0x20];
     gm1253_D_RP r24;
     ~gm1253_D_D() { vt0 = &PTR_FUN_00a940a4; vt4 = &PTR_FUN_00a94090; }
     gm1253_D_D *DelDtor(unsigned char flags);

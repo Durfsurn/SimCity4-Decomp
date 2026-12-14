@@ -1,6 +1,6 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
 struct G82R_0086D840_0086D840 { char b[2]; signed char v; };
-struct G82E_0086D840_0086D840 { char pad[0x20]; unsigned short w; char pad2[0x32]; signed char m0[1]; signed char m1[1]; short out[1]; char pad3[0x80 - 0x58]; };
+struct G82E_0086D840_0086D840 { char pad_0xad[0x20]; unsigned short w; char pad_0xad2[0x32]; signed char m0[1]; signed char m1[1]; short out[1]; char pad_0x58[0x80 - 0x58]; };
 extern G82E_0086D840_0086D840 *DAT_00b50ae4_0086D840;
 G82R_0086D840_0086D840 *__cdecl G82F_008679A0_0086D840(int b, int s);
 #pragma code_seg(".text$0086D840")

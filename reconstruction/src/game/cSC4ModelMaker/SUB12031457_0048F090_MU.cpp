@@ -24,9 +24,9 @@ public:
 void __cdecl ReadSerial_5d9730_0048F090(cIGZIStream_0048F090 *s, unsigned id, void *out, int z);
 struct Rect48F090_0048F090 { long x, y, w, h; };
 struct Obj48F090_0048F090 {
-    char pad0[6];
+    char pad_0xad0[6];
     bool loaded;
-    char pad7[0x10 - 7];
+    char pad_0x7[0x10 - 7];
     char ref10[0xc];
     long a1c, a20, a24, a28;
     Rect48F090_0048F090 r;
@@ -35,7 +35,7 @@ struct Obj48F090_0048F090 {
     char ref64[4];
     char ref68[4];
     char ref6c[4];
-    char pad70[0xf0 - 0x70];
+    char pad_0x70[0xf0 - 0x70];
     float f0, f4, f8, fc;
     long b100, b104, b108, b10c;
     bool Read(cIGZIStream_0048F090 &s);

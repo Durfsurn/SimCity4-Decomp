@@ -243,20 +243,20 @@ bool Cls_00566F30_005FFE60::QI_00566F30(uint32_t iid, void **out)
 	return Base_00566F30_005FFE60::BQI_00566F30(iid, out);
 }
 
-struct G19S_00524160_005FFE60 { virtual void s0_00524160(); virtual void s1_00524160(); virtual void s2_00524160(); virtual void s3_00524160(); virtual void s4_00524160(); virtual void s5_00524160(); virtual void s6_00524160();
-  virtual void v7_00524160(unsigned n_00524160); };
+struct G19S_00524160_005FFE60 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18();
+  virtual void vfn_0x1c(unsigned n_00524160); };
 struct G19W_00524160_005FFE60 { int C1_00524160(G19S_00524160_005FFE60*); int C2_00524160(G19S_00524160_005FFE60*); int C3_00524160(G19S_00524160_005FFE60*); int C4_00524160(G19S_00524160_005FFE60*);
   int W1_00524160(G19S_00524160_005FFE60* s_00524160); int W2_00524160(G19S_00524160_005FFE60* s_00524160); int W3_00524160(G19S_00524160_005FFE60* s_00524160); int W4_00524160(G19S_00524160_005FFE60* s_00524160); int W5_00524160(G19S_00524160_005FFE60* s_00524160); };
 #pragma code_seg(".text$00524160")
-int G19W_00524160_005FFE60::W5_00524160(G19S_00524160_005FFE60* s_00524160) { s_00524160->v7_00524160(2); return C1_00524160(s_00524160); }
+int G19W_00524160_005FFE60::W5_00524160(G19S_00524160_005FFE60* s_00524160) { s_00524160->vfn_0x1c(2); return C1_00524160(s_00524160); }
 
 
-struct G19S_0068B3E0_005FFE60 { virtual void s0_0068B3E0(); virtual void s1_0068B3E0(); virtual void s2_0068B3E0(); virtual void s3_0068B3E0(); virtual void s4_0068B3E0(); virtual void s5_0068B3E0(); virtual void s6_0068B3E0();
-  virtual void v7_0068B3E0(unsigned n_0068B3E0); };
+struct G19S_0068B3E0_005FFE60 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18();
+  virtual void vfn_0x1c(unsigned n_0068B3E0); };
 struct G19W_0068B3E0_005FFE60 { int C1_0068B3E0(G19S_0068B3E0_005FFE60*); int C2_0068B3E0(G19S_0068B3E0_005FFE60*); int C3_0068B3E0(G19S_0068B3E0_005FFE60*); int C4_0068B3E0(G19S_0068B3E0_005FFE60*);
   int W1_0068B3E0(G19S_0068B3E0_005FFE60* s_0068B3E0); int W2_0068B3E0(G19S_0068B3E0_005FFE60* s_0068B3E0); int W3_0068B3E0(G19S_0068B3E0_005FFE60* s_0068B3E0); int W4_0068B3E0(G19S_0068B3E0_005FFE60* s_0068B3E0); int W5_0068B3E0(G19S_0068B3E0_005FFE60* s_0068B3E0); };
 #pragma code_seg(".text$0068B3E0")
-int G19W_0068B3E0_005FFE60::W5_0068B3E0(G19S_0068B3E0_005FFE60* s_0068B3E0) { s_0068B3E0->v7_0068B3E0(2); return C1_0068B3E0(s_0068B3E0); }
+int G19W_0068B3E0_005FFE60::W5_0068B3E0(G19S_0068B3E0_005FFE60* s_0068B3E0) { s_0068B3E0->vfn_0x1c(2); return C1_0068B3E0(s_0068B3E0); }
 
 
 extern char g_b21bf4_00544440[];

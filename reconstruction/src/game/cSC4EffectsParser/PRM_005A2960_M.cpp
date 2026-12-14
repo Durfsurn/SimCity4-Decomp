@@ -8,7 +8,7 @@ struct Tag_5a2 { Tag_5a2() {} };
 inline void* operator new(unsigned int, void* p) { return p; }
 void FUN_0090cf63(void*);
 struct Rec_5a2 {
-    char* b; char* e; char* c; int m0c; unsigned int flags; char pad[0x50]; short m64; short pad66; int m68;
+    char* b; char* e; char* c; int m0c; unsigned int flags; char pad_0xad[0x50]; short m64; short pad66; int m68;
     Rec_5a2();
     Rec_5a2(const Rec_5a2&);
     __forceinline ~Rec_5a2() { if (b) FUN_0090cf63(b); }
@@ -24,7 +24,7 @@ struct Vec_5a2 {
 struct P2_5a2 { virtual int Get(); };
 struct M90_5a2 { V16 V1 virtual int Make(int, P2_5a2*); };
 struct Parser_5a2 {
-    char pad[0x90]; M90_5a2* m90; char p94[0x44c - 0x94]; Vec_5a2 descs; char p458[0x4a0 - 0x458]; short m4a0;
+    char pad_0xad[0x90]; M90_5a2* m90; char pad_0x94[0x44c - 0x94]; Vec_5a2 descs; char pad_0x458[0x4a0 - 0x458]; short m4a0;
     void Parse(int, Rec_5a2*);
     void Add(int a, P2_5a2* p, bool f);
 };

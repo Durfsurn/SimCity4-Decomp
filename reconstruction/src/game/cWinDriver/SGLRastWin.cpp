@@ -108,7 +108,7 @@ public:
 	virtual void v64();
 	virtual void v65();
 	virtual void Slot66(i32 a, i32 b, i32 c, i32 d);
-	char pad0[0x37c - 4];
+	char pad_0x4[0x37c - 4];
 	cRunner *runner;       // +0x37c
 	u32 pad1;
 	cDevice *device;       // +0x384

@@ -10,7 +10,7 @@ struct P649_00649B30 {
 extern char D649a[];
 extern char D649b[];
 struct S649_00649B30 {
-    char p0[0x24]; P649_00649B30 p; char p1[0xbc]; char* e4;
+    char pad_u1[0x24]; P649_00649B30 p; char pad_u2[0xbc]; char* e4;
     void F();
 };
 #pragma code_seg(".text$00649B30")

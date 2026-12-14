@@ -1,6 +1,6 @@
-struct G85V_00740980 { char pad[0x22]; unsigned short flags; };
+struct G85V_00740980 { char pad_0xad[0x22]; unsigned short flags; };
 struct G85_00740980 {
-	char pad[0x5c]; unsigned count; char p2[0xc]; G85V_00740980 *v;
+	char pad_0xad[0x5c]; unsigned count; char pad_u1[0xc]; G85V_00740980 *v;
 	void M(unsigned mask);
 };
 #pragma code_seg(".text$00740980")

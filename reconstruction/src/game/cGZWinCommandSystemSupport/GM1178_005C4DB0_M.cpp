@@ -16,7 +16,7 @@ struct Sub28 { char b[0x18]; void Ctor_0088FEDF(int n); };
 struct C {
     int v0;
     int f4;
-    char f8; char pad9[3];
+    char f8; char pad_0xad9[3];
     Sub0c s0c;
     struct T18 { int a, b, c; __forceinline void Z() { a = 0; b = 0; c = 0; } } f18;
     int f24;

@@ -9,7 +9,7 @@
 #endif
 struct A7Item_0078F100 { V1 V1 virtual void Release(); };
 struct A7View_0078F100 { V4 virtual void AddItem(A7Item_0078F100* it); A7View_0078F100* ctor(); };
-struct A7Node_0078F100 { char color; char p1[3]; A7Node_0078F100* parent; A7Node_0078F100* left; A7Node_0078F100* right; int key; A7Item_0078F100* val; };
+struct A7Node_0078F100 { char color; char pad_u1[3]; A7Node_0078F100* parent; A7Node_0078F100* left; A7Node_0078F100* right; int key; A7Item_0078F100* val; };
 struct A7Map_0078F100 { A7Node_0078F100* hdr; int size; void erase(A7Node_0078F100* n); int _pad_prm[1]; };
 void* __cdecl A7_new_0078F100(unsigned n);
 void* __cdecl A7_alloc_0078F100(unsigned n);

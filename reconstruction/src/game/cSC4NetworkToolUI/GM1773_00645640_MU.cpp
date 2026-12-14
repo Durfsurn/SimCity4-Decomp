@@ -11,7 +11,7 @@ extern "C" int __cdecl abs(int);
 template <class T> struct W_prmw_00645640 { T v; W_prmw_00645640() {} W_prmw_00645640(T x) : v(x) {} operator T &() { return v; } operator const T &() const { return v; } W_prmw_00645640 &operator=(T x) { v = x; return *this; } };
 struct T836f_00645640 { V4 V1 virtual void M14(); V4 V1 V1 V1 virtual void M34(); virtual bool M38(); V1 V1 V1 virtual bool M48(void *a, void *b, char c, int d); virtual void M4C(int a, unsigned char b, int c, int d); V1 virtual void M54(int); virtual void M58(void *v); V4 V4 V1 virtual void M80(int); V1 virtual void M88(int); V4 V4 V1 V1 virtual void MB4(int *a, int *b); };
 struct Pt836f_00645640 { unsigned x, y; Pt836f_00645640() {} Pt836f_00645640(const Pt836f_00645640 &o) : x(o.x), y(o.y) {} };
-struct This836f_00645640 { char p0[0x14]; T836f_00645640 *t; char p18[0x13]; unsigned unsigned char f2b; char p2c[8]; int f34, f38, f3c, f40; std::vector<Pt836f_00645640> v; char p50[0x14]; int f64; char p68[8]; long f70; char p74[0xc]; int f80; bool Test(int arg); };
+struct This836f_00645640 { char pad_u1[0x14]; T836f_00645640 *t; char pad_0x18[0x13]; unsigned unsigned char f2b; char pad_0x2c[8]; int f34, f38, f3c, f40; std::vector<Pt836f_00645640> v; char pad_0x50[0x14]; int f64; char pad_0x68[8]; long f70; char pad_0x74[0xc]; int f80; bool Test(int arg); };
 template <class T> inline T *W_addr_00645640(T &r) { return &r; }
 #pragma code_seg(".text$00645640")
 bool This836f_00645640::Test(int arg)

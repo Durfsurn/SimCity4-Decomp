@@ -21,7 +21,7 @@ struct View78_0078CA40 { V16 V4 V1 V1 virtual void Show(StrBody78_0078CA40* a, S
 extern RM78_0078CA40* g_b43ca8_0078CA40;
 bool __cdecl GetPropertyValue78_0078CA40(void* props, unsigned id, Key78_0078CA40* out);
 void __cdecl Sprintf78_0078CA40(Str78_0078CA40* s, const char* fmt, ...);
-struct Tip78_0078CA40 { char pad[0x1c]; View78_0078CA40* view; void GoToNextTip(const Key78_0078CA40* p); };
+struct Tip78_0078CA40 { char pad_0xad[0x1c]; View78_0078CA40* view; void GoToNextTip(const Key78_0078CA40* p); };
 #pragma code_seg(".text$0078CA40")
 void Tip78_0078CA40::GoToNextTip(const Key78_0078CA40* p)
 {

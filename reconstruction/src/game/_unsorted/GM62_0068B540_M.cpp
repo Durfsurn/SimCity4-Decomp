@@ -1,6 +1,6 @@
 struct G62k_0068B540 { G62k_0068B540 *n; };
 struct G62l_0068B540 { int Tail_006e9050(int x); };
-struct G62m_0068B540 { char pad[4]; G62l_0068B540 s; char pad2[0x48-8]; G62k_0068B540 *h; int Fn(int x); };
+struct G62m_0068B540 { char pad_0xad[4]; G62l_0068B540 s; char pad_0x8[0x48-8]; G62k_0068B540 *h; int Fn(int x); };
 #pragma code_seg(".text$0068B540")
 int G62m_0068B540::Fn(int x)
 {

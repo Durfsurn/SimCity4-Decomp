@@ -13,8 +13,8 @@ struct AutoLoad_745_00745490 {
     ~AutoLoad_745_00745490();
 };
 struct Terrain_745_00745490 {
-    char pad[0x18]; int mode; char pad2[0x1c]; unsigned int w; unsigned int h;
-    char pad3[0x1c]; unsigned int cells; char pad4[0x10]; float f70, f74, f78;
+    char pad[0x18]; int mode; char pad_0xad2[0x1c]; unsigned int w; unsigned int h;
+    char pad_0xad3[0x1c]; unsigned int cells; char pad_0xad4[0x10]; float f70, f74, f78;
     bool LoadMiscTerrainData(Seg_745_00745490 *seg);
 };
 #pragma code_seg(".text$00745490")

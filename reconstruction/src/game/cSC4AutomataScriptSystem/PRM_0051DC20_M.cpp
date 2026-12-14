@@ -5,7 +5,7 @@
 #define V4 V1 V1 V1 V1
 struct LuaS { V4 V4 V1 V1 V1 virtual void pop(int); };
 struct LuaRef {
-  LuaS* L; void* vt; void* p; void* e; void* c; int x; int idx; char bad; char pd[3];
+  LuaS* L; void* vt; void* p; void* e; void* c; int x; int idx; char bad; char pad_u1[3];
   LuaRef* ctor(LuaS* l, void* a);
 };
 struct IVec { int* b; int* e; int* c; };
@@ -14,7 +14,7 @@ char __cdecl FUN_005fb4e0(LuaS*, const char*, void*, int);
 char __cdecl FUN_005fb6a0(LuaS*, const char*, int);
 char __cdecl FUN_005fc100(LuaS*, IVec*, int);
 void __cdecl FUN_0090cf63(void*);
-struct ScriptSys650 { char pd[0x18]; LuaS* L; char Import(void* a, char* p); };
+struct ScriptSys650 { char pad_u2[0x18]; LuaS* L; char Import(void* a, char* p); };
 #define RF(fn,name,off) fn(t.L, name, p + off, t.idx); if (t.idx == -1) goto done;
 #pragma code_seg(".text$0051DC20")
 char ScriptSys650::Import(void* a, char* p)

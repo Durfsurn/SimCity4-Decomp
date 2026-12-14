@@ -1,6 +1,6 @@
 //@@block 00735820
 struct A_R_00735820 { void FUN_004664a0(); void FUN_008090e0(); };
-struct A_Ref_00735820 { virtual void q0_00735820(); virtual void AddRef(); virtual void Release(); };
+struct A_Ref_00735820 { virtual void vfn_0x0(); virtual void AddRef(); virtual void Release(); };
 struct A_Q_00735820 { int a, b, c, d; };
 struct A_Obj_00735820 {
     int a; int b; char c; short d; A_Q_00735820 q;

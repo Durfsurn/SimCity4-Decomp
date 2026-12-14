@@ -1,9 +1,9 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
 struct Info { int state; int a; int b; int c; };
-struct Trk_00869450 { int f0; int id; int f8; int active; int f10; char pad[0x10]; char st; };
+struct Trk_00869450 { int f0; int id; int f8; int active; int f10; char pad_0xad[0x10]; char st; };
 struct Mgr_00869450 { int f0, f4; int count; int fc; Trk_00869450** arr; };
 extern "C" Mgr_00869450* DAT_00b508a8_00869450;
-struct Voice_00869450 { char pad[0x10]; int f10, f14, f18, f1c, f20, f24, f28; };
+struct Voice_00869450 { char pad_0xad[0x10]; int f10, f14, f18, f1c, f20, f24, f28; };
 void ABI_0086e280_00869450(int, Info*);
 void ABI_008695f0_00869450(int);
 #pragma code_seg(".text$00869450")

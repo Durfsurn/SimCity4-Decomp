@@ -14,9 +14,9 @@ struct G110T_006F1210 {
 struct G110E_006F1210 { virtual void v0(); virtual void v1(); virtual void v2(); virtual G110T_006F1210 *S0C(); };
 struct G110N_006F1210 { G110N_006F1210 *next; G110N_006F1210 *prev; G110E_006F1210 *obj; };
 struct G110_006F1210 {
-    char pad[0xa68];
+    char pad_0xad[0xa68];
     unsigned char on;
-    char pad2[3];
+    char pad_0xad2[3];
     G110N_006F1210 *head;
     void M(unsigned char b);
 };

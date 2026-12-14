@@ -5,8 +5,8 @@ struct Cn_005FEF00 { virtual void d0(); virtual void d1(); virtual void d2(); vi
 struct Ow_005FEF00 { virtual void o0(); virtual void o1(); virtual void o2(); virtual void o3(); virtual void o4(); virtual void o5(); virtual void o6(); virtual Cn_005FEF00 *GetCn(); };
 struct Ent_005FEF00 { unsigned key; void *val; };
 struct H_005FEF00 {
-    char pad[8];
-    Ent_005FEF00 *b, *e; char pad2[8];
+    char pad_0xad[8];
+    Ent_005FEF00 *b, *e; char pad_0xad2[8];
     Ow_005FEF00 *ow;
     void Sub_005FDA80(Cb a, Cb b, void *ctx);
     void F(Cb a, Cb b2, void *ctx);

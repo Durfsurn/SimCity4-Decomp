@@ -90,9 +90,9 @@ extern int DAT_00a9ae80_00547530[];
 extern unsigned DAT_00a9ae38_00547530[];
 struct RP54_00547530 {
     V16 V4 V4 V4 V2 V1 virtual bool S31_00547530(int f);
-    char p0[0x10c];
+    char pad_u1[0x10c];
     std::vector<Mdl54_00547530*> v;
-    char p1[0x158 - 4];
+    char pad_0x4[0x158 - 4];
     Beh54_00547530* beh;
     int p274;
     unsigned char m278, m279, m27a;

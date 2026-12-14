@@ -1,8 +1,8 @@
 struct G331_Row_0045F420 { double* data; int a, b; };
 struct G331_Grid_0045F420 {
-	char pad[0x20];
+	char pad_0xad[0x20];
 	int h, w;
-	char pad2[0x38 - 0x28];
+	char pad_0x28[0x38 - 0x28];
 	G331_Row_0045F420* rows;
 	void SetTractValues(double v);
 };

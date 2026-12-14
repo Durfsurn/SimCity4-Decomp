@@ -46,7 +46,7 @@ struct tStrBody
 {
 	char *start;
 	char *finish;
-	char pad[8];
+	char pad_0xad[8];
 	bool empty() const { return start == finish; }
 };
 struct tStr : tStrVp, tStrBody

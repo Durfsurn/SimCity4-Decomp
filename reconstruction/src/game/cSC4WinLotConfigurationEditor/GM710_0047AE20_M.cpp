@@ -1,5 +1,5 @@
 //@@block 0047AE20
-struct IRef { virtual void v0(); virtual void AddRef(); virtual void Release(); };
+struct IRef { virtual void vfn_0x0(); virtual void AddRef(); virtual void Release(); };
 struct Cur {
     void* vt; IRef* h; char d[0x20];
     Cur(int g, int i);

@@ -1,9 +1,9 @@
 struct G161_00435780 {
-	char pad0[0x34];
+	char pad_0xad0[0x34];
 	int f34, f38, f3c;
-	char pad40[8];
+	char pad_0xad40[8];
 	unsigned f48;
-	char pad4c[0xfc - 0x4c];
+	char pad_0x4c[0xfc - 0x4c];
 	unsigned ffc;
 	unsigned f100;
 	char f104[4];

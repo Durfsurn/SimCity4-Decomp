@@ -1,6 +1,6 @@
 void *__cdecl Memmove_009EEB70(void *d, const void *s, unsigned n);
 struct O324_0079FB20 { virtual int s0(); virtual int s1(); virtual int s2(); virtual int s3(); virtual int s4(); virtual int s5(); virtual int s6(int, int); };
-struct S324g_0079FB20 { char pad0[4]; char sub[0x134]; O324_0079FB20 *o; char pad1[0x880]; int *start, *finish; void Run(); };
+struct S324g_0079FB20 { char pad_0xad0[4]; char sub[0x134]; O324_0079FB20 *o; char pad_0xad1[0x880]; int *start, *finish; void Run(); };
 #pragma code_seg(".text$0079FB20")
 void S324g_0079FB20::Run()
 {

@@ -1,6 +1,6 @@
-struct G74V_R_004DA180 { virtual void s0(); virtual void s1(); virtual void Release(); };
+struct G74V_R_004DA180 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
 struct G74V_Tb_004DA180 {
-	char pad[0x28];
+	char pad_0xad[0x28];
 	G74V_R_004DA180* b;
 	G74V_R_004DA180* a;
 	void Base_005FAFC0();

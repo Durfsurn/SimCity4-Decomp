@@ -1,7 +1,7 @@
 struct G135E_007405E0 { unsigned short id, amt; };
-struct G135V_007405E0 { char pad[0x16]; G135E_007405E0 e[3]; char pad2[36 - 0x16 - 12]; };
+struct G135V_007405E0 { char pad_0xad[0x16]; G135E_007405E0 e[3]; char pad_0xad2[36 - 0x16 - 12]; };
 struct G135C_007405E0 {
-	char pad[0x6c];
+	char pad_0xad[0x6c];
 	G135V_007405E0 *v;
 	void F(int i, unsigned short id, float f);
 };

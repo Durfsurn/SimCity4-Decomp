@@ -13,12 +13,12 @@ struct St5e_005E10B0 {
     V1 virtual bool ReadU32(unsigned* p);
     V8 virtual bool Fail();
 };
-struct E5e_005E10B0 { unsigned a; unsigned char b[10]; char pad[2]; };
+struct E5e_005E10B0 { unsigned a; unsigned char b[10]; char pad_0xad[2]; };
 struct V5e_005E10B0 { E5e_005E10B0* b; E5e_005E10B0* e; E5e_005E10B0* c; void Resize(unsigned n); };   // 0x5E1020
 struct R5e_005E10B0 { int a, b, c; };
 void ReadRect_5da550_005E10B0(St5e_005E10B0* s, R5e_005E10B0* r);   // 0x5DA550 cdecl
 struct C5e_005E10B0 {
-    char pad[0x30]; R5e_005E10B0 f30; R5e_005E10B0 f3c; float f48; V5e_005E10B0 v4c;
+    char pad_0xad[0x30]; R5e_005E10B0 f30; R5e_005E10B0 f3c; float f48; V5e_005E10B0 v4c;
     bool ReadBase_005E10B0(St5e_005E10B0* s);   // 0x5E8D60
     bool Read(St5e_005E10B0* s);
 };

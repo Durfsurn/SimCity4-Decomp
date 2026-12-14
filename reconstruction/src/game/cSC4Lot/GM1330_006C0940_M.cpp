@@ -393,7 +393,7 @@ struct J1330_6C0940 : I1330_6C0940 {
 	virtual void Attach(L1330_6C0940 *o);
 };
 struct L1330_6C0940 {
-	char pad[0x1c];
+	char pad_0xad[0x1c];
 	std::list<R1330_6C0940<J1330_6C0940> > l;
 	void Add(J1330_6C0940 *p);
 };

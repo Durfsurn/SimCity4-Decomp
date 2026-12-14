@@ -5,7 +5,7 @@ struct O_668480_00668480 { virtual void QI_00668480(); virtual void AddRef(); vi
 struct L_668480_00668480 { L_668480_00668480 *next; L_668480_00668480 *prev; O_668480_00668480 *o; };
 struct M_668480_00668480 { int key; int f6679f0(int *); void f667ed0(int *, int *); };
 struct AR_668480_00668480 { O_668480_00668480 *p; __forceinline AR_668480_00668480(O_668480_00668480 *x) : p(x) { p->AddRef(); } __forceinline AR_668480_00668480(const AR_668480_00668480 &x) : p(x.p) { p->AddRef(); } __forceinline ~AR_668480_00668480() { p->Rel(); } };
-struct C_668480_00668480 { char pad[0x14]; M_668480_00668480 m; char pad2[0x20 - 0x18]; std::list<AR_668480_00668480> list; bool F(O_668480_00668480 *o); };
+struct C_668480_00668480 { char pad_0xad[0x14]; M_668480_00668480 m; char pad_0x18[0x20 - 0x18]; std::list<AR_668480_00668480> list; bool F(O_668480_00668480 *o); };
 #pragma code_seg(".text$00668480")
 bool C_668480_00668480::F(O_668480_00668480 *o)
 {

@@ -1,6 +1,6 @@
 struct Row269_0045E230 { signed char *p; int a, b; };
 struct G269_0045E230 {
-    char pad[0x38];
+    char pad_0xad[0x38];
     Row269_0045E230 *rows;
     int F(int x, int y, int w, int h);
     signed char Get(int i,int j){ return rows[i].p[j]; }

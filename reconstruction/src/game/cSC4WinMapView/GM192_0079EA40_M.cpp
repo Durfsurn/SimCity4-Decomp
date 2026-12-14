@@ -64,7 +64,7 @@ struct G192S_0079EA40 {
   virtual G192Y_0079EA40 *V11();
 };
 struct G192T_0079EA40 {
-  char pad[8]; G192S_0079EA40 sub;
+  char pad_0xad[8]; G192S_0079EA40 sub;
   void InitWindow();
 };
 #pragma code_seg(".text$0079EA40")

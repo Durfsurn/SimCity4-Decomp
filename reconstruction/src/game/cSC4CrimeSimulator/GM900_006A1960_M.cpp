@@ -12,7 +12,7 @@ struct E_6A19 { int cx; int cz; int type; char flag; V3_6A19 pos; };
 struct EA_6A19 { E_6A19* b; void resize(int, const E_6A19&); };
 struct P_6A19 { float x, y, z; };
 struct O_6A19 { V4 V4 V4 V1 V1 V1 virtual void F15(P_6A19*); };
-struct I_6A19 { O_6A19* o; int m4; char p8[0x1c - 8]; V3_6A19 pos; char m28; };
+struct I_6A19 { O_6A19* o; int m4; char pad_0x8[0x1c - 8]; V3_6A19 pos; char m28; };
 struct G_6A19 { V64 V16 V4 V4 V4 V1 V1 V1 virtual void F95(float, float, int*, int*); };
 extern G_6A19* DAT_00b43cec;
 struct T_6A19 { char p[0x70]; I_6A19** vb; I_6A19** ve; bool F(EA_6A19* out); };

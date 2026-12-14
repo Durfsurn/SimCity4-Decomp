@@ -350,17 +350,17 @@ struct I74_4B8ED0 {
 struct SC4MarkedCellView_4B8ED0 { void ClearMarkedCells(); };
 struct cRZCellMapB_4B8ED0 { ~cRZCellMapB_4B8ED0(); virtual void c0(); };
 struct cRZCellMap_4B8ED0 : cRZCellMapB_4B8ED0 { ~cRZCellMap_4B8ED0() {} virtual void c0(); };
-struct Region_4B8ED0 { char pad[0x10]; cRZCellMap_4B8ED0 map; };
+struct Region_4B8ED0 { char pad_0xad[0x10]; cRZCellMap_4B8ED0 map; };
 struct Demolish_4B8ED0 {
-    char pad0[0x68];
+    char pad_0xad0[0x68];
     Region_4B8ED0 *region;
-    char pad6c[8];
+    char pad_0xad6c[8];
     struct Ref {
         I74_4B8ED0 *p;
         void Clear() { if (p) { I74_4B8ED0 *t = p; p = 0; t->Release(); } }
     } view;
     int id;
-    char pad7c[0x14];
+    char pad_0xad7c[0x14];
     SC4MarkedCellView_4B8ED0 *marked;
     void ClearSelectedRegion();
 };

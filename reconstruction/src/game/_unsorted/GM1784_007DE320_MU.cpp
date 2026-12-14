@@ -5,7 +5,7 @@
 #include <ctype.h>
 struct Ent_e320_007DE320 { int x0; std::string s1; std::string s2; int pad[0x10 / 4 - 1]; };
 struct Cl_e320_007DE320 {
-    char p0[0x18]; std::vector<Ent_e320_007DE320> ents;
+    char pad_u1[0x18]; std::vector<Ent_e320_007DE320> ents;
     unsigned Find(const char *name);
 };
 #pragma code_seg(".text$007DE320")

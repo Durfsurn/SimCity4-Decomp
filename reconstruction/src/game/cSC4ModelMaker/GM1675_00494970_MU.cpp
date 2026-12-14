@@ -9,7 +9,7 @@ struct Ptr_00494970 { Obj_00494970 *p; char created; Ptr_00494970(Obj_00494970 *
 #pragma pack(pop)
 struct Sub_00494970 { void Add_004936A0(Ptr_00494970 *); };
 struct T {
-    char p0[0x20]; int a20, a24; char p1[0x5c-0x28]; Chk_00494970 *c5c; char p2[0xe4-0x60]; Sub_00494970 sub; char l[0xf0-0xe5]; int f0_00494970; char p3[0x10c-0xf4]; W_prmw_00494970<int> f10c;
+    char pad_u1[0x20]; int a20, a24; char pad_0x28[0x5c-0x28]; Chk_00494970 *c5c; char pad_0x60[0xe4-0x60]; Sub_00494970 sub; char l[0xf0-0xe5]; int f0_00494970; char pad_0xf4[0x10c-0xf4]; W_prmw_00494970<int> f10c;
     void Go_00494390_00494970(Obj_00494970 *, int, int, void *, int);
     void F_00494970(Obj_00494970 *o, int b, void *c);
 };

@@ -7,7 +7,7 @@ struct G165_Svc_004F7E90 {
     virtual bool Query(unsigned a, unsigned b, G165_Ref_004F7E90 **out, unsigned f, int c, int d, int e);
 };
 struct G165_Mgr_004F7E90 {
-    char pad[0x5c];
+    char pad_0xad[0x5c];
     G165_Svc_004F7E90 *svc;
     bool StopAll(unsigned char flag);
 };

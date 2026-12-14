@@ -17,9 +17,9 @@ struct G232Sv_006E2B50 {
 };
 extern G232Sv_006E2B50 *DAT_00b43dc0;
 struct G232_006E2B50 {
-    char pad0[0x88];
+    char pad_0xad0[0x88];
     G232N_006E2B50 *head;
-    char pad1[0xe0 - 0x8c];
+    char pad_0x8c[0xe0 - 0x8c];
     int e0, e4, e8, ec, f0;
     void Update_006E1240();
     void F();

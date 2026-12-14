@@ -1,7 +1,7 @@
 struct G154_P_00424BD0 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual void a5(); virtual void a6(); virtual void a7(); virtual void a8(); virtual void a9(); virtual void a10();  virtual int *V11(); };
 void __cdecl G154_Send_00603040(void *dst, unsigned id, unsigned v, int z);
 struct G154_Cls_00424BD0 {
-    char pad[0x54];
+    char pad_0xad[0x54];
     int state;
     void F(G154_P_00424BD0 *p, void *dst);
 };

@@ -8,7 +8,7 @@ struct G199G_0041F720 { virtual void G199G_0041F720_s0(); virtual void G199G_004
 struct G199Sp_0041F720 { G199R_0041F720 *p; G199R_0041F720 **operator&() { G199R_0041F720 *t = p; if (t) { p = 0; t->Release(); } return &p; } };
 extern G199G_0041F720 *DAT_00b43cec;
 struct G199P_0041F720 {
-  char pad[0x10]; unsigned f10; unsigned f14; G199W0_0041F720 *f18; char pad1c[0x39]; char f55; char pad56[1]; int f58; G199Sp_0041F720 f5c;
+  char pad_0xad[0x10]; unsigned f10; unsigned f14; G199W0_0041F720 *f18; char pad_0xad1c[0x39]; char f55; char pad_0xad56[1]; int f58; G199Sp_0041F720 f5c;
   void M_0041D4D0(unsigned a);
   void M_0041DCE0(unsigned a, unsigned b);
   void M_0041E000(int a);

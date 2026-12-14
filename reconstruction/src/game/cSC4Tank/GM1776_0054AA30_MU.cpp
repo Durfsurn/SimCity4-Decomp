@@ -7,7 +7,7 @@ struct cIS3DModelInstanceAnimated_0054AA30;
 #define V4 V1 V1 V1 V1
 struct S54_0054AA30 { V4 virtual void W4(char); V1 V1 virtual void W7(int); };
 struct T54_0054AA30 {
-    char p[0x108]; std::vector<cIS3DModelInstanceAnimated_0054AA30*> vec; char p2[0x354 - 0x114]; cIS3DModelInstanceAnimated_0054AA30 *f354, *f358;
+    char pad_u1[0x108]; std::vector<cIS3DModelInstanceAnimated_0054AA30*> vec; char pad_0x114[0x354 - 0x114]; cIS3DModelInstanceAnimated_0054AA30 *f354, *f358;
     char Base(S54_0054AA30 *);
     char Write(S54_0054AA30 *s);
 };

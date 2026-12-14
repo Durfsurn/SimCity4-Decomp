@@ -19,7 +19,7 @@ char GetPropF_006ED1C0(void*, uint, float*);
 char GetPropI_006ED1C0(void*, uint, int*);
 struct PowerSim_006ED1C0
 {
-    char p0[0x2ac]; float f2ac; int f2b0; float f2b4; char p2b8[0x364 - 0x2b8];
+    char pad_u1[0x2ac]; float f2ac; int f2b0; float f2b4; char pad_0x2b8[0x364 - 0x2b8];
     float f364, f368, f36c; int f370; float f374;
     Curve_006ED1C0 c378, c388, c398, c3a8, c3b8;
     void ReadSimulatorTunableValues();

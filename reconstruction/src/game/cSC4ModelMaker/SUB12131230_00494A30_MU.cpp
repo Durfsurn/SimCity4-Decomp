@@ -19,8 +19,8 @@ struct Q20_00494A30 { V1 V1 V1 virtual bool Add(Occ20_00494A30*); };
 struct F20_00494A30 { V4 virtual bool Filter(int); };
 struct DV20_00494A30 { void push_back(const DOp20_00494A30&); };
 struct MM20_00494A30 {
-    char pad[0x20]; int m20, m24; char p28[0x58 - 0x28]; Q20_00494A30* m58; F20_00494A30* m5c; char p60[0xe4 - 0x60];
-    DV20_00494A30 ops; char pe5[0xf0 - 0xe5]; int m_f0;
+    char pad_0xad[0x20]; int m20, m24; char pad_0x28[0x58 - 0x28]; Q20_00494A30* m58; F20_00494A30* m5c; char pad_0x60[0xe4 - 0x60];
+    DV20_00494A30 ops; char pad_0xe5[0xf0 - 0xe5]; int m_f0;
     bool RemoveModels_00494A30(Occ20_00494A30*, int);
     bool AddModels_00494A30(Occ20_00494A30*, int, int, int, int);
     void DoOccupantChanged(Occ20_00494A30* o, bool added, int x);

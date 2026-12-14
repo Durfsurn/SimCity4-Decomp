@@ -1,7 +1,7 @@
 //@@block 00804840
 typedef unsigned short ushort;
 struct gm299Vec { void Free_614380(void *p, int n); };
-struct gm299Obj { ushort *b; char p1[4]; ushort *e; ushort rc; };
+struct gm299Obj { ushort *b; char pad_u1[4]; ushort *e; ushort rc; };
 void __cdecl gm299Del_800EC0(void *p, int n);
 #pragma code_seg(".text$00804840")
 gm299Obj **gm299X_00804840(gm299Obj **a, gm299Obj **end, gm299Obj **d)

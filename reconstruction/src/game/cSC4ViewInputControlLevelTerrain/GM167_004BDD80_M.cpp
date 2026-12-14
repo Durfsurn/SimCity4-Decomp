@@ -2,8 +2,8 @@ struct G167Q_4BDD80_004BDD80 { virtual void x0();virtual void x1();virtual void 
 struct G167T_4BDD80_004BDD80 { virtual void y0();virtual void y1();virtual void y2();virtual void y3();virtual void y4();virtual void y5();virtual void y6();virtual void y7();virtual void y8(); virtual void R9(); virtual void R10(unsigned char c); };
 extern float DAT_00b21834;
 struct G167V_4BDD80_004BDD80 {
-    char pad0[0x1c]; G167Q_4BDD80_004BDD80 *q; char pad1[0x24-0x20]; unsigned char m24; char pad2[0x2c-0x25]; G167T_4BDD80_004BDD80 *t; char m30;
-    char pad3[0x3c-0x31]; int m3c, m40; char pad4[0x54-0x44]; float m54;
+    char pad_0xad0[0x1c]; G167Q_4BDD80_004BDD80 *q; char pad_0x20[0x24-0x20]; unsigned char m24; char pad_0x25[0x2c-0x25]; G167T_4BDD80_004BDD80 *t; char m30;
+    char pad_0x31[0x3c-0x31]; int m3c, m40; char pad_0x44[0x54-0x44]; float m54;
     void A(); void B(); void C();
     bool F(int a, int b, int c);
 };

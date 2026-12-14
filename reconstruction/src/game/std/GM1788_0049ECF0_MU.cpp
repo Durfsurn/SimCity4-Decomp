@@ -11,7 +11,7 @@ struct Ob11_0049ECF0 { L11_0049ECF0 *head; };
 struct In11_0049ECF0 { Ob11_0049ECF0 **b; Ob11_0049ECF0 **e; int c; int size() const { return e - b; } };
 void __cdecl FUN_005d99a0_0049ECF0(Ser11_0049ECF0 *s, unsigned v);
 struct T11_0049ECF0 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     int m18, m1c, m20, m24, m28, m2c, m30;
     In11_0049ECF0 *b, *e;
     bool F(Ser11_0049ECF0 *s);

@@ -20,11 +20,11 @@ struct ZKey_004DD400 {
 };
 char FUN_005d9730_004DD400(ZIn_004DD400*, unsigned, void*, int);
 struct ZMgr_004DD400 {
-    char p0[0xc];
+    char pad_u1[0xc];
     char mc;
-    char pd[0x14 - 0xd];
+    char pad_0xd[0x14 - 0xd];
     int m14, m18, m1c, m20, m24;
-    char p28[0x40 - 0x28];
+    char pad_0x28[0x40 - 0x28];
     int m40;
     unsigned m44[16];
     unsigned m84[16];
@@ -32,7 +32,7 @@ struct ZMgr_004DD400 {
     unsigned m104, m108, m10c, m110;
     unsigned m114[16];
     unsigned m154[16];
-    char p194[0x1d8 - 0x194];
+    char pad_0x194[0x1d8 - 0x194];
     double m1d8[16];
     double m258[16];
     int m2d8[16];

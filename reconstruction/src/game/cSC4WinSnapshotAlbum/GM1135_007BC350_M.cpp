@@ -38,7 +38,7 @@ struct Obj7BC { V64 V4 virtual void S68(int a, int b); };
 struct Sub17BC { V1 V1 V1 virtual Obj7BC* Get3(); };
 struct Sub27BC { V1 V1 V1 virtual void S(float a, float b); };
 struct View7BC : Win7BC {
-  char pad[0x180 - 4];
+  char pad_0x4[0x180 - 4];
   View7BC* FUN_007b6870();
   void FUN_007b6380(int a);
   void FUN_007b6330(int a, int b);
@@ -61,14 +61,14 @@ extern "C" int FUN_009efb59(int t);
 extern "C" Res7BC* FUN_005f95e0(unsigned a, unsigned b, unsigned c);
 extern "C" Mgr7BC* DAT_00b43c94;
 struct Album7BC {
-  char p0[8];
-  char inited; char p9[3];
+  char pad_u1[8];
+  char inited; char pad_u2[3];
   int m0c; int m10;
   Win7BC* m14; int m18; int m1c;
   View7BC* m20;
   int m24, m28, m2c, m30, m34, m38, m3c;
   int m40, m44, m48;
-  char p4c[0xb4 - 0x4c];
+  char pad_0x4c[0xb4 - 0x4c];
   int mb4;
   int FUN_007baea0(int* a, int b);
   char FUN_007bc120();

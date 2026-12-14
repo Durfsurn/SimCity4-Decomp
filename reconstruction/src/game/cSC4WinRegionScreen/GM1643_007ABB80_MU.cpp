@@ -195,7 +195,7 @@ struct App7AB_007ABB80 { P10_007ABB80(f0_007ABB80) P10_007ABB80(f1) P10_007ABB80
 extern App7AB_007ABB80 *DAT_00b43c94_007ABB80;
 struct Pair7AB_007ABB80 { Ref7AB_007ABB80 a, b; };
 struct Item7AB_007ABB80 {
-  char pad[0x18];
+  char pad_0xad[0x18];
   unsigned char idx;   // +0x18
   Ref7AB_007ABB80 r1c;          // +0x1c
   Ref7AB_007ABB80 r20;          // +0x20
@@ -203,7 +203,7 @@ struct Item7AB_007ABB80 {
   Ref7AB_007ABB80 r28;          // +0x28
 };
 struct C7ABB80_007ABB80 {
-  char pad[0x124];
+  char pad_0xad[0x124];
   Pair7AB_007ABB80 lo[3];       // +0x124
   Pair7AB_007ABB80 hi[3];       // +0x13c
   void FUN_007abb80(Item7AB_007ABB80 *it);

@@ -3,7 +3,7 @@ struct G112_St_0061B430 {
     void Set_00619a40(unsigned i, unsigned v);
 };
 struct G112_0061B430 {
-    char pad[0x108];
+    char pad_0xad[0x108];
     G112_St_0061B430 st;
     void SetEdgeType(unsigned i, unsigned slot, unsigned char v);
 };

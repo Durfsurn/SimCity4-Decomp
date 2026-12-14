@@ -1,6 +1,6 @@
 extern unsigned DAT_00aa7ce8[];
 struct G15En { unsigned char t; unsigned v; };
-struct G15C { unsigned char n; char p[3]; unsigned char t; char p2[3]; unsigned v; G15En *e; unsigned Cfg(); };
+struct G15C { unsigned char n; char p[3]; unsigned char t; char pad_u1[3]; unsigned v; G15En *e; unsigned Cfg(); };
 #pragma code_seg(".text$00619BC0")
 unsigned G15C::Cfg() {
   unsigned r = 0;

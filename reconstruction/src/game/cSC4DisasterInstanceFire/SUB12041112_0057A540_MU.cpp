@@ -104,13 +104,13 @@ extern int g_b21638_57A5, g_b2163c_57A5_0057A540;
 
 struct Fire57A5_0057A540 : B0_57A5_0057A540, B8_57A5_0057A540, BC_57A5_0057A540, B10_57A5_0057A540 {
     IUnk57A5_0057A540 *m14;            // +0x14
-    char pad18[0x48 - 0x18];
+    char pad_0x18[0x48 - 0x18];
     IUnk57A5_0057A540 *m48;            // +0x48
-    char pad4c[0xc5 - 0x4c];
+    char pad_0x4c[0xc5 - 0x4c];
     bool active;              // +0xc5
-    char padc6[0xe0 - 0xc6];
+    char pad_0xc6[0xe0 - 0xc6];
     Sub57A5_0057A540 sub;              // +0xe0
-    char pade1[0xec - 0xe1];
+    char pad_0xe1[0xec - 0xe1];
     L57A5_0057A540 objs;               // +0xec
     Tree57A5_0057A540 tree;            // +0xf0
     void Reset();             // 0x0057A200

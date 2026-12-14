@@ -8,11 +8,11 @@ struct L43_00433D70 { Node43_00433D70 *head; int size; void Erase(void *);
   void Clear() { if (size) { Erase(head->n4); head->n8 = head; head->n4 = 0; head->nc = head; size = 0; } }
   void Destroy() { Clear(); if (head) Free43_00433D70(head); } };
 struct D43_00433D70 {
-  unsigned v0_00433D70; int p4; unsigned v8; W_prmw_00433D70<unsigned> vc; char p10[0x5c - 0x10];
-  R43_00433D70 *r5c; char p60[0x84 - 0x60]; R43_00433D70 *r84; char p88[0xac - 0x88]; R43_00433D70 *rac; char pb0[0xd4 - 0xb0];
-  R43_00433D70 *rd4; char pd8[0xfc - 0xd8]; R43_00433D70 *rfc; char p100[4]; W_prmw_00433D70<unsigned> v104; void *p108;
-  char p10c[0x118 - 0x10c]; R43_00433D70 *r118; R43_00433D70 *r11c; R43_00433D70 *r120; R43_00433D70 *r124;
-  X128_43_00433D70 x128; char p129[0x150 - 0x129]; L43_00433D70 l150; char p158[8]; X160_43_00433D70 x160;
+  unsigned v0_00433D70; int p4; unsigned v8; W_prmw_00433D70<unsigned> vc; char pad_0x10[0x5c - 0x10];
+  R43_00433D70 *r5c; char pad_0x60[0x84 - 0x60]; R43_00433D70 *r84; char pad_0x88[0xac - 0x88]; R43_00433D70 *rac; char pad_0xb0[0xd4 - 0xb0];
+  R43_00433D70 *rd4; char pad_0xd8[0xfc - 0xd8]; R43_00433D70 *rfc; char pad_0x100[4]; W_prmw_00433D70<unsigned> v104; void *p108;
+  char pad_0x10c[0x118 - 0x10c]; R43_00433D70 *r118; R43_00433D70 *r11c; R43_00433D70 *r120; R43_00433D70 *r124;
+  X128_43_00433D70 x128; char pad_0x129[0x150 - 0x129]; L43_00433D70 l150; char pad_0x158[8]; X160_43_00433D70 x160;
   void D90d990_00433D70();
   void F();
 };

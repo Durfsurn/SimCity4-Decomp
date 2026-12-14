@@ -2,7 +2,7 @@
 struct FV { float *b, *e, *c; void Erase(float *, float *); void Push(float *); };
 struct VU { unsigned *first, *last; };
 struct Src { char *base; };
-struct Obj { char p0[0x158]; float f158; char p1[0x19c - 0x15c]; FV v; };
+struct Obj { char pad_u1[0x158]; float f158; char pad_0x15c[0x19c - 0x15c]; FV v; };
 extern VU DAT_00b22d2c;
 extern char DAT_00aa0228[], DAT_00aa000c[], DAT_00b024f4[];
 extern const float DAT_00a84d24;

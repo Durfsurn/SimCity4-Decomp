@@ -130,8 +130,8 @@ struct G194_007BE3A0 {
     virtual void S16c();
     char pad[0xe8-4-0];
     G194M_007BE3A0 m;
-    char pad3[0x110 - 0xec];
-    char f110; char pad4[3]; int f114;
+    char pad_0xec[0x110 - 0xec];
+    char f110; char pad_0xad4[3]; int f114;
     bool M();
 };
 #pragma code_seg(".text$007BE3A0")

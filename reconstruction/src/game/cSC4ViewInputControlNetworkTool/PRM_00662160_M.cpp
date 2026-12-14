@@ -19,8 +19,8 @@ extern Res* DAT_00b43d1c;
 NetMgr* FUN_00602680();
 template<class T> __forceinline T** OutP(T** p) { if (*p) { T* t = *p; *p = 0; t->Release(); } return p; }
 struct Tool {
-    void* vt; char inited; char p5[7]; int mC; int m10; char p14[8]; int m1C; char p20[8];
-    int m28; Base* m2C; float m30; char p34[0xc]; Base* m40; Helper m44; Sim* m48; Ctl* m4c; int m50;
+    void* vt; char inited; char pad_u1[7]; int mC; int m10; char pad_0x14[8]; int m1C; char pad_0x20[8];
+    int m28; Base* m2C; float m30; char pad_0x34[0xc]; Base* m40; Helper m44; Sim* m48; Ctl* m4c; int m50;
     bool BaseInit();
     bool Init();
 };

@@ -37,7 +37,7 @@ extern "C" void FUN_0090cf63(void*);
 extern IGlob* DAT_00b43ce0;
 extern char DAT_00a80810;
 struct Proc {
-	char p0[0x10]; IApp* app; char p1[8]; IVeh* arr[11]; int sim; char p2[0x14]; int x60; int x64; int p3; int x6c; int x70; char x74; char p4[3]; Ref x78;
+	char pad_u1[0x10]; IApp* app; char pad_u2[8]; IVeh* arr[11]; int sim; char pad_u3[0x14]; int x60; int x64; int p3; int x6c; int x70; char x74; char pad_u4[3]; Ref x78;
 	void FUN_0076fdb0(IWin*);
 	void FUN_0076ee90(int, char);
 	void Show(char b);

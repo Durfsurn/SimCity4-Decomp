@@ -12,7 +12,7 @@ struct G143R_005D62D0 {
 };
 void __cdecl G143A_005DA550(G143R_005D62D0 *s, void *p);
 struct G143_005D62D0 {
-    char pad[0x30]; int f30; int f34; char f38[0xc]; char f44[0xc]; unsigned char f50; unsigned char f51;
+    char pad_0xad[0x30]; int f30; int f34; char f38[0xc]; char f44[0xc]; unsigned char f50; unsigned char f51;
     char Base_005E8D60(G143R_005D62D0 *s);
     bool F(G143R_005D62D0 *s);
 };

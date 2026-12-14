@@ -1,7 +1,7 @@
-struct C740_Cell_00740890 { char pad[0x16]; short a; short p1; short b; short p2; short c; short p3; short p4; };
+struct C740_Cell_00740890 { char pad_0xad[0x16]; short a; short p1; short b; short p2; short c; short p3; short p4; };
 struct C740_Rect_00740890 { int x0, y0, x1, y1; };
 struct C740_00740890 {
-    char pad[0x38]; int w; char pad2[0x6c - 0x3c]; C740_Cell_00740890 *cells;
+    char pad_0xad[0x38]; int w; char pad_0x3c[0x6c - 0x3c]; C740_Cell_00740890 *cells;
     void Clear(C740_Rect_00740890 *r);
 };
 #pragma code_seg(".text$00740890")

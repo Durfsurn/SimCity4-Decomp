@@ -1,6 +1,6 @@
 #include <list>
 //@@block 00473DF0
-struct N47_00473DF0 { std::list<N47_00473DF0 *> *kids; char pad[0x28]; char kind; };
+struct N47_00473DF0 { std::list<N47_00473DF0 *> *kids; char pad_0xad[0x28]; char kind; };
 typedef bool (__cdecl *Fn47)(N47_00473DF0 *, int);
 struct T47_00473DF0 { bool Walk(N47_00473DF0 *n, Fn47 fn_00473DF0, int arg); };
 #pragma code_seg(".text$00473DF0")

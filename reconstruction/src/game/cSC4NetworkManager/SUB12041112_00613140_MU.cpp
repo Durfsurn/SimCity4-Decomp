@@ -27,7 +27,7 @@ public:
     static bool EdgeCb_00613140(void*, void*);
     static bool UKCb_00613140(void*, void*);
     void Reload();
-    char p0[0x30];
+    char pad_u1[0x30];
     Table_613140_00613140 table;
     std::vector<ElemA_613140_00613140> v44;
     std::vector<ElemA_613140_00613140> v50;

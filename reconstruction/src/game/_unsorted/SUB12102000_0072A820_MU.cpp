@@ -1,5 +1,5 @@
 struct R13_0072A820 { int x0, y0, x1, y1; };
-struct C13_0072A820 { char p[0x24]; int w, h; bool F(R13_0072A820* r, unsigned char flags, R13_0072A820* o); };
+struct C13_0072A820 { char pad_u1[0x24]; int w, h; bool F(R13_0072A820* r, unsigned char flags, R13_0072A820* o); };
 __forceinline void Set13_0072A820(R13_0072A820* o, int a, int b, int c, int d) { o->x0 = a; o->y0 = b; o->x1 = c; o->y1 = d; }
 #pragma code_seg(".text$0072A820")
 bool C13_0072A820::F(R13_0072A820* r, unsigned char dir, R13_0072A820* o)

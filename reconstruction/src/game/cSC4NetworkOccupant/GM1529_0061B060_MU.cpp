@@ -3,7 +3,7 @@
 struct A61B_0061B060 {
     virtual void a0_0061B060(); virtual void a1_0061B060(); virtual void a2(); virtual void a3_0061B060(); virtual void a4_0061B060(); virtual void a5_0061B060(); virtual void a6_0061B060(); virtual void a7_0061B060(); virtual void a8();
     virtual bool Has_0061B060(unsigned t);
-    char pad0[0xfc - 4]; unsigned mFC; char pad1[0x118 - 0x100]; std::vector<unsigned> v; char pad2[0x17c - 0x124];
+    char pad_0x4[0xfc - 4]; unsigned mFC; char pad_0x100[0x118 - 0x100]; std::vector<unsigned> v; char pad_0x124[0x17c - 0x124];
 };
 struct B61B_0061B060 { virtual void Get(unsigned* out); };
 struct D61B_0061B060 : A61B_0061B060, B61B_0061B060 { void Get(unsigned* out); };

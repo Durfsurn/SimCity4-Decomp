@@ -48,7 +48,7 @@ extern IList1_0079C1D0* g_list_b43cac_0079C1D0;
 void SortRZStrings_0079C1D0(cRZString* f, cRZString* l);
 unsigned SC4DoPopupStringListMenu_0079C1D0(int id, int x, int y, const RZStrVec_0079C1D0& items, cRZString* out, int flags);
 struct cSC4CheatCodeEntryDialog_0079C1D0 {
-    char pad0[4]; IWin1_0079C1D0* m4; char pad8[0x40]; int m48; char pad4c[0xc4]; IEdit1_0079C1D0* m110;
+    char pad_0xad0[4]; IWin1_0079C1D0* m4; char pad_0xad8[0x40]; int m48; char pad_0xad4c[0xc4]; IEdit1_0079C1D0* m110;
     bool DoPopupStringListMenu();
 };
 #pragma code_seg(".text$0079C1D0")

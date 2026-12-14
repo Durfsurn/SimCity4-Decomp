@@ -4,10 +4,10 @@ struct Buf86E_0086E8E0 { char mData[0xa8];
     Buf86E_0086E8E0();
     void Init(void* data, int bytes, int count);
 };
-struct Src86E_0086E8E0 { void* data; int a4, a8; int count; char pad[0x24 - 0x10]; void (*onDone)(Src86E_0086E8E0*); };
+struct Src86E_0086E8E0 { void* data; int a4, a8; int count; char pad_0x10[0x24 - 0x10]; void (*onDone)(Src86E_0086E8E0*); };
 struct Obj86E_0086E8E0 {
     void (*fn0)(Obj86E_0086E8E0*); void (*fn1)(Obj86E_0086E8E0*);
-    char pad[0x1c - 8];
+    char pad_0x8[0x1c - 8];
     Buf86E_0086E8E0* buf; void* data; int count; int pos;
 };
 void Fn_0086e840_0086E8E0(Obj86E_0086E8E0*);

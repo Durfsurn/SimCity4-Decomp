@@ -8,7 +8,7 @@ struct G1305RC_725130 {
     int f4;
     unsigned cnt;
     G1305W_725130 wc;
-    char pad[0x3044 - 0x10];
+    char pad_0x10[0x3044 - 0x10];
     G1305RP_725130 rp;
     ~G1305RC_725130() {}
     int Release();

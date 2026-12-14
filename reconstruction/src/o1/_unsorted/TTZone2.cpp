@@ -6,7 +6,7 @@ struct Zone2 {
 	Mem *mem;             // +0
 	int pad4;
 	int n8;               // +8
-	char pad0c[0x38];
+	char pad_0xad0c[0x38];
 	short *p44;           // +0x44
 	short *p48;
 	unsigned char *p4c;

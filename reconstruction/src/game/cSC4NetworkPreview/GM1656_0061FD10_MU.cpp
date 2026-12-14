@@ -2,7 +2,7 @@
 #define D1_0061FD10(n) virtual void n();
 #define D4_0061FD10(n) D1_0061FD10(n##a) D1_0061FD10(n##b) D1_0061FD10(n##c) D1_0061FD10(n##d)
 struct Q_0061FD10_0061FD10 { D4_0061FD10(a) D4_0061FD10(b) D1_0061FD10(c) D1_0061FD10(d) virtual void Prep(); };
-struct C_0061FD10_0061FD10 { int p0, p1, p2; char p3[0x43c - 0xc]; char flag; };
+struct C_0061FD10_0061FD10 { int p0, p1, p2; char pad_0xc[0x43c - 0xc]; char flag; };
 struct W_0061FD10_0061FD10 { int p0, p1, p2; C_0061FD10_0061FD10 *c; };
 struct X_0061FD10_0061FD10 { char c[8]; void F_007d2b50(int a, int b, int c, int d, bool e, int f, int g, int h, int i, int j, int k, float l, int m, int n); };
 struct OI_0061FD10_0061FD10 { virtual void v0_0061FD10(); virtual void AddRef(); virtual void Release(); };
@@ -17,7 +17,7 @@ struct S_0061FD10_0061FD10 {
     char p1[0x28 - 0x10];
     X_0061FD10_0061FD10 x28, x30, x38, x40;
     char b48, b49, b4a, p4b, b4c, b4d, b4e;
-    char p4f[5];
+    char pad_0x4f[5];
     char done;
     bool Init();
 };

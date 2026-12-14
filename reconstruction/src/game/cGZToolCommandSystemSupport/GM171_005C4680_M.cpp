@@ -7,7 +7,7 @@ struct G171_Ptr_005C4680 { G171_Obj_005C4680 *p; void Dtor(); };
 struct G171_Sub_005C4680 { void Clear(void *owner, int z); };
 G171_Fw_005C4680 *GetFw_005C4680();
 struct G171_T_005C4680 {
-  int a; char b0[4]; char on; char pad[3]; G171_Sub_005C4680 sub;
+  int a; char b0[4]; char on; char pad_0xad[3]; G171_Sub_005C4680 sub;
   bool Shutdown();
 };
 #pragma code_seg(".text$005C4680")

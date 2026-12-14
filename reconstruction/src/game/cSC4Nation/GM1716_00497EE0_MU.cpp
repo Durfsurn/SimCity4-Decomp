@@ -8,7 +8,7 @@ struct Ref7EE0_00497EE0 {
     ~Ref7EE0_00497EE0() { if (p) p->Release(); }
 };
 struct Nation7EE0_00497EE0 {
-    char pad[0x14];
+    char pad_0xad[0x14];
     std::vector<Ref7EE0_00497EE0> v;
     int Add(int a);
 };

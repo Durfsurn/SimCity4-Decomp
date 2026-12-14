@@ -42,7 +42,7 @@ struct cISC4HistoryWarehouse_VT {        // interface of cSC4HistoryWarehouse, 1
 };
 // ---- end generated types ----
 struct G175_L_00476650 { G175_L_00476650 *next, *prev; };
-struct G175_N_00476650 { char pad[0x14]; G175_L_00476650 *list; };
+struct G175_N_00476650 { char pad_0xad[0x14]; G175_L_00476650 *list; };
 struct G175_It_00476650 { G175_N_00476650 *n; };
 struct G175_M_00476650 {
 	G175_N_00476650 *endn;
@@ -50,7 +50,7 @@ struct G175_M_00476650 {
 };
 void G175_Del_00476650(void *p);
 struct G175_T_00476650 {
-	char pad[0xc]; G175_M_00476650 m;
+	char pad_0xad[0xc]; G175_M_00476650 m;
 	bool F(unsigned key);
 };
 #pragma code_seg(".text$00476650")

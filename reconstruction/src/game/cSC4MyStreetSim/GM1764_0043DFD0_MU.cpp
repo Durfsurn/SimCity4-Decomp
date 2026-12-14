@@ -43,10 +43,10 @@ struct G43_0043DFD0 { V16 V1 V1 virtual char s18(); };
 struct Tm43_0043DFD0 { char c; unsigned el(); void rs(); };
 struct Bs43_0043DFD0 { void upd_0043DFD0(); void bal_0043DFD0(int); };
 extern G43_0043DFD0 *DAT_00b43d5c_0043DFD0;
-struct A043_0043DFD0 { virtual void a0_0043DFD0(); char pad[0xc]; void upd_0043DFD0(); void bal_0043DFD0(int); };
+struct A043_0043DFD0 { virtual void a0_0043DFD0(); char pad_0xad[0xc]; void upd_0043DFD0(); void bal_0043DFD0(int); };
 struct S43b_0043DFD0 {
     virtual bool F(Msg43_0043DFD0 *m);
-    char p0[0xb0 - 4]; int fb0; char p1[0x270 - 0xb4]; Tm43_0043DFD0 t; char p2[0x2a8 - 0x271];
+    char pad_0x4[0xb0 - 4]; int fb0; char pad_0xb4[0x270 - 0xb4]; Tm43_0043DFD0 t; char pad_0x271[0x2a8 - 0x271];
 };
 struct S43_0043DFD0 : A043_0043DFD0, S43b_0043DFD0, Sb43_0043DFD0 {
     bool F(Msg43_0043DFD0 *m);

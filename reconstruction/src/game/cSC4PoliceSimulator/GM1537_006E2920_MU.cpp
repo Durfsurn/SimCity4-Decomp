@@ -18,15 +18,15 @@ struct PlProt_006E2920 : PlA_006E2920, PlTarget_006E2920
 struct PlStation_006E2920;
 struct cSC4PoliceSimulator_006E2920 : PlProt_006E2920
 {
-    char pad0c[0x80 - 0x0c];
+    char pad_0xc[0x80 - 0x0c];
     PlGrid_006E2920 *grid;
-    char pad84[0xd0 - 0x84];
+    char pad_0x84[0xd0 - 0x84];
     PlD0_006E2920 *d0;
-    char padd4[0xec - 0xd4];
+    char pad_0xd4[0xec - 0xd4];
     int highCrime;
     int total;
     int lowCrime;
-    char padf8[0x144 - 0xf8];
+    char pad_0xf8[0x144 - 0xf8];
     int threshold;
     bool DoMessage(PlMsg_006E2920 *msg);
     void ReadSimulatorTunableValues_006E2920();

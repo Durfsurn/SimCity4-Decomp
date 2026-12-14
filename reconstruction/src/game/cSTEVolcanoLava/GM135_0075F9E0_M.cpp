@@ -5,7 +5,7 @@ extern float DAT_00a81054;
 struct G135C_0075F9E0 {
 	char pad[0x110];
 	float f110;
-	char pad2[0x130 - 0x114];
+	char pad_0x114[0x130 - 0x114];
 	int idx; unsigned acc; unsigned frame;
 	void A_0075F4A0(unsigned dt);
 	void B_0075F340();

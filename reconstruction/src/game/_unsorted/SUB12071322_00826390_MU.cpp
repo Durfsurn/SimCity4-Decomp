@@ -1,11 +1,11 @@
 struct Desc_826_00826390 { unsigned depth:6; unsigned f6:1; unsigned f7:1; unsigned f8:1; unsigned rest:23; int a, b, c, d; int pad[3]; };
 struct Pair_826_00826390 { int mode; int size; };
 struct Obj_826_00826390 { virtual bool QI(unsigned, void**); virtual int AddRef(); virtual int Release();
-  virtual void s3_00826390(); virtual void s4_00826390(); virtual void s5_00826390(); virtual void s6_00826390(); virtual void s7_00826390(); virtual void s8_00826390();
-  virtual void s9_00826390(); virtual void s10_00826390(); virtual void s11_00826390(); virtual void s12_00826390(); virtual void s13_00826390(); virtual void s14_00826390();
+  virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20();
+  virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38();
   virtual void GetDesc(Desc_826_00826390*); };
 struct Fac_826_00826390 { virtual bool QI(unsigned, void**); virtual int AddRef(); virtual int Release();
-  virtual void s3_00826390(); virtual void s4_00826390(); virtual void s5_00826390(); virtual void s6_00826390(); virtual void s7_00826390(); virtual void s8_00826390();
+  virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20();
   virtual Pair_826_00826390 GetMode(); };
 Fac_826_00826390* FUN_00913c1a_00826390();
 struct C_826_00826390 { int a0, a4, a8; Pair_826_00826390 m; void F(); };

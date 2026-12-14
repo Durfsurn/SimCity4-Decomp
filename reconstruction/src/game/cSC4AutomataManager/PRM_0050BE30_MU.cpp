@@ -36,20 +36,20 @@ struct cSC4AutomataManager_0050BE30 {
     AmNode_0050BE30 *list;           // +0x44 std::list sentinel
     unsigned count;         // +0x48 list size
     unsigned char f4c, f4d;   // +0x4c, +0x4d
-    char pad4e[0xa24 - 0x4e];
+    char pad_0x4e[0xa24 - 0x4e];
     void *setA24;           // +0xa24 hash/map (Find via 0x6f1530-style)
-    char pada28[0xa3c - 0xa28];
+    char pad_0xa28[0xa3c - 0xa28];
     unsigned char lim;      // +0xa3c
     unsigned char fa3d;     // +0xa3d
-    char pada3e[0xa64 - 0xa3e];
+    char pad_0xa3e[0xa64 - 0xa3e];
     AmHash_0050BE30 mapA64;          // +0xa64 hash map (fa74 = size)
     unsigned char fa78;     // +0xa78
-    char pada79[0xa80 - 0xa79];
+    char pad_0xa79[0xa80 - 0xa79];
     void *svc80;            // +0xa80 object, vtable slot 6 = Look(id)
-    char pada84[4];
+    char pad_0xada84[4];
     AmMapNode_0050BE30 *mapHead;     // +0xa88 std::map<IMsg*,AmAuto_0050BE30*> header
     int mapCount;           // +0xa8c
-    char pada90[4];
+    char pad_0xada90[4];
     AmNode_0050BE30 *listA94;        // +0xa94 std::list sentinel
 
     // methods (non-virtual unless noted)

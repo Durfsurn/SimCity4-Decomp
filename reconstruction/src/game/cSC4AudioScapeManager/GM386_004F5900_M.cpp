@@ -6,7 +6,7 @@ struct G_004F5900 {
 extern G_004F5900 *DAT_00b21aec;
 struct Nd_004F5900 { Nd_004F5900 *next; Nd_004F5900 *prev; void *val; };
 struct S_004F5900 {
-    float x, y, z; char pad[0x28 - 0xc]; Nd_004F5900 *head;
+    float x, y, z; char pad_0xc[0x28 - 0xc]; Nd_004F5900 *head;
     void F();
 };
 #pragma code_seg(".text$004F5900")

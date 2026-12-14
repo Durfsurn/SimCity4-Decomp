@@ -550,7 +550,7 @@ struct F75_D790_0061D790 : Fill_D790_0061D790<75> { virtual void GetPosition(V3_
 struct Occ_D790_0061D790 : Fill_D790_0061D790<8> {
     virtual bool HasFlag_0061D790(unsigned) = 0;
     void GetPosition(V3_D790_0061D790 *v) { ((F75_D790_0061D790 *)this)->GetPosition(v); }
-    char pad[0x184 - 4];
+    char pad_0x4[0x184 - 4];
     float a0, a1, a2, b0, b1, b2;
     float Height(float x, float z);
 };

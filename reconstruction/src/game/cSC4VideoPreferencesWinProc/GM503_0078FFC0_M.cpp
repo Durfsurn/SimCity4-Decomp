@@ -280,7 +280,7 @@ struct Gm503Host_0078FFC0 {
   virtual Gm503Win_0078FFC0* GetWin();
 };
 struct Gm503Opts_0078FFC0 {
-  char pad0[0xf0d];
+  char pad_0xad0[0xf0d];
   unsigned char f0d, f0e, f0f, f10, f11, f12, f13, f14, f15, f16, f17, f18;
   int f1c, f20, f24;
   unsigned char f28;

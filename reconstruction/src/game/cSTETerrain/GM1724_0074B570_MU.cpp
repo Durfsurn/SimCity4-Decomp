@@ -1,7 +1,7 @@
 #include <deque>
-struct G1724E_0074B570_0074B570 { char pad[0x22]; unsigned short flags; };
+struct G1724E_0074B570_0074B570 { char pad_0xad[0x22]; unsigned short flags; };
 struct G1724_0074B570_0074B570 {
-	char pad[0x6c];
+	char pad_0xad[0x6c];
 	G1724E_0074B570_0074B570 *tab;
 	void F74AD20_0074B570(int v, std::deque<int> *d, unsigned short f); // 0x0074AD20
 	void F74AB60_0074B570(int v, std::deque<int> *d, unsigned short f); // 0x0074AB60

@@ -2,7 +2,6 @@
 // f36: cGZWinGen family (0x99B485-0x99B6A5), stand-in structs.
 typedef unsigned int uint32_t;
 typedef unsigned char uint8_t;
-#define FLD(t, o) (*(t *)((char *)this + (o)))
 #define VF(t, o) (*(volatile t *)((char *)this + (o)))
 
 template <int N> struct Idx {};
@@ -18,7 +17,7 @@ VS(68, void, (int, bool))
 struct VS3o : Fill<3> { virtual void *s3() = 0; };
 
 struct Obj
-{
+{ uint32_t f_0x0; char pad_0x4[0xd8]; uint32_t f_0xdc; uint32_t f_0xe0; uint32_t f_0xe4; uint32_t f_0xe8; uint32_t f_0xec; uint32_t f_0xf0; uint32_t f_0xf4; uint32_t f_0xf8; char pad_0xfc[0x10]; uint32_t f_0x10c; uint32_t f_0x110; uint8_t f_0x114; uint8_t f_0x115; char pad_0x116[0x2]; uint32_t f_0x118; char f_0x11c; 
 	Obj *f99B485(uint32_t);
 	void f99B4B8(int, int, int, int);
 	bool f99B50F(uint32_t, bool);
@@ -43,22 +42,22 @@ Obj *Obj::f99B6A5()
 	ctorWin();
 	char *e = (char *)this + 0xd8;
 	*(volatile uint32_t *)e = 0xadc2b0;
-	FLD(uint32_t, 0) = 0xadc678;
+	f_0x0 = 0xadc678;
 	*(volatile uint32_t *)e = 0xadc5f8;
-	FLD(uint32_t, 0xdc) = 0;
-	FLD(uint32_t, 0xe0) = 0;
-	FLD(uint32_t, 0xe4) = 0;
-	FLD(uint32_t, 0xe8) = 0;
-	FLD(uint32_t, 0xec) = 0;
-	FLD(uint32_t, 0xf0) = 0;
-	FLD(uint32_t, 0xf4) = 2;
-	FLD(uint32_t, 0xf8) = 0;
-	FLD(uint32_t, 0x10c) = 0;
-	FLD(uint32_t, 0x110) = 0;
-	FLD(uint8_t, 0x114) = 4;
-	FLD(uint8_t, 0x115) = 4;
-	Obj *cur = (Obj *)&FLD(char, 0x11c);
-	{ uint32_t *p = &FLD(uint32_t, 0x118); *p = 0; }
+	f_0xdc = 0;
+	f_0xe0 = 0;
+	f_0xe4 = 0;
+	f_0xe8 = 0;
+	f_0xec = 0;
+	f_0xf0 = 0;
+	f_0xf4 = 2;
+	f_0xf8 = 0;
+	f_0x10c = 0;
+	f_0x110 = 0;
+	f_0x114 = 4;
+	f_0x115 = 4;
+	Obj *cur = (Obj *)&f_0x11c;
+	{ uint32_t *p = &f_0x118; *p = 0; }
 	cur->ctorCur();
 	((Obj *)e)->f99B5BF(0x10, true);
 	((Obj *)e)->f99B5BF(4, true);

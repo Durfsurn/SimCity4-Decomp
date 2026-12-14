@@ -1,11 +1,11 @@
 //@@block 00750960
 template <class T> struct W_prmw_00750960_00750960 { T v; W_prmw_00750960_00750960() {} W_prmw_00750960_00750960(T x) : v(x) {} operator T &() { return v; } operator const T &() const { return v; } W_prmw_00750960_00750960 &operator=(T x) { v = x; return *this; } };
-struct Cell75_00750960_00750960 { float a; W_prmw_00750960_00750960<float> h; char pad[24]; };
+struct Cell75_00750960_00750960 { float a; W_prmw_00750960_00750960<float> h; char pad_0xad[24]; };
 extern Cell75_00750960_00750960 *DAT_00b4c758_00750960_00750960;
 extern Cell75_00750960_00750960 *DAT_00b4c75c_00750960_00750960;
 __forceinline const float &Max75_00750960_00750960(const float &a, const float &b) { return a < b ? b : a; }
 __forceinline const float &H75_00750960_00750960(unsigned i) { return Max75_00750960_00750960(DAT_00b4c758_00750960_00750960[i].h, DAT_00b4c75c_00750960_00750960[i].h); }
-struct STE75_00750960_00750960 { char p[0xc0]; unsigned w; void DetermineQuadCoordinates(float *out, unsigned idx); };
+struct STE75_00750960_00750960 { char pad_u1[0xc0]; unsigned w; void DetermineQuadCoordinates(float *out, unsigned idx); };
 #pragma code_seg(".text$00750960")
 void STE75_00750960_00750960::DetermineQuadCoordinates(float *out, unsigned idx)
 {

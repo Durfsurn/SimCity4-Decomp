@@ -164,9 +164,9 @@ struct G156W_0079AF40 {
     virtual void d144();
     virtual void d145();
     virtual void V248(int a, unsigned iid, int c, int d, int e);
-    char pad[0x114 - 4];
+    char pad_0x4[0x114 - 4];
     unsigned f114;
-    char pad1[0x11c - 0x118];
+    char pad_0x118[0x11c - 0x118];
     int f11c;
     int f120;
     G156H_0079AF40 h;

@@ -11,7 +11,7 @@ struct Vec59_005690D0 {
     float Length() const { float s = x * x + y * y + z * z; return (float)sqrt(s); }
 };
 struct Auto59_005690D0 { char p[0x2f4]; Vec59_005690D0 pos; float GetRadius(); Vec59_005690D0 GetPos() const { return pos; } };
-struct Probe59_005690D0 { Auto59_005690D0 *a; Vec59_005690D0 p; float r; char pad[16]; Probe59_005690D0(Auto59_005690D0 *, Vec59_005690D0, float); char Intersects(Probe59_005690D0 *); };
+struct Probe59_005690D0 { Auto59_005690D0 *a; Vec59_005690D0 p; float r; char pad_0xad[16]; Probe59_005690D0(Auto59_005690D0 *, Vec59_005690D0, float); char Intersects(Probe59_005690D0 *); };
 struct Node59_005690D0 { Node59_005690D0 *next; Node59_005690D0 *prev; Auto59_005690D0 *val; };
 struct Mgr59_005690D0 { char p[0x44]; Node59_005690D0 *f44; Auto59_005690D0 *Find(Auto59_005690D0 *a, Vec59_005690D0 pos, float r); };
 #pragma code_seg(".text$005690D0")

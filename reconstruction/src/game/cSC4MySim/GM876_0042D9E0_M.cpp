@@ -17,8 +17,8 @@ struct PFF876 { V4 V1 V1 virtual void Create(PF876**); };
 struct Sim876 { V64 V4 V1 virtual PFF876* GetPFF(); };
 extern Sim876* g_b43cec;
 struct MySim876 {
-    char p0[0xc4]; Hold876* c4; char p1[0xe0 - 0xc8]; Hold876* e0; void* e4;
-    char p2[0xf0 - 0xe8]; int f0; int f4; char p3[0x154 - 0xf8]; int f154;
+    char pad_u1[0xc4]; Hold876* c4; char pad_0xc8[0xe0 - 0xc8]; Hold876* e0; void* e4;
+    char pad_0xe8[0xf0 - 0xe8]; int f0; int f4; char pad_0xf8[0x154 - 0xf8]; int f154;
     void FailCommute();
     bool CheckCommute();
 };

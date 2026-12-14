@@ -4,7 +4,7 @@ struct cSC4WaterPathFinder {
 	int f8;
 	HashMap map;
 	int f3040, f3044;
-	char pad[0x10];
+	char pad_0xad[0x10];
 	char f3058;
 	virtual void v0();
 	virtual void v1();

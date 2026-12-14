@@ -32,7 +32,7 @@ static void ReadPts_006574A0(Stream_006574A0 *s, PtVec_006574A0 *v)
 }
 #pragma code_seg()
 struct S_00657590_006574A0 {
-	char pad[0x64];
+	char pad_0xad[0x64];
 	int m64;
 	PtVec_006574A0 m68;
 	PtVec_006574A0 m74;
@@ -47,15 +47,15 @@ struct S_00657590_006574A0 {
 	char mc8[0x14c - 0xc8];
 	int m14c;
 	int m150;
-	char p154[8];
+	char pad_0x154[8];
 	float m15c[4];
 	float m16c;
-	char p170[4];
+	char pad_0x170[4];
 	int m174;
 	char m178;
-	char p179[0x22c - 0x179];
+	char pad_0x179[0x22c - 0x179];
 	float m22c[3];
-	char p238[4];
+	char pad_0x238[4];
 	int m23c;
 	char m240;
 	char ReadBase_006574A0(Stream_006574A0 *s);
@@ -125,20 +125,20 @@ struct Str_0065E510 { char c; };
 void __cdecl ReadPos_0065E510(Stream_006574A0 *s, Pos_0065E510 *p);
 void __cdecl ReadBool_0065E510(Stream_006574A0 *s, bool *p);
 struct UOcc_0065E510 {
-    char p0[0x48];
+    char pad_u1[0x48];
     unsigned char m48, m49;
-    char p4a[0x58 - 0x4a];
+    char pad_0x4a[0x58 - 0x4a];
     float m58;
-    char p5c[0x174 - 0x5c];
+    char pad_0x5c[0x174 - 0x5c];
     unsigned m174;
     PtVec_006574A0 m178, m184, m190, m19c;
-    char p1a8[4];
+    char pad_0x1a8[4];
     PtVec_006574A0 m1ac, m1b8;
-    char p1c4[0x1f4 - 0x1c4];
+    char pad_0x1c4[0x1f4 - 0x1c4];
     Pos_0065E510 m1f4;
-    char p204[0x234 - 0x204];
+    char pad_0x204[0x234 - 0x204];
     int m234, m238;
-    char p23c[4];
+    char pad_0x23c[4];
     bool m240, m241, m242;
     char p243;
     float m244[4];

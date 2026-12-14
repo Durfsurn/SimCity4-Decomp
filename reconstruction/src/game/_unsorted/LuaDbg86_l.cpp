@@ -18,7 +18,7 @@ struct cFPUGuard
 	bool changed;
 };
 void __cdecl operator delete(void *);
-struct cIRel { virtual void v0(); virtual void v1(); virtual void Release(); };
+struct cIRel { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
 struct cLuaThreadsR { void Dtor8BCC20(); cLuaThreadsR *Ctor8BD600(); };
 struct LuaMainRaw
 {

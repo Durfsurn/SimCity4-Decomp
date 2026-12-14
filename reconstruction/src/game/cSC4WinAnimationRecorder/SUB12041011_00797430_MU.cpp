@@ -5,8 +5,8 @@ struct G235S_00797430_00797430 { virtual void v0_00797430(); virtual void v1_007
     virtual int W(int a, int b, int c, int d, void *e); };
 struct PV_00797430_00797430 { void **b; void **e; unsigned size() const { return e - b; } void*& operator[](unsigned i) { return b[i]; } };
 struct G235_00797430_00797430 {
-    char pad[0x14c]; G235S_00797430_00797430 *sink; char pad1[0x1bc - 0x150];
-    bool flag; char pad2[0x1c4 - 0x1bd]; unsigned idx; char pad3[0x1d4 - 0x1c8];
+    char pad_0xad[0x14c]; G235S_00797430_00797430 *sink; char pad_0x150[0x1bc - 0x150];
+    bool flag; char pad_0x1bd[0x1c4 - 0x1bd]; unsigned idx; char pad_0x1c8[0x1d4 - 0x1c8];
     G235R_00797430_00797430 rc;
     PV_00797430_00797430 v;
     void F_00794700_00797430(G235R_00797430_00797430*);

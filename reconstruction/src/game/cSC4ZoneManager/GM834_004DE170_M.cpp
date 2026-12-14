@@ -12,7 +12,7 @@ struct IZ { V1 virtual void AddRef(); V1 virtual void s3(); V4 V1 virtual void s
 struct __declspec(novtable) ZA { virtual void a0(); };
 struct ZB { virtual void b0(); };
 struct ZC : ZA, ZB {
-    char c8; int c; uint id; int p14; int f18; char p1c[0x1c]; int f38, f3c, f40;
+    char c8; int c; uint id; int p14; int f18; char pad_0x1c[0x1c]; int f38, f3c, f40;
     virtual void a0(); virtual void b0();
     ZC() { c8 = 0; c = 0; id = 0x49b9e603; f18 = 0; f38 = 0; f3c = 0; f40 = 0; }
 };
@@ -25,8 +25,8 @@ extern IG *DAT_00b43ccc;
 extern char DAT_00b21934;
 void *__cdecl FUN_005e55e0(uint);
 struct ZoneMgr {
-    int m0; int m4; int m8; char m0c; char p0d[3]; int m10; char m14; char p15[3];
-    IG *m18; IG *m1c; IG *m20; IG *m24; IG *m28; IG *m2c; char p30[0x18]; IZ *m48;
+    int m0; int m4; int m8; char m0c; char pad_0xd[3]; int m10; char m14; char pad_0x15[3];
+    IG *m18; IG *m1c; IG *m20; IG *m24; IG *m28; IG *m2c; char pad_0x30[0x18]; IZ *m48;
     int a4c[16]; int a8c[16]; int acc[16]; int m10c;
     void FUN_004dc460();
     char Init();

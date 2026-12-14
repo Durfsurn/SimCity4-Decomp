@@ -18,7 +18,7 @@ void FUN_006678c0_006683B0(unsigned id);
 struct SetRes_006683B0 { void *n; char ok; };
 struct KSet_006683B0 { void *hdr; void *Find(Key3_006683B0 *k); void Insert(SetRes_006683B0 *r, Key3_006683B0 *k); };
 struct Outer_006683B0 { V4 V4 V4 V1 virtual void Changed(); };
-struct Mgr_006683B0 { char pad[0x10]; std::list<ARC668_006683B0<Obj_006683B0> > list; KSet_006683B0 set; bool Add(Obj_006683B0 *o, bool notify); };
+struct Mgr_006683B0 { char pad_0xad[0x10]; std::list<ARC668_006683B0<Obj_006683B0> > list; KSet_006683B0 set; bool Add(Obj_006683B0 *o, bool notify); };
 #pragma code_seg(".text$006683B0")
 bool Mgr_006683B0::Add(Obj_006683B0 *o, bool notify)
 {

@@ -1,5 +1,5 @@
 struct G104R_00623C20 { unsigned x0, z0, x1, z1; };
-struct G104N_00623C20 { char pad[0x240]; unsigned w, h; void F(unsigned x, unsigned z, G104R_00623C20 *r, unsigned d); };
+struct G104N_00623C20 { char pad_0xad[0x240]; unsigned w, h; void F(unsigned x, unsigned z, G104R_00623C20 *r, unsigned d); };
 #pragma code_seg(".text$00623C20")
 void G104N_00623C20::F(unsigned x, unsigned z, G104R_00623C20 *r, unsigned d)
 {

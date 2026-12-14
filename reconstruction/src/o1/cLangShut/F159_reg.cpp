@@ -12,12 +12,12 @@ struct LHdr { LNode *next; };
 struct LList { LHdr *hdr; void clear(); };     // clear 0x009A841F
 struct TNode
 {
-	char pad0[8];
+	char pad_0xad0[8];
 	TNode *first8;
-	char pad1[0x24 - 0xc];
+	char pad_0xc[0x24 - 0xc];
 	LList items;      // +0x24
 };
-struct THdr { char pad[8]; TNode *first; };
+struct THdr { char pad_0xad[8]; TNode *first; };
 void *__cdecl MapNext(void *node);     // 0x0040D4C0
 
 struct cItemQ
@@ -41,16 +41,16 @@ class cLangShut
 public:
 	virtual void v0();
 	bool Shutdown();    // 0x00894F8D
-	char pad[4];
+	char pad_0xad[4];
 	uint8_t flag8;
-	char pad2[0x24 - 9];
+	char pad_0x9[0x24 - 9];
 	cOwned *owned;      // +0x24
 	M28 m28;            // +0x28
-	char pad3[0x34 - 0x28 - 1];
+	char pad_0xad3[0x34 - 0x28 - 1];
 	M34 m34;
-	char pad4[0x40 - 0x34 - 1];
+	char pad_0xad4[0x40 - 0x34 - 1];
 	M40 m40;
-	char pad5[0x4c - 0x48];
+	char pad_0x48[0x4c - 0x48];
 	M4C m4c;
 };
 

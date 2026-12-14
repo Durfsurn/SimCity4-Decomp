@@ -6,11 +6,11 @@ extern const float DAT_00a81054;
 #define V1 virtual void VP(vslot,__COUNTER__)();
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
-struct G74_Info { char p[0x14]; unsigned char f14; char q[3]; float f18; float f1c; };
-struct G74_V { float h; char p[0x20]; };
+struct G74_Info { char pad_u1[0x14]; unsigned char f14; char q[3]; float f18; float f1c; };
+struct G74_V { float h; char pad_u2[0x20]; };
 struct G74_Ter {
     V16 V16 V16 V1 V1 virtual void F50(int, float);
-    char p0[0x6c - 4]; G74_V* m6c;
+    char pad_0x4[0x6c - 4]; G74_V* m6c;
     void Recompute(int, float);
     void Raise(int, float);
     bool Apply(int idx, G74_Info* inf);

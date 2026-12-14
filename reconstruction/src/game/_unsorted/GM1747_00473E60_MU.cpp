@@ -1,7 +1,7 @@
 #include <list>
 struct E_G473_00473E60;
 typedef bool (__cdecl *CB_G473)(E_G473_00473E60 *, void *);
-struct O_G473_00473E60 { std::list<E_G473_00473E60 *> *l; char pad[0x28]; unsigned char on; };
+struct O_G473_00473E60 { std::list<E_G473_00473E60 *> *l; char pad_0xad[0x28]; unsigned char on; };
 #pragma code_seg(".text$00473E60")
 bool __stdcall F_00473E60_00473E60(O_G473_00473E60 *o, CB_G473 cb_00473E60, void *ctx)
 {

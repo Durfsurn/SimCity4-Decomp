@@ -8,7 +8,7 @@ struct G13Cmd { void Parse(int); };
 void G13Cmd::Parse(int) { G13Exc e; G13mk67a250(&e, G13s); G13Throw9ef84f(&e, G13ti); }
 #pragma code_seg()
 struct G13Obj { virtual void v0(); virtual void AddRef(); virtual void Release(); int Count(int); };
-struct G13Main { char pad[0x14]; void **lst; char pad2[0x14]; G13Obj *Find(); };
+struct G13Main { char pad_0xad[0x14]; void **lst; char pad_0xad2[0x14]; G13Obj *Find(); };
 struct G13Sec2 { int GetToxicCountInCellRect(int); };
 #pragma code_seg(".text$0057F180")
 int G13Sec2::GetToxicCountInCellRect(int a)

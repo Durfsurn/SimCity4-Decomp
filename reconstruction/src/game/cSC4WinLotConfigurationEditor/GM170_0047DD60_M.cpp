@@ -1,7 +1,7 @@
 struct G170R_Msg_0047DD60 { int type; unsigned a; unsigned b; };
 struct G170R_P_0047DD60 { void Fn47aba0(unsigned v); void Fn47ca60(int q, unsigned a); };
 struct G170R_T_0047DD60 {
-  char pad[0x128];
+  char pad_0xad[0x128];
   bool F0047DD60(int q, G170R_Msg_0047DD60 *m);
 };
 #pragma code_seg(".text$0047DD60")

@@ -8,7 +8,7 @@ struct C49_0049DFB0 {
     V8_0049DFB0(a) V8_0049DFB0(b) V8_0049DFB0(c) V8_0049DFB0(d) V8_0049DFB0(e)
     virtual void x0();
     virtual void Destroy(int);
-    char pad[0x10 - 4]; unsigned ref; Lk49_0049DFB0 lock;
+    char pad_0x4[0x10 - 4]; unsigned ref; Lk49_0049DFB0 lock;
     unsigned Release();
 };
 #pragma code_seg(".text$0049DFB0")

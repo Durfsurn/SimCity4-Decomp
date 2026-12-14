@@ -74,7 +74,7 @@ struct List76_0076F260 {
     }
 };
 struct Obj76_0076F260 {
-    char p0[0x38]; List76_0076F260 lst; Tree76_0076F260 tr;
+    char pad_u1[0x38]; List76_0076F260 lst; Tree76_0076F260 tr;
     void GetMsgs(Adv76_0076F260 *src);
 };
 #pragma code_seg(".text$0076F260")

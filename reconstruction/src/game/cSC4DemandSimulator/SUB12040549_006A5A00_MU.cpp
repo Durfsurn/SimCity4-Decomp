@@ -34,12 +34,12 @@ struct Rate_6A5A00_006A5A00 {
     virtual float GetLevel(int x, int z);
 };
 struct Demand_6A5A00_006A5A00 {
-    char p0[0x1c];
+    char pad_u1[0x1c];
     std::map<unsigned long, float> census;
-    char p28[0x3c - 0x28];
+    char pad_0x28[0x3c - 0x28];
     DemandSim_6A5A00_006A5A00 *sim;
     LotMgr_6A5A00_006A5A00 *lots;
-    char p44[0x4c - 0x44];
+    char pad_0x44[0x4c - 0x44];
     Rate_6A5A00_006A5A00 *rates;
     void PerformCensus(int x, int z);
 };

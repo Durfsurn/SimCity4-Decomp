@@ -1,7 +1,7 @@
 struct G89M_N { G89M_N *next, *prev; struct G89M_E *e; };
-struct G89M_E { char pad[0x40]; int x, y; };
+struct G89M_E { char pad_0xad[0x40]; int x, y; };
 struct G89M_D {
-    char pad[0x3c];
+    char pad_0xad[0x3c];
     G89M_N *head;
     int Count(const int *r);
 };

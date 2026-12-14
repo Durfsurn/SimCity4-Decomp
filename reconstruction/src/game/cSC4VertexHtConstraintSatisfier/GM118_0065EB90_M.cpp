@@ -1,6 +1,6 @@
 struct G118_N_0065EB90 { G118_N_0065EB90 *next; unsigned key; int p2, p3; int val; int p5, p6, p7; unsigned flags; };
 struct G118_Vec_0065EB90 { G118_N_0065EB90 **b, **e; unsigned size() const { return e - b; } G118_N_0065EB90 *&operator[](unsigned i) { return b[i]; } };
-struct G118_H_0065EB90 { char pad[0x2c]; G118_Vec_0065EB90 v;
+struct G118_H_0065EB90 { char pad_0xad[0x2c]; G118_Vec_0065EB90 v;
     G118_N_0065EB90 *Find(unsigned key) { G118_N_0065EB90 *n = v[key % v.size()]; while (n) { if (n->key == key) break; n = n->next; } return n; }
     void F(unsigned key, int v);
 };

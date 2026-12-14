@@ -12,7 +12,7 @@ struct G128S_005E91C0 {
   }
 };
 struct G128O_005E91C0 {
-  char pad[0x30]; G128S_005E91C0 obj;
+  char pad_0xad[0x30]; G128S_005E91C0 obj;
   G128P_005E91C0 *Get();
 };
 #pragma code_seg(".text$005E91C0")

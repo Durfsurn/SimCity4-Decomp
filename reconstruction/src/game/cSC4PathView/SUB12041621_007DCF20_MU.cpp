@@ -11,7 +11,7 @@ __forceinline MV3_007DCF20 operator+(const MV3_007DCF20 &a, const MV3_007DCF20 &
 __forceinline MV3_007DCF20 operator-(const MV3_007DCF20 &a, const MV3_007DCF20 &b) { return MV3_007DCF20(a.x - b.x, a.y - b.y, a.z - b.z); }
 __forceinline MV3_007DCF20 operator*(const MV3_007DCF20 &a, float s) { return MV3_007DCF20(a.x * s, a.y * s, a.z * s); }
 struct cSC4PathView_007DCF20 {
-    char pad[0x10];
+    char pad_0xad[0x10];
     float m10;
     void CalcMiterJoint(const MV3_007DCF20 &a, const MV3_007DCF20 &b, const MV3_007DCF20 &c, MV3_007DCF20 &o1, MV3_007DCF20 &o2);
 };

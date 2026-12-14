@@ -43,7 +43,7 @@ struct G180_D_005072E0 {
  virtual void Set(G180_O_005072E0 *s); };
 struct G180_Y_005072E0 { };
 struct G180_Slot_005072E0 { G180_D_005072E0 *d; void Assign(G180_Y_005072E0 *y); /*0x5447B0*/ };
-struct G180_Q_005072E0 { char pad[0x28]; G180_Slot_005072E0 slot; };
+struct G180_Q_005072E0 { char pad_0xad[0x28]; G180_Slot_005072E0 slot; };
 struct G180_W_005072E0 {
  virtual bool QI(unsigned id, void *out);
  virtual void v1();

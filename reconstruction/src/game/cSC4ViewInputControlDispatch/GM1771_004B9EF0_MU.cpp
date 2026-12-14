@@ -17,14 +17,14 @@ extern G2_4B9_004B9EF0 *g_b43cec_004B9EF0;   // 0xB43CEC
 struct T_4B9_004B9EF0 {
     void *vt;
     bool m4;
-    char pad[0x1c - 5];
+    char pad_0x5[0x1c - 5];
     S1c_4B9_004B9EF0 *m1c;
-    char pad2[0x28 - 0x20];
+    char pad_0x20[0x28 - 0x20];
     char m28[4];
     int m2c;
-    char pad3[0x5c - 0x30];
+    char pad_0x30[0x5c - 0x30];
     U_4B9_004B9EF0 *m5c;
-    char pad4[0x78 - 0x60];
+    char pad_0x60[0x78 - 0x60];
     U_4B9_004B9EF0 *m78;
     char m7c[0xc];
     int m88;

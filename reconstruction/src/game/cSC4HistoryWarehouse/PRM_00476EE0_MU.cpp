@@ -58,10 +58,10 @@ struct List12_00476EE0 {
     bool empty() const { return head->next == head; }
     unsigned size() const { unsigned c = 0; for (LN12_00476EE0* q = head->next; q != head; q = q->next) ++c; return c; }
 };
-struct MN12_00476EE0 { char p[0x14]; List12_00476EE0 list; unsigned max; };
+struct MN12_00476EE0 { char pad_u1[0x14]; List12_00476EE0 list; unsigned max; };
 struct MIt12_00476EE0 { MN12_00476EE0* n; MIt12_00476EE0() {} };
 struct Hist12_00476EE0 {
-	char p0[0xc]; MN12_00476EE0* end;
+	char pad_u2[0xc]; MN12_00476EE0* end;
 	MIt12_00476EE0 GetKeyVector_00476EE0(int key);
 	bool Store(int key, int val);
 };

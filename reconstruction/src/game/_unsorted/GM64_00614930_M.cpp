@@ -1,4 +1,4 @@
-struct G64_00614930_L_00614930 { virtual void s0(); virtual void Lock(); virtual void Unlock(); };
+struct G64_00614930_L_00614930 { virtual void vfn_0x0(); virtual void Lock(); virtual void Unlock(); };
 struct G64_00614930_P_00614930 { void *Alloc_5B9FC0(int n); };
 extern char DAT_00b62698[];
 extern G64_00614930_P_00614930 DAT_00b626a0;

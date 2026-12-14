@@ -21,14 +21,14 @@ struct Obj { virtual void QI(); virtual void AddRef(); virtual void Release(); V
 struct W { V16 V16 V4 V1 virtual bool Get(unsigned, unsigned, void**); };
 bool FilterUICommandMessage(UIMsg*);
 struct GV {
-    void* vt0; void* vt1; char p0[0xc]; unsigned cur; Wnd14* w; Btn* b1; Btn* b2;
-    char p1[5]; bool expanded; char p2[0x22]; int scale;
+    void* vt0; void* vt1; char pad_u1[0xc]; unsigned cur; Wnd14* w; Btn* b1; Btn* b2;
+    char pad_u2[5]; bool expanded; char pad_u3[0x22]; int scale;
     void SetTimeScale(int); void SelectOption(unsigned); void ShowGraph(unsigned);
     void RefreshGraph(); void SetExpanded(bool);
 };
 struct GVProc {
-    void* vt; char p0[0xc]; unsigned cur; Wnd14* w; Btn* b1; Btn* b2;
-    char p1[5]; bool expanded; char p2[0x22]; int scale;
+    void* vt; char pad_u4[0xc]; unsigned cur; Wnd14* w; Btn* b1; Btn* b2;
+    char pad_u5[5]; bool expanded; char pad_u6[0x22]; int scale;
     bool DoWinProcMessage(W*, UIMsg*);
 };
 #define G ((GV*)((char*)this - 4))

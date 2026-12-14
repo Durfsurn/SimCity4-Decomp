@@ -99,21 +99,21 @@ struct cIGZMessageTarget2_VT_007C6D80 {        // interface of cSC43DRender, 8 s
 };
 // ---- end generated types ----
 struct G135R_007C6D80_007C6D80 { virtual void d0_007C6D80(); virtual void d1_007C6D80(); virtual void Release(); };
-struct G135N_007C6D80_007C6D80 { G135N_007C6D80_007C6D80 *next; G135N_007C6D80_007C6D80 *prev; char pad[0x18]; G135R_007C6D80_007C6D80 *p; };
+struct G135N_007C6D80_007C6D80 { G135N_007C6D80_007C6D80 *next; G135N_007C6D80_007C6D80 *prev; char pad_0xad[0x18]; G135R_007C6D80_007C6D80 *p; };
 void __cdecl G135G_0090CF63_007C6D80(void *p);
 int *__cdecl G135G_007257C0_007C6D80(int *a, int *b, int *c, const char *p, int z);
 #define private public
 #define protected public
 #include <list>
 inline void Rel(G135R_007C6D80_007C6D80 *p) { if (p) p->Release(); }
-struct E7C_007C6D80 { void Rel() { if (p) p->Release(); } char pad[0x18]; G135R_007C6D80_007C6D80 *p; };
+struct E7C_007C6D80 { void Rel() { if (p) p->Release(); } char pad_0xad[0x18]; G135R_007C6D80_007C6D80 *p; };
 struct G135C_007C6D80_007C6D80 {
-	char pad[0x1d4];
+	char pad_0xad[0x1d4];
 	std::list<E7C_007C6D80> l;
 	W_prmw_007C6D80<unsigned> cnt;
 	int pad2;
 	int z;
-	char pad3[0x1e8 - 0x1e0 - 4];
+	char pad_0xad3[0x1e8 - 0x1e0 - 4];
 	int *vb, *ve;
 	void F();
 };

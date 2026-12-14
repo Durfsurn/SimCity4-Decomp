@@ -1,13 +1,13 @@
 //@@block 00740A20
 struct Rect1291_00740A20_00740A20 { int x0, y0, x1, y1; };
-struct Cell1291_00740A20_00740A20 { char pad[0x22]; unsigned short flags; };
+struct Cell1291_00740A20_00740A20 { char pad_0xad[0x22]; unsigned short flags; };
 class G1291_00740A20_00740A20
 {
 public:
-	char pad[0x38];
+	char pad_0xad[0x38];
 	unsigned int w;    // +0x38
 	unsigned int h;    // +0x3c
-	char pad40[0x2c];
+	char pad_0xad40[0x2c];
 	Cell1291_00740A20_00740A20 *cells;   // +0x6c
 	void GetBounds(Rect1291_00740A20_00740A20 *r, unsigned short mask);
 };

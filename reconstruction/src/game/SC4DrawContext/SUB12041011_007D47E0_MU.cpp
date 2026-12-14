@@ -5,9 +5,9 @@
 #define VZ4 VZ1 VZ1 VZ1 VZ1
 #define VZ16 VZ4 VZ4 VZ4 VZ4
 struct D3x972_007D47E0 { VZ16 virtual void f16(int); VZ4 virtual void f21(int, int); VZ4 VZ1 VZ1 virtual void f28(int, int, int); VZ16 virtual void f45(int); VZ4 VZ1 virtual void f51(int); virtual void f52(int); virtual void f53(void *, int, int, int); VZ4 virtual void f58(int, int); };
-struct St972f_007D47E0 { int m0; int m4; char p8[0x1a]; short m22; char m24; char p25[0x43]; int m68; int m6c; int m70; int m74; int m78; int m7c; char p80[0xc]; char m8c; char p8d[3]; char m90[0x40]; };
+struct St972f_007D47E0 { int m0; int m4; char pad_u1[0x1a]; short m22; char m24; char pad_0x25[0x43]; int m68; int m6c; int m70; int m74; int m78; int m7c; char pad_0x80[0xc]; char m8c; char pad_0x8d[3]; char m90[0x40]; };
 struct DC972f_007D47E0 {
-    char p0[0x30]; D3x972_007D47E0 *m30; char p34[0x4c]; unsigned m80; char p84[0x5c]; St972f_007D47E0 *me0;
+    char pad_u2[0x30]; D3x972_007D47E0 *m30; char pad_0x34[0x4c]; unsigned m80; char pad_0x84[0x5c]; St972f_007D47E0 *me0;
     void FUN_007d41e0_007D47E0(int, int, int);
     void FUN_007d4280_007D47E0(int, int, int);
     void FUN_007d4180_007D47E0(int, int);

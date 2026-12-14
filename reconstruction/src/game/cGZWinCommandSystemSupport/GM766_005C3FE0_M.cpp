@@ -25,9 +25,9 @@ template <class T, class U> __forceinline void AssignRef(T*& m, U* n) {
     }
 }
 struct cGZWinCommandSystemSupport {
-    char p0[8];
+    char pad_u1[8];
     char mInit;
-    char p9[3];
+    char pad_u2[3];
     Notif mNotif;
     IWinMgr* m18;
     IUnk* m1c;

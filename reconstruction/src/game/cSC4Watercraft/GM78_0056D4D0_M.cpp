@@ -3,7 +3,7 @@ struct G78S_0056D4D0 { virtual void v0(); virtual void v1(); virtual void v2(); 
 extern G78S_0056D4D0 *DAT_00b43cec;
 struct G78_0056D4D0 {
 	virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11(); virtual void v12(); virtual void v13(); virtual void v14(); virtual void v15(); virtual void v16(); virtual void v17(); virtual void v18(); virtual void v19(); virtual void v20(); virtual void v21(); virtual void v22(); virtual void v23(); virtual void v24(); virtual void v25(); virtual void v26(); virtual void v27(); virtual void v28(); virtual void v29(); virtual void V30(int, int);
-	char pad[0x24c - 4]; void *p; char pad2[0x274 - 0x250]; char f274; char pad3[0x2b0 - 0x275]; char f2b0;
+	char pad_0x4[0x24c - 4]; void *p; char pad_0x250[0x274 - 0x250]; char f274; char pad_0x275[0x2b0 - 0x275]; char f2b0;
 	void Run();
 };
 #pragma code_seg(".text$0056D4D0")

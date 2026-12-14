@@ -9,7 +9,7 @@ struct G223O_0079D740 { virtual void v0(); virtual void v1(); virtual void v2();
 struct G223W_0079D740 {
     virtual void w0(); virtual void w1(); virtual void w2(); virtual void w3(); virtual void w4(); virtual void w5();
     virtual G223M_0079D740 *Mgr();
-    char pad[0xd8 - 4]; G223O_0079D740 *o;
+    char pad_0x4[0xd8 - 4]; G223O_0079D740 *o;
     bool Base99ccf0(G223Msg_0079D740 *m);
     bool F(G223Msg_0079D740 *m);
 };

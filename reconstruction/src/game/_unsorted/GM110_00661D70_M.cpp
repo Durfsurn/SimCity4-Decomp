@@ -1,6 +1,6 @@
 struct G110_00661D70 {
     virtual void v0(); virtual void AddRef();
-    char pad[0x28 - 4];
+    char pad_0x4[0x28 - 4];
     char iface[4];
     bool M(unsigned id, void **out);
     bool B_005FB100(unsigned id, void **out);

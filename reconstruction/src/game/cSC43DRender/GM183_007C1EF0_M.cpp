@@ -1,13 +1,13 @@
 struct G183_C_007C1EF0 {
-    char pad0[0x10]; unsigned idx;
-    char pad1[0x22c - 0x14];
+    char pad_0xad0[0x10]; unsigned idx;
+    char pad_0x14[0x22c - 0x14];
     int i0, i1, i2, i3;
     void Fn_007F8390(float *v);
 };
 struct G183_W_007C1EF0 {
-    char pad[0x114];
+    char pad_0xad[0x114];
     G183_C_007C1EF0 *c;
-    char pad1[0x268 - 0x118];
+    char pad_0x118[0x268 - 0x118];
     float t1[4];
     float t2[4];
     float *F(float *out);

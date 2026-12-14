@@ -167,11 +167,11 @@ struct G173_I_007566C0_007566C0 {
 };
 extern int DAT_00b4c708, DAT_00b4c744, DAT_00b4c748_007566C0;
 struct G173_007566C0_007566C0 {
-    char pad0[0x0c];
+    char pad_0xad0[0x0c];
     G173_I_007566C0_007566C0 sub;
-    char pad1[0x48 - 0x10];
+    char pad_0x10[0x48 - 0x10];
     char flag;
-    char pad2[3];
+    char pad_0xad2[3];
     G173_R_007566C0_007566C0 r;
     void Fn00751c80_007566C0(void *p);
     void Do(char *p);

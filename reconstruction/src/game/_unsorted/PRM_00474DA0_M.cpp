@@ -1,7 +1,7 @@
-struct N474 { char pad[0x14]; int val; };
+struct N474 { char pad_0xad[0x14]; int val; };
 struct T474 { N474 *end; void Find_00497520(N474 **out, int *k); };
 struct C474 {
-    char pad[0x30];
+    char pad_0xad[0x30];
     T474 tree;
     unsigned char Compute_00474780(int k);
     unsigned char Get(int k);

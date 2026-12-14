@@ -29,7 +29,7 @@ struct X47_004805B0 { V16 V16 V4 V1 virtual void s37(void*); };
 struct Ed7F_004805B0;
 extern "C" int __cdecl popup7_5f9f10_004805B0(Ed7F_004805B0*, int, int, VS7_004805B0*, int, int);
 struct Ed7F_004805B0 {
-    char p0[4]; X47_004805B0* x4; char p8[0x138 - 8]; X138_004805B0* x138;
+    char pad_u1[4]; X47_004805B0* x4; char pad_0x8[0x138 - 8]; X138_004805B0* x138;
     unsigned char MsgBox_004805B0(const Tmp7N_004805B0&, int);
     bool Help_004805B0(int);
     void F(int a1, int a2);

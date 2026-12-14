@@ -26,7 +26,7 @@ struct G43W {
  virtual void v24();
  virtual void v25();
  virtual void v26();
- virtual void v27(); char pad[0x30-4]; int f30; void Q(); void M(int a); };
+ virtual void v27(); char pad_0x4[0x30-4]; int f30; void Q(); void M(int a); };
 #pragma code_seg(".text$00563310")
 void G43W::M(int a) { if (a == f30) { Q(); v27(); } }
 #pragma code_seg()

@@ -5,7 +5,7 @@
 extern "C" int __cdecl tolower(int);
 struct Ent_e470_007DE470 { int x0; std::string a; std::string b; int pad[3]; };
 struct Cl_e470_007DE470 {
-    char p0[0x20]; int p20; std::vector<Ent_e470_007DE470> v;
+    char pad_u1[0x20]; int p20; std::vector<Ent_e470_007DE470> v;
     unsigned Find(const char *name);
 };
 #pragma code_seg(".text$007DE470")

@@ -6,11 +6,11 @@
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
 struct Sub873_006B91D0 { V16 V4 virtual int f50(); V1 V1 V1 virtual int f60(); V4 V1 virtual void f78(int); };
-struct Zone873_006B91D0 { char pad[0x29]; char active; void UpdateSurrounding(int* c); int GetCap(); };
+struct Zone873_006B91D0 { char pad_0xad[0x29]; char active; void UpdateSurrounding(int* c); int GetCap(); };
 #pragma pack(push, 4)
 struct LD873_006B91D0 {
     V4 V4 virtual __int64 f20();
-    char pad[0x1c]; Sub873_006B91D0* sub; char pad2[0xc]; std::list<Zone873_006B91D0*> zones; char pad3[4]; __int64 target; int m40; int m44;
+    char pad_0xad[0x1c]; Sub873_006B91D0* sub; char pad_0xad2[0xc]; std::list<Zone873_006B91D0*> zones; char pad_0xad3[4]; __int64 target; int m40; int m44;
     void Record_006B91D0(unsigned int id, int v); void UpdateBudget_006B91D0(); void UpdateCapacity_006B91D0(); void Monthly();
 };
 #pragma pack(pop)

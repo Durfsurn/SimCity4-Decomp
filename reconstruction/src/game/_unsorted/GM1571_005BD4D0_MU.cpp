@@ -1,9 +1,9 @@
 //@@block 005BD4D0
-struct G122O_005BD4D0_005BD4D0 { char pad[0xc]; unsigned flags; bool B() const { return ((flags >> 3) & 1) != 0; } char pad2[0x4c - 0x10]; float f; };
+struct G122O_005BD4D0_005BD4D0 { char pad_0xad[0xc]; unsigned flags; bool B() const { return ((flags >> 3) & 1) != 0; } char pad_0x10[0x4c - 0x10]; float f; };
 extern const float DAT_00a81054_005BD4D0;
 struct G122_005BD4D0_005BD4D0 {
 	virtual void v0_005BD4D0(); virtual void Stop_005BD4D0(int a);
-	char pad0[8]; G122O_005BD4D0_005BD4D0 *o; char pad[0x24 - 0x10]; char b24, b25; short pad3; float t; int cnt;
+	char pad_0xad0[8]; G122O_005BD4D0_005BD4D0 *o; char pad_0x10[0x24 - 0x10]; char b24, b25; short pad3; float t; int cnt;
 	void F_005BD3C0_005BD4D0();
 	void Update(float dt);
 };

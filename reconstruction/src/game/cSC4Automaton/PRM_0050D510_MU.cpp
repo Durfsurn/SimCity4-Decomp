@@ -1,7 +1,7 @@
 void *__cdecl Memmove_009EEB70_0050D510(void *d, const void *s, unsigned n);
 void __cdecl Del_005E5620_0050D510(void *p);
 struct V_0050D510 { virtual void s0(void *); };
-struct S { char pad[0xb4]; V_0050D510 **start, **finish; void Run_0050D510(); };
+struct S { char pad_0xad[0xb4]; V_0050D510 **start, **finish; void Run_0050D510(); };
 #pragma code_seg(".text$0050D510")
 void S::Run_0050D510()
 {

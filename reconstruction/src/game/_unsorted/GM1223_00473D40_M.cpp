@@ -13,7 +13,7 @@ struct L2_473 { V1 V1 V1 virtual void Recv(M473 *); };
 struct N473 { N473 *next, *prev; void *val; };
 void *__cdecl MsgNew473(unsigned n);
 struct C473 {
-    char p0[0x3c]; N473 *l3c; N473 *l40;
+    char pad_u1[0x3c]; N473 *l3c; N473 *l40;
     void Send(int a, int b);
 };
 #pragma code_seg(".text$00473D40")

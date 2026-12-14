@@ -1,9 +1,9 @@
 // flags: o1
 // T2K font scaler: glyph outline helpers (names inferred).
 struct GlyphO {
-	char p0[0x36];
+	char pad_u1[0x36];
 	short nCont;           // +0x36
-	char p38[4];
+	char pad_0x38[4];
 	short *sp;             // +0x3c
 	short *ep;             // +0x40
 	short *x;              // +0x44

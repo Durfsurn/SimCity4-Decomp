@@ -2,7 +2,7 @@
 #include <string.h>
 extern void *__stdcall lib1_Alloc(int n);       // 0x0090CD3D
 void lib1_A2DDE0(void *p, int v, int n, int e);
-struct Obj { char pad[0x65c]; char name[64]; };
+struct Obj { char pad_0xad[0x65c]; char name[64]; };
 #pragma code_seg(".text$00A22640")
 void lib1_A22640(Obj *obj, unsigned char **obuf, int *osize, int skip, int e)
 {

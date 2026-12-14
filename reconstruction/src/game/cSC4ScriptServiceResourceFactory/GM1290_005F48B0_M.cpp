@@ -1,7 +1,7 @@
 //@@block 005F48B0
 #include <string>
 extern char PTR_FUN_00a80810[];
-struct gm1290_IS_5F4 { virtual void s0(); virtual void AddRef(); virtual void Release(); };
+struct gm1290_IS_5F4 { virtual void vfn_0x0(); virtual void AddRef(); virtual void Release(); };
 struct gm1290_RZS_5F4 {
     void *vt; std::string s; int rc;
     gm1290_RZS_5F4() { vt = PTR_FUN_00a80810; rc = 0; }

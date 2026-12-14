@@ -7,8 +7,8 @@ struct G162F_0056F670 {
     ~G162F_0056F670() { if (buf) G162Del_0090cf63(buf); if (rc) rc->Release(); }
 };
 struct G162W_0056F670 {
-    char pad[0x1e4]; G162F_0056F670 a; G162F_0056F670 b;
-    char pad1[0x2b0 - 0x1e4 - 0x68]; bool f2b0;
+    char pad_0xad[0x1e4]; G162F_0056F670 a; G162F_0056F670 b;
+    char pad_0xad1[0x2b0 - 0x1e4 - 0x68]; bool f2b0;
     void Init_0056f3f0(G162F_0056F670 r);
     void F(G162F_0056F670 x, G162F_0056F670 y, bool go);
 };

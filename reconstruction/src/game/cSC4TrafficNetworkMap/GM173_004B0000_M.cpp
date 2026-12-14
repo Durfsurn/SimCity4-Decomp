@@ -139,7 +139,7 @@ struct G173_E_004B0000 {
 };
 struct G173_N_004B0000 { G173_N_004B0000 *next, *prev; G173_E_004B0000 *e; };
 struct G173_O_004B0000 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     G173_N_004B0000 *head;
 };
 struct G173_004B0000 {

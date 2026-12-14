@@ -5,7 +5,7 @@ struct G198M1_0078C2B0 {  virtual void d0(); virtual void d1(); virtual void d2(
 struct G198M_0078C2B0 {  virtual void d0(); virtual void d1(); virtual void d2(); virtual G198W_0078C2B0 *m0c(); };
 struct G198_0078C2B0 {
 	 virtual void d0(); virtual void m4(); virtual unsigned Release(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void d6(); virtual void m1c();
-	char pad[0xc - 4];
+	char pad_0x4[0xc - 4];
 	G198M_0078C2B0 *m0c;
 	void F();
 };

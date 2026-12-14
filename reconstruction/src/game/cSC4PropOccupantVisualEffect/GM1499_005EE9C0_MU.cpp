@@ -52,7 +52,7 @@ public:
     virtual void v4(); virtual void v5_005EE9C0(); virtual void v6_005EE9C0();
     virtual void StartEffect_005EE9C0(bool b);    // +0x1c
     virtual void StopEffect_005EE9C0(bool b);     // +0x20
-    char pad04[8];
+    char pad_0xad04[8];
 };
 
 class cPropHolderBase_005EE9C0 {
@@ -67,9 +67,9 @@ public:
     void RestartEffect();
     void UpdateVisualEffectTransform_005EE9C0();
 
-    char pad10[0x57];
+    char pad_0xad10[0x57];
     unsigned char mIndex;          // +0x67
-    char pad68[4];
+    char pad_0xad68[4];
     EffectRef_005EE9C0 mEffect;             // +0x6c
     cRZString mEffectName;         // +0x70
     unsigned long mEffectID;       // +0x84

@@ -28,7 +28,7 @@ struct Msg879 {
     virtual bool QI(unsigned, void**);
     virtual unsigned AddRef();
     virtual unsigned Release();
-    virtual void v3();
+    virtual void vfn_0xc();
     virtual unsigned GetType();
 };
 struct Mgr879 {

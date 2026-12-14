@@ -364,7 +364,7 @@ struct Vec_E870 {
 };
 
 struct View_E870 {
-    char pad[0xdc - 4];
+    char pad_0x4[0xdc - 4];
     Vec_E870 v;
     Rb_E870 m;
     virtual void d0();

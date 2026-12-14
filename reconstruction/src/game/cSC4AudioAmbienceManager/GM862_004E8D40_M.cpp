@@ -10,7 +10,7 @@ struct Snd_4E8D40 { V4 V4 V1 V1 V1 virtual void Post(unsigned id, Occ_4E8D40 *o,
 bool __cdecl GetPropertyValue_005fd390(PH_4E8D40 *h, unsigned id, bool *v);
 bool __cdecl GetPropertyValue_005fd480(PH_4E8D40 *h, unsigned id, int *v);
 struct Amb_4E8D40 {
-    char p0[0x20];
+    char pad_u1[0x20];
     Snd_4E8D40 *snd;
     bool MoveSnd(Occ_4E8D40 *o);
     void HandleMoveOccupant(Occ_4E8D40 *o);

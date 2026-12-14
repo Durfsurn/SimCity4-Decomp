@@ -1,4 +1,4 @@
-struct G257E_005ABD50 { char pad[24]; };
+struct G257E_005ABD50 { char pad_0xad[24]; };
 struct G257V_005ABD50 {
   G257E_005ABD50 *b, *e;
   unsigned size() const { return e - b; }

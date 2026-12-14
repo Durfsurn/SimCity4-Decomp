@@ -2,7 +2,7 @@ struct O_0056D6E0 { virtual void v0(); virtual void v1(); virtual void v2(); };
 struct N_0056D6E0 { N_0056D6E0 *next; O_0056D6E0 *a; O_0056D6E0 *b; };
 void FUN_0090cf63(void *p);
 struct V_0056D6E0 { N_0056D6E0 **b, **e; unsigned size() const { return (unsigned)(e - b); } N_0056D6E0 *&operator[](unsigned i) { return b[i]; } };
-struct H_0056D6E0 { char pad[4]; V_0056D6E0 bk; char pad2[4]; int count; void F0056C910(N_0056D6E0 *n); void Erase(N_0056D6E0 **pn); };
+struct H_0056D6E0 { char pad_0xad[4]; V_0056D6E0 bk; char pad_0xad2[4]; int count; void F0056C910(N_0056D6E0 *n); void Erase(N_0056D6E0 **pn); };
 #pragma code_seg(".text$0056D6E0")
 void H_0056D6E0::Erase(N_0056D6E0 **pn)
 {

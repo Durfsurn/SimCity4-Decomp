@@ -7,7 +7,7 @@ struct I524b_00524AB0 { V1 V1 virtual void Release(); V4 V1 V1 virtual bool Test
 struct I524a_00524AB0 { virtual bool QI(unsigned, I524b_00524AB0**); V4 V1 V1 V1 virtual void GetPos(P524_00524AB0*); };
 extern float DAT_00b227e0_00524AB0;
 float FUN_005d6f90_00524AB0(P524_00524AB0*, float*);
-struct T524_00524AB0 { void* vt; char pad[8]; int m0c; float m10; float m14; float m18; bool F(I524a_00524AB0* p); };
+struct T524_00524AB0 { void* vt; char pad_0xad[8]; int m0c; float m10; float m14; float m18; bool F(I524a_00524AB0* p); };
 #pragma code_seg(".text$00524AB0")
 bool T524_00524AB0::F(I524a_00524AB0* p)
 {

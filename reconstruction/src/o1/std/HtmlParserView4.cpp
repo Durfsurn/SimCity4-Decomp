@@ -17,7 +17,7 @@ struct sTag16
 extern std::vector<sTag16> gTags;   // 0x00B62524
 
 class cHtmlParserView
-{
+{ char pad_0x0[0x194]; unsigned f_0x194; 
 public:
 	void SkipWhite();   // 0x008FE7B8
 };
@@ -28,8 +28,8 @@ template class std::vector<sTag16>;
 void cHtmlParserView::SkipWhite()
 {
 	std::string *s = &FLD(std::string, 0x180);
-	while (F90A929(s, FLD(unsigned, 0x194)))
-		FLD(unsigned, 0x194) = F90A947(s, FLD(unsigned, 0x194));
+	while (F90A929(s, f_0x194))
+		f_0x194 = F90A947(s, f_0x194);
 }
 
 #pragma code_seg(".text$008FF86D")

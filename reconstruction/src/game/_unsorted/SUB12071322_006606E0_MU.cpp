@@ -5,7 +5,7 @@ struct Less_006606E0_006606E0 { bool operator()(unsigned long a, unsigned long b
 typedef std::set<unsigned long, Less_006606E0_006606E0> S_006606E0_006606E0;
 typedef std::hash_map<unsigned long, void*> HM_006606E0_006606E0;
 struct C66_006606E0 {
-    char pad[0x28];
+    char pad_0xad[0x28];
     HM_006606E0_006606E0 m;
     char f660390_006606E0(S_006606E0_006606E0& s);
     char f6606e0();

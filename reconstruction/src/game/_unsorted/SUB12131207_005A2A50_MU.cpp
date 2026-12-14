@@ -11,8 +11,8 @@ struct StrB_005A2A50 {
 };
 struct Args_005A2A50 { char* b; };
 struct SD_005A2A50 {
-    virtual void s0_005A2A50(); virtual void s1(); virtual void s2(); virtual void s3_005A2A50();
-    virtual void s4(); virtual void s5();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
+    virtual void vfn_0x10(); virtual void vfn_0x14();
     int p4, p8, pc;
     int f10;
     float f14;
@@ -55,7 +55,7 @@ void __stdcall FUN_005a2a50_005A2A50(Args_005A2A50* a1, Parser_005A2A50* a2)
     void* m = FUN_005e55e0_005A2A50(0x1c);
     SD_005A2A50* d = m ? ((Mem_005A2A50*)m)->FUN_005be300() : 0;
     if (d)
-        d->s4();
+        d->vfn_0x10();
     if (FUN_0067a7d0_005A2A50(&DAT_00b22d2c_005A2A50, a1, "name", 1)) {
         SMap_005A2A50* map;
         {
@@ -83,7 +83,7 @@ void __stdcall FUN_005a2a50_005A2A50(Args_005A2A50* a1, Parser_005A2A50* a2)
             if (FUN_0067a7d0_005A2A50(&DAT_00b22d2c_005A2A50, a1, "length", 1))
                 d->f18 = FUN_0067bba0_005A2A50(&ARG2A);
             a2->FUN_005a2960(a1, d, d->f18 == 0.0f);
-            d->s5();
+            d->vfn_0x14();
             return;
         }
     }

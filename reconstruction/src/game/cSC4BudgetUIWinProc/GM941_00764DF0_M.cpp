@@ -59,9 +59,9 @@ struct cGZWinHost { V1 V1 V1 virtual cGZWinOwner* Owner(); };
 }
 
 struct cSC4BudgetUIWinProc {
-    char pad0[0x10];
+    char pad_0xad0[0x10];
     cGZWinHost* host;
-    char pad14[0x198 - 0x14];
+    char pad_0x14[0x198 - 0x14];
     int mode;
     void InitBalanceSheet();
 };

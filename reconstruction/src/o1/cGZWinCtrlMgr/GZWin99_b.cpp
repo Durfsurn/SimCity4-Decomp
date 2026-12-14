@@ -14,7 +14,7 @@ template <> struct Fill<0> {};
 SLOT(G14, 0x14, void *, (uint32_t iid))
 struct HolderA
 {
-	char pad[0x1c];
+	char pad_0xad[0x1c];
 	void *f996D25(uint32_t iid);
 };
 #pragma code_seg(".text$00996D25")
@@ -53,7 +53,7 @@ struct LNode { LNode *next; LNode *prev; ChildI *val; };
 struct WinD : Fill<0xa8 / 4>
 {
 	virtual bool ma8(uint32_t a, uint32_t b, uint32_t c) = 0;
-	char pad[0x74 - 4];
+	char pad_0x4[0x74 - 4];
 	LNode *head;
 	bool f9977A9(uint32_t a, uint32_t b, uint32_t c);
 };

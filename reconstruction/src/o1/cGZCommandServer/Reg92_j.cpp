@@ -37,7 +37,7 @@ sNodeF83 *__cdecl TreeNextF83(sNodeF83 *n);   // 0x0040D4C0
 struct UVecF83 { void PushBack(const unsigned &x); };   // 0x0092A562
 struct cKeysF83
 {
-	char pad[0x24];
+	char pad_0xad[0x24];
 	sNodeF83 *header;      // +0x24
 	void CollectKeys(UVecF83 *out);   // 0x0092AAD8
 };

@@ -68,7 +68,7 @@ extern int DAT_00b43d18_004852A0;
 static char DAT_00b216b8;
 struct cSC4WinLotConfigurationEditor_004852A0 {
     V64 V64 V16 V4 V4 virtual bool SaveAs_004852A0(int a, bool b, bool c); V1 virtual bool CanSave_004852A0();
-    char pad[0x12c - 4]; char f12c; char p12d[0x168 - 0x12d]; int f168;
+    char pad_0x4[0x12c - 4]; char f12c; char pad_0x12d[0x168 - 0x12d]; int f168;
     bool VerifyObjectsAreWithinLotBounds_004852A0(bool a, bool b);
     void SetTitle_004852A0();
     int MessageBoxA_004852A0(const cRZString &s, unsigned flags);

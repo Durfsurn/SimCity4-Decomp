@@ -61,11 +61,11 @@ struct cF99LogIfY : Fill<8>
 	virtual bool FindBackend(const char *name, cF99Be **out) = 0;   // slot 8
 	void SetLevel(const char *backend, const char *group, int32_t level);   // 0x00935042 (slot 9)
 
-	unsigned char pad4[8];
+	unsigned char pad_0xad4[8];
 	unsigned *backends;        // +0x0C: list header
 	cAdTree tree;              // +0x10
 	int32_t defLevel;          // +0x1C
-	unsigned char pad20[0x2C - 0x20];
+	unsigned char pad_0x20[0x2C - 0x20];
 	cF99LockObj lock;          // +0x2C
 };
 

@@ -17,7 +17,7 @@ void F676DA0();
 struct d23FontDtor
 {
 	void *vt;
-	char pad4[0x8];
+	char pad_0xad4[0x8];
 	char s0c[0x14];                               // std::string at +0x0C
 	char s20[0x38];                               // std::string at +0x20
 	int f5c_;

@@ -9,7 +9,7 @@ template <int N> struct Fill : Fill<N - 1> { virtual void f(Idx<N>) = 0; };
 template <> struct Fill<0> {};
 
 struct Msg { uint32_t type; uint32_t a4; uint32_t pad8; uint32_t padc; uint32_t a10; };
-struct PObj { char pad[0x10]; uint32_t f10; };
+struct PObj { char pad_0xad[0x10]; uint32_t f10; };
 
 // handler object with a slot at +0xC
 struct Hnd { virtual void v0(); virtual void v1(); virtual void v2(); virtual bool m0c(Msg *m); };
@@ -24,7 +24,7 @@ struct OwnerG : Fill<0x78 / 4>
 #define OW ((OwnerG *)((char *)this - 8))
 struct SubG
 {
-	char pad[0x2b4];
+	char pad_0xad[0x2b4];
 	Hnd *p2b4;
 	uint32_t pad2b8;
 	uint32_t p2bc;

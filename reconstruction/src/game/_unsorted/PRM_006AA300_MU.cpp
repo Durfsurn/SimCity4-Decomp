@@ -2,9 +2,9 @@
 void __cdecl RZSTLFree_006AA300_006AA300(void *p);
 struct IRef_006AA300_006AA300 { virtual void s0_006AA300(); virtual int AddRef(); virtual int Release(); };
 struct Obj_006AA300_006AA300 : IRef_006AA300_006AA300 {
-    char pad4[4];
+    char pad_0xad4[4];
     bool init;                   // +0x8
-    char pad9[0x60 - 9];
+    char pad_0x9[0x60 - 9];
     IRef_006AA300_006AA300 *m60;          // +0x60
 };
 struct NodeB_006AA300_006AA300 { int color; NodeB_006AA300_006AA300 *parent; NodeB_006AA300_006AA300 *left; NodeB_006AA300_006AA300 *right; };
@@ -65,11 +65,11 @@ struct SetS_006AA300_006AA300 {
     }
 };
 struct Mgr_006AA300_006AA300 {
-    char pad0[8];
+    char pad_0xad0[8];
     bool init;                   // +0x8
-    char pad9[0x4c - 9];
+    char pad_0x9[0x4c - 9];
     MapA_006AA300_006AA300 objs;          // +0x4c
-    char pad54[4];
+    char pad_0xad54[4];
     SetS_006AA300_006AA300 refs;          // +0x58
     bool Shutdown();
 };

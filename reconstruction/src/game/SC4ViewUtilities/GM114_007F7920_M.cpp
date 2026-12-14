@@ -1,5 +1,5 @@
 struct G114X_007F7920 {
-	char p0[0x3c]; float tx, ty, tz; char p48[0x448-0x48]; float m448, m44c, m450, m454;
+	char pad_u1[0x3c]; float tx, ty, tz; char pad_0x48[0x448-0x48]; float m448, m44c, m450, m454;
 	void M(float *p);
 };
 #pragma code_seg(".text$007F7920")

@@ -1,6 +1,6 @@
 struct Loc_0048A170 { int a, b, c; };
 struct V_0048A170 {
-    char p[0x10];
+    char pad_u1[0x10];
     int sz;
     void Reserve_00448250(int n);
     void Push_0072BA50(Loc_0048A170 *l, int *s);

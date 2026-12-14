@@ -1,4 +1,4 @@
-struct X_0042E460_0042E460 { char pad[0x14]; int *b; int *e; };
+struct X_0042E460_0042E460 { char pad_0xad[0x14]; int *b; int *e; };
 struct R_0042E460_0042E460 { char b[0x14]; void *Ctor_00915D94(int p); long Dtor_00915EB5(); };
 struct O_0042E460_0042E460 { virtual void a0_0042E460(); virtual void a1_0042E460(); virtual void a2(); virtual void a3_0042E460(); virtual void a4_0042E460(); virtual void a5_0042E460(); virtual void a6_0042E460();
     virtual void Set7(int a, void *b);

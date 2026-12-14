@@ -1,13 +1,13 @@
 struct G123_V3_005EEB70 { int x, y, z; };
 struct G123_O_005EEB70 {
-    virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4();
-    virtual void s5(); virtual void s6(); virtual void s7(); virtual void s8(); virtual void s9();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10();
+    virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24();
     virtual void Bounds(G123_V3_005EEB70 *lo, G123_V3_005EEB70 *hi);
 };
 struct G123_B_005EEB70 {
-    char pad[0x3c];
+    char pad_0xad[0x3c];
     G123_V3_005EEB70 lo, hi;
-    char pad2[0xa0 - 0x54];
+    char pad_0x54[0xa0 - 0x54];
     int a0, a4, a8, ac, b0, b4;
     void Sub_005EDC60();
     void SetBoundsFromOccupant(G123_O_005EEB70 *o);

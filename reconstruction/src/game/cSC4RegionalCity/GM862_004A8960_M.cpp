@@ -19,11 +19,11 @@ struct Strm_4A8960 {
     V16 V16 V16 V4 V4 V4 V1 V1 virtual void SetSize(float w, float h);
 };
 struct City_4A8960 {
-    char p0[0x1c];
+    char pad_u1[0x1c];
     int sx, sy;
-    char p24[0x14];
+    char pad_0x24[0x14];
     int m38;
-    char p3c[0x94];
+    char pad_0x3c[0x94];
     char nameD0[0x28];
     char pF8[4];
     void SetupCity(Strm_4A8960 *s);

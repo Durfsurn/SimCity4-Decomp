@@ -1,7 +1,7 @@
 void __cdecl G80Enter_00864D10();
 void __cdecl G80Leave_00864D30();
 extern int (__cdecl *DAT_00b107ec)(int h, int *p);
-struct G80X_004E1740 { char pad[0x24]; int *tab; bool End(int idx); };
+struct G80X_004E1740 { char pad_0xad[0x24]; int *tab; bool End(int idx); };
 #pragma code_seg(".text$004E1740")
 bool G80X_004E1740::End(int idx)
 {

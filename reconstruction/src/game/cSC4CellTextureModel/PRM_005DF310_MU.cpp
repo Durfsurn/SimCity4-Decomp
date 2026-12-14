@@ -1,6 +1,6 @@
-struct E111_005DF310_005DF310 { char p0[4]; unsigned char a; unsigned char b; char p1[5]; unsigned char f; char p2[4]; };
+struct E111_005DF310_005DF310 { char pad_u1[4]; unsigned char a; unsigned char b; char pad_u2[5]; unsigned char f; char pad_u3[4]; };
 struct C111_005DF310_005DF310 {
-    char pad[0x54]; E111_005DF310_005DF310 *beg; E111_005DF310_005DF310 *end;
+    char pad_0xad[0x54]; E111_005DF310_005DF310 *beg; E111_005DF310_005DF310 *end;
     bool Cov(unsigned x, unsigned y, bool *out);
 };
 #pragma code_seg(".text$005DF310")

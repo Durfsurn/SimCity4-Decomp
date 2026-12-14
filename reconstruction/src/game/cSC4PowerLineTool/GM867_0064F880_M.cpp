@@ -1,5 +1,5 @@
 //@@block 0064F880
-struct F64 { virtual void f0(); virtual void f1(); virtual void Release(); };
+struct F64 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
 struct K64 { unsigned a, t, g; };
 extern "C" char GetRes_5f9670(K64*, F64**, int);
 struct RS64 { void* vt; char* b; char* e; char* c; int x; RS64* Ctor(const char*); };

@@ -15,13 +15,13 @@ struct G232T_0050B400_0050B400 {
   virtual void F11c_0050B400(int a);
   V16 V16 V1 V1
   virtual void F1a8_0050B400();
-  char pad0[0x33 - 4];
+  char pad_0x4[0x33 - 4];
   unsigned char f33;
-  char pad1[0x110 - 0x34];
+  char pad_0x34[0x110 - 0x34];
   std::vector<G232Obj_0050B400_0050B400 *> objs;
-  char pad2[0x12c - 0x11c];
+  char pad_0x11c[0x12c - 0x11c];
   G232Ref_0050B400_0050B400 ref;
-  char pad3[0x18c - 0x130];
+  char pad_0x130[0x18c - 0x130];
   G232Wt_0050B400_0050B400 wt;
   bool F(G232Obj_0050B400_0050B400 *arg);
 };

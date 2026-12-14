@@ -14,8 +14,8 @@ struct gm12Vec { int p0, p1, p2, p3; unsigned short *finish; int p5; unsigned sh
 #pragma code_seg(".text$006DC970")
 void gm12Vec::push_back(const unsigned short &v) { if (finish != end - 1) { if (finish) *finish = v; ++finish; } else Grow(v); }
 
-struct gm12Ind { char p[0x110]; unsigned flags; };
-struct gm12DV { char p[0x48]; gm12Ind *sel; void Look(gm12Ind **, gm12Ind *); void LockIndicator(gm12Ind *a, bool b); };
+struct gm12Ind { char pad_u1[0x110]; unsigned flags; };
+struct gm12DV { char pad_u2[0x48]; gm12Ind *sel; void Look(gm12Ind **, gm12Ind *); void LockIndicator(gm12Ind *a, bool b); };
 #pragma code_seg(".text$0046BEB0")
 void gm12DV::LockIndicator(gm12Ind *a, bool b) { Look(&a, a); if (a != sel) { if (b) a->flags |= 0x80; else a->flags &= ~0x80; } }
 #pragma code_seg()

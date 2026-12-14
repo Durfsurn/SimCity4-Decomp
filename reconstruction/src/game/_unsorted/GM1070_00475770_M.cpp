@@ -6,7 +6,7 @@ struct N47 { N47* next; int p4; int b; int pc; int a; };
 struct C47 {
     N47* first; N47* last; int m8; int mc;
     __int64 cnt;
-    char pad[0x10];
+    char pad_0xad[0x10];
     double m28; double m30; double r38; double r40;
     void FUN_00475770();
 };

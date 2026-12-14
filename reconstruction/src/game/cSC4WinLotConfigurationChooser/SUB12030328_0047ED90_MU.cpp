@@ -29,7 +29,7 @@ char __cdecl FUN_0091ac34_0047ED90(cRZString *);
 struct IMgr_0047ED90 { V4 V1 V1 V1 virtual void s7(uint); virtual int s8(uint); };
 extern IMgr_0047ED90 *DAT_00b43d18_0047ED90;
 struct Chooser_0047ED90 {
-    char p0[4]; IWin_0047ED90 *m4;
+    char pad_u1[4]; IWin_0047ED90 *m4;
     uint FUN_0049a7f0_0047ED90(); char FUN_0047d940_0047ED90(); char FUN_0047d9c0_0047ED90(uint);
     void DoRequestDelete();
 };

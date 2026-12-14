@@ -19,7 +19,7 @@ struct ArSource_0078EF30 : cIGZUnknown {
 void* G20NewArray_0078EF30(unsigned int n);
 struct Reg_0078EF30 : cIGZUnknown {
     Reg_0078EF30();
-    char pad[0x90];
+    char pad_0xad[0x90];
     void* operator new(unsigned int n) { return G20NewArray_0078EF30(n); }
 };
 struct Item_0078EF30;

@@ -41,13 +41,13 @@ struct Ev745_0069E1A0 {
 struct Msg745_0069E1A0 {
     virtual void v0_0069E1A0(); virtual void v1_0069E1A0(); virtual void v2_0069E1A0(); virtual void v3();
     virtual unsigned f4(); virtual void v5_0069E1A0(); virtual void v6_0069E1A0(); virtual void v7_0069E1A0(); virtual void v8_0069E1A0(); virtual void v9_0069E1A0();
-    virtual Ev745_0069E1A0 *f10(); virtual void v11_0069E1A0(); virtual void v12_0069E1A0(); virtual void v13_0069E1A0();
+    virtual Ev745_0069E1A0 *vfn_0x28(); virtual void v11_0069E1A0(); virtual void v12_0069E1A0(); virtual void v13_0069E1A0();
     virtual int f14();
-    virtual void v15_0069E1A0(); virtual void v16_0069E1A0(); virtual void v17_0069E1A0(); virtual void v18_0069E1A0(); virtual void v19_0069E1A0();
-    virtual void v20_0069E1A0(); virtual void v21_0069E1A0(); virtual void v22_0069E1A0(); virtual void v23_0069E1A0(); virtual void v24_0069E1A0();
-    virtual void v25_0069E1A0(); virtual void v26_0069E1A0(); virtual void v27_0069E1A0(); virtual void v28_0069E1A0(); virtual void v29_0069E1A0();
-    virtual void v30_0069E1A0(); virtual void v31_0069E1A0();
-    virtual Rel745_0069E1A0 *f32();
+    virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44(); virtual void vfn_0x48(); virtual void vfn_0x4c();
+    virtual void vfn_0x50(); virtual void vfn_0x54(); virtual void vfn_0x58(); virtual void vfn_0x5c(); virtual void vfn_0x60();
+    virtual void vfn_0x64(); virtual void vfn_0x68(); virtual void vfn_0x6c(); virtual void vfn_0x70(); virtual void vfn_0x74();
+    virtual void vfn_0x78(); virtual void vfn_0x7c();
+    virtual Rel745_0069E1A0 *vfn_0x80();
 };
 struct Mg745_0069E1A0 {
     virtual void v0_0069E1A0(); virtual void v1_0069E1A0(); virtual void v2_0069E1A0(); virtual void v3(); virtual void v4(); virtual void v5_0069E1A0();
@@ -82,7 +82,7 @@ char If745_0069E1A0::F(Msg745_0069E1A0 *msg)
         case 0x99ef1142:
         case 0x99ef1143:
         {
-            Ev745_0069E1A0 *ev = msg->f10();
+            Ev745_0069E1A0 *ev = msg->vfn_0x28();
             if (ev->f7() != 0x278128a0)
             {
                 break;
@@ -145,7 +145,7 @@ char If745_0069E1A0::F(Msg745_0069E1A0 *msg)
         case 0xe8bda2e7:
         {
             Q745_0069E1A0 *q3;
-            if (msg->f32()->f0(0xe818fced, &q3))
+            if (msg->vfn_0x80()->f0(0xe818fced, &q3))
             {
                 if (msg->f14() == 3)
                 {

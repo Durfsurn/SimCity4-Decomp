@@ -11,7 +11,7 @@ extern int DAT_00b4c6f4;
 extern int *DAT_00b4c6d8;
 extern int *DAT_00b4c6d4;
 struct G145_00752100 {
-    char pad[0x98];
+    char pad_0xad[0x98];
     int first;
     int pad2;
     int last;

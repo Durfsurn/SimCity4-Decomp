@@ -12,10 +12,10 @@ extern G1700D_004735F0_004735F0 *G1700Disp_00B43CCC_004735F0;
 struct G1700H_004735F0_004735F0 {
     virtual void v00_004735F0(); virtual void v01_004735F0(); virtual void v02_004735F0(); virtual void v03_004735F0(); virtual void v04_004735F0(); virtual void v05_004735F0(); virtual void v06_004735F0(); virtual void v07_004735F0();
     virtual void v08_004735F0(); virtual void v09_004735F0(); virtual void v0a_004735F0(); virtual void v0b_004735F0(); virtual void v0c_004735F0(); virtual void v0d_004735F0(); virtual void v0e_004735F0(); virtual void OnTick_004735F0(int n);
-    char pad0[0xa8 - 4];
+    char pad_0x4[0xa8 - 4];
     std::list<G1700T_004735F0_004735F0 *> listeners;
     std::list<G1700P_004735F0_004735F0<G1700I_004735F0_004735F0> > dead;
-    char padb[0xbc - 0xb0]; unsigned period; unsigned count; int ticks; char pad1[0xd2 - 0xc8]; bool busy; char pad2[0xd8 - 0xd3]; int depth; char pad3[0xe0 - 0xdc]; G1700L_004735F0_004735F0 lock;
+    char pad_0xb0[0xbc - 0xb0]; unsigned period; unsigned count; int ticks; char pad_0xc8[0xd2 - 0xc8]; bool busy; char pad_0xd3[0xd8 - 0xd3]; int depth; char pad_0xdc[0xe0 - 0xdc]; G1700L_004735F0_004735F0 lock;
     void Update();
 };
 #pragma code_seg(".text$004735F0")

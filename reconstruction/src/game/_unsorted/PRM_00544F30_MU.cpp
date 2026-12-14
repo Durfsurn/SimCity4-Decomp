@@ -22,7 +22,7 @@ struct Disp_J_00544F30 { V4 virtual char Send(Msg_J_00544F30* m, int f); };
 extern Disp_J_00544F30* DAT_00b43ccc_00544F30;
 extern float DAT_00b228dc_00544F30;
 void* __cdecl FUN_009133da_00544F30(unsigned n);
-struct Mgr_J_00544F30 { char pad[0x44]; Node_J_00544F30* head; char F(Occ_J_00544F30* o, int ev, unsigned r); };
+struct Mgr_J_00544F30 { char pad_0xad[0x44]; Node_J_00544F30* head; char F(Occ_J_00544F30* o, int ev, unsigned r); };
 #pragma code_seg(".text$00544F30")
 char Mgr_J_00544F30::F(Occ_J_00544F30* o, int ev, unsigned r)
 {

@@ -4,11 +4,11 @@ extern char PTR_FUN_00ab0dc8[], PTR_FUN_00ab0db8[], PTR_FUN_00ab0d9c[], PTR_FUN_
 struct gm1222_E16 { std::vector<int> v; int x; };
 struct gm1222_Obj69 {
     void *vt0, *vt1, *vt2, *vt3;
-    char p10[0x20];
+    char pad_0x10[0x20];
     std::vector<int> v30;   // 0x30
-    char p3c[0x34];
+    char pad_0x3c[0x34];
     std::vector<int> v70;   // 0x70
-    char p7c[0x60];
+    char pad_0x7c[0x60];
     gm1222_E16 edc;         // 0xdc
     gm1222_E16 a[3];        // 0xec
     gm1222_E16 b[3];        // 0x11c

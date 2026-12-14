@@ -468,10 +468,10 @@ protected:
 	uint32_t stageCount;   // +0x118
 	std::vector<sStage> stages;   // +0x11C
 	bool stagesDirty;   // +0x128
-	char pad129[0x3];
+	char pad_0xad129[0x3];
 	uint32_t unknown12C;   // +0x12C
 	bool flag130;   // +0x130
-	char pad131[0x3];
+	char pad_0xad131[0x3];
 	uint32_t pixelStoreAlign;   // +0x134
 	float f138;   // +0x138
 	float f13C;   // +0x13C
@@ -489,12 +489,12 @@ protected:
 	bool arraysDirty;   // +0x1C0
 	bool unknown1C1;   // +0x1C1
 	bool unknown1C2;   // +0x1C2
-	char pad1C3[0x1];
+	char pad_0xad1c3[0x1];
 	voidcp vertexPointer;   // +0x1C4
 	uint32_t modeCount;   // +0x1C8
 	uint32_t unknown1CC;   // +0x1CC
 	bool unknown1D0;   // +0x1D0
-	char pad1D1[0x3];
+	char pad_0xad1d1[0x3];
 	sGDMode mode;   // +0x1D4
 	uint32_t matrixMode;   // +0x208
 	uint32_t unknown20C;   // +0x20C
@@ -521,15 +521,15 @@ protected:
 	int32_t unknown268;   // +0x268
 	bool b26C;   // +0x26C
 	bool b26D;   // +0x26D
-	char pad26E[0x2];
+	char pad_0xad26e[0x2];
 	std::vector<sRegion> regions;   // +0x270
 	bool b27C;   // +0x27C
 	bool b27D;   // +0x27D
-	char pad27E[0x2];
+	char pad_0xad27e[0x2];
 	D3DMATERIAL7 material;   // +0x280
 	cLightVector lights;   // +0x2C4
 	bool lightingOn;   // +0x2D0
-	char pad2D1[0x1];
+	char pad_0xad2d1[0x1];
 	bool vertexColorAmbient;   // +0x2D2
 	bool vertexColorDiffuse;   // +0x2D3
 };

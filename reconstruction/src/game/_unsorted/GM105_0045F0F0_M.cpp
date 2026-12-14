@@ -1,8 +1,8 @@
 struct G105_Row_0045F0F0 { float* data; int a, b; };
 struct G105_Grid_0045F0F0 {
-	char pad[0x20];
+	char pad_0xad[0x20];
 	int h, w;
-	char pad2[0x38 - 0x28];
+	char pad_0x28[0x38 - 0x28];
 	G105_Row_0045F0F0* rows;
 	void SetTractValues(float v);
 };

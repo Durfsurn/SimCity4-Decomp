@@ -5,7 +5,7 @@ struct SS_00683CD0_00683CD0 { D4_00683CD0(a) D4_00683CD0(b) D1_00683CD0(c) virtu
 struct E3_00683CD0_00683CD0 { int a, b, c; };
 struct VEC_00683CD0_00683CD0 { E3_00683CD0_00683CD0 *begin; void Resize_00683c40(unsigned n, E3_00683CD0_00683CD0 *z); };
 struct C_00683CD0_00683CD0 {
-    char p[0xc]; VEC_00683CD0_00683CD0 vec;
+    char pad_u1[0xc]; VEC_00683CD0_00683CD0 vec;
     bool F(SS_00683CD0_00683CD0 *s);
 };
 #pragma code_seg(".text$00683CD0")

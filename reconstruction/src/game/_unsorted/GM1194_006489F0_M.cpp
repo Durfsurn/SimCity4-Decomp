@@ -4,7 +4,7 @@ extern Pool_006489F0 g_pool_b0cdb8_b;
 struct Blk_006489F0 { int a, b; void *free; int count; };
 extern char vt_aa97b8[], vt_aa9730[], vt_aa9714[], vt_aa96b0[], vt_aa9698[], vt_aa9694[], vt_aa9648[];
 struct D_006489F0 {
-    void *v0, *v4, *v8, *vc; char p10[0x10]; void *v20; char p24[0x14]; void *v38; int *vbt;
+    void *v0, *v4, *v8, *vc; char pad_0x10[0x10]; void *v20; char pad_0x24[0x14]; void *v38; int *vbt;
     void BaseDtor();
     D_006489F0 *Dtor(unsigned flags);
     static __forceinline void Free(void *p)

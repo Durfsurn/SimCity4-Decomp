@@ -25,9 +25,9 @@ struct WinM_0099A276 : public cIGZUnknown
 	virtual bool QueryInterface(uint32_t, void **);
 	virtual uint32_t AddRef();
 	virtual uint32_t Release();
-	char pad[0x10 - 4];
+	char pad_0x4[0x10 - 4];
 	uint32_t f10;
-	char pad2[0x10c - 0x14];
+	char pad_0x14[0x10c - 0x14];
 	cIMsgSink_0099A276 *sink;
 	bool BaseDoMessage99A276(MsgP_0099A276 *m);
 	void F999D43_0099A276();

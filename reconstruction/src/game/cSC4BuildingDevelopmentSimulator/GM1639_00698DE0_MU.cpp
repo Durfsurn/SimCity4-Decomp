@@ -20,7 +20,7 @@ struct L12Terr_00698DE0 { V16 virtual float Height(float* r, int a, unsigned cha
 struct L12Sim_00698DE0 {
     V4 V1 virtual bool CanPlace_00698DE0(char id, float x, float z); V1 V1 virtual bool Add(L12Bldg_00698DE0* b);
     V4 V1 V1 virtual bool Valid(char id);
-    char p4[0x6c - 4]; L12Terr_00698DE0* m6c;
+    char pad_0x4[0x6c - 4]; L12Terr_00698DE0* m6c;
     unsigned char Load(L12Bldg_00698DE0* b, int id);
     L12Bldg_00698DE0* Create(int id, L12V3_00698DE0* pos, int rot);
 };

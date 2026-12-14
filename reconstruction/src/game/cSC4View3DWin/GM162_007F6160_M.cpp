@@ -1,4 +1,4 @@
-struct G162X_007F6160 { char p[0x3dc]; bool f3dc; };
+struct G162X_007F6160 { char pad_u1[0x3dc]; bool f3dc; };
 struct G162C0_007F6160 { G162X_007F6160 *x; int pad[2]; void Assign_007f5f00(G162C0_007F6160 *s); };
 struct G162C1_007F6160 { int pad[3]; void Assign_007f6010(G162C1_007F6160 *s); };
 struct G162RP_007F6160 {
@@ -95,7 +95,7 @@ extern G162Sim_007F6160 *DAT_00b43c94;
 extern G162Lm_007F6160 *DAT_00b43ddc;
 void __cdecl G162Post_005f98c0(unsigned, int, int, int, int, void *);
 struct G162V_007F6160 {
-  char pad[0xf4]; G162Wn_007F6160 *wn; char pad1[0x380 - 0xf8]; G162Win_007F6160 rp;
+  char pad[0xf4]; G162Wn_007F6160 *wn; char pad_0xf8[0x380 - 0xf8]; G162Win_007F6160 rp;
   void F();
 };
 #pragma code_seg(".text$007F6160")

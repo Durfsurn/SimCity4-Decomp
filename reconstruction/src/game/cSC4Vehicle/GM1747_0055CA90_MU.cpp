@@ -6,7 +6,7 @@ struct St_G55C_0055CA90 { int a; int kind; };
 struct Veh_G55C_0055CA90 : Fill_G55C_0055CA90<0x2e4/4 - 1> {
     virtual bool A(int);
     virtual bool B(int);
-    char pad[0xb4 - 4];
+    char pad_0x4[0xb4 - 4];
     std::vector<St_G55C_0055CA90 *> st;
     bool Chk_00550090_0055CA90(int); // 0x550090
     bool F(int x);

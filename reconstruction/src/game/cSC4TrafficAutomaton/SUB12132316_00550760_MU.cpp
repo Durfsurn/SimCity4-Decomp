@@ -47,9 +47,9 @@ struct Auto684_00550760 {
     V1 virtual char HasB_00550760();
     V4 V1 V1 virtual void Project_00550760(Vec684_00550760*);
     V1 V1 virtual void Notify();
-    char pad4[0xac];
+    char pad_0xad4[0xac];
     Xb0684_00550760 xb0;
-    char padb1[0x13b];
+    char pad_0xadb1[0x13b];
     Net684_00550760* net;
     AR684_00550760 path;
     int x1f4;

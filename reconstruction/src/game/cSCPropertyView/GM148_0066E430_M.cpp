@@ -1,5 +1,5 @@
-struct G148_O_0066E430 { virtual void o0(); virtual void o1(); virtual void o2(); virtual void o3(); virtual void Err(const char*); virtual void o5(); virtual void o6(); virtual void o7(); virtual void o8(); virtual void o9(); virtual void o10(); virtual void o11(); virtual void o12(); virtual void o13(); virtual void Use(void*); };
-struct G148_Nd_0066E430 { char pad[0x38]; };
+struct G148_O_0066E430 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void Err(const char*); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void Use(void*); };
+struct G148_Nd_0066E430 { char pad_0xad[0x38]; };
 struct G148_It_0066E430 { G148_Nd_0066E430* n; };
 struct G148_Map_0066E430 {
     G148_Nd_0066E430* head;

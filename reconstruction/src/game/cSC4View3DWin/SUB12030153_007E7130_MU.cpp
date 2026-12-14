@@ -163,7 +163,7 @@ struct cSC4View3DWin_00abcbc0_VT_007E7130 {        // vtable 00abcbc0, 151 slots
 #define V64 V16 V16 V16 V16
 struct Disp13_007E7130 {
     virtual void v0_007E7130(); virtual void AddRef(); virtual void Release();
-    char pad[0x8a];
+    char pad_0xad[0x8a];
     Disp13_007E7130(int t);
 };
 struct Sub13_007E7130 { V4 V4 V1 V1 V1 virtual void m11(); };

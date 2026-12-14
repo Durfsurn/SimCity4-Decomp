@@ -202,7 +202,7 @@ struct G194_0052F7C0 {
     virtual void v192();
     virtual void v193();
     virtual void S308(int a);
-    char pad[0x2cc-4];
+    char pad_0x4[0x2cc-4];
     int f2cc;
     bool Base(int *p);
     bool M(int *p);

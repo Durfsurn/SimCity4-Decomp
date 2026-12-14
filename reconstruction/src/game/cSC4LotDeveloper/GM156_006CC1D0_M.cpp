@@ -38,7 +38,7 @@ struct G156J_006CC1D0 {
     virtual void Rem(G156E_006CC1D0 *e);
 };
 struct G156D_006CC1D0 {
-    char pad[0x30];
+    char pad_0xad[0x30];
     G156J_006CC1D0 *j;
     int pad2;
     G156H_006CC1D0 *h;

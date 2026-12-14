@@ -5,10 +5,10 @@
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
-struct KHParams { char pad[0x10]; float fwd; float back; };
+struct KHParams { char pad_0xad[0x10]; float fwd; float back; };
 struct KHTmpl { KHParams *GetParams(); };
-struct KHGroup { char pad[0xc]; KHTmpl *tmpl; char pad2[0x64 - 0x10]; KHParams *params; };
-struct KHCmd { char pad[0x28]; float speed; char pad2[0x7c - 0x2c]; float accel; float brake; };
+struct KHGroup { char pad_0xad[0xc]; KHTmpl *tmpl; char pad_0x10[0x64 - 0x10]; KHParams *params; };
+struct KHCmd { char pad_0xad[0x28]; float speed; char pad_0x2c[0x7c - 0x2c]; float accel; float brake; };
 struct KHAuto { V64 V1 V1 V1 virtual KHGroup *Group(); bool Translate(KHCmd *c, float dt); };
 struct KHTrain : KHAuto { bool Translate(KHCmd *c, float dt); };
 #pragma code_seg(".text$005570C0")

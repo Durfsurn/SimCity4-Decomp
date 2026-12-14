@@ -7,12 +7,12 @@
 #define V64 V16 V16 V16 V16
 extern "C" double __cdecl fabs(double);
 #pragma intrinsic(fabs)
-struct STE30_00737F00 { char pad[0x2c]; int id; };
+struct STE30_00737F00 { char pad_0xad[0x2c]; int id; };
 struct STE24_00737F00 { int a; int ids[8]; };
-struct STEB4_00737F00 { char pad[0x9c]; float alpha; char pad2[0xb4 - 0xa0]; };
+struct STEB4_00737F00 { char pad_0xad[0x9c]; float alpha; char pad_0xa0[0xb4 - 0xa0]; };
 struct cSTEOverlayManager_00737F00 {
     V16 V1 virtual void SetAlpha(int id, float a);
-    char pad[0x15 - 4]; bool f15; char pad2[0x98 - 0x16]; STEB4_00737F00 *ov; char pad3[0xac - 0x9c]; STE30_00737F00 *grp; char pad4[0xc0 - 0xb0]; STE24_00737F00 *sets;
+    char pad_0x4[0x15 - 4]; bool f15; char pad_0x16[0x98 - 0x16]; STEB4_00737F00 *ov; char pad_0x9c[0xac - 0x9c]; STE30_00737F00 *grp; char pad_0xb0[0xc0 - 0xb0]; STE24_00737F00 *sets;
     void RedisplayStaticOverlay_00737F00(int id);
     void SetOverlayAlpha(int id, float alpha);
 };

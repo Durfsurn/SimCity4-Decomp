@@ -1,7 +1,7 @@
 struct G165_Q_00756750 { void M(int *a, int *b); };
-struct G165_P_00756750 { char pad[0x24]; G165_Q_00756750 *q; };
+struct G165_P_00756750 { char pad_0xad[0x24]; G165_Q_00756750 *q; };
 struct G165_V_00756750 {
-    char pad[0x5c];
+    char pad_0xad[0x5c];
     int a, b;
     void F1(G165_P_00756750 *p);
     void F2(G165_P_00756750 *p);

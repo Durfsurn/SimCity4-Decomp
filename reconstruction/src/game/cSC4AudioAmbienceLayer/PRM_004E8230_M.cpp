@@ -3,9 +3,9 @@ struct G134C_004E8230 {
     virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5();
     virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10();
     virtual void S2C(bool b);
-    char pad0[8];
+    char pad_0xad0[8];
     char f0c;
-    char pad1[0x1eb];
+    char pad_0xad1[0x1eb];
     int f1f8;
     void A_004E7A90(int);
     void B_004E6A70();

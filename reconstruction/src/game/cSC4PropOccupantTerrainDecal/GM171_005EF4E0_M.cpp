@@ -3,7 +3,7 @@ struct G171_S_005EF4E0 { virtual void a0(); virtual void a1(); virtual void a2()
 void __cdecl G171_Rd1_005EF4E0(G171_S_005EF4E0 *s, void *p);
 void __cdecl G171_Rd2_005EF4E0(G171_S_005EF4E0 *s, void *p);
 struct G171_T_005EF4E0 {
-  char pad[0x5c]; int f5c; char f60[12]; float f6c; char f70[8]; float f78, f7c, f80, f84; char f88, f89, f8a;
+  char pad_0xad[0x5c]; int f5c; char f60[12]; float f6c; char f70[8]; float f78, f7c, f80, f84; char f88, f89, f8a;
   bool Base(G171_S_005EF4E0 *s);
   bool Read(G171_S_005EF4E0 *s);
 };

@@ -14,7 +14,7 @@ struct B15 { virtual void a0(); virtual void a1(); virtual void a2(); virtual in
 struct Ob15 { virtual void a0(); virtual void a1(); virtual void Release(); D16(b) virtual B15 *V19(); };
 struct Q15 { D32(q) D4(r) virtual void r4(); virtual void r5(); virtual void V38(LList *l, int a, int b, int c, int d); };
 struct T15 {
-    char pad[0x54];
+    char pad_0xad[0x54];
     Q15 *q;
     int pad2;
     int m5c;

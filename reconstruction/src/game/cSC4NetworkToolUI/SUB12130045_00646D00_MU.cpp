@@ -63,8 +63,8 @@ struct G696Ref_00646D00 {
 char __cdecl FUN_005f93f0_00646D00(unsigned, int, unsigned, unsigned, G696Ref_00646D00 **);
 char __cdecl FUN_0078db20_00646D00(int, int, int, int);
 struct G696Net_00646D00 {
-    char p0[0x14]; G696Tool_00646D00 *m14; G696Disp_00646D00 *m18; G696Scr_00646D00 *m1c; char p20[6]; char m26; char p27;
-    char m28; char p29[0x3b]; int m64; char p68[8]; float m70; G696Vec_00646D00 m74; char p80[0xb0]; G696Ref_00646D00 *m130;
+    char pad_u1[0x14]; G696Tool_00646D00 *m14; G696Disp_00646D00 *m18; G696Scr_00646D00 *m1c; char pad_0x20[6]; char m26; char p27;
+    char m28; char pad_0x29[0x3b]; int m64; char pad_0x68[8]; float m70; G696Vec_00646D00 m74; char pad_0x80[0xb0]; G696Ref_00646D00 *m130;
     void FUN_00645570_00646D00();
     char FUN_00645640_00646D00(int);
     void FUN_00646260_00646D00(G696S_00646D00 *, __int64, unsigned, float);

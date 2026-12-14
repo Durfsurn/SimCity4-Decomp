@@ -256,7 +256,7 @@ struct O67_0067CD50 {
     virtual void v5_0067CD50(); virtual void v6_0067CD50(); virtual void v7_0067CD50(); virtual void v8_0067CD50(); virtual void v9_0067CD50();
     virtual void v10_0067CD50(); virtual void v11_0067CD50(); virtual void v12_0067CD50(); virtual void Notify();
 };
-struct X67_0067CD50 { char pad[0x1c]; PH67_0067CD50 ph; char pad2[0x13]; O67_0067CD50 *o; PV67_0067CD50 v; void F(); };
+struct X67_0067CD50 { char pad_0xad[0x1c]; PH67_0067CD50 ph; char pad_0xad2[0x13]; O67_0067CD50 *o; PV67_0067CD50 v; void F(); };
 #pragma code_seg(".text$0067CD50")
 void X67_0067CD50::F()
 {

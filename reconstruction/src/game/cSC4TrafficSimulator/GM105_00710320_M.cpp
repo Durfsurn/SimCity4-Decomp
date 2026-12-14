@@ -1,8 +1,8 @@
 extern const float DAT_00a81054;
 extern const float DAT_00a81228;
-struct G105_Node_00710320 { float v; char pad[2]; unsigned char id; char pad2[13]; G105_Node_00710320* next; };
+struct G105_Node_00710320 { float v; char pad_0xad[2]; unsigned char id; char pad_0xad2[13]; G105_Node_00710320* next; };
 struct G105_Sim_00710320 {
-	char pad[0x7c];
+	char pad_0xad[0x7c];
 	G105_Node_00710320*** tab;
 	float GetCapacity(unsigned a, int b, int c);
 };

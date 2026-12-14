@@ -105,16 +105,16 @@ public:
 	int TextWidth(const uint16_t *s, uint32_t len);            // 0x00899F71
 	int Layout2(const uint16_t *s, uint32_t len, uint32_t *outLen);   // 0x00899FF4
 	uint8_t openFlag;        // +4 (byte)
-	char pad05[0x7c - 5];
+	char pad_0x5[0x7c - 5];
 	int codepage;            // +0x7c
 	uint32_t offset;         // +0x80
-	char pad84[0xec - 0x84];
-	struct T2KHolder { char pad[8]; void *obj; } *t2k;   // +0xEC
-	char padf0[0xfc - 0xf0];
+	char pad_0x84[0xec - 0x84];
+	struct T2KHolder { char pad_0xad[8]; void *obj; } *t2k;   // +0xEC
+	char pad_0xf0[0xfc - 0xf0];
 	uint32_t fc;             // +0xFC
 	LList list;              // +0x100
 	cReset r104;             // +0x104
-	char pad105[0x130 - 0x105];
+	char pad_0x105[0x130 - 0x105];
 	cReset r130;             // +0x130
 };
 

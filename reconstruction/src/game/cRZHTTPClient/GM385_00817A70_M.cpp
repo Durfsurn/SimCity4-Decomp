@@ -1,7 +1,7 @@
 struct Lk8_00817A70 { virtual void a0(); virtual void Enter(); virtual void Leave(); };
 struct Cn_00817A70 { int p0, p4, cnt; };
 struct A817_00817A70 {
-    char pad[0xa4];
+    char pad_0xad[0xa4];
     Lk8_00817A70 lk;
     int pa8;
     Cn_00817A70 *p;

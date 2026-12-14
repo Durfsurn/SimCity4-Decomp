@@ -18,7 +18,7 @@ struct Cell_4B0A00_004B0A00 { unsigned id; char p[0x50]; Cell_4B0A00_004B0A00 *n
 extern float DAT_00b217f0_004B0A00;
 struct S_4B0A00_004B0A00 {
     V4 V4 V4 V1 V1 virtual Cell_4B0A00_004B0A00 *f14(int, int);
-    char p0[0x24];
+    char pad_u1[0x24];
     std::hash_map<unsigned, LA_4B0A00_004B0A00> m;
     void FUN_004ae850_004B0A00(unsigned, Lt_4B0A00_004B0A00 *, bool);
     void FUN_004b0a00(Occ_4B0A00_004B0A00 *o);

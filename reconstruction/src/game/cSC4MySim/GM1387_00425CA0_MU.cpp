@@ -14,9 +14,9 @@ struct X_42_00425CA0 { V1 virtual void AddRef(); virtual void Release(); virtual
 extern IGetter_42_00425CA0* DAT_00b43cec_00425CA0;
 extern ILookup_42_00425CA0* DAT_00b43d08_00425CA0;
 struct C_42_00425CA0 {
-    char pad[0xc];
+    char pad_0xad[0xc];
     IObj_42_00425CA0* m0c;
-    char pad2[0x44];
+    char pad_0xad2[0x44];
     int m54;
     bool FUN_00425ca0(IObj_42_00425CA0* o, bool create, bool check);
 };

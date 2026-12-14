@@ -15,7 +15,7 @@ struct InputStream_0089F538 {
 	void *nonRamID;                 // +8
 	unsigned char byteBuf;          // +0xC
 	unsigned char cache[512];       // +0xD
-	unsigned char pad20D[3];
+	unsigned char pad_0xad20d[3];
 	unsigned long cacheRemaining;   // +0x210
 	unsigned long cacheCount;       // +0x214
 	unsigned long cachePos;         // +0x218
@@ -33,18 +33,18 @@ void *tsi_AllocCache(tsiMemObject_0089F538 *t, unsigned long size, int which);
 void tsi_DeAllocMem(tsiMemObject_0089F538 *t, void *p);
 void tsi_EmergencyShutDown(tsiMemObject_0089F538 *t);
 void tsi_DeleteMemhandler(tsiMemObject_0089F538 *t);
-struct T1Fnt_0089F538 { char pad[0x220]; long f220; };
+struct T1Fnt_0089F538 { char pad_0xad[0x220]; long f220; };
 struct sfntClass_0089F538 {
 	void *dir;                      // +0
-	char pad04[0x1c];
+	char pad_0xad04[0x1c];
 	T1Fnt_0089F538 *t1;                      // +0x20
-	char pad24[0x8c - 0x24];
+	char pad_0x24[0x8c - 0x24];
 	void *f8c;                      // +0x8c
-	char pad90[0xb0 - 0x90];
+	char pad_0x90[0xb0 - 0x90];
 	long fb0;                       // +0xb0
 	long pad_b4;
 	long fb8;                       // +0xb8
-	char padbc[0xd0 - 0xbc];
+	char pad_0xbc[0xd0 - 0xbc];
 	long numGlyphs;                 // +0xd0
 };
 struct T2KAux_0089F538 { tsiMemObject_0089F538 *mem; long a, b, c; void *f10; };
@@ -52,25 +52,25 @@ struct T2K_0089F538;
 struct T2K_0089F538 {
 	unsigned long stamp1;           // +0
 	tsiMemObject_0089F538 *mem;              // +4
-	char pad08[0x10];
+	char pad_0xad08[0x10];
 	T2KAux_0089F538 *f18;                    // +0x18
-	char pad1c[8];
+	char pad_0xad1c[8];
 	long f24, f28, f2c;
-	char pad30[0x10];
+	char pad_0xad30[0x10];
 	void (*cb)(T2K_0089F538 *, long);        // +0x40
 	long cbarg;                     // +0x44
-	char pad48[8];
+	char pad_0xad48[8];
 	void *f50;
 	void *f54;
-	char pad58[0xcc - 0x58];
+	char pad_0x58[0xcc - 0x58];
 	long fcc;
-	char padd0[0xe8 - 0xd0];
+	char pad_0xd0[0xe8 - 0xd0];
 	long fe8;
-	char padec[0x120 - 0xec];
+	char pad_0xec[0x120 - 0xec];
 	long f120;
-	char pad124[0x178 - 0x124];
+	char pad_0x124[0x178 - 0x124];
 	long f178;
-	char pad17c[4];
+	char pad_0xad17c[4];
 	sfntClass_0089F538 *font;                // +0x180
 	long f184;
 	unsigned long stamp2;           // +0x188

@@ -8,7 +8,7 @@ struct C_0076A4F0 {
     virtual void q0();
     int f4;
     V_0076A4F0 v8;
-    char pad[0x1c - 0x14];
+    char pad_0x14[0x1c - 0x14];
     AR_0076A4F0 r;
     ~C_0076A4F0() {}
     C_0076A4F0 *Dtor(unsigned char flags);

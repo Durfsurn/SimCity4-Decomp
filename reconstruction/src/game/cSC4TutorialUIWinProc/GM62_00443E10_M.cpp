@@ -17,7 +17,7 @@ struct G62G_00443E10 {
 struct G62H_00443E10 {
   virtual void v00();virtual void v01();virtual void v02();virtual void v03();virtual void v04();virtual void v05();virtual void v06();virtual void v07();virtual void v08();
   virtual G62G_00443E10 *Get();
-  char pad[0x38 - 4]; char f39b; char f39; char pad2[0x48-0x3a]; int *b, *e;
+  char pad_0x4[0x38 - 4]; char f39b; char f39; char pad_0x3a[0x48-0x3a]; int *b, *e;
   void F00443bd0();
   void Fn(int a);
 };

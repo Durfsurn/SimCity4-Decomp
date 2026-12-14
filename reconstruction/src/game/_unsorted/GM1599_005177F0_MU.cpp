@@ -2,7 +2,7 @@
 #include <hash_map>
 #include <list>
 struct G171_O_005177F0_005177F0 {
-    virtual void v00_005177F0(); virtual void v04_005177F0(); virtual void v08_005177F0(); virtual void v0c_005177F0();
+    virtual void vfn_0x0(); virtual void v04_005177F0(); virtual void v08_005177F0(); virtual void v0c_005177F0();
     virtual void v10_005177F0(); virtual void v14_005177F0(); virtual void v18_005177F0(); virtual void v1c_005177F0();
     virtual void v20_005177F0(); virtual void v24_005177F0(); virtual void v28_005177F0(); virtual void v2c_005177F0();
     virtual void v30_005177F0(); virtual void v34_005177F0(); virtual void v38_005177F0(); virtual void v3c_005177F0();
@@ -13,7 +13,7 @@ struct G171_O_005177F0_005177F0 {
 typedef std::list<G171_O_005177F0_005177F0 *> G171_L_005177F0_005177F0;
 typedef std::hash_map<unsigned long, G171_L_005177F0_005177F0> G171_M_005177F0_005177F0;
 struct G171_T_005177F0_005177F0 {
-    char pad[0x58];
+    char pad_0xad[0x58];
     G171_M_005177F0_005177F0 m;
     void ForAll();
 };

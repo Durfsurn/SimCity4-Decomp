@@ -28,7 +28,7 @@ int FUN_0068c180(void*, const char*, int, int, int, void*);
 int FUN_0058de80(void*, const char*, void*, void*, int, void*, void*);
 int FUN_0069d740(...);
 struct cCivicSim {
-    char pad0[4]; char m4[0xc]; char m10; char pad11[3]; ICivicObj* m14;
+    char pad_0xad0[4]; char m4[0xc]; char m10; char pad_0xad11[3]; ICivicObj* m14;
     bool FUN_0069dc10();
 };
 #pragma code_seg(".text$0069DC10")

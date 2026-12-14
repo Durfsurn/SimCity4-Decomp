@@ -1,9 +1,9 @@
 //@@block 0045EF50
 struct G397Vec_0045EF50_0045EF50 { float *b; float *e; float *c; };
 struct G397b_0045EF50_0045EF50 {
-    char pad0[0x1c];
+    char pad_0xad0[0x1c];
     int shift;
-    char pad1[0x38 - 0x20];
+    char pad_0x20[0x38 - 0x20];
     G397Vec_0045EF50_0045EF50 *tbl;
     double F(int x, int y, int w, int h);
 };

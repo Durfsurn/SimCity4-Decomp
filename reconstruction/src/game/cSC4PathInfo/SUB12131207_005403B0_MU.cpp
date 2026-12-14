@@ -1,6 +1,6 @@
 struct cSC4PathInfo_005403B0_005403B0
 {
-    unsigned char pad0[0x30];
+    unsigned char pad_0xad0[0x30];
     unsigned char flags;    // +0x30, bit 0: use elevation
 
     void SetUseElevationFlag(bool on);

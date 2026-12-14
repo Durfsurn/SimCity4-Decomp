@@ -89,7 +89,7 @@ struct Group_006608C0
 };
 struct Self
 {
-    char pad[0x28];
+    char pad_0xad[0x28];
     std::hash_map<unsigned, int> lookup;
     std::list<Group_006608C0 *> groups;
     std::list<int> l40;

@@ -92,7 +92,7 @@ struct G219P_00665B60 {
     virtual void v90();
     virtual void v91();
     virtual void V170();
-    char pad0[0xd8-0x4]; unsigned char f0, f1; char pad1[2]; float col[4]; float t, s; char pad2[0x114-0xf4]; int color;
+    char pad_0x4[0xd8-0x4]; unsigned char f0, f1; char pad_0xad1[2]; float col[4]; float t, s; char pad_0xf4[0x114-0xf4]; int color;
     int Comp_00664bd0(const float *c, float t, float s);
     void A_00664fa0(int a, int b, float *c, int d);
     void B_00665130(int a, int b, float *c, float *d, int e);

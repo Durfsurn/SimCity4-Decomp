@@ -63,9 +63,9 @@ struct Tree6A3_006A3A20 {
 struct cSC4DemandSimulator_6A3A20_006A3A20 {
     void *vt;
     Listener6A3_006A3A20 listener;      // +0x04
-    char p08[5];
+    char pad_0x8[5];
     bool initialized;          // +0x0d
-    char p0e[0x18 - 0xe];
+    char pad_0xe[0x18 - 0xe];
     void *buf18;               // +0x18
     std::map<unsigned long, E6A3B_006A3A20> map1c;   // +0x1c
     std::map<unsigned long, E6A3B_006A3A20> map28;   // +0x28
@@ -77,7 +77,7 @@ struct cSC4DemandSimulator_6A3A20_006A3A20 {
     I6A3_006A3A20 *p48;                 // +0x48
     I6A3_006A3A20 *p4c;                 // +0x4c
     Tree6A3_006A3A20 map50;  // +0x50
-    char p5c[0xb0 - 0x5c];
+    char pad_0x5c[0xb0 - 0x5c];
     std::vector<int> *vb0;     // +0xb0
     std::vector<int> *vb4;     // +0xb4
     bool Shutdown();

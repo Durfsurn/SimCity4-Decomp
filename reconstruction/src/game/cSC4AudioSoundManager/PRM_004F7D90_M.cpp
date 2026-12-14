@@ -10,7 +10,7 @@ struct G180_Tgt_004F7D90
 };
 struct G180_A_004F7D90
 {
-	char pad[0x5c];
+	char pad_0xad[0x5c];
 	G180_Tgt_004F7D90 *t;
 	bool F(int a, float b, float c, float d);
 };

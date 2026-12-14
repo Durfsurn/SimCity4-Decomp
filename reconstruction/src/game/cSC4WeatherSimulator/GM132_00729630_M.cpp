@@ -18,13 +18,13 @@ virtual void p13();
 virtual int V14();
 virtual int V15();
 
- char pad[0x28-4];
+ char pad_0x4[0x28-4];
  G132V_B_00729630 *b; int f2c; int f30; float f34; float f38;
- char pad1[0x60-0x3c];
+ char pad_0x3c[0x60-0x3c];
  int f60;
- char pad2[0x8c-0x64];
+ char pad_0x64[0x8c-0x64];
  char blob8c[1];
- char pad3[0x118-0x8d];
+ char pad_0x8d[0x118-0x8d];
  int f118[3]; int f124[3];
  static void Cp(int *d, int *s) { d[0] = s[0]; d[1] = s[1]; d[2] = s[2]; }
  void F00729350(int);

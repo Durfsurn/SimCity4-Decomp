@@ -60,7 +60,7 @@ struct G1700CS_004737E0_004737E0 { virtual uint32_t Release(); virtual uint32_t 
 struct G1700S_004737E0_004737E0 {
 	typedef std::list< G1700ARC_004737E0_004737E0<G1700Tgt_004737E0_004737E0> > TL_004737E0;
 	typedef std::hash_map<uint32_t, TL_004737E0 *> TM_004737E0;
-	char pad0[0x20]; G1700CS_004737E0_004737E0 lock; char pad1[0x64 - 0x28]; int depth; char pad2[0x6c - 0x68];
+	char pad_0xad0[0x20]; G1700CS_004737E0_004737E0 lock; char pad_0x28[0x64 - 0x28]; int depth; char pad_0x68[0x6c - 0x68];
 	TM_004737E0 targets;
 	void DoDelayed_0092E8B5_004737E0();
 	bool Send(G1700Msg_004737E0_004737E0 *msg);

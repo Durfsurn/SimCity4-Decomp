@@ -8,7 +8,7 @@
 struct cNetOcc_00551A50 { V16 V16 V16 V4 V1 virtual char IsBlocked(int cnt, unsigned char i, unsigned char j); };
 struct cTrafficSim_00551A50 { V16 V4 V1 virtual float *GetVolume(cNetOcc_00551A50 *o, int c, int cnt, unsigned char i, unsigned char j); V1 V1 virtual unsigned short *GetRaw(cNetOcc_00551A50 *o, int c, int cnt, unsigned char i, unsigned char j); };
 struct cEffectMgr_00551A50 { unsigned GetPopulateFlags(int a, int b); };
-struct cCfg_00551A50 { char pad[0xc]; float rate; };
+struct cCfg_00551A50 { char pad_0xad[0xc]; float rate; };
 struct cSC4TrafficAutomataManager_00551A50 {
     V64 V4 V4 virtual void GetDensities_00551A50(cNetOcc_00551A50 *o, int b, int c, int f, float *out);   // 72
     virtual int GetCount(int c);                                                           // 73

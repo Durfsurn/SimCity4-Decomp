@@ -8,14 +8,14 @@ struct G163_M_00771550 { virtual void v0(); virtual void v1(); virtual void v2()
 struct G163_SP_00771550 { G163_R_00771550 *p; G163_SP_00771550(G163_R_00771550 *o) { p = o; if (p) p->AddRef(); } G163_SP_00771550(const G163_SP_00771550 &o); };
 void __cdecl G163_Set_009AFCFE(G163_Y_00771550 *w, unsigned id, int a, int b);
 struct G163_S_00771550 {
-    char pad[0x10];
+    char pad_0xad[0x10];
     G163_Q_00771550 *q;
-    char pad1[4];
+    char pad_0xad1[4];
     G163_R_00771550 *sp18;
     G163_M_00771550 *arr[1];
-    char pad2[0x48 - 0x20];
+    char pad_0x20[0x48 - 0x20];
     int idx;
-    char pad3[0x50 - 0x4c];
+    char pad_0x4c[0x50 - 0x4c];
     int f50;
     int f54;
     void A_0076F260(G163_SP_00771550 sp);

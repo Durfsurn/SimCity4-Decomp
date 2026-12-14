@@ -17,7 +17,7 @@ struct G153Srv_006B8BC0 {
 };
 void *__cdecl GlobalHeapAlloc_009133da(int n);
 struct G153_006B8BC0 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     G153Srv_006B8BC0 *srv;
     void RecordHistoryData(int a, int b);
 };

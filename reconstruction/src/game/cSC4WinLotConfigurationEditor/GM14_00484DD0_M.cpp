@@ -92,7 +92,7 @@ struct G14Ed {
   virtual void p90(){}
   virtual void p91(){}
   virtual void Upd(){}
-  char pad[0x12c-4]; char dirty;
+  char pad_0x4[0x12c-4]; char dirty;
   void A(); void B();
   void Mirror(char* o,int b,int c); };
 #pragma code_seg(".text$00484DD0")

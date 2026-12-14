@@ -1,4 +1,4 @@
-struct G110X_006C5460 { char pad[0x20]; int f20; char pad2[4]; int *b; int *e; };
+struct G110X_006C5460 { char pad_0xad[0x20]; int f20; char pad_0xad2[4]; int *b; int *e; };
 struct G110B_006C5460 {
     virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3();
     virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7();
@@ -27,7 +27,7 @@ struct G110_006C5460 {
     virtual void v48(); virtual void v49(); virtual void v50(); virtual void v51();
     virtual void v52(); virtual void v53(); virtual void v54();
     virtual bool SDC(int a, int f, int c, int d, int e);
-    char pad[0xd8 - 4];
+    char pad_0x4[0xd8 - 4];
     int fd8;
     bool M(int a, G110B_006C5460 *b, int c, int d, int e);
 };

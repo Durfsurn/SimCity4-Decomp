@@ -33,17 +33,17 @@ struct HT82_0082A610 {
     void InsU2(Res82_0082A610 *r, Pair82_0082A610 *v) { Resize(n + 1); Insert(r, v); }
 };
 struct C82_0082A610 {
-    char pad0[0x10];
+    char pad_0xad0[0x10];
     int m10;
-    char pad14[0xc];
+    char pad_0xad14[0xc];
     HT82_0082A610 ht;
     int m34;
     int m38;
-    char pad3c[0x43c - 0x3c];
+    char pad_0x3c[0x43c - 0x3c];
     IH82_0082A610* m43c;
     IObj82_0082A610* m440;
     char m444;
-    char pad445[3];
+    char pad_0xad445[3];
     int m448;
     int m44c;
     void Setup_0082A610();

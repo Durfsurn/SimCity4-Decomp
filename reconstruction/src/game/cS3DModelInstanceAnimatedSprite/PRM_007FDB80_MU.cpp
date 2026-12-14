@@ -28,18 +28,18 @@ struct cS3DModelInstanceAnimated_VT_007FDB80 {        // interface, 18 slots (Op
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
 
-struct Seq79_007FDB80 { char pad[0xc]; unsigned short w0c; bool Check(); };
+struct Seq79_007FDB80 { char pad_0xad[0xc]; unsigned short w0c; bool Check(); };
 struct Cnt79_007FDB80 { V1 V1 V1 virtual unsigned short* S3(); };
 struct Anim79_007FDB80 {
     V4 V4 V1 V1
     virtual void SetFrame_007FDB80(int);
-    char pad0[0x30 - 4];
+    char pad_0x4[0x30 - 4];
     Cnt79_007FDB80* m30;
-    char pad1[0x9c - 0x34];
+    char pad_0x34[0x9c - 0x34];
     unsigned short mFrame;
-    char pad2[0xa4 - 0x9e];
+    char pad_0x9e[0xa4 - 0x9e];
     Seq79_007FDB80* mSeq;
-    char pad3[0xc0 - 0xa8];
+    char pad_0xa8[0xc0 - 0xa8];
     int mC0;
     char mMode;
     signed char mDir;

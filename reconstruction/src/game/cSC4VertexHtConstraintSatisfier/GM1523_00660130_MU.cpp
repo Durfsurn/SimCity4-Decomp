@@ -289,7 +289,7 @@ extern undefined PTR_PTR_00aa1f38_00660130;
 
 struct LC660_00660130;
 struct Own660_00660130 {
-    char pad[0x14];
+    char pad_0xad[0x14];
     std::hash_map<unsigned long, unsigned long> m14;
     std::hash_map<unsigned long, LC660_00660130 *> m28;
     void F(unsigned long key, unsigned long val);

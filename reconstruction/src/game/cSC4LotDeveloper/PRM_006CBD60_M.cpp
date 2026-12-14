@@ -5,7 +5,7 @@ struct DIt_6cbd {
     __forceinline void operator++() { ++cur; if (cur == last) { ++node; first = *node; last = first + 32; cur = first; } }
 };
 struct LD_6cbd {
-    char pad[0x64]; DIt_6cbd start; DIt_6cbd finish; char p84[8]; DIt_6cbd it; int mode; unsigned int ma0; unsigned int ma4;
+    char pad_0xad[0x64]; DIt_6cbd start; DIt_6cbd finish; char pad_0x84[8]; DIt_6cbd it; int mode; unsigned int ma0; unsigned int ma4;
     __forceinline DIt_6cbd end() { return finish; }
     void Light(void*, bool);
     void Tick(unsigned int dt);

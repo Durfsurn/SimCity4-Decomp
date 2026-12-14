@@ -4,9 +4,9 @@ struct G125D_007356D0 {
     void Frame(const G125R_007356D0 *, int);
 };
 struct G125O_007356D0 {
-    char pad[0x15];
+    char pad_0xad[0x15];
     char fill;
-    char pad2[0x8c - 0x16];
+    char pad_0x16[0x8c - 0x16];
     G125D_007356D0 *d;
     void F(int c, const G125R_007356D0 *r);
 };

@@ -2,7 +2,7 @@ struct G186O_007C5AC0 { virtual void v0(); virtual void v1(); virtual void Rel()
 struct G186Nd_007C5AC0 { G186Nd_007C5AC0 *next; G186Nd_007C5AC0 *prev; G186O_007C5AC0 *obj; };
 void FUN_0090cf63(void*);
 struct G186R_007C5AC0 {
-    char pad[0x65]; char f65; char pad2[0x188 - 0x66];
+    char pad_0xad[0x65]; char f65; char pad_0x66[0x188 - 0x66];
     G186Nd_007C5AC0 *l188, *l18c, *l190, *l194; G186O_007C5AC0 *o198;
     bool Remove(G186O_007C5AC0 *o);
 };

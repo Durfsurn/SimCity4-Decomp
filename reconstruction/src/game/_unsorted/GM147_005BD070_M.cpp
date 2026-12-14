@@ -13,17 +13,17 @@ struct G147C_005BD070 {
 	virtual void s25();
 	virtual void F68(int a);
 };
-struct G147D_005BD070 { char pad[0xc]; unsigned flags; };
+struct G147D_005BD070 { char pad_0xad[0xc]; unsigned flags; };
 extern G147B_005BD070 *DAT_00b43d5c;
 extern G147C_005BD070 *DAT_00b43dbc;
 struct G147T_005BD070 {
 	int p0, p1, p2;
 	G147D_005BD070 *d;
-	char pad[0x25 - 0x10];
+	char pad_0x10[0x25 - 0x10];
 	char started;
-	char pad2[2];
+	char pad_0xad2[2];
 	int f28, f2c;
-	char pad3[0x40 - 0x30];
+	char pad_0x30[0x40 - 0x30];
 	char f40;
 	void Start(int unused);
 };

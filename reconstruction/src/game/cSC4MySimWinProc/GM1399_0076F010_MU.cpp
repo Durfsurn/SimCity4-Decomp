@@ -7,13 +7,13 @@ struct Tree7_0076F010 { Nd7_0076F010 *head; unsigned count; void Erase(Nd7_0076F
 struct Vec7_0076F010 { int *b; void Clr(); };
 struct Base7_0076F010 { void D(); };
 struct C7_0076F010 {
-    char pad0[0x10];
+    char pad_0xad0[0x10];
     Ref7_0076F010 *r10, *r14, *r18;
     RP7_0076F010 arr[5];
     int pad1[2];
     Vec7_0076F010 v38;
     Tree7_0076F010 t;
-    char pad2[0x78 - 0x44];
+    char pad_0x44[0x78 - 0x44];
     Ref7_0076F010 *r78;
     void F();
 };

@@ -1,5 +1,5 @@
 struct G257_R_0055AC20 { virtual void v0(); virtual void v1(); virtual void Release(); };
-struct G257_E_0055AC20 { G257_R_0055AC20 *p; char pad[4]; };
+struct G257_E_0055AC20 { G257_R_0055AC20 *p; char pad_0xad[4]; };
 void __cdecl FUN_0090cf63(void *p);
 struct G257_It_0055AC20 { G257_E_0055AC20 *cur, *first, *last; G257_E_0055AC20 **node; };
 struct G257_D_0055AC20 {

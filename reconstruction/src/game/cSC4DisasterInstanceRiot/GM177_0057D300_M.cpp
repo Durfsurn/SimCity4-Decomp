@@ -70,7 +70,7 @@ struct G177_Glob_0057D300 {
     virtual void v39();
     virtual G177_Grid_0057D300 *GetGrid();
 };
-struct G177_R_0057D300 { char pad[0x24]; G177_Sink_0057D300 *sink; void Mark(int unused, unsigned cx, unsigned cy); };
+struct G177_R_0057D300 { char pad_0xad[0x24]; G177_Sink_0057D300 *sink; void Mark(int unused, unsigned cx, unsigned cy); };
 extern G177_Glob_0057D300 *DAT_00b43cec;
 #pragma code_seg(".text$0057D300")
 void G177_R_0057D300::Mark(int unused, unsigned cx, unsigned cy)

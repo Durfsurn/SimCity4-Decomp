@@ -5,7 +5,7 @@
 #define D16(n) D8(n##x) D8(n##y)
 #define D32(n) D16(n##x) D16(n##y)
 struct Obj_005FE7F0 { D32(a) D32(b) D32(c) D8(d) D4(e) virtual void X(int, int); };
-struct Sub_005FE7F0 { virtual void f(); char pad[16]; void Ctor(); };
+struct Sub_005FE7F0 { virtual void f(); char pad_0xad[16]; void Ctor(); };
 struct Node_005FE7F0 { virtual void v0(); Sub_005FE7F0 s; int val; virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual Obj_005FE7F0 *Get(); };
 struct Blk_005FE7F0 { int a, b; Node_005FE7F0 *freelist; int count; };
 struct Pool_005FE7F0 { int a; Blk_005FE7F0 *blk; Node_005FE7F0 *Alloc(); };

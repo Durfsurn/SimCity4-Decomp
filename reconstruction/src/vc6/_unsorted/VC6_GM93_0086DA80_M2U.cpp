@@ -1,5 +1,5 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
-struct G93Bk_0086DA80_0086DA80 { char p[6]; unsigned short n; };
+struct G93Bk_0086DA80_0086DA80 { char pad_u1[6]; unsigned short n; };
 struct G93Slot_0086DA80_0086DA80 { G93Bk_0086DA80_0086DA80 *b; int x; };
 extern char DAT_00b50a78_0086DA80;
 extern G93Slot_0086DA80_0086DA80 *DAT_00b50ae8_0086DA80;

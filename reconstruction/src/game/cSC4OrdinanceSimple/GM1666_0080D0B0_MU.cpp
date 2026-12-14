@@ -42,7 +42,7 @@ struct OrdSub_0080D0B0 {
   Holder_0080D0B0 h;
   Emb18_0080D0B0 e18;
   int p1c[2];
-  bool b24; char p25[3];
+  bool b24; char pad_0x25[3];
   int m28[3];
   uint m34;
   RZStr_0080D0B0 s38;

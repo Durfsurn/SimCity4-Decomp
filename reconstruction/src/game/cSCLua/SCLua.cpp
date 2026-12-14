@@ -102,7 +102,7 @@ public:
 // the secondary interface at +0x1C (this points there)
 struct cSCLuaSub
 {
-	char pad[0x2c];
+	char pad_0xad[0x2c];
 	bool open;
 	cRZAutoRefCount<cIGZUnknown> a;
 	cRZAutoRefCount<cIGZUnknown> b;

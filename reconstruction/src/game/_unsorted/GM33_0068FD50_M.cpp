@@ -1,5 +1,5 @@
 extern const float DAT_00a81054;
-struct G33I { char pad[0x70]; float f[1]; float Get(int i); };
+struct G33I { char pad_0xad[0x70]; float f[1]; float Get(int i); };
 #pragma code_seg(".text$0068FD50")
 float G33I::Get(int i)
 {

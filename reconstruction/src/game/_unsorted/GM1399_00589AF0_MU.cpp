@@ -89,7 +89,7 @@ struct Blk_589AF0_00589AF0
 {
     unsigned char serial;
     unsigned char b1;
-    unsigned char pad[2];
+    unsigned char pad_0xad[2];
     int d[13];
     __forceinline Blk_589AF0_00589AF0 &operator=(const Blk_589AF0_00589AF0 &o)
     {

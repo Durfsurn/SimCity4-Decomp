@@ -1,9 +1,9 @@
 struct G42Nd { int a, b, c, d; };
 struct G42Slot { G42Nd *n; int cnt; int z; void Clr(int x); };
 struct G42W {
-    char pad[0x114];
+    char pad_0xad[0x114];
     G42Slot slot[11];
-    char pad2[0x1b0 - 0x114 - 11*12];
+    char pad_0xad2[0x1b0 - 0x114 - 11*12];
     G42Nd *cur[11];
     bool F(int i);
 };

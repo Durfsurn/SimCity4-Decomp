@@ -1,6 +1,6 @@
 struct G177_R_0079BBE0 { int a, b, c, d; };
 struct G177_W_0079BBE0 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     G177_R_0079BBE0 r;
     G177_R_0079BBE0 Get();
 };

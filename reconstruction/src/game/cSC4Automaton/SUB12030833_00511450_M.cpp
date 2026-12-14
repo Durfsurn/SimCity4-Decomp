@@ -217,8 +217,8 @@ extern Rnd1412 DAT_00b21d78;
 struct Auto1412;
 struct Coll1412 { bool AddToCollisionSystem(void*); };
 struct Lsn1412 { virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4(); virtual void s5(); virtual void s6(); virtual void s7(); virtual void s8(); virtual void s9(); virtual void s10(); virtual void s11(); virtual void s12(); virtual void s13(); virtual void s14(); virtual void s15(); virtual void s16(); virtual void s17(); virtual void s18(); virtual void s19(); virtual void s20(); virtual void s21(); virtual void s22(); virtual void s23(); virtual void s24(); virtual void s25(); virtual void s26(); virtual void s27(); virtual void s28(); virtual bool OnEnter(Auto1412* a, int st); };
-struct AutoObj1412 { char pad[0x40]; V3_1412 v40; float pad4c[3]; V3_1412 v58; char pad64[0x18]; float scale; };
-struct Flags1412 { char pad[0x44]; bool b44, b45, b46, b47, b48, b49; };
+struct AutoObj1412 { char pad_0xad[0x40]; V3_1412 v40; float pad4c[3]; V3_1412 v58; char pad_0xad64[0x18]; float scale; };
+struct Flags1412 { char pad_0xad[0x44]; bool b44, b45, b46, b47, b48, b49; };
 struct State1412 {
     int pad0; int id; Lsn1412* lsn; int padc[3]; int v18; int v1c; int v20; Flags1412* flags;
     int v28; int v2c; int v30; int v34; V3_1412 pos38; V3_1412 v44; V3_1412 v50; int v5c; int v60;

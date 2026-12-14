@@ -27,7 +27,7 @@ struct PF876 {
 };
 struct AppSub876 { V16 V4 V4 V4 V1 V1 V1 virtual void GetPrefPath(RZS876*); };
 struct App876 {
-    char p[0xc]; AppSub876 sub; char p2[0x3b0 - 0x10]; Prefs876* prefs; char p3[0x668 - 0x3b4]; bool dirty;
+    char p[0xc]; AppSub876 sub; char pad_0x10[0x3b0 - 0x10]; Prefs876* prefs; char pad_0x3b4[0x668 - 0x3b4]; bool dirty;
     void ReadPreferences();
 };
 #pragma code_seg(".text$0044BC50")

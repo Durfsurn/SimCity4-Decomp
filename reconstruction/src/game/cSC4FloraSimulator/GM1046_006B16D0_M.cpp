@@ -1,5 +1,5 @@
 //@@block 006B16D0
-struct C3Sim { char p[0xa8]; float a8; float ac; float b0; float b4; void Step(int); void DoDailySimulation(); };
+struct C3Sim { char pad_u1[0xa8]; float a8; float ac; float b0; float b4; void Step(int); void DoDailySimulation(); };
 #pragma code_seg(".text$006B16D0")
 void C3Sim::DoDailySimulation()
 {

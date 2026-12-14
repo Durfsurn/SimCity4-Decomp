@@ -34,7 +34,7 @@ struct C6_004F6140 : IA6_004F6140, IB6_004F6140, IC6_004F6140 {
     List6_004F6140 m58;
     List6_004F6140 m5c;
     G6_004F6140 m60, m64, m68, m6c, m70, m74;
-    char pad78[8];
+    char pad_0xad78[8];
     struct K6_004F6140 { unsigned id; bool b; K6_004F6140() { b = false; id = 0x49e50ba1; } } m80;
     int m88_004F6140;
     int m8c_004F6140;

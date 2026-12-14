@@ -3,7 +3,7 @@ struct K11A { virtual void a(); };
 struct K11B { virtual void b(); };
 struct K11Rect { int a, b, c, d; };
 struct K11Terr : K11A, K11B {
-  char p[0x30]; int m38;
+  char pad_u1[0x30]; int m38;
   void ComputeSpansForRectangle(const K11Rect&, int*, int*, int&, int&);
   bool CountSpans(const K11Rect& r, bool (K11Terr::*fn)(int), float frac);
 };

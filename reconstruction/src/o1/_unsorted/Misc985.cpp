@@ -3,7 +3,7 @@ class cMade
 {
 public:
 	cMade();   // 0x00985148
-	char pad[0x30];
+	char pad_0xad[0x30];
 };
 
 #pragma code_seg(".text$009851C7")

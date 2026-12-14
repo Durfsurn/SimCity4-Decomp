@@ -4,10 +4,10 @@ namespace nSGLDX7 {
 class cGDriver {
 public:
 	void MoveWindowRect(int x, int y);
-	char pad[0x1a4];
+	char pad_0xad[0x1a4];
 	int width, height;
 	tagRECT_00886E90 rc;
-	char p1bc[0x25e - 0x1bc];
+	char pad_0x1bc[0x25e - 0x1bc];
 	bool windowed;
 };
 #pragma code_seg(".text$00886E90")

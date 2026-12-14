@@ -15,14 +15,14 @@ struct C_4BA_004BA940 : Fill_4BA_004BA940<6> { virtual void V9(void *p) = 0; };
 struct B_4BA_004BA940 : U_4BA_004BA940 { virtual C_4BA_004BA940 *V3() = 0; virtual void f4_004BA940() = 0; virtual void f5_004BA940() = 0; virtual void f6_004BA940() = 0; virtual void f7() = 0; virtual void f8_004BA940() = 0; virtual void f9_004BA940() = 0; virtual void f10() = 0; virtual void V11(int v) = 0; };
 struct G_4BA_004BA940 : Fill_4BA_004BA940<15> { virtual B_4BA_004BA940 *V18() = 0; virtual void V19(int v) = 0; };
 extern G_4BA_004BA940 *g_b43d04_004BA940;   // 0xB43D04
-struct Base1_4BA_004BA940 { virtual void b0_004BA940(); char pad[0x1c - 4]; S1c_4BA_004BA940 *m1c; char pad2[0x28 - 0x20]; };
+struct Base1_4BA_004BA940 { virtual void b0_004BA940(); char pad_0x4[0x1c - 4]; S1c_4BA_004BA940 *m1c; char pad_0x20[0x28 - 0x20]; };
 struct Base2_4BA_004BA940 { virtual bool DoMessage(Msg_4BA_004BA940 *m) = 0; };
 struct T_4BA_004BA940 : Base1_4BA_004BA940, Base2_4BA_004BA940 {
-    char pad3[0x5c - 0x2c];
+    char pad_0x2c[0x5c - 0x2c];
     M34_4BA_004BA940 *m5c;
-    char pad4[0x74 - 0x60];
+    char pad_0x60[0x74 - 0x60];
     bool m74;
-    char pad5[0x7c - 0x75];
+    char pad_0x75[0x7c - 0x75];
     char m7c[0xc];
     int m88;
     void FUN_004ba8b0_004BA940();

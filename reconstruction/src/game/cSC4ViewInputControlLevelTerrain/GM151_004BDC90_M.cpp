@@ -3,7 +3,7 @@ struct G151_Obj_004BDC90 { virtual void v0(); virtual void AddRef(); virtual voi
 extern G151_Obj_004BDC90 *DAT_00b43cf4;
 void __cdecl FUN_005fb1d0_004BDC90();
 struct G151_004BDC90 {
-    int vptr; char flag; char pad[0x23]; G151_Obj_004BDC90 *a; G151_Obj2_004BDC90 *b; char pad2[0x24]; float f;
+    int vptr; char flag; char pad_0xad[0x23]; G151_Obj_004BDC90 *a; G151_Obj2_004BDC90 *b; char pad_0xad2[0x24]; float f;
     bool Init();
 };
 #pragma code_seg(".text$004BDC90")

@@ -1,6 +1,6 @@
 struct N49E490_0049E490 { N49E490_0049E490 *n; };
 struct Row49E490_0049E490 { N49E490_0049E490 **c; int a; int b; };
-struct W49E490_0049E490 { char pad[0x38]; Row49E490_0049E490 *rows; bool F(int, int); };
+struct W49E490_0049E490 { char pad_0xad[0x38]; Row49E490_0049E490 *rows; bool F(int, int); };
 #pragma code_seg(".text$0049E490")
 bool W49E490_0049E490::F(int x, int y) {
     if (x >= 0 && x < 0xc0 && y >= 0 && y < 0xc0) {

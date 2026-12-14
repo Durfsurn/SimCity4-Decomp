@@ -6,7 +6,7 @@ struct A83_0064A0F0 {
 };
 struct B83_0064A0F0 { virtual void b0(); int y; };
 struct C83_0064A0F0 : A83_0064A0F0, B83_0064A0F0 {
-    char pad[0x101]; bool f;
+    char pad_0xad[0x101]; bool f;
     void M(B83_0064A0F0 *p);
 };
 #pragma code_seg(".text$0064A0F0")

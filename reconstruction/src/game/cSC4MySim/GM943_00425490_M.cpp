@@ -125,7 +125,7 @@ struct St {
     virtual void S15(void *p);
 };
 struct Sec { V4 virtual void Read(St *s); };
-struct Disp { char pad[0xc]; Sec sec; void Shutdown_00434670(); };
+struct Disp { char pad_0xad[0xc]; Sec sec; void Shutdown_00434670(); };
 char ReadGZ_005d9730(St *s, uint id, void *slot, int x);
 void Rd_005da070(St *s, void *p);
 void Rd_005d9fa0(St *s, void *p);

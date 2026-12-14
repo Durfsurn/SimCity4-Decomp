@@ -7,7 +7,7 @@
 #define V64 V16 V16 V16 V16
 struct W76 { V64 V4 V4 virtual bool Ok(); V16 V1 V1 V1 virtual void Upd(); };
 struct T76 {
-    void* vt; W76 w; char pad[0xdc - 8]; int mdc; char pad2[0xc]; unsigned mec;
+    void* vt; W76 w; char pad_0x8[0xdc - 8]; int mdc; char pad_0xad2[0xc]; unsigned mec;
     float mf0; float mf4; float mf8; unsigned mfc;
     void F();
 };

@@ -4,10 +4,10 @@ struct G213O_005EFD20;
 void __cdecl G213Free_005E5620(G213O_005EFD20 *);
 struct G213_005EFD20 {
 	virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual bool V5();
-	char pad[0x8c - 4];
+	char pad_0x4[0x8c - 4];
 	G213E_005EFD20 **start;
 	G213E_005EFD20 **finish;
-	char pad2[0xb0 - 0x94];
+	char pad_0x94[0xb0 - 0x94];
 	G213O_005EFD20 *obj;
 	void Base();
 	bool F();

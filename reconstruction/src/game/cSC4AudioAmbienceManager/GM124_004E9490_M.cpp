@@ -7,7 +7,7 @@ struct G124C_004E9490 {
 };
 struct G124N_004E9490 { G124N_004E9490 *next; G124N_004E9490 *prev; G124C_004E9490 *val; };
 struct G124_004E9490 {
-    char pad[0x2c]; G124N_004E9490 *head;
+    char pad_0xad[0x2c]; G124N_004E9490 *head;
     void Run(G124P_004E9490 *p);
 };
 #pragma code_seg(".text$004E9490")

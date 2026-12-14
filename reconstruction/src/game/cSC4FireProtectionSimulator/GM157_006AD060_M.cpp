@@ -28,7 +28,7 @@ struct G157R_006AD060 {
     virtual void r40(); virtual void r41(); virtual void r42(); virtual void r43(); virtual void r44(); virtual void r45(); virtual void r46(); virtual void r47(); virtual void r48(); virtual void r49();
     virtual G157P_006AD060 *R50(); };
 struct G157B_006AD060 {
-    char pad[0x6c]; G157R_006AD060 *r; G157L_006AD060 *l; char pad2[0xa4-0x74]; bool f_a4; char pad3[3]; unsigned fa8;
+    char pad_0xad[0x6c]; G157R_006AD060 *r; G157L_006AD060 *l; char pad_0x74[0xa4-0x74]; bool f_a4; char pad_0xad3[3]; unsigned fa8;
     bool Strike(int a);
 };
 #pragma code_seg(".text$006AD060")

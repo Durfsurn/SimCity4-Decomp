@@ -5,7 +5,7 @@ struct G108H_007E7220 {
     virtual bool QI(unsigned id, void **out);
 };
 struct G108C_007E7220 {
-    char pad[0x3d0];
+    char pad_0xad[0x3d0];
     G108H_007E7220 *h;
     void SetCostIndicatorAlpha(int alpha);
 };

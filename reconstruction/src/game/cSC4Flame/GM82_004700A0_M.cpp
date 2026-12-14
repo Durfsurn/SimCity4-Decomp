@@ -10,7 +10,7 @@ bool __cdecl G82B_005DA550(G82S_004700A0 *s, void *p);
 bool __cdecl G82C_005DA930(G82S_004700A0 *s, void *p);
 bool __cdecl G82D_005DA710(G82S_004700A0 *s, void *p);
 struct G82_004700A0 {
-    char pad[2]; char f2[2]; char f4[4]; char f8[0xc]; char f14[4];
+    char pad_0xad[2]; char f2[2]; char f4[4]; char f8[0xc]; char f14[4];
     bool Read(G82S_004700A0 *s);
 };
 #pragma code_seg(".text$004700A0")

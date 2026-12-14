@@ -1,4 +1,4 @@
-struct G230P_I_00513FF0 { virtual void v0(); virtual void AddRef(); virtual void Release(); };
+struct G230P_I_00513FF0 { virtual void vfn_0x0(); virtual void AddRef(); virtual void Release(); };
 struct G230P_R_00513FF0 {
     G230P_I_00513FF0* p;
     G230P_R_00513FF0& operator=(const G230P_R_00513FF0& r) {

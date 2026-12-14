@@ -9,8 +9,8 @@ extern "C" __declspec(dllimport) int __stdcall SetEvent(void*);
 struct CS5C { V1 virtual void Lock(); virtual void Unlock(); };
 struct Tm5C { int d[6]; Tm5C(int); ~Tm5C(); void Start(); unsigned GetElapsedTime(); };
 void FUN_009205a0(unsigned);
-struct S5C { char m0; char p1[0xb]; char mc; char pd[3]; CS5C cs; char p14[8]; void* m1c; };
-struct T5C { char pad[0x28]; S5C* m28; bool F(); };
+struct S5C { char m0; char pad_u1[0xb]; char mc; char pad_u2[3]; CS5C cs; char pad_0x14[8]; void* m1c; };
+struct T5C { char pad_0xad[0x28]; S5C* m28; bool F(); };
 #pragma code_seg(".text$005C0D20")
 bool T5C::F()
 {

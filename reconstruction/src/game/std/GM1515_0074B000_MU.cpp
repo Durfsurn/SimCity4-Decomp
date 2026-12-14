@@ -218,7 +218,7 @@ struct V5_0074B000 { virtual int s0_0074B000(int,int,int,int,int); virtual int s
 #include <map>
 enum DT_74B_0074B000 { kDT74BMax = 0x7fffffff };
 struct Grid_74B_0074B000 {
-    char pad[0x28]; int base28; int w2c; char pad2[8]; int w38;
+    char pad_0xad[0x28]; int base28; int w2c; char pad_0xad2[8]; int w38;
     void Mark(unsigned int dir, int x0, int z0, int x1, int z1, float val, std::map<DT_74B_0074B000, float> *m);
 };
 #pragma code_seg(".text$0074B000")

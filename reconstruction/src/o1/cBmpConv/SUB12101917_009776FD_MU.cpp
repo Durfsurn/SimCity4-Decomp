@@ -106,7 +106,7 @@ struct sBmpInfo_009776FD
 	uint32_t unk0;
 	int width;
 	int height;
-	char pad0[2];
+	char pad_0xad0[2];
 	uint16_t bitCount;   // +0xE
 	char pad[0x28 - 0x10];
 	uint8_t palette[256][4];   // +0x28 (b,g,r,x)
@@ -131,9 +131,9 @@ public:
 	bool LoadBmpStream_009776FD(struct cStreamR_009776FD *s, uint32_t unused);
 	bool Pal8To8_009776FD(const sBmpInfo_009776FD *info, const uint8_t *src);    // 0x0097768C
 	bool Pal4To16_009776FD(const sBmpInfo_009776FD *info, const uint8_t *src);   // 0x0097739E
-	char pad1[0x24 - 0x20];
+	char pad_0x20[0x24 - 0x20];
 	int ditherMode;                // +0x24
-	char pad2[0x2c - 0x28];
+	char pad_0x28[0x2c - 0x28];
 	uint32_t *errBegin;            // +0x2c (a vector<uint32_t>; resize is out of line)
 	uint32_t *errEnd;
 	uint32_t *errCap;

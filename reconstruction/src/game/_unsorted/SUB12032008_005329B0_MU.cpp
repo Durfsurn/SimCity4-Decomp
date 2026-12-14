@@ -10,7 +10,7 @@ typedef unsigned int u32_005329B0;
 struct V3_9B0_005329B0 { float x, y, z; V3_9B0_005329B0& operator=(const V3_9B0_005329B0& o) { x = o.x; y = o.y; z = o.z; return *this; } };
 struct IUnk9B0_005329B0 { virtual int QI_005329B0(u32_005329B0, void**); virtual int AddRef(); virtual int Release(); };
 struct IOcc9B0_005329B0 { V4 V4 V1 virtual bool HasFlag(u32_005329B0); };
-struct ONode9B0_005329B0 { IOcc9B0_005329B0* occ; char pad[0x50]; ONode9B0_005329B0* next; };
+struct ONode9B0_005329B0 { IOcc9B0_005329B0* occ; char pad_0xad[0x50]; ONode9B0_005329B0* next; };
 struct IGrid9B0_005329B0 { V4 V4 V4 V1 V1 virtual ONode9B0_005329B0* GetAt(u32_005329B0, u32_005329B0); };
 extern IGrid9B0_005329B0* g_grid9B0_005329B0;
 struct Cell9B0_005329B0 { unsigned char x, z, k; };
@@ -21,9 +21,9 @@ struct Veh9B0_005329B0 {
   virtual bool B(u32_005329B0);
   V1
   virtual void C(float, int);
-  char p0[0x228];
+  char pad_u1[0x228];
   std::deque<Cell9B0_005329B0> route;
-  char p2[0x64];
+  char pad_u2[0x64];
   V3_9B0_005329B0 pos;
   IUnk9B0_005329B0* obj;
   void BaseSet_005329B0(V3_9B0_005329B0*, IUnk9B0_005329B0*);

@@ -278,7 +278,7 @@ extern undefined PTR_PTR_00a81174;
 
 
 struct L6b9d20 { void Dtor(); };
-struct V6b9d20 { virtual void F0(); virtual void F4(); virtual void F8(); virtual void Fc(); virtual void F10(); };
+struct V6b9d20 { virtual void vfn_0x0(); virtual void F4(); virtual void F8(); virtual void Fc(); virtual void F10(); };
 #pragma code_seg(".text$006B9D20")
 int __fastcall FUN_006b9d20(int *arg1)
 {

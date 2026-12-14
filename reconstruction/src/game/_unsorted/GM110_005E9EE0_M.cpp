@@ -12,7 +12,7 @@ struct G110I_005E9EE0 {
 };
 extern G110I_005E9EE0 *DAT_00b43d0c;
 struct G110_005E9EE0 {
-    char pad[0xc];
+    char pad_0xad[0xc];
     char f0c[0xc];
     char f18[4];
     bool M(int a, int b);

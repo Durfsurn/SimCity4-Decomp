@@ -19,17 +19,17 @@ struct Ref134 { IQI *p; ~Ref134() { if (p) p->Release(); } };
 struct Buf134 { void *p; ~Buf134() { if (p) RZSTLFree(p); } };
 
 // the system-service base (0x1C bytes, destructor 0x0091DD53)
-struct SysSvc134 { uint32_t vpA, vpB; char pad[0x1c - 8]; ~SysSvc134(); };
+struct SysSvc134 { uint32_t vpA, vpB; char pad_0x8[0x1c - 8]; ~SysSvc134(); };
 struct Two134 { uint32_t vp0, vp4; };
 struct One134 { uint32_t vp0; };
 
 // 0x00993A56: window with seven released members
 struct WinA134 : Two134, SysSvc134
 {
-	char pad24[0x34 - 0x24];
-	Ref134 r34; char pad38[0x44 - 0x38];
-	Ref134 r44, r48; char pad4c[0x54 - 0x4c];
-	Ref134 r54, r58; char pad5c[0x60 - 0x5c];
+	char pad_0x24[0x34 - 0x24];
+	Ref134 r34; char pad_0x38[0x44 - 0x38];
+	Ref134 r44, r48; char pad_0x4c[0x54 - 0x4c];
+	Ref134 r54, r58; char pad_0x5c[0x60 - 0x5c];
 	Ref134 r60, r64;
 	~WinA134();
 };
@@ -43,7 +43,7 @@ WinA134::~WinA134()
 }
 
 // 0x00995043
-struct BaseB134 { uint32_t vp8; char pad[0xe0 - 12]; uint32_t vpe0; char pade4[0x2bc - 0xe4]; ~BaseB134(); };
+struct BaseB134 { uint32_t vp8; char pad_0xc[0xe0 - 12]; uint32_t vpe0; char pad_0xe4[0x2bc - 0xe4]; ~BaseB134(); };
 struct WinB134 : Two134, BaseB134
 {
 	Ref134 r2bc, r2c0;
@@ -65,7 +65,7 @@ struct One2134 { uint32_t vp0; One2134() { vp0 = 0xadb588; } };
 struct Ref2134 { IQI *p; ~Ref2134() { if (p) p->Release(); } };
 struct Mq34 { void ctorD(); ~Mq34(); char d[0x30]; };   // 0x0099526F, 0x0099524E
 struct Mq64 { void ctorD(); ~Mq64(); char d[0x20]; };   // 0x00995C3C, 0x00995B8F
-struct SysSvc2134 { uint32_t vpA, vpB; char pad[0x1c - 8]; SysSvc2134(uint32_t, int); ~SysSvc2134(); };   // 0x0091DE0F
+struct SysSvc2134 { uint32_t vpA, vpB; char pad_0x8[0x1c - 8]; SysSvc2134(uint32_t, int); ~SysSvc2134(); };   // 0x0091DE0F
 struct WinC134 : One2134, SysSvc2134
 {
 	uint32_t d20, d24; bool b28, b29;
@@ -85,7 +85,7 @@ WinC134::~WinC134()
 #pragma code_seg()
 
 // 0x009944F9
-struct BaseD134 { uint32_t vp4; char pad[0xdc - 8]; uint32_t vpdc; char pade0[0x148 - 0xe0]; ~BaseD134(); };   // destructor 0x0099AF6E
+struct BaseD134 { uint32_t vp4; char pad_0x8[0xdc - 8]; uint32_t vpdc; char pad_0xe0[0x148 - 0xe0]; ~BaseD134(); };   // destructor 0x0099AF6E
 struct WinD134 : One134, BaseD134
 {
 	Ref134 r148, r14c, r150;

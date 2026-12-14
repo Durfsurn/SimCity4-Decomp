@@ -11,7 +11,7 @@ struct Str1268_0044CCF0 {
     __forceinline ~Str1268_0044CCF0() { }
 };
 struct Base1268_0044CCF0 {
-    char pad[0x30];
+    char pad_0xad[0x30];
     ~Base1268_0044CCF0();
 };
 struct D1268_0044CCF0 : Base1268_0044CCF0 {

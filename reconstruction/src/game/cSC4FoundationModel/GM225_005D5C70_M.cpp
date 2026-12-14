@@ -1,6 +1,6 @@
-struct G225O_005D5C70 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void Get(unsigned id, void* out); };
+struct G225O_005D5C70 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void Get(unsigned id, void* out); };
 struct G225Sw_005D5C70 {
-    virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10();
     virtual void Get(unsigned a, unsigned b, void* out);
 };
 struct G225P_005D5C70 { G225O_005D5C70* p; void Dtor_004495c0(); };
@@ -8,10 +8,10 @@ struct G225T_005D5C70 { void Dtor_008090e0(); };
 struct G225H_005D5C70 { G225T_005D5C70* p; };
 G225Sw_005D5C70* __cdecl G225F_008793ec();
 struct G225_005D5C70 {
-    char pad[0x5c];
+    char pad_0xad[0x5c];
     unsigned a5c[5];
     G225H_005D5C70 h70;
-    char pad2[0x1f8 - 0x74];
+    char pad_0x74[0x1f8 - 0x74];
     unsigned a1f8[5];
     G225H_005D5C70 h20c;
     void Setup(int a, int idx);

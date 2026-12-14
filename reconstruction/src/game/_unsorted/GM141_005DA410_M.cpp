@@ -1,7 +1,7 @@
 struct G141St_005DA410 {
-    virtual int V0(); virtual int V1(); virtual int V2(); virtual int V3();
+    virtual int vfn_0x0(); virtual int vfn_0x4(); virtual int vfn_0x8(); virtual int vfn_0xc();
     virtual void RdA(unsigned*);
-    virtual int V5(); virtual int V6(); virtual int V7();
+    virtual int vfn_0x14(); virtual int vfn_0x18(); virtual int vfn_0x1c();
     virtual void RdI(int*);
     virtual void RdF(float*);
 };

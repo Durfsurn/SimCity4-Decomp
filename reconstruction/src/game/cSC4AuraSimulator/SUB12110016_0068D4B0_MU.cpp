@@ -5,8 +5,8 @@ struct Pt0068D4B0_0068D4B0_0068D4B0 { int x, y, n; };
 class C6AE_0068D4B0_0068D4B0 {
 public:
     void Cluster();
-    char pad[0xc4]; std::vector<Pt0068D4B0_0068D4B0_0068D4B0> points; std::list<Pt0068D4B0_0068D4B0_0068D4B0> clusters;
-    char pad2[0x138 - 0xd0 - 4]; int threshold; char pad3[0x140 - 0x138 - 4]; int minCount;
+    char pad_0xad[0xc4]; std::vector<Pt0068D4B0_0068D4B0_0068D4B0> points; std::list<Pt0068D4B0_0068D4B0_0068D4B0> clusters;
+    char pad_0xad2[0x138 - 0xd0 - 4]; int threshold; char pad_0xad3[0x140 - 0x138 - 4]; int minCount;
 };
 #pragma code_seg(".text$0068D4B0")
 void C6AE_0068D4B0_0068D4B0::Cluster()

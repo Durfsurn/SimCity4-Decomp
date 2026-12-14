@@ -5,7 +5,7 @@
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
 typedef unsigned int uint;
-struct Info { char p[0x1c]; int f1c; char p2[0xc8 - 0x20]; int fc8, fcc, fd0, fd4, fd8; char p3[0x114 - 0xdc]; };
+struct Info { char p[0x1c]; int f1c; char pad_0x20[0xc8 - 0x20]; int fc8, fcc, fd0, fd4, fd8; char pad_0xdc[0x114 - 0xdc]; };
 extern Info DAT_00b452c8_0063BDC0_0063BDC0[];
 struct Crew_0063BDC0_0063BDC0 {
     V1 virtual void AddRef(); virtual void Release(); V1 virtual void Init(int, int, int, int, int, int);
@@ -17,7 +17,7 @@ void __cdecl FUN_00407990_0063BDC0_0063BDC0();
 void *__cdecl FUN_005e55e0_0063BDC0_0063BDC0(uint);
 struct Tool_0063BDC0_0063BDC0 {
     V16 virtual void s16_0063BDC0_0063BDC0(); V1 virtual void s18_0063BDC0_0063BDC0(Seg_0063BDC0_0063BDC0 *, Seg_0063BDC0_0063BDC0 *, int, int);
-    char p4[0x4e]; char m52; char p53[0x118 - 0x53]; Seg_0063BDC0_0063BDC0 *b; Seg_0063BDC0_0063BDC0 *e;
+    char pad_u1[0x4e]; char m52; char pad_0x53[0x118 - 0x53]; Seg_0063BDC0_0063BDC0 *b; Seg_0063BDC0_0063BDC0 *e;
     char FUN_0063b830_0063BDC0_0063BDC0(char, Crew_0063BDC0_0063BDC0 *, int, int, int);
     void All(char a0, int a1, int a2, int type);
 };

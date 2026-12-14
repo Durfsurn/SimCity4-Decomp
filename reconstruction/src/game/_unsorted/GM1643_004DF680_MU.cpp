@@ -1,7 +1,7 @@
 //@@block 004DF680
 typedef unsigned int u32_004DF680;
 struct G291X_004DF680 {
-    char pad[0x18]; char open; char pad2[0x80 - 0x19];
+    char pad_0xad[0x18]; char open; char pad_0x19[0x80 - 0x19];
     void Init_00918C00(void *p);
     char Mode_00919B00(int a, int b, int c);
     u32_004DF680 Size_009186F5();
@@ -21,7 +21,7 @@ void __cdecl Clr_0091A1A6_004DF680(void *p);
 void *__cdecl Alloc_005E55E0_004DF680(u32_004DF680 n);
 void __cdecl Pump_009205A0_004DF680(void *p);
 struct G291H_004DF680 {
-    char pad[0x1c]; void *f1c; char f20; char pad2[0x70 - 0x21]; void *buf; char pad3[0x85 - 0x74]; char f85;
+    char pad_0xad[0x1c]; void *f1c; char f20; char pad_0x21[0x70 - 0x21]; void *buf; char pad_0x74[0x85 - 0x74]; char f85;
     u32_004DF680 Cmp_004DEAB0_004DF680(void *p);
     char Blk_004DF430_004DF680(u32_004DF680 n, void *p);
     void *Msg_004DE690_004DF680();

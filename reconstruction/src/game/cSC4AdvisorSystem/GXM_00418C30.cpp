@@ -10,7 +10,7 @@ struct d26Rc { virtual void f0(); virtual void AddRef(); virtual void Release();
 struct d26Nn { char color; d26Nn *parent, *left, *right; };
 struct d26NnI : d26Nn { int key; };                 // 0x14 bytes
 struct d26NnR : d26Nn { int key; d26Rc *val; };     // 0x18 bytes
-struct d26Hld { char pad[0x74]; d26Rc **vb, **ve; int pad2[1]; int *arr;
+struct d26Hld { char pad_0xad[0x74]; d26Rc **vb, **ve; int pad2[1]; int *arr;
     d26Rc *Top_418C10(); int At_418C30(int i); d26Rc *Pop_418CE0(); };
 struct d26MapR {
     d26NnR *h; int count;

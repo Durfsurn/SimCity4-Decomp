@@ -2,7 +2,7 @@
 typedef unsigned u32_0064FED0;
 struct Seg_ED0_0064FED0 { u32_0064FED0 start; u32_0064FED0 end; u32_0064FED0 x; };
 struct Cell_ED0_0064FED0 { u32_0064FED0 a, b; };
-struct Tool_ED0_0064FED0 { char p[0x54]; Seg_ED0_0064FED0* segs; char p2[8]; Cell_ED0_0064FED0* cells; char p3[0x1a8]; u32_0064FED0 m20c;
+struct Tool_ED0_0064FED0 { char pad_u1[0x54]; Seg_ED0_0064FED0* segs; char pad_u2[8]; Cell_ED0_0064FED0* cells; char pad_u3[0x1a8]; u32_0064FED0 m20c;
   int CellIsOK_0064FED0(u32_0064FED0, u32_0064FED0); void CheckForReservedTiles(int* n); };
 #pragma code_seg(".text$0064FED0")
 void Tool_ED0_0064FED0::CheckForReservedTiles(int* n)

@@ -15,7 +15,7 @@ extern G_4407* DAT_00b43cec;
 struct Rc_4407 { int a, b, c, d; };
 void FUN_0043fb60(DC_4407*, Rc_4407*);
 __forceinline void rel_4407(DC_4407** pp) { DC_4407* t = *pp; if (t) { *pp = 0; t->Release(); } }
-struct T_4407 { char p[0xdc]; DC_4407* dc; char F(int a1, int a2, int a3, int a4); };
+struct T_4407 { char pad_u1[0xdc]; DC_4407* dc; char F(int a1, int a2, int a3, int a4); };
 #pragma code_seg(".text$00440760")
 char T_4407::F(int a1, int a2, int a3, int a4)
 {

@@ -13,10 +13,10 @@ struct cRZVariant_51cd90_0051CD90 {
     virtual void RefUint32(unsigned long *p, unsigned long n);
 };
 struct cSC4OccupantGroupTemplate_51cd90_0051CD90 {
-    char pad[0xc];
+    char pad_0xad[0xc];
     cSC4OccupantGroupTemplate_51cd90_0051CD90 *mpParent;
     unsigned long mGroupID;
-    char pad2[4];
+    char pad_0xad2[4];
     cRZVariant_51cd90_0051CD90 mVariant;
     cRZVariant_51cd90_0051CD90 *GetGroupIDVariant();
 };

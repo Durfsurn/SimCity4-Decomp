@@ -14,7 +14,7 @@ struct G1017d_OccMgr_004D7820 { V16 V4 V4 V4 virtual void GetAt(G1017d_Unk_004D7
 extern G1017d_Ctl_004D7820* g1017d_b43dd0_004D7820;
 extern G1017d_OccMgr_004D7820* g1017d_b43d0c_004D7820;
 extern float g1017d_b2191c_004D7820;
-struct G1017d_Sel_004D7820 { char pad[0x28]; int f28; G1017d_Unk_004D7820* Pick(int x, int y); };
+struct G1017d_Sel_004D7820 { char pad_0xad[0x28]; int f28; G1017d_Unk_004D7820* Pick(int x, int y); };
 #include "cRZAutoRefCount.h"
 #pragma code_seg(".text$004D7820")
 G1017d_Unk_004D7820* G1017d_Sel_004D7820::Pick(int x, int y)

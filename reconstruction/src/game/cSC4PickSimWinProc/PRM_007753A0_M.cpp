@@ -1,6 +1,6 @@
-struct G140H_Rec_007753A0 { char p[0x2c]; unsigned char g; char q[3]; };
+struct G140H_Rec_007753A0 { char pad_u1[0x2c]; unsigned char g; char q[3]; };
 struct G140H_Win_007753A0 {
-    char p0[0x14]; int *idx; char p1[0x24]; int cur; unsigned count; char p2[0xc]; G140H_Rec_007753A0 *recs;
+    char pad_u2[0x14]; int *idx; char pad_u3[0x24]; int cur; unsigned count; char pad_u4[0xc]; G140H_Rec_007753A0 *recs;
     void Apply_007751A0(int c);
     void SortByGender_007753A0(unsigned char g);
 };

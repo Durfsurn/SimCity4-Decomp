@@ -8,16 +8,16 @@
 struct LRect_00486080 { int l, t, r, b; };
 struct LWin_00486080 { V16 V16 V4 V4 V1 virtual int v41(); virtual int v42(); V4 V1 virtual LRect_00486080 *v48(); V4 V1 virtual void v54(LRect_00486080 *r); };
 struct LHold_00486080 { V1 V1 virtual void v2(); virtual LWin_00486080 *v3(); };
-struct LCfg_00486080 { char pad[0x20]; unsigned char w, h; };
+struct LCfg_00486080 { char pad_0xad[0x20]; unsigned char w, h; };
 struct LCE_00486080 {
     V16 V16 V4 virtual bool v36_00486080(unsigned a, unsigned b, LHold_00486080 **out); V16 V16 V16 V4 V1 V1 V1 virtual void v92_00486080();
-    char pad04[0x128];
+    char pad_0xad04[0x128];
     unsigned char f12c;
-    char pad12d[0x138 - 0x12d];
+    char pad_0x12d[0x138 - 0x12d];
     LHold_00486080 *f138;
-    char pad13c[0x190 - 0x13c];
+    char pad_0x13c[0x190 - 0x13c];
     LCfg_00486080 *f190;
-    char pad194[0x1ac - 0x194];
+    char pad_0x194[0x1ac - 0x194];
     float f1ac;
     long RemoveOutOfBounds_00484330_00486080();
     char SetTitle_0047f0b0_00486080();

@@ -1,5 +1,5 @@
 //@@block 004F9250
-struct Obj_004F9250 { virtual void s0_004F9250(); virtual void AddRef(); virtual void Release(); };
+struct Obj_004F9250 { virtual void vfn_0x0(); virtual void AddRef(); virtual void Release(); };
 struct Key { unsigned a, b, c; };
 struct Res_004F9250 : Obj_004F9250 { virtual void s3_004F9250(); virtual void s4_004F9250(); virtual void s5_004F9250(); virtual void s6_004F9250(); virtual Obj_004F9250* Props(); };
 struct Mgr_004F9250 : Obj_004F9250 { virtual char Get(Key*, unsigned, void*, int, int); };
@@ -14,7 +14,7 @@ struct Pt_004F9250 { float x, y; };
 struct PtVec_004F9250 { Pt_004F9250* b; Pt_004F9250* e; Pt_004F9250* c; void FUN_007c61a0(Pt_004F9250*, Pt_004F9250*, char*, int, int); };
 struct Curve_004F9250 { void FUN_005f4480(PtVec_004F9250*); char FUN_005f4700(Key*, unsigned); };
 struct ASM9250_004F9250 {
-    char p0[0x64]; int a; int b; int c; Curve_004F9250 curve;
+    char pad_u1[0x64]; int a; int b; int c; Curve_004F9250 curve;
     bool f();
 };
 #pragma code_seg(".text$004F9250")

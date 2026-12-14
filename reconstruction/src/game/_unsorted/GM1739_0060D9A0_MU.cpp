@@ -66,7 +66,7 @@ struct cISC4NetworkLotManager_VT_0060D9A0 {        // interface of cSC4NetworkLo
 #define V1 virtual void VP(vslot,__COUNTER__)();
 struct I60_0060D9A0 { V1 V1 V1 V1 virtual int Id(); };
 typedef std::hash_map<unsigned long, std::vector<I60_0060D9A0*> > HM60_0060D9A0;
-struct M60_0060D9A0 { char p[0x20]; HM60_0060D9A0 map; bool Has(int id, int unused); };
+struct M60_0060D9A0 { char pad_u1[0x20]; HM60_0060D9A0 map; bool Has(int id, int unused); };
 #pragma code_seg(".text$0060D9A0")
 bool M60_0060D9A0::Has(int id, int)
 {

@@ -4,7 +4,7 @@ extern int DAT_00b07fa4_004710D0_004710D0[];
 extern int DAT_00b07f90_004710D0_004710D0[];
 extern G196S_004710D0_004710D0_004710D0 *DAT_00b43d1c_004710D0_004710D0;
 struct G196F_004710D0_004710D0_004710D0 {
-    char pad0; bool f1; bool f2; char pad[0x4c-3]; G196P_004710D0_004710D0_004710D0 *p;
+    char pad0; bool f1; bool f2; char pad_0x3[0x4c-3]; G196P_004710D0_004710D0_004710D0 *p;
     void FUN_00470ca0_004710D0_004710D0();
     void Update(int idx);
 };

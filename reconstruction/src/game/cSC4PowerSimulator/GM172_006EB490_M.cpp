@@ -1,10 +1,10 @@
-struct G172P_006EB490 { virtual void d0(); };
-struct G172R_006EB490 { virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual G172P_006EB490* M18(); };
-struct G172Q_006EB490 { virtual void d0(); virtual void d1(); virtual void d2(); virtual G172R_006EB490* M0c(); };
+struct G172P_006EB490 { virtual void vfn_0x0(); };
+struct G172R_006EB490 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual G172P_006EB490* M18(); };
+struct G172Q_006EB490 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual G172R_006EB490* M0c(); };
 void FUN_005fd4b0(void* a, unsigned b, long long* c);
 struct G172S_006EB490 {
-    char pad[0x78]; unsigned long long tot;
-    char pad2[0x29c-0x80]; G172Q_006EB490** b; G172Q_006EB490** e;
+    char pad_0xad[0x78]; unsigned long long tot;
+    char pad_0x80[0x29c-0x80]; G172Q_006EB490** b; G172Q_006EB490** e;
     bool F();
 };
 #pragma code_seg(".text$006EB490")

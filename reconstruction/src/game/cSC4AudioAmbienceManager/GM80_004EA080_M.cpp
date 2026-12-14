@@ -1,8 +1,8 @@
 struct G80U_004EA080 { virtual void u0(); virtual void u1(); virtual void Release(); };
-struct G80N_004EA080 { G80N_004EA080 *next; G80N_004EA080 *prev; G80U_004EA080 *occ; char pad[0xc]; void *buf; char pad2[0x24-0x1c]; bool active; };
+struct G80N_004EA080 { G80N_004EA080 *next; G80N_004EA080 *prev; G80U_004EA080 *occ; char pad_0xad[0xc]; void *buf; char pad_0x1c[0x24-0x1c]; bool active; };
 void __cdecl G80Del_0090CF63(void *p);
 struct G80X_004EA080 {
-  char pad[0x4c]; G80N_004EA080 *head;
+  char pad_0xad[0x4c]; G80N_004EA080 *head;
   void RemSnd_004E8BF0(G80U_004EA080 *o, unsigned a);
   bool Remove(G80U_004EA080 *o, unsigned a);
 };

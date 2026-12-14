@@ -1,7 +1,7 @@
 struct G104R_005A6310 { virtual void v0(); virtual void v1(); virtual void Release(); };
 struct G104B_005A6310 { virtual void v0(); bool init; void Shutdown_5B2440(); };
 struct G104D_005A6310 : G104B_005A6310 {
-    char pad[0x250-8]; G104R_005A6310 *p; void F();
+    char pad_0x8[0x250-8]; G104R_005A6310 *p; void F();
 };
 #pragma code_seg(".text$005A6310")
 void G104D_005A6310::F()

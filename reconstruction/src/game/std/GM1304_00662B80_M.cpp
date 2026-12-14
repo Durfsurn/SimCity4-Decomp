@@ -1,7 +1,7 @@
 //@@block 00662B80
 void *__cdecl FUN_0090cf54(unsigned n);
 extern int PTR_FUN_00a80810;
-struct Str317 { char pad[12]; void Ctor_004089B0(const void *s, unsigned pos, unsigned cnt, void *alloc); };
+struct Str317 { char pad_0xad[12]; void Ctor_004089B0(const void *s, unsigned pos, unsigned cnt, void *alloc); };
 struct Rz317 {
     int vt;
     Str317 s;

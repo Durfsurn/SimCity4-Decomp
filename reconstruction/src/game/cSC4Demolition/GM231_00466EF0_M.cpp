@@ -11,7 +11,7 @@ extern G231Mgr_00466EF0 *DAT_00b43d68;
 extern G231Gen_00466EF0 *DAT_00b43cf4;
 void *__cdecl New_005E55E0(unsigned n);
 struct G231_00466EF0 {
-  char pad0[4]; char pad4[0xc]; bool inited; char pad11[3];
+  char pad_0xad0[4]; char pad4[0xc]; bool inited; char pad_0xad11[3];
   unsigned c14, c18; G231Obj_00466EF0 *c1c; G231Sim_00466EF0 *c20; G231Rec_00466EF0 *c24; G231Gen_00466EF0 *c28; G231Gen_00466EF0 *c2c;
   bool Init();
   void Sub_00466CD0();

@@ -18,14 +18,14 @@ struct cSC4WinMiniMap_00ab838c_VT_007A77E0 {        // vtable 00ab838c, 10 slots
     virtual int Update_007A77E0();   // +0x24
 };
 // ---- end generated types ----
-struct G24Sv_007A77E0 { virtual void v0_007A77E0(); virtual void v1_007A77E0(); virtual void v2_007A77E0(); virtual void v3(); virtual void v4(); virtual void v5_007A77E0(); virtual void v6(void *p, int z); };
+struct G24Sv_007A77E0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(void *p, int z); };
 G24Sv_007A77E0 *__cdecl G24GetSv_007A77E0();
 void __cdecl G24Free_007A77E0(void *p);
-struct G24Mm_007A77E0 { char pad[0xdc]; int a[5]; char flag_pad[0xfc-0xf0]; char flag; char pad2[0x114-0xfd]; void *buf; void Fa_007A77E0(); void OnCityShutdown(); };
+struct G24Mm_007A77E0 { char pad_0xad[0xdc]; int a[5]; char flag_pad[0xfc-0xf0]; char flag; char pad_0xfd[0x114-0xfd]; void *buf; void Fa_007A77E0(); void OnCityShutdown(); };
 inline void DelP_007A77E0(void *&p) { G24Free_007A77E0(p); p = 0; }
 #pragma code_seg(".text$007A77E0")
 void G24Mm_007A77E0::OnCityShutdown()
 {
-    if (flag) { Fa_007A77E0(); G24GetSv_007A77E0()->v6(a, 0); DelP_007A77E0(buf); flag = 0; a[3] = 0; a[4] = 0; }
+    if (flag) { Fa_007A77E0(); G24GetSv_007A77E0()->vfn_0x18(a, 0); DelP_007A77E0(buf); flag = 0; a[3] = 0; a[4] = 0; }
 }
 #pragma code_seg()

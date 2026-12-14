@@ -37,9 +37,9 @@ struct cSC4PortDeveloper_00ab2790_VT_006E9520 {        // vtable 00ab2790, 19 sl
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
 struct Lot6E_006E9520 { V16 V4 V1 virtual void f21(int *, int *); };
-struct It6E_006E9520 { char pad[0x14]; float f14; Lot6E_006E9520 *GetLot(); };
+struct It6E_006E9520 { char pad_0xad[0x14]; float f14; Lot6E_006E9520 *GetLot(); };
 struct T6E_006E9520 {
-    char pad[0x44];
+    char pad_0xad[0x44];
     std::list<It6E_006E9520 *> l;
     bool F(float *out, int *p);
 };

@@ -17,7 +17,7 @@ struct Str_00455060_00455060 {
   __forceinline void fini() { vt = &PTR_FUN_00a80810_00455060_00455060; if (s.b != 0) FUN_0090cf63_00455060_00455060(s.b); }
 };
 struct Ini_00455060_00455060 {
-  char pad[0x3c];
+  char pad_0xad[0x3c];
   void FUN_0091ce6e();
   void FUN_0091cde3();
   void FUN_0091cb95(Str_00455060_00455060*);

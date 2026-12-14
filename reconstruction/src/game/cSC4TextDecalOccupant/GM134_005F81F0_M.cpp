@@ -16,11 +16,11 @@ struct G134P_005F81F0 {
     void E_005F8190();
 };
 struct G134C_005F81F0 {
-    char pad0[0x2f];
+    char pad_0xad0[0x2f];
     unsigned char f2f;
-    char pad1[0x30];
+    char pad_0xad1[0x30];
     G134Cnt_005F81F0 cnt;
-    char pad2[0x40];
+    char pad_0xad2[0x40];
     int fa4;
     int fa8;
     int fac;

@@ -4,7 +4,7 @@ struct G117G_W_007745C0 { virtual void v0(); virtual void v1(); virtual void v2(
 struct G117G_X_007745C0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void Notify(int a, G117G_W_007745C0 *w, int b); };
 struct G117G_P_007745C0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual G117G_W_007745C0 *GetW(); };
 G117G_X_007745C0 *__cdecl Get00913c46();
-struct G117G_0077_007745C0 { char pad[0x10]; G117G_P_007745C0 *p; char pad2[0x24-0x14]; char flag; void EndDialog(); };
+struct G117G_0077_007745C0 { char pad_0xad[0x10]; G117G_P_007745C0 *p; char pad_0x14[0x24-0x14]; char flag; void EndDialog(); };
 #pragma code_seg(".text$007745C0")
 void G117G_0077_007745C0::EndDialog()
 {

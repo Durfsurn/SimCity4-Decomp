@@ -1,6 +1,6 @@
 //@@block 00793CB0
 extern "C" void* FUN_0090cf54(unsigned n);
-struct cGZWin_793 { cGZWin_793(); virtual void w0(); char pad[0xd4]; };
+struct cGZWin_793 { cGZWin_793(); virtual void w0(); char pad_0xad[0xd4]; };
 struct I_793 { virtual void i0(); };
 struct N_793 { N_793* next; N_793* prev; };
 struct L_793 {

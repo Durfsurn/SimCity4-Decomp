@@ -9,13 +9,13 @@ struct cSC4CellKeyHash {
 };
 typedef std::hash_set<cSC4CellKey, cSC4CellKeyHash> CellSet;
 struct cISC4Occupant {
-    virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10();
     virtual void GetCell(int* x, int* z);
-    virtual void v6();
+    virtual void vfn_0x18();
     virtual void GetSize(int* w, int* h);
 };
 struct cSC4CellTracker {
-    char pad[0x50];
+    char pad_0xad[0x50];
     CellSet cells;
     bool Overlaps(cISC4Occupant* occ);
 };

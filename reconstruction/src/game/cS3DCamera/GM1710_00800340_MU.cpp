@@ -8,9 +8,9 @@ __forceinline V3_00800340 operator-(const V3_00800340& a, const V3_00800340& b) 
 __forceinline V3_00800340 operator-(const V3_00800340& a) { return V3_00800340(-a.x, -a.y, -a.z); }
 extern float g_b4e660_00800340;
 struct Cam_00800340 {
-    char p0[8]; W_prmw_00800340<float> w; W_prmw_00800340<float> h; char p1[0x28 - 0x10]; unsigned char b28; char p2[3];
-    float rot[9]; V3_00800340 eye; char p3[0x160 - 0x5c]; V3_00800340 target; W_prmw_00800340<unsigned> f16c;
-    char p4[0x180 - 0x170]; W_prmw_00800340<int> mode; W_prmw_00800340<float> f184; W_prmw_00800340<float> f188;
+    char pad_u1[8]; W_prmw_00800340<float> w; W_prmw_00800340<float> h; char pad_0x10[0x28 - 0x10]; unsigned char b28; char pad_u2[3];
+    float rot[9]; V3_00800340 eye; char pad_0x5c[0x160 - 0x5c]; V3_00800340 target; W_prmw_00800340<unsigned> f16c;
+    char pad_0x170[0x180 - 0x170]; W_prmw_00800340<int> mode; W_prmw_00800340<float> f184; W_prmw_00800340<float> f188;
     long UnProject_00800340(V3_00800340* s, V3_00800340* out);
     char GetEyeRay(float* sc, V3_00800340* orig, V3_00800340* dir);
 };

@@ -118,10 +118,10 @@ struct G158_005169F0_005169F0 {
   virtual void M48_005169F0(int);
   int padA;
   char on;
-  char pad0[3];
+  char pad_0xad0[3];
   G158O_005169F0_005169F0 *p0c;
   int f10;
-  char pad[0x44 - 0x14];
+  char pad_0x14[0x44 - 0x14];
   struct N { N *next; N *prev; G158O_005169F0_005169F0 *v; } *h;
   W_prmw_005169F0<int> f48;
   G158O_005169F0_005169F0 *p4c;

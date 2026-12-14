@@ -92,7 +92,7 @@ struct G43C {
  virtual void v90();
  virtual void v91();
  virtual void v92();
- char pad[0x114-4]; unsigned flags; int pad2; int x; bool M(int a); };
+ char pad_0x4[0x114-4]; unsigned flags; int pad2; int x; bool M(int a); };
 #pragma code_seg(".text$0079A1B0")
 bool G43C::M(int)
 {

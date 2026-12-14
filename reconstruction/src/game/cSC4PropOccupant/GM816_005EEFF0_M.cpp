@@ -28,7 +28,7 @@ void *FUN_005e55e0(int);
 void FUN_005e5620(void *);
 struct cPO {
   V16 V4 V1 virtual void Notify(int, unsigned char);
-  char p4[0x50];
+  char pad_u1[0x50];
   PRange *r;
   void SetRange(unsigned a, unsigned b, unsigned char c, unsigned char d);
 };

@@ -1,7 +1,7 @@
 struct G119_E_00593B90 {
-    char p0[0x1ad]; bool on;
-    char p1[0xb94 - 0x1ae]; int *tab;
-    char p2[0xbac - 0xb98]; int *b; int *e;
+    char pad_u1[0x1ad]; bool on;
+    char pad_0x1ae[0xb94 - 0x1ae]; int *tab;
+    char pad_0xb98[0xbac - 0xb98]; int *b; int *e;
     void F_005919D0(int x, int y);
     void F_005921B0();
     void Upd();

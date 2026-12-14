@@ -19,7 +19,7 @@ struct DmBase0 { V4 V4 V4 V1 virtual void Shutdown(); int pad[8]; };
 struct DmTarget { virtual void t0(); virtual void t1(); virtual void t2(); virtual bool DoMessage(DmMsg*); };
 struct DmSrv { V4 V1 V1 virtual void Unsub(DmTarget*, uint); };
 struct DmSim : DmBase0, DmTarget {
-  char pad2[0xf0 - 0x28];
+  char pad_0x28[0xf0 - 0x28];
   DmDate date;
   DmSrv* srv;
   bool DoMessage(DmMsg* m);

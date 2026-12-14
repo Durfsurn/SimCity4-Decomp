@@ -6,7 +6,7 @@ struct S83_008128A0 {
     ~S83_008128A0() { a = DAT_00a80810; }
 };
 struct C83_008128A0 {
-    char pad[8];
+    char pad_0xad[8];
     S83_008128A0 m0, m1, m2, m3, m4, m5, m6, m7, m8;
     void Dtor();
 };

@@ -4,7 +4,7 @@ int __stdcall G235_WSAIsSet_00823F1E_0081FA60(unsigned s, void* set); // KEEP-WO
 struct G235TV_0081FA60_0081FA60 { int sec, usec; };
 struct G235FD_0081FA60_0081FA60 { unsigned count; unsigned fd[64]; };
 struct G235_0081FA60_0081FA60 {
-    char pad[8]; unsigned sock;
+    char pad_0xad[8]; unsigned sock;
     int F(unsigned flags, unsigned ms);
 };
 #pragma code_seg(".text$0081FA60")

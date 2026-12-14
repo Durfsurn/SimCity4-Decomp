@@ -55,7 +55,7 @@ struct AR_6CFDC0_006CFDC0 {
 };
 bool __cdecl FUN_005d9730_006CFDC0(IStream_6CFDC0_006CFDC0*, uint, void*, int);
 struct Owner_6CFDC0_006CFDC0 {
-    char p00[0x14];
+    char pad_0x0[0x14];
     std::list<AR_6CFDC0_006CFDC0, A_6CFDC0_006CFDC0<AR_6CFDC0_006CFDC0> > l;
     bool Read(IStream_6CFDC0_006CFDC0* s);
 };

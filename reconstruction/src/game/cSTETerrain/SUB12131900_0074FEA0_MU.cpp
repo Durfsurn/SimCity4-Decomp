@@ -20,7 +20,7 @@ struct IFw_0074FEA0 { V4 V1 virtual void get(uint, uint, void*); };
 extern float DAT_00b4bc60_0074FEA0;
 struct V3c_0074FEA0 { float x, y, z; V3c_0074FEA0() : x(DAT_00b4bc60_0074FEA0), y(DAT_00b4bc60_0074FEA0), z(DAT_00b4bc60_0074FEA0) {} };
 void* FUN_005e55e0_0074FEA0(int);
-struct Cell_0074FEA0 { int a; V3c_0074FEA0 p; char pad[0x22 - 0x10]; short s22;
+struct Cell_0074FEA0 { int a; V3c_0074FEA0 p; char pad_0x10[0x22 - 0x10]; short s22;
     static void *operator new[](unsigned n) { return FUN_005e55e0_0074FEA0(n); } };
 struct V3i_0074FEA0 { int x, y, z; };
 __forceinline void* copy_trivial_0074FEA0(const void* first, const void* last, void* result) {
@@ -55,7 +55,7 @@ struct VecV_0074FEA0 { V3c_0074FEA0* b; V3c_0074FEA0* e; V3c_0074FEA0* c;
         if (n < sz) erase(b + n, e);
         else FUN_004fbd30_0074FEA0(e, n - sz, v);
     } };
-struct GridIter_0074FEA0 { char pad[0x60]; char FUN_0075c9e0(int); };
+struct GridIter_0074FEA0 { char pad_0xad[0x60]; char FUN_0075c9e0(int); };
 struct RStr_0074FEA0 { void** vt; char* b; char* e; char* c; int x; };
 extern char DAT_00b4bc3c_0074FEA0;
 extern ICity_0074FEA0* DAT_00b43cec_0074FEA0;
@@ -79,8 +79,8 @@ struct cSTETerrain_0074FEA0 {
     uint w, h; int wm1, hm1; uint w1, h1; int x40, x44; uint w2, h2; float f50, f54; int x58;
     uint x5c; int x60, x64; char x68; char d1[3]; Cell_0074FEA0* x6c; int x70, x74, x78, x7c, x80;
     int x84, x88, x8c, x90, x94, x98, x9c, xa0; uchar xa4; char d2[3];
-    char pa8[0xe0 - 0xa8]; void* xe0; char pe4[0xfc - 0xe4];
-    IBase_0074FEA0* xfc; IBase_0074FEA0* x100; IBase_0074FEA0* x104; char p108[0x118 - 0x108];
+    char pad_0xa8[0xe0 - 0xa8]; void* xe0; char pad_0xe4[0xfc - 0xe4];
+    IBase_0074FEA0* xfc; IBase_0074FEA0* x100; IBase_0074FEA0* x104; char pad_0x108[0x118 - 0x108];
     VecV_0074FEA0 x118; VecV_0074FEA0 x124; GridIter_0074FEA0 x130; BVV_0074FEA0 x190;
     unsigned char FUN_0074fea0();
     void FUN_00741970_0074FEA0();

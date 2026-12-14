@@ -41,7 +41,7 @@ struct K78_Com_0078CDB0 { D(0) D(1) D(2)
     virtual bool GetClassObject(unsigned clsid, unsigned iid, void **out);   // +0x0c
 };
 K78_Com_0078CDB0 *k78_gzcom_0078CDB0();                          // 0x90DDF1
-struct K78_G_0078CDB0 { char pad[0x4a0]; unsigned key; };
+struct K78_G_0078CDB0 { char pad_0xad[0x4a0]; unsigned key; };
 extern K78_G_0078CDB0 *g78_3cd8_0078CDB0;                        // 0xB43CD8
 extern bool g78_dfd0_0078CDB0;                          // 0xB4DFD0
 struct K78_Tip_0078CDB0 { int a, b; unsigned c; };

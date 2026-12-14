@@ -11,7 +11,7 @@ public:
 struct Rel1_0059E780 { virtual void a0_0059E780(); virtual void a1_0059E780(); virtual void a2(); virtual void a3_0059E780(); virtual void a4_0059E780(); virtual void Release(); };
 struct Obj1_0059E780 { virtual void a0_0059E780(); virtual void a1_0059E780(); virtual void a2(); virtual void a3_0059E780(); virtual void a4_0059E780(); virtual void a5_0059E780(); virtual void a6_0059E780(); virtual void a7_0059E780(); virtual void a8(); virtual void a9_0059E780(); virtual void a10_0059E780(); virtual void a11_0059E780(); virtual void a12_0059E780(); virtual void a13_0059E780(); virtual void a14_0059E780(); virtual void a15_0059E780(); virtual void a16_0059E780();
     virtual void Set(const char *, Rel1_0059E780 *); };
-struct T1 { char p0[0x90]; Obj1_0059E780 *o; char p94[0x47c - 0x94]; ZRS_0059E780 s; Rel1_0059E780 *r; };
+struct T1 { char pad_u1[0x90]; Obj1_0059E780 *o; char pad_0x94[0x47c - 0x94]; ZRS_0059E780 s; Rel1_0059E780 *r; };
 #pragma code_seg(".text$0059E780")
 void __stdcall FUN_0059e780_0059E780(T1 *t)
 {

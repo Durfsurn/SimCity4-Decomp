@@ -1,5 +1,5 @@
 struct G107_007A70E0 {
-    char pad[0x30];
+    char pad_0xad[0x30];
     unsigned *b, *e;
     void SetDefaultZoneColor(unsigned c);
 };

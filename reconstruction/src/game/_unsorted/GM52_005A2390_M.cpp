@@ -1,4 +1,4 @@
-struct G52_E_005A2390 { char pad[0x14]; void D_005a23d0(int f); };
+struct G52_E_005A2390 { char pad_0xad[0x14]; void D_005a23d0(int f); };
 struct G52_005A2390 {
     G52_E_005A2390 *b;
     G52_E_005A2390 *e;

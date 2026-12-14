@@ -17,7 +17,7 @@ struct G119_O_0068FE10;
 struct G119_M_0068FE10 { G119_O_0068FE10 *Ctor_009134D6(); };
 void *__cdecl G119_New_009133DA(unsigned n);
 struct G119_B_0068FE10 {
-    char pad[0x1c]; G119_L_0068FE10 *l;
+    char pad_0xad[0x1c]; G119_L_0068FE10 *l;
     void Reset();
 };
 #pragma code_seg(".text$0068FE10")

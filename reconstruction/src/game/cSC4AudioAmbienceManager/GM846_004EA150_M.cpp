@@ -9,8 +9,8 @@ struct Filt { int x; void Set(int*); void Reset(int); };
 struct Snd { V16 V4 V4 V1 virtual void Play25(void*); V1 virtual void Stop27(); };
 struct Node { Node* next; Node* prev; Snd* v; };
 struct AM {
-    char p0[0x2c]; Node* m2c; char p30[0x20]; char m50; char p51[0x1b]; int m6c, m70, m74, m78;
-    char p7c[0x10]; int m8c; char p90[0x20]; int mB0; Filt mB4; char pb8[0x48]; Timer m100;
+    char pad_u1[0x2c]; Node* m2c; char pad_0x30[0x20]; char m50; char pad_0x51[0x1b]; int m6c, m70, m74, m78;
+    char pad_0x7c[0x10]; int m8c; char pad_0x90[0x20]; int mB0; Filt mB4; char pad_0xb8[0x48]; Timer m100;
     void UpdateAlarms(); bool DoStage(int); bool OnTick(int);
 };
 #pragma code_seg(".text$004EA150")

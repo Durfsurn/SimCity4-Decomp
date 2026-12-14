@@ -16,7 +16,7 @@ struct Eff_G3A0_005833A0 {
     int rc;
     int p8;
     Desc_G3A0_005833A0 d;
-    char pad[0x11c - 0x64];
+    char pad_0x64[0x11c - 0x64];
     struct TP_005833A0 { Tex_G3A0_005833A0 *p; ~TP_005833A0() { if (p) p->Release_008090E0(); } } tex;
     struct OP_005833A0 { IU_G3A0_005833A0 *p; ~OP_005833A0() { if (p) p->Release(); } } obj;
     ~Eff_G3A0_005833A0() {}

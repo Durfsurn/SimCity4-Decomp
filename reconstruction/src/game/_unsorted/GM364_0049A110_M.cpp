@@ -27,13 +27,13 @@ struct TB_49A110_0049A110 {
 	}
 };
 struct Rel_49A110_0049A110 { virtual void v0(); virtual void v1(); virtual void Release(); };
-struct B1_49A110_0049A110 { virtual void a(); char pad[0xd4]; ~B1_49A110_0049A110(); };
+struct B1_49A110_0049A110 { virtual void a(); char pad_0xad[0xd4]; ~B1_49A110_0049A110(); };
 struct B2_49A110_0049A110 { virtual void b(); };
 struct Z_49A110_0049A110 : B1_49A110_0049A110, B2_49A110_0049A110 {
-	char pad2[0x128 - 0xdc];
+	char pad_0xdc[0x128 - 0xdc];
 	Rel_49A110_0049A110 *r128, *r12c, *r130;
 	TB_49A110_0049A110 t134;
-	char pad3[0x148 - 0x13c];
+	char pad_0x13c[0x148 - 0x13c];
 	TA_49A110_0049A110 t148;
 	virtual void a();
 	virtual void b();

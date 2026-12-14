@@ -187,13 +187,13 @@ struct cSC4UndergroundOccupant_0065E260 {
     V4 V1 virtual void s88_0065E260();
     V4 V4 V1 V1 V1 virtual void s100_0065E260(int);
     V1 virtual int s102_0065E260();
-    char pad0[0x178];
+    char pad_0xad0[0x178];
     int n;
     WallVec800_0065E260 v[4];
-    char pad1[0x8c];
+    char pad_0xad1[0x8c];
     int a23c;
     int a240;
-    char pad2[4];
+    char pad_0xad2[4];
     char f248, f249, f24a;
     void AddWallQuad_0065E260(int, int, WallVec800_0065E260 *);
     char IsImaginaryConnection_0065E260(int);

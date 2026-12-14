@@ -3,19 +3,19 @@
 struct Msg56_0056E340 {
     void* vtbl;
     int type;
-    char p8[0x30 - 8];
+    char pad_0x8[0x30 - 8];
     int m30;
     float m34;
-    char p38[0x144 - 0x38];
+    char pad_0x38[0x144 - 0x38];
     int m144;
-    char p148[0x178 - 0x148];
+    char pad_0x148[0x178 - 0x148];
     int m178;
-    char p17c[0x1ac - 0x17c];
+    char pad_0x17c[0x1ac - 0x17c];
     float m1AC;
-    char p1b0[0x234 - 0x1b0];
+    char pad_0x1b0[0x234 - 0x1b0];
     int m234;
 };
-struct Scale56_0056E340 { char p0[8]; float value; };
+struct Scale56_0056E340 { char pad_u1[8]; float value; };
 struct Info56_0056E340 { Scale56_0056E340* GetScale(); };
 struct Info56_0056E340;
 struct Base56_0056E340 {
@@ -36,19 +36,19 @@ struct Base56_0056E340 {
     bool DoMessage(Msg56_0056E340* msg);
 };
 struct Ctl56_0056E340 : Base56_0056E340 {
-    char p4[0x288 - 4];
+    char pad_0x4[0x288 - 4];
     bool m288;
     bool m289;
-    char p28a[0x2b0 - 0x28a];
+    char pad_0x28a[0x2b0 - 0x28a];
     bool m2B0;
-    char p2b1[0x2c0 - 0x2b1];
+    char pad_0x2b1[0x2c0 - 0x2b1];
     int m2C0;
-    char p2c4[0x2cb - 0x2c4];
+    char pad_0x2c4[0x2cb - 0x2c4];
     bool m2CB;
-    char p2cc[0x2dc - 0x2cc];
+    char pad_0x2cc[0x2dc - 0x2cc];
     int m2DC;
     int m2E0;
-    char p2e4[0x394 - 0x2e4];
+    char pad_0x2e4[0x394 - 0x2e4];
     int m394;
     void UpdateLayout_0056E340();
     void UpdateState_0056E340();

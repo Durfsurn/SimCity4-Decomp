@@ -6,7 +6,7 @@ struct B4_00675A60 { D4(a) D1(b) D1(c) D1(d) virtual void Get(int *out); };
 struct W_00675A60 { D32(a) D32(b) D32(c) D4(d) D1(e) D1(f) D1(g) virtual int *Get(); };
 struct A_00675A60 { D4(a) D1(b) D1(c) virtual void Take(void *); };
 struct T_00675A60 {
-    int p0; B4_00675A60 s4; char pad[0x110]; W_00675A60 w;
+    int p0; B4_00675A60 s4; char pad_0xad[0x110]; W_00675A60 w;
     void F(A_00675A60 *a);
 };
 #pragma code_seg(".text$00675A60")

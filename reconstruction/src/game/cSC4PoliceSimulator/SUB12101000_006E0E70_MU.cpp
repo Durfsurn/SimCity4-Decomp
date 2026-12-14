@@ -15,8 +15,8 @@ struct Curve6_006E0E70 { float GetOutputValue(float); };
 
 struct C6_006E0E70 {
     V16 V1 virtual bool Test(Obj6_006E0E70*);
-    char pad4[0x70]; Mgr6_006E0E70* mgr; char p78[0xb0 - 0x78]; int key2; char pb4[0x100 - 0xb4];
-    Curve6_006E0E70 curve; char p101[0x128 - 0x101]; float scale;
+    char pad_0xad4[0x70]; Mgr6_006E0E70* mgr; char pad_0x78[0xb0 - 0x78]; int key2; char pad_0xb4[0x100 - 0xb4];
+    Curve6_006E0E70 curve; char pad_0x101[0x128 - 0x101]; float scale;
     FV_006E0E70 F(Obj6_006E0E70* o);
 };
 #pragma code_seg(".text$006E0E70")

@@ -113,23 +113,23 @@ struct RefSeg
 	void **AsPPVoid874DA3();
 	RefSeg &Assign94909A(cISegA *q);
 };
-struct cClass2AC45170 { cClass2AC45170(); char pad[0x2e8]; };   // 0x00994E01
-struct cClass2AC45173 { cClass2AC45173(); char pad[0x154]; };   // 0x00994D12
+struct cClass2AC45170 { cClass2AC45170(); char pad_0xad[0x2e8]; };   // 0x00994E01
+struct cClass2AC45173 { cClass2AC45173(); char pad_0xad[0x154]; };   // 0x00994D12
 class cIStrOut { public: virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4(); virtual void m14(cRZString *s); };
 class cIGZService00673960 : public Fill<0x2c / 4> { public: virtual unsigned m2c(cRZString *s, unsigned a, unsigned b, unsigned c, unsigned d) = 0; };
 class cIGZService22C2EB1F : public Fill<0x14 / 4> { public: virtual cIStrOut *m14(unsigned id) = 0; };
 
 struct IconObj
 {
-	char pad0[0x38];
+	char pad_0xad0[0x38];
 	unsigned f38, f3c;
-	char pad1[0x50 - 0x40];
+	char pad_0x40[0x50 - 0x40];
 	bool b50;
-	char pad1b[3];
+	char pad_0xad1b[3];
 	RefSeg r54;
 	unsigned f58;
 	char b5c;
-	char pad1c[3];
+	char pad_0xad1c[3];
 	RefSeg r60;
 	unsigned f64;
 	__declspec(noinline) void f99530B();

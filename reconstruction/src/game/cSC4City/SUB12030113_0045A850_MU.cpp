@@ -15,7 +15,7 @@ struct KList_0045A850 {
   V4 V1 V1 virtual unsigned Count(); virtual RKey_0045A850 *At(unsigned);
   KList_0045A850();
   static void *operator new(unsigned int n) { return FUN_005e55e0_0045A850(n); }
-  char pad[0x3c];
+  char pad_0xad[0x3c];
 };
 struct RStream_0045A850 { V16 V1 V1 virtual void Read(KList_0045A850 *, KFac_0045A850 *); };
 extern void *PTR_00a87578_0045A850;
@@ -25,7 +25,7 @@ char FUN_005dc3a0_0045A850(RStream_0045A850 *, RKey_0045A850 *, RVec_0045A850 *,
 struct KFacImpl_0045A850 { static void *operator new(unsigned int n) { return FUN_005e55e0_0045A850(n); } void *vt; int r; int id; KFacImpl_0045A850() { r = 0; vt = &PTR_00a87578_0045A850; id = 0xab85e27d; } };
 struct RList_0045A850 { RNode_0045A850 *head; void FUN_00459ef0(); };
 struct cCity_0045A850 {
-  char p[0x208];
+  char pad_u1[0x208];
   RList_0045A850 l;
   char ReadRetainedRecords(RStream_0045A850 *st);
 };

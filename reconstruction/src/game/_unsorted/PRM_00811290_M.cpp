@@ -22,9 +22,9 @@ struct DQ881 { DE881* cur; DE881* first; DE881* last; DE881** node; DE881* fcur;
 struct Svc881 { V4 V4 V4 V1 V1 virtual void f14(Obj881*, int, int, int, int); };
 struct Tm881 { int x[6]; void Restart(); };
 struct Mgr881 {
-  int m0; Svc881* m4; char p0[0xe0 - 8]; Tm881 te0; DQ881 dq; Ref881 m120; int m124; unsigned char m128, m129;
-  char p1[0x158 - 0x12a]; unsigned char m158; char p2[0x170 - 0x159]; int m170; int p3; Obj881* m178; int m17c;
-  char p4[0x1e0 - 0x180]; int m1e0, m1e4, m1e8, m1ec;
+  int m0; Svc881* m4; char pad_0x8[0xe0 - 8]; Tm881 te0; DQ881 dq; Ref881 m120; int m124; unsigned char m128, m129;
+  char pad_0x12a[0x158 - 0x12a]; unsigned char m158; char pad_0x159[0x170 - 0x159]; int m170; int p3; Obj881* m178; int m17c;
+  char pad_0x180[0x1e0 - 0x180]; int m1e0, m1e4, m1e8, m1ec;
   char f811130(int);
   char Run();
 };

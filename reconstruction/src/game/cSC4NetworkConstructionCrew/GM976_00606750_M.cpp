@@ -15,7 +15,7 @@ struct LNode { LNode* next; LNode* prev; };
 struct Timer { int t; void Stop(); };
 struct Job {
     int m00; int m04; IGZ* m08; IGZ* m0c; IGZ** vb; IGZ** ve; IGZ** vc; LNode* m1c; Timer m20;
-    char p24[0x3c - 0x24]; char m3c[0x20]; char m5c[4];
+    char pad_0x24[0x3c - 0x24]; char m3c[0x20]; char m5c[4];
 };
 void __cdecl FUN_00605870(IGZ*);
 void __cdecl FUN_00605b30(LNode**, int);

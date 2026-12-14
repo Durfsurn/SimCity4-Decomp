@@ -1,5 +1,5 @@
 struct G40S { void F(); };
-struct G40Nd { char pad[0x14]; G40S sub; };
+struct G40Nd { char pad_0xad[0x14]; G40S sub; };
 struct G40Hd { int a, b, c, d; };
 G40Nd * __cdecl G40Find(int k, int *a, int *b, int *c);
 void __cdecl G40Del(void *p);

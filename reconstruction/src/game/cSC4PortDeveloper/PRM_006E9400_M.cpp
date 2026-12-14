@@ -9,9 +9,9 @@ template <class T> struct W_prmw { T v; W_prmw() {} W_prmw(T x) : v(x) {} operat
 struct Pt8 { V1 virtual void AddRef(); V16 V1 V1 V1 virtual void GetXZ(int*, int*); };
 struct G8 { V1 virtual void Lock(); virtual void Unlock(); V1 V1 V1 virtual Pt8* s6(int, int, int); };
 extern G8* g8_b43d08;
-struct Item8 { char p[0xc]; bool dirty; W_prmw<char> p1; short x; short z; char p2[0x20 - 0x12]; Pt8* obj; };
+struct Item8 { char pad_u1[0xc]; bool dirty; W_prmw<char> p1; short x; short z; char pad_0x12[0x20 - 0x12]; Pt8* obj; };
 struct LN8 { LN8* next; LN8* prev; Item8* val; };
-struct C8 { char p[0x44]; LN8* hdr; Item8* F(Pt8* src); };
+struct C8 { char pad_u2[0x44]; LN8* hdr; Item8* F(Pt8* src); };
 struct __declspec(align(8)) XZ8 { int x; int z; };
 #pragma code_seg(".text$006E9400")
 Item8* C8::F(Pt8* src)

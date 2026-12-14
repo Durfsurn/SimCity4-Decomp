@@ -1,4 +1,4 @@
-struct G334B_004B6100 { char pad[12]; void Init_004089B0(G334B_004B6100 *p, unsigned a, unsigned b, void *r); };
+struct G334B_004B6100 { char pad_0xad[12]; void Init_004089B0(G334B_004B6100 *p, unsigned a, unsigned b, void *r); };
 struct G334W_004B6100 { void *vt; };
 struct G334I_004B6100 : G334W_004B6100, G334B_004B6100 { int f10; };
 struct G334O_004B6100 { int a; G334I_004B6100 in;

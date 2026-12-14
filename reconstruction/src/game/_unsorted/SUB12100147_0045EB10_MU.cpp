@@ -2,7 +2,7 @@
 
 struct Row_0045EB10 { __int64* b; __int64* e; __int64* c; };
 struct G_0045EB10 {
-    char pad[0x38];
+    char pad_0xad[0x38];
     Row_0045EB10* rows;
     int Avg(int x, int y, int w, int h);
 };

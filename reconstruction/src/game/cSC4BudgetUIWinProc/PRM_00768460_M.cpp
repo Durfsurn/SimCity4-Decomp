@@ -27,9 +27,9 @@ extern G3* DAT_00b43dc4;
 void* FUN_005e55e0(unsigned);
 Mgr* FUN_00913c46();
 struct cSC4BudgetUIWinProc {
-    char p0[0x18];
+    char pad_u1[0x18];
     Sub* sub;
-    char p1c[0x17c];
+    char pad_0x1c[0x17c];
     int f198;
     void FUN_00767990();
     void FUN_00768460(int arg);

@@ -13,7 +13,7 @@ struct D4A { V16 V16 V1 V1 virtual D4Obj* Get(int id); };
 struct D4Root { V1 V1 V1 virtual D4A* GetA(); };
 struct D4B { V16 V16 V4 V1 virtual void SetF(int k, float f); virtual __int64 GetI(int k); };
 struct D4Sim {
-    char p0[0x14]; D4Root* r14; D4B* b18; char p1c[0x30 - 0x1c];
+    char pad_u1[0x14]; D4Root* r14; D4B* b18; char pad_0x1c[0x30 - 0x1c];
     __int64 a30, a38, a40, a48, a50, a58;
     void Set(int sel, __int64 v);
     void Refresh();

@@ -1,8 +1,8 @@
-struct G88VB_00563730 { virtual void a0(); virtual void a1(); virtual void Release(); };
+struct G88VB_00563730 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
 struct G88D_00563730 : virtual G88VB_00563730 { virtual void d0(); };
 struct G88R_00563730 { void Release_008090E0(); };
 struct G88X_00563730 {
-  char pad[0xc]; unsigned char f0c; char pad2[0x1f]; G88R_00563730 *f2c; G88R_00563730 *f30; G88R_00563730 *f34; G88R_00563730 *f38; G88R_00563730 *f3c; G88R_00563730 *f40;
+  char pad_0xad[0xc]; unsigned char f0c; char pad_0xad2[0x1f]; G88R_00563730 *f2c; G88R_00563730 *f30; G88R_00563730 *f34; G88R_00563730 *f38; G88R_00563730 *f3c; G88R_00563730 *f40;
   G88D_00563730 *f44; G88D_00563730 *f48;
   void Shutdown(); };
 #pragma code_seg(".text$00563730")

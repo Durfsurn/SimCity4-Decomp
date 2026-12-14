@@ -7,7 +7,7 @@ struct Vec7D_007DA690 { void *b, *e, *c; ~Vec7D_007DA690() { if (b) FUN_0090cf63
 struct AR7D_007DA690 { U7D_007DA690 *p; void Reset() { if (p) { U7D_007DA690 *t = p; p = 0; t->Release(); } } };
 struct Sub7D_007DA690 { int x; };
 struct C7D_007DA690 {
-    void *vt; Sub7D_007DA690 f4; bool init; bool f9; char pa[6]; AR7D_007DA690 f10; AR7D_007DA690 f14; char pad[0xc4 - 0x18];
+    void *vt; Sub7D_007DA690 f4; bool init; bool f9; char pad_u1[6]; AR7D_007DA690 f10; AR7D_007DA690 f14; char pad_0x18[0xc4 - 0x18];
     Vec7D_007DA690 *v[4];
     bool Shutdown();
 };

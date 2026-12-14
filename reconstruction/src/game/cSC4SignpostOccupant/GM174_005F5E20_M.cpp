@@ -1,11 +1,11 @@
-struct G174_A0_005F5E20 { virtual void a0(); };
+struct G174_A0_005F5E20 { virtual void vfn_0x0(); };
 struct G174_A1_005F5E20 { virtual void a1(); };
 struct G174_A2_005F5E20 { virtual void a2(); };
-struct G174_MS_005F5E20 { virtual void m0(); virtual void m1(); virtual void m2(); virtual void m3(); virtual void m4(); virtual void m5();
+struct G174_MS_005F5E20 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();
     virtual void Unreg(G174_A2_005F5E20* o, unsigned id); };
 struct G174_Tx_005F5E20 { void Rel_008090E0(); };
 struct G174_Vec_005F5E20 { G174_Tx_005F5E20 **b, **e; void Erase_00527180(G174_Tx_005F5E20** f, G174_Tx_005F5E20** l); };
-struct G174_Atm_005F5E20 { virtual void t0(); virtual void t1(); virtual void t2(); virtual void t3(); virtual void t4(); virtual void t5();
+struct G174_Atm_005F5E20 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();
     virtual void Unreg(G174_A2_005F5E20* o, unsigned id); };
 G174_Atm_005F5E20* G174ATM_00602600();
 extern G174_MS_005F5E20* DAT_00b43ccc;
@@ -15,9 +15,9 @@ struct G174_A3_005F5E20 {
     virtual bool Is();
     virtual void a6(); virtual void a7();
     virtual bool Chk();
-    char pad0[0xa0 - 4];
+    char pad_0x4[0xa0 - 4];
     bool flag;
-    char pad1[0x540 - 0xa1];
+    char pad_0xa1[0x540 - 0xa1];
     G174_Tx_005F5E20* tex[10];
     G174_Vec_005F5E20 vec;
     bool F();

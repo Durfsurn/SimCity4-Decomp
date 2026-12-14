@@ -1,8 +1,8 @@
 void *__cdecl FUN_0090cf54(unsigned n);
 struct G363E1_0063D8B0 { int a,b,c; void Ctor_0063c150(const G363E1_0063D8B0 *s); };
 struct G363E2_0063D8B0 { int a,b,c; void Ctor_00464760(const G363E2_0063D8B0 *s); };
-struct G363P_0063D8B0 { unsigned key; char pad[24]; };
-struct G363Nd_0063D8B0 { char pad[0x10]; unsigned key; char body[24]; };
+struct G363P_0063D8B0 { unsigned key; char pad_0xad[24]; };
+struct G363Nd_0063D8B0 { char pad_0xad[0x10]; unsigned key; char body[24]; };
 #pragma code_seg(".text$0063D8B0")
 G363Nd_0063D8B0 *__stdcall FUN_0063D8B0(unsigned *p)
 {

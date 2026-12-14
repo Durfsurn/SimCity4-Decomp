@@ -8,12 +8,12 @@
 #define V64 V16 V16 V16 V16
 struct G991_Pt { int m0; int x; int y; };
 struct G991_Msg { unsigned type; int a; int b; G991_Pt* p; };
-struct G991_Sub { V64 V16 V8 V4 virtual void Refresh(); char pad[0x10c]; bool m110; };
+struct G991_Sub { V64 V16 V8 V4 virtual void Refresh(); char pad_0xad[0x10c]; bool m110; };
 struct G991_Pick { V8 V1 V1 virtual bool Pick(int, int, bool, unsigned*); };
 struct G991_Ui { V16 V4 virtual void Post(unsigned, int, int); };
 extern G991_Ui* g991_ui;
 struct G991_Screen {
-    char pad[0xe0]; G991_Sub* e0; char pad2[0x24]; G991_Pick* p108; char pad3[0x6c]; float f178; float f17c;
+    char pad_0xad[0xe0]; G991_Sub* e0; char pad_0xad2[0x24]; G991_Pick* p108; char pad_0xad3[0x6c]; float f178; float f17c;
     bool BaseDoMessage(G991_Msg*); bool DoMessage(G991_Msg*);
 };
 #pragma code_seg(".text$007AB9F0")

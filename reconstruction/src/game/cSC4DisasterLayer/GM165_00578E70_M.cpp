@@ -7,10 +7,10 @@ extern unsigned DAT_00a9e3f4[];
 struct G165_T_00578E70 {
     virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6();
     virtual G165_O_00578E70 *Lookup(unsigned id);
-    char pad[0x38 - 4];
+    char pad_0x4[0x38 - 4];
     int f38;
     char f3c;
-    char pad2[0xb0 - 0x3d];
+    char pad_0x3d[0xb0 - 0x3d];
     G165_Map_00578E70 map;
     bool Init();
 };

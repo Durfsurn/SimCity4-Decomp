@@ -15,7 +15,7 @@ h1ColorTable *GetColorTable();   // 0x00913C1A
 class h1RectHolder
 {
 public:
-	char pad0[0x4c];
+	char pad_0xad0[0x4c];
 	h1Rect rect;   // +0x4c
 	void SetRectFwd(const h1Rect *src);
 };

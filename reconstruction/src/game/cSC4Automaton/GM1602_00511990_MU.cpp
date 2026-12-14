@@ -11,8 +11,8 @@ extern Aut_511_00511990* DAT_00b21b8c_00511990;
 struct Mgr_511_00511990 {
     V16 V16 V1 virtual void s84_00511990(int*); virtual void s88_00511990(int);
     V16 V4 V4 V1 V1 V1 virtual void sf8_00511990(Aut_511_00511990*);
-    char pad[0x40]; std::list<Aut_511_00511990*> lst; int size;
-    char pad2[0xa50 - 0x4c]; std::hash_map<unsigned long, int> ht;
+    char pad_0xad[0x40]; std::list<Aut_511_00511990*> lst; int size;
+    char pad_0x4c[0xa50 - 0x4c]; std::hash_map<unsigned long, int> ht;
     bool F();
 };
 #pragma code_seg(".text$00511990")

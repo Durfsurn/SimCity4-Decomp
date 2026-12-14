@@ -1,8 +1,8 @@
 //@@block 006F21C0
 #include <vector>
-struct O_6F21C0_006F21C0 { virtual void a0_006F21C0(); virtual void AddRef(); };
+struct O_6F21C0_006F21C0 { virtual void vfn_0x0(); virtual void AddRef(); };
 struct S_6F21C0_006F21C0 {
-    char pad[0xa04];
+    char pad_0xad[0xa04];
     std::vector<O_6F21C0_006F21C0 *> v;
     void Add(O_6F21C0_006F21C0 *o);
 };

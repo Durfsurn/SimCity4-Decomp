@@ -1,5 +1,5 @@
 struct C82_00826AA0_00826AA0 {
-    char p0[0x30];
+    char pad_u1[0x30];
     int n30;
     int p34;
     short n38;

@@ -8,13 +8,13 @@ struct G137S1_005EE410 { virtual void q0(); };
 struct G137S2_005EE410 {
 	virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4();
 	virtual bool Ready();
-	char pad[0x2e - 4];
+	char pad_0x4[0x2e - 4];
 	unsigned char fl;
-	char pad2[0x34 - 0x2f];
+	char pad_0x2f[0x34 - 0x2f];
 	float n0, n1, n2, p0, p1, p2;
-	char pad3[0x88 - 0x4c];
+	char pad_0x4c[0x88 - 0x4c];
 	int z;
-	char pad4[2];
+	char pad_0xad4[2];
 	char flag;
 	void Fn_005E8C90();
 	bool Init();

@@ -3,7 +3,7 @@ struct G78O_004B9D90 {
 	virtual void V6(int);
 };
 struct G78_004B9D90 {
-	char pad[0x5c]; G78O_004B9D90 *m;
+	char pad_0xad[0x5c]; G78O_004B9D90 *m;
 	void Set(G78O_004B9D90 *p);
 };
 #pragma code_seg(".text$004B9D90")

@@ -1,7 +1,7 @@
 struct C121_005DFD40 {
     virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3();
     virtual void V4(int a, int b, int c, int d);
-    char pad[0x45 - 4];
+    char pad_0x4[0x45 - 4];
     unsigned char b45;
     void G_005DF020(int v);
     void F(int v);

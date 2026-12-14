@@ -44,7 +44,7 @@ struct Mgr_004BB160 { V4 V1 virtual char Has(char*); virtual char Get(int,int,Re
 extern "C" Sinner_004BB160* FUN_0041e270_004BB160(Sinner_004BB160*,void*,const char*);
 extern "C" void FUN_0090cf63_004BB160(void*);
 struct Trig_004BB160 {
-  char p0[0x70]; Mgr_004BB160* m70; char m74[0x14]; int m88; char m8c; char m8d; char m8e; char p8f; Ref_004BB160* m90; Ref_004BB160* m94; Ref_004BB160* m98; Ref_004BB160* m9c; Ref_004BB160* ma0;
+  char pad_u1[0x70]; Mgr_004BB160* m70; char m74[0x14]; int m88; char m8c; char m8d; char m8e; char p8f; Ref_004BB160* m90; Ref_004BB160* m94; Ref_004BB160* m98; Ref_004BB160* m9c; Ref_004BB160* ma0;
   void Set(int id);
 };
 #define GETV_004BB160(field, n) \

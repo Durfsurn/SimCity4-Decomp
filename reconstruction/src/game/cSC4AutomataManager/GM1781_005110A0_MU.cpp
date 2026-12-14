@@ -18,8 +18,8 @@ extern N51_005110A0 *DAT_00b43ccc_005110A0;
 N51_005110A0 *__cdecl FUN_00602600_005110A0();
 struct C51_005110A0 {
     V16 V16 V4 V4 virtual void s40_005110A0(); V4 virtual void s45_005110A0();
-    char p4[0x30]; bool m34; char p35[0xa18 - 0x35];
-    E51_005110A0 *vb, *ve; char p0[4]; M51_005110A0 m; char p2[0xa7c - 0xa2c];
+    char pad_u1[0x30]; bool m34; char pad_0x35[0xa18 - 0x35];
+    E51_005110A0 *vb, *ve; char pad_u2[4]; M51_005110A0 m; char pad_0xa2c[0xa7c - 0xa2c];
     R51_005110A0 *ma7c, *ma80, *ma84;
     bool Shut();
 };

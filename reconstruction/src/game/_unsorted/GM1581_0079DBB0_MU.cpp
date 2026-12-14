@@ -159,7 +159,7 @@ struct G115P_0079DBB0_0079DBB0 { char *a; char *b; void Assign_00408A70(char con
 struct G115S_0079DBB0_0079DBB0 { int pad; G115P_0079DBB0_0079DBB0 end; };
 struct G115N_0079DBB0_0079DBB0 { int pad; G115P_0079DBB0_0079DBB0 val; };
 struct G115C_0079DBB0_0079DBB0 {
-	char p0[0xd8]; G115I_0079DBB0_0079DBB0 *iface; G115S_0079DBB0_0079DBB0 sub;
+	char pad_u1[0xd8]; G115I_0079DBB0_0079DBB0 *iface; G115S_0079DBB0_0079DBB0 sub;
 	void SetInitialDirectory(G115N_0079DBB0_0079DBB0 *n);
 };
 #pragma code_seg(".text$0079DBB0")

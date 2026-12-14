@@ -61,7 +61,7 @@ class cDib
 {
 public:
 	cDib();   // 0x008F4000
-	char pad[0x118];
+	char pad_0xad[0x118];
 };
 
 template<int N> struct Idx {};
@@ -73,9 +73,9 @@ class cWinSec77;
 class cWinDrv77
 {
 public:
-	char pad0[0x354];
+	char pad_0xad0[0x354];
 	i32 maxW, maxH;         // +0x354
-	char pad0b[0x384 - 0x35c];
+	char pad_0x35c[0x384 - 0x35c];
 	cBackBufIf77 *device;   // +0x384
 	u8 flag388, flag389;
 	u8 pad2[2];

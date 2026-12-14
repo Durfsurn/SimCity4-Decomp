@@ -221,9 +221,9 @@ extern undefined DAT_00b4c670_007414A0;
 
 
 
-struct Cell_7414_007414A0 { float f; char pad[0x20]; };
+struct Cell_7414_007414A0 { float f; char pad_0xad[0x20]; };
 struct Rect_7414_007414A0 { int x0, y0, x1, y1; };
-struct Grid_7414_007414A0 { char pad[0x38]; unsigned w, h; char pad2[0x6c - 0x40]; Cell_7414_007414A0 *cells;
+struct Grid_7414_007414A0 { char pad_0xad[0x38]; unsigned w, h; char pad_0x40[0x6c - 0x40]; Cell_7414_007414A0 *cells;
   float Sum(const Rect_7414_007414A0 &r); };
 #pragma code_seg(".text$007414A0")
 float Grid_7414_007414A0::Sum(const Rect_7414_007414A0 &r)

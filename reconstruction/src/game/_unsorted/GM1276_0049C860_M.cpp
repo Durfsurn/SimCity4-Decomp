@@ -5,7 +5,7 @@ struct gm1276_R_49C860 {
     gm1276_R_49C860(int a0, int a1, int a2, int a3) : l(a0), t(a1), r(a2), b(a3) {}
 };
 struct gm1276_C_49C860 {
-    char p0[2]; char flag; char p1; gm1276_R_49C860 rc; int pad;
+    char pad_u1[2]; char flag; char p1; gm1276_R_49C860 rc; int pad;
     void Set(int a0, int a1, int a2, int a3);
 };
 #pragma code_seg(".text$0049C860")

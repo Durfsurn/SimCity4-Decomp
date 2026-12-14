@@ -7,7 +7,7 @@
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
 struct FlV3_006B1C70 { float x, y, z; };
-struct FlInfo_006B1C70 { char p0[0xc]; bool bc; char pd[0x2c - 0xd]; float f2c; char p30[0x40 - 0x30]; float f40, f44; };
+struct FlInfo_006B1C70 { char pad_u1[0xc]; bool bc; char pad_0xd[0x2c - 0xd]; float f2c; char pad_0x30[0x40 - 0x30]; float f40, f44; };
 typedef std::map<unsigned int, int> FlMap_006B1C70;
 extern FlMap_006B1C70 g_floraInfo_b49050_006B1C70;
 extern float g_b49040_006B1C70;
@@ -21,9 +21,9 @@ struct FlG_006B1C70 { V64 V16 V4 V4 V1 virtual float SizeX(); virtual float Size
 extern FlG_006B1C70 *g_city_b43cec_006B1C70;
 bool __cdecl BoundingBoxesIntersect_006B1C70(FlV3_006B1C70 *a, FlV3_006B1C70 *b, FlV3_006B1C70 *c, FlV3_006B1C70 *d, int e, int f);
 struct cSC4FloraSimulator_006B1C70 {
-    char p0[0x14];
+    char pad_u2[0x14];
     FlOccMgr_006B1C70 *m14;
-    char p18[8];
+    char pad_0x18[8];
     FlWater_006B1C70 *m20;
     FlTerrain_006B1C70 *m24;
     int m28;

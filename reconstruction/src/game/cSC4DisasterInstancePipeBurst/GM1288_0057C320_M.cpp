@@ -17,7 +17,7 @@ struct g88Mgr : g88V64 { virtual void w0(); virtual void w1(); virtual void w2()
     virtual g88U2 *Get(); };
 extern g88Mgr *g88_b43cec;
 struct g88DM {
-    char pad[0x1c]; g88Filt *m1c;
+    char pad_0xad[0x1c]; g88Filt *m1c;
     bool BaseInit();
     bool Init();
 };

@@ -6,9 +6,9 @@ struct G110T_007C2390 {
 extern const float DAT_00aba9e8;
 extern const float DAT_00aba9ec;
 struct G110_007C2390 {
-    char pad[0x124];
+    char pad_0xad[0x124];
     float f124;
-    char pad2[0x264 - 0x128];
+    char pad_0x128[0x264 - 0x128];
     int n;
     G110T_007C2390 *M();
 };

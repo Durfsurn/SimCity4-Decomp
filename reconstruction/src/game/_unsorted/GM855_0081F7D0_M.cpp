@@ -12,7 +12,7 @@ __declspec(dllimport) long __stdcall SetWindowLongA(void *, int, long);
 }
 void *__cdecl FUN_005e55e0(unsigned);
 long __stdcall FUN_0081f770(void *, unsigned, unsigned, long);
-struct Sock81F { char pad[0x58]; void **x58; char Create(); };
+struct Sock81F { char pad_0xad[0x58]; void **x58; char Create(); };
 #pragma code_seg(".text$0081F7D0")
 char Sock81F::Create()
 {

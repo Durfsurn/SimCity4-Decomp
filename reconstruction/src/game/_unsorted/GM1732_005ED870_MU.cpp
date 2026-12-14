@@ -109,18 +109,18 @@ struct cSC4PropOccupantTerrainDecal_00aa4790_VT_005ED870 {        // vtable 00aa
 // ---- end generated types ----
 struct G136S_005ED870_005ED870 { float a, b; int c, d[6]; G136S_005ED870_005ED870() : a(0), b(0) {} };
 struct G136I_005ED870_005ED870 {
-    virtual void v0_005ED870(); virtual void v1_005ED870(); virtual void v2_005ED870(); virtual void v3(); virtual void v4();
-    virtual void v5_005ED870(); virtual void v6_005ED870(); virtual void v7_005ED870(); virtual void v8_005ED870(); virtual void v9_005ED870();
-    virtual void v10_005ED870(); virtual void v11_005ED870(); virtual void v12_005ED870();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10();
+    virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24();
+    virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30();
     virtual void M34(int, G136S_005ED870_005ED870*);
     virtual void M38(int, G136S_005ED870_005ED870*);
 };
 struct G136C_005ED870_005ED870 {
-    char pad[0x6c];
+    char pad_0xad[0x6c];
     int f6c;
-    char pad2[0x7c - 0x70];
+    char pad_0x70[0x7c - 0x70];
     int f7c;
-    char pad3[0x9c - 0x80];
+    char pad_0x80[0x9c - 0x80];
     G136I_005ED870_005ED870* f9c;
     void SetDecalSize(int v);
 };

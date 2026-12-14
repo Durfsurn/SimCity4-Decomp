@@ -14,7 +14,7 @@ struct S705a_00705E90 { P32_00705E90(a) virtual S705b_00705E90* Get(int); };
 struct S705m_00705E90 { P32_00705E90(a) P8_00705E90(b0) P8_00705E90(b1) P8_00705E90(b2) P1_00705E90(c0) virtual bool Enabled(); };
 extern S705a_00705E90* DAT_00b43d68_00705E90;
 struct C705_00705E90 {
-    char p0[0x1c]; S705m_00705E90* m1c; char p20[0x17c - 0x20];
+    char pad_u1[0x1c]; S705m_00705E90* m1c; char pad_0x20[0x17c - 0x20];
     std::map<int, M705_00705E90> m17c;
     V705_00705E90* Find(int x, int z, std::list<int> ids);
 };

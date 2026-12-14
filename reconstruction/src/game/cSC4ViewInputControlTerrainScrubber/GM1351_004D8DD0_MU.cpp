@@ -395,17 +395,17 @@ struct V5C_004D8DD0_004D8DD0 : R_004D8DD0_004D8DD0 {
 };
 struct G_004D8DD0_004D8DD0 { virtual void g0_004D8DD0(); virtual void g1_004D8DD0(); virtual void g2_004D8DD0(); virtual void g3_004D8DD0(); virtual void g4_004D8DD0(); virtual void g5_004D8DD0(); virtual void Unreg(void *t, unsigned id); };
 struct C_004D8DD0_004D8DD0 {
-    char pad0[4]; char f4; char pad5[0x28 - 5];
+    char pad_0xad0[4]; char f4; char pad_0x5[0x28 - 5];
     char m28[4];
     int m2C;
-    char pad30[0x5c - 0x30];
+    char pad_0x30[0x5c - 0x30];
     V5C_004D8DD0_004D8DD0 *m5C;
     P60_004D8DD0_004D8DD0 *m60;
-    char m64; char m65; char pad66[0x70 - 0x66];
+    char m64; char m65; char pad_0x66[0x70 - 0x66];
     R_004D8DD0_004D8DD0 *m70;
-    char pad74[0x94 - 0x74];
+    char pad_0x74[0x94 - 0x74];
     int m94;
-    char pad98[0xe8 - 0x98];
+    char pad_0x98[0xe8 - 0x98];
     B_004D8DD0_004D8DD0 *mE8;
     B_004D8DD0_004D8DD0 *mEC;
     void ReleaseCapture_004D8DD0();

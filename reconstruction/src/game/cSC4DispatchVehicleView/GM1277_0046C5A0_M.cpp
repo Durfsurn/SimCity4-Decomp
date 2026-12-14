@@ -25,7 +25,7 @@ struct gm1277_RZS_46C : gm1277_IS_46C, std::string
 extern unsigned gm1277_g_B21600;
 struct gm1277_G_46C { unsigned v; gm1277_G_46C() : v(gm1277_g_B21600) {} };
 struct gm1277_TI_46C {
-    char pad[0x18]; gm1277_RZS_46C s; char pad2[0xe8 - 0x2c]; gm1277_G_46C e8, ec, f0; char pad3[0x100 - 0xf4]; int i100;
+    char pad_0xad[0x18]; gm1277_RZS_46C s; char pad_0x2c[0xe8 - 0x2c]; gm1277_G_46C e8, ec, f0; char pad_0xf4[0x100 - 0xf4]; int i100;
     gm1277_TI_46C();
 };
 #pragma code_seg(".text$0046C5A0")

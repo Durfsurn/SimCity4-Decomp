@@ -122,7 +122,7 @@ extern const float DAT_00ab3bdc_00741CB0;
 __forceinline int FF_741C_00741CB0(float f) { float t = (f - 0.5f) + DAT_00ab3bdc_00741CB0; int i = *(int*)&t - 0x4B400000; int j = i + 1; if (f == (float)j) i = j; return i; }
 struct T_741C_00741CB0 {
     V4 V4 V1 virtual int Index(unsigned int x, unsigned int z);
-    char p0[0x2c]; unsigned int w, h; char p1[0x6c - 0x38]; char* tiles;
+    char pad_u1[0x2c]; unsigned int w, h; char pad_0x38[0x6c - 0x38]; char* tiles;
     unsigned char F(float x, float z);
 };
 #pragma code_seg(".text$00741CB0")

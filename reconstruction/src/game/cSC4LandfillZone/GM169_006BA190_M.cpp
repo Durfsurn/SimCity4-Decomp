@@ -6,7 +6,7 @@ struct G169I_006BA190 {
     virtual void f48(int);
 };
 struct G169_006BA190 {
-    char pad[0x48];
+    char pad_0xad[0x48];
     G169I_006BA190 *a48, *a4c, *a50, *a54;
     void F();
 };

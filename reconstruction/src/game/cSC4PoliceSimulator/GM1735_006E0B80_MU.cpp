@@ -11,20 +11,20 @@ struct cRZMessage2Standard_006E0B80 {
     virtual void v26_006E0B80(); virtual void v27_006E0B80(); virtual void v28_006E0B80(); virtual void v29_006E0B80(); virtual void v30_006E0B80();
     virtual void v31_006E0B80(); virtual void v32_006E0B80();
     virtual void SetVoid1(void* p);
-    char pad[0x28];
+    char pad_0xad[0x28];
     cRZMessage2Standard_006E0B80();
 };
-struct IMsgSrv1735_0B80_006E0B80 { virtual void v0_006E0B80(); virtual void v1_006E0B80(); virtual void v2_006E0B80(); virtual void v3(); virtual bool MessageSend(cRZMessage2Standard_006E0B80* m, int x); };
+struct IMsgSrv1735_0B80_006E0B80 { virtual void v0_006E0B80(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void v3(); virtual bool MessageSend(cRZMessage2Standard_006E0B80* m, int x); };
 struct cSC4ProtSim1735_0B80_006E0B80 { void FUN_006f6250_006E0B80(void* occ); };
 struct cSC4Police1735_0B80_006E0B80 {
-    virtual void v0_006E0B80(); virtual void v1_006E0B80(); virtual void v2_006E0B80(); virtual void v3(); virtual void v4(); virtual void v5_006E0B80();
+    virtual void v0_006E0B80(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void v3(); virtual void v4(); virtual void vfn_0x14();
     virtual void v6_006E0B80(); virtual void v7_006E0B80(); virtual void v8_006E0B80(); virtual void v9_006E0B80(); virtual void v10_006E0B80(); virtual void v11_006E0B80();
     virtual void v12_006E0B80(); virtual void v13_006E0B80(); virtual void v14_006E0B80(); virtual void v15_006E0B80(); virtual void v16_006E0B80(); virtual void v17_006E0B80();
     virtual void v18_006E0B80(); virtual void v19_006E0B80(); virtual void v20_006E0B80(); virtual void v21_006E0B80();
     virtual bool IsCovered(void* occ);
 };
 struct cSC4PoliceSub1735_0B80_006E0B80 : public cSC4ProtSim1735_0B80_006E0B80 {
-    char pad[0x68];
+    char pad_0xad[0x68];
     IMsgSrv1735_0B80_006E0B80* msg;
     void DoOccupantChanged(void* occ);
 };

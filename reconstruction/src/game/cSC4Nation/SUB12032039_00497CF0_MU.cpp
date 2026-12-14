@@ -25,7 +25,7 @@ template <class T> struct ARef_00497CF0_00497CF0 {
     ~ARef_00497CF0_00497CF0() { if (p) p->Release(); }
     T* p;
 };
-struct Entry_00497CF0_00497CF0 { unsigned p; Name_00497CF0_00497CF0 name; char p2[0x10]; int type; };
+struct Entry_00497CF0_00497CF0 { unsigned p; Name_00497CF0_00497CF0 name; char pad_u1[0x10]; int type; };
 struct Dir_00497CF0_00497CF0 {
     Dir_00497CF0_00497CF0(const void* path, bool a, bool b, bool c);
     ~Dir_00497CF0_00497CF0();

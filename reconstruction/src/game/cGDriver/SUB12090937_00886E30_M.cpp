@@ -10,7 +10,7 @@ struct D3DDEVICEDESC7 {
 	unsigned short wMaxUserClipPlanes, wMaxVertexBlendMatrices;
 	unsigned dwVertexProcessingCaps, dwReserved1, dwReserved2, dwReserved3, dwReserved4;
 };
-struct cCaps { char pad[0x21]; bool stencil; char p22[2]; int texUnits; bool multiTex; bool f29; bool f2a; bool f2b; char p2c; bool f2d; bool f2e; bool persp; bool f30; };
+struct cCaps { char pad_0xad[0x21]; bool stencil; char pad_0x22[2]; int texUnits; bool multiTex; bool f29; bool f2a; bool f2b; char p2c; bool f2d; bool f2e; bool persp; bool f30; };
 void __stdcall FillCaps(D3DDEVICEDESC7 d, cCaps *c)
 {
 	c->stencil = d.dwStencilCaps != 0;

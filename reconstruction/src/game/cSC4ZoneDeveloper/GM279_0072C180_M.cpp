@@ -1,7 +1,7 @@
-struct N279_0072C180 { char pad[0x14]; int v; char b0, b1; };
+struct N279_0072C180 { char pad_0xad[0x14]; int v; char b0, b1; };
 struct M279_0072C180 { N279_0072C180 *header; void Find(N279_0072C180 **out, int *key); };
 struct T279_0072C180 {
-  char pad[0xf0];
+  char pad_0xad[0xf0];
   M279_0072C180 m;
   void Get(int *k, int *o1, char *o2, char *o3);
 };

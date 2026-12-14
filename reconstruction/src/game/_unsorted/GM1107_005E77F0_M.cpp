@@ -4,7 +4,7 @@ struct Ob { virtual void a0(); virtual void a1(); virtual void a2(); virtual voi
 struct Nm { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual const char *Str(); };
 struct Nd {
     int c; Nd *parent, *left, *right;
-    char pad[0x24 - 0x10];
+    char pad_0x10[0x24 - 0x10];
     Ob *obj; int p28; Nm nm;
 };
 struct Tr {

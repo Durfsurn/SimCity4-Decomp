@@ -17,11 +17,11 @@ struct P8_006C9AD0 { V4_006C9AD0(pa) V4_006C9AD0(pb) virtual void Do(int a, U *u
 struct Q_006C9AD0 { V16_006C9AD0(qa) V16_006C9AD0(qb) V4_006C9AD0(qc) virtual void Find(L *l, V3_006C9AD0 *a, V3_006C9AD0 *b, unsigned id, int n); };
 struct S_006C9AD0_006C9AD0 {
 	V16_006C9AD0(sa) V1_006C9AD0(sb) virtual float H(int *r, int a, int b);
-	char pad1[0x1c];
+	char pad_0xad1[0x1c];
 	P8_006C9AD0 *p20;
-	char pad2[4];
+	char pad_0xad2[4];
 	Q_006C9AD0 *q28;
-	char pad3[0x58 - 0x2c];
+	char pad_0x2c[0x58 - 0x2c];
 	unsigned id58;
 	void F(A *a, int b, int c, int d);
 };

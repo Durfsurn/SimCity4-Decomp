@@ -33,13 +33,13 @@ public:
 	virtual void v16() = 0; virtual void v17() = 0; virtual void v18() = 0; virtual void v19() = 0; virtual void v20() = 0; virtual void v21() = 0; virtual void v22() = 0;
 	virtual int Width() = 0;    // slot 23 (0x5C)
 	virtual int Height() = 0;   // slot 24 (0x60)
-	char pad0[0x48 - 4];
+	char pad_0x4[0x48 - 4];
 	HWND hwnd;   // +0x48
-	char pad1[0x64 - 0x4c];
+	char pad_0x4c[0x64 - 0x4c];
 	int m64;
-	char pad2[0xa0 - 0x68];
+	char pad_0x68[0xa0 - 0x68];
 	f98EvA *objA;   // +0xA0
-	char padA4[4];
+	char pad_0xada4[4];
 	f98EvB *objB;   // +0xA8
 	void OnMouseMove(HWND h, int x, int y, uint8_t keys);
 	void OnWheel(HWND h, int x, int y, int wparam);

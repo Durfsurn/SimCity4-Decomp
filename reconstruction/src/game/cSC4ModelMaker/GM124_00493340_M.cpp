@@ -10,7 +10,7 @@ struct G124A_00493340 {
     virtual G124O_00493340 *Get();
 };
 struct G124_00493340 {
-    char pad[0x50]; char flag; char pad1[0x60 - 0x51]; G124B_00493340 *b;
+    char pad_0xad[0x50]; char flag; char pad_0x51[0x60 - 0x51]; G124B_00493340 *b;
     void F492440(G124A_00493340 *a, int x, int z);
     bool Do(G124A_00493340 *a, int x);
 };

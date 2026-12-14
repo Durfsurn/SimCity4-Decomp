@@ -9,7 +9,7 @@
 struct Sub3_00665CE0 { V64 V16 V16 V4 V1 V1 virtual void Set(const unsigned* d, int n); };
 struct Arg3_00665CE0 { V4 V1 V1 virtual void Apply(Sub3_00665CE0* s); };
 struct Pr3_00665CE0 { unsigned a, b; };
-struct C3_00665CE0 { char p0[4]; Sub3_00665CE0 s4; char p8[0x20]; Pr3_00665CE0* pb; Pr3_00665CE0* pe; void F(Arg3_00665CE0* a); };
+struct C3_00665CE0 { char pad_u1[4]; Sub3_00665CE0 s4; char pad_u2[0x20]; Pr3_00665CE0* pb; Pr3_00665CE0* pe; void F(Arg3_00665CE0* a); };
 #pragma code_seg(".text$00665CE0")
 void C3_00665CE0::F(Arg3_00665CE0* a)
 {

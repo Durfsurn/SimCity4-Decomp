@@ -1,6 +1,6 @@
 struct E181 { int a; int b; };
 struct G181_00509920 {
-  char pad[0xb4];
+  char pad_0xad[0xb4];
   E181 **b4;
   E181 **b8;
   int M();

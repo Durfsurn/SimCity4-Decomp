@@ -1,6 +1,6 @@
 struct G131_007A9390 { virtual void p0(); virtual void p1(); virtual void p2(); virtual void p3(); virtual void p4(); virtual void p5(); virtual void Reg(void *w, unsigned id); };
 extern G131_007A9390 *DAT_00b43ccc;
-struct P131_007A9390 { char pad[0xdc]; int f; };
+struct P131_007A9390 { char pad_0xad[0xdc]; int f; };
 struct W131_007A9390 {
   bool Pre();
   bool Base();

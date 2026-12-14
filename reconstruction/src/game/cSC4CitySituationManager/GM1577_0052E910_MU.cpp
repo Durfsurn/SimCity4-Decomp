@@ -129,7 +129,7 @@ char FUN_005fd480_0052E910(void*, uint, void*);
 Main_0052E910* FUN_00913c46_0052E910();
 struct View_0052E910 { void FUN_0046d3a0(int, int); };
 struct CSM_0052E910 {
-    char p0[0x10]; char f10[0xa28 - 0x10]; Rc_0052E910* cur; View_0052E910* view; char p1[0xa48 - 0xa30]; int mode;
+    char pad_u1[0x10]; char f10[0xa28 - 0x10]; Rc_0052E910* cur; View_0052E910* view; char pad_0xa30[0xa48 - 0xa30]; int mode;
     void FUN_0052cc50_0052E910(Rc_0052E910*, void*, Sit_0052E910*);
     void FUN_0052e910(void* a, Sit_0052E910* b);
 };

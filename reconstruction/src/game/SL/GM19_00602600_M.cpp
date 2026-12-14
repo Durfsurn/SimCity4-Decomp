@@ -1,4 +1,4 @@
-struct G19Sv { virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4();
+struct G19Sv { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10();
   virtual int Get(unsigned a, unsigned b, void* out); };
 G19Sv* __cdecl GetSrv_8793EC();
 struct G19H1 { void* p; G19H1() { p = 0; } ~G19H1(); };

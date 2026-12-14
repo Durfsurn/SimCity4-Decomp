@@ -555,7 +555,7 @@ struct H6c6e90_00527320 { void Dtor(); };
 #pragma code_seg(".text$00527320")
 struct __declspec(novtable) B0_527_00527320 { virtual void a0_00527320(); __forceinline ~B0_527_00527320(); }; struct B1_527_00527320 { virtual void a1_00527320(); }; struct B2_527_00527320 { virtual void a2(); }; struct B3_527_00527320 { virtual void a3_00527320(); }; struct B4_527_00527320 { virtual void a4_00527320(); };
 struct P527_00527320 { V0_00527320 *p; __forceinline ~P527_00527320() { if (p) p->s2(); } };
-struct C527_00527320 : B0_527_00527320, B1_527_00527320, B2_527_00527320, B3_527_00527320, B4_527_00527320 { char pad[0xaf8 - 0x14]; P527_00527320 m; ~C527_00527320(); };
+struct C527_00527320 : B0_527_00527320, B1_527_00527320, B2_527_00527320, B3_527_00527320, B4_527_00527320 { char pad_0x14[0xaf8 - 0x14]; P527_00527320 m; ~C527_00527320(); };
 __forceinline B0_527_00527320::~B0_527_00527320()
 {
     undefined4 *arg1 = (undefined4 *)this;

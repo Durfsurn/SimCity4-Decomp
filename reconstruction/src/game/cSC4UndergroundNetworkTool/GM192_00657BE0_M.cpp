@@ -133,9 +133,9 @@ struct G192E_00657BE0 {
 struct G192N_00657BE0 { G192N_00657BE0 *next, *prev; G192E_00657BE0 *e; };
 void __cdecl G192Fr_0090CF63(void *p);
 struct G192T_00657BE0 {
-  char pad0[0x48]; G192X_00657BE0 *f48;
-  char pad1[0x208-0x4c]; int f208;
-  char pad2[0x384-0x20c]; G192N_00657BE0 *l384, *l388;
+  char pad_0xad0[0x48]; G192X_00657BE0 *f48;
+  char pad_0x4c[0x208-0x4c]; int f208;
+  char pad_0x20c[0x384-0x20c]; G192N_00657BE0 *l384, *l388;
   void F625580();
   void Clear();
 };

@@ -9,7 +9,6 @@ template <int N> struct SlotIdx {};
 template <int N> struct Fill : Fill<N - 1> { virtual void f(SlotIdx<N>) = 0; };
 template <> struct Fill<0> {};
 #define IFACE(name, slot, ret, args) struct name : Fill<slot> { virtual ret m args = 0; }
-#define FLD(T, off) (*(T *)((char *)this + (off)))
 
 class cRZCriticalSection
 {
@@ -85,7 +84,7 @@ CIFACE(LCommit, 17, long, ());
 extern void __cdecl SndCheck(long hr);   // 0x00949ADE
 
 struct SVl10
-{
+{ char pad_0x0[0x10]; void * f_0x10; 
 	void Commit();
 	void GetPos(float *x, float *y, float *z);
 	bool SetPos(float x, float y, float z);
@@ -93,7 +92,7 @@ struct SVl10
 	bool SetOrient(float fx, float fy, float fz, float tx, float ty, float tz);
 };
 struct SVl0c
-{
+{ char pad_0x0[0x8]; float f_0x8; void * f_0xc; 
 	void GetVel(float *x, float *y, float *z);
 	bool SetVel(float x, float y, float z);
 	void GetAll(float *px, float *py, float *pz, float *vx, float *vy, float *vz, float *fx, float *fy, float *fz, float *tx, float *ty, float *tz);
@@ -108,17 +107,17 @@ struct SVl0c
 #pragma code_seg(".text$008787D7")
 void SVl10::Commit()
 {
-	if (FLD(void *, 0x10))
-		SndCheck(((LCommit *)FLD(void *, 0x10))->m());
+	if (f_0x10)
+		SndCheck(((LCommit *)f_0x10)->m());
 }
 
 #pragma code_seg(".text$008787EE")
 void SVl10::GetPos(float *x, float *y, float *z)
 {
-	if (FLD(void *, 0x10))
+	if (f_0x10)
 	{
 		sV3 v;
-		((LGetPos *)FLD(void *, 0x10))->m(&v);
+		((LGetPos *)f_0x10)->m(&v);
 		*x = v.x;
 		*y = v.y;
 		*z = v.z;
@@ -128,15 +127,15 @@ void SVl10::GetPos(float *x, float *y, float *z)
 #pragma code_seg(".text$00878823")
 bool SVl10::SetPos(float x, float y, float z)
 {
-	((LSetPos *)FLD(void *, 0x10))->m(x, y, z, 0);
-	return ((LCommit *)FLD(void *, 0x10))->m() == 0;
+	((LSetPos *)f_0x10)->m(x, y, z, 0);
+	return ((LCommit *)f_0x10)->m() == 0;
 }
 
 #pragma code_seg(".text$0087885D")
 void SVl0c::GetVel(float *x, float *y, float *z)
 {
 	sV3 v;
-	((LGetVel *)FLD(void *, 0xC))->m(&v);
+	((LGetVel *)f_0xc)->m(&v);
 	*x = v.x;
 	*y = v.y;
 	*z = v.z;
@@ -145,14 +144,14 @@ void SVl0c::GetVel(float *x, float *y, float *z)
 #pragma code_seg(".text$0087888C")
 bool SVl0c::SetVel(float x, float y, float z)
 {
-	return ((LSetVel *)FLD(void *, 0xC))->m(x, y, z, 1) == 0;
+	return ((LSetVel *)f_0xc)->m(x, y, z, 1) == 0;
 }
 
 #pragma code_seg(".text$008788B9")
 void SVl10::GetOrient(float *fx, float *fy, float *fz, float *tx, float *ty, float *tz)
 {
 	sV3 f, t;
-	((LGetOrient *)FLD(void *, 0x10))->m(&f, &t);
+	((LGetOrient *)f_0x10)->m(&f, &t);
 	*fx = f.x;
 	*fy = f.y;
 	*fz = f.z;
@@ -164,22 +163,22 @@ void SVl10::GetOrient(float *fx, float *fy, float *fz, float *tx, float *ty, flo
 #pragma code_seg(".text$00878904")
 bool SVl10::SetOrient(float fx, float fy, float fz, float tx, float ty, float tz)
 {
-	return ((LSetOrient *)FLD(void *, 0x10))->m(fx, fy, fz, tx, ty, tz, 1) == 0;
+	return ((LSetOrient *)f_0x10)->m(fx, fy, fz, tx, ty, tz, 1) == 0;
 }
 
 #pragma code_seg(".text$00878947")
 void SVl0c::GetAll(float *px, float *py, float *pz, float *vx, float *vy, float *vz, float *fx, float *fy, float *fz, float *tx, float *ty, float *tz)
 {
 	sV3 v, w;
-	((LGetPos *)FLD(void *, 0xC))->m(&v);
+	((LGetPos *)f_0xc)->m(&v);
 	*px = v.x;
 	*py = v.y;
 	*pz = v.z;
-	((LGetVel *)FLD(void *, 0xC))->m(&v);
+	((LGetVel *)f_0xc)->m(&v);
 	*vx = v.x;
 	*vy = v.y;
 	*vz = v.z;
-	((LGetOrient *)FLD(void *, 0xC))->m(&v, &w);
+	((LGetOrient *)f_0xc)->m(&v, &w);
 	*fx = v.x;
 	*fy = v.y;
 	*fz = v.z;
@@ -191,17 +190,17 @@ void SVl0c::GetAll(float *px, float *py, float *pz, float *vx, float *vy, float 
 #pragma code_seg(".text$008789E0")
 bool SVl0c::SetAll(float px, float py, float pz, float vx, float vy, float vz, float fx, float fy, float fz, float tx, float ty, float tz)
 {
-	((LSetPos *)FLD(void *, 0xC))->m(px, py, pz, 1);
-	((LSetVel *)FLD(void *, 0xC))->m(vx, vy, vz, 1);
-	((LSetOrient *)FLD(void *, 0xC))->m(fx, fy, fz, tx, ty, tz, 1);
-	return ((LCommit *)FLD(void *, 0xC))->m() == 0;
+	((LSetPos *)f_0xc)->m(px, py, pz, 1);
+	((LSetVel *)f_0xc)->m(vx, vy, vz, 1);
+	((LSetOrient *)f_0xc)->m(fx, fy, fz, tx, ty, tz, 1);
+	return ((LCommit *)f_0xc)->m() == 0;
 }
 
 #pragma code_seg(".text$00878A74")
 void SVl0c::GetDoppler(float *p)
 {
-	if (FLD(void *, 0xC))
-		((LGetDoppler *)FLD(void *, 0xC))->m(p);
+	if (f_0xc)
+		((LGetDoppler *)f_0xc)->m(p);
 	else
 		*p = 0.0f;
 }
@@ -209,25 +208,25 @@ void SVl0c::GetDoppler(float *p)
 #pragma code_seg(".text$00878A94")
 bool SVl0c::SetDoppler(float f)
 {
-	if (FLD(void *, 0xC))
-		return ((LSetDoppler *)FLD(void *, 0xC))->m(f, 0) == 0;
+	if (f_0xc)
+		return ((LSetDoppler *)f_0xc)->m(f, 0) == 0;
 	return true;
 }
 
 #pragma code_seg(".text$00878AB9")
 bool SVl0c::SetDist(float f)
 {
-	FLD(float, 8) = f;
-	if (FLD(void *, 0xC))
-		return ((LSetDist *)FLD(void *, 0xC))->m(f, 0) == 0;
+	f_0x8 = f;
+	if (f_0xc)
+		return ((LSetDist *)f_0xc)->m(f, 0) == 0;
 	return true;
 }
 
 #pragma code_seg(".text$00878AE3")
 void SVl0c::GetRolloff(float *p)
 {
-	if (FLD(void *, 0xC))
-		((LGetRolloff *)FLD(void *, 0xC))->m(p);
+	if (f_0xc)
+		((LGetRolloff *)f_0xc)->m(p);
 	else
 		*p = 0.0f;
 }
@@ -235,8 +234,8 @@ void SVl0c::GetRolloff(float *p)
 #pragma code_seg(".text$00878B03")
 bool SVl0c::SetRolloff(float f)
 {
-	if (FLD(void *, 0xC))
-		return ((LSetRolloff *)FLD(void *, 0xC))->m(f, 0) == 0;
+	if (f_0xc)
+		return ((LSetRolloff *)f_0xc)->m(f, 0) == 0;
 	return true;
 }
 #pragma code_seg()

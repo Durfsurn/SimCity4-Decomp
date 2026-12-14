@@ -1,6 +1,6 @@
 struct G69_007BFBA0 {
 	bool Amc(); void Rel();
-	char p[0x130]; int px, py;
+	char pad_u1[0x130]; int px, py;
 	bool Up(int x, int y, unsigned f);
 };
 #pragma code_seg(".text$007BFBA0")

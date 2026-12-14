@@ -13,13 +13,13 @@ struct RefArr_5F5_005F5D80 { Ref_5F5_005F5D80 a[11]; };
 struct D_5F5_005F5D80 {
     void *vt0;
     E_5F5_005F5D80 e;
-    char pad0[0x6c - 0x10];
+    char pad_0x10[0x6c - 0x10];
     B6C_5F5_005F5D80 b6c;
-    char pad1[0x98 - 0x70];
+    char pad_0x70[0x98 - 0x70];
     Str_5F5_005F5D80 s;
-    char pad2[0x4bc - 0xa0];
+    char pad_0xa0[0x4bc - 0xa0];
     Vec_5F5_005F5D80 v;
-    char pad3[0x548 - 0x4c8];
+    char pad_0x4c8[0x548 - 0x4c8];
     RefArr_5F5_005F5D80 refs;
     M574_5F5_005F5D80 m;
     void Dtor();

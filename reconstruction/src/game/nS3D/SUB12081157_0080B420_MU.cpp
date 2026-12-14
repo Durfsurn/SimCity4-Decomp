@@ -1,7 +1,7 @@
 struct T80B_0080B420 { int a, b, c; };
 void FUN_0080aef0_0080B420(int h, int idx, void *out);
 struct S80B_0080B420 {
-    int m0; int h; char pad8[0x1c - 8]; int conv; int count; int pad24; int pos;
+    int m0; int h; char pad_0x8[0x1c - 8]; int conv; int count; int pad24; int pos;
     void Convert(T80B_0080B420 *t, void *out);
 };
 #pragma code_seg(".text$0080B420")

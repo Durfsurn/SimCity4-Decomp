@@ -439,7 +439,7 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 
 int _memmove(...);
 #pragma code_seg(".text$006112A0")
-struct NM_2A0 { char pad[0x7c]; std::vector<V0 *> v; };
+struct NM_2A0 { char pad_0xad[0x7c]; std::vector<V0 *> v; };
 void __fastcall FUN_006112a0(NM_2A0 *arg1, int _edx, V0 *arg2)
 {
     std::vector<V0 *>::iterator it = std::find(arg1->v.begin(), arg1->v.end(), arg2);

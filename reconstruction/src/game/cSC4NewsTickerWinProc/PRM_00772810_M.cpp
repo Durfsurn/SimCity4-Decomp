@@ -11,7 +11,7 @@ struct G994_WinB { V4 V4 V1 V1 V1 virtual G994_Root* Root(); };
 struct G994_Win40 { V1 V1 V1 virtual G994_WinB* Get3(); };
 struct G994_NTPrim { V4 V4 V1 virtual void V9(); V1 virtual void V11(); void RegisterMN(bool); };
 struct G994_NTS {
-    virtual void d0(); char pad[0x3c]; G994_Win40* m40; char m44; bool on;
+    virtual void d0(); char pad_0xad[0x3c]; G994_Win40* m40; char m44; bool on;
     G994_NTPrim* P() { return (G994_NTPrim*)((char*)this - 4); }
     bool Do(void* win, unsigned* msg);
 };

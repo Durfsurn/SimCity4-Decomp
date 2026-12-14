@@ -1,6 +1,6 @@
 //@@block 004B5D10
 struct G193L_004B5D10 { G193L_004B5D10 *next; G193L_004B5D10 *prev; int val; };
-struct G193N_004B5D10 { int color; G193N_004B5D10 *parent; G193N_004B5D10 *left; G193N_004B5D10 *right; char pad[0x24 - 0x10]; G193L_004B5D10 *lhead; };
+struct G193N_004B5D10 { int color; G193N_004B5D10 *parent; G193N_004B5D10 *left; G193N_004B5D10 *right; char pad_0x10[0x24 - 0x10]; G193L_004B5D10 *lhead; };
 struct G193_004B5D10 {
 	G193N_004B5D10 *head;
 	int *GetItem(int key);

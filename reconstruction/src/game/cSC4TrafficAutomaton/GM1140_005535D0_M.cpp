@@ -79,10 +79,10 @@ struct cSC4TrafficAutomaton_00a9bfe0_VT {        // vtable 00a9bfe0, 34 slots (O
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
 struct EffMgr { bool Stop(int); };
-struct TMgr { char p[0xab8]; EffMgr eff; };
+struct TMgr { char pad_u1[0xab8]; EffMgr eff; };
 struct PSys { void Delete(int); static void Shutdown(); };
 struct IFx { V1 V1 virtual void Release(); V1 virtual void F4(int); };
-struct TState { int p0; int type; char p8[0x5c]; int f64, f68; PSys *f6c; int f70; IFx *f74; };
+struct TState { int p0; int type; char pad_u2[0x5c]; int f64, f68; PSys *f6c; int f70; IFx *f74; };
 struct TAuto {
     V16 V4 V4 V4 V1 V1 virtual void Set30(int, int); virtual bool Chk31(int);
     V64 V16 V16 V4 V1 V1 virtual void F134();

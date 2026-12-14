@@ -9,7 +9,7 @@ struct Node4B3_004B3B40 {
     std::vector<std::vector<int> > v4;
     std::vector<int> v10;
     std::list<int> l1c;
-    char pad[0x54 - 0x20];
+    char pad_0x20[0x54 - 0x20];
     Node4B3_004B3B40 *next;
     void operator delete(void *p)
     {
@@ -26,7 +26,7 @@ struct Node4B3_004B3B40 {
 };
 void __cdecl Free4B3_004B3B40(void *);   // 0x5E5620
 struct Grid4B3_004B3B40 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     Node4B3_004B3B40 **cells;
     int w, h;
     void Remove(Node4B3_004B3B40 *);   // 0x4AFB10

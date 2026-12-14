@@ -12,7 +12,7 @@ struct G169C_00494900 {
     virtual G169A_00494900* f0c();
 };
 struct G169_00494900 {
-    char pad[0x20];
+    char pad_0xad[0x20];
     int a20, a24;
     void M1(G169A_00494900*, int, int);
     void M2(G169A_00494900*, int);

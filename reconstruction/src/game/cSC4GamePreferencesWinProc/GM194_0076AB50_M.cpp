@@ -79,7 +79,7 @@ struct G194L_0076AB50 { char b[4]; G194L_0076AB50(int a, int b, int c, int d); ~
 extern G194G_0076AB50 *DAT_00b43ce0;
 G194S_0076AB50 *__cdecl FUN_008793ec();
 struct G194_0076AB50 {
-    char pad[4]; G194F_0076AB50 *f4;
+    char pad_0xad[4]; G194F_0076AB50 *f4;
     void F_0076aab0();
     bool M();
 };

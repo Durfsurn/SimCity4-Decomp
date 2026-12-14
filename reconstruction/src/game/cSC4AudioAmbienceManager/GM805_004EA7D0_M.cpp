@@ -15,7 +15,7 @@ char __cdecl GetU_5FD480(Hold *h, unsigned id, unsigned *out);
 char __cdecl GetV_5FFCC0(Hold *h, unsigned id, Vec3 *out);
 void __cdecl Del_90CF63(void *p);
 struct S_004EA7D0 {
-	char pad[0x118];
+	char pad_0xad[0x118];
 	Sim *sim;
 	int cnt;
 	char AddSnd(Occ *o, unsigned v, int f);

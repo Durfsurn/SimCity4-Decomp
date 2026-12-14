@@ -9,7 +9,7 @@ template <> struct Fill<0> {};
 
 struct cGZMessage { uint32_t type, data1, data2, data3; };
 
-struct lua_State { char pad0[0x10]; void *l_G; char pad1[0x2e - 0x14]; unsigned short nCcalls; };
+struct lua_State { char pad_0xad0[0x10]; void *l_G; char pad_0x14[0x2e - 0x14]; unsigned short nCcalls; };
 struct lua_Debug { int event; const char *name; const char *namewhat; const char *what; const char *source; int currentline; char rest[0x60 - 0x18]; };
 extern "C" {
 int lua_getstack(lua_State *L, int level, lua_Debug *ar);
@@ -18,7 +18,7 @@ int lua_yield(lua_State *L, int nresults);
 }
 typedef int (*lua_CFunction)(lua_State *L);
 
-struct sDbgCtx { char pad[0x49]; char flag; char pad2[2]; int line; };
+struct sDbgCtx { char pad_0xad[0x49]; char flag; char pad_0xad2[2]; int line; };
 
 // cSCLua slots (see LuaThreads.cpp)
 class cSCLua : public Fill<4>
@@ -308,8 +308,8 @@ struct cSvcP
 	operator T *() const { return p; }
 };
 struct sInfo;
-struct sBp { char pad[0x1c]; char f1c; };
-struct cMapNode { char pad[0x14]; sInfo *value; };
+struct sBp { char pad_0xad[0x1c]; char f1c; };
+struct cMapNode { char pad_0xad[0x14]; sInfo *value; };
 struct cMapIt { cMapNode *node; cMapIt() {} cMapIt(const cMapIt &o) : node(o.node) {} };
 struct cDbgMap
 {
@@ -318,11 +318,11 @@ struct cDbgMap
 };
 struct cSubIf { virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4(); virtual void s5(); virtual void s6(); virtual void s7(); virtual void s8();
 	virtual bool v9(uint32_t x, int y); virtual void s10(); virtual void s11(); virtual void s12(); virtual void v13(uint32_t x); };
-struct sBp2 { char pad[0x1c]; char f1c; char pad2[3]; char pad3[4]; };
+struct sBp2 { char pad_0xad[0x1c]; char f1c; char pad_0xad2[3]; char pad_0xad3[4]; };
 #include <vector>
-struct cOutIf { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(const char *p, uint32_t n); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11(); virtual void v12(); virtual void v13(); virtual void v14(); virtual void v15(int x); };
-struct sBpB { char pad[0x1c]; char f1c; char pad1[3]; char pad2[4]; std::vector<char> v; };
-struct sBpC { char pad[0x20]; cSubIf sub; };
+struct cOutIf { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(const char *p, uint32_t n); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void v9(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void v13(); virtual void vfn_0x38(); virtual void vfn_0x3c(int x); };
+struct sBpB { char pad_0xad[0x1c]; char f1c; char pad_0xad1[3]; char pad_0xad2[4]; std::vector<char> v; };
+struct sBpC { char pad_0xad[0x20]; cSubIf sub; };
 
 struct Obj15
 {
@@ -405,13 +405,13 @@ bool Obj15::fn8B5110(int key, uint32_t a, uint32_t b, cOutIf *out)
 		info = it.node->value;
 	else
 		info = 0;
-	out->v15(0);
+	out->vfn_0x3c(0);
 	if (info)
 	{
 		sBpB *bp = (sBpB *)Fn8B42C0(info, a, b, false, (char *)&k);
 		if (bp)
 		{
-			out->v3(&bp->v[0], bp->v.size());
+			out->vfn_0xc(&bp->v[0], bp->v.size());
 			return true;
 		}
 	}

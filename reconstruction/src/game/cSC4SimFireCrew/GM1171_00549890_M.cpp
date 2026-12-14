@@ -80,7 +80,7 @@ struct cSC4SimFireCrew_00a9b400_VT {        // vtable 00a9b400, 34 slots (OpenSC
 #define V64 V16 V16 V16 V16
 typedef unsigned char uchar;
 struct Key { unsigned a, b, c; };
-struct Rec { char p[0x30]; int v30; };
+struct Rec { char pad_u1[0x30]; int v30; };
 struct Res { V16 V16 V4 V4 V4 virtual Rec* s44(Key*); };
 struct Base4 { V4 V1 virtual char s5(); };
 struct Sub20 { V1 V1 V1 virtual void s3(int); };
@@ -97,9 +97,9 @@ struct Crew {
 	V16 V4 V4 V4 V1 V1 virtual void s30(int, int);
 	V64 V64 V4 V4 V4 V1 V1 V1 virtual Res* s174();
 	Base4 b4;
-	char p1[0x18];
+	char pad_u2[0x18];
 	Sub20 s20;
-	char p2[0x14];
+	char pad_u3[0x14];
 	char a38[0x270 - 0x38];
 	Occ* occ;
 	float f274;

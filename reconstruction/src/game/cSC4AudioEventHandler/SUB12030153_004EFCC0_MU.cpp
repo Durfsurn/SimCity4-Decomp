@@ -63,7 +63,7 @@ extern "C" IFw_004EFCC0* FUN_00913c1a_004EFCC0();
 struct AudB0_004EFCC0 { void* b0; void* b4; };
 struct AudB8_004EFCC0 { void* b8; };
 struct cAudH_004EFCC0 : AudB0_004EFCC0, AudB8_004EFCC0 {
-    char p0c[0x20];
+    char pad_0xc[0x20];
     std::list<IObj_004EFCC0*, AudAlloc_004EFCC0<IObj_004EFCC0*> > m2c;
     void F(Msg_004EFCC0* msg);
 };

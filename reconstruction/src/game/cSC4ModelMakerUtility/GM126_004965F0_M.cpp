@@ -1,5 +1,5 @@
 struct G126P_004965F0 { virtual void d0(); virtual void d1(); virtual void d2(); virtual bool Has_004965F0(unsigned id); };
-struct G126Q_004965F0 { virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual G126P_004965F0 *Get_004965F0(); };
+struct G126Q_004965F0 { virtual void d0(); virtual void d1(); virtual void d2(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual G126P_004965F0 *Get_004965F0(); };
 #pragma code_seg(".text$004965F0")
 bool G126Fn_004965F0(G126Q_004965F0 *q)
 {

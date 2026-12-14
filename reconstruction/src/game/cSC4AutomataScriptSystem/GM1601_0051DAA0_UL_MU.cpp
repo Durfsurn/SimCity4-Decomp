@@ -63,7 +63,7 @@ extern "C" void FUN_0090cf63_0051DAA0(void *);
 extern "C" void *memmove(void *, const void *, unsigned);
 struct LVal_0051DAA0 { V16 V4 V4 V4 virtual void s28(int); };
 struct LNode_0051DAA0 { LNode_0051DAA0 *next, *prev; LVal_0051DAA0 val; };
-struct Scr_0051DAA0 { char p0[0x18]; unsigned id; char p1[0x78 - 0x1c]; std::vector<unsigned long> vec; LNode_0051DAA0 *list; };
+struct Scr_0051DAA0 { char pad_u1[0x18]; unsigned id; char pad_0x1c[0x78 - 0x1c]; std::vector<unsigned long> vec; LNode_0051DAA0 *list; };
 typedef std::hash_map<std::string, Scr_0051DAA0*> HM_0051DAA0;
 struct H2_0051DAA0 { char m[0x10]; unsigned long v; };
 __forceinline unsigned *ucopy_0051DAA0(unsigned *f, unsigned *l, unsigned *d) {

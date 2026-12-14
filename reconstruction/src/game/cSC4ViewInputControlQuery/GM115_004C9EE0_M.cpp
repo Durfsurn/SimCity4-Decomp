@@ -1,5 +1,5 @@
 struct G115R_004C9EE0 { int a, b, c, d; };
-struct G115O_004C9EE0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); 
+struct G115O_004C9EE0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); 
  virtual void GetRect(G115R_004C9EE0 *r); };
 bool __cdecl G115F_004C7760(int a, int b, int c, int d, int e);
 #pragma code_seg(".text$004C9EE0")

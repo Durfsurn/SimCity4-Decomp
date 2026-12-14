@@ -4,8 +4,8 @@ struct G118I_007D28A0 {
     virtual void Set(unsigned);
 };
 struct G118C_007D28A0 {
-    char pad[0x30]; G118I_007D28A0 *dev;
-    char pad2[0x80 - 0x34];
+    char pad_0xad[0x30]; G118I_007D28A0 *dev;
+    char pad_0x34[0x80 - 0x34];
     unsigned f0 : 7; unsigned depth : 3; unsigned rest : 22;
     void SetDepthFunc(unsigned f);
 };

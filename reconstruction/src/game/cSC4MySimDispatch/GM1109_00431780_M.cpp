@@ -11,14 +11,14 @@ struct cSC4MySimDispatch_VT {        // vtable 00a857a4, 6 slots (OpenSC4 ABI ta
 // ---- end generated types ----
 struct G134Q_00431780 { virtual bool QI(unsigned id, void **out); virtual void AddRef(); virtual void Release(); };
 struct G134C_00431780 {
-    char pad0[0x40];
+    char pad_0xad0[0x40];
     unsigned f40;
-    char pad1[4];
+    char pad_0xad1[4];
     unsigned f48;
     static bool Bit(unsigned v, int n) { return ((v >> n) & 1) != 0; }
-    char pad2[0x10];
+    char pad_0xad2[0x10];
     G134Q_00431780 *f5c;
-    char pad3[0xb8];
+    char pad_0xad3[0xb8];
     void *f118;
     void *F();
 };

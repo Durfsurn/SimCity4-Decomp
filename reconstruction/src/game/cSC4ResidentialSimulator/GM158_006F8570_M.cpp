@@ -27,7 +27,7 @@ struct G158L_006F8570 { virtual void a0(); virtual void a1(); virtual void a2();
 struct G158M_006F8570 { G158O_006F8570 *Ctor_009134D6(); };
 void *__cdecl G158New_009133DA(unsigned n);
 extern G158L_006F8570 *DAT_00b43ccc;
-struct G158D_006F8570 { char pad[0x44]; bool on; int z; char pad2[0x10]; int v; };
+struct G158D_006F8570 { char pad_0xad[0x44]; bool on; int z; char pad_0xad2[0x10]; int v; };
 #pragma code_seg(".text$006F8570")
 bool __stdcall G158F_006F8570(G158D_006F8570 *d, int arg)
 {

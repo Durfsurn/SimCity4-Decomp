@@ -10,7 +10,7 @@ struct G134It_00477D00 {
     }
 };
 struct G134C_00477D00 {
-    char pad[0x44];
+    char pad_0xad[0x44];
     G134It_00477D00 beg;
     bool F(int i);
 };

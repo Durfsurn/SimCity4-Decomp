@@ -14,7 +14,7 @@ typedef void *(__cdecl *G97F_Fn)(u32_005EA2F0, void *);
 bool __cdecl G97F_5ff510_005EA2F0(void *a);
 struct G97F_Obj_005EA2F0 { G97F_Obj0_005EA2F0 *vt; };
 struct G97F_Notify_005EA2F0 { void F752af0_005EA2F0(u32_005EA2F0 x, u32_005EA2F0 z); };
-struct G97F_007418F0_005EA2F0 { char p0[0x28]; u32_005EA2F0 w; u32_005EA2F0 h; char p1[0x38-0x30]; u32_005EA2F0 stride; char p2[0x6c-0x3c]; unsigned char *cells; char p3[0xe8-0x70]; G97F_Notify_005EA2F0 *n; unsigned char on;
+struct G97F_007418F0_005EA2F0 { char pad_u1[0x28]; u32_005EA2F0 w; u32_005EA2F0 h; char pad_0x30[0x38-0x30]; u32_005EA2F0 stride; char pad_0x3c[0x6c-0x3c]; unsigned char *cells; char pad_0x70[0xe8-0x70]; G97F_Notify_005EA2F0 *n; unsigned char on;
   void Hide_005EA2F0(u32_005EA2F0 x, u32_005EA2F0 z, bool hide); };
 #pragma code_seg(".text$005EA2F0")
 void G97F_005EA2F0_005EA2F0::Add(u32_005EA2F0 *g)

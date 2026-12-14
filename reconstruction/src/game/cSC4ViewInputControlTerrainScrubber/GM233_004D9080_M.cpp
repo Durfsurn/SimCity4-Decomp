@@ -159,9 +159,9 @@ struct G233C_004D9080 {
   virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3();
   virtual void d4(); virtual void d5(); virtual void d6(); virtual void d7();
   virtual void V20(int a);
-  char f4; char pad1[0x23];
-  int f28, f2c, f30; char pad2[0x28];
-  G233M_004D9080 *f5c; G233B_004D9080 *f60; char pad3[0xc]; G233B_004D9080 *f70; char pad4[0x8c];
+  char f4; char pad_0xad1[0x23];
+  int f28, f2c, f30; char pad_0xad2[0x28];
+  G233M_004D9080 *f5c; G233B_004D9080 *f60; char pad_0xad3[0xc]; G233B_004D9080 *f70; char pad_0xad4[0x8c];
   int f100;
   bool Init();
   void Base_005FB1D0();

@@ -3,7 +3,7 @@ void *__stdcall lib_alloc(int n);
 #include <string.h>
 void lib_A2DDE0(void *p, int v, int n, int x);
 struct Pair { int a, b; };
-struct S1 { char pad[0x458]; int n; char pad2[0xa5c - 0x45c]; Pair e[1]; };
+struct S1 { char pad_0xad[0x458]; int n; char pad_0x45c[0xa5c - 0x45c]; Pair e[1]; };
 #pragma code_seg(".text$00A22110")
 void lib_A22110(S1 *s, unsigned char **out, int *size, int flag, int x)
 {
@@ -28,6 +28,6 @@ void lib_A22110(S1 *s, unsigned char **out, int *size, int flag, int x)
 }
 #pragma code_seg()
 struct Q4 { int r, g, b, a; };
-struct S2 { int magic; int ver; char pad[0x2a78 - 8]; int n; Q4 e[1]; };
+struct S2 { int magic; int ver; char pad_0x8[0x2a78 - 8]; int n; Q4 e[1]; };
 #pragma code_seg()
 // submitted: m3-a; model opus

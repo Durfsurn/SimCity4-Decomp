@@ -9,7 +9,7 @@ struct L6CF_006CFF00 {
     void Ins_004a86f0(It6CF_006CFF00 pos, CIt6CF_006CFF00 first, CIt6CF_006CFF00 last, const Tag6CF_006CFF00 *t);
 };
 struct O6CF_006CFF00 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     L6CF_006CFF00 lst;
     void Get(L6CF_006CFF00 *out);
 };

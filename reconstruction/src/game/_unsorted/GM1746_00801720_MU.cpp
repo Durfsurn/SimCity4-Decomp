@@ -1,6 +1,6 @@
 struct VB80_00801720_00801720 { int v; };
-struct C0_00801720_00801720 { virtual void b0_00801720() = 0; char pad[0x1c]; };
-struct B0_00801720_00801720 : C0_00801720_00801720, virtual VB80_00801720_00801720 { char pad[0x7c]; };
+struct C0_00801720_00801720 { virtual void b0_00801720() = 0; char pad_0xad[0x1c]; };
+struct B0_00801720_00801720 : C0_00801720_00801720, virtual VB80_00801720_00801720 { char pad_0xad[0x7c]; };
 struct S80_00801720_00801720 { virtual void f(int x) = 0; };
 struct D80_00801720_00801720 : B0_00801720_00801720, S80_00801720_00801720 {
     void b0_00801720();

@@ -72,7 +72,7 @@ struct R4A_004A65A0 {
     void FUN_00408420(char *, char *, char *);
 };
 struct Str4A_004A65A0 { void *vt; R4A_004A65A0 r; int f; };
-struct N4A_004A65A0 { char pad[0xc]; int key; };
+struct N4A_004A65A0 { char pad_0xad[0xc]; int key; };
 extern char PTR_FUN_00a80810_004A65A0;
 extern G4A_004A65A0 *DAT_00b43c94_004A65A0;
 extern char *PTR_s_region_ini_00b0954c_004A65A0;
@@ -87,7 +87,7 @@ struct C4A_004A65A0 {
     virtual void s9_004A65A0();
     V4
     virtual void s14_004A65A0(int *);
-    char pad4[0x1c]; char m20[0x34]; std::vector<N4A_004A65A0 *> m54; int m60;
+    char pad_0xad4[0x1c]; char m20[0x34]; std::vector<N4A_004A65A0 *> m54; int m60;
     __forceinline N4A_004A65A0 *First()
     {
         for (unsigned i = 0; i < m54.size(); i++)

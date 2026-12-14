@@ -36,9 +36,9 @@ __forceinline DNode84* Next84(DNode84* n)
 }
 
 struct Sim84 {
-    char pad0[0x10];
+    char pad_0xad0[0x10];
     int m10;
-    char pad1[0x4c - 0x14];
+    char pad_0x14[0x4c - 0x14];
     DMap84 mMap;
     DNode84* mHead2;
     void Update(unsigned key);

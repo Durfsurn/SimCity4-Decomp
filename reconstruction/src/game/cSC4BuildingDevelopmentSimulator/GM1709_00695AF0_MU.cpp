@@ -20,7 +20,7 @@ void *__cdecl FNew5d6220_00695AF0(unsigned);
 template<class T> inline const T& FMax_00695AF0(const T& a, const T& b) { return a < b ? b : a; }
 struct FObj_00695AF0 {
     V16 V4 V4 virtual char Add(FOcc_00695AF0 *); V1 virtual char Can(FOcc_00695AF0 *, int);
-    char pad[0x68];
+    char pad_0xad[0x68];
     FHeight_00695AF0 *m6c;
     void Calc_00695AF0(FORect_00695AF0 *r, FOut_00695AF0 *o);
     unsigned char Place(int a1, int a2, FV3_00695AF0 *pos, float w, float d, int a6, float h7);

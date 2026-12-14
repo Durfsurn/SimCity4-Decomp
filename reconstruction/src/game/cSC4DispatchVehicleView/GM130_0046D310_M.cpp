@@ -1,9 +1,9 @@
-struct G130I_0046D310 { char pad[0xf4]; int st; };
-struct G130N_0046D310 { char pad[0x14]; G130I_0046D310 it; };
+struct G130I_0046D310 { char pad_0xad[0xf4]; int st; };
+struct G130N_0046D310 { char pad_0xad[0x14]; G130I_0046D310 it; };
 struct G130V_0046D310 {
-    char pad[0x48];
+    char pad_0xad[0x48];
     G130N_0046D310 *end;
-    char pad2[0x98 - 0x4c];
+    char pad_0x4c[0x98 - 0x4c];
     int cur;
     G130N_0046D310 **Find_0046BE40(G130N_0046D310 **out, int id);
     void Upd_0046C8B0(G130I_0046D310 *p);

@@ -7,15 +7,15 @@ struct G57F_Xf_0057FCE0 {
         s = 1.0f; pos.x = 0.0f; pos.y = 0.0f; pos.z = 0.0f; flags = 0; cnt = 0;
     }
 };
-struct G57F_Fx_0057FCE0 { virtual void v0_0057FCE0(); virtual void v1_0057FCE0(); virtual void Release(); virtual void Start(int); virtual void v4(); virtual void v5_0057FCE0(); virtual void v6_0057FCE0(); virtual void v7_0057FCE0(); virtual void SetXform(G57F_Xf_0057FCE0*); virtual void v9_0057FCE0(); virtual void Bind(unsigned, void*); };
-struct G57F_Mgr_0057FCE0 { virtual void a0_0057FCE0(); virtual void a1_0057FCE0(); virtual void a2(); virtual void a3_0057FCE0(); virtual void a4_0057FCE0(); virtual void a5_0057FCE0(); virtual void a6_0057FCE0(); virtual bool Create(unsigned, G57F_Fx_0057FCE0**); };
+struct G57F_Fx_0057FCE0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); virtual void Start(int); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void SetXform(G57F_Xf_0057FCE0*); virtual void vfn_0x24(); virtual void Bind(unsigned, void*); };
+struct G57F_Mgr_0057FCE0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual bool Create(unsigned, G57F_Fx_0057FCE0**); };
 struct G57F_Alt_0057FCE0 {
-    virtual void a0_0057FCE0(); virtual void a1_0057FCE0(); virtual void a2(); virtual void a3_0057FCE0(); virtual void a4_0057FCE0(); virtual void a5_0057FCE0(); virtual void a6_0057FCE0();
-    virtual void a7_0057FCE0(); virtual void a8(); virtual void a9_0057FCE0(); virtual void a10_0057FCE0(); virtual void a11_0057FCE0(); virtual void a12_0057FCE0();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18();
+    virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30();
     virtual float GetAlt(float, float);
 };
 struct P3c_57F_0057FCE0 { float x, y, z; __forceinline P3c_57F_0057FCE0(const G57F_V2_0057FCE0 *v) : x(v->x), z(v->z) {} };
-struct G57F_Quake_0057FCE0 { char pad[0x2c]; G57F_Alt_0057FCE0* m1c; G57F_Mgr_0057FCE0* m20; void CreateFx(unsigned, const G57F_V2_0057FCE0*, bool, G57F_Fx_0057FCE0**); };
+struct G57F_Quake_0057FCE0 { char pad_0xad[0x2c]; G57F_Alt_0057FCE0* m1c; G57F_Mgr_0057FCE0* m20; void CreateFx(unsigned, const G57F_V2_0057FCE0*, bool, G57F_Fx_0057FCE0**); };
 #pragma code_seg(".text$0057FCE0")
 void G57F_Quake_0057FCE0::CreateFx(unsigned id, const G57F_V2_0057FCE0* pt, bool keep, G57F_Fx_0057FCE0** out)
 {

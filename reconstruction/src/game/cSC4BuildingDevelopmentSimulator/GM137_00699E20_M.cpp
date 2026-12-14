@@ -1,17 +1,17 @@
 struct G137Rec_00699E20 {
-	virtual void s0();
-	virtual void s1();
+	virtual void vfn_0x0();
+	virtual void vfn_0x4();
 	virtual void Release();
-	virtual void s3();
-	virtual void s4();
-	virtual void s5();
-	virtual void s6();
+	virtual void vfn_0xc();
+	virtual void vfn_0x10();
+	virtual void vfn_0x14();
+	virtual void vfn_0x18();
 	virtual unsigned Val();
 };
 struct G137Svc_00699E20 {
-	virtual void s0();
-	virtual void s1();
-	virtual void s2();
+	virtual void vfn_0x0();
+	virtual void vfn_0x4();
+	virtual void vfn_0x8();
 	virtual bool Get(void* a, unsigned id, G137Rec_00699E20** out, int x, int y);
 };
 extern G137Svc_00699E20* DAT_00b43ca8;

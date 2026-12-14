@@ -1,5 +1,5 @@
 struct Fmt_0082B200 { int fmt; int bits; };
-struct S { char p[0x2c]; int fmt; void GetFmt(Fmt_0082B200 *o); };
+struct S { char pad_u1[0x2c]; int fmt; void GetFmt(Fmt_0082B200 *o); };
 #pragma code_seg(".text$0082B200")
 void S::GetFmt(Fmt_0082B200 *o)
 {

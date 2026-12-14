@@ -31,7 +31,7 @@ extern char g_a8d40c_0047BBA0[];
 extern char g_a86364_0047BBA0[];
 void* __cdecl New7B_0047BBA0(unsigned);
 void __cdecl Del7B_0047BBA0(void*);
-struct cSC4WinLotConfigurationEditor_0047BBA0 { char p0[0x1e0]; unsigned m1e0; void Prepare3DView(); };
+struct cSC4WinLotConfigurationEditor_0047BBA0 { char pad_u1[0x1e0]; unsigned m1e0; void Prepare3DView(); };
 #pragma code_seg(".text$0047BBA0")
 void cSC4WinLotConfigurationEditor_0047BBA0::Prepare3DView()
 {

@@ -1,5 +1,5 @@
 struct G153St_006CF080 {
-    virtual void a0();
+    virtual void vfn_0x0();
     virtual void a4();
     virtual void a8();
     virtual void ac();
@@ -21,9 +21,9 @@ struct G153St_006CF080 {
 };
 struct G153Sub_006CF080 { void F005fd990(G153St_006CF080 *s); };
 struct G153_006CF080 {
-    char pad[4];
+    char pad_0xad[4];
     G153Sub_006CF080 sub;
-    char pad2[0x20 - 5];
+    char pad_0x5[0x20 - 5];
     int f20, f24, f28, f2c, f30;
     bool f34;
     bool Write(G153St_006CF080 *s);

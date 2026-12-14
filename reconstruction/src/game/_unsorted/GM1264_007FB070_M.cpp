@@ -105,7 +105,7 @@ extern undefined DAT_00b43ca8;
 extern undefined DAT_00b4e658;
 
 #pragma code_seg(".text$007FB070")
-struct G1264C_007FB070 { char pad[0x84]; unsigned char flags; unsigned char val; int F(unsigned v); };
+struct G1264C_007FB070 { char pad_0xad[0x84]; unsigned char flags; unsigned char val; int F(unsigned v); };
 int G1264C_007FB070::F(unsigned v)
 {
     bool b = v != 0;

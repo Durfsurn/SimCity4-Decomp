@@ -71,7 +71,7 @@ struct cISC4MySimPool_0042EC30 : cIGZUnknown2_0042EC30 {
     virtual OccMap_0042EC30* GetMySims();
 };
 struct cISC4City2_0042EC30 : cIGZUnknown2_0042EC30 {
-    char pad[0x144 - 0xc];
+    char pad_0xc[0x144 - 0xc];
 };
 #define VP_(a,b) a##b
 #define VP(a,b) VP_(a,b)
@@ -103,9 +103,9 @@ extern cISC4City_0042EC30* gCity_0042EC30;
 extern cIGZMessageServer2_0042EC30* gMsgServer_0042EC30;
 struct cSC4MySimAgentSimulator_0042EC30 {
     void* vt0; void* vt4; void* vt8;
-    bool mInit; char p0d[7];
+    bool mInit; char pad_0xd[7];
     AutoRef_0042EC30<cISC4MySim_0042EC30>* mMySims;
-    char p18[0x30 - 0x18];
+    char pad_0x18[0x30 - 0x18];
     AutoRef_0042EC30<cISC4City_0042EC30> mCity;
     AutoRef_0042EC30<cIGZMessageServer2_0042EC30> mMsgServer;
     bool Init();

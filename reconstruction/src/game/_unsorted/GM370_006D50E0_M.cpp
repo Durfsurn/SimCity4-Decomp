@@ -4,7 +4,7 @@ struct G370P_006D50E0 { V4(a) V4(b) virtual void v8(int *c); };
 struct G370N_006D50E0 { V16(a) V16(b) V16(c) V16(d) V16(e) V4(f) V4(g) V4(h) virtual void i0(); virtual void i1(); virtual void i2(); virtual void v95(int x, int z, int *a, int *b); };
 struct G370M_006D50E0 { V4(a) virtual void x0(); virtual void x1(); virtual void v6(int a, int b, int c); };
 struct G370T_006D50E0 {
-    char pad[0x20]; G370N_006D50E0 *n; char pad2[0x30 - 0x24]; G370M_006D50E0 *m;
+    char pad_0xad[0x20]; G370N_006D50E0 *n; char pad_0x24[0x30 - 0x24]; G370M_006D50E0 *m;
     void F(G370P_006D50E0 *p);
 };
 #pragma code_seg(".text$006D50E0")

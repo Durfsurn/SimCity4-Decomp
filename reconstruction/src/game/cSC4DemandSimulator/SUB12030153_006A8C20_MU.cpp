@@ -22,7 +22,7 @@ struct IRect_006A8C20 { int x0, y0, x1, y1;
   IRect_006A8C20() {}
   IRect_006A8C20(int a, int b, int c, int d) { x0 = a; y0 = b; x1 = c; y1 = d; } };
 struct It {
-  char p0[0x10];
+  char pad_u1[0x10];
   IRect_006A8C20 r;
   It *FUN_0060ce90();
   void Norm_006A8C20() { if (r.x1 < r.x0) r.x1 = r.x0; if (r.y1 < r.y0) r.y1 = r.y0; }
@@ -45,13 +45,13 @@ extern "C" void FUN_006a7840_006A8C20();
 struct Dem_006A8C20;
 extern "C" char __cdecl FUN_006a7ca0_006A8C20(Dem_006A8C20 *d);
 struct Dem_006A8C20 {
-  char p0[0xc];
+  char pad_u2[0xc];
   char bc;
   char bd;
-  char pe[6];
+  char pad_u3[6];
   int m14;
   It *m18;
-  char p1c[0xc];
+  char pad_0x1c[0xc];
   int m28[3];
   Grid_006A8C20 *m34;
   Bus_006A8C20 *m38;
@@ -60,7 +60,7 @@ struct Dem_006A8C20 {
   Rc_006A8C20 *m44;
   Rc_006A8C20 *m48;
   Rc_006A8C20 *m4c;
-  char p50[0x50];
+  char pad_0x50[0x50];
   int ma0, ma4, ma8, mac;
   void FUN_006a37a0_006A8C20(int *p);
   void FUN_006a8790_006A8C20();

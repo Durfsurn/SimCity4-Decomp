@@ -10,7 +10,7 @@ struct O16_006BA6B0 { V16 V16 V16 V1 virtual void F(int* r, float p, int a, int 
 struct T16_006BA6B0 { V1 virtual void AddRef(); virtual void Release(); V16 V1 V1 virtual void Level(int* r, int a, int b, int c, float m, int d); };
 struct GG16_006BA6B0 { V1 virtual void AddRef(); virtual void Release(); V16 V16 V1 virtual T16_006BA6B0* Get(); };
 extern GG16_006BA6B0* DAT_00b43d68_006BA6B0;
-struct Z16_006BA6B0 { char p[0x38]; float f38; char p3c[0x20]; G16_006BA6B0* g; O16_006BA6B0* o; void LevelRect(int* r, float p, bool f); };
+struct Z16_006BA6B0 { char p[0x38]; float f38; char pad_0x3c[0x20]; G16_006BA6B0* g; O16_006BA6B0* o; void LevelRect(int* r, float p, bool f); };
 #pragma code_seg(".text$006BA6B0")
 void Z16_006BA6B0::LevelRect(int* r, float p, bool f)
 {

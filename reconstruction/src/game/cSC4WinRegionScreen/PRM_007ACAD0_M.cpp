@@ -5,7 +5,7 @@
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
-struct RCity { char p[8]; int x; int z; };
+struct RCity { char pad_u1[8]; int x; int z; };
 struct View {
   RCity* FUN_007b3a80(int, int);
   RCity* FUN_0074c6e0();
@@ -30,7 +30,7 @@ struct Scr { V64 V64 V4 V4 V4 V1 V1 V1 virtual void f23c(int, int);
   char GZOnMouseDownL(int x, int y, int fl);
   void FUN_007ac110();
   void FUN_007abdf0(int);
-  char p4[0xdc]; View* view; char pe4[0xbc]; char b1a0; char p1a1[7]; int i1a8; char p1ac[0x24]; Timer timer; };
+  char pad_u2[0xdc]; View* view; char pad_0xe4[0xbc]; char b1a0; char pad_0x1a1[7]; int i1a8; char pad_0x1ac[0x24]; Timer timer; };
 #pragma code_seg(".text$007ACAD0")
 char Scr::GZOnMouseDownL(int x, int y, int fl)
 {

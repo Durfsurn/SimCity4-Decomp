@@ -1,12 +1,12 @@
-struct G116E_00744AF0 { float h; char pad[0x1f]; unsigned char flags; char pad2[4]; };
-struct G116B_00744AF0 { char pad[0x18]; char *buf; };
+struct G116E_00744AF0 { float h; char pad_0xad[0x1f]; unsigned char flags; char pad_0xad2[4]; };
+struct G116B_00744AF0 { char pad_0xad[0x18]; char *buf; };
 extern float DAT_00b0d5e0;
 struct G116_00744AF0 {
-    char pad0[0x24];
+    char pad_0xad0[0x24];
     G116B_00744AF0 *blk;
-    char pad1[0x6c - 0x28];
+    char pad_0x28[0x6c - 0x28];
     G116E_00744AF0 *ents;
-    char pad2[0x7c - 0x70];
+    char pad_0x70[0x7c - 0x70];
     float level;
     void RecomputeWaterLevel(int idx, float d);
 };

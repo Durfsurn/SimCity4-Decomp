@@ -2,7 +2,7 @@
 #include <list>
 struct I0_6C0800 { virtual void a0(); };
 struct I1_6C0800 { virtual void a1(); };
-struct cSCPropertyHolder_6C0800 { cSCPropertyHolder_6C0800(); virtual void p0(); char pad[0x10]; };
+struct cSCPropertyHolder_6C0800 { cSCPropertyHolder_6C0800(); virtual void p0(); char pad_0xad[0x10]; };
 struct C6C0800 : I0_6C0800, I1_6C0800, cSCPropertyHolder_6C0800 {
     std::list<int> l;
     C6C0800();

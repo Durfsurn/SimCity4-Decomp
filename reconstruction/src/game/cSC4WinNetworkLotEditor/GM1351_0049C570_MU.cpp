@@ -162,7 +162,7 @@ struct R_0049C570_0049C570 { virtual void r0_0049C570(); virtual void r1_0049C57
 struct G_0049C570_0049C570 { virtual void a0_0049C570(); virtual void a1_0049C570(); virtual void a2(); virtual bool QI(int arg, unsigned id, R_0049C570_0049C570 **out, int a, int b); };
 struct M_0049C570_0049C570 { bool ReadLotConfiguration(int cfg, int id); };
 struct C_0049C570_0049C570 {
-    char pad0[0x1ec];
+    char pad_0xad0[0x1ec];
     int m1EC;
     M_0049C570_0049C570 *m1F0;
     bool CreateNewLotConfiguration_0049C570();

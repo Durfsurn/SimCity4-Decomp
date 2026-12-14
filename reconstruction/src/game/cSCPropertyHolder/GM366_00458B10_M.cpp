@@ -13,7 +13,7 @@ struct R_458B10_00458B10 {
 };
 void __cdecl FUN_005da550(R_458B10_00458B10 *s, void *p);
 struct W_458B10_00458B10 {
-    char pad[0x30]; int f30; char f34[12]; char f40[12]; unsigned char f4c; unsigned char f4d; char pad2[2]; int f50;
+    char pad_0xad[0x30]; int f30; char f34[12]; char f40[12]; unsigned char f4c; unsigned char f4d; char pad_0xad2[2]; int f50;
     bool Base_005E8D60(R_458B10_00458B10 *s);
     bool F(R_458B10_00458B10 *s);
 };

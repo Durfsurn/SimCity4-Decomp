@@ -10,7 +10,7 @@ struct cISub24_00650140 { V1 V1 V1 virtual void SetExemplar(cIEx_00650140 *e); }
 struct cISub8_00650140 { V4 V4 V1 virtual void SetPosition(void *pos); };
 struct Occ_00650140 {
     V1 virtual void AddRef(); V4 V4 V4 virtual void SetVis(bool v); virtual void Init(cIEx_00650140 *e, unsigned dir);
-    char pad04[0xb4];
+    char pad_0xad04[0xb4];
     unsigned fb8;
     Occ_00650140 *Ctor_0064db30(int a);
 };
@@ -20,7 +20,7 @@ char __cdecl FUN_0064ffe0_00650140(int x, int z, Occ_00650140 **out);
 void * __cdecl FUN_006499d0_00650140(unsigned n);
 struct Pt3_00650140 { float x, y, z; };
 struct cSC4PowerLineTool_00650140 {
-    char pad[0x50]; bool f50;
+    char pad_0xad[0x50]; bool f50;
     cIEx_00650140 *GetEx_006244b0_00650140(unsigned id, int f);
     void ComputePos_0064efe0_00650140(int x, int z, Pt3_00650140 *out);
     void CreatePowerPole(Pole_00650140 *pp);

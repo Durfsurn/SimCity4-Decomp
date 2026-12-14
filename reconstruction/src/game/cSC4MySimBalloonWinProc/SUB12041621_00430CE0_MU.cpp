@@ -20,7 +20,7 @@ struct LyVec_00430CE0 {
     void Resize(int n);
 };
 struct LyLayer_00430CE0 {
-    char pad[0x14];
+    char pad_0xad[0x14];
     LySrc_00430CE0 *cur;
     LyProv_00430CE0 *prov;
     LyHost_00430CE0 *host;

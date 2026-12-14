@@ -1,7 +1,7 @@
 #include <list>
 struct V3_79C0_005179C0 { float x, y, z; };
 struct E_79C0_005179C0 {
-    virtual void v0_005179C0(); virtual void AddRef(); virtual void v8_005179C0(); virtual void vC_005179C0(); virtual void v10_005179C0();
+    virtual void vfn_0x0(); virtual void AddRef(); virtual void v8_005179C0(); virtual void vC_005179C0(); virtual void v10_005179C0();
     virtual unsigned GetId();
     virtual void v18_005179C0(); virtual void v1C_005179C0(); virtual void v20_005179C0(); virtual void v24_005179C0();
     virtual bool IsOn();
@@ -11,8 +11,8 @@ struct E_79C0_005179C0 {
     virtual bool Hit(const V3_79C0_005179C0*, int);
 };
 typedef std::list<E_79C0_005179C0*> L_79C0_005179C0;
-struct Grid_79C0_005179C0 { char pad[0x39]; L_79C0_005179C0* F(float x, float y); };
-struct G_79C0_005179C0 { char pad[0x1c]; Grid_79C0_005179C0 sub; char en; bool Get(float a, float b, unsigned id, L_79C0_005179C0& out); };
+struct Grid_79C0_005179C0 { char pad_0xad[0x39]; L_79C0_005179C0* F(float x, float y); };
+struct G_79C0_005179C0 { char pad_0xad[0x1c]; Grid_79C0_005179C0 sub; char en; bool Get(float a, float b, unsigned id, L_79C0_005179C0& out); };
 #pragma code_seg(".text$005179C0")
 bool G_79C0_005179C0::Get(float a, float b, unsigned id, L_79C0_005179C0& out)
 {

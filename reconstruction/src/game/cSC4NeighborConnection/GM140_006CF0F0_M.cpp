@@ -1,6 +1,6 @@
-struct G140L_Str_006CF0F0 { virtual void x0(); virtual void x1(); virtual void x2(); virtual void x3(); virtual void x4(); virtual bool r14(unsigned*); virtual void x6(); virtual bool r1c(unsigned short*); virtual bool r20(unsigned*); virtual bool r24(unsigned*); virtual void x10(); virtual void x11(); virtual void x12(); virtual void x13(); virtual void x14(); virtual void x15(); virtual void x16(); virtual void x17(); virtual bool r48(); };
+struct G140L_Str_006CF0F0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual bool r14(unsigned*); virtual void vfn_0x18(); virtual bool r1c(unsigned short*); virtual bool r20(unsigned*); virtual bool r24(unsigned*); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44(); virtual bool r48(); };
 struct G140L_Sub_006CF0F0 { void Read_005FF280(G140L_Str_006CF0F0 *s); };
-struct G140L_Conn_006CF0F0 { char p0[4]; G140L_Sub_006CF0F0 sub; char p1[0x18]; unsigned f20, f24, f28, f2c, f30, f34;
+struct G140L_Conn_006CF0F0 { char pad_u1[4]; G140L_Sub_006CF0F0 sub; char pad_u2[0x18]; unsigned f20, f24, f28, f2c, f30, f34;
   bool Read_006CF0F0(G140L_Str_006CF0F0 *s); };
 #pragma code_seg(".text$006CF0F0")
 bool G140L_Conn_006CF0F0::Read_006CF0F0(G140L_Str_006CF0F0 *s)

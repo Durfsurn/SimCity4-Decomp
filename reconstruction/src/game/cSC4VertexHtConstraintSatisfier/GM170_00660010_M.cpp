@@ -2,7 +2,7 @@ struct G170V_C_00660010 { int a, b, c; float v; };
 struct G170V_Node_00660010 { G170V_Node_00660010 *next, *prev; int a, b, c; float v; };
 struct G170V_List_00660010 { G170V_Node_00660010 *head; void Push65e870(const G170V_C_00660010 *c); };
 struct G170V_S_00660010 {
-  char pad[0x44]; G170V_List_00660010 list;
+  char pad_0xad[0x44]; G170V_List_00660010 list;
   bool Chk65eca0(int v, int n);
   void F00660010(int a, int b, int c, float v);
 };

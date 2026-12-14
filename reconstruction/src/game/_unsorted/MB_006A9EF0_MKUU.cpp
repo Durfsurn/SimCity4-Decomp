@@ -2,7 +2,7 @@ struct G145N_006A9EF0_006A9EF0_006A9EF0 { int c0; G145N_006A9EF0_006A9EF0_006A9E
 struct G145V_006A9EF0_006A9EF0_006A9EF0 { virtual void v0_006A9EF0_006A9EF0(); virtual void v1_006A9EF0_006A9EF0(); virtual void v2_006A9EF0_006A9EF0(); virtual void v3(); virtual void v4(); virtual void v5_006A9EF0_006A9EF0(); virtual void v6_006A9EF0_006A9EF0(); virtual void v7_006A9EF0_006A9EF0(); virtual void v8_006A9EF0_006A9EF0(); virtual void v9_006A9EF0_006A9EF0();
  virtual long long Get(); };
 struct G145C_006A9EF0_006A9EF0_006A9EF0 {
-    char pad[0x4c];
+    char pad_0xad[0x4c];
     G145N_006A9EF0_006A9EF0_006A9EF0 *head;
     long long Sum();
 };

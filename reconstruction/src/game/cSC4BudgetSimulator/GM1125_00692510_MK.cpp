@@ -171,7 +171,7 @@ struct Loan634 {
     int month;
     int year;
     __int64 amount;
-    char p18[8];
+    char pad_0x18[8];
     __int64 remaining;
     __int64 paid;
     __int64 payment;
@@ -205,7 +205,7 @@ struct Msg634 {
     virtual void SetA(void* p);
     V16 V4
     virtual void SetB(void* p);
-    char pad[0x28];
+    char pad_0xad[0x28];
     Msg634();
     static void* operator new(unsigned int n);
 };
@@ -242,20 +242,20 @@ struct cSC4BudgetSimulator634 {
     V4 V1
     virtual void SetFunds(__int64 v);
     virtual __int64 GetFunds();
-    char p4[0x14];
+    char pad_u1[0x14];
     Srv634* m1c;
-    char p20[4];
+    char pad_0x20[4];
     Dept634* m24;
     __int64 m28;
     __int64 m30;
     __int64 m38;
     __int64 m40;
     __int64 m48;
-    char p50[4];
+    char pad_0x50[4];
     RbNode634* m54;
-    char p58[0x670 - 0x58];
+    char pad_0x58[0x670 - 0x58];
     __int64 m670;
-    char p678[8];
+    char pad_0x678[8];
     __int64 m680;
     __int64 m688;
     __int64 m690[12];
@@ -269,13 +269,13 @@ struct cSC4BudgetSimulator634 {
     Loan634* m780;
     int m784;
     __int64 m788;
-    char p790[0x10];
+    char pad_0x790[0x10];
     __int64 m7a0;
-    char p7a8[0x18];
+    char pad_0x7a8[0x18];
     float m7c0;
-    char p7c4[0x830 - 0x7c4];
+    char pad_0x7c4[0x830 - 0x7c4];
     __int64 m830;
-    char p838[8];
+    char pad_0x838[8];
     __int64 m840;
     __int64 ComputeTax();
     void DoMonthlySimulation();

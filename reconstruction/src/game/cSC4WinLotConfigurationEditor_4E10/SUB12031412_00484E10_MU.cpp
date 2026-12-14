@@ -25,7 +25,7 @@ struct Rect_4E10_00484E10 {
 };
 struct LCO_4E10_00484E10 {
     unsigned char type;
-    char pad[3];
+    char pad_0xad[3];
     V3_4E10_00484E10 pos;
     Rect_4E10_00484E10 r;
     int f20;
@@ -47,7 +47,7 @@ struct LCOVec_4E10_00484E10 {
     LCO_4E10_00484E10* insert(LCO_4E10_00484E10* where, const LCO_4E10_00484E10& v);
     __forceinline LCO_4E10_00484E10* begin() { return b; }
 };
-struct Doc_4E10_00484E10 { char pad[0x90]; LCOVec_4E10_00484E10 objs; };
+struct Doc_4E10_00484E10 { char pad_0xad[0x90]; LCOVec_4E10_00484E10 objs; };
 struct cIGZCOM_4E10_00484E10 { V4 V1 V1 V1 virtual bool vf7(unsigned*); };
 cIGZCOM_4E10_00484E10* GZCOM_4E10_00484E10();
 void FUN_0090cf63_00484E10(void*);

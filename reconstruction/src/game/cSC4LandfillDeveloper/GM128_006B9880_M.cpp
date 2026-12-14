@@ -1,8 +1,8 @@
-struct G128S_006B9880 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void W(int a); virtual void C(unsigned n); };
+struct G128S_006B9880 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void W(int a); virtual void C(unsigned n); };
 struct G128N_006B9880 { G128N_006B9880 *next; G128N_006B9880 *prev; struct G128E_006B9880 *val; };
 struct G128E_006B9880 { void Write_006BA900(G128S_006B9880 *s); };
 struct G128L_006B9880 {
-  char pad[0x28]; G128N_006B9880 *head;
+  char pad_0xad[0x28]; G128N_006B9880 *head;
   bool Write(G128S_006B9880 *s);
 };
 #pragma code_seg(".text$006B9880")

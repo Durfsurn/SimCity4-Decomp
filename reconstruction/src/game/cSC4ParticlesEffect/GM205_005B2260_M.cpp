@@ -2,7 +2,7 @@ struct G205_PRS_005B2260 {
     void Pack_007D2B50(bool a1, bool a2, bool a3, bool a4, bool a5, int a6, bool a7, int a8, int a9, int a10, int a11, float a12, int a13, int a14);
 };
 struct G205_FX_005B2260 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     G205_PRS_005B2260 rs;
     void SetDrawMode_005B2260(int m);
 };

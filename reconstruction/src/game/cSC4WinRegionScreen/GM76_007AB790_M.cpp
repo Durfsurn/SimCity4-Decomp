@@ -3,7 +3,7 @@ struct G76I_007AB790 {
  virtual void Slot(int a, int b, int c);
 };
 struct G76W_007AB790 {
-	char pad[0x174];
+	char pad_0xad[0x174];
 	G76I_007AB790 *p;
 	bool Run(int a, int b, int c);
 };

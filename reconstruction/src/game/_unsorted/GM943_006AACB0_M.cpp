@@ -29,9 +29,9 @@ struct G320Tb_006AACB0 {
 };
 struct G320C_006AACB0 {
     int *vp[2];
-    char pad[0x14 - 8];
+    char pad_0x8[0x14 - 8];
     int *vp5; void *mem;
-    char pad2[0x4c - 0x1c];
+    char pad_0x1c[0x4c - 0x1c];
     G320Tb_006AACB0 a;
     G320Ta_006AACB0 b;
     void Dtor();

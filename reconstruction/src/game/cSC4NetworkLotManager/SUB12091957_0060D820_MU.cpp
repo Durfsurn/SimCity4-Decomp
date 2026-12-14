@@ -62,7 +62,7 @@ struct cISC4NetworkLotManager_VT_0060D820 {        // interface of cSC4NetworkLo
 #include <hash_map>
 typedef char (*CbD820)(int, int, int, int);
 typedef std::hash_map<unsigned short, int> MD820_0060D820;
-struct GD820_0060D820 { char pad[0xc]; MD820_0060D820 t; char Iter(CbD820 cb_0060D820, int arg); };
+struct GD820_0060D820 { char pad_0xad[0xc]; MD820_0060D820 t; char Iter(CbD820 cb_0060D820, int arg); };
 #pragma code_seg(".text$0060D820")
 char GD820_0060D820::Iter(CbD820 cb_0060D820, int arg)
 {

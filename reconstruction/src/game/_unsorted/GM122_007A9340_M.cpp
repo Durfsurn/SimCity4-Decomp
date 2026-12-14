@@ -3,7 +3,7 @@ struct G122S_007A9340 {
 	virtual void Reg(void *obj, unsigned id);
 };
 extern G122S_007A9340 *DAT_00b43ccc;
-struct G122P_007A9340 { virtual void p0(); };
+struct G122P_007A9340 { virtual void vfn_0x0(); };
 struct G122_007A9340 : G122P_007A9340 {
 	bool Base_0099BC31();
 	void Base_0099C2C3();

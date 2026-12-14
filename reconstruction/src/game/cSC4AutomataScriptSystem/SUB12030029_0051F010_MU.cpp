@@ -13,14 +13,14 @@ struct AsLua_0051F010 {
 extern char g_a80810_0051F010;
 void FUN_0090cf63_0051F010(void*);
 struct AsRef_0051F010 {
-  AsLua_0051F010* l; void* vt; char* d; char p[0x10]; char done; char p1d[3];
+  AsLua_0051F010* l; void* vt; char* d; char pad_u1[0x10]; char done; char pad_0x1d[3];
   AsRef_0051F010(AsLua_0051F010*, int);
   char begin(); char next();
 };
 bool FUN_005fb6a0_0051F010(AsLua_0051F010*, const char*, int);
 struct AsRC_0051F010 { void Set(const AsVec_0051F010&); };
-struct AsCurve_0051F010 { char p[0x24]; AsRC_0051F010 m24; };
-struct AsSys_0051F010 { char p[0x18]; AsLua_0051F010* m18; char ImportTimeOfDayCurve(int key, AsCurve_0051F010* curve); };
+struct AsCurve_0051F010 { char pad_u2[0x24]; AsRC_0051F010 m24; };
+struct AsSys_0051F010 { char pad_u3[0x18]; AsLua_0051F010* m18; char ImportTimeOfDayCurve(int key, AsCurve_0051F010* curve); };
 #pragma code_seg(".text$0051F010")
 char AsSys_0051F010::ImportTimeOfDayCurve(int key, AsCurve_0051F010* curve)
 {

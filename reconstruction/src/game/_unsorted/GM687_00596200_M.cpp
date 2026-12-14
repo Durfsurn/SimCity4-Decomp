@@ -1,6 +1,6 @@
 //@@block 00596200
 struct Parser { void RegisterCommands(); void RegisterCommand(char* name, void* cmd); };
-struct Rule { Rule(); virtual void f(); char pad[0x14]; };
+struct Rule { Rule(); virtual void f(); char pad_0xad[0x14]; };
 #define C4(n) struct K##n { virtual void f(); };
 #define CR(n) struct K##n : Rule { virtual void f(); };
 C4(1) C4(2) C4(3) C4(4) C4(5) C4(6) CR(7) C4(8) C4(9) C4(10) C4(11) C4(12) CR(13) C4(14)

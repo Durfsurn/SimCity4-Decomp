@@ -5,7 +5,7 @@ struct T49A_0049DCB0 { int pad[3]; T49A_0049DCB0 *f; };
 struct O49A_0049DCB0 {
     D16(a) D4(b) D4(c) D4(d) D1(e0) D1(f0)
     virtual bool S(int a1, int a2, int a3, T49A_0049DCB0 *a4);
-    char pad[8]; char flag; char pad2[0x27]; T49A_0049DCB0 *t;
+    char pad[8]; char flag; char pad_0xad2[0x27]; T49A_0049DCB0 *t;
     bool Run(int a1, int a2, int a3, T49A_0049DCB0 *a4);
 };
 #pragma code_seg(".text$0049DCB0")

@@ -3,7 +3,7 @@ struct Nd6F_006FCCC0 { Nd6F_006FCCC0* next; Nd6F_006FCCC0* prev; };
 struct It6F_006FCCC0 { Nd6F_006FCCC0* p; It6F_006FCCC0(Nd6F_006FCCC0* q) : p(q) {} It6F_006FCCC0(const It6F_006FCCC0 &o) : p(o.p) {} };
 struct Hold6F_006FCCC0 { void* p; void Rel(); };
 struct Al6F_006FCCC0 { virtual void f0_006FCCC0(); virtual void f1(); virtual void f2(); virtual void* Alloc(unsigned); };
-struct Sv6F_006FCCC0 { virtual void f0_006FCCC0(); virtual void f1(); virtual void f2(); virtual void f3_006FCCC0(); virtual void f4_006FCCC0(); virtual void Create(unsigned, unsigned, Hold6F_006FCCC0*); };
+struct Sv6F_006FCCC0 { virtual void f0_006FCCC0(); virtual void f1(); virtual void f2(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void Create(unsigned, unsigned, Hold6F_006FCCC0*); };
 extern Al6F_006FCCC0* g_B207E4_006FCCC0;
 extern "C" Sv6F_006FCCC0* GetSrv_8793EC_006FCCC0();
 struct Lst6F_006FCCC0 { Nd6F_006FCCC0* head; void Cp(It6F_006FCCC0, Nd6F_006FCCC0*, Lst6F_006FCCC0*, Hold6F_006FCCC0*); };

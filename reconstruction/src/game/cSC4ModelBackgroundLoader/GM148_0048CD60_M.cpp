@@ -8,11 +8,11 @@ inline G148_Pair_0048CD60* G148_Copy_0048CD60(G148_Pair_0048CD60* b, G148_Pair_0
     return d;
 }
 struct G148_C_0048CD60 {
-    char pad[0x6c];
+    char pad_0xad[0x6c];
     G148_O_0048CD60 o;
     int padx;
     G148_L_0048CD60* lst;
-    char pad2[0xc8 - 0x78];
+    char pad_0x78[0xc8 - 0x78];
     G148_Pair_0048CD60 *vb, *ve;
     void Fn_0048CC30();
     void F();

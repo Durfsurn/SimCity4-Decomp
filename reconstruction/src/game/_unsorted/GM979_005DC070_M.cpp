@@ -5,7 +5,7 @@
 struct Ser { virtual char QI(unsigned, void *); virtual int AddRef(); virtual int Release(); V1 virtual char Read(void *); };
 struct City { virtual char QI(unsigned, void *); virtual int AddRef(); virtual int Release(); virtual void Init(); };
 struct COM { V1 V1 V1 virtual char GetClassObject(unsigned, unsigned, void *); };
-struct RCity { char p[0x1a0]; RCity(); };
+struct RCity { char pad_u1[0x1a0]; RCity(); };
 struct ALS {
     int m0, m4; void *rec; int mc;
     ALS(void *seg, unsigned, unsigned, int);

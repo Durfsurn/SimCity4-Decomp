@@ -7,7 +7,7 @@ struct N00690A30_00690A30 { int c; N00690A30_00690A30 *parent; N00690A30_00690A3
 extern VC00690A30_00690A30 *DAT_00b43d8c;
 struct W00690A30_00690A30 {
     V16(a) virtual void p0(); virtual void p1(); virtual long long Get(int i);
-    char pad1[0x20]; VB00690A30_00690A30 *b; char pad2[0x2c]; N00690A30_00690A30 *hdr;
+    char pad_0xad1[0x20]; VB00690A30_00690A30 *b; char pad_0xad2[0x2c]; N00690A30_00690A30 *hdr;
     long long Total();
 };
 #pragma code_seg(".text$00690A30")

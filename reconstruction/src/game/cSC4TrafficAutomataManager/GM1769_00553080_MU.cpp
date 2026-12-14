@@ -33,7 +33,7 @@ inline bool Sp_00553080(u32_00553080 t) { return t == 0x4208 || t == 0x4217; }
 inline float Lim_00553080(IMgr833b_00553080 *gm) { return gm->GetA() * ((float)gm->GetB()); }
 struct Mgr833b_00553080 {
     V16 V4 V4 V4 V1 V1 virtual bool CanCreate_00553080(u32_00553080 t);   // slot 30
-    char pad04[0x4c]; Rand833b_00553080 m50; char pad54[0xa7c - 0x54]; IFind833b_00553080 *ma7c;
+    char pad_0xad04[0x4c]; Rand833b_00553080 m50; char pad_0x54[0xa7c - 0x54]; IFind833b_00553080 *ma7c;
     bool IsA_00553080(u32_00553080 t);   // 0x0054D210
     bool IsB_00553080(u32_00553080 t);   // 0x0054D230
     bool IsC_00553080(u32_00553080 t);   // 0x0054D1A0

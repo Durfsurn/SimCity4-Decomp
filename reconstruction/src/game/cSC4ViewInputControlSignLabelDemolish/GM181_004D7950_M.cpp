@@ -1,4 +1,4 @@
-struct Q181_004D7950 { virtual void v0(); virtual void v1(); virtual void Release(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void SetB(int b); virtual void v7(); virtual void v8(); virtual void v9(); virtual void SetF(float f); };
+struct Q181_004D7950 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void SetB(int b); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void SetF(float f); };
 struct R181_004D7950 {  };
 struct SP181_004D7950 {
   Q181_004D7950* p;
@@ -6,10 +6,10 @@ struct SP181_004D7950 {
   ~SP181_004D7950() { if (p) p->Release(); }
   void** Out() { return (void**)&p; }
 };
-struct A181_004D7950 { virtual void v0(); virtual void AddRef(); virtual void Release(); };
-struct O181_004D7950 { virtual bool QI(unsigned id, void** pp); virtual void AddRef(); virtual void Release(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual unsigned Type(); };
+struct A181_004D7950 { virtual void vfn_0x0(); virtual void AddRef(); virtual void Release(); };
+struct O181_004D7950 { virtual bool QI(unsigned id, void** pp); virtual void AddRef(); virtual void Release(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual unsigned Type(); };
 struct G181_004D7950 {
-  char pad[0x2c];
+  char pad_0xad[0x2c];
   O181_004D7950* f2c;
   void M(O181_004D7950* n);
 };

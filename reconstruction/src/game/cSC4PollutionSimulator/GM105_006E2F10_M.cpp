@@ -1,6 +1,6 @@
-struct G105_G_006E2F10 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual short Get(int a, int b); };
+struct G105_G_006E2F10 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual short Get(int a, int b); };
 struct G105_P_006E2F10 {
-	char pad[0x54];
+	char pad_0xad[0x54];
 	G105_G_006E2F10* grid;
 	void GetWaterValue(int a, int b, int* out);
 };

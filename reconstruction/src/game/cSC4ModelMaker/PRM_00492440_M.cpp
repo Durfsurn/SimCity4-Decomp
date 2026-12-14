@@ -9,7 +9,7 @@ struct G222Q_00492440 {
     virtual void d6();
     virtual void d7();
     virtual void d8();
-    virtual int V9();
+    virtual int vfn_0x24();
 };
 struct G222O_00492440 {
     virtual bool QI(unsigned id, void *out);
@@ -97,7 +97,7 @@ struct G222D_00492440 {
     virtual void V68(int a, int b, G222R_00492440 *r, int c);
 };
 struct G222_00492440 {
-    char pad[0x30];
+    char pad_0xad[0x30];
     char f30[0x40];
     G222D_00492440 *f70;
     bool F491cd0(G222R_00492440 *r, bool b);
@@ -114,7 +114,7 @@ char G222_00492440::F(G222O_00492440 *o, unsigned id, bool a3)
         bool b = false;
         if (id == 0x68fd0c69 && a3 && o->QI(0xc8fce101, &a3))
         {
-            b = (*(G222Q_00492440 **)&a3)->V9() == 2;
+            b = (*(G222Q_00492440 **)&a3)->vfn_0x24() == 2;
             (*(G222Q_00492440 **)&a3)->Rel();
         }
         if (!F491cd0(&r, b))

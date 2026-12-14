@@ -10,7 +10,7 @@ void __cdecl FUN_005e5620_0066B220(void *);
 struct PtR_0066B220 { float x, y; };
 struct cIGZVariantR_0066B220 { VS16 VS16 VS16 VS16 VS16 VS16 VS4 VS4 VS4 VS1 VS1 virtual void SetValFloat32(const float *, unsigned); };
 struct cSCGeneralResponseCurveEntryView_0066B220 {
-    char pad[0x2c];
+    char pad_0xad[0x2c];
     std::vector<PtR_0066B220> points;
     void GetValue(cIGZVariantR_0066B220 *v);
 };

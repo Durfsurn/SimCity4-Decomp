@@ -115,7 +115,7 @@ struct IAuto833e_00569230 {
     V16 V16 V4 V4 V4 V1 V1 virtual void SetState(int s, int a, float b, int c, int d, int e, int f);   // slot 52
     virtual void Reset();                              // slot 53
     V4 V1 virtual int GetState();                      // slot 59
-    char pad04[0x280]; ARef833e_00569230 m284;
+    char pad_0xad04[0x280]; ARef833e_00569230 m284;
 };
 struct IWM833e_00569230 { IAuto833e_00569230 *Look(V3_833e_00569230 pos, IAuto833e_00569230 *excl); };   // 0x00568C10
 struct IMgr833e_00569230 { V16 V16 V4 V4 V4 V1 V1 virtual IWM833e_00569230 *GetWM(); };   // slot 46
@@ -123,7 +123,7 @@ extern IMgr833e_00569230 *gMgr833e_00569230;   // 0x00B43CEC
 struct Craft833e_00569230 { void LoadDriveParameters(); };   // 0x00567310
 struct Auto833e_00569230 { bool DoMessage(IMsg833e_00569230 *m); };   // 0x00507CD0
 struct Wc833e_00569230 {
-    char pad0[0x248]; ARef833e_00569230 m248; IUnk833e_00569230 *m24c; char pad250[0x50]; char m2a0;
+    char pad_0xad0[0x248]; ARef833e_00569230 m248; IUnk833e_00569230 *m24c; char pad_0xad250[0x50]; char m2a0;
     int DoMessage(IMsg833e_00569230 *msg);
 };
 #pragma code_seg(".text$00569230")

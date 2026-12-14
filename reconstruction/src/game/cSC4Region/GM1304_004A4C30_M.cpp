@@ -7,14 +7,14 @@ struct IL_4A4C30 { void *h; ~IL_4A4C30(); };
 struct Ini_4A4C30 { void *a; void *p; void Clr_8eba60(); ~Ini_4A4C30() { Clr_8eba60(); if (p) FUN_0090cf63(p); } };
 struct C_4A4C30 {
     virtual void v0();
-    char pad0[8];
+    char pad_0xad0[8];
     Obj_4A4C30 f0c;
-    char pad1[0xc];
+    char pad_0xad1[0xc];
     Obj_4A4C30 f20;
-    char pad2[0x18];
+    char pad_0xad2[0x18];
     IL_4A4C30 f40;
     Str_4A4C30 f44;
-    char pad3[8];
+    char pad_0xad3[8];
     Ini_4A4C30 f50;
     ~C_4A4C30();
 };

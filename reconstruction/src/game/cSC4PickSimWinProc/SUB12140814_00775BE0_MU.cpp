@@ -163,10 +163,10 @@ public:
 		Owner_00775BE0()->ShowFrom(off);
 	}
 
-	char pad0[8];
+	char pad_0xad0[8];
 	cIGZWin* mWin;                // +0x08
 	int* mIndex;                  // +0x0c
-	char pad1[0x34 - 0x10];
+	char pad_0x10[0x34 - 0x10];
 	int mOff;                     // +0x34
 	unsigned mCount;              // +0x38
 	int mPage;                    // +0x3c

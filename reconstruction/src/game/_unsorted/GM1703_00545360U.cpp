@@ -12,7 +12,7 @@ struct V3_N545_00545360 {
     V3_N545_00545360& operator-=(const V3_N545_00545360& o) { x -= o.x; y -= o.y; z -= o.z; return *this; }
     float Length() const { return (float)sqrt(x * x + y * y + z * z); }
 };
-struct N545_00545360 { char pad[0x40]; V3_N545_00545360 pos; void F(const V3_N545_00545360 &in, V3_N545_00545360 &out); };
+struct N545_00545360 { char pad_0xad[0x40]; V3_N545_00545360 pos; void F(const V3_N545_00545360 &in, V3_N545_00545360 &out); };
 #pragma code_seg(".text$00545360")
 void N545_00545360::F(const V3_N545_00545360 &in, V3_N545_00545360 &out)
 {

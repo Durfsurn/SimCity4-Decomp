@@ -1,8 +1,8 @@
 struct G26I13 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual void a5(); virtual void a6(); virtual void a7(); virtual void a8(); virtual void a9(); virtual void a10(); virtual void a11(); virtual void a12(); virtual void v13(); };
 struct G26I11 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual void a5(); virtual void a6(); virtual void a7(); virtual void a8(); virtual void a9(); virtual void a10(); virtual void v11(); };
-struct G26X { char pad[0xa8]; int a, b; char pad2[0x4c]; G26I13 sub; bool Get(int *pa, int *pb); void Call(); };
-struct G26Y { char pad[0x8]; int a, b; bool Get(int *pa, int *pb); };
-struct G26Z { char pad[0x18c]; G26I11 sub; void Call(); };
+struct G26X { char pad_0xad[0xa8]; int a, b; char pad_0xad2[0x4c]; G26I13 sub; bool Get(int *pa, int *pb); void Call(); };
+struct G26Y { char pad_0xad[0x8]; int a, b; bool Get(int *pa, int *pb); };
+struct G26Z { char pad_0xad[0x18c]; G26I11 sub; void Call(); };
 #pragma code_seg(".text$004ABAF0")
 bool G26X::Get(int *pa, int *pb)
 {

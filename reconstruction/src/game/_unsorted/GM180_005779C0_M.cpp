@@ -10,9 +10,9 @@ struct G180_Sub_005779C0
 struct G180_M_005779C0
 {
 	void *vt;
-	char pad4[4];
+	char pad_0xad4[4];
 	G180_Sub_005779C0 sub;
-	char pad[0x1c - 8 - sizeof(G180_Sub_005779C0)];
+	char pad_0xad[0x1c - 8 - sizeof(G180_Sub_005779C0)];
 	G180_N_005779C0 *l1;
 	G180_N_005779C0 *l2;
 	void F();

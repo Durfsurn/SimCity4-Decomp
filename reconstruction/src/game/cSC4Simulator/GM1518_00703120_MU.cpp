@@ -243,12 +243,12 @@ struct G165_Obj_00703120_00703120 {
 };
 struct G165_Nd_00703120_00703120 {
     int color; G165_Nd_00703120_00703120 *parent, *left, *right;
-    int k; bool flag; char pad[3];
+    int k; bool flag; char pad_0xad[3];
     G165_Obj_00703120_00703120 obj;
 };
 struct G165_Tr_00703120_00703120 { G165_Nd_00703120_00703120 *head; int a, b; };
 struct G165_S_00703120_00703120 {
-    char pad[0x114];
+    char pad_0xad[0x114];
     G165_Tr_00703120_00703120 t[11];
     void SetEnabled(unsigned a, bool v);
 };

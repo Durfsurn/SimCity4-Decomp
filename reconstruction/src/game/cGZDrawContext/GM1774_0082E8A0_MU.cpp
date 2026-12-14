@@ -22,9 +22,9 @@ struct UVec_82E8A0_0082E8A0 {
     unsigned int *begin() { return b; }
 };
 struct TS_0082E8A0_0082E8A0 {
-    char pad0[0x28];
+    char pad_0xad0[0x28];
     R28_82E8A0_0082E8A0* r;
-    char pad2c[0xb8 - 0x2c];
+    char pad_0x2c[0xb8 - 0x2c];
     UVec_82E8A0_0082E8A0 v;
     void RasterizeLineFixedPt_0082E8A0(int x0, int y0, int x1, int y1);
     void RasterizeLine(float* p, int count);

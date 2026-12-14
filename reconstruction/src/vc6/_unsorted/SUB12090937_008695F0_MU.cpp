@@ -1,6 +1,6 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
 struct S {
-	int f0; int f4; int f8; int fc; unsigned char b10; unsigned char b11; char p12[0x24 - 0x12];
+	int f0; int f4; int f8; int fc; unsigned char b10; unsigned char b11; char pad_0x12[0x24 - 0x12];
 	int f24; int f28; char f2c[0x54]; char f80[0x14]; void *bufs[0x1c]; char f104[0xc]; char f110[0xc]; int f11c;
 };
 extern unsigned char g_b50a78_008695F0;

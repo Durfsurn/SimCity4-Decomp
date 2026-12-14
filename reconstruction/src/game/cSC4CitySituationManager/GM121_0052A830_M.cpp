@@ -3,7 +3,7 @@ struct Adv121_0052A830;
 struct N121_0052A830 { N121_0052A830 *next, *prev; Adv121_0052A830 *adv; R121_0052A830 *obj; unsigned id; };
 struct HT121_0052A830 { unsigned Count_00525E80(R121_0052A830 **k); };
 struct C121_0052A830 {
-    char pad[0xa04];
+    char pad_0xad[0xa04];
     N121_0052A830 *head;
     HT121_0052A830 ht;
     void Track_00528ED0(R121_0052A830 *a, unsigned *id, int flag);

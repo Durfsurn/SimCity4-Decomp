@@ -19,7 +19,7 @@ extern IView_004E0A70* g_view_b43cb0_004E0A70;
 bool __cdecl DoModelessWin_78c590_004E0A70();
 struct cGZWin { char DoMessage(Msg_004E0A70* m); };
 struct cWinSC4App_004E0A70 : cGZWin {
-    char pad0[0xdc]; IShow_004E0A70* mdc; char pade0[0x18]; ICityPick_004E0A70* mf8;
+    char pad_0xad0[0xdc]; IShow_004E0A70* mdc; char pad_0xade0[0x18]; ICityPick_004E0A70* mf8;
     char DoMessage(Msg_004E0A70* m);
 };
 #pragma code_seg(".text$004E0A70")

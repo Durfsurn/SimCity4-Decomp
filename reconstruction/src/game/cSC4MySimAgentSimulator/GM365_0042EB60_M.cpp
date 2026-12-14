@@ -5,7 +5,7 @@ struct Sl365q_0042EB60 {
     virtual int Id();
 };
 struct Sh365q_0042EB60 {
-    char pad[0x14];
+    char pad_0xad[0x14];
     Sl365q_0042EB60 **slots;
     Sl365q_0042EB60 *Find(int id);
 };

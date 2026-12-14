@@ -22,7 +22,7 @@ struct cSC4PathInfo_0053EE90 {
     virtual void v11_0053EE90(); virtual void v12_0053EE90(); virtual void v13_0053EE90(); virtual void v14_0053EE90();
     virtual bool GetDispatchDestination(unsigned long type, const cS3DVector3_0053EE90 &pt, cS3DVector3_0053EE90 &out, unsigned long *outKey);
     virtual bool GetPathMidpoint_0053EE90(PIPath_0053EE90 *path, cS3DVector3_0053EE90 *out);
-    char pad[0x18];
+    char pad_0xad[0x18];
     PIMap_0053EE90 paths;
 };
 #pragma code_seg(".text$0053EE90")

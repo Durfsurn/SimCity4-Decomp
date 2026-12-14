@@ -23,7 +23,7 @@ struct IEx833 : IUnk833 {
     V4 V4 V1 V1 virtual bool GetInfo(cRZString833 *a, cRZString833 *b, void *c);   // slot 19
 };
 struct IMgr833 { V16 V16 V4 virtual u32 GetAll(IUnk833 **arr, u32 *n); };   // slot 36
-struct Dir833 { char pad[0x14]; void Set(cRZString833 *p); };   // 0x00424380
+struct Dir833 { char pad_0xad[0x14]; void Set(cRZString833 *p); };   // 0x00424380
 struct Info833 { u32 m0; char m4[8]; u32 mC; Dir833 m10; IUnk833 *m24; IEx833 *m28; };
 extern IMgr833 *gMgr833;   // 0x00B43CA8
 bool __cdecl GetPathDirectory833(cRZString833 *p, cRZString833 *out);   // 0x0091A847

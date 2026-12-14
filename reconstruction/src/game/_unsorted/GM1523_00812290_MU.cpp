@@ -174,7 +174,7 @@ struct V5_00812290 { virtual int s0_00812290(int,int,int,int,int); virtual int s
 struct Obj812_00812290 { int pad; std::vector<char> v; };
 struct St812_00812290 { X64 X1 X1 X1 virtual bool Write(const void *p, unsigned *n, int f); };
 struct T815_Self_00812290 {
-    char pad[0x90]; St812_00812290 s90_00812290; char pad2[0x1b8 - 0x94]; int f1b8;
+    char pad[0x90]; St812_00812290 s90_00812290; char pad_0x94[0x1b8 - 0x94]; int f1b8;
     char F812290(Obj812_00812290 *o);
 };
 #pragma code_seg(".text$00812290")

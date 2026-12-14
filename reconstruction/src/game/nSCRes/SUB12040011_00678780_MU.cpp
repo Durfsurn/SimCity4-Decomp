@@ -16,7 +16,7 @@ struct G196Def_00678780_00678780
     std::vector<int> v20;
     G196Def_00678780_00678780();
 };
-struct G196Obj_00678780_00678780 { char pad[0x68]; G196Def_00678780_00678780 *def; };
+struct G196Obj_00678780_00678780 { char pad_0xad[0x68]; G196Def_00678780_00678780 *def; };
 struct G196E_00678780_00678780 { char buf[28]; };
 void __cdecl FUN_0067a250_00678780(G196E_00678780_00678780 *ex, const char *msg);
 __declspec(noreturn) void __stdcall FUN_009ef84f_00678780(void *obj, void *ti);

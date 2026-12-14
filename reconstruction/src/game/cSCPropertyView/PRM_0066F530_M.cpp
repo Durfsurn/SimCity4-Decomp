@@ -361,10 +361,10 @@ struct Q66_M { Q66_Ob **FUN_0080e810(Q66_Ob **); };
 struct Q66 {
     W16 W16 W1 W1
     virtual Q66_Z *f34(int);
-    char pad[0xdc - 4];
+    char pad_0x4[0xdc - 4];
     Q66_Ob **dc;
     Q66_Ob **e0;
-    char p2[4];
+    char pad_u1[4];
     char map[12];
     Q66_Ob *f4;
     void FUN_0066ec80(Q66_Ob *);

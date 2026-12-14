@@ -20,19 +20,19 @@ struct Eff_0058E580 {
     V4 V1 virtual char f5();
     V4 V1 virtual void f11(int,V3_E58_0058E580*,int);
     Sub_0058E580 s;
-    char p0[0x20];
+    char pad_u1[0x20];
     unsigned b0 : 5;
     unsigned b5 : 1;
     bool B5() const { return b5; }
 };
 #include <vector>
 struct EfMgr_0058E580 {
-    char p0[0x1b8];
+    char pad_u2[0x1b8];
     unsigned ticks;
     float time;
-    char p1[0xb94 - 0x1c0];
+    char pad_0x1c0[0xb94 - 0x1c0];
     std::vector<Eff_0058E580*> arr;
-    char p2[0xbac - 0xba0];
+    char pad_0xba0[0xbac - 0xba0];
     std::vector<int> list;
     void Tick(unsigned);
 };

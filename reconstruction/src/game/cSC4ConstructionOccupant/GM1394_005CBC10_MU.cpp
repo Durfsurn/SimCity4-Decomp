@@ -10,7 +10,7 @@ struct cOccPart_005CBC10 { V1 V1 V1 virtual void Init(); V4 V1 virtual void SetP
 struct cOwner_005CBC10 { V1 V1 V1 virtual cPosObj_005CBC10 *GetPos(); };
 struct cSC4PropOccupantVisualEffect_005CBC10 {
     V1 virtual void AddRef(); V1 virtual int GetOcc(); V1 V1 virtual void SetName(const char *); virtual void Start(int);
-    char pad[8]; cOccPart_005CBC10 occ; char pad2[0x94 - 0x10];
+    char pad_0xad[8]; cOccPart_005CBC10 occ; char pad_0x10[0x94 - 0x10];
     static void *operator new(unsigned sz);
     cSC4PropOccupantVisualEffect_005CBC10();
 };
@@ -18,8 +18,8 @@ struct cOccMgr_005CBC10 { V16 V4 V4 V1 virtual void Add(int a, int b); };
 extern cOccMgr_005CBC10 *DAT_00b43d10_005CBC10;
 template <class T> __forceinline const T &maxref_005CBC10(const T &a, const T &b) { return a < b ? b : a; }
 struct cSC4ConstructionOccupant_005CBC10 {
-    char pad[0x68]; int x68; cOwner_005CBC10 *owner; char p1[0xc0 - 0x70]; float minx, miny, minz, maxx, maxy, maxz;
-    char p2[0x13c - 0xd8]; cSC4PropOccupantVisualEffect_005CBC10 *dust;
+    char pad_0xad[0x68]; int x68; cOwner_005CBC10 *owner; char pad_0x70[0xc0 - 0x70]; float minx, miny, minz, maxx, maxy, maxz;
+    char pad_0xd8[0x13c - 0xd8]; cSC4PropOccupantVisualEffect_005CBC10 *dust;
     void CreateDustClouds();
 };
 #pragma code_seg(".text$005CBC10")

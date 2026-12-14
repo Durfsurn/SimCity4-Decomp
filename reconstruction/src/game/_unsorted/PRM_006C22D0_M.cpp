@@ -1,4 +1,4 @@
-struct G390A_006C22D0 { char p[4]; unsigned char a, b, c, d; void F(unsigned *o); };
+struct G390A_006C22D0 { char pad_u1[4]; unsigned char a, b, c, d; void F(unsigned *o); };
 #pragma code_seg(".text$006C22D0")
 void G390A_006C22D0::F(unsigned *o)
 {

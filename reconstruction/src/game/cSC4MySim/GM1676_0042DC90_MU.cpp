@@ -119,8 +119,8 @@ struct B8_836k_0042DC90 { V64 V4 virtual void M110(); };
 struct Tm836k_0042DC90 { char IsTimerRunning_0088fefb(); unsigned GetElapsedTime_00890198(); void Stop_008905f0(); };
 struct T248_836k_0042DC90 { V16 virtual char M40(); };
 struct This836k_0042DC90 {
-	char p0[0x5c]; int f5c; char p60[0x58]; char fb8[8]; int fc0; char pc4[0x1c]; int fe0, fe4; char pe8[0x14]; int ffc; char p100[0x58];
-	char f158; char p159[7]; char f160; char p161[0xe7]; T248_836k_0042DC90 *f248; char p24c[0x18]; int f264; Tm836k_0042DC90 f268;
+	char pad_u1[0x5c]; int f5c; char pad_0x60[0x58]; char fb8[8]; int fc0; char pad_0xc4[0x1c]; int fe0, fe4; char pad_0xe8[0x14]; int ffc; char pad_0x100[0x58];
+	char f158; char pad_0x159[7]; char f160; char pad_0x161[0xe7]; T248_836k_0042DC90 *f248; char pad_0x24c[0x18]; int f264; Tm836k_0042DC90 f268;
 	char FindNewJob_00425a30_0042DC90(); char CheckCommute_0042d9e0_0042DC90(); void simulate_balloons_00428590_0042DC90(int); void AdvSimDay_0040f460_0042DC90();
 	void UpdateTrip_00427770_0042DC90(int, int, int, int, int); char DispatchPylon_00426480_0042DC90();
 	void Sim();

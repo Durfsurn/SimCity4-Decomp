@@ -52,9 +52,9 @@ struct Tex_4DA_004DA6C0 { V4 V1 V1 V1 virtual void s7(const char *, void *); };
 struct SP_4DA_004DA6C0 { RC_4DA_004DA6C0 *p; operator RC_4DA_004DA6C0*() const { return p; } void Reset() { if (p) { RC_4DA_004DA6C0 *t = p; p = 0; t->Release(); } } };
 struct Grid_4DA_004DA6C0 { int x; void Init_005fb340(); };
 struct Zone_4DA_004DA6C0 {
-    void *vt; bool inited; char p5[0x28 - 5];
+    void *vt; bool inited; char pad_0x5[0x28 - 5];
     int f28; RC_4DA_004DA6C0 *f2c; RC_4DA_004DA6C0 *f30; RC_4DA_004DA6C0 *f34; RC_4DA_004DA6C0 *f38;
-    char p3c[0x6c - 0x3c]; float f6c; char p70[0x90 - 0x70];
+    char pad_0x3c[0x6c - 0x3c]; float f6c; char pad_0x70[0x90 - 0x70];
     Grid_4DA_004DA6C0 grid; SP_4DA_004DA6C0 f94;
     char Base_005fb1d0_004DA6C0();
     bool Init();

@@ -13,7 +13,7 @@ struct tConvQI
 {
 	virtual bool QueryInterface(uint32_t iid, void **out);
 	virtual uint32_t AddRef();
-	char pad[0x18 - 4];
+	char pad_0x4[0x18 - 4];
 	char i18[4];          // +0x18
 	tUnk *target;         // +0x1C
 	bool BaseQI(uint32_t iid, void **out);   // 0x00975395

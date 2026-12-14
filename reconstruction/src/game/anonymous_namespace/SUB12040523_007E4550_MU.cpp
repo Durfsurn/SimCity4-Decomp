@@ -24,7 +24,7 @@ struct VA_7E4550_007E4550 { int q; };
 struct VB_7E4550_007E4550 { int q; };
 struct Cfg_7E4550_007E4550 : virtual VA_7E4550_007E4550, virtual VB_7E4550_007E4550 {
     virtual void cv_007E4550();
-    char pad[0x8c - 8];
+    char pad_0x8[0x8c - 8];
     int count;
     RuleVec_7E4550_007E4550 rules;
     IdxVec_7E4550_007E4550 order;

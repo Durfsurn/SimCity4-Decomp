@@ -2,8 +2,8 @@ struct G169S_006D78B0 { virtual void v0(); virtual void v1(); virtual void v2();
 extern G169S_006D78B0 *DAT_00b43cec;
 struct G169V_006D78B0 { int begin; void Resize(int n, int *fill); };
 struct G169_006D78B0 {
-    char pad[4]; char a4; char pad1[0xb8 - 5]; int b8, bc; char pad2[0xf4 - 0xc0];
-    G169V_006D78B0 v1; char pad3[0x100 - 0xf8]; G169V_006D78B0 v2; char pad4[0x10c - 0x104]; int c10c, c110;
+    char pad_0xad[4]; char a4; char pad_0x5[0xb8 - 5]; int b8, bc; char pad_0xc0[0xf4 - 0xc0];
+    G169V_006D78B0 v1; char pad_0xf8[0x100 - 0xf8]; G169V_006D78B0 v2; char pad_0x104[0x10c - 0x104]; int c10c, c110;
     bool F();
 };
 #pragma code_seg(".text$006D78B0")

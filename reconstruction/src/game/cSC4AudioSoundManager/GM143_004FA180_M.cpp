@@ -4,12 +4,12 @@ struct G143P_004FA180 {
 };
 struct G143L_004FA180 { G143L_004FA180 *next; G143L_004FA180 *prev; void *item; };
 struct G143E_004FA180 {
-    char pad[0x10]; G143P_004FA180 *obj; int pad14; int ival; float fval;
-    char pad2[0x4c - 0x20]; G143L_004FA180 *list; int flag;
+    char pad_0xad[0x10]; G143P_004FA180 *obj; int pad14; int ival; float fval;
+    char pad_0x20[0x4c - 0x20]; G143L_004FA180 *list; int flag;
     void A_004F9050(); void B_004F9B90(); void C_004F9C10();
 };
 struct G143_004FA180 {
-    char pad[0x48]; G143L_004FA180 *head;
+    char pad_0xad[0x48]; G143L_004FA180 *head;
     bool F();
 };
 #pragma code_seg(".text$004FA180")

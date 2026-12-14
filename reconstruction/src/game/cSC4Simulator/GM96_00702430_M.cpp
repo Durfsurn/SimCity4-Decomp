@@ -1,7 +1,7 @@
 struct G96T_00702430 { void Reset(); };
 struct G96S_00702430 {
-    char p0[0x3c]; int speed; char p1[8]; G96T_00702430 t; char p2[0x80 - 0x4c];
-    int f80; int f84; char p3[0xfc - 0x88]; int tab[3];
+    char pad_u1[0x3c]; int speed; char pad_u2[8]; G96T_00702430 t; char pad_0x4c[0x80 - 0x4c];
+    int f80; int f84; char pad_0x88[0xfc - 0x88]; int tab[3];
     void Send(unsigned id, int a, int b, int c);
     void SetSpeed(int s);
 };

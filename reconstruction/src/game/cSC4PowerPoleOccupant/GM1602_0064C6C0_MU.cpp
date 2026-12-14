@@ -134,8 +134,8 @@ extern unsigned DAT_00b0c0a8_0064C6C0;
 struct RKey_0064C6C0 { unsigned type, group, inst; };
 struct RM_0064C6C0 { V4 V1 V1 virtual char Get(RKey_0064C6C0 *k, Bnd_0064C6C0 **out); };
 extern RM_0064C6C0 *DAT_00b46758_0064C6C0;
-struct View_0064C6C0 { char p0[0x14]; unsigned m14; unsigned m18; };
-struct PPO_0064C6C0 { char p0[0xc0]; unsigned mc0, mc4; char LoadModel_0064C6C0(); void CreateFloor_0064C6C0(); void CreateWalls_0064C6C0(); void ChangeZoom(View_0064C6C0 *v); };
+struct View_0064C6C0 { char pad_u1[0x14]; unsigned m14; unsigned m18; };
+struct PPO_0064C6C0 { char pad_u2[0xc0]; unsigned mc0, mc4; char LoadModel_0064C6C0(); void CreateFloor_0064C6C0(); void CreateWalls_0064C6C0(); void ChangeZoom(View_0064C6C0 *v); };
 #pragma code_seg(".text$0064C6C0")
 void PPO_0064C6C0::ChangeZoom(View_0064C6C0 *v)
 {

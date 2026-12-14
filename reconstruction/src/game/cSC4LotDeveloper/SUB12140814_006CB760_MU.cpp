@@ -36,9 +36,9 @@ struct Lot_006CB760_006CB760 { V4 V4 V1 virtual Bld_006CB760_006CB760 *Building(
 struct Grid_006CB760_006CB760 { V64 V16 V16 virtual void CellToWorld(int x, int z, float *wx, float *wz); };
 struct Mgr_006CB760_006CB760 { V16 V16 V4 V4 virtual bool GetOccupants(OList_006CB760_006CB760 *l, Pt_006CB760_006CB760 *a, Pt_006CB760_006CB760 *b, int f, int g); };
 struct S_006CB760_006CB760 {
-  char p0[0x1c];
+  char pad_u1[0x1c];
   Grid_006CB760_006CB760 *grid;
-  char p1[8];
+  char pad_u2[8];
   Mgr_006CB760_006CB760 *mgr;
   bool F(Lot_006CB760_006CB760 *lot, unsigned idx, Occ_006CB760_006CB760 *&out);
 };

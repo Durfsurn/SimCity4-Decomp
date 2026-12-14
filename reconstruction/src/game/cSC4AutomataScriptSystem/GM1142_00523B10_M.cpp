@@ -64,7 +64,7 @@ char* FUN_0090cf54(int);
 void FUN_0090cf63(void*);
 void FUN_0090f574(Str*, const char*, ...);
 struct Sys {
-  char p[0x18]; Lua* lua; char q[0x48 - 0x1c]; char busy;
+  char pad_u1[0x18]; Lua* lua; char q[0x48 - 0x1c]; char busy;
   bool InitScripts(); bool A(); bool B(); bool C(); bool D(); bool E(); bool F(); void H(); void I();
   bool Exec();
 };

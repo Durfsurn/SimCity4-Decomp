@@ -1,7 +1,7 @@
 template <class T> inline const T &min179_007A71F0(const T &a, const T &b) { return b < a ? b : a; }
 struct R179_007A71F0 { int x0, y0, x1, y1; R179_007A71F0() {} R179_007A71F0(int a, int b, int c, int d) : x0(a), y0(b), x1(c), y1(d) {} };
 struct G179_W_007A71F0_007A71F0 {
-    char pad[0xfd]; bool b1; bool b2; char pad2[0x120 - 0xff]; unsigned bits[1];
+    char pad_0xad[0xfd]; bool b1; bool b2; char pad_0xff[0x120 - 0xff]; unsigned bits[1];
     void Inval(const R179_007A71F0& r);
 };
 #pragma code_seg(".text$007A71F0")

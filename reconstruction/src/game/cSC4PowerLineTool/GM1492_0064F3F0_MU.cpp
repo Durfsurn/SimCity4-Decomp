@@ -215,9 +215,9 @@ struct Mgr64_0064F3F0 { P64_0064F3F0(0) P64_0064F3F0(1) P64_0064F3F0(2) P64_0064
     virtual void Remove(Sub64_0064F3F0*, int, int); };
 struct PL64_0064F3F0 { P64_0064F3F0(0) P64_0064F3F0(1) virtual void Release(); void FUN_00649910(PL64_0064F3F0*, bool); };
 struct Tool64_0064F3F0 {
-    char p0[0x48];
+    char pad_u1[0x48];
     Mgr64_0064F3F0* m48;
-    char p4c[0x38c - 0x4c];
+    char pad_0x4c[0x38c - 0x4c];
     LN64_0064F3F0* l38c;
     LN64_0064F3F0* l390;
     LN64b_0064F3F0* l394;

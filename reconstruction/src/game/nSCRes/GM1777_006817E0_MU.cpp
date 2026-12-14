@@ -4,7 +4,7 @@ struct U681_006817E0 { virtual void s0_006817E0(); virtual void s1(); virtual vo
 struct X681_006817E0 : virtual U681_006817E0 { virtual void x0(); virtual void Shut(); };
 struct R681_006817E0 { X681_006817E0 *p; ~R681_006817E0() { if (p) p->Release(); } };
 struct Tag681_006817E0 { Tag681_006817E0() {} };
-struct E681_006817E0 { char pad[0x2c]; };
+struct E681_006817E0 { char pad_0xad[0x2c]; };
 void FUN_00680d90_006817E0(E681_006817E0 *, E681_006817E0 *, const Tag681_006817E0 &);
 struct V681_006817E0 { E681_006817E0 *s, *f, *e; ~V681_006817E0() { FUN_00680d90_006817E0(s, f, Tag681_006817E0()); if (s) FUN_0090cf63_006817E0(s); } };
 struct Str681_006817E0 { char *s, *f, *e; ~Str681_006817E0() { if (s) FUN_0090cf63_006817E0(s); } };

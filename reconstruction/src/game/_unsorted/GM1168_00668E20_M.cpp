@@ -11,7 +11,7 @@ struct KMap { int hdr; int x[2]; int find(Key*); int erase(Key*); };
 struct Outer { V4 V4 V4 V1 virtual void f13(); };
 extern "C" void FUN_006678c0(int);
 extern "C" void FUN_0090cf63(void*);
-struct Self { char p0[0x10]; Node* m10; KMap m14; Node* m20; bool Remove(IObj* p, bool flag); };
+struct Self { char pad_u1[0x10]; Node* m10; KMap m14; Node* m20; bool Remove(IObj* p, bool flag); };
 #pragma code_seg(".text$00668E20")
 bool Self::Remove(IObj* p, bool flag)
 {

@@ -517,7 +517,7 @@ struct K68_Str { int vt; char* b; char* l; char* e; int n;
     __forceinline K68_Str() { b = 0; l = 0; e = 0; char* p = (char*)k68_new(8); e = p + 8; b = p; l = p; *p = 0; vt = 0xa80810; n = 0; }
     __forceinline ~K68_Str() { vt = 0xa80810; if (b) k68_free(b); } };
 struct K68_Var { int x[5]; K68_Var(); ~K68_Var(); void Set(int); };
-struct K68_T { void* vt; char pad[0xdc - 4]; int mem[5]; int ff0; int pad2[2]; int ffc;
+struct K68_T { void* vt; char pad_0x4[0xdc - 4]; int mem[5]; int ff0; int pad2[2]; int ffc;
     char GetInitFlag(); void AddBg(); char Init(); char Create(); };
 #pragma code_seg(".text$00688510")
 char K68_T::Create()

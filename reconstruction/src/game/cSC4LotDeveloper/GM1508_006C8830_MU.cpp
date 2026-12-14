@@ -5,7 +5,7 @@
 struct cISC4BuildingOccupant_006C8830 { virtual void a(); virtual int AddRef(); virtual int Release(); };
 struct cIGZMessage2_6C8830_006C8830 { virtual bool QueryInterface(unsigned int, void **); };
 struct cSC4LotDeveloper_6C8830_006C8830 {
-    char p[0x64];
+    char pad_u1[0x64];
     std::deque<cISC4BuildingOccupant_006C8830 *> occ;
     std::deque<cISC4BuildingOccupant_006C8830 *>::iterator cur;
     void DoOccupantRemoved(cIGZMessage2_6C8830_006C8830 *msg);

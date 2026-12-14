@@ -117,7 +117,7 @@ struct Node__0071D920 { Node__0071D920* next; Node__0071D920* prev; Trip__0071D9
 struct List__0071D920 { Node__0071D920* head; };
 struct Src__0071D920 { V1 V1 V1 virtual List__0071D920* v3(); V1 virtual S16__0071D920* v5(S16__0071D920* r); };
 struct TS__0071D920 {
-  char p0[0x914]; int f914; char p918[0x26];
+  char pad_u1[0x914]; int f914; char pad_0x918[0x26];
   int f940, f944, f948, p94c, f950, f954, f958, f95c, f960, f964, f968;
   char Capacity_0071D920(Trip__0071D920* t);
   unsigned char Confirm_0071D920(Trip__0071D920* t);

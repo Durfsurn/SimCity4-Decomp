@@ -1,7 +1,7 @@
 //@@block 00741970
 struct R8Rand { double Uniform(double lo, double hi); };
 extern R8Rand g_rand_b4bc78;
-struct R8Obj { char p0[0x1b4]; float ang[8]; void InitAngles(); };
+struct R8Obj { char pad_u1[0x1b4]; float ang[8]; void InitAngles(); };
 #pragma code_seg(".text$00741970")
 void R8Obj::InitAngles()
 {

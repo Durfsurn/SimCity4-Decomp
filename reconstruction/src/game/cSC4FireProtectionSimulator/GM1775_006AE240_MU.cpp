@@ -17,8 +17,8 @@ struct R6_006AE240 {
 extern U6_006AE240 *DAT_00b43d7c_006AE240;
 struct M8_6_006AE240 { void Init(); };
 struct C6_006AE240 {
-    int f0, f4; M8_6_006AE240 m8; char p9[0x74 - 0xc]; F6_006AE240 *m74; int f78; L6_006AE240 *m7c; U6_006AE240 *m80; U6_006AE240 *m84;
-    char p88[0xb0 - 0x88]; unsigned mb0; char pb4[0xc0 - 0xb4]; bool bc0; char pc1[0xcc - 0xc1]; U6_006AE240 *mcc; R6_006AE240 md0; char pd4[0xe4 - 0xd4]; int me4;
+    int f0, f4; M8_6_006AE240 m8; char pad_0xc[0x74 - 0xc]; F6_006AE240 *m74; int f78; L6_006AE240 *m7c; U6_006AE240 *m80; U6_006AE240 *m84;
+    char pad_0x88[0xb0 - 0x88]; unsigned mb0; char pad_0xb4[0xc0 - 0xb4]; bool bc0; char pad_0xc1[0xcc - 0xc1]; U6_006AE240 *mcc; R6_006AE240 md0; char pad_0xd4[0xe4 - 0xd4]; int me4;
     bool F();
     void Setup_006AE240();
 };

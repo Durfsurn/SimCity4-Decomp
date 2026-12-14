@@ -16,7 +16,6 @@ struct cSCExemplarResourceView_00aada9c_VT_0066A7C0 {        // vtable 00aada9c,
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
-#define F_0066A7C0(t,o) (*(t*)((char*)this + (o)))
 struct I0_0066A7C0 { virtual char QI(unsigned, void**); virtual void AddRef(); virtual void Release(); };
 struct Nm_0066A7C0 { V1 V1 virtual void Release(); V4 V4 V4 V1 V1 virtual char GetName(void*, void*); };
 struct RM_0066A7C0 { V16 V4 V4 V4 V1 V1 V1 virtual char Get(unsigned, I0_0066A7C0**); };
@@ -29,7 +28,7 @@ void* FUN_0090cf54_0066A7C0(unsigned);
 void FUN_0090cf63_0066A7C0(void*);
 void FUN_0090f574_0066A7C0(void*, const char*, ...);
 struct Str_0066A7C0 { void** vt; char* b; char* e; char* c; int x; };
-struct View_0066A7C0 { void showFileName(); };
+struct View_0066A7C0 { char pad_0x0[0x4]; Own_0066A7C0* f_0x4; char pad_0x8[0xe8]; unsigned f_0xf0; unsigned f_0xf4; unsigned f_0xf8;  void showFileName(); };
 #pragma code_seg(".text$0066A7C0")
 void View_0066A7C0::showFileName()
 {
@@ -45,7 +44,7 @@ void View_0066A7C0::showFileName()
     str.vt = PTR_00a80810_0066A7C0;
     str.x = 0;
     I0_0066A7C0* res = 0;
-    if (DAT_00b43ca8_0066A7C0->Get(F_0066A7C0(unsigned, 0xf4), &res))
+    if (DAT_00b43ca8_0066A7C0->Get(f_0xf4, &res))
     {
         {
             Nm_0066A7C0* nm = 0;
@@ -61,19 +60,19 @@ void View_0066A7C0::showFileName()
                     }
                     else
                     {
-                        FUN_0090f574_0066A7C0(&str, "Missing Res Key: G:%08X T:%08X I:%08X", F_0066A7C0(unsigned, 0xf4), *key, F_0066A7C0(unsigned, 0xf8));
+                        FUN_0090f574_0066A7C0(&str, "Missing Res Key: G:%08X T:%08X I:%08X", f_0xf4, *key, f_0xf8);
                     }
                     FUN_0090cf63_0066A7C0(buf);
                 }
             }
             else
             {
-                FUN_0090f574_0066A7C0(&str, "G:%08X T:%08X I:%08X", F_0066A7C0(unsigned, 0xf4), F_0066A7C0(unsigned, 0xf0), F_0066A7C0(unsigned, 0xf8));
+                FUN_0090f574_0066A7C0(&str, "G:%08X T:%08X I:%08X", f_0xf4, f_0xf0, f_0xf8);
             }
         }
         res->Release();
         P* pp = 0;
-        if (F_0066A7C0(Own_0066A7C0*, 4)->GetWin()->Find(0x90f3852, 0x212cdc1f, &pp))
+        if (f_0x4->GetWin()->Find(0x90f3852, 0x212cdc1f, &pp))
         {
             pp->SetText(&str);
             pp->Release();

@@ -7,7 +7,7 @@ class T365c_006602C0 {
 public:
     virtual void v0_006602C0();
     char flag;
-    char pad1[0xf];
+    char pad_0xad1[0xf];
     HT365c_006602C0 s14;
     HT365c_006602C0 s28;
     P365c_006602C0 p3c, p40, p44, p48, p4c;

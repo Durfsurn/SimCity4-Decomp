@@ -5,7 +5,7 @@ struct M74_4DE630_004DE630 { virtual void v0_004DE630(); virtual void v1(void *)
 struct X_4DE630_004DE630 {
     int vt0; int vt4; int pad8;
     Lk_4DE630_004DE630 lock;
-    char pad10[0x74 - 0x10];
+    char pad_0x10[0x74 - 0x10];
     M74_4DE630_004DE630 m74; int pad78;
     M7c_4DE630_004DE630 m7c; int pad80;
     bool b84, b85;

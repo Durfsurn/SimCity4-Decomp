@@ -9,7 +9,7 @@ struct Q_00439890 { virtual bool QI(unsigned id, void **out); virtual void AddRe
 struct H { virtual void h0_00439890(); virtual void h1_00439890(); virtual void Release(); virtual R_00439890 *Get(); };
 struct Disp_00439890 { D32_00439890(da) D32_00439890(db) D1_00439890(dc) virtual bool Call(int a, int b, int c, H **out); };
 extern Disp_00439890 *DAT_00b43dd0_00439890;
-struct PA9_00439890 { char pad[0x78]; int f78; bool F(int a, int b, Q_00439890 **out); };
+struct PA9_00439890 { char pad_0xad[0x78]; int f78; bool F(int a, int b, Q_00439890 **out); };
 #pragma code_seg(".text$00439890")
 bool PA9_00439890::F(int a, int b, Q_00439890 **out)
 {

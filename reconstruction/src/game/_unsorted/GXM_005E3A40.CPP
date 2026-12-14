@@ -1,5 +1,5 @@
 struct G65E_005E3A40 { int a, b, c, d; };
-struct G65C_005E3A40 { char pad[0x27100]; G65E_005E3A40 *sp; void Pop(int *o1, int *o2, int *o3, int *o4); };
+struct G65C_005E3A40 { char pad_0xad[0x27100]; G65E_005E3A40 *sp; void Pop(int *o1, int *o2, int *o3, int *o4); };
 #pragma code_seg(".text$005E3A40")
 void G65C_005E3A40::Pop(int *o1, int *o2, int *o3, int *o4)
 {

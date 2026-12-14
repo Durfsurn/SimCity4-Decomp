@@ -1,4 +1,4 @@
-struct G98_006F6F90 { char p[0x38]; int a, b, c; int GetProximityMap(int id); };
+struct G98_006F6F90 { char pad_u1[0x38]; int a, b, c; int GetProximityMap(int id); };
 #pragma code_seg(".text$006F6F90")
 int G98_006F6F90::GetProximityMap(int id)
 {

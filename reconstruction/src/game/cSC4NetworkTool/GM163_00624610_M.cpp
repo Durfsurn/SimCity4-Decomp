@@ -8,10 +8,10 @@ struct G163_Svc_00624610 {
 extern G163_Svc_00624610 *DAT_00b43d8c;
 struct G163_E_00624610 { int a, b, c, d; int e; unsigned char f; int g[1]; };
 struct G163_S_00624610 {
-    char pad[0x10c];
+    char pad_0xad[0x10c];
     char *b;
     char *e;
-    char pad2[0x35c - 0x114];
+    char pad_0x114[0x35c - 0x114];
     int sel;
     unsigned mask;
     void F();

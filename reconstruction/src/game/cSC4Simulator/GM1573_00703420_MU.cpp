@@ -120,7 +120,7 @@ extern "C" int __cdecl atoi(const char*);
 struct CmdLine10_00703420 { char d[0x3c]; void ctor(const char* s); int argc(); const char* argv(int i); void dtor(); };
 struct Sub10_00703420 { V4 V1 V1 virtual void Set(int a, int b, int c); V4 V1 V1 virtual int Get(); };
 struct IStr10_00703420 { V4 V1 virtual const char* ToChar(); };
-struct Sim10_00703420 { char p[0x84]; int m84; char p2[0x68]; Sub10_00703420 sub; void SimulateTimePassage_00703420(); char DoCheatCode(unsigned int id, IStr10_00703420* s); };
+struct Sim10_00703420 { char pad_u1[0x84]; int m84; char pad_u2[0x68]; Sub10_00703420 sub; void SimulateTimePassage_00703420(); char DoCheatCode(unsigned int id, IStr10_00703420* s); };
 #pragma code_seg(".text$00703420")
 char Sim10_00703420::DoCheatCode(unsigned int id, IStr10_00703420* s)
 {

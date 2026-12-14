@@ -4,7 +4,7 @@ struct G75_00581BE0_S { virtual void s0(); virtual void s1(); virtual void s2();
 extern char DAT_00b43dd0[];
 void __fastcall G75_Fn_007CD810(void*);
 struct G75_00581BE0 {
-	char pad[0x14]; char d[13]; char b; char c;
+	char pad_0xad[0x14]; char d[13]; char b; char c;
 	void Fn(int);
 };
 #pragma code_seg(".text$00581BE0")

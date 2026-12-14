@@ -14,7 +14,7 @@ struct IObj7C_0047C2D0 {
 struct IOther7C_0047C2D0 { V1 V1 virtual int Release(); };
 struct Base7C_0047C2D0 { void Shutdown(); };
 struct C7C_0047C2D0 : Base7C_0047C2D0 {
-    char pad[0x128];
+    char pad_0xad[0x128];
     IObj7C_0047C2D0* p128;
     IObj7C_0047C2D0* p12c;
     IObj7C_0047C2D0* p130;

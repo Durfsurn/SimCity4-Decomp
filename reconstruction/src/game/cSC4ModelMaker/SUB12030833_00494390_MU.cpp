@@ -40,17 +40,17 @@ bool RetainingWallModels_00494390(cISC4Occupant_00494390* o, int a, int b);
 bool FoundationUsesBuildingStyle_00494390(cISC4Occupant_00494390* o);
 bool OccupantUsesBuildingStyle_00494390(cISC4Occupant_00494390* o);
 struct cSC4ModelMaker_00494390 {
-    char pad0[0x50];
+    char pad_0xad0[0x50];
     bool mDisableHiding;
-    char pad51[0x58 - 0x51];
+    char pad_0x51[0x58 - 0x51];
     cVisTest_00494390* m58;
-    char pad5c[4];
+    char pad_0xad5c[4];
     cTypeTest_00494390* m60;
-    char pad64[0x74 - 0x64];
+    char pad_0x64[0x74 - 0x64];
     cAnimCoord_00494390* m74;
-    char pad78[0x8c - 0x78];
+    char pad_0x78[0x8c - 0x78];
     int minX, minY, maxX, maxY;
-    char pad9c[0xb0 - 0x9c];
+    char pad_0x9c[0xb0 - 0x9c];
     int defMaskA, defMaskB;
 
     bool LoadNetworkModels_00494390(cISC4Occupant_00494390* o, int a, int b);

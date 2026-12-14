@@ -132,7 +132,7 @@ struct G1326RC_4F26D0_004F26D0 {
     virtual void V18_004F26D0();
     G1326RP_4F26D0_004F26D0 r4;
     G1326RP_4F26D0_004F26D0 r8;
-    char pad[0x7c - 0xc];
+    char pad_0xc[0x7c - 0xc];
     unsigned cnt;
     ~G1326RC_4F26D0_004F26D0() {}
     int Release();

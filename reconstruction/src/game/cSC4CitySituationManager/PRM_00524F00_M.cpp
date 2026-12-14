@@ -22,7 +22,7 @@ struct SKey { void* p; void FUN_00424e70(); };
 struct UVec { uint* b; uint* e; };
 Srv* __cdecl FUN_008793ec();
 struct Sit {
-    char pad0[0x24]; Lua* L; char pad28[0x9f4 - 0x28]; Script* sc;
+    char pad_0xad0[0x24]; Lua* L; char pad_0x28[0x9f4 - 0x28]; Script* sc;
     Res* FUN_00524f00(int a1, UVec* a2);
 };
 #pragma code_seg(".text$00524F00")

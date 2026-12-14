@@ -8,7 +8,7 @@ struct G120_Hold_004E7860 { G120_Reg_004E7860 *p; void Rel_004495C0(); };
 G120_Sa_004E7860 *__cdecl G120_GetSrv_008793EC();
 extern int DAT_00b21944;
 struct G120_Tgt_004E7860 {
-    char pad[4];
+    char pad_0xad[4];
     bool on;
     void A_004E50A0(); void B_004E6A70(); void C_004E6910(); void D_004E6280(); void E_004E6FD0();
     bool M();

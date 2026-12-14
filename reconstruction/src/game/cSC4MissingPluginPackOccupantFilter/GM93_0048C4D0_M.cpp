@@ -1,5 +1,5 @@
 struct G93Q_0048C4D0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual bool QI(unsigned id); };
-struct G93Occ_0048C4D0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5();
+struct G93Occ_0048C4D0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();
   virtual G93Q_0048C4D0 *Cast(); };
 struct G93Filt_0048C4D0 {
   int Check(G93Occ_0048C4D0 *o);

@@ -7,14 +7,14 @@ struct Vtx_73D_0073D2B0 { float h; int pad[8]; };
 struct G22T_0073D2B0 {
     V4 V4 V1 V1
     virtual void GetXZ(int idx, int* x, int* z);
-    char pad4[0x6c - 4];
+    char pad_0x4[0x6c - 4];
     Vtx_73D_0073D2B0* verts;
-    char pad70[0x84 - 0x70];
+    char pad_0x70[0x84 - 0x70];
     int nbOff[8];
     unsigned char Nb(int x, int z);
 };
 struct Flow_73D_0073D2B0 {
-    char pad0[0x14];
+    char pad_0xad0[0x14];
     G22T_0073D2B0* terrain;
     Vtx_73D_0073D2B0* water;
     int FindLowest(int idx);

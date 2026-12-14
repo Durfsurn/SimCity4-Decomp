@@ -18,7 +18,7 @@ extern cIX1 *DAT_00b43cec;
 struct cIMsg { V4 V1 V1 virtual void Unsub(void *k, unsigned id); };
 extern cIMsg *DAT_00b43ccc;
 struct Obj69 {
-    int vptr; char f4[0xc]; bool f10; char pad11[3]; cIU *f14; char pad18[0x28]; List a; List b;
+    int vptr; char f4[0xc]; bool f10; char pad_0xad11[3]; cIU *f14; char pad_0xad18[0x28]; List a; List b;
     bool Shutdown();
 };
 #pragma code_seg(".text$0069D7C0")

@@ -1,8 +1,8 @@
 #include <map>
 #include <list>
 struct OS {
-    virtual void s0_00475D20(); virtual void s1(); virtual void s2(); virtual void s3_00475D20();
-    virtual void s4_00475D20(); virtual void s5_00475D20(); virtual void s6_00475D20();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
+    virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18();
     virtual bool SetUint16(unsigned short);   // +0x1c
     virtual bool SetSint32(long);             // +0x20
     virtual bool SetUint32(unsigned long);    // +0x24

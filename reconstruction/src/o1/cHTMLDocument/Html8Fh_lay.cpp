@@ -14,11 +14,11 @@ class H7Lay
 public:
 	int Pull(int *src, int n);       // 0x008FEE66: copies this->arr[0..k) out, zeroes src[k..n)
 	void Push(int *src, int n);      // 0x008FEEB8: copies src[0..k) into this->arr
-	char pad00[0x54];
+	char pad_0xad00[0x54];
 	int f54;
-	char pad58[0x6C - 0x58];
+	char pad_0x58[0x6C - 0x58];
 	int f6C;
-	char pad70[0x1A8 - 0x70];
+	char pad_0x70[0x1A8 - 0x70];
 	int arr[7];                       // +0x1A8 (arr[3] is +0x1B4)
 };
 

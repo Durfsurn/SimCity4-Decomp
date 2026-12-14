@@ -12,15 +12,15 @@ struct Res_60a { V1 V1 virtual void Release(); V4 virtual A_60a* Get7(); };
 struct Key_60a { unsigned t, g, i; };
 struct RM_60a { V1 V1 V1 virtual bool Load(const Key_60a*, unsigned, Res_60a**, int, int); };
 struct R_60a { V4 V4 V1 V1 virtual void S10(); };
-struct App2_60a { char p[0x43c]; char f43c; };
-struct App_60a { char p[0xc]; App2_60a* fc; };
+struct App2_60a { char pad_u1[0x43c]; char f43c; };
+struct App_60a { char pad_u2[0xc]; App2_60a* fc; };
 struct PRS_60a { int d; int Pack(int, int, int, int, bool, int, int, int, int, int, int, float, int, int); };
 extern R_60a* g_60a_b43dd0;
 extern App_60a* g_60a_b43cc4;
 extern RM_60a* g_60a_b43ca8;
 int* __cdecl Copy_60a(int*, int*, int*);
 __forceinline const int& Min_60a(const int& a, const int& b) { return b < a ? b : a; }
-struct View_60a { char p[0x18]; char inited; char p19[3]; PRS_60a prs; char p20[4]; int arr[14]; bool Init(); };
+struct View_60a { char pad_u3[0x18]; char inited; char pad_0x19[3]; PRS_60a prs; char pad_0x20[4]; int arr[14]; bool Init(); };
 #pragma code_seg(".text$0060AAF0")
 bool View_60a::Init() {
     if (!inited) {

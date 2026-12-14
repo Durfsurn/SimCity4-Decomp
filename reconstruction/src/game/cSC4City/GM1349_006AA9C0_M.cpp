@@ -342,7 +342,7 @@ struct AR_6AA9C0 {
 typedef std::list<AR_6AA9C0> Ls_6AA9C0;
 struct TN_6AA9C0 { int a; TN_6AA9C0 *par; TN_6AA9C0 *left; TN_6AA9C0 *right; RC_6AA9C0 *x; int k; };
 struct Gd_6AA9C0 {
-    char pad[0x58];
+    char pad_0xad[0x58];
     TN_6AA9C0 *tree;
     void GetDemolitionUtility(int key, Ls_6AA9C0 *out);
 };

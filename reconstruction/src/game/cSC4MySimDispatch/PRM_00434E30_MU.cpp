@@ -4,7 +4,7 @@
 struct SwitchSeg_00434E30 { short a; char b; };
 #pragma pack(pop)
 struct SimDispatch434_00434E30 {
-    char pad[0x2c]; int segEnd; int segPos; char pad2[0xf4];
+    char pad_0xad[0x2c]; int segEnd; int segPos; char pad_0xad2[0xf4];
     std::deque<SwitchSeg_00434E30> segs;
     bool GetNextSwitchPathSegment(std::deque<SwitchSeg_00434E30> *out, bool append);
 };

@@ -25,7 +25,7 @@ struct C6a_006AFDA0 {
     bool fc;
     int f10;
     View6a_006AFDA0* f14; RC6a_006AFDA0* f18; Cb6a_006AFDA0* f1c; RC6a_006AFDA0* f20; RC6a_006AFDA0* f24; RC6a_006AFDA0* f28;
-    char pad[0xa4 - 0x2c];
+    char pad_0x2c[0xa4 - 0x2c];
     std::list<int> la4;
     bool Shutdown();
 };

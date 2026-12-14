@@ -4,12 +4,12 @@
 #define V1 virtual void VP(vslot,__COUNTER__)();
 #define V4 V1 V1 V1 V1
 struct Key { unsigned type, group, inst; };
-struct Info { char pad[0x17]; unsigned char b17; char rest[4]; };
+struct Info { char pad_0xad[0x17]; unsigned char b17; char rest[4]; };
 struct TexB { int Release(); };
 struct TexMgr { V4 V1 V1 virtual void Find(Key *k, TexB **t); V1 virtual void GetInfo(TexB *t, Info *i); };
 extern TexMgr *DAT_00b43cd4;
 struct cSC4CellTextureModel {
-    char pad[0x34]; int f34; char p38[0xc]; bool f44; char p45[3]; TexB *f48;
+    char pad_0xad[0x34]; int f34; char pad_0x38[0xc]; bool f44; char pad_0x45[3]; TexB *f48;
     bool LoadTextures(int a);
 };
 #pragma code_seg(".text$005DF020")

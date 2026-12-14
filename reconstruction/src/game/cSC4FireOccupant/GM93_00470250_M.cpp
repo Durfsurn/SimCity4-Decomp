@@ -1,5 +1,5 @@
 struct G93Fl_00470250 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void On(int a); virtual void Off(int a); };
-struct G93Fx_00470250 { char pad0; unsigned char vis; char pad[0x4a]; G93Fl_00470250 *eff; };
+struct G93Fx_00470250 { char pad0; unsigned char vis; char pad_0xad[0x4a]; G93Fl_00470250 *eff; };
 struct G93Vec_00470250 {
   G93Fx_00470250 **b; G93Fx_00470250 **e;
   bool empty() const { return b == e; }
@@ -7,7 +7,7 @@ struct G93Vec_00470250 {
   G93Fx_00470250 **end() { return e; }
 };
 struct G93Fire_00470250 {
-  char pad[0x58]; G93Vec_00470250 v;
+  char pad_0xad[0x58]; G93Vec_00470250 v;
   void SetVisible(bool v);
 };
 #pragma code_seg(".text$00470250")

@@ -34,9 +34,9 @@ struct B1_6C7280_006C7280 { virtual void a1_006C7280(); };
 struct B2_6C7280_006C7280 { virtual void a2(); };
 struct B3_6C7280_006C7280 { virtual void a3_006C7280(); };
 struct O_6C7280_006C7280 : B1_6C7280_006C7280, B2_6C7280_006C7280, B3_6C7280_006C7280 {
-    char pad[0x58];
+    char pad_0xad[0x58];
     Dq_6C7280_006C7280 s;
-    char pad3[0x60];
+    char pad_0xad3[0x60];
     V_6C7280_006C7280 v;
     int fF8;
     M_6C7280_006C7280 m;

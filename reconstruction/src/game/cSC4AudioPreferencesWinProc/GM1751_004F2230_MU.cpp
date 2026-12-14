@@ -5,7 +5,7 @@ G90Sv_004F2230_004F2230 *G90GetSv_004F2230_004F2230();
 void G90Fmt_004F2230_004F2230(unsigned id, int a, int b);
 struct G90Ref_004F2230_004F2230 { G90Q_004F2230_004F2230 *p; G90Ref_004F2230_004F2230() : p(0) {} ~G90Ref_004F2230_004F2230(); void Set(int v); };
 struct G90Dt_004F2230_004F2230 { int a0; bool on; int v; int w; int x; };
-struct G90D_004F2230_004F2230 { char pad[0x10]; G90Dt_004F2230_004F2230 *d; void Update(); };
+struct G90D_004F2230_004F2230 { char pad_0xad[0x10]; G90Dt_004F2230_004F2230 *d; void Update(); };
 #pragma code_seg(".text$004F2230")
 void G90D_004F2230_004F2230::Update()
 {

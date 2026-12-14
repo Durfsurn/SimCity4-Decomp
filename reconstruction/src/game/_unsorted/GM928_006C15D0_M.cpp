@@ -23,7 +23,7 @@ extern G8 *g_B43D54;
 extern int DAT_00ab18f4[4];
 extern int DAT_00ab1904[4];
 struct S_006C15D0 {
-	char pad[0x20];
+	char pad_0xad[0x20];
 	unsigned char x1, y1, x2, y2;
 	bool F();
 };

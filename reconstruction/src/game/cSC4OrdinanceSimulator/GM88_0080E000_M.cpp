@@ -1,4 +1,4 @@
-struct G88O_0080E000 {  virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual int Id(); };
+struct G88O_0080E000 {  virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual int Id(); };
 struct G88B_0080E000 { int v; void A_0080D950(); void B_0080D840(); };
 struct G88S_0080E000 { bool Msg(G88O_0080E000 *m); };
 #pragma code_seg(".text$0080E000")

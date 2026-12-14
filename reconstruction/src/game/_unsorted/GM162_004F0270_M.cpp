@@ -1,5 +1,5 @@
 struct G162P_004F0270 { virtual void v0(); virtual void AddRef(); };
-struct G162B1_004F0270 { virtual void b1(); char pad[0xc]; };
+struct G162B1_004F0270 { virtual void b1(); char pad_0xad[0xc]; };
 struct G162B2_004F0270 { virtual void b2(); };
 struct G162A_004F0270 : G162P_004F0270, G162B1_004F0270, G162B2_004F0270 {
   bool QueryInterface(unsigned id, void **ppv);

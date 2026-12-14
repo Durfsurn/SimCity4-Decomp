@@ -1,4 +1,4 @@
-struct G102S_O_004A28A0 { virtual void v0(); virtual void v1(); virtual void Rel(); };
+struct G102S_O_004A28A0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Rel(); };
 struct G102S_N_004A28A0 { G102S_N_004A28A0* next; G102S_N_004A28A0* prev; G102S_O_004A28A0* obj; };
 struct G102S_L_004A28A0 { G102S_N_004A28A0* head; };
 struct G102S_004A28A0 {

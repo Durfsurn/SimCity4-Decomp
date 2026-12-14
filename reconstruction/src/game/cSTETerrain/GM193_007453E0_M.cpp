@@ -6,12 +6,12 @@ struct G193Ch_007453E0 {
 	void FUN_005d9d50();
 };
 struct G193_007453E0 {
-	char pad[0x18];
+	char pad_0xad[0x18];
 	int m18;
-	char pad2[0x38 - 0x1c];
+	char pad_0x1c[0x38 - 0x1c];
 	int m38;
 	int m3c;
-	char pad3[0x70 - 0x40];
+	char pad_0x40[0x70 - 0x40];
 	int m70, m74, m78;
 	bool Save(int arg);
 };

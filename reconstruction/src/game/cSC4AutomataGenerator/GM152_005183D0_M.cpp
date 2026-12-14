@@ -1,12 +1,12 @@
 struct G152St_005183D0 {
-    virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual void a5();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();
     virtual void W16(unsigned short v); virtual void W4(int n);
-    virtual void a8(); virtual void W24(int v); virtual void a10(); virtual void a11();
+    virtual void vfn_0x20(); virtual void W24(int v); virtual void vfn_0x28(); virtual void vfn_0x2c();
     virtual void W30(int v);
-    virtual void a13(); virtual void a14(); virtual void a15(); virtual void a16(); virtual void a17();
+    virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44();
     virtual char Fin(); };
 struct G152A_005183D0 {
-    char pad[0x74]; int f74; unsigned short f78; char p1[2]; int f7c; unsigned short f80; char p2[0x8c-0x82]; int f8c; int f90;
+    char pad_0xad[0x74]; int f74; unsigned short f78; char pad_u1[2]; int f7c; unsigned short f80; char pad_0x82[0x8c-0x82]; int f8c; int f90;
     void Fn_00517FD0(G152St_005183D0 *s);
     bool Write(G152St_005183D0 *s);
 };

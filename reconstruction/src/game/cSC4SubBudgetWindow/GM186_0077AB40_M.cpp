@@ -1,10 +1,10 @@
 struct G186W_0077AB40 {
-  virtual void v0(); virtual void AddRef(); virtual void Rel(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void S2c(void*); virtual void* G30(); virtual void S34(void*); virtual void* G38(); virtual void S3c(void*); virtual void v16(); virtual void S44(void*); virtual void v18(); virtual void v19(); virtual void v20(); virtual void v21(); virtual void v22(); virtual void v23(); virtual void v24(); virtual void v25(); virtual void v26(); virtual void v27(); virtual void v28(); virtual void v29(); virtual void v30(); virtual void v31(); virtual void v32(); virtual void v33(); virtual void V88(); virtual void V8c(); virtual unsigned G90();
+  virtual void vfn_0x0(); virtual void AddRef(); virtual void Rel(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void S2c(void*); virtual void* G30(); virtual void S34(void*); virtual void* G38(); virtual void S3c(void*); virtual void vfn_0x40(); virtual void S44(void*); virtual void vfn_0x48(); virtual void vfn_0x4c(); virtual void vfn_0x50(); virtual void vfn_0x54(); virtual void vfn_0x58(); virtual void vfn_0x5c(); virtual void vfn_0x60(); virtual void vfn_0x64(); virtual void vfn_0x68(); virtual void vfn_0x6c(); virtual void vfn_0x70(); virtual void vfn_0x74(); virtual void vfn_0x78(); virtual void vfn_0x7c(); virtual void vfn_0x80(); virtual void vfn_0x84(); virtual void V88(); virtual void V8c(); virtual unsigned G90();
 };
 struct G186E_0077AB40 { int k; G186W_0077AB40* w; };
 struct G186Vec_0077AB40 { G186E_0077AB40 *b, *e; unsigned size() { return e - b; } G186E_0077AB40& operator[](unsigned i) { return b[i]; } };
 struct G186D_0077AB40 {
-    char pad[0x68]; G186Vec_0077AB40 v;
+    char pad_0xad[0x68]; G186Vec_0077AB40 v;
     void RestoreDeals();
 };
 #pragma code_seg(".text$0077AB40")

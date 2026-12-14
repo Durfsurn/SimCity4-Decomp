@@ -1,11 +1,11 @@
 struct G269I_0080C590 {
-    virtual int Q0();
+    virtual int vfn_0x0();
     virtual int AddRef();
     virtual int Release();
-    virtual int V3(); virtual int V4(); virtual int V5(); virtual int V6(); virtual int V7();
-    virtual int V8(); virtual int V9(); virtual int V10(); virtual int V11(); virtual int V12(); virtual int V13();
-    virtual int V14(); virtual int V15(); virtual int V16(); virtual int V17(); virtual int V18(); virtual int V19();
-    virtual int V20(); virtual int V21(); virtual int V22(); virtual int V23();
+    virtual int vfn_0xc(); virtual int vfn_0x10(); virtual int vfn_0x14(); virtual int vfn_0x18(); virtual int vfn_0x1c();
+    virtual int vfn_0x20(); virtual int vfn_0x24(); virtual int vfn_0x28(); virtual int vfn_0x2c(); virtual int vfn_0x30(); virtual int vfn_0x34();
+    virtual int vfn_0x38(); virtual int vfn_0x3c(); virtual int vfn_0x40(); virtual int vfn_0x44(); virtual int vfn_0x48(); virtual int vfn_0x4c();
+    virtual int vfn_0x50(); virtual int vfn_0x54(); virtual int vfn_0x58(); virtual int vfn_0x5c();
     virtual unsigned Count();
 };
 extern G269I_0080C590* DAT_00b43d98;
@@ -21,7 +21,7 @@ struct G269R_0080C590 {
     }
 };
 struct G269C_0080C590 {
-    char pad[0xa0];
+    char pad_0xad[0xa0];
     G269R_0080C590 svc;
     bool Pre();
     int Check();

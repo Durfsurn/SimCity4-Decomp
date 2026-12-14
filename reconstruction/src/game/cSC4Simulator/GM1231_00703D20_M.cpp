@@ -156,7 +156,7 @@ extern undefined PTR_PTR_00ab2e68;
 
 
 
-struct gm1231_A703 { virtual void a0(); char p[0xe8 - 4]; };
+struct gm1231_A703 { virtual void a0(); char pad_0x4[0xe8 - 4]; };
 struct gm1231_B703 { virtual void b0(); int x; };
 struct gm1231_C703 { virtual void c0(); };
 struct gm1231_D703 : gm1231_A703, gm1231_B703, gm1231_C703 { gm1231_C703 *ToC(); };

@@ -58,7 +58,7 @@ extern "C" void FUN_005f9a20_007F41B0(int, RZStr_007F41B0 *);
         o->AddRef(); \
     } }
 struct View3D_007F41B0 {
-    char pad0[0xe5]; bool flag; char pad1[2]; Obj_007F41B0 *m_e8, *m_ec, *m_f0, *m_f4, *m_f8;
+    char pad_0xad0[0xe5]; bool flag; char pad_0xad1[2]; Obj_007F41B0 *m_e8, *m_ec, *m_f0, *m_f4, *m_f8;
     void AddBackground_007F41B0(); bool Progress_007F41B0(); void ReadTunables_007F41B0(); int AddGUI_007F41B0();
     void DoPreCityInit();
 };

@@ -12,18 +12,18 @@ struct Eff818_004C2F20 { V1 V1 virtual void Release(); V1 virtual void Stop(int)
 struct Lg818_004C2F20 { void FUN_005fb2d0(bool); };
 struct Rng818_004C2F20 { void FUN_007d20e0(); };
 struct Sel818_004C2F20 { V16 V16 V16 V1 virtual Rng818_004C2F20* R(); };
-struct B818_004C2F20 { char pad[0x1c]; Sel818_004C2F20* sel; void FUN_004be0a0(); void FUN_004c2660(unsigned char, unsigned char, void*); };
+struct B818_004C2F20 { char pad_0xad[0x1c]; Sel818_004C2F20* sel; void FUN_004be0a0(); void FUN_004c2660(unsigned char, unsigned char, void*); };
 extern Sys818_004C2F20* DAT_00b43cf4_004C2F20;
 struct Pl818_004C2F20 {
-    char pad[0x60];
+    char pad_0xad[0x60];
     char f60[0xc];
     unsigned char f6c, f6d;
-    char pad1[0x84 - 0x6e];
+    char pad_0x6e[0x84 - 0x6e];
     Lg818_004C2F20 lg;
-    char pad2[0xb4 - 0x85];
+    char pad_0x85[0xb4 - 0x85];
     Eff818_004C2F20* e1;
     Eff818_004C2F20* e2;
-    char pad3[0xf0 - 0xbc];
+    char pad_0xbc[0xf0 - 0xbc];
     char ff0;
     char Do(Msg818_004C2F20* m);
     B818_004C2F20* Outer_004C2F20() { return (B818_004C2F20*)((char*)this - 0x28); }

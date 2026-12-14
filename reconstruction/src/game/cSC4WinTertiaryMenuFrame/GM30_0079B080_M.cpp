@@ -15,7 +15,7 @@ struct G30Pb { virtual void s0(); virtual void s1(); virtual void s2(); virtual 
  virtual void s82(); virtual void s83(); virtual void s84(); virtual void s85(); virtual void s86(); virtual void s87();
  virtual void s88(); virtual void s89(); virtual void s90(); virtual void s91();
  virtual void Notify(); };
-struct G30P { char p0[4]; G30Pb sub; char pad[0x118-8]; unsigned flags; unsigned char a, b; void F(unsigned char x, unsigned char y); };
+struct G30P { char pad_u1[4]; G30Pb sub; char pad_0x8[0x118-8]; unsigned flags; unsigned char a, b; void F(unsigned char x, unsigned char y); };
 #pragma code_seg(".text$0079B080")
 void G30P::F(unsigned char x, unsigned char y) { if (a != x || b != y) { a = x; flags |= 1; b = y; sub.Notify(); } }
 #pragma code_seg()

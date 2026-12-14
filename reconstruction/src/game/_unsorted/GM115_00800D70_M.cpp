@@ -1,11 +1,11 @@
-struct G115SE_00800D70 { int d; char pad[0x18]; unsigned char c0, c1, c2, c3; };
+struct G115SE_00800D70 { int d; char pad_0xad[0x18]; unsigned char c0, c1, c2, c3; };
 struct G115S_00800D70 {
-	unsigned short w0; unsigned char pad1[2]; unsigned char b4, b5, b6, b7; unsigned char pad2;
-	unsigned char b9; unsigned char pad3[6];
+	unsigned short w0; unsigned char pad_0xad1[2]; unsigned char b4, b5, b6, b7; unsigned char pad2;
+	unsigned char b9; unsigned char pad_0xad3[6];
 	unsigned n;
 	G115SE_00800D70 e[2];
 };
-struct G115DE_00800D70 { int d; int pad4; unsigned char c0, c1, c2, c3; unsigned char ff, z; unsigned char pad6[6]; };
+struct G115DE_00800D70 { int d; int pad4; unsigned char c0, c1, c2, c3; unsigned char ff, z; unsigned char pad_0xad6[6]; };
 struct G115D_00800D70 {
 	unsigned char b0, pad0; unsigned short cnt; unsigned short w4; unsigned char b6, b7, b8, b9, ba, bb;
 	G115DE_00800D70 e[2];

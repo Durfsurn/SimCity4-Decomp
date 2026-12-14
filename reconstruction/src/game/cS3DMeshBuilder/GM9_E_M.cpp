@@ -10,12 +10,12 @@ struct iCap {
 	virtual bool Capture(int h);
 };
 struct cSC4ViewInputControl {
-	char pad[0x18]; int hwnd; char pad2[4]; iCap *win;
+	char pad_0xad[0x18]; int hwnd; char pad_0xad2[4]; iCap *win;
 	bool SetCapture();
 };
 struct cMeshData { void Free(); };     // 0x00801040
 struct cS3DMeshBuilder {
-	cMeshData *p; char pad[0x34]; bool built;
+	cMeshData *p; char pad_0xad[0x34]; bool built;
 	cS3DMeshBuilder *Mesh();
 };
 struct cSC4Aircraft2 {

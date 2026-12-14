@@ -21,9 +21,9 @@ struct G108S_0069ECB0 {
 };
 void G108Rd_0069ECB0(G108S_0069ECB0 *s, unsigned id, void *dst, int z);
 struct G108C_0069ECB0 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     bool flag;
-    char pad2[0x2c - 0x19];
+    char pad_0x19[0x2c - 0x19];
     int a, b;
     bool Read(G108S_0069ECB0 *s);
 };

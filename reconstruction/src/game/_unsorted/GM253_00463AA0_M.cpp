@@ -4,7 +4,7 @@ struct G253P_00463AA0 { int a, b; };
 struct G253_Row_00463AA0 { short *a, *b, *c; void Rs(unsigned n, const G253P_00463AA0 *v); };
 struct G253_Vr_00463AA0 { G253_Row_00463AA0 *b, *e, *c; void Rs(unsigned n); };
 struct G253_T_00463AA0 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     int size, lg, w, h; float f28, f2c, f30, f34;
     G253_Vr_00463AA0 rows;
     void F(int n);

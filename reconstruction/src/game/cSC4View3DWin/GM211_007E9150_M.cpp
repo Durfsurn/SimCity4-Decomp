@@ -1,5 +1,5 @@
 struct G211_Obj_007E9150 {
-	virtual void v0(); virtual void AddRef(); virtual void Release();
+	virtual void vfn_0x0(); virtual void AddRef(); virtual void Release();
 };
 struct G211_View_007E9150 {
 	virtual void v00(); virtual void v01(); virtual void v02(); virtual void v03();
@@ -9,7 +9,7 @@ struct G211_View_007E9150 {
 	virtual void v16(); virtual void v17(); virtual void v18(); virtual void v19();
 	virtual void v20(); virtual void v21(); virtual void v22(); virtual void v23();
 	virtual void v24(); virtual void Set(G211_Obj_007E9150* o, int m);
-	char pad[0x18c - 4]; int f18c; char pad2[0x1f4 - 0x190]; int f1f4;
+	char pad_0x4[0x18c - 4]; int f18c; char pad_0x190[0x1f4 - 0x190]; int f1f4;
 	void F_007E8CA0(int a);
 	void F_007E9150();
 };

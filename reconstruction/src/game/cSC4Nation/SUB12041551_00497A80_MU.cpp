@@ -63,7 +63,7 @@ void __cdecl Del_497_00497A80(void*);
 struct MN_497_00497A80 { W_prmw_00497A80<int> color; MN_497_00497A80* parent; MN_497_00497A80* left; MN_497_00497A80* right; int key; P_497_00497A80* val; };
 struct Map_497_00497A80 { MN_497_00497A80* head; int count; void Erase(MN_497_00497A80*);
     inline void clear() { if (count) { Erase(head->parent); head->left = head; head->parent = 0; head->right = head; count = 0; } } };
-struct Nat_497_00497A80 { void* vt; char l4[8]; bool m0c; char p0d[7]; GV_497_00497A80 v14; int m20; Map_497_00497A80 m24; bool Shutdown(); };
+struct Nat_497_00497A80 { void* vt; char l4[8]; bool m0c; char pad_0xd[7]; GV_497_00497A80 v14; int m20; Map_497_00497A80 m24; bool Shutdown(); };
 extern MS_497_00497A80* g_497_b43ccc_00497A80;
 __forceinline MN_497_00497A80* Next_497_00497A80(MN_497_00497A80* x)
 {

@@ -1,12 +1,12 @@
 #include <list>
 struct cISC4NetworkOccupant_00605A40;
 struct G1735Tt_5A40_00605A40 {
-    int f0, f4, f8, fc; char p10[0xc]; std::list<cISC4NetworkOccupant_00605A40 *> l; char p20[0x1c];
-    char f3c; char p3d[3]; int f40, f44; char p48[0xc]; char f54; char p55[3]; int f58; char f5c; char p5d[3];
-    int f60, f64; char p68[0xc]; char f74; char p75[3]; int f78;
+    int f0, f4, f8, fc; char pad_0x10[0xc]; std::list<cISC4NetworkOccupant_00605A40 *> l; char pad_0x20[0x1c];
+    char f3c; char pad_0x3d[3]; int f40, f44; char pad_0x48[0xc]; char f54; char pad_0x55[3]; int f58; char f5c; char pad_0x5d[3];
+    int f60, f64; char pad_0x68[0xc]; char f74; char pad_0x75[3]; int f78;
 };
 struct G1735_5A40_00605A40 {
-    int p0, p4; char pad[0x18]; int f20, f24;
+    int p0, p4; char pad_0xad[0x18]; int f20, f24;
     void Init(G1735Tt_5A40_00605A40 *t);
 };
 #pragma code_seg(".text$00605A40")

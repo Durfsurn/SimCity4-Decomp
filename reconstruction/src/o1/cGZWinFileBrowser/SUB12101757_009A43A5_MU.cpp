@@ -82,9 +82,9 @@ class cGZWinFileBrowser_009A43A5
 public:
 	virtual bool Slot0_009A43A5();
 	bool GetSelection(cGZFileBrowserSelection_009A43A5 *out);
-	char pad4[0x100 - 4];
+	char pad_0x4[0x100 - 4];
 	cFileEdit_009A43A5 *fileEdit;     // +0x100
-	char pad104[0x320 - 0x104];
+	char pad_0x104[0x320 - 0x104];
 	uint32_t selType;        // +0x320
 	uint32_t selFlags;       // +0x324
 	cStrX_009A43A5 selPath;           // +0x328

@@ -9,7 +9,7 @@ struct N_Occ_00446420 { V16 V16 virtual bool HasFlag(int); };
 struct N_Hash_00446420 { unsigned operator()(N_Occ_00446420 *p) const { return (unsigned)p; } };
 typedef std::hash_set<N_Occ_00446420 *, N_Hash_00446420> N_HT_00446420;
 struct N_Coord_00446420 {
-    char pad[0x28]; int f28, f2c, f30, f34, f38, f3c; char pad2[0x54 - 0x40]; bool f54;
+    char pad_0xad[0x28]; int f28, f2c, f30, f34, f38, f3c; char pad_0x40[0x54 - 0x40]; bool f54;
     bool ShouldAnimate_00446420(N_Occ_00446420*);
     void AddToTickManager_00446420(N_Occ_00446420*, bool);
     void UpdateAnimatableOccupants(N_HT_00446420* ht, int x, int z);

@@ -1,6 +1,6 @@
 //@@block 0044BF10
 struct S_0044BF10 {
-    void *vt; char *buf; char pad[0xc];
+    void *vt; char *buf; char pad_0xad[0xc];
     S_0044BF10 *Del(unsigned char fl);
 };
 void __cdecl Free_0090cf63(void *p);

@@ -2,7 +2,7 @@ struct G107S_0067D8D0 { virtual void s0(); virtual void s1(); virtual void s2();
 struct G107O_0067D8D0 {
     virtual bool QI(unsigned id, void **out);
     G107S_0067D8D0 sub;
-    char pad[0x40 - 8];
+    char pad_0x8[0x40 - 8];
     G107O_0067D8D0 *Ctor();
 };
 void *G107N_0067D8D0(unsigned n);

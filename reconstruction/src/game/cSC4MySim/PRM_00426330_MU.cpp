@@ -18,7 +18,7 @@ struct DisPtr_00426330 {
     __forceinline void **AsPP() { if (p) { IDis_00426330 *t = p; p = 0; t->Release(); } return (void **)&p; }
 };
 struct MySim_00426330 {
-    char p0[8]; int i8; char pc[0x18 - 0xc]; float f18; int p1c; float f20;
+    char pad_u1[8]; int i8; char pad_0xc[0x18 - 0xc]; float f18; int p1c; float f20;
     void DoDisaster(unsigned type, int x, int z);
 };
 #pragma code_seg(".text$00426330")

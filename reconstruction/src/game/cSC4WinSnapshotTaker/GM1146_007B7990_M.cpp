@@ -29,7 +29,7 @@ struct cRZString {
 bool DoesDirectoryExist(const cRZString&);
 struct SnapCity { int m0; unsigned m4; };
 struct cSC4WinSnapshotTaker {
-    char pad[0x44]; unsigned m44;
+    char pad_0xad[0x44]; unsigned m44;
     bool AddNewGraphicForCurrentCity(SnapCity* c, unsigned n);
 };
 #pragma code_seg(".text$007B7990")

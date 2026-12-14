@@ -1,7 +1,7 @@
 struct G103I_Ref_0080C190 { virtual void s0(); virtual void s1(); virtual void Release(); };
 struct G103I_Base0080C190_0080C190 { void Shutdown(); };
 struct G103I_0080C190 : G103I_Base0080C190_0080C190 {
-	char pad[0xa0 - sizeof(void*) * 0];
+	char pad_0xad[0xa0 - sizeof(void*) * 0];
 	G103I_Ref_0080C190 *a0;
 	G103I_Ref_0080C190 *a4;
 	void Shutdown();

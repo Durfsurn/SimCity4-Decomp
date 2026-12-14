@@ -13,10 +13,10 @@ struct P51_0051EEE0 {
   virtual void v16_0051EEE0(); virtual void v17_0051EEE0(); virtual void v18_0051EEE0(); virtual void v19_0051EEE0(); virtual void v20_0051EEE0();
   virtual unsigned G21(int); virtual void v22_0051EEE0(); virtual void v23_0051EEE0(); virtual const char *G24(int);
 };
-struct It51_0051EEE0 { int f0; cRZString s; int pad18; char done; char pad1d[3]; It51_0051EEE0(P51_0051EEE0 *o, const char *name); void First(); void Next(); };
+struct It51_0051EEE0 { int f0; cRZString s; int pad18; char done; char pad_0xad1d[3]; It51_0051EEE0(P51_0051EEE0 *o, const char *name); void First(); void Next(); };
 extern const char *gTrack51_0051EEE0;
 struct S51 {
-  char p0[0x18]; P51_0051EEE0 *f18; char p1c[0xa0 - 0x1c]; std::list<unsigned long> fa0;
+  char pad_u1[0x18]; P51_0051EEE0 *f18; char pad_0x1c[0xa0 - 0x1c]; std::list<unsigned long> fa0;
   bool F();
 };
 #pragma code_seg(".text$0051EEE0")

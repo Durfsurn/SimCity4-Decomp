@@ -10,7 +10,7 @@ struct G188Top_0042F700 {
     virtual void v10(); virtual void v11(); virtual void v12(); virtual void v13();
     virtual void v14();
     virtual bool R(int);
-    char pad[0xc0 - 4];
+    char pad_0x4[0xc0 - 4];
     G188Sub_0042F700 sub;
     bool Tail();
     bool F();

@@ -7,9 +7,9 @@ struct G1748W_5D2110_005D2110 {
     virtual bool s7_005D2110(); virtual void s8_005D2110();
 };
 struct G1748F_5D2110_005D2110 : G1748B0_5D2110_005D2110, G1748W_5D2110_005D2110 {
-    char pad[0x1cc - 0xc];
+    char pad_0xc[0x1cc - 0xc];
     G1748I_5D2110_005D2110 *p1cc;
-    char pad2[0x1d8 - 0x1d0];
+    char pad_0x1d0[0x1d8 - 0x1d0];
     int m1d8;
     bool M(bool a, int b);
 };

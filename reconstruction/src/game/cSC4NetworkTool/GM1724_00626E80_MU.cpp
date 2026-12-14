@@ -3,7 +3,7 @@ struct G1724V_00626E80_00626E80 : std::vector<unsigned long> {
 	G1724V_00626E80_00626E80 &Assign(const std::vector<unsigned long> &o); // 0x00462C10
 };
 struct G1724_00626E80_00626E80 {
-	char pad[0x1f4];
+	char pad_0xad[0x1f4];
 	std::vector<unsigned long> v;
 	bool Get(G1724V_00626E80_00626E80 *out);
 };

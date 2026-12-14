@@ -18,7 +18,7 @@ struct S643_006437A0 : IS643_006437A0, SI643_006437A0 {
 struct Ini643_006437A0 { V4 V4 V4 V1 virtual void Read(S643_006437A0* name, void* cb, void* ctx); };
 extern "C" void __cdecl Cb642220_006437A0();
 void __cdecl ReadBridge643_006437A0(void* c, void* tbl, int d);
-struct T643_006437A0 { char pad[0x30]; char tbl[4]; void Load(Ini643_006437A0* ini, const char* s, void* c, int d); };
+struct T643_006437A0 { char pad_0xad[0x30]; char tbl[4]; void Load(Ini643_006437A0* ini, const char* s, void* c, int d); };
 #pragma code_seg(".text$006437A0")
 void T643_006437A0::Load(Ini643_006437A0* ini, const char* s, void* c, int d)
 {

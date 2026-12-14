@@ -24,7 +24,7 @@ static bool Has_00578230(G80N_00578230 *h, G80O_00578230 *p) {
     return f != h;
 }
 struct G80X_00578230 {
-  char pad[0xc]; G80N_00578230 *lb; bool useA; char pad2[3]; G80N_00578230 *la;
+  char pad_0xad[0xc]; G80N_00578230 *lb; bool useA; char pad_0xad2[3]; G80N_00578230 *la;
   void Add(G80O_00578230 *p);
   void PushB(G80O_00578230 *p) {
     G80N_00578230 *hh = lb;
@@ -41,7 +41,7 @@ struct G80X_00578230 {
 #include <list>
 #include <algorithm>
 struct G80L_00578230 {
-  char pad[0xc]; std::list<G80O_00578230 *> lb; bool useA; std::list<G80O_00578230 *> la;
+  char pad_0xad[0xc]; std::list<G80O_00578230 *> lb; bool useA; std::list<G80O_00578230 *> la;
   void Add(G80O_00578230 *p);
 };
 #pragma code_seg(".text$00578230")

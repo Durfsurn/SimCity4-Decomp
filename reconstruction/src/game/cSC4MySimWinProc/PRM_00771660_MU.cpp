@@ -35,9 +35,9 @@ extern void* FUN_0090cf54_00771660(unsigned);
 extern void FUN_0090cf63_00771660(void*);
 extern char DAT_00a80810_00771660[];
 struct SimWin_00771660 {
-    char pad[0x10];
+    char pad_0xad[0x10];
     IWin_00771660* p10;
-    char pad14[6];
+    char pad_0xad14[6];
     ISim_00771660* sims[11];
     unsigned idx;
     int pad4c;

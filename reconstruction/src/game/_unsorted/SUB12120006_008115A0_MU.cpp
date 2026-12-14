@@ -6,7 +6,7 @@ struct E8115A0_008115A0 {
     int a, b, c, d, e;
     E8115A0_008115A0() { memset(this, 0, sizeof(*this)); }
 };
-struct S8115A0_008115A0 { char pad[0x20]; E8115A0_008115A0 e; E8115A0_008115A0 *F(); };
+struct S8115A0_008115A0 { char pad_0xad[0x20]; E8115A0_008115A0 e; E8115A0_008115A0 *F(); };
 #pragma code_seg(".text$008115A0")
 E8115A0_008115A0 *S8115A0_008115A0::F()
 {

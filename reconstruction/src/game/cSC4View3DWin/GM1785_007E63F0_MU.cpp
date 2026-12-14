@@ -18,7 +18,7 @@ struct G334O_007E63F0 {
 struct G334S_007E63F0 { virtual void s0_007E63F0(); virtual void s1(); virtual void s2(); virtual void M0c(G334O_007E63F0 *o); };
 extern G334S_007E63F0 *DAT_00b43ccc_007E63F0;
 struct G334T_007E63F0 {
-    char pad[0x320];
+    char pad_0xad[0x320];
     G334R_007E63F0 *f320;
     bool Fn_007E63F0(G334AR_007E63F0 *out);
 };

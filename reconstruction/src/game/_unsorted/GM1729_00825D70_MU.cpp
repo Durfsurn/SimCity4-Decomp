@@ -3,7 +3,7 @@ template<int N> struct Fill : Fill<N-1> { virtual void f(Idx_00825D70<N>) = 0; }
 template<> struct Fill<0> {};
 struct G1729_825D70_00825D70 : Fill<40> {
     virtual ~G1729_825D70_00825D70();
-    char pad[0x28];
+    char pad_0xad[0x28];
     int cnt;
     int Release();
 };

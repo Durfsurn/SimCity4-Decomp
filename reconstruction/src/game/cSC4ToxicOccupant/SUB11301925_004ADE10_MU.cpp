@@ -4,7 +4,7 @@ extern G138A_004ADE10_004ADE10 *DAT_00b43cec_004ADE10;
 extern G138B_004ADE10_004ADE10 *DAT_00b43cf4_004ADE10;
 struct V3_004ADE10_004ADE10 { float x, y, z; V3_004ADE10_004ADE10& operator=(const V3_004ADE10_004ADE10& o) { x=o.x; y=o.y; z=o.z; return *this; } };
 struct G138_004ADE10_004ADE10 {
-	char pad[0x40]; int x, z; char pad2[8]; V3_004ADE10_004ADE10 pos;
+	char pad_0xad[0x40]; int x, z; char pad_0xad2[8]; V3_004ADE10_004ADE10 pos;
 	void F004adcf0_004ADE10();
 	void SetCell(int ax, int az);
 };

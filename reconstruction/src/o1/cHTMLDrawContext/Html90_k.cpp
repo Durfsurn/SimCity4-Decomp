@@ -29,9 +29,9 @@ struct cItemR
 {
 	int vp, id;
 	char flag8, flag9;
-	char pad0A[0x44 - 0x0A];
+	char pad_0xa[0x44 - 0x0A];
 	int f44;
-	char pad48[4];
+	char pad_0xad48[4];
 	VecEK v;   // +0x4C
 	void Reset(cCtxK *ctx);   // 0x909EA1
 };

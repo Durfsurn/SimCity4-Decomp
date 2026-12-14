@@ -1,4 +1,4 @@
-struct G47C_0043B1D0 { void Ctor_43b100(void *src); char p[48]; };
+struct G47C_0043B1D0 { void Ctor_43b100(void *src); char pad_u1[48]; };
 #pragma code_seg(".text$0043B1D0")
 G47C_0043B1D0 *G47F_0043B1D0(G47C_0043B1D0 *a, G47C_0043B1D0 *b, G47C_0043B1D0 *c)
 {

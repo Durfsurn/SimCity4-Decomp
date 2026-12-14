@@ -13,7 +13,7 @@ struct G191_00514CE0 {
     virtual void v12(); virtual void v13(); virtual void v14(); virtual void v15();
     virtual void v16(); virtual void v17();
     virtual int S48(int a, int b);
-    char pad[0x44 - 4];
+    char pad_0x4[0x44 - 4];
     G191I_00514CE0 *p;
     int M(int a, int b);
 };

@@ -86,15 +86,15 @@ struct cISC4FloraSimulator_VT {        // interface of cSC4FloraSimulator, 26 sl
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
 struct Flora990 {
-  char pad0[0xc]; char bC; char padD[0x43];
+  char pad_0xad0[0xc]; char bC; char pad_0xadd[0x43];
   unsigned char vals[17][16];
-  char pad160[0xc]; unsigned char flags;
+  char pad_0xad160[0xc]; unsigned char flags;
 };
 struct Node990 { int color; Node990* parent; Node990* left; Node990* right; int key; Flora990* val; };
 struct Hm990 { V16 V1 V1 V1 virtual int f19(int, int); };
 extern Node990* g_floraHdr990;
 struct FloraSim990 {
-  char pad[0x18]; Hm990* m18;
+  char pad_0xad[0x18]; Hm990* m18;
   int GetElevationIndex(int, int, int);
   int GetBest(int x, int z, float* out);
 };

@@ -99,7 +99,7 @@ struct G998_V3_005CFE20 { float x, y, z; };
 struct G998_Rng_005CFE20 { double Range(double, double); };
 extern G998_Rng_005CFE20 g998_b22fb0_005CFE20;
 struct G998_KidC_005CFE20 { V4 V4 V1 virtual void SetPos(G998_V3_005CFE20*); };
-struct G998_Kid_005CFE20 { V4 V1 V1 V1 virtual void Notify(int); char pad[8]; G998_KidC_005CFE20 m_c; };
+struct G998_Kid_005CFE20 { V4 V1 V1 V1 virtual void Notify(int); char pad_0xad[8]; G998_KidC_005CFE20 m_c; };
 struct G998_LRI_005CFE20 {
     bool a, b, c; int* vb; int* ve; int* vc; struct { unsigned lo, hi; } n; W_prmw_005CFE20<int> f18; W_prmw_005CFE20<int> f1c;
     __forceinline G998_LRI_005CFE20(unsigned cnt, unsigned char bb) { a = true; vb = 0; ve = 0; vc = 0; n.hi = 0; f18 = 0; f1c = 1; b = bb; n.lo = cnt; c = true; }
@@ -108,7 +108,7 @@ struct G998_LRI_005CFE20 {
     bool Next(int*);
 };
 struct G998_CO_005CFE20 {
-    char p0[0xc0]; float mc0, mc4, mc8, mcc, md0, md4; char p1[0x130 - 0xd8]; G998_Kid_005CFE20** m130; G998_Kid_005CFE20** m134;
+    char pad_u1[0xc0]; float mc0, mc4, mc8, mcc, md0, md4; char pad_0xd8[0x130 - 0xd8]; G998_Kid_005CFE20** m130; G998_Kid_005CFE20** m134;
     void Scatter();
 };
 template <class T> inline T *W_addr_005CFE20(T &r) { return &r; }

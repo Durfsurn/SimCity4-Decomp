@@ -4,7 +4,7 @@
 void *G232_Alloc_0090CF54_00679450(unsigned n);
 void G232_Free_0090CF63_00679450(void *p);
 struct G232E_00679450_00679450 {
-    char pad[0x10];
+    char pad_0xad[0x10];
     int x;
     virtual void v0_00679450(); virtual void v1_00679450(); virtual void v2_00679450(); virtual void v3(); virtual void v4(); virtual void v5_00679450(); virtual void v6_00679450(); virtual void v7_00679450();
     virtual void v8_00679450(); virtual void v9_00679450(); virtual void v10_00679450(); virtual void v11_00679450(); virtual void v12_00679450(); virtual void v13_00679450(); virtual void v14_00679450(); virtual void v15_00679450();
@@ -24,7 +24,7 @@ struct G232O_00679450_00679450 {
 void G232L_0067B3B0_00679450(G232V_00679450_00679450 *v, G232O_00679450_00679450 *o);
 struct G232B_00679450_00679450 { void Fix_00679120(G232V_00679450_00679450 *v); };
 struct G232_00679450_00679450 {
-    char pad[0x98];
+    char pad_0xad[0x98];
     void Parse(const char *s);
 };
 inline void G232_Destroy_00679450_00679450(G232E_00679450_00679450 *p, G232E_00679450_00679450 *e) { for (; p != e; p = (G232E_00679450_00679450 *)((char *)p + 0x14)) p->Op(0); }

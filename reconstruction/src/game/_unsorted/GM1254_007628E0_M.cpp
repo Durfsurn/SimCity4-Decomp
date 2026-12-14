@@ -9,7 +9,7 @@ struct gm1254_RP762 {
 struct gm1254_I0_762 { virtual void x0(); };
 struct gm1254_W762 {
     virtual void w0();
-    char pad4[0xc8 - 4]; unsigned flags; char padcc[0xd8 - 0xcc];
+    char pad_0x4[0xc8 - 4]; unsigned flags; char pad_0xcc[0xd8 - 0xcc];
     gm1254_W762();
     ~gm1254_W762();
     bool IsInitialized();

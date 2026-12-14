@@ -77,7 +77,7 @@ struct Win {
 };
 
 struct TS_00666D00_00666D00 : Win {
-    char pad[0xd8 - 4];
+    char pad_0x4[0xd8 - 4];
     IEdit_00666D00* prop;
     IEdit_00666D00* editor;
     char FUN_00666d00(uint id);

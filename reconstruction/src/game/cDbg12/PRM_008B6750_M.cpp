@@ -44,7 +44,7 @@ template <> struct Fill_008B6750<0> {};
 
 struct cGZMessage_008B6750 { uint32_t type, data1, data2, data3; };
 
-struct lua_State_008B6750 { char pad0[0x10]; void *l_G; char pad1[0x2e - 0x14]; unsigned short nCcalls; };
+struct lua_State_008B6750 { char pad_0xad0[0x10]; void *l_G; char pad_0x14[0x2e - 0x14]; unsigned short nCcalls; };
 struct lua_Debug_008B6750 { int event; const char *name; const char *namewhat; const char *what; const char *source; int currentline; char rest[0x60 - 0x18]; };
 extern "C" {
 int lua_getstack(lua_State_008B6750 *L, int level, lua_Debug_008B6750 *ar);
@@ -53,7 +53,7 @@ int lua_yield(lua_State_008B6750 *L, int nresults);
 }
 typedef int (*lua_CFunction)(lua_State_008B6750 *L);
 
-struct sDbgCtx_008B6750 { char pad[0x49]; char flag; char pad2[2]; int line; };
+struct sDbgCtx_008B6750 { char pad_0xad[0x49]; char flag; char pad_0xad2[2]; int line; };
 
 // cSCLua_008B6750 slots (see LuaThreads.cpp)
 class cSCLua_008B6750 : public Fill_008B6750<4>
@@ -441,9 +441,9 @@ struct tRbNode_008B6750 { int color; tRbNode_008B6750 *parent, *left, *right; };
 struct RbTree_008B6750 { void Erase(tRbNode_008B6750 *); };
 struct Obj12_008B6750;
 struct ObjB_008B6750 { void ctorSS(uint32_t a, int b); Obj12_008B6750 *dtorBase(); };
-struct cNew4c_008B6750 { cNew4c_008B6750(); char pad[0x4c]; };
+struct cNew4c_008B6750 { cNew4c_008B6750(); char pad_0xad[0x4c]; };
 struct sMap_008B6750 { tRbNode_008B6750 *header; uint32_t count; };
-struct cMapNode_008B6750 { char pad[0x14]; sInfo_008B6750 *value; };
+struct cMapNode_008B6750 { char pad_0xad[0x14]; sInfo_008B6750 *value; };
 struct cMapIt_008B6750 { cMapNode_008B6750 *node; };
 struct cDbgMap_008B6750 { cDbgMap_008B6750 *header; cMapIt_008B6750 find(const int &k); };
 template <int N, class B_008B6750> struct Pad_008B6750 : Pad_008B6750<N - 1, B_008B6750> { virtual void f(Idx_008B6750<N>, B_008B6750 *) = 0; };
@@ -478,23 +478,23 @@ __forceinline void FreeNode1(void *p)
 
 
 struct RefAF83_008B6750 { void *p; void Assign(void *q); };   // 0x005447B0
-struct cNode2F83_008B6750 { cNode2F83_008B6750(); char pad[0x28]; };   // ctor 0x0092A5B0
+struct cNode2F83_008B6750 { cNode2F83_008B6750(); char pad_0xad[0x28]; };   // ctor 0x0092A5B0
 struct cLBc_008B6750 { void *p; void Clear(); };   // 0x0050A2A0
 struct sVecC_008B6750 { int a, b, c; void Clear(); };   // 0x008B66A0
 struct MapRc_008B6750 { int a; void *hd; void Clear8EBA60(); };
 struct cIArg1_008B6750 : Fill_008B6750<15> { virtual bool v15(void *p) = 0; virtual void v16(void *p) = 0; };
 struct cIArg3_008B6750 : Fill_008B6750<5> { virtual const char *v5() = 0; virtual void v6() = 0; virtual int v7() = 0; };
 struct cSub38_008B6750 : Fill_008B6750<13> { virtual void v13(cIArg3_008B6750 *a) = 0; };
-struct cPartA_008B6750 { char pad[8]; };
-struct cPartB_008B6750 { char pad[4]; };
+struct cPartA_008B6750 { char pad_0xad[8]; };
+struct cPartB_008B6750 { char pad_0xad[4]; };
 struct cDbg12_008B6750
 {
-	char pad0[4];
+	char pad_0xad0[4];
 	RefAF83_008B6750 r4;
 	sVecC_008B6750 v8;
 	cLBc_008B6750 l14;
 	MapRc_008B6750 m18;
-	char pad20[0x2c - 0x20];
+	char pad_0x20[0x2c - 0x20];
 	RefAF83_008B6750 r2c, r30, r34;
 	bool fn8B6750(cIArg1_008B6750 *a1, cLuaHolder_008B6750 *a2, cIArg3_008B6750 *a3);
 };

@@ -6,9 +6,9 @@ bool __cdecl F006584d0_89R(int, int, void *, int);
 struct G89R_D_0065A640 {
     virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4(); virtual void s5(); virtual void s6(); virtual void s7(); virtual void s8(); virtual void s9(); virtual void s10(); virtual void s11();
     virtual int V30();
-    char pad[0x23c - 4];
+    char pad_0x4[0x23c - 4];
     int px, py;
-    char pad2[0x264 - 0x244];
+    char pad_0x244[0x264 - 0x244];
     int pz;
     unsigned char M(int i);
 };

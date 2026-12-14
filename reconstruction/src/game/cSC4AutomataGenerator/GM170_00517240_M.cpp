@@ -4,7 +4,7 @@ struct G170S_List_00517240 { G170S_Node_00517240 *head; void Clear50a2a0(); };
 struct G170S_Sub_00517240 { char pad[0x18]; unsigned id; };
 struct G170S_T_00517240 {
   virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11(); virtual bool Chk(int f);
-  char p0[4]; char on; char p1[7]; G170S_Sub_00517240 *sub; char p2[0x44 - 0x14]; G170S_List_00517240 list; int cnt;
+  char pad_u1[4]; char on; char pad_u2[7]; G170S_Sub_00517240 *sub; char pad_0x14[0x44 - 0x14]; G170S_List_00517240 list; int cnt;
   void Base516aa0(int x);
   void F00517240(int x);
 };

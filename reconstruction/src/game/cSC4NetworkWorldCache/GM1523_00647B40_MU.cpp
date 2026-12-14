@@ -1,6 +1,6 @@
 //@@block 00647B40
 #include <hash_map>
-struct V647_00647B40 { char pad[0xb8]; int f; };
+struct V647_00647B40 { char pad_0xad[0xb8]; int f; };
 struct H647_00647B40 {
     std::hash_map<unsigned long, V647_00647B40> m;
     void F();

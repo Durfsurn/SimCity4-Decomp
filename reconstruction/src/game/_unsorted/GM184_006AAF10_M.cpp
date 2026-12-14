@@ -1,4 +1,4 @@
-struct G184F_006AAF10 { char pad[0x58]; unsigned f; void F(unsigned m, bool on); };
+struct G184F_006AAF10 { char pad_0xad[0x58]; unsigned f; void F(unsigned m, bool on); };
 #pragma code_seg(".text$006AAF10")
 void G184F_006AAF10::F(unsigned m, bool on)
 {

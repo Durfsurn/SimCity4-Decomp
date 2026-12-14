@@ -56,7 +56,7 @@ struct C83_007AAEC0 {
     virtual void a66();
     virtual void a67();
     virtual void V68(int, int);
-    O83_007AAEC0 *o; char pad[0xec]; int f4; int f8; char pad2[0x0d]; char f109;
+    O83_007AAEC0 *o; char pad_0xad[0xec]; int f4; int f8; char pad_0xad2[0x0d]; char f109;
     bool M(int x, int y, int z);
 };
 #pragma code_seg(".text$007AAEC0")

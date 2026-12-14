@@ -11,7 +11,7 @@ struct G110V_00695980 {
     virtual void S78();
 };
 struct G110_00695980 {
-    char pad[0x70];
+    char pad_0xad[0x70];
     G110V_00695980 *p;
     void M(unsigned short a);
 };

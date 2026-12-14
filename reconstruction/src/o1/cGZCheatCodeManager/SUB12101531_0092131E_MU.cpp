@@ -168,7 +168,7 @@ public:
 	uint8_t pad4[0x20 - 4];
 	uint32_t refCount;      // +0x20
 	bool historyEnabled;    // +0x24
-	char pad25[3];
+	char pad_0xad25[3];
 	std::list<sCheat_0092131E> cheats;       // +0x28
 	std::list<sKey2_0092131E> targets;       // +0x2c
 	std::list<sKey2_0092131E> targets2;      // +0x30
@@ -181,7 +181,7 @@ public:
 	uint8_t *password;              // +0x4c
 	uint32_t passwordLen;           // +0x50
 	bool enabled;                   // +0x54
-	char pad55[3];
+	char pad_0xad55[3];
 	cRZString enableStr;            // +0x58
 	cRZString disableStr;           // +0x6c
 };

@@ -5,7 +5,7 @@
 #define VS4 VS1 VS1 VS1 VS1
 #define VS16 VS4 VS4 VS4 VS4
 #define VS64 VS16 VS16 VS16 VS16
-struct Prefs { char p0[0x4a8]; int f4a8; char f4ac[0x40]; char p1[3]; char f4ef; };
+struct Prefs { char pad_u1[0x4a8]; int f4a8; char f4ac[0x40]; char pad_u2[3]; char f4ef; };
 struct W51 { VS16 VS16 VS16 VS1 VS1 VS1 virtual void Write(Prefs*, int); };
 struct PF2 { VS4 VS1 VS1 virtual bool Open(int, int); };
 struct PF { VS1 virtual void AddRef(); virtual void Release(); VS1 virtual bool Init(); virtual void Shutdown(); VS1 VS1 VS1 virtual void SetPath(void*); PF2 seg; };
@@ -18,7 +18,7 @@ void __cdecl FUN_0090ffb1(void*, int, unsigned);
 void* __cdecl FUN_0090cf54(unsigned);
 void __cdecl FUN_0090cf63(void*);
 char __cdecl FUN_0091a1a6(RZS*);
-struct App { VS16 VS4 VS4 VS4 VS1 VS1 VS1 virtual void GetPath(RZS*); char p[0x3a0]; Prefs* m3a4; void FUN_0044bdb0(); };
+struct App { VS16 VS4 VS4 VS4 VS1 VS1 VS1 virtual void GetPath(RZS*); char pad_u3[0x3a0]; Prefs* m3a4; void FUN_0044bdb0(); };
 #pragma code_seg(".text$0044BDB0")
 void App::FUN_0044bdb0()
 {

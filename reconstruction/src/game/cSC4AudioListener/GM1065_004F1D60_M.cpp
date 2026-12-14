@@ -12,7 +12,7 @@ struct ARC_4f1 { IUnk_4f1* p; ARC_4f1& operator=(IUnk_4f1*); };
 extern IUnk_4f1* DAT_00b43cb8;
 char FUN_004f14b0();
 struct L_4f1 {
-    char pad[0x74]; ARC_4f1 m74; INotif_4f1* m78;
+    char pad_0xad[0x74]; ARC_4f1 m74; INotif_4f1* m78;
     void ReadTuning(); void CalcZoom();
     bool Handle(IMsg_4f1* msg);
 };

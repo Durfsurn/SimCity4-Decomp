@@ -25,7 +25,7 @@ struct G193_Mgr_00423140_00423140 {
 extern G193_Mgr_00423140_00423140 *DAT_00b43cec_00423140;
 extern const float DAT_00a81054_00423140;
 struct G193_00423140_00423140 {
-	char pad[0xd0];
+	char pad_0xad[0xd0];
 	float f;
 	virtual float GetMaxTargetDistance();
 };

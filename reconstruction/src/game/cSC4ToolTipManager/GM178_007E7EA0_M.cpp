@@ -34,7 +34,7 @@ struct G178_C_007E7EA0 {
 	int vptr;
 	int f4;
 	char f8;
-	char pad[3];
+	char pad_0xad[3];
 	G178_R_007E7EA0 *m0C;
 	G178_RR_007E7EA0 *m10;
 	G178_RR_007E7EA0 *m14;

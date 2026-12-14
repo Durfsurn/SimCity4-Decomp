@@ -1,4 +1,4 @@
-struct G98_00648580C_00648580 { G98_00648580C_00648580 *next; char pad[0x27c]; };
+struct G98_00648580C_00648580 { G98_00648580C_00648580 *next; char pad_0xad[0x27c]; };
 struct G98_00648580Pg_00648580 { int a, b; G98_00648580C_00648580 *freeList; int c; G98_00648580C_00648580 cells[0x66]; };
 G98_00648580Pg_00648580 *__cdecl G98_0090D8E0(int n);
 #pragma code_seg(".text$00648580")

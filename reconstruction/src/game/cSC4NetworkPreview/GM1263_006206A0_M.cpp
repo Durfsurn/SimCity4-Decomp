@@ -155,7 +155,7 @@ extern undefined PTR_PTR_00a881c0;
 
 #pragma code_seg(".text$006206A0")
 struct Tex_006206A0 { void Release(); };
-struct Val_006206A0 { char pad[0x6c]; Tex_006206A0 *tex; ~Val_006206A0() { if (tex) tex->Release(); } };
+struct Val_006206A0 { char pad_0xad[0x6c]; Tex_006206A0 *tex; ~Val_006206A0() { if (tex) tex->Release(); } };
 struct N_006206A0 { int c; N_006206A0 *parent; N_006206A0 *left; N_006206A0 *right; Val_006206A0 v; };
 N_006206A0 *Reb_006206A0(N_006206A0 *z, N_006206A0 **p, N_006206A0 **l, N_006206A0 **r);
 void Free_006206A0(void *p);

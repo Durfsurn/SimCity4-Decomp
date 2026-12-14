@@ -514,9 +514,9 @@ struct PyR_af0_005F0AF0 { virtual void a0_005F0AF0(); virtual void a1_005F0AF0()
 struct PyO_af0_005F0AF0 {
     char FUN_005e8d60_005F0AF0(PyS_af0_005F0AF0 *s);
     bool Read(PyS_af0_005F0AF0 *s);
-    char p0[0x5c]; bool b5c; char p5d[3]; int i60; int i64; int i68; PyR_af0_005F0AF0 *r6c; char r70[0x140 - 0x70];
-    unsigned short u140; char p142[0x198 - 0x142]; bool b198; bool b199; char p19a[2]; unsigned long u19c; float f1a0;
-    char p1a4[0x1b4 - 0x1a4]; PyR_af0_005F0AF0 *r1b4;
+    char pad_u1[0x5c]; bool b5c; char pad_0x5d[3]; int i60; int i64; int i68; PyR_af0_005F0AF0 *r6c; char r70[0x140 - 0x70];
+    unsigned short u140; char pad_0x142[0x198 - 0x142]; bool b198; bool b199; char pad_0x19a[2]; unsigned long u19c; float f1a0;
+    char pad_0x1a4[0x1b4 - 0x1a4]; PyR_af0_005F0AF0 *r1b4;
 };
 struct G73S_005D9FA0_005F0AF0;
 G73S_005D9FA0_005F0AF0 * __cdecl F73_005D9FA0_005F0AF0(PyS_af0_005F0AF0 *, bool *);

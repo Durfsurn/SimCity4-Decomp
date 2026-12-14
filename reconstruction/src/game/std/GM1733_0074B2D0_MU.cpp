@@ -114,12 +114,12 @@ struct cSTETerrain_00ab3d18_VT_0074B2D0 {        // vtable 00ab3d18, 98 slots (O
 struct Pt_74B_0074B2D0 { unsigned x, y; Pt_74B_0074B2D0(unsigned a, unsigned b) : x(a), y(b) {} Pt_74B_0074B2D0(const Pt_74B_0074B2D0 &o) : x(o.x), y(o.y) {} };
 struct Sink_74B_0074B2D0 { virtual void v0_0074B2D0(); virtual void v1_0074B2D0(); virtual void v2_0074B2D0(); virtual void v3(); virtual void v4(); virtual void v5_0074B2D0(); virtual void v6_0074B2D0(); virtual void v7_0074B2D0();
     virtual void Set(std::vector<Pt_74B_0074B2D0> *v, int a, int b); };
-struct Own_74B_0074B2D0 { char pad[0xc]; Sink_74B_0074B2D0 sink; };
+struct Own_74B_0074B2D0 { char pad_0xad[0xc]; Sink_74B_0074B2D0 sink; };
 struct Ter_74B_0074B2D0
 {
-    char pad[0x28];
+    char pad_0xad[0x28];
     unsigned width;
-    char pad2[0xe8 - 0x2c];
+    char pad_0x2c[0xe8 - 0x2c];
     Own_74B_0074B2D0 *own;
     void Highlight(std::hash_set<unsigned long> *h);
 };

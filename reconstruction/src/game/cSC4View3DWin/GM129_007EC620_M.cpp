@@ -1,4 +1,4 @@
-struct G129_O_007EC620 { virtual void v0(); virtual void AddRef(); virtual void Release(); };
+struct G129_O_007EC620 { virtual void vfn_0x0(); virtual void AddRef(); virtual void Release(); };
 G129_O_007EC620* __cdecl G129_Get_0078F100(unsigned id, int a, int b, int c);
 struct G129_C_007EC620 {
     void Base_007EAEB0(int a, int b, int c, G129_O_007EC620* o, unsigned id, int d);

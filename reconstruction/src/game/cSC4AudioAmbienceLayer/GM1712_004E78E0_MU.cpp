@@ -1,9 +1,9 @@
 #include <vector>
 struct Amb_004E78E0_004E78E0 {
-    char p0[0x138]; int f138; int f13c; int f140;
+    char pad_u1[0x138]; int f138; int f13c; int f140;
     std::vector<bool> v1; std::vector<bool> v2; std::vector<bool> v3;
-    char p1[0x208 - 0x180];
-    std::vector<unsigned long> a; char p2[0x224 - 0x214]; std::vector<unsigned long> b; char p3[0x240 - 0x230]; std::vector<unsigned long> c;
+    char pad_0x180[0x208 - 0x180];
+    std::vector<unsigned long> a; char pad_0x214[0x224 - 0x214]; std::vector<unsigned long> b; char pad_0x230[0x240 - 0x230]; std::vector<unsigned long> c;
     void F7010_004E78E0(unsigned long v, int k);
     void F();
 };

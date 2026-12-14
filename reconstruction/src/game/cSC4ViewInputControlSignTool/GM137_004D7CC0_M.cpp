@@ -1,7 +1,7 @@
 struct G137U_004D7CC0 { virtual bool QI(unsigned id, void** out); virtual unsigned AddRef(); virtual unsigned Release(); };
 struct G137O_004D7CC0 {
     virtual bool QI(unsigned id, void** out);
-    virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4(); virtual void s5(); virtual void s6();
+    virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18();
     virtual unsigned T();
 };
 struct G137F_004D7CC0 { bool F(G137O_004D7CC0* o); };

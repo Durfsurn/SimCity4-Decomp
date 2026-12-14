@@ -430,10 +430,10 @@ struct Res_7A7450_007A7450 { G71 G71 virtual void Release(); G74 virtual Props_7
 struct Rm_7A7450_007A7450 { G71 G71 G71 virtual bool GetResource(Key_7A7450_007A7450 *, unsigned, Res_7A7450_007A7450 **, int, int); };
 struct Rgba_7A7450_007A7450 { unsigned char r, g, b, a; };
 struct Map_7A7450_007A7450 {
-    char pad[0xfd];
+    char pad_0xad[0xfd];
     bool fd;
     bool fe;
-    char pad2[0x120 - 0xff];
+    char pad_0xff[0x120 - 0xff];
     int a120[16];
     Rgba_7A7450_007A7450 pal[256];
     Rgba_7A7450_007A7450 pal2[256];

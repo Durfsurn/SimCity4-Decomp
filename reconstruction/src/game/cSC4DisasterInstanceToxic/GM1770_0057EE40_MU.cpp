@@ -5,14 +5,14 @@ struct G201G_0057EE40_0057EE40 { virtual void d0_0057EE40(); virtual void d1_005
 struct G201X_0057EE40_0057EE40 { virtual void d0_0057EE40(); virtual void d1_0057EE40(); virtual void d2_0057EE40(); virtual void d3_0057EE40(); virtual void d4_0057EE40(); virtual void d5_0057EE40(); virtual void d6_0057EE40(); virtual void d7_0057EE40(); virtual void d8_0057EE40(); virtual void d9_0057EE40(); virtual void d10_0057EE40(); virtual void d11_0057EE40(); virtual void d12_0057EE40(); virtual void d13_0057EE40(); virtual void d14_0057EE40(); virtual void M3C(void *a, void *b); };
 struct G201In_0057EE40_0057EE40 { virtual void d0_0057EE40(); virtual void d1_0057EE40(); virtual void d2_0057EE40(); virtual void d3_0057EE40(); virtual void M10(); };
 struct G201Ob_0057EE40_0057EE40 { virtual void d0_0057EE40(); virtual void d1_0057EE40(); virtual void Release(); virtual void d3_0057EE40(); virtual unsigned M10();
-    G201In_0057EE40_0057EE40 in4; char pad[0x38 - 8]; unsigned f38; };
+    G201In_0057EE40_0057EE40 in4; char pad_0x8[0x38 - 8]; unsigned f38; };
 struct G201Nd_0057EE40_0057EE40 { G201Nd_0057EE40_0057EE40 *next, *prev; G201Ob_0057EE40_0057EE40 *val; };
 extern G201Svc_0057EE40_0057EE40 *DAT_00b43d0c_0057EE40;
 extern G201G_0057EE40_0057EE40 *DAT_00b43cec_0057EE40;
 void __cdecl G201Del_0090CF63_0057EE40(void *p);
 struct G201Tm_0057EE40_0057EE40 { unsigned Time_00890198(); char d[0x18]; };
 struct G201T_0057EE40_0057EE40 {
-    char p0[8]; G201Sub_0057EE40_0057EE40 sub; char p1[0x20 - 12]; G201Tm_0057EE40_0057EE40 tm; unsigned f38; std::list<G201Ob_0057EE40_0057EE40 *> lst;
+    char pad_u1[8]; G201Sub_0057EE40_0057EE40 sub; char pad_0xc[0x20 - 12]; G201Tm_0057EE40_0057EE40 tm; unsigned f38; std::list<G201Ob_0057EE40_0057EE40 *> lst;
     void F();
 };
 #pragma code_seg(".text$0057EE40")

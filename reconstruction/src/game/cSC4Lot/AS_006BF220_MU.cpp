@@ -1,11 +1,11 @@
-struct G186TV_006BF220_006BF220 { virtual void v0_006BF220(); virtual void v1_006BF220(); virtual void v2_006BF220(); virtual void v3(); virtual void v4(); virtual void v5_006BF220(); virtual void v6_006BF220(); virtual void v7_006BF220(); virtual void v8_006BF220(); virtual void v9_006BF220(); virtual void v10_006BF220(); virtual void v11_006BF220(); virtual void v12_006BF220(); virtual void v13_006BF220(); virtual void v14_006BF220(); virtual void v15_006BF220();
+struct G186TV_006BF220_006BF220 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c();
   virtual void A(int, int, int); virtual void B(int, int); };
 G186TV_006BF220_006BF220* FUN_00602160_006BF220();
 struct G186Lot_006BF220_006BF220 {
-    char pad[0x20];
+    char pad_0xad[0x20];
     unsigned char x0, y0, x1, y1;
     int val;
-    char pad2[0x79 - 0x28];
+    char pad_0x28[0x79 - 0x28];
     unsigned char flags;
     void SetFlags(int f);
 };

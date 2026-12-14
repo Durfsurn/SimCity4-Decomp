@@ -37,7 +37,7 @@ struct CtlRef_7757F0_007757F0 {
 struct SLBuffer_7757F0_007757F0 {
     void *vt;
     void *data;
-    char pad[0x28 - 8];
+    char pad_0x8[0x28 - 8];
     SLBuffer_7757F0_007757F0(int a, unsigned long type, unsigned long id, int b, int c);
     SLBuffer_7757F0_007757F0(RZS_7757F0_007757F0 *s, int a, int b);
     ~SLBuffer_7757F0_007757F0();
@@ -86,26 +86,26 @@ struct App_7757F0_007757F0 {
     virtual void GetDataPath(RZS_7757F0_007757F0 *out);
 };
 extern App_7757F0_007757F0 *g_app_7757F0_007757F0;
-struct Sim_7757F0_007757F0 { unsigned long id; RZS_7757F0_007757F0 file; char desc[0x14]; bool female; unsigned char age; char pad[2]; };
+struct Sim_7757F0_007757F0 { unsigned long id; RZS_7757F0_007757F0 file; char desc[0x14]; bool female; unsigned char age; char pad_0xad[2]; };
 struct PickSim_7757F0_007757F0 {
-    char p0[0x10];
+    char pad_u1[0x10];
     Owner_7757F0_007757F0 *owner;
     int *order;
     int current;
     bool female;
-    char p1d[3];
+    char pad_0x1d[3];
     unsigned long currentId;
-    char p24[4];
+    char pad_0x24[4];
     RZS_7757F0_007757F0 currentFile;
     int first;
-    char p40[0x10];
+    char pad_0x40[0x10];
     Sim_7757F0_007757F0 *sims;
     void PickHead(int n);
 };
 struct SLB30_7757F0_007757F0 {
     void *vt;
     void *data;
-    char pad[0x30 - 8];
+    char pad_0x8[0x30 - 8];
     SLB30_7757F0_007757F0(int a, unsigned long type, unsigned long id, int b, int c);
     SLB30_7757F0_007757F0(RZS_7757F0_007757F0 *s, int a, int b);
     ~SLB30_7757F0_007757F0();

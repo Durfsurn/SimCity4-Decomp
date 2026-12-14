@@ -5,9 +5,9 @@ struct Cell_72AAC0_0072AAC0 : Fill_72AAC0_0072AAC0<11> { virtual unsigned Flags(
 struct View_72AAC0_0072AAC0 : Fill_72AAC0_0072AAC0<12> { virtual void At(float x, float z) = 0; };
 struct Row_72AAC0_0072AAC0 { Cell_72AAC0_0072AAC0 **cells; int a, b; };
 struct Grid_72AAC0_0072AAC0 {
-    char pad[0x30];
+    char pad_0xad[0x30];
     View_72AAC0_0072AAC0 *view;
-    char pad34[0x50 - 0x34];
+    char pad_0x34[0x50 - 0x34];
     Row_72AAC0_0072AAC0 *rows;
     void Click(int x, int z, bool *hit);
 };

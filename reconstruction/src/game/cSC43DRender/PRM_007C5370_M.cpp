@@ -25,7 +25,7 @@ extern PH DAT_00b0dc30;
 void *__cdecl FUN_005e55e0(unsigned);
 void __cdecl FUN_005e5620(void *);
 struct S7C5 {
-    char pad[0x120]; Grid *g;
+    char pad_0xad[0x120]; Grid *g;
     Grid *FUN_007c2390();
     void FUN_007c3f10(Own *, void *, int);
     void F(int a0, int a1, int a2, int a3);

@@ -6,7 +6,7 @@ __declspec(noreturn) void __stdcall CxxThrowException_8(void*, void*);
 struct Arg { char d[0x14]; };
 struct Args { Arg* begin; };
 struct StrV { char* b; char* e; };
-struct Block { char p0[0xf0]; uint flags; uint flags2; char p2[0x228-0xf8]; float bounce; char p3[0x240-0x22c]; float death; float water; };
+struct Block { char pad_u1[0xf0]; uint flags; uint flags2; char pad_0xf8[0x228-0xf8]; float bounce; char pad_0x22c[0x240-0x22c]; float death; float water; };
 struct IdxV { uint* b; };
 extern IdxV DAT_00b22d2c;
 extern char DAT_00b024f4;

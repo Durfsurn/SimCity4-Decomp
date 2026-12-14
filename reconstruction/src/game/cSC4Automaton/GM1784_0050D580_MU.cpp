@@ -10,9 +10,9 @@
 struct A15Named_0050D580 { V4 V1 virtual const char* Name(); };
 #include <hash_map>
 #include <vector>
-struct A15Val_0050D580 { A15Named_0050D580 a; char pc[0x14 - 4]; A15Named_0050D580 b; std::vector<char> v; };
+struct A15Val_0050D580 { A15Named_0050D580 a; char pad_0x4[0x14 - 4]; A15Named_0050D580 b; std::vector<char> v; };
 typedef std::hash_map<unsigned long, A15Val_0050D580> A15M_0050D580;
-struct A15Grp_0050D580 { char p0[0x10]; int id; char p14[0x70 - 0x14]; A15M_0050D580 ht; };
+struct A15Grp_0050D580 { char pad_u1[0x10]; int id; char pad_0x14[0x70 - 0x14]; A15M_0050D580 ht; };
 struct A15EM_0050D580 { V4 V4 V1 virtual int Find(A15Named_0050D580* b, A15Named_0050D580* a); };
 struct A15RS_0050D580 { void* vt; char* b; char* e; char* c; int x; };
 void* __cdecl A15_alloc_0050D580(unsigned n);
@@ -21,7 +21,7 @@ void __cdecl A15_Sprintf_0050D580(A15RS_0050D580* s, const char* fmt, ...);
 extern void* A15_vt_a80810_0050D580[];
 struct A15Auto_0050D580 {
     V64 V1 V1 V1 virtual A15Grp_0050D580* Group_0050D580();
-    char p4[0x18c - 4]; A15EM_0050D580 em;
+    char pad_0x4[0x18c - 4]; A15EM_0050D580 em;
     void SetAutomataGroup();
 };
 #pragma code_seg(".text$0050D580")

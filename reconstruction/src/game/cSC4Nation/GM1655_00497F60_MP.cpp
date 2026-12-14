@@ -77,7 +77,7 @@ struct RefR {
 };
 struct Nation {
     V4 V4 V1 virtual void SetCurrent(uint);
-    char p04[0x10];
+    char pad_0x4[0x10];
     std::vector<RefR> regions;
     uint m20;
     void DeleteRegion(uint idx);

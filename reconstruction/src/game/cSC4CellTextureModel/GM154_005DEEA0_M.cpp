@@ -1,16 +1,16 @@
 struct V2_005DEEA0 { float x, y; };
 extern const float DAT_00a81228;
 struct G154_Cls_005DEEA0 {
-    char pad[0x3a];
+    char pad_0xad[0x3a];
     unsigned char rot;
     char flip;
-    char pad2[0x74 - 0x3c];
+    char pad_0x3c[0x74 - 0x3c];
     float f74, f78;
-    char pad3[0x8c - 0x7c];
+    char pad_0x7c[0x8c - 0x7c];
     float f8c, f90;
-    char pad4[0xa4 - 0x94];
+    char pad_0x94[0xa4 - 0x94];
     float fa4, fa8;
-    char pad5[0xbc - 0xac];
+    char pad_0xac[0xbc - 0xac];
     float fbc, fc0;
     float fc4;
     float o[8];

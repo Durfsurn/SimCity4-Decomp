@@ -6,7 +6,7 @@ void __cdecl G151_Fn_004F20E0(unsigned a, int b, int c);
 struct G151_T2_004F2480 { virtual void d0(); virtual void d1(); virtual void d2(); virtual G151_X_004F2480 *V0c(); };
 struct G151_B_004F2480 {
     virtual void d0(); virtual void AddRef(); virtual void Release();
-    G151_T_004F2480 *t; char pad[4]; char flag;
+    G151_T_004F2480 *t; char pad_0xad[4]; char flag;
     void End();
 };
 #pragma code_seg(".text$004F2480")

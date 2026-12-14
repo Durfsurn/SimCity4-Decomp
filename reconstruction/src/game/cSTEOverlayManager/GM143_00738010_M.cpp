@@ -1,6 +1,6 @@
-struct G143G_00738010 { char pad[0x2c]; int link; };
+struct G143G_00738010 { char pad_0xad[0x2c]; int link; };
 struct G143K_00738010 { int u; int ids[8]; };
-struct G143I_00738010 { char pad[8]; char mode; char pad2[0x97]; int c[3]; char pad3[0xb4 - 0xac]; };
+struct G143I_00738010 { char pad_0xad[8]; char mode; char pad_0xad2[0x97]; int c[3]; char pad_0xac[0xb4 - 0xac]; };
 struct G143_00738010 {
     virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4();
     virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9();
@@ -8,8 +8,8 @@ struct G143_00738010 {
     virtual void v15(); virtual void v16(); virtual void v17();
     virtual void SetColor(int id, const int *c);
     virtual void SetMode(int id, int m);
-    char pad[0x15 - 4]; char noUpdate; char pad1[0x98 - 0x16];
-    G143I_00738010 *items; char pad2[0xac - 0x9c]; G143G_00738010 *groups; char pad3[0xc0 - 0xb0]; G143K_00738010 *cells;
+    char pad_0x4[0x15 - 4]; char noUpdate; char pad_0x16[0x98 - 0x16];
+    G143I_00738010 *items; char pad_0x9c[0xac - 0x9c]; G143G_00738010 *groups; char pad_0xb0[0xc0 - 0xb0]; G143K_00738010 *cells;
     void Update_00737D40(int id);
     void F(int id, const int *c);
     void G(int id, int m);

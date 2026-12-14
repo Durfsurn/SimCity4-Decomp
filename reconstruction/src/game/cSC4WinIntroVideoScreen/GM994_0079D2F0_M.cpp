@@ -13,7 +13,7 @@ extern char g994_b0db48[];
 struct G994_Player { bool Play(void*, int); void SetDone(void*, unsigned); };
 struct G994_GZWin { bool DoMessage(unsigned* msg); };
 struct G994_Intro : G994_GZWin {
-    char pad[0xd8]; G994_Player* d8; G994_IVs* dc; G994_IVs* e0; int e4; G994_Timer tmr;
+    char pad_0xad[0xd8]; G994_Player* d8; G994_IVs* dc; G994_IVs* e0; int e4; G994_Timer tmr;
     bool SetupMaxis(); bool SetupSplash();
     bool DoMessage(unsigned* msg);
 };

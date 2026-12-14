@@ -29,7 +29,7 @@ struct App { V4 V4 V1 virtual void s9(int,int); V16 V4 V4 V1 virtual A8c* s35();
 extern App* DAT_00b43c94;
 struct Ui { void FUN_00443bd0(); };
 struct Tut {
-    char p0[0x17]; char b17; int i18; int id1c; int p20; char b24; char p25[0x13]; Ui* p38;
+    char pad_u1[0x17]; char b17; int i18; int id1c; int p20; char b24; char pad_0x25[0x13]; Ui* p38;
     char DoMessage(Msg*);
 };
 #define CMD ((CmdLine*)cb)

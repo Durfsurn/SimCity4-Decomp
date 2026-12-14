@@ -20,7 +20,7 @@ typedef std::set<Adv_0041E000 *> Tree41_0041E000;
 namespace _STL { template<> void _Rb_tree<Adv_0041E000 *, Adv_0041E000 *, _Identity<Adv_0041E000 *>, less<Adv_0041E000 *>, allocator<Adv_0041E000 *> >::_M_erase(_Rb_tree_node<Adv_0041E000 *> *); }
 struct Src41_0041E000 { V4 V4 V1 V1 virtual const Tree41_0041E000 *GetMessages(); };
 struct Win41_0041E000 {
-    char p0[0x60];
+    char pad_u1[0x60];
     std::list<RP41_0041E000> list;
     Tree41_0041E000 tree;
     void F0041DF90_0041E000();

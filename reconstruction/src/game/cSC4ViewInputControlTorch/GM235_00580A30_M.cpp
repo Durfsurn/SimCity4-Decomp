@@ -38,10 +38,10 @@ struct G235Sub_00580A30 { unsigned GetT_00890198(); };
 extern G235G_00580A30 *DAT_00b43d1c;
 extern G235H_00580A30 *DAT_00b43cec;
 struct G235_00580A30 {
-    char pad[0x1c]; G235B_00580A30 *m1c; char pad1[0x30 - 0x20];
-    G235A_00580A30 *m30; int m34; char pad2[0x3c - 0x38];
-    int m3c, m40, m44; char pad3[0x60 - 0x48];
-    char on; char pad4[0x68 - 0x61];
+    char pad_0xad[0x1c]; G235B_00580A30 *m1c; char pad_0x20[0x30 - 0x20];
+    G235A_00580A30 *m30; int m34; char pad_0x38[0x3c - 0x38];
+    int m3c, m40, m44; char pad_0x48[0x60 - 0x48];
+    char on; char pad_0x61[0x68 - 0x61];
     G235Sub_00580A30 sub;
     void F_00580550(unsigned id, int a, int b, int c);
     void F_005806d0(int a);

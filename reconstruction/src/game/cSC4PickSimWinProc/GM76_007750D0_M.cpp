@@ -1,5 +1,5 @@
 struct G76M_007750D0 {
-	virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3();
+	virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
 	virtual unsigned Type();
 };
 struct G76P_007750D0 {
@@ -7,7 +7,7 @@ struct G76P_007750D0 {
 	void B_00774620();
 };
 struct G76W_007750D0 {
-	char pad[0xc];
+	char pad_0xad[0xc];
 	bool Msg(G76M_007750D0 *m);
 };
 #pragma code_seg(".text$007750D0")

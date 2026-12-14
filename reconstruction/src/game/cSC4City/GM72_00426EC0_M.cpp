@@ -1,6 +1,6 @@
 struct G72_P_00426EC0 { void M_00426DF0(unsigned id); };
 struct G72_00426EC0 {
-	char pad[8]; int mode; char pad2[0x5b-0xc]; char flag;
+	char pad_0xad[8]; int mode; char pad_0xc[0x5b-0xc]; char flag;
 	void M();
 };
 #pragma code_seg(".text$00426EC0")

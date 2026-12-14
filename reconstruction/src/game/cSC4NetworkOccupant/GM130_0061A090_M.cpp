@@ -4,9 +4,9 @@ struct G130P_0061A090 { virtual void a0(); virtual void a1(); virtual void a2();
 struct G130C_0061A090 {
     virtual void c0(); virtual void c1(); virtual void c2(); virtual void c3(); virtual void c4(); virtual void c5(); virtual void c6(); virtual void c7(); virtual void c8(); virtual void c9(); virtual void c10(); virtual void Fn2C(int f);
     virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void d6(); virtual void d7(); virtual void d8(); virtual void d9(); virtual void d10(); virtual void d11(); virtual void d12(); virtual void d13(); virtual void d14(); virtual void d15(); virtual void d16(); virtual void d17(); virtual void d18(); virtual void d19(); virtual void d20(); virtual void d21(); virtual void d22(); virtual void d23(); virtual void d24(); virtual void d25(); virtual void d26(); virtual void d27(); virtual void d28(); virtual void d29(); virtual void d30(); virtual void d31(); virtual void d32(); virtual void d33(); virtual void d34(); virtual void d35(); virtual void d36(); virtual void d37(); virtual void FnC8();
-    char pad[0xc - 4];
+    char pad_0x4[0xc - 4];
     G130P_0061A090 sub;
-    char pad2[0x164 - 0x10];
+    char pad_0x10[0x164 - 0x10];
     void *ovr;
     void Set_0061A090(void *p);
 };

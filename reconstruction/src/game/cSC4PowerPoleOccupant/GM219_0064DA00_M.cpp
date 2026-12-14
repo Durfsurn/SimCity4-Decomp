@@ -15,7 +15,7 @@ struct G219O_0064DA00 {
 void __cdecl G219c_0090CF63(void *p);
 G219E_0064DA00 * __cdecl G219cp_0064D3D0(G219E_0064DA00 *first, G219E_0064DA00 *last, G219E_0064DA00 *dst, G219O_0064DA00 **t, int z);
 struct G219W_0064DA00 {
-    char pad[0xac];
+    char pad_0xad[0xac];
     G219E_0064DA00 *first;
     G219E_0064DA00 *last;
     void Break_0064A560(G219E_0064DA00 *e, int d);

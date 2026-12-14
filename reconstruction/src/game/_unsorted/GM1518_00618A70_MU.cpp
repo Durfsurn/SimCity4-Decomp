@@ -163,7 +163,7 @@ extern undefined PTR_PTR_00aa1f38_00618A70;
 
 struct E_8A70_00618A70 { int a; int b; int c; };
 struct S_8A70_00618A70 {
-    char pad[0x2c];
+    char pad_0xad[0x2c];
     short *vb; short *ve;
     void F6187d0_00618A70(int p, int b, int c);
     int F(E_8A70_00618A70 *p, int q, int n);

@@ -1,8 +1,8 @@
 struct G112_Map_004A9820 { int *Find_00497a00(int *k); };
 struct G112_004A9820 {
-    char pad[0x48];
+    char pad_0xad[0x48];
     G112_Map_004A9820 m48;
-    char pad2[0x54 - 0x48 - 1];
+    char pad_0xad2[0x54 - 0x48 - 1];
     G112_Map_004A9820 m54;
     int GetAllowable(int k);
 };

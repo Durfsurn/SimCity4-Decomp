@@ -18,7 +18,7 @@ struct ISS490 { V16 V16 V4 V4 V1 V1 V1 virtual void Get(void**); };
 ISS490* SS_490();
 struct IM14_490 { V16 V16 virtual void Post(void (*)(), int, int); };
 void Cb4EF120();
-struct H490 { char pad[0x14]; IM14_490* m14; bool HandleTorch(IMsg490*); bool DoMessage(IMsg490* msg); };
+struct H490 { char pad_0xad[0x14]; IM14_490* m14; bool HandleTorch(IMsg490*); bool DoMessage(IMsg490* msg); };
 #pragma code_seg(".text$004EF490")
 bool H490::DoMessage(IMsg490* msg)
 {

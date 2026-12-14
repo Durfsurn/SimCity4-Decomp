@@ -2,7 +2,7 @@ struct Z131_0079BB70 { virtual void a0(); virtual void a1(); virtual void Releas
 struct P131_0079BB70 { virtual void p0(); virtual void p1(); virtual void p2(); virtual void p3(); virtual void p4(); virtual void p5(); virtual void p6(); virtual void p7(); virtual void Use(Z131_0079BB70 *z); virtual void p50(); virtual void p51(); virtual void p52(); virtual void p53(); virtual bool Make(int a, unsigned b, Z131_0079BB70 **out, void *src, int c, int d, int e); };
 P131_0079BB70 *Get_0079BB70();
 struct S131_0079BB70 {
-  char pad[0x114]; void *snd[8];
+  char pad_0xad[0x114]; void *snd[8];
   bool Play(int i);
 };
 #pragma code_seg(".text$0079BB70")

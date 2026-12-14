@@ -12,7 +12,7 @@ struct N20 { N20* next; N20* prev; S20* s; };
 struct G20 { V64 V16 V16 V1 virtual void CellCenter(int, int, float*, float*); };
 extern G20* DAT_00b43cec;
 float __cdecl LengthOfLine2D(const P20*, const P20*);
-struct C20 { char p[0x88]; N20* list; S20* F(int a, int b); };
+struct C20 { char pad_u1[0x88]; N20* list; S20* F(int a, int b); };
 #pragma code_seg(".text$006E13F0")
 S20* C20::F(int a, int b)
 {

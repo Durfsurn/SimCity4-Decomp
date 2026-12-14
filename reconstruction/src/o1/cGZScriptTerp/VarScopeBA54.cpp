@@ -47,7 +47,7 @@ struct cVarPair
 	__forceinline cVarPair(const cLBItem &k, cIGZUnknown *v) : first(k, 0, (uint32_t)-1), second(v) {}
 };
 struct cInsertResult { RbNode *it; bool inserted; };
-struct cVarUIntRaw { cVarUIntRaw(uint32_t v); char pad[0x14]; };   // 0x00915D6D
+struct cVarUIntRaw { cVarUIntRaw(uint32_t v); char pad_0xad[0x14]; };   // 0x00915D6D
 RbNode *TreeNext(RbNode *n);   // 0x0040D4C0
 
 struct cVarTree

@@ -13,7 +13,7 @@ struct G82G_00543EC0 { virtual void s0(); virtual void s1(); virtual void s2(); 
   virtual G82R_00543EC0 *Reg(); };
 extern G82G_00543EC0 *DAT_00b43cec;
 struct G82_00543EC0 {
-    char pad[0x2d8]; G82O_00543EC0 *o;
+    char pad_0xad[0x2d8]; G82O_00543EC0 *o;
     ~G82_00543EC0();
     void Base52f380();
 };

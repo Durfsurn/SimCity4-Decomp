@@ -15,7 +15,7 @@ struct VecU_006553A0 { char* first; char* last; char* end; void clear() { char *
 struct cSC4Occupant__006553A0 { bool Shutdown(); };
 struct cSC4UndergroundConnectionOccupant_006553A0 {
     V4 V1 virtual bool IsInWorld_006553A0();
-    char p04[0x30];
+    char pad_0x4[0x30];
     char m34[0x30];
     cS3DTextureBinding_006553A0* m64;
     int m68;
@@ -27,7 +27,7 @@ struct cSC4UndergroundConnectionOccupant_006553A0 {
     VecU_006553A0 vbc;
     IRefObj_006553A0* mc8;
     IRefObj_006553A0* mcc;
-    char pd0[0x88];
+    char pad_0xd0[0x88];
     IRefObj_006553A0* m158;
     IRefObj_006553A0* m15c;
     bool Shutdown();

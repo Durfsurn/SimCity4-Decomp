@@ -1,4 +1,4 @@
-struct O_004E35C0 { virtual void D0(); virtual void D1(); virtual void D2(); virtual void D3(); virtual void D4(); virtual void D5(); virtual void D6(); virtual void D7(); virtual void D8(); virtual void D9(); virtual void D10(); virtual void D11(); virtual int V(int,int); };
+struct O_004E35C0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual int V(int,int); };
 extern O_004E35C0* DAT_00b43d14;
 struct G_004E35C0 {
     int p0, a, b; char c;

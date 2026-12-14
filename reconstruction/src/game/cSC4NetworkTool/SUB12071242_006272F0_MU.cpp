@@ -29,9 +29,9 @@ extern "C" Dir_006272F0* __cdecl FUN_008793ec_006272F0();
 extern Alloc* DAT_00b207e4_006272F0;
 extern Bulldoze_006272F0* DAT_00b43d00_006272F0;
 struct NTool_006272F0 {
-	char p0[0x48];
+	char pad_u1[0x48];
 	OccMgr_006272F0* mgr;
-	char p1[0x35c - 0x4c];
+	char pad_0x4c[0x35c - 0x4c];
 	int mode;
 	void ClearNetworkOccsFromCell(int x, int z, Filter_006272F0* filter);
 };

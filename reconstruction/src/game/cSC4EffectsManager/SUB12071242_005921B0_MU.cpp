@@ -1,5 +1,5 @@
 #include <vector>
-struct EM59_005921B0 { char p0[0x1b4]; char busy; char p1[0xb94 - 0x1b5]; void** fx; char p2[0xba0 - 0xb98];
+struct EM59_005921B0 { char pad_u1[0x1b4]; char busy; char pad_0x1b5[0xb94 - 0x1b5]; void** fx; char pad_0xb98[0xba0 - 0xb98];
     std::vector<unsigned long> pend; std::vector<unsigned long> act; void Update_005921B0(void* f, int x); void Activate(); };
 #pragma code_seg(".text$005921B0")
 void EM59_005921B0::Activate()

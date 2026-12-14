@@ -30,7 +30,7 @@ struct Ed7_00486930;
 extern "C" int __cdecl popup7_5f9f10_00486930(Ed7_00486930*, int, int, VS7_00486930*, int, int);
 struct Ed7_00486930 {
     V64 V16 V4 V4 V4 virtual void s92_00486930();
-    X47_00486930* x4; char p8[0x12c - 8]; char b12c; char p12d[0x138 - 0x12d]; X138_00486930* x138;
+    X47_00486930* x4; char pad_0x8[0x12c - 8]; char b12c; char pad_0x12d[0x138 - 0x12d]; X138_00486930* x138;
     int Present();
     char SetUI_00486930(int, int);
     int MsgBox_00486930(const Tmp7N_00486930&, int);

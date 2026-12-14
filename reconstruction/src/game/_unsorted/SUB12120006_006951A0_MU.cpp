@@ -17,11 +17,11 @@ struct Map_695_006951A0 {
     Obj_695_006951A0 **idx_00497a00(const unsigned *k);
 };
 struct Set_695_006951A0 { void *ins_0049a050(void *res, const unsigned *k); };
-struct Group_695_006951A0 { char p[0x28]; Set_695_006951A0 s; };
+struct Group_695_006951A0 { char pad_u1[0x28]; Set_695_006951A0 s; };
 void *__cdecl New_005e55e0_006951A0(unsigned);
 extern char DAT_00b0d1c4_006951A0;
 struct Sim_695_006951A0 {
-    char p[0x54]; Map_695_006951A0 map;
+    char pad_u2[0x54]; Map_695_006951A0 map;
     Group_695_006951A0 *GetBudgetGroup_006950b0_006951A0(int);
     void DoBudgetGroupChanged_00690e80_006951A0(int);
     Obj_695_006951A0 *Get(unsigned key, int grp);

@@ -8,7 +8,7 @@ __int64 __stdcall M1330_009F0D10_0068FF50(__int64 a, __int64 b);
 struct O1330_0068FF50_0068FF50 {
 	V16 V16 V16
 	virtual __int64 Get(int a, int b);
-	char pad[0x7c0]; unsigned c;
+	char pad_0xad[0x7c0]; unsigned c;
 	__int64 F(int a, int b);
 };
 #pragma code_seg(".text$0068FF50")

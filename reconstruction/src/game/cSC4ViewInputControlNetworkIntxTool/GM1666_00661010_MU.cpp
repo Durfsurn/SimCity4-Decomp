@@ -59,7 +59,7 @@ struct Cur66_00661010 { virtual void a0_00661010(); virtual void a1_00661010(); 
 extern App66_00661010 *DAT_00b43cec_00661010;
 extern Snd66_00661010 *DAT_00b43cb8_00661010;
 struct VIC66_00661010 {
-    char p0[0x3c]; Cur66_00661010 *cur; char p40[0x4c - 0x40]; int m4c, m50, m54, m58, m5c; char p60[0x88 - 0x60]; bool m88;
+    char pad_u1[0x3c]; Cur66_00661010 *cur; char pad_0x40[0x4c - 0x40]; int m4c, m50, m54, m58, m5c; char pad_0x60[0x88 - 0x60]; bool m88;
     char SetCapture_00661010();
     bool OnMouseDownL(int x, int z, int k);
 };

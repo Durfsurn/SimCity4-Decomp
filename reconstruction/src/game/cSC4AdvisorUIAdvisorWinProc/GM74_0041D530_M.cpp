@@ -1,12 +1,12 @@
 struct G74M_Win_0041D530 {
-	virtual void v0(); virtual void v1();
+	virtual void vfn_0x0(); virtual void vfn_0x4();
 	virtual void Release();
-	virtual void v3(); virtual void v4(); virtual void v5();
+	virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();
 	virtual void Shut(int a);
 	virtual void Detach(int a);
 };
 struct G74M_Mgr_0041D530 {
-	char pad[0x1c];
+	char pad_0xad[0x1c];
 	G74M_Win_0041D530* owners[7];
 	G74M_Win_0041D530* wins[7];
 	void RemoveAll();

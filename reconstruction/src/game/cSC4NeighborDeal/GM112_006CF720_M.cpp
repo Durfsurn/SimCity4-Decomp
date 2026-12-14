@@ -8,7 +8,7 @@ struct G112_Conn_006CF720 {
 };
 struct G112_Node_006CF720 { G112_Node_006CF720 *next; G112_Node_006CF720 *prev; G112_Conn_006CF720 *val; };
 struct G112_006CF720 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     G112_Node_006CF720 *list;
     G112_Conn_006CF720 *FindUnvisitedConnection(int t, int b);
 };

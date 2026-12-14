@@ -43,7 +43,7 @@ template <> struct Fill<0> {};
 
 struct cGZMessage { uint32_t type, data1, data2, data3; };
 
-struct lua_State_008B62A0 { char pad0[0x10]; void *l_G; char pad1[0x2e - 0x14]; unsigned short nCcalls; };
+struct lua_State_008B62A0 { char pad_0xad0[0x10]; void *l_G; char pad_0x14[0x2e - 0x14]; unsigned short nCcalls; };
 struct lua_Debug_008B62A0 { int event; const char *name; const char *namewhat; const char *what; const char *source; int currentline; char rest[0x60 - 0x18]; };
 extern "C" {
 int lua_getstack_008B62A0(lua_State_008B62A0 *L, int level, lua_Debug_008B62A0 *ar);
@@ -52,7 +52,7 @@ int lua_yield_008B62A0(lua_State_008B62A0 *L, int nresults);
 }
 typedef int (*lua_CFunction)(lua_State_008B62A0 *L);
 
-struct sDbgCtx_008B62A0 { char pad[0x49]; char flag; char pad2[2]; int line; };
+struct sDbgCtx_008B62A0 { char pad_0xad[0x49]; char flag; char pad_0xad2[2]; int line; };
 
 // cSCLua_008B62A0 slots (see LuaThreads.cpp)
 class cSCLua_008B62A0 : public Fill<4>
@@ -432,7 +432,7 @@ struct cIObjA_008B62A0 : Fill<5> { virtual cIObjB_008B62A0 *v5_008B62A0() = 0; }
 struct cIObjC_008B62A0 : Fill<4> { virtual void v4(const cIGZString &s) = 0; };
 struct WinX_008B62A0
 {
-	char pad[0x150];
+	char pad_0xad[0x150];
 	L22_008B62A0 list;
 	int f154;
 	bool B8aff60_008B62A0();

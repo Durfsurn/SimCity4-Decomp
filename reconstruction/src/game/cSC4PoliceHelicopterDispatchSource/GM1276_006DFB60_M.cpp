@@ -91,7 +91,7 @@ struct gm1276_Sim_6DFB60 {
     virtual void Check(gm1276_St_6DFB60 *s, int *flag, int a, int b);
     virtual void s8();
     virtual void Dispatch(gm1276_St_6DFB60 *s, int *out);
-    char pad[0x1c - 4];
+    char pad_0x4[0x1c - 4];
     gm1276_N_6DFB60 *list;
     gm1276_St_6DFB60 *DispatchNearest(float x, float z, int *out);
 };

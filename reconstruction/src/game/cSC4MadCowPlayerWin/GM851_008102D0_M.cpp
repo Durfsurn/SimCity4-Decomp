@@ -10,8 +10,8 @@ struct HE_810 { int a, b, c; };
 struct Cmp_810 { char c; };
 void __cdecl Adj_810(HE_810*, int, int, HE_810, Cmp_810);
 struct X_810 {
-    char p0[0xe0]; Tmr_810 tm; char pe1[0x3f]; O1_810* m120; char p124[0x4c]; int m170; char p174[0xc];
-    HE_810* m180; HE_810* m184; char p188[4]; Cmp_810 m18c; char p18d[3]; O2_810* m190;
+    char pad_u1[0xe0]; Tmr_810 tm; char pad_0xe1[0x3f]; O1_810* m120; char pad_0x124[0x4c]; int m170; char pad_0x174[0xc];
+    HE_810* m180; HE_810* m184; char pad_0x188[4]; Cmp_810 m18c; char pad_0x18d[3]; O2_810* m190;
     void F();
 };
 #pragma code_seg(".text$008102D0")

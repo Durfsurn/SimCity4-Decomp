@@ -1,4 +1,4 @@
-struct G42B { char pad[0x28]; unsigned char b[4]; bool F(unsigned char *o); };
+struct G42B { char pad_0xad[0x28]; unsigned char b[4]; bool F(unsigned char *o); };
 #pragma code_seg(".text$005E8BF0")
 bool G42B::F(unsigned char *o)
 {

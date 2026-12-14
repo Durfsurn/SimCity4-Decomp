@@ -44,9 +44,9 @@ public:
 struct tSeg
 {
 	virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4();
-	virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9();
-	virtual void v10(); virtual void v11(); virtual void v12(); virtual void v13(); virtual void v14();
-	virtual void v15(); virtual void v16(); virtual void v17(); virtual void v18();
+	virtual void v5(); virtual void v6(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24();
+	virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38();
+	virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44(); virtual void vfn_0x48();
 	virtual bool S4C(const cGZPersistResourceKey &k);     // +0x4C
 	virtual uint32_t S50(const cGZPersistResourceKey &k); // +0x50
 	virtual bool S54(const tKey &k, uint32_t a, uint32_t b);   // +0x54
@@ -63,9 +63,9 @@ typedef std::hash_map<cGZPersistResourceKey, cIGZPersistResource *, ResourceKeyH
 
 struct tMgr
 {
-	char pad[0x44];
+	char pad_0xad[0x44];
 	bool open;       // +0x44
-	char pad2[0x54 - 0x45];
+	char pad_0x45[0x54 - 0x45];
 	tMap map;        // +0x54
 	bool F4C(const cGZPersistResourceKey &k);
 	uint32_t F50(const cGZPersistResourceKey &k);
@@ -177,12 +177,12 @@ struct tHash
 
 struct tMgr3 : tList
 {
-	char pad4[4];
+	char pad_0xad4[4];
 	cRZCriticalSection cs;     // +8
 	tListIf list;              // +0x10 (own vptr)
-	char pad[0x44 - 0x14];
+	char pad_0x14[0x44 - 0x14];
 	bool open;                 // +0x44
-	char pad2[3];
+	char pad_0xad2[3];
 	tVec vec;                  // +0x48
 	tHash hash;                // +0x54
 	uint32_t SumSegments(uint32_t a, uint32_t b);
@@ -313,7 +313,7 @@ struct tIfX
 	virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4();
 	virtual void v5();
 	virtual bool S18(uint32_t a, uint32_t b);   // +0x18
-	virtual void v7();
+	virtual void vfn_0x1c();
 	virtual void S20();                          // +0x20
 };
 
@@ -363,9 +363,9 @@ int tLd::LoadWith(uint32_t a, uint32_t b)
 // the manager's second interface (+0x10): the lock sits 8 bytes before it
 struct tMgrIf
 {
-	char pad[0x34];
+	char pad_0xad[0x34];
 	bool open;           // +0x34 (object +0x44)
-	char pad2[0x44 - 0x35];
+	char pad_0x35[0x44 - 0x35];
 	tMap map;            // +0x44 (object +0x54)
 	bool GetSeg(const cGZPersistResourceKey &k, cIGZPersistResource **out);
 };

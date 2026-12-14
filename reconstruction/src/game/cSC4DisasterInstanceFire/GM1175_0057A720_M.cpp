@@ -85,7 +85,7 @@ extern G195Sb_0057A720 *g_B207E4;
 struct G195E_0057A720 { virtual void v0(); virtual void v1(); virtual void Release(); };
 struct G195Node_0057A720 { G195Node_0057A720 *next, *prev; G195E_0057A720 *val; };
 struct G195T_0057A720 {
-    char pad[0xec];
+    char pad_0xad[0xec];
     G195Node_0057A720 *head;
     void Proc_005796E0(G195E_0057A720 *e);
     void F();

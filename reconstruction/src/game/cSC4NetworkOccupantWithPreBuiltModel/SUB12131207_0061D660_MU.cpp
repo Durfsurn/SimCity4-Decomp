@@ -7,10 +7,10 @@ struct cSC4NetworkOccupantWithPreBuiltModel_D660_0061D660 {
     virtual unsigned char GetRotation_0061D660(); virtual bool GetFlipped_0061D660();
     D16_0061D660(g) D16_0061D660(h) D4_0061D660(i) D1_0061D660(j0) D1_0061D660(j1) D1_0061D660(j2)
     virtual void TransformNode(cS3DVector3_D660_0061D660 &v);
-    char pad[0x164 - 4];
+    char pad_0x4[0x164 - 4];
     int hasOffset;
     float offX, offZ;
-    char pad2[0x184 - 0x170];
+    char pad_0x170[0x184 - 0x170];
     float ka0, ka1, ka2;
     float kb0, kb1, kb2;
 };

@@ -1,6 +1,6 @@
 typedef unsigned int uint;
 struct PF_82ABF0_0082ABF0 {
-    char pad[0x2c];
+    char pad_0xad[0x2c];
     int format;
     uint Convert(uint c);
 };

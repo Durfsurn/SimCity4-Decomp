@@ -7,7 +7,7 @@ template <int N> struct Fill : Fill<N - 1> { virtual void f(Idx_005BCC80<N>) = 0
 template <> struct Fill<0> {};
 struct G_005BCC80 : Fill<72> { virtual R_005BCC80 *S72() = 0; };
 extern G_005BCC80 *DAT_00b43cec_005BCC80;
-struct C { char pad[0xc]; char *m; char pad2[0xc]; int a, b; };
+struct C { char pad_0xad[0xc]; char *m; char pad_0xad2[0xc]; int a, b; };
 struct SP_005BCC80_005BCC80 { U *p; SP_005BCC80_005BCC80() : p(0) {} ~SP_005BCC80_005BCC80() { if (p) p->Rel(); } };
 inline U *Get_005BCC80_005BCC80(Q_005BCC80 *q)
 {

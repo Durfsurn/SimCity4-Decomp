@@ -15,12 +15,12 @@ struct U { virtual bool QI(unsigned iid, void *out); V1_004B2640(u1) virtual voi
 struct Nd_004B2640 { Nd_004B2640 *next, *prev; U *val; };
 struct Ls_004B2640 { Nd_004B2640 *h; void Dtor_00413e60(); };
 typedef std::vector<unsigned long> Vec_004B2640;
-struct P2_004B2640 { char pad[0x54]; Vec_004B2640 v; };
+struct P2_004B2640 { char pad_0xad[0x54]; Vec_004B2640 v; };
 struct A { V16_004B2640(aa) V16_004B2640(ab) V16_004B2640(ac) V4_004B2640(ad) V4_004B2640(ae) V1_004B2640(af0) V1_004B2640(af1) V1_004B2640(af2) virtual void Get(int *x, int *y); };
 struct Q_004B2640 { V16_004B2640(qa) V16_004B2640(qb) V4_004B2640(qc) V4_004B2640(qd) virtual bool Find(Ls_004B2640 *l, V2_004B2640 *a, V2_004B2640 *b, unsigned id, int n); V4_004B2640(qe) V1_004B2640(qf0) V1_004B2640(qf1) V1_004B2640(qf2) virtual void Notify(Ls_004B2640 *l); };
 struct O2 { V16_004B2640(oa) V16_004B2640(ob) V1_004B2640(oc0) V1_004B2640(oc1) virtual Q_004B2640 *Get(); };
 extern O2 *g_B43CEC_004B2640;
-struct Th_004B2640 { char pad[0xa50]; unsigned id; void FUN_004b19a0_004B2640(Vec_004B2640 *v); void F(A *a, P2_004B2640 *p); };
+struct Th_004B2640 { char pad_0xad[0xa50]; unsigned id; void FUN_004b19a0_004B2640(Vec_004B2640 *v); void F(A *a, P2_004B2640 *p); };
 #pragma code_seg(".text$004B2640")
 void Th_004B2640::F(A *a, P2_004B2640 *p)
 {

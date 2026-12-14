@@ -28,10 +28,10 @@ struct C51_0051C140 {
     char f4[4];
     char f8[8];
     bool inited;
-    char p11[7];
+    char pad_0x11[7];
     IRef_0051C140 *f18;
     Sub51_0051C140 f1c;
-    char p20[0x44 - 0x20];
+    char pad_0x20[0x44 - 0x20];
     IRef_0051C140 *f44;
     bool Init();
 };

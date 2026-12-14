@@ -2,7 +2,7 @@ struct G78V_0041D9B0 { virtual void v0(); virtual void v1(); virtual void Releas
 struct G78N_0041D9B0 { G78N_0041D9B0 *next, *prev; G78V_0041D9B0 *val; };
 void __cdecl G78Free_0090CF63(void *);
 struct G78_0041D9B0 {
-	char pad[0x60]; G78N_0041D9B0 *head;
+	char pad_0xad[0x60]; G78N_0041D9B0 *head;
 	void Remove(G78V_0041D9B0 *v);
 };
 #pragma code_seg(".text$0041D9B0")

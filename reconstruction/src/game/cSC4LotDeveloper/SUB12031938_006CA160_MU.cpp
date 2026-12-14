@@ -4,7 +4,7 @@ struct cSC4ZoneDeveloper_006CA160 {
     struct BoundaryLotTextureRule_006CA160 { int texture; char rotation_006CA160, flip; BoundaryLotTextureRule_006CA160() : texture(0), rotation_006CA160(0), flip(0) {} };
 };
 typedef cSC4ZoneDeveloper_006CA160::BoundaryLotTextureRule_006CA160 gm609_Rule_006CA160;
-struct gm609_Dev_006CA160 { char pad[0xfc]; std::map<int, gm609_Rule_006CA160> rules; void InitBoundaryRules(); };
+struct gm609_Dev_006CA160 { char pad_0xad[0xfc]; std::map<int, gm609_Rule_006CA160> rules; void InitBoundaryRules(); };
 #define R_006CA160(k,t,o,f) key = k; rule.texture = t; rule.rotation_006CA160 = o; rule.flip = f; rules[key] = rule;
 #pragma code_seg(".text$006CA160")
 void gm609_Dev_006CA160::InitBoundaryRules()

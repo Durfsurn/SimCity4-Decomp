@@ -9,7 +9,7 @@ struct Pt_4A_004A4B50 { long x, y; };
 struct City_4A_004A4B50 { V1 virtual void AddRef(); virtual void Release(); V1 virtual void Done(); virtual void GetPos(long*, long*); V1 virtual void GetSize(long*, long*); };
 struct Holder_4A_004A4B50 { City_4A_004A4B50* c; ~Holder_4A_004A4B50() { if (c) c->Release(); } };
 struct Hash_4A_004A4B50 { int FUN_004a4760(const Pt_4A_004A4B50*); };
-struct Region_4A_004A4B50 { char pad[0x50]; Hash_4A_004A4B50 h; void RemoveCity(Holder_4A_004A4B50** pp); };
+struct Region_4A_004A4B50 { char pad_0xad[0x50]; Hash_4A_004A4B50 h; void RemoveCity(Holder_4A_004A4B50** pp); };
 #pragma code_seg(".text$004A4B50")
 void Region_4A_004A4B50::RemoveCity(Holder_4A_004A4B50** pp)
 {

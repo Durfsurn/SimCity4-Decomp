@@ -3,7 +3,7 @@ struct G147O_00566CF0 { virtual void b0(); virtual void b1(); virtual void b2();
 struct G147K_00566CF0 { virtual void c0(); virtual void c1(); virtual void c2(); virtual void c3(); virtual void c4(); virtual void c5(); virtual void c6(); virtual void c7(); virtual void c8(); virtual void c9(); virtual void c10(); virtual void c11(); virtual void c12(); virtual void c13(); virtual int Key(int k); };
 extern G147O_00566CF0 *DAT_00b43cec;
 struct G147T_00566CF0 {
-	char pad[0xb0];
+	char pad_0xad[0xb0];
 	G147K_00566CF0 *kb;
 	bool A_00566a70(int k, int f);
 	void B_00564060(int k);

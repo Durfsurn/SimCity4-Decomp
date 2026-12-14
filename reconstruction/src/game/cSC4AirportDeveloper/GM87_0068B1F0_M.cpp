@@ -1,4 +1,4 @@
-struct G87_Msg_0068B1F0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual unsigned Type_0068B1F0(); };
+struct G87_Msg_0068B1F0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual unsigned Type_0068B1F0(); };
 struct G87_Out_0068B1F0 { void Act_006E9BD0(); };
 struct G87_C_0068B1F0 {
 	bool Base_006EA1C0(G87_Msg_0068B1F0 *m);

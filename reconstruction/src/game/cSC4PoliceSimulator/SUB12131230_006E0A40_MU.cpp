@@ -10,7 +10,7 @@ struct cISC4Occupant_006E0A40 { V4 V1 V1 virtual cISCPropertyHolder_006E0A40* As
 struct cISC4Mgr_006E0A40 { V16 V16 V16 V1 V1 V1 virtual bool Lookup(cISCPropertyHolder_006E0A40* ph, unsigned long type, JailInfo_006E0A40* r); };
 extern SC4Percentage_006E0A40 gDefPct_006E0A40;
 struct cSC4PoliceSimulator_006E0A40 {
-    char pad0[0x74];
+    char pad_0xad0[0x74];
     cISC4Mgr_006E0A40 *f74;
     long GetJailCurrentUpkeepCost(cISC4Occupant_006E0A40 *occ);
 };

@@ -6,7 +6,7 @@ extern void* PTR_FUN_00ac188c_00830710;
 void* operator new(unsigned int);
 struct Codec_00830710 { void* vt_00830710; Codec_00830710(void* v) : vt_00830710(v) {} };
 struct Img_00830710 {
-    virtual void s0_00830710(); virtual void s1();
+    virtual void vfn_0x0(); virtual void vfn_0x4();
     virtual void Release();                       // 0x08
     virtual void s3_00830710(); virtual void s4_00830710(); virtual void s5_00830710();
     virtual bool Supports(int);                   // 0x18
@@ -32,13 +32,13 @@ struct TS_00830710_00830710 {
     Img_00830710* m8;
     int mc;
     int m10;
-    char p14[0x75 - 0x14];
+    char pad_0x14[0x75 - 0x14];
     bool m75;
-    char p76[0x78 - 0x76];
+    char pad_0x76[0x78 - 0x76];
     int m78, m7c, m80, m84, m88, m8c, m90;
-    char p94[0xa4 - 0x94];
+    char pad_0x94[0xa4 - 0x94];
     bool ma4;
-    char pa5[0xb0 - 0xa5];
+    char pad_0xa5[0xb0 - 0xa5];
     Codec_00830710* mb0;
     bool Init(Src_00830710* src);
 };

@@ -3,7 +3,7 @@
 #pragma code_seg(".text$00620930")
 struct CellXY_00620930 { int x, y; };
 struct NPrev_00620930 {
-    char p0[0x10]; std::map<unsigned, int> m10; std::multimap<unsigned, int> m1c;
+    char pad_u1[0x10]; std::map<unsigned, int> m10; std::multimap<unsigned, int> m1c;
     void SetVH_00620930(void *, CellXY_00620930 *, int, int);
     void AdjustCellHeights(CellXY_00620930 *, int, int);
 };

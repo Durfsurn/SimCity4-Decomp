@@ -1,7 +1,7 @@
 struct G183_P_005F4250 { float f0, f1, f2, f3, f4; };
 struct G183_C_005F4250 {
     G183_P_005F4250 *t;
-    char pad[8];
+    char pad_0xad[8];
     int n;
     float F(float x);
 };

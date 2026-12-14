@@ -1,7 +1,7 @@
 void FUN_005e5620(void* p);
 bool FUN_005f9670(const void* key, void** out, bool f);
 struct G172T_006210B0 {
-    bool ok; char p[3]; void* file; bool b8; char p2[0x34 - 9]; bool b34; bool b35;
+    bool ok; char p[3]; void* file; bool b8; char pad_0x9[0x34 - 9]; bool b34; bool b35;
     bool Init(const void* key);
 };
 #pragma code_seg(".text$006210B0")

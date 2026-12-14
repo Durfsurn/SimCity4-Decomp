@@ -12,10 +12,10 @@ struct T3_0068E340_0068E340 { int a, b, c; };
 struct Pt_0068E340_0068E340 { int x, y; };
 inline void ReadPt_0068E340_0068E340(Strm_0068E340_0068E340* s, Pt_0068E340_0068E340* p) { s->R8(&p->x); s->R8(&p->y); }
 struct Aura_0068E340_0068E340 {
-    char p0[0x38]; void* m38; int p3c; void* m40; void* m44; void* m48; void* m4c; void* m50;
-    Map_0068E340_0068E340 m54; void* m60; char p64[0x14]; int m78; int m7c; char p80[0x48];
-    std::list<T3_0068E340_0068E340> mc8; bool mcc; char pcd[0x73];
-    Pt_0068E340_0068E340 m140; char m148; char p149[3]; Pt_0068E340_0068E340 m14c; char m154;
+    char pad_u1[0x38]; void* m38; int p3c; void* m40; void* m44; void* m48; void* m4c; void* m50;
+    Map_0068E340_0068E340 m54; void* m60; char pad_0x64[0x14]; int m78; int m7c; char pad_0x80[0x48];
+    std::list<T3_0068E340_0068E340> mc8; bool mcc; char pad_0xcd[0x73];
+    Pt_0068E340_0068E340 m140; char m148; char pad_0x149[3]; Pt_0068E340_0068E340 m14c; char m154;
     bool Read(Strm_0068E340_0068E340* s);
 };
 #pragma code_seg(".text$0068E340")

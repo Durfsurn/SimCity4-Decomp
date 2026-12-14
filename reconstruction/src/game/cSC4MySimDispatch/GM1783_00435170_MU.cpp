@@ -27,7 +27,7 @@ struct IAutoMgr_00435170 { V4 V4 V4 V1 V1 V1 virtual IAuto_00435170* Create(int,
 struct MP_00435170 { IAutoMgr_00435170* mgr; int type; };
 void __cdecl FUN_005fe210_00435170(void*, uint, int);
 struct Dispatch_00435170 {
-    char p00[8]; char m08[0x5c - 8]; Loc_00435170 m5c; char p68[0x150 - 0x68]; Map_00435170 m150;
+    char pad_0x0[8]; char m08[0x5c - 8]; Loc_00435170 m5c; char pad_0x68[0x150 - 0x68]; Map_00435170 m150;
     void getAutoGroupAndModelType_00435170(int, int*, uint*);
     unsigned __int64 pickAutomataManager_00435170(int);
     bool createAutomaton(int a, IAuto_00435170** out, int a3, int a4);

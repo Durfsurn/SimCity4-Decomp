@@ -10,7 +10,7 @@ struct G135I_00477D50 {
 	}
 };
 struct G135C_00477D50 {
-	char pad[0x58];
+	char pad_0xad[0x58];
 	unsigned *base; int boff;
 	bool Test(int n);
 };

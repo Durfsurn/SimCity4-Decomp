@@ -9,7 +9,7 @@ struct cRZString_G : cIGZString_G, std::string {
 };
 struct cRZVariant { cRZVariant(); char d[0x14]; };
 struct tPropertyInfo {
-    char pad[0x10]; cRZString_G s1; cRZString_G s2; char pad1[8]; cRZString_G s3; char pad2[8]; cRZVariant v;
+    char pad_0xad[0x10]; cRZString_G s1; cRZString_G s2; char pad_0xad1[8]; cRZString_G s3; char pad_0xad2[8]; cRZVariant v;
     tPropertyInfo();
 };
 #pragma code_seg(".text$0066E900")

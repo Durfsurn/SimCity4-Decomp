@@ -25,7 +25,7 @@ struct W430_00430F70 {
     virtual void s92();
 };
 struct R430_00430F70 { V1 V1 V1 virtual W430_00430F70 *s3(); };
-struct T430_00430F70 { unsigned FUN_00890198(); void FUN_0089058f(); char pad[0x18]; };
+struct T430_00430F70 { unsigned FUN_00890198(); void FUN_0089058f(); char pad_0xad[0x18]; };
 struct O430_00430F70 {
     void FUN_00430590(M430_00430F70 *);
     char FUN_004305f0();
@@ -34,8 +34,8 @@ struct O430_00430F70 {
     char FUN_00430ce0();
 };
 struct P430_00430F70 {
-    void *vt; char pad4[8]; long state; char pad10[4]; W430_00430F70 *m14; R430_00430F70 *m18; char pad1c[0xc];
-    unsigned char m28; char pad29[3]; T430_00430F70 timer; unsigned m44, m48, m4c;
+    void *vt; char pad_0xad4[8]; long state; char pad_0xad10[4]; W430_00430F70 *m14; R430_00430F70 *m18; char pad_0xad1c[0xc];
+    unsigned char m28; char pad_0xad29[3]; T430_00430F70 timer; unsigned m44, m48, m4c;
     bool DoMessage(M430_00430F70 *msg);
 };
 #pragma code_seg(".text$00430F70")

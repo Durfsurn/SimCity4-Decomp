@@ -10,7 +10,7 @@ struct G1325T_005E1620_005E1620 { void Dtor_008090e0(); };
 struct G1325H_005E1620_005E1620 { G1325T_005E1620_005E1620 *p; };
 G1325Sw_005E1620_005E1620 *__cdecl G1325F_008793ec_005E1620();
 struct G1325_005E1620_005E1620 {
-    char pad[0x84];
+    char pad_0xad[0x84];
     unsigned a84[5];
     G1325H_005E1620_005E1620 h98;
     void SetupTextures(int a, int idx);

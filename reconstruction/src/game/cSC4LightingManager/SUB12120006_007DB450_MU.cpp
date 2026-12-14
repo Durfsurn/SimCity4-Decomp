@@ -62,17 +62,17 @@ public:
     cIGZMessageTarget2_7DB6A0_007DB450* target() { return (cIGZMessageTarget2_7DB6A0_007DB450*)((char*)this + 4); }
     bool Init();
     void ReadProperties_007DB450();
-    char p4[4];
+    char pad_u1[4];
     bool mInitialized;
-    char p9[7];
+    char pad_u2[7];
     cISCPropertyHolder_7DB6A0_007DB450* mProps;
-    char p14[0xc4 - 0x14];
+    char pad_0x14[0xc4 - 0x14];
     ColorMap_7DB6A0_007DB450* mImgA;
     ColorMap_7DB6A0_007DB450* mImgB;
     ColorMap_7DB6A0_007DB450* mImgC;
     ColorMap_7DB6A0_007DB450* mImgD;
     float mMinC;
-    char pd8[0x1d4 - 0xd8];
+    char pad_0xd8[0x1d4 - 0xd8];
     bool mHighQuality;
 };
 

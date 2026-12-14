@@ -1,5 +1,5 @@
 struct G96V_00653B80 { unsigned char *b, *e, *c; };
-struct G96P_00653B80 { virtual void p0(); virtual void p1(); virtual void p2(); virtual void p3(); virtual void p4(); virtual void p5(); virtual void *Get(); };
+struct G96P_00653B80 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void *Get(); };
 bool G96Fn_00653B80(void *p, unsigned id, G96V_00653B80 *v);
 void G96Free_00653B80(void *p);
 #pragma code_seg(".text$00653B80")

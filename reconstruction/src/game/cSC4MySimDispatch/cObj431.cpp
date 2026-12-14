@@ -23,17 +23,17 @@ struct cObj431
 	int m18;
 	bool m1C;
 	bool m1D;
-	char pad1E[2];
+	char pad_0xad1e[2];
 	int m20;
 	int m24;
-	char pad28[0x34 - 0x28];
+	char pad_0x28[0x34 - 0x28];
 	int m34;               // bumped whenever the flags change
-	char pad38[0x48 - 0x38];
+	char pad_0x38[0x48 - 0x38];
 	cObj431Flags m48;
 	int m4C;
 	int m50;
 	int m54;
-	char pad58[0x84 - 0x58];
+	char pad_0x58[0x84 - 0x58];
 	char m84[0xAC - 0x84];
 	char mAC[0xD4 - 0xAC];
 	char mD4[4];
@@ -172,10 +172,10 @@ struct CellArray
 
 struct cObj434DF0
 {
-	char pad[0x2C];
+	char pad_0xad[0x2C];
 	int m2C;
 	int m30;
-	char pad2[0x128 - 0x34];
+	char pad_0x34[0x128 - 0x34];
 	CellArray m128;
 	void Advance();
 	bool HasMore();

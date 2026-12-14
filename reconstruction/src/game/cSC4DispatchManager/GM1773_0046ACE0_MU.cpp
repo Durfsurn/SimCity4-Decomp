@@ -18,10 +18,10 @@ struct W_46A_0046ACE0 : Fill_46A_0046ACE0<1> {
 };
 struct Q_46A_0046ACE0 : Fill_46A_0046ACE0<4> { virtual void Post(W_46A_0046ACE0 *w, int z); };
 struct M28_46A_0046ACE0 { void F_0046efb0(int a, int b); };
-struct E_46A_0046ACE0 { int id; int f4; int f8; int fc; bool b10; char p11[0x20 - 0x11]; Ref_46A_0046ACE0 *f20; Ref_46A_0046ACE0 *f24; Ref_46A_0046ACE0 *f28; };
+struct E_46A_0046ACE0 { int id; int f4; int f8; int fc; bool b10; char pad_0x11[0x20 - 0x11]; Ref_46A_0046ACE0 *f20; Ref_46A_0046ACE0 *f24; Ref_46A_0046ACE0 *f28; };
 struct C_46A_0046ACE0 : Fill_46A_0046ACE0<15> {
     virtual X_46A_0046ACE0 *Find(int id); virtual void c16_0046ACE0(); virtual void c17_0046ACE0(); virtual Ref_46A_0046ACE0 *GetCur_0046ACE0(); virtual void SetCur_0046ACE0(Ref_46A_0046ACE0 *r);
-    char p4[0x18 - 4]; Q_46A_0046ACE0 *m18; char p1c[0x28 - 0x1c]; M28_46A_0046ACE0 *m28; char p2c[0x3c - 0x2c]; int f3c;
+    char pad_0x4[0x18 - 4]; Q_46A_0046ACE0 *m18; char pad_0x1c[0x28 - 0x1c]; M28_46A_0046ACE0 *m28; char pad_0x2c[0x3c - 0x2c]; int f3c;
     void F_0046aa20_0046ACE0(X_46A_0046ACE0 *x, Ref_46A_0046ACE0 *r);
     bool Remove(E_46A_0046ACE0 *e);
 };

@@ -10,10 +10,10 @@ struct lRefD18 {
 	void Insert(sNodeD18 *pos, sNodeD18 *first, sNodeD18 *last);   // 0x94365F
 };
 struct sRecD18 {
-	char pad[0x18];
+	char pad_0xad[0x18];
 	int f18, f1c;
 	char f20;
-	char pad2[3];
+	char pad_0xad2[3];
 	void *r24, *r28, *r2c, *r30;
 	lRefD18 list34;
 	sRecD18 &operator=(const sRecD18 &o);                          // 0x9436BF

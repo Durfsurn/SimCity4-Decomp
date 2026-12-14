@@ -1,7 +1,7 @@
-struct G187S_0080FA00 { virtual void m0(); virtual void m1(); virtual void m2(); virtual void m3(); virtual void m4(); virtual void m5(); virtual void m6(); virtual void m7(); virtual void m8(); virtual void m9(); virtual void m10(); virtual void m11(); virtual void m12(); virtual void m13(); virtual bool M14(void* p, int n); };
+struct G187S_0080FA00 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual bool vfn_0x38(void* p, int n); };
 struct G187Z_0080FA00 {
-    char pad[0x120];
-    G187S_0080FA00* s; char pad2[0x1e8 - 0x124];
+    char pad_0xad[0x120];
+    G187S_0080FA00* s; char pad_0x124[0x1e8 - 0x124];
     int f;
     int Fn();
 };
@@ -9,7 +9,7 @@ struct G187Z_0080FA00 {
 int G187Z_0080FA00::Fn()
 {
     int tmp;
-    if (s->M14(&tmp, 4) && s->M14(&f, 4)) return 1;
+    if (s->vfn_0x38(&tmp, 4) && s->vfn_0x38(&f, 4)) return 1;
     return 0;
 }
 #pragma code_seg()

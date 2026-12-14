@@ -172,7 +172,7 @@ struct Clouds_7A9 {
   V16 V4 V4 V4 V1 V1 virtual int W(); virtual int H();
   V4 V4 V4 virtual void SetArea(int, int, int, int);
   V4 V4 virtual void Set64(u32);
-  char pad[0xf8 - 4]; long mf8; unsigned mfc; float m100; float m104; char pad2[0x118 - 0x108]; Tex_7A9* tex[4];
+  char pad_0x4[0xf8 - 4]; long mf8; unsigned mfc; float m100; float m104; char pad_0x108[0x118 - 0x108]; Tex_7A9* tex[4];
   bool initFlag(); void BaseInit(); bool Init(); };
 #pragma code_seg(".text$007A99C0")
 bool Clouds_7A9::Init()

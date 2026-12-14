@@ -49,12 +49,12 @@ struct Msg_00656C80 { V4 virtual unsigned GetType(); V4 V1 virtual void* GetData
 struct MD_00656C80 { int a; int b; };
 struct MS { V16 V4 V1 virtual void Unreg(void*, int, int); };
 extern MS* g_ms_00656C80;
-struct OuterV_00656C80 { V4 virtual void Upd_00656C80(); V1 V1 V1 virtual void GetPos_00656C80(Vec3_00656C80*); V16 V16 V1 V1 virtual void Rebuild_00656C80(); virtual bool GetOcc_00656C80(void*, Occ_00656C80**); char pad[0x2e]; };
+struct OuterV_00656C80 { V4 virtual void Upd_00656C80(); V1 V1 V1 virtual void GetPos_00656C80(Vec3_00656C80*); V16 V16 V1 V1 virtual void Rebuild_00656C80(); virtual bool GetOcc_00656C80(void*, Occ_00656C80**); char pad_0xad[0x2e]; };
 struct MsgBase_00656C80 { virtual bool DoMessage(Msg_00656C80*); };
 struct UCO_00656C80 : OuterV_00656C80, MsgBase_00656C80 {
-  char pad1[0xc8 - 0x38]; Occ_00656C80* f94; IUnk_00656C80* f98;
-  char pad2[0x150 - 0xd0]; int cx, cz;
-  char pad3[0x174 - 0x158]; float h; int pad4; bool dirty;
+  char pad_0x38[0xc8 - 0x38]; Occ_00656C80* f94; IUnk_00656C80* f98;
+  char pad_0xd0[0x150 - 0xd0]; int cx, cz;
+  char pad_0x158[0x174 - 0x158]; float h; int pad4; bool dirty;
   bool DoMessage(Msg_00656C80*);
   void ModelStateChanged_00656C80();
   void CreateGeometry_00656C80();

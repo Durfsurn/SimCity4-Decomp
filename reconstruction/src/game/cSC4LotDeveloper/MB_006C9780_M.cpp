@@ -425,7 +425,7 @@ struct Nd938 { Nd938 *next, *prev; int *obj; };
 struct Ls938 { Nd938 *h; void Clear(); };
 Sa938 *GetSrv938();
 extern Sb938 *g938_207e4b;
-struct Me938 { char pad[0x30]; int *m30; char F(int a, int b); };
+struct Me938 { char pad_0xad[0x30]; int *m30; char F(int a, int b); };
 #pragma code_seg(".text$006C9780")
 char Me938::F(int a, int b)
 {

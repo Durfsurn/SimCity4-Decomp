@@ -10,7 +10,7 @@ struct G118V0_00596750 { virtual void f0(); };
 struct G118VA_00596750 { int a; };
 struct G118VB_00596750 { int b; };
 struct G118Ctx_00596750 : G118V0_00596750, virtual G118VA_00596750, virtual G118VB_00596750 {
-    char pad[0x49c - 0x8];
+    char pad_0x8[0x49c - 0x8];
     unsigned id;
 };
 struct G118Cmd_00596750 {

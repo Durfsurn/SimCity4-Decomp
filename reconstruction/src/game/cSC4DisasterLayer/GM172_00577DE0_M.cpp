@@ -1,8 +1,8 @@
-struct G172Rf_00577DE0 { virtual void d0(); virtual void d1(); virtual void Release(); };
+struct G172Rf_00577DE0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
 struct G172E_00577DE0 { int a; int b[3]; G172Rf_00577DE0* p; };
 G172E_00577DE0* FUN_00624070(G172E_00577DE0* f, G172E_00577DE0* l, G172E_00577DE0* d, char* t, int z);
 struct G172H_00577DE0 {
-    char pad[0xc4]; G172E_00577DE0* b; G172E_00577DE0* e;
+    char pad_0xad[0xc4]; G172E_00577DE0* b; G172E_00577DE0* e;
     bool F(int a, G172Rf_00577DE0* p);
 };
 #pragma code_seg(".text$00577DE0")

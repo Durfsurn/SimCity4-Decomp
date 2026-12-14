@@ -1,8 +1,8 @@
 //@@block 0073D490
-struct Z73D_0073D490 { char pad[0x18]; float *data; char pad2[0x38 - 0x1c]; int base; };
-struct Q73D_0073D490 { char pad[0x28]; char c28; };
-struct Y73D_0073D490 { char pad[0x14]; char c14; char p15[3]; float f18; char p1c[4]; Q73D_0073D490 *m20; };
-struct C73D_0073D490 { char pad[0x24]; Z73D_0073D490 *m24; bool F(int idx, Y73D_0073D490 *y); };
+struct Z73D_0073D490 { char pad_0xad[0x18]; float *data; char pad_0x1c[0x38 - 0x1c]; int base; };
+struct Q73D_0073D490 { char pad_0xad[0x28]; char c28; };
+struct Y73D_0073D490 { char pad_0xad[0x14]; char c14; char pad_0x15[3]; float f18; char pad_0x1c[4]; Q73D_0073D490 *m20; };
+struct C73D_0073D490 { char pad_0xad[0x24]; Z73D_0073D490 *m24; bool F(int idx, Y73D_0073D490 *y); };
 #pragma code_seg(".text$0073D490")
 bool C73D_0073D490::F(int idx, Y73D_0073D490 *y)
 {

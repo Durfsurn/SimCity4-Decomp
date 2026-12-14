@@ -1,9 +1,9 @@
 extern const float DAT_00a81054;
-struct G262G_00747680 { char p[0x18]; float *data; };
+struct G262G_00747680 { char pad_u1[0x18]; float *data; };
 struct G262T_00747680 {
-  char pad0[0x24];
+  char pad_0xad0[0x24];
   G262G_00747680 *grid;
-  char pad1[0x38 - 0x28];
+  char pad_0x28[0x38 - 0x28];
   unsigned w;
   unsigned h;
   bool Fn_00747680(unsigned x, unsigned y);

@@ -1,7 +1,7 @@
 //@@block 005353C0
-struct A_535 { char pad[0xd4]; float md4; };
+struct A_535 { char pad_0xad[0xd4]; float md4; };
 struct B_535 { int a, b; float m8; };
-struct Heli_535 { char pad[0x44]; float m44; char p48[0x254 - 0x48]; A_535* m254; B_535* m258; void Hover(float a, float b); };
+struct Heli_535 { char pad_0xad[0x44]; float m44; char pad_0x48[0x254 - 0x48]; A_535* m254; B_535* m258; void Hover(float a, float b); };
 #pragma code_seg(".text$005353C0")
 void Heli_535::Hover(float a, float b)
 {

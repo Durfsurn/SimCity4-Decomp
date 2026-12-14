@@ -340,7 +340,7 @@ struct X_A480_006AA480
     virtual void a0_006AA480(); virtual void a1_006AA480(); virtual void Release();
     int pad4;
     W_prmw_006AA480<bool> active;
-    char pad9[0x60 - 9];
+    char pad_0x9[0x60 - 9];
     R_A480_006AA480 *ref;
     void Stop()
     {
@@ -375,7 +375,7 @@ struct Map_A480_006AA480
 };
 struct Mgr_A480_006AA480
 {
-    char pad[0x4c];
+    char pad_0xad[0x4c];
     Map_A480_006AA480 m;
     void Remove(unsigned long key);
 };

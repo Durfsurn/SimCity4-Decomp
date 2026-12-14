@@ -14,13 +14,13 @@ struct LockP_007B6B30 : Fill<5> { virtual bool Lock(int); virtual void Unlock(in
 struct Blt7B_007B6B30 : Fill<51> { virtual void FillR(LockP_007B6B30*, R7B_007B6B30*, int, int, int, int, int, int, int); }; // 0xd0
 struct W7B_007B6B30 : Fill<102> {
     virtual int GetColor();   // 0x19c
-    char p4[0x24 - 4];
+    char pad_0x4[0x24 - 4];
     R7B_007B6B30 r;               // 0x24
-    char p34[0x68 - 0x34];
+    char pad_0x34[0x68 - 0x34];
     LockP_007B6B30* pen;          // 0x68
-    char p6c[0xdc - 0x6c];
+    char pad_0x6c[0xdc - 0x6c];
     Blt7B_007B6B30* blt;          // 0xdc
-    char pe0[0xfc - 0xe0];
+    char pad_0xe0[0xfc - 0xe0];
     int lo;              // 0xfc
     int hi;              // 0x100
     bool Init949_007B6B30();

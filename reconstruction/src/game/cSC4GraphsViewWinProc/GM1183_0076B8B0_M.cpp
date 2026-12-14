@@ -15,7 +15,7 @@ struct cSC4GraphsViewWinProc_VT {        // vtable 00ab4fe0, 5 slots (OpenSC4 AB
 #define V16 V4 V4 V4 V4
 struct D_Child { V1 V1 virtual void Release(); V1 V1 virtual void Set(int, int); };
 struct D_Win { V16 V16 V4 V1 virtual bool Find(int id, int iid, D_Child** out); };
-struct D_Proc { char pad[0x14]; int sel; D_Win* win; void SelectOption(int opt); };
+struct D_Proc { char pad_0xad[0x14]; int sel; D_Win* win; void SelectOption(int opt); };
 #pragma code_seg(".text$0076B8B0")
 void D_Proc::SelectOption(int opt)
 {

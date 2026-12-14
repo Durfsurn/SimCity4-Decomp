@@ -8,13 +8,13 @@
 #pragma pack(push, 4)
 struct G14l_Dept_006AB810 {
     V4 virtual int GetType(); V4 V1 virtual __int64 GetCost(); V4 V4 virtual bool IsLocked();
-    char p[0x3c]; __int64 funding;
+    char pad_u1[0x3c]; __int64 funding;
 };
 #pragma pack(pop)
 struct G14l_Node_006AB810 { int color; G14l_Node_006AB810* parent; G14l_Node_006AB810* left; G14l_Node_006AB810* right; unsigned key; G14l_Dept_006AB810* d; };
 extern float g14l_min_006AB810;
 struct G14l_Budget_006AB810 {
-    char p0[0x34]; float cur; float max; char p3c[0xc]; bool locked; char p49[3]; G14l_Node_006AB810* header;
+    char pad_u2[0x34]; float cur; float max; char pad_0x3c[0xc]; bool locked; char pad_0x49[3]; G14l_Node_006AB810* header;
     void DoDepartmentFundingChanged_006AB810();
     void SendBudgetChangeMessage_006AB810(unsigned, int);
     void SetFunding(const float* pv, int arg, bool notify);

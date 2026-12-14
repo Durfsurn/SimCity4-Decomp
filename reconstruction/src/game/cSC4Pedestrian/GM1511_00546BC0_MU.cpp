@@ -320,7 +320,7 @@ struct Ped54_00546BC0 {
     virtual void s40_00546BC0(); virtual void s41_00546BC0(); virtual void s42_00546BC0(); virtual void s43_00546BC0(); virtual void s44_00546BC0(); virtual void s45_00546BC0(); virtual void s46_00546BC0(); virtual void s47_00546BC0();
     virtual void s48_00546BC0(); virtual void s49_00546BC0(); virtual void s50_00546BC0(); virtual void s51_00546BC0(); virtual void s52_00546BC0(); virtual void s53_00546BC0(); virtual void s54_00546BC0(); virtual void s55_00546BC0();
     virtual St54_00546BC0 *GetState_00546BC0();
-    char pad[0xb4 - 4];
+    char pad_0x4[0xb4 - 4];
     int *pathB;
     int *pathE;
     bool FUN_00550090_00546BC0(int dt);

@@ -15,7 +15,7 @@ struct InputStream {
 	void *nonRamID;                 // +8
 	unsigned char byteBuf;          // +0xC
 	unsigned char cache[512];       // +0xD
-	unsigned char pad20D[3];
+	unsigned char pad_0xad20d[3];
 	unsigned long cacheRemaining;   // +0x210
 	unsigned long cacheCount;       // +0x214
 	unsigned long cachePos;         // +0x218
@@ -33,18 +33,18 @@ void *tsi_AllocCache(tsiMemObject *t, unsigned long size, int which);
 void tsi_DeAllocMem(tsiMemObject *t, void *p);
 void tsi_EmergencyShutDown(tsiMemObject *t);
 void tsi_DeleteMemhandler(tsiMemObject *t);
-struct T1Fnt { char pad[0x220]; long f220; };
+struct T1Fnt { char pad_0xad[0x220]; long f220; };
 struct sfntClass {
 	void *dir;                      // +0
-	char pad04[0x1c];
+	char pad_0xad04[0x1c];
 	T1Fnt *t1;                      // +0x20
-	char pad24[0x8c - 0x24];
+	char pad_0x24[0x8c - 0x24];
 	void *f8c;                      // +0x8c
-	char pad90[0xb0 - 0x90];
+	char pad_0x90[0xb0 - 0x90];
 	long fb0;                       // +0xb0
 	long pad_b4;
 	long fb8;                       // +0xb8
-	char padbc[0xd0 - 0xbc];
+	char pad_0xbc[0xd0 - 0xbc];
 	long numGlyphs;                 // +0xd0
 };
 struct T2KAux { tsiMemObject *mem; long a, b, c; void *f10; };
@@ -52,25 +52,25 @@ struct T2K;
 struct T2K {
 	unsigned long stamp1;           // +0
 	tsiMemObject *mem;              // +4
-	char pad08[0x10];
+	char pad_0xad08[0x10];
 	T2KAux *f18;                    // +0x18
-	char pad1c[8];
+	char pad_0xad1c[8];
 	long f24, f28, f2c;
-	char pad30[0x10];
+	char pad_0xad30[0x10];
 	void (*cb)(T2K *, long);        // +0x40
 	long cbarg;                     // +0x44
-	char pad48[8];
+	char pad_0xad48[8];
 	void *f50;
 	void *f54;
-	char pad58[0xcc - 0x58];
+	char pad_0x58[0xcc - 0x58];
 	long fcc;
-	char padd0[0xe8 - 0xd0];
+	char pad_0xd0[0xe8 - 0xd0];
 	long fe8;
-	char padec[0x120 - 0xec];
+	char pad_0xec[0x120 - 0xec];
 	long f120;
-	char pad124[0x178 - 0x124];
+	char pad_0x124[0x178 - 0x124];
 	long f178;
-	char pad17c[4];
+	char pad_0xad17c[4];
 	sfntClass *font;                // +0x180
 	long f184;
 	unsigned long stamp2;           // +0x188
@@ -83,14 +83,14 @@ int T2K_EFD1(long code, unsigned char grey, unsigned long cmd);
 void T2K_E2DA(T2K *t, long code, int a, char x, char y, unsigned char grey, unsigned long cmd);
 extern "C" void Done_8a2c7d(void *g);
 struct T2KRec {
-	char p0[4];
+	char pad_u1[4];
 	tsiMemObject *mem;     // +4
-	char p8[0x30 - 8];
+	char pad_0x8[0x30 - 8];
 	int own118;            // +0x30
 	int own11c;            // +0x34
-	char p38[0x104 - 0x38];
+	char pad_0x38[0x104 - 0x38];
 	void *glyph;           // +0x104
-	char p108[0x118 - 0x108];
+	char pad_0x108[0x118 - 0x108];
 	void *buf118;          // +0x118
 	void *buf11c;          // +0x11c
 };

@@ -433,7 +433,7 @@ struct Q81_0081C9D0 { virtual void s0_0081C9D0(); virtual void s1(); virtual voi
 struct L81_0081C9D0 { virtual void s0_0081C9D0(); virtual void Lock(); virtual void Unlock(); };
 struct C81_0081C9D0 {
     virtual void s0_0081C9D0(); virtual void s1();
-    char pad[0x98]; Q81_0081C9D0 q; int pad2; L81_0081C9D0 lock; int pad3; Item81_0081C9D0 *item;
+    char pad_0xad[0x98]; Q81_0081C9D0 q; int pad2; L81_0081C9D0 lock; int pad3; Item81_0081C9D0 *item;
     void F9d0();
 };
 #pragma code_seg(".text$0081C9D0")

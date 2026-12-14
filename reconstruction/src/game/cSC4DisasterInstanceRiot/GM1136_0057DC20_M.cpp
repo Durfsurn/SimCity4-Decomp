@@ -59,7 +59,7 @@ extern char DAT_00a9e858[];
 int __cdecl FUN_0090f574(Str_0057DC20 *s, const char *fmt, ...);
 struct O_0057DC20 { D32(a) D8(b) D1(c0) virtual void V41(Str_0057DC20 *, Str_0057DC20 *); virtual void V42(); virtual void V43(Str_0057DC20 *); };
 struct W_0057DC20 {
-    char pad[0x4c];
+    char pad_0xad[0x4c];
     unsigned cnt;
     void F(O_0057DC20 *o, int idx);
 };

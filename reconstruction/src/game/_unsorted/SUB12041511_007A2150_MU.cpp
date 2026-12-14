@@ -16,7 +16,7 @@ template <class T> __forceinline void Assign(T*& dst, T* src)
     if (dst != src) { if (src) src->AddRef(); T* old = dst; dst = src; if (old) old->Release(); }
 }
 struct Filter_007A2150 {
-    char pad0[8];
+    char pad_0xad0[8];
     IVec8_007A2150 m8;
     std::vector<IW_007A2150> m14;
     RObj_007A2150* m20;

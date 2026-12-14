@@ -1,5 +1,5 @@
 struct R32 { virtual void v0(); virtual void AddRef(); };
-struct P32 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8();
+struct P32 { virtual void v0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20();
  virtual void Op24(int*); };
 void __cdecl F5811F0(P32*, int*);
 struct S32 { R32 *p; char flag; S32 *F48EF20(R32 *q, char b); };

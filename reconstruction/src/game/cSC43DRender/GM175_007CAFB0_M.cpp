@@ -1,13 +1,13 @@
 struct G175_R_007CAFB0 { int a, b, c, d; };
 struct G175_Tm_007CAFB0 {
-	char pad[0x18];
+	char pad_0xad[0x18];
 	bool Running();
 	unsigned Elapsed();
 	void Restart();
 	void Reset();
 };
 struct G175_T_007CAFB0 {
-	char pad[0x1fc]; char f1fc; char f1fd; char pad2[2];
+	char pad_0xad[0x1fc]; char f1fc; char f1fd; char pad_0xad2[2];
 	G175_R_007CAFB0 r; int w; int pad3; G175_Tm_007CAFB0 tm; unsigned f230;
 	void Part(G175_R_007CAFB0 *p, int m);
 	void F();

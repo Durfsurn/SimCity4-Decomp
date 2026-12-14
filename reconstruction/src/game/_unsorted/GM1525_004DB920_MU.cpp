@@ -44,7 +44,7 @@ struct cSC4ViewInputControlZone_00a92ca8_VT_004DB920 {        // vtable 00a92ca8
 struct D { V4_004DB920(a) V1_004DB920(v4) V1_004DB920(v5) V1_004DB920(v6) virtual void S1C(unsigned char a, unsigned char b, unsigned char c); };
 extern D *DAT_00b43db0_004DB920;
 struct C {
-    char pad[0x40]; char f40;
+    char pad_0xad[0x40]; char f40;
     bool Q_005fb190_004DB920();
     void R_004db240_004DB920();
     bool F(unsigned key, unsigned fl);

@@ -429,7 +429,7 @@ struct K7B_Obj { int vt; K7B_Unk u; int f[14]; };
 struct K7B_Ref { void* p; void operator=(void*); };
 struct K7B_Vec { void** b; void** e; void** c; void Resize(int); };
 struct K7B_Canvas { char Init(int, int, int, int, void*); };
-struct K7B_T { void* vt; char pad[0xd8 - 4]; int fd8; int pad2; K7B_Ref fe0; char pad3[0x10c - 0xe4]; void* f10c; char pad4[0x11c - 0x110]; K7B_Vec v; char GetInitFlag(); void BaseInit(); char Init(); };
+struct K7B_T { void* vt; char pad_0x4[0xd8 - 4]; int fd8; int pad2; K7B_Ref fe0; char pad_0xe4[0x10c - 0xe4]; void* f10c; char pad_0x110[0x11c - 0x110]; K7B_Vec v; char GetInitFlag(); void BaseInit(); char Init(); };
 #pragma code_seg(".text$007B6060")
 char K7B_T::Init()
 {

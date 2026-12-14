@@ -1,6 +1,6 @@
 void __cdecl FUN_0090cf63(void *p);
 struct G184R_004E6300 { virtual void d0(); virtual void d1(); virtual void Release(); };
-struct G184N_004E6300 { G184N_004E6300 *next; G184N_004E6300 *prev; char pad[0x20 - 8]; G184R_004E6300 *r; };
+struct G184N_004E6300 { G184N_004E6300 *next; G184N_004E6300 *prev; char pad_0x8[0x20 - 8]; G184R_004E6300 *r; };
 struct G184L_004E6300 { G184N_004E6300 *head; void Clear(); };
 #pragma code_seg(".text$004E6300")
 void G184L_004E6300::Clear()

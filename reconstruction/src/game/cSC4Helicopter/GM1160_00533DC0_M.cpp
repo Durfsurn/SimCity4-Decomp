@@ -198,11 +198,11 @@ struct HV_3dc0 {
         }
     }
 };
-struct HD_3dc0 { char p0[4]; int state; char p1[0xd0 - 8]; HV_3dc0 v0; char p2[0xe4 - 0xdc]; HV_3dc0 v1; char p3[0x1cc - 0xf0]; int f1cc; };
+struct HD_3dc0 { char pad_u1[4]; int state; char pad_0x8[0xd0 - 8]; HV_3dc0 v0; char pad_0xdc[0xe4 - 0xdc]; HV_3dc0 v1; char pad_0xf0[0x1cc - 0xf0]; int f1cc; };
 struct Heli_3dc0 {
     W64_ W4_ W4_ W4_ W1_ virtual void Slot77(bool on);
-    char p0[0x1e8 - 4]; char f1e8; char p1[0x22c - 0x1e9]; Ctl_3dc0 b22c; char p2[0x240 - 0x230]; Ctl_3dc0 a240;
-    char p3[0x254 - 0x244]; HD_3dc0* d; char p4[4]; char f25c;
+    char pad_0x4[0x1e8 - 4]; char f1e8; char pad_0x1e9[0x22c - 0x1e9]; Ctl_3dc0 b22c; char pad_0x230[0x240 - 0x230]; Ctl_3dc0 a240;
+    char pad_0x244[0x254 - 0x244]; HD_3dc0* d; char pad_u2[4]; char f25c;
     void SetState(int st);
 };
 #pragma code_seg(".text$00533DC0")

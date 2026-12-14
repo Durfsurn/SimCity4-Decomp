@@ -6,7 +6,7 @@ struct G63Z_006BFC40 {
 };
 extern G63Z_006BFC40 *DAT_00b43d14;
 struct G63O_006BFC40 {
-	char pad[0x7a]; unsigned char a, b; char pad2[5]; unsigned char r;
+	char pad_0xad[0x7a]; unsigned char a, b; char pad_0xad2[5]; unsigned char r;
 	void F();
 };
 #pragma code_seg(".text$006BFC40")

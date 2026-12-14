@@ -3,12 +3,12 @@ extern int DAT_00b07f18;
 struct G1271_I458 { virtual void x0(); };
 struct G1271_A458 { virtual void a0(); };
 struct G1271_B458 { virtual void b0(); };
-struct G1271_C458 { virtual void c0(); char pad[0x10]; };
+struct G1271_C458 { virtual void c0(); char pad_0xad[0x10]; };
 struct G1271_D458 { virtual void d0(); };
 struct G1271_Occ458 : G1271_A458, G1271_B458, G1271_C458, G1271_D458 {
     int pad20;
     unsigned id;
-    char pad28[12];
+    char pad_0xad28[12];
     G1271_Occ458();
 };
 struct G1271_P458 { int p; G1271_P458() : p(0) {} };

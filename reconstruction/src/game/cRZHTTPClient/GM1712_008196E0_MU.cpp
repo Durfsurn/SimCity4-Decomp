@@ -1,6 +1,6 @@
 #include <string>
 #include "cRZString.h"
-struct F6Data_008196E0 { virtual void Destroy(int); unsigned rc; cRZString a; cRZString b; cRZString c; char pad[0x74 - 0x44]; int m74; };
+struct F6Data_008196E0 { virtual void Destroy(int); unsigned rc; cRZString a; cRZString b; cRZString c; char pad_0x44[0x74 - 0x44]; int m74; };
 struct F6Job_008196E0 { int x0; int m4; int x8; int xc; int status; F6Data_008196E0 *src; F6Data_008196E0 *dst; };
 __forceinline void Cp6_008196E0(cRZString *d, const cRZString *s)
 {
@@ -14,7 +14,7 @@ inline void F6Rel_008196E0(F6Data_008196E0 *d)
         else d->Destroy(1);
     }
 }
-struct F6Cli_008196E0 { char p0[0x10]; int m10; void Notify(unsigned, F6Cli_008196E0 *, int, F6Job_008196E0 *); bool DoJobCompletion(F6Job_008196E0 *j); };
+struct F6Cli_008196E0 { char pad_u1[0x10]; int m10; void Notify(unsigned, F6Cli_008196E0 *, int, F6Job_008196E0 *); bool DoJobCompletion(F6Job_008196E0 *j); };
 #pragma code_seg(".text$008196E0")
 bool F6Cli_008196E0::DoJobCompletion(F6Job_008196E0 *j)
 {

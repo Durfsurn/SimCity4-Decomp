@@ -36,7 +36,7 @@ __forceinline void AssignModel_005633C0(cISC4AnimModel_005633C0 *&dst, cISC4Anim
     }
 }
 struct SC4TrainJunctionView_005633C0 {
-    char pad[0xc]; char inited; char p1[3]; cPackedRS_005633C0 rs; char p2[0x2c - 0x11];
+    char pad_0xad[0xc]; char inited; char pad_u1[3]; cPackedRS_005633C0 rs; char pad_0x11[0x2c - 0x11];
     int tex[6]; cISC4AnimModel_005633C0 *m1, *m2;
     char Init();
 };

@@ -12,8 +12,8 @@ struct G1002k_Ter_0060CD30 { V16 V4 V4 V4 V1 virtual float Height(G1002k_Rect_00
 struct G1002k_City_0060CD30 { V16 V16 V4 virtual G1002k_Ter_0060CD30* GetTer(); };
 extern G1002k_City_0060CD30* g1002_b43d68_0060CD30;
 struct G1002k_Cfg_0060CD30 {
-    char p0[0x2c]; unsigned char mask[4]; unsigned char n; char p1[3]; std::vector<bool> vb;
-    G1002k_BV_0060CD30 bv; char p3[0x5c - 0x49]; float hmin, hmax; unsigned char f64, f65;
+    char pad_u1[0x2c]; unsigned char mask[4]; unsigned char n; char pad_u2[3]; std::vector<bool> vb;
+    G1002k_BV_0060CD30 bv; char pad_0x49[0x5c - 0x49]; float hmin, hmax; unsigned char f64, f65;
 };
 #pragma code_seg(".text$0060CD30")
 bool __stdcall G1002k_IsLotCompatible_0060CD30(G1002k_Cfg_0060CD30* c, int x, int z, int a4, int a5, char a6, char a7)

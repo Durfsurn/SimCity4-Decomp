@@ -17,7 +17,7 @@ struct Timer { int a[4]; uint GetElapsedTime(); };
 struct Msg { uint id; int a, b, c; };
 struct Screen {
     V16 virtual void s16(IP *); V64 V4 V4 V1 V1 virtual void s91();
-    char p4[0xd8]; IP *mdc; IP *me0; int me4; Timer me8; char pf8[8]; int m100;
+    char pad_u1[0xd8]; IP *mdc; IP *me0; int me4; Timer me8; char pad_0xf8[8]; int m100;
     char Paint();
 };
 #pragma code_seg(".text$0079D490")

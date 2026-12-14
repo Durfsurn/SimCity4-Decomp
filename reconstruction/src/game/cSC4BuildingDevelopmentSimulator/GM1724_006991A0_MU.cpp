@@ -8,7 +8,7 @@ struct G1724D_006991A0_006991A0 : cIGZUnknown {
 };
 struct G1724Dev_006991A0_006991A0 : G1724D_006991A0_006991A0 {
 	G1724Dev_006991A0_006991A0(); // 0x006B7310
-	char pad[0x13c - 4];
+	char pad_0x4[0x13c - 4];
 	virtual bool QueryInterface(uint32_t riid, void **ppvObj);
 	virtual uint32_t AddRef();
 	virtual uint32_t Release();
@@ -27,9 +27,9 @@ struct G1724ML_006991A0_006991A0 : std::map<long, long> {
 	long &At(const long &k); // 0x00429760
 };
 struct G1724_006991A0_006991A0 {
-	char pad[0x5c];
+	char pad_0xad[0x5c];
 	G1724M_006991A0_006991A0 devs;
-	char pad2[0xb0 - 0x5c - sizeof(G1724M_006991A0_006991A0)];
+	char pad_0xad2[0xb0 - 0x5c - sizeof(G1724M_006991A0_006991A0)];
 	G1724ML_006991A0_006991A0 counts;
 	void CreateDeveloper(int x);
 };

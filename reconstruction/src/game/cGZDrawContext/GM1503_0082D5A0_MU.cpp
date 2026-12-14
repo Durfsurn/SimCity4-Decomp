@@ -20,9 +20,9 @@ class cGZDrawContext_0082D5A0
 public:
 	void RasterizeCubicBezier(const float *points, int count);
 	void RasterizeLineFixedPt_0082D5A0(int x0, int y0, int x1, int y1);
-	char pad0[0x28];
+	char pad_0xad0[0x28];
 	cISpanSink_0082D5A0 *sink;
-	char pad2c[0xb8 - 0x2c];
+	char pad_0x2c[0xb8 - 0x2c];
 	std::vector<unsigned int> spanBuffer;
 };
 

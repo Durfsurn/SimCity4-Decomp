@@ -2,7 +2,7 @@
 struct Sv373a_0043F7A0 { D4(a) virtual void a4(); virtual void Reg(void *l, unsigned id); };
 struct Sv373b_0043F7A0 { virtual void s0(); virtual void s1(); virtual void s2(); virtual void Set(unsigned id, void *v); virtual void s4(); virtual void Reg(void *l, unsigned id); };
 struct Cf373_0043F7A0 { D4(a) D4(b) D4(c) D4(d) D4(e) virtual void z(); virtual char Query(); };
-struct Rs373_0043F7A0 { void *vt; char *p; char pad[12]; void *Mk(void *src); };
+struct Rs373_0043F7A0 { void *vt; char *p; char pad_0xad[12]; void *Mk(void *src); };
 extern Sv373a_0043F7A0 *DAT_00b43ccc;
 extern Sv373b_0043F7A0 *DAT_00b43cac;
 extern Cf373_0043F7A0 *DAT_00b43c94;

@@ -20,11 +20,11 @@ extern A_007EA970_007EA970 *DAT_00b43cec_007EA970;
 extern K_007EA970_007EA970 *DAT_00b43c9c_007EA970;
 struct W_007EA970_007EA970 {
     D32_007EA970(a) D8_007EA970(b) D1_007EA970(c0) D1_007EA970(c1) D1_007EA970(c2) virtual void V43_007EA970(int);
-    char pad1[0x2e8 - 4];
+    char pad_0x4[0x2e8 - 4];
     E_007EA970_007EA970 *e;
-    char pad2[0x314 - 0x2ec];
+    char pad_0x2ec[0x314 - 0x2ec];
     D_007EA970_007EA970 *d;
-    char pad3[0x3b0 - 0x318];
+    char pad_0x318[0x3b0 - 0x318];
     int f3b0, f3b4, f3b8;
     void F();
 };

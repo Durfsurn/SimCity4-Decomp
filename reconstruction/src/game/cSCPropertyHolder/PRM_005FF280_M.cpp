@@ -21,7 +21,7 @@ extern PropAllocator g_propAlloc;
 struct PropVec { gm1012_IProp** b; gm1012_IProp** e; gm1012_IProp** c; gm1012_IProp** erase(gm1012_IProp**, gm1012_IProp**); };
 struct cSCPropertyHolder {
     V8 V4 V1 V1 V1 virtual bool AddProperty(gm1012_IProp*, bool);
-    char p4[4];
+    char pad_u1[4];
     PropVec props;
     bool Read(IGZIStream*);
 };

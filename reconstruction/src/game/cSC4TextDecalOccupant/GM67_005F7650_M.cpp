@@ -1,6 +1,6 @@
 struct G67B_005F7650 { bool Base_005EC960(unsigned id, void **out); unsigned Sub_006491C0(); };
 struct G67_005F7650 {
-	char pad[4]; G67B_005F7650 b;
+	char pad_0xad[4]; G67B_005F7650 b;
 	bool QI(unsigned id, void **out);
 };
 #pragma code_seg(".text$005F7650")

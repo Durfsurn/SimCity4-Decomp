@@ -33,14 +33,14 @@ struct cTmpVec
 
 struct cDataC3Slots
 {
-	virtual void S0();
-	virtual void S1();
-	virtual void S2();
-	virtual void S3();
-	virtual void S4();
-	virtual void S5();
-	virtual void S6();
-	virtual void S7();
+	virtual void vfn_0x0();
+	virtual void vfn_0x4();
+	virtual void vfn_0x8();
+	virtual void vfn_0xc();
+	virtual void vfn_0x10();
+	virtual void vfn_0x14();
+	virtual void vfn_0x18();
+	virtual void vfn_0x1c();
 	virtual void SetRange(float a, float b, uint32_t c);   // slot 8
 	virtual void S9();
 	virtual void GetSizes(cRowsVecC3 *rows, cTmpVec *out);   // slot 10

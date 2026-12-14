@@ -1,5 +1,5 @@
 #include <vector>
-struct O587D40 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void AddRef(); virtual void Release(); };
+struct O587D40 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void AddRef(); virtual void Release(); };
 struct R587D40 {
     O587D40* p;
     R587D40(const R587D40& o) : p(o.p) { if (p) p->AddRef(); }

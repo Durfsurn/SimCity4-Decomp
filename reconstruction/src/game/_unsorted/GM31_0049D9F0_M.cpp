@@ -1,4 +1,4 @@
-struct G31X { char pad[0x59]; unsigned char b59; char pad2[0x9]; unsigned char b63;
+struct G31X { char pad_0xad[0x59]; unsigned char b59; char pad_0xad2[0x9]; unsigned char b63;
   void a49D9F0(int a, int b, int *c, int *d);
   void a5E8A20(int *p);
   int a648F30(int a);

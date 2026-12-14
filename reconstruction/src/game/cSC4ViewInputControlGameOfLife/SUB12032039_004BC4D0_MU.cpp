@@ -3,12 +3,12 @@
 #pragma code_seg(".text$004BC4D0")
 struct Pt_004BC4D0 { int x; int y; Pt_004BC4D0(int a, int b) : x(a), y(b) {} };
 typedef std::vector<Pt_004BC4D0> PtVec_004BC4D0;
-struct Other { char p0[0x10]; PtVec_004BC4D0 list; void Update(PtVec_004BC4D0*); };
+struct Other { char pad_u1[0x10]; PtVec_004BC4D0 list; void Update(PtVec_004BC4D0*); };
 struct Game_004BC4D0 {
-    char p0[0x48];
+    char pad_u2[0x48];
     unsigned w, h;
     char* cells;
-    char p1[0x10];
+    char pad_u3[0x10];
     Other* other;
     PtVec_004BC4D0 marked;
     void Refresh();

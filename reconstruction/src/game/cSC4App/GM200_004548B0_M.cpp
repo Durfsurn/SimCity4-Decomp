@@ -95,7 +95,7 @@ void *__cdecl G200New_005E55E0(unsigned n);
 extern G200Sv_004548B0 *DAT_00b43c94;
 extern G200Rm_004548B0 *DAT_00b43ca8;
 struct G200_004548B0 {
-    char pad[0x50]; G200Ap_004548B0 *app; int pad1; G200Ob_004548B0 **ob; G200Ct_004548B0 *city;
+    char pad_0xad[0x50]; G200Ap_004548B0 *app; int pad1; G200Ob_004548B0 **ob; G200Ct_004548B0 *city;
     void Post_00449AF0(G200Ct_004548B0 *c, unsigned id, int a, int b, int d);
     bool NewCity();
 };

@@ -66,7 +66,7 @@ struct cSC4ViewInputControl_VT_006620A0 {        // vtable 00aa6658, 30 slots (O
 };
 // ---- end generated types ----
 //@@block 006620A0
-struct cSC4ViewInputControl_6620A0_006620A0 { cSC4ViewInputControl_6620A0_006620A0(); virtual void c0_006620A0(); char pad[0x24]; };
+struct cSC4ViewInputControl_6620A0_006620A0 { cSC4ViewInputControl_6620A0_006620A0(); virtual void c0_006620A0(); char pad_0xad[0x24]; };
 struct I28_6620A0_006620A0 { virtual void i0_006620A0(); };
 struct cSC4LocalGridHelper_6620A0_006620A0 { cSC4LocalGridHelper_6620A0_006620A0() { Init(); } void Init(); int x; };
 struct G1_6620A0_006620A0 {

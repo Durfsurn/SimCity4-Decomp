@@ -8,7 +8,7 @@ struct Occ_4A8_004A8DF0 {
 };
 struct Ent_4A8_004A8DF0 { int id; int x; int z; char flag; };
 struct Sim_4A8_004A8DF0 {
-    char pad[0x94];
+    char pad_0xad[0x94];
     std::vector<Ent_4A8_004A8DF0> ents;
     void Add(Occ_4A8_004A8DF0 *occ, char flag);
 };

@@ -3,12 +3,12 @@ struct G193X_00580840 { virtual void v0(); virtual void v1(); virtual void v2();
 struct G193Sub_00580840 { void FUN_008905f0(); };
 G193X_00580840 *FUN_00602600();
 struct G193_00580840 {
-	char pad[4];
+	char pad_0xad[4];
 	bool on;
-	char pad2[0x28 - 5];
+	char pad_0x5[0x28 - 5];
 	int m28;
 	G193I_00580840 *m2c;
-	char pad3[0x68 - 0x30];
+	char pad_0x30[0x68 - 0x30];
 	G193Sub_00580840 sub;
 	void FUN_005807f0();
 	void FUN_00580550(unsigned id, int a, int b, int c);

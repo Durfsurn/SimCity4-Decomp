@@ -11,7 +11,7 @@ struct Occ : GZU { V16 V4 V4 V4 V1 V1 virtual int Type(); };
 struct OccMgr { V16 V4 V1 virtual bool Remove(Occ* o, int a, int b); };
 extern OccMgr* DAT_00b43d0c;
 struct Info6 { int a; char b; int c; };
-struct Tool6 { V64 V4 V4 virtual void Apply(int cell, Info6* inf, int z); int GetCellInfo(int key); char pad[0x4c]; char m50; };
+struct Tool6 { V64 V4 V4 virtual void Apply(int cell, Info6* inf, int z); int GetCellInfo(int key); char pad_0xad[0x4c]; char m50; };
 struct Mgr6 { char RemoveOrReplaceOccupant(Tool6* tool, Occ* occ, bool* out); };
 #pragma code_seg(".text$006110B0")
 char Mgr6::RemoveOrReplaceOccupant(Tool6* tool, Occ* occ, bool* out)

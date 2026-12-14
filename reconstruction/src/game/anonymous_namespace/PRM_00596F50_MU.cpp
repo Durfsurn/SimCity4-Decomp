@@ -15,7 +15,7 @@ struct G390O_00596F50_00596F50 {
     G390Vb_00596F50_00596F50 *vb;
     char p[0x430 - 8];
     G390RZ_00596F50_00596F50 name;
-    char p2[0x4ac - 0x444];
+    char pad_0x444[0x4ac - 0x444];
     char flag;
 };
 struct G390T_00596F50_00596F50 {

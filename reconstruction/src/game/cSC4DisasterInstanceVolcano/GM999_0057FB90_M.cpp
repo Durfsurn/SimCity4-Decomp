@@ -13,7 +13,7 @@ extern Curve* g_b22bb0;
 extern float g_b0a1fc;
 extern float g_b0a1f8;
 struct cSC4DisasterInstanceVolcano {
-    void* vt; Sub m4; char pad[0x1c]; int m24; char pad2[0x18]; bool m40; char m41; bool m42; char pad3[9];
+    void* vt; Sub m4; char pad_0xad[0x1c]; int m24; char pad_0xad2[0x18]; bool m40; char m41; bool m42; char pad_0xad3[9];
     cSTEVolcanoLava* m4c; unsigned m50;
     void EndVolcanoLava();
     void DoAnimationTick(unsigned);

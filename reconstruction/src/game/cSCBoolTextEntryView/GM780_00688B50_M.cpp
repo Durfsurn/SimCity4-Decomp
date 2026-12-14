@@ -15,7 +15,7 @@ struct View;
 void FUN_0066df60(int, int, View*, unsigned, RZ*, int);
 struct Val { V1 V1 V1 virtual int f0c(); virtual unsigned f10(); V16 V16 V16 V4 V4 V1 V1 virtual char* ffc(); V16 V4 V4 V4 V1 virtual char* f174(); };
 struct View { V64 V4 virtual void f110(unsigned, int);
-  char p0[0xd8]; Val m_dc; char p1[0x10]; int m_f0;
+  char pad_u1[0xd8]; Val m_dc; char pad_u2[0x10]; int m_f0;
   char FUN_0099bc31(); void FUN_00687960(); char FUN_0099c2c3();
   char FUN_00688b50();
 };

@@ -12,7 +12,7 @@ struct G67J_0043F500 {
 	virtual G67I_0043F500 *v9();
 };
 struct G67_0043F500 {
-	char pad[0x40]; G67J_0043F500 *p;
+	char pad_0xad[0x40]; G67J_0043F500 *p;
 	bool F();
 };
 #pragma code_seg(".text$0043F500")

@@ -19,7 +19,7 @@ extern City4b_004BA320 *g4b_city_004BA320;
 extern Hov4b_004BA320 *g4b_hov_004BA320;
 struct cSC4ViewInputControlDispatch_004BA320 {
   V4 V4 virtual void SetCursor(unsigned);
-  char p4[0x18]; View4b_004BA320 *view; int p20[3]; int m2c; bool hover; char p31[3]; int dx, dz; char p3c[4];
+  char pad_u1[0x18]; View4b_004BA320 *view; int p20[3]; int m2c; bool hover; char pad_0x31[3]; int dx, dz; char pad_0x3c[4];
   cRZTimer_004BA320 timer; unsigned cursor; Hl_004BA320 *hl;
   bool PickPylonOccupant_004BA320(int, int, Pylon_004BA320 **);
   void SetHoverPylon_004BA320(Pylon_004BA320 *);

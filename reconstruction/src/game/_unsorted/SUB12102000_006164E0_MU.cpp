@@ -6,7 +6,7 @@ template <class T> struct Vec_006164E0 {
 };
 struct E24_006164E0 { int a[6]; };
 struct X615_006164E0 { int x0; Vec_006164E0<int> v; void Clear(); ~X615_006164E0() { Clear(); } };
-struct O6164_006164E0 { char pad[0x20]; Vec_006164E0<E24_006164E0> a; Vec_006164E0<short> b; X615_006164E0 c; ~O6164_006164E0(); };
+struct O6164_006164E0 { char pad_0xad[0x20]; Vec_006164E0<E24_006164E0> a; Vec_006164E0<short> b; X615_006164E0 c; ~O6164_006164E0(); };
 #pragma code_seg(".text$006164E0")
 O6164_006164E0::~O6164_006164E0() {}
 #pragma code_seg()

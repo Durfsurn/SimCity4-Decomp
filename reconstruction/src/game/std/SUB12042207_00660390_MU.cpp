@@ -4,7 +4,7 @@ struct Info__00660390 { float f0, f4; int p[4]; unsigned f18; };
 enum VertexId__00660390 { kVertexIdMax = 0x7fffffff };
 typedef std::set<VertexId__00660390> ISet_00660390;
 struct Dep__00660390 {
-    char p0[0x10]; unsigned f10; char p14[0x14]; std::hash_map<unsigned, Info__00660390> infos;
+    char pad_u1[0x10]; unsigned f10; char pad_0x14[0x14]; std::hash_map<unsigned, Info__00660390> infos;
     bool Check0_00660390(unsigned v, float f, unsigned fl, ISet_00660390* o);
     bool Mark(unsigned v, float f);
     bool Check1_00660390(unsigned v, Info__00660390* i, unsigned fl, ISet_00660390* o);

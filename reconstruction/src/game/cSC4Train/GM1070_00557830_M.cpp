@@ -13,9 +13,9 @@ extern float DAT_00b21cfc;
 extern float DAT_00b21cf8;
 struct C55 {
     V16 V4 V4 V4 V2 V1 virtual bool S31(int f);
-    char pad[0x58];
+    char pad_0xad[0x58];
     float m5c;
-    char pad2[0x18c];
+    char pad_0xad2[0x18c];
     int m1ec;
     float FUN_00505ab0();
     float FUN_00557830();

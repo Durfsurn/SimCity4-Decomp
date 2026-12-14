@@ -132,7 +132,7 @@ struct cHolderD5_0092AF7C
 	virtual cTextObjD5_0092AF7C *GetObject_0092AF7C(int id);   // 6
 	virtual void h7_0092AF7C(); virtual void h8_0092AF7C(); virtual void h9_0092AF7C(); virtual void h10_0092AF7C();
 	virtual bool MatchKey_0092AF7C(uint32_t key, const char *needle, bool caseSens);   // 11
-	char pad[4];
+	char pad_0xad[4];
 	char *map;   // +8 (tree header)
 	bool MatchText_0092AF7C(int id, const char *needle, bool caseSens);
 };

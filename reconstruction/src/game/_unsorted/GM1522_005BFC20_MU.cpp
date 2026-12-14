@@ -1,8 +1,8 @@
 //@@block 005BFC20
 struct Obj5BFC20_005BFC20 { virtual void v0_005BFC20(); virtual void v1_005BFC20(); virtual void v2_005BFC20(); virtual void v3(); virtual void v4(); virtual void v5_005BFC20(); virtual bool Do(int a, int b, int c); };
-struct Ent5BFC20_005BFC20 { char pad[0x38]; Obj5BFC20_005BFC20 *obj; char pad2[0x44 - 0x3c]; };
+struct Ent5BFC20_005BFC20 { char pad_0xad[0x38]; Obj5BFC20_005BFC20 *obj; char pad_0x3c[0x44 - 0x3c]; };
 struct Sys5BFC20_005BFC20 {
-    char pad[0x28]; unsigned flags; char pad2[0x114 - 0x2c];
+    char pad_0xad[0x28]; unsigned flags; char pad_0x2c[0x114 - 0x2c];
     bool Busy_005BFC20() const { return ((flags >> 4) & 1) != 0; }
     Ent5BFC20_005BFC20 *beg; Ent5BFC20_005BFC20 *end;
     bool F_005bfc20(int a, int b, int c);

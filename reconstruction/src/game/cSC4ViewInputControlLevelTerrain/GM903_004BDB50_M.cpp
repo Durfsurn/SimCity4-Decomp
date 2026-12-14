@@ -58,11 +58,11 @@ struct G173_I_004BDB50 {
     virtual void Put(G173_R_004BDB50 *r, float f, int x, int y);
 };
 struct G173_004BDB50 {
-    char pad0[0x28];
+    char pad_0xad0[0x28];
     G173_I_004BDB50 *i;
-    char pad1[0x34 - 0x2c];
+    char pad_0x2c[0x34 - 0x2c];
     int f34, f38;
-    char pad2[0x44 - 0x3c];
+    char pad_0x3c[0x44 - 0x3c];
     G173_R_004BDB50 r;
     void Do();
     static __forceinline void Clip(G173_R_004BDB50 *q, const G173_R_004BDB50 *p, int w, int h) {

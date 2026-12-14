@@ -1,7 +1,7 @@
 struct G219BV_007E4490 { char *base; int a; int b; };
 struct G219BL_007E4490 { int *p; int a; int b; };
 struct G219BE_007E4490 { char b[0x1c]; };
-struct G219BS_007E4490 { char pad0[0xa8]; char *arr; char pad1[0xb4 - 0xac]; int a; int b; int q; };
+struct G219BS_007E4490 { char pad_0xad0[0xa8]; char *arr; char pad_0xac[0xb4 - 0xac]; int a; int b; int q; };
 extern char DAT_00a9fcd8[];
 extern char DAT_00b024f4[];
 void __cdecl G219Ba_0067A660(G219BL_007E4490 *out, G219BV_007E4490 *v, int n);

@@ -5,7 +5,7 @@ struct Q94_004DED20 { virtual void v0_004DED20(); virtual void v1_004DED20(); vi
 struct Svc94_004DED20 { virtual void v0_004DED20(); virtual void v1_004DED20(); virtual void v2_004DED20(); virtual void v3(); virtual void v4();
     virtual void get(unsigned a, unsigned b, Q94_004DED20 **out); };
 struct Vec94_004DED20 { void push(Str94_004DED20 *s); };
-struct T94_004DED20 { char pad[0x14]; unsigned char done; char pad2[0x33]; Vec94_004DED20 v48; int e4c, e50; char pad3[0x8]; Vec94_004DED20 v5c; int e60, e64;
+struct T94_004DED20 { char pad_0xad[0x14]; unsigned char done; char pad_0xad2[0x33]; Vec94_004DED20 v48; int e4c, e50; char pad_0xad3[0x8]; Vec94_004DED20 v5c; int e60, e64;
     void h4de460(Q94_004DED20 **q); };
 struct QP94_004DED20 { Q94_004DED20 *p; void h4de460(); };
 Svc94_004DED20 *FUN_008793ec_004DED20();

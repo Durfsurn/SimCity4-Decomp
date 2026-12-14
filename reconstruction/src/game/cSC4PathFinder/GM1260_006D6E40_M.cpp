@@ -240,7 +240,7 @@ extern undefined PTR_PTR_00ab1e7c;
 
 
 struct R16_006D6E40 { int a, b, c, d; };
-struct PF_006D6E40 { char pad[0x28]; R16_006D6E40 r; void SetEndRect(R16_006D6E40 v); };
+struct PF_006D6E40 { char pad_0xad[0x28]; R16_006D6E40 r; void SetEndRect(R16_006D6E40 v); };
 #pragma code_seg(".text$006D6E40")
 void PF_006D6E40::SetEndRect(R16_006D6E40 v) { r = v; }
 

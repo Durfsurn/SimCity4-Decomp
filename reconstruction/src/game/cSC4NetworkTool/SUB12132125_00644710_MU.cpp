@@ -7,18 +7,18 @@ struct Sat_00644710 {
     void FUN_00660010(int, int, int, int);
 };
 struct Tun_00644710 { char p[0x100]; float s100; float s104; };
-struct Cell_00644710 { char p[0x56]; int a58[4]; char p2[0xa8 - 0x68]; int a8[4]; };
+struct Cell_00644710 { char p[0x56]; int a58[4]; char pad_0x68[0xa8 - 0x68]; int a8[4]; };
 struct Off_00644710 { int x; int y; };
-struct BVec_00644710 { unsigned char* b; unsigned char* e; char pad[4]; unsigned size() const { return e - b; } unsigned char operator[](unsigned i) const { return b[i]; } };
+struct BVec_00644710 { unsigned char* b; unsigned char* e; char pad_0xad[4]; unsigned size() const { return e - b; } unsigned char operator[](unsigned i) const { return b[i]; } };
 struct HVal_00644710 {
-    char p0[0x4c]; Off_00644710* b4c; Off_00644710* b50; char p54[0x9c - 0x54];
+    char pad_u1[0x4c]; Off_00644710* b4c; Off_00644710* b50; char pad_0x54[0x9c - 0x54];
     BVec_00644710 d; int a8; int ac; int b0;
     __forceinline unsigned At(int x, int y) { unsigned i = (b0 + y) * a8 + x + ac; if (i >= d.size()) return 0; return d[i]; }
 };
 extern std::hash_map<unsigned, HVal_00644710> DAT_00b452b0_00644710;
 struct Item_00644710 { unsigned key; int x; int y; char p[0x1c]; };
 struct NTool_00644710 {
-    char p0[0xcc]; Item_00644710* mcc; Item_00644710* md0; char pd4[0x358 - 0xd4]; Tun_00644710* m358;
+    char pad_u2[0xcc]; Item_00644710* mcc; Item_00644710* md0; char pad_0xd4[0x358 - 0xd4]; Tun_00644710* m358;
     Cell_00644710* FUN_00633220_00644710(int);
     void FUN_00644710(Sat_00644710* sat);
 };

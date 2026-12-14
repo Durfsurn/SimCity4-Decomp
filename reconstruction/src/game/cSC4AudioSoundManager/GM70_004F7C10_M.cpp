@@ -1,4 +1,4 @@
-struct E70_004F7C10 { E70_004F7C10 *next; char pad[0x5c]; };
+struct E70_004F7C10 { E70_004F7C10 *next; char pad_0xad[0x5c]; };
 struct P70_004F7C10 { int a; int b; E70_004F7C10 *head; int cnt; E70_004F7C10 e[0x55]; };
 P70_004F7C10 *__cdecl Get70_0090D8E0(int n);
 #pragma code_seg(".text$004F7C10")

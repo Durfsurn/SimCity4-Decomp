@@ -17,13 +17,13 @@ struct H4_004BF9E0 {
     void Clear();
     ~H4_004BF9E0() { Clear(); if (b) FUN_0090cf63_004BF9E0(b); }
 };
-struct P0_4_004BF9E0 { virtual void a0_004BF9E0(); char pad[0x24]; };
-struct P1_4_004BF9E0 { virtual void a1_004BF9E0(); char pad[0x28]; };
+struct P0_4_004BF9E0 { virtual void a0_004BF9E0(); char pad_0xad[0x24]; };
+struct P1_4_004BF9E0 { virtual void a1_004BF9E0(); char pad_0xad[0x28]; };
 struct B4_004BF9E0 : P0_4_004BF9E0, P1_4_004BF9E0 { ~B4_004BF9E0(); };
 struct C4_004BF9E0 : B4_004BF9E0 {
     H4_004BF9E0 h54;
     std::vector<int> v6c;
-    char p78[0x20];
+    char pad_0x78[0x20];
     cRZString s98;
     G4_004BF9E0 gac;
     cRZString sb0;
@@ -31,7 +31,7 @@ struct C4_004BF9E0 : B4_004BF9E0 {
     RP4_004BF9E0 rd8, rdc, re0, re4;
     M4_004BF9E0 me8, mf4;
     TP4_004BF9E0 t100;
-    char p104[0x40];
+    char pad_0x104[0x40];
     std::vector<int> v144;
     virtual void a0_004BF9E0();
     virtual void a1_004BF9E0();

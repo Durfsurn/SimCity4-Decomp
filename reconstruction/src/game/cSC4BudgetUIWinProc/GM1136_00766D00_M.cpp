@@ -34,7 +34,7 @@ struct cSC4BudgetUIWinProc_00ab4a40_VT {        // vtable 00ab4a40, 10 slots (Op
 #define V64 V16 V16 V16 V16
 struct cIBud { V16 V1 V1 virtual int GetTaxRate(int i); };
 struct cSC4BudgetUIWinProc {
-    char pad[0x14]; cIBud *f14; char pad18[0x198 - 0x18]; int f198;
+    char pad_0xad[0x14]; cIBud *f14; char pad_0x18[0x198 - 0x18]; int f198;
     void SetAmt_00765800(int id, int v, int f);
     void SetTaxes();
 };

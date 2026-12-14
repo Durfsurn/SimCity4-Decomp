@@ -28,7 +28,7 @@ struct It_3CE0_004B3CE0
     }
 };
 struct H_3CE0_004B3CE0 { void Begin_004B0390(It_3CE0_004B3CE0 *); void Fin_004B32E0(); };
-struct S_3CE0_004B3CE0 { char pad[0x40]; H_3CE0_004B3CE0 h; void F(); };
+struct S_3CE0_004B3CE0 { char pad_0xad[0x40]; H_3CE0_004B3CE0 h; void F(); };
 #pragma code_seg(".text$004B3CE0")
 void S_3CE0_004B3CE0::F()
 {

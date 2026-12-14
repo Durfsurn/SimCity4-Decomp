@@ -1,6 +1,6 @@
 struct Sub { void F005ee9c0(); };
 struct cSC4PropOccupantVisualEffect {
-	char pad[0x63];
+	char pad_0xad[0x63];
 	unsigned char state;
 	void SetState(unsigned int s);
 };

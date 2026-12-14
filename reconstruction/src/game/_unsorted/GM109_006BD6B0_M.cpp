@@ -17,7 +17,7 @@ struct G109M_006BD6B0 {
 };
 void *G109New_006BD6B0(unsigned n);
 struct G109C_006BD6B0 {
-    char p0[0x14]; G109M_006BD6B0 *mgr;
+    char pad_u1[0x14]; G109M_006BD6B0 *mgr;
     void F();
 };
 #pragma code_seg(".text$006BD6B0")

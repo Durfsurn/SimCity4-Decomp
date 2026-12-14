@@ -1,4 +1,4 @@
-struct Bld69_006E9900 { char pad[0x14]; float eff; };
+struct Bld69_006E9900 { char pad_0xad[0x14]; float eff; };
 struct Node69_006E9900 { Node69_006E9900 *next, *prev; Bld69_006E9900 *b; };
 struct List69_006E9900 {
     Node69_006E9900 *head;
@@ -7,7 +7,7 @@ struct List69_006E9900 {
 };
 extern float g_def_00b0d418_006E9900;
 struct Dev69_006E9900 {
-    char pad[0x44]; List69_006E9900 l;
+    char pad_0xad[0x44]; List69_006E9900 l;
     void GetAvgEfficiency(float &out);
 };
 struct FW_006E9900 { float v; };

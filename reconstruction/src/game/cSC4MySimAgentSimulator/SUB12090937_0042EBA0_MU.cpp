@@ -3,7 +3,7 @@ struct G171_Y_0042EBA0_0042EBA0 { virtual void a0_0042EBA0(); virtual void a1_00
 struct G171_X_0042EBA0_0042EBA0 { virtual void b0_0042EBA0(); virtual void b1_0042EBA0(); virtual void b2_0042EBA0(); virtual void b3_0042EBA0(); virtual void b4_0042EBA0(); virtual void b5_0042EBA0(); virtual G171_Y_0042EBA0_0042EBA0 *Get(int k); virtual void c7_0042EBA0(); virtual void c8_0042EBA0(); virtual void c9_0042EBA0(); virtual void c10_0042EBA0(); virtual void c11_0042EBA0(); virtual void c12_0042EBA0(); virtual int K34(); };
 struct G171_L_0042EBA0_0042EBA0
 {
-    char pad[0x14];
+    char pad_0xad[0x14];
     struct Vec_0042EBA0
     {
         void **b, **e;

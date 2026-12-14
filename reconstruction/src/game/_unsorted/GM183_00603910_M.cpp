@@ -4,10 +4,10 @@ struct G183_N_00603910 {
 };
 struct G183_R_00603910 { virtual void v0(); virtual void v1(); virtual void Release(); };
 struct G183_E_00603910 { int a, b, c; };
-struct G183_G_00603910 { char pad[0x4f0]; G183_E_00603910 e[200]; };
+struct G183_G_00603910 { char pad_0xad[0x4f0]; G183_E_00603910 e[200]; };
 extern G183_G_00603910 *DAT_00b43cd8;
 struct G183_M_00603910 {
-    char pad0[8];
+    char pad_0xad0[8];
     bool flag;
     G183_R_00603910 *obj;
     G183_N_00603910 *head;

@@ -1,6 +1,6 @@
 struct G115Z_007CE0E0 {
-	char p0[0xf0]; float zoom;
-	char p1[0x108 - 0xf4]; int level;
+	char pad_u1[0xf0]; float zoom;
+	char pad_0xf4[0x108 - 0xf4]; int level;
 	bool ZoomOut();
 	bool SetZoom_007CDC50(float f);
 };

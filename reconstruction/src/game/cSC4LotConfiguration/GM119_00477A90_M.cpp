@@ -1,5 +1,5 @@
 struct G119_L_00477A90 {
-    char pad[0x24]; int *b; int *e;
+    char pad_0xad[0x24]; int *b; int *e;
     bool Has(int v);
 };
 #pragma code_seg(".text$00477A90")

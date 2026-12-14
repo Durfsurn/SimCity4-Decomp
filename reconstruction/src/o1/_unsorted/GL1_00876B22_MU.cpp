@@ -9,7 +9,6 @@ template <int N> struct SlotIdx_00876B22 {};
 template <int N> struct Fill : Fill<N - 1> { virtual void f(SlotIdx_00876B22<N>) = 0; };
 template <> struct Fill<0> {};
 #define IFACE_00876B22(name, slot, ret, args) struct name : Fill<slot> { virtual ret m args = 0; }
-#define FLD_00876B22(T, off) (*(T *)((char *)this + (off)))
 IFACE_00876B22(S23b, 23, bool, ());
 IFACE_00876B22(S7v, 7, bool, ());
 IFACE_00876B22(S42v, 42, void, ());
@@ -101,7 +100,7 @@ struct sBufState_00876B22
 };
 
 struct SV3b_00876B22
-{
+{ char pad_0x0[0x49]; bool f_0x49; char pad_0x4a[0x2]; bool f_0x4c; char pad_0x4d[0x2b]; void * f_0x78; char pad_0x7c[0x4]; void * f_0x80; 
 	void UpdateState_00876B22();   // 0x008760C3
 	bool M6603_00876B22(void *src);
 	bool M66D8_00876B22(sDSDesc_00876B22 *d);
@@ -117,19 +116,19 @@ struct SV3b_00876B22
 bool SV3b_00876B22::M6B22()
 {
     bool a = ((S7v *)this)->m();
-    if (FLD_00876B22(bool, 0x49))
+    if (f_0x49)
     {
         return ((S47b *)this)->m();
     }
-    for (int i = 0; (&FLD_00876B22(void *, 0x80))[i] && i < 8; i++)
-        ((DSStop *)(&FLD_00876B22(void *, 0x80))[i])->m();
-    FLD_00876B22(bool, 0x4C) = false;
+    for (int i = 0; (&f_0x80)[i] && i < 8; i++)
+        ((DSStop *)(&f_0x80)[i])->m();
+    f_0x4c = false;
     UpdateState_00876B22();
     if (a)
     {
-        if (FLD_00876B22(void *, 0x78))
+        if (f_0x78)
         {
-            ((S3cb *)FLD_00876B22(void *, 0x78))->m(this);
+            ((S3cb *)f_0x78)->m(this);
         }
     }
     return true;

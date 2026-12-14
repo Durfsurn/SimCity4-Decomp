@@ -10,7 +10,7 @@ struct IS_005BD260 {
 void Read5DA4F0_005BD260(IS_005BD260 *s, void *p); // 0x5DA4F0
 
 struct Obj5BD_005BD260 {
-    char pad[0xc];
+    char pad_0xad[0xc];
     unsigned long f0c;
     unsigned long f10, f14, f18;
     float f1c, f20;

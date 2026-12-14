@@ -19,7 +19,7 @@ struct G1305D_4F0DE0 {
 };
 struct G1305LN_4F0DE0 { G1305LN_4F0DE0 *next, *prev; G1305D_4F0DE0 *d; };
 struct G1305G_4F0DE0 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     G1305LN_4F0DE0 *h;
     int cnt;
     void Purge(char keep);

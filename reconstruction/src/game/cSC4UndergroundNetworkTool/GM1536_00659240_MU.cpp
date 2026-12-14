@@ -16,7 +16,7 @@ __forceinline bool IsDiag65_00659240(unsigned e)
   return e == 0x20002 || e == 0x2000200 || e == 0x301 || e == 0x30100 || e == 0x3010000 || e == 0x1000003;
 }
 struct cSC4UndergroundNetworkTool_00659240 {
-  char p0[0x98]; std::vector<Visit65_00659240> visited; char pa4[0x35c - 0xa4]; int net;
+  char pad_u1[0x98]; std::vector<Visit65_00659240> visited; char pad_0xa4[0x35c - 0xa4]; int net;
   Cell65_00659240 *GetCellInfo_00659240(int);
   void PropagateFromCell(Cell65_00659240 *cell, int depth);
 };

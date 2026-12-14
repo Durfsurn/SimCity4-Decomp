@@ -1,4 +1,4 @@
-struct G67E_0086B200 { int h; char pad[0x7c]; };
+struct G67E_0086B200 { int h; char pad_0xad[0x7c]; };
 extern short DAT_00b50a80;
 extern G67E_0086B200 *DAT_00b50ae4;
 void __cdecl G67Sub_00864D10();

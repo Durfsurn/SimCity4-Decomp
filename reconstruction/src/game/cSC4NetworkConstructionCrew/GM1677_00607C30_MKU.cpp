@@ -48,14 +48,14 @@ struct INetOcc_00607C30 { V16 V16 V16 virtual IObj18_00607C30* fc0(); };
 __forceinline int GP607_00607C30(IObj18_00607C30* o, unsigned long id, int def) { cISCPropertyHolder_00607C30* ph = o->GetPropertyHolder(); if (ph) GetPropertyValue_00607C30(ph, id, def); return def; }
 struct cRZTimer__00607C30 { char d[0x1c]; unsigned GetElapsedTime(); };
 struct Crew_00607C30 {
-    unsigned dur; int f4; INetOcc_00607C30* occ; char p0c[0x14];
+    unsigned dur; int f4; INetOcc_00607C30* occ; char pad_0xc[0x14];
     cRZTimer__00607C30 timer;
-    char a3c[8]; int f44; char p48[0xc]; bool f54; char p55[3]; INetOcc_00607C30* f58;
-    char a5c[8]; int f64; char p68[0xc]; bool f74; char p75[0xb];
+    char a3c[8]; int f44; char pad_0x48[0xc]; bool f54; char pad_0x55[3]; INetOcc_00607C30* f58;
+    char a5c[8]; int f64; char pad_0x68[0xc]; bool f74; char pad_0x75[0xb];
 };
 struct cSC4NetworkConstructionCrew_00607C30 {
     V4 V1 virtual void Finish();
-    char p4[0x44];
+    char pad_u1[0x44];
     Crew_00607C30* begin;
     Crew_00607C30* end;
     void AnimateVehicle_00607C30(int, void*, Crew_00607C30*);

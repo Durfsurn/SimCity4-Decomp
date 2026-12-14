@@ -160,7 +160,6 @@ struct cSC4WinAnimationRecorder_VT {        // vtable 00ab6010, 151 slots (OpenS
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
-#define F(T,o) (*(T*)((char*)this+(o)))
 extern void* DAT_00a80810;
 void* __cdecl FUN_0090cf54(unsigned);
 void __cdecl FUN_0090cf63(void*);
@@ -201,7 +200,7 @@ struct Factory { V4 V1 virtual void Q(unsigned,unsigned,Tick**); };
 Factory* __cdecl FUN_008793ec();
 struct TickPtr { void FUN_005f8f20(); };
 struct SV { void* start; void* finish; void FUN_004863f0(void*,void*); };
-struct Rec {
+struct Rec { char pad_0x0[0x4]; App* f_0x4; char pad_0x8[0xd0]; Win* f_0xd8; char pad_0xdc[0x4]; Win* f_0xe0; char pad_0xe4[0x14]; Win* f_0xf8; char pad_0xfc[0x14]; Win* f_0x110; char pad_0x114[0x14]; Holder* f_0x128; char pad_0x12c[0x4]; Holder* f_0x130; char pad_0x134[0x18]; int f_0x14c; char pad_0x150[0x20]; int f_0x170; char pad_0x174[0x8]; char* f_0x17c; char* f_0x180; char pad_0x184[0x38]; char f_0x1bc; char pad_0x1bd[0x3]; int f_0x1c0; int f_0x1c4; int f_0x1c8; float f_0x1cc; int f_0x1d0; char pad_0x1d4[0x34]; int f_0x208; int f_0x20c; int f_0x210; 
     char Start();
     void FUN_00796210(void*); void FUN_00794700(void*);
     char FUN_00794ed0(); void FUN_00795020();
@@ -221,8 +220,8 @@ char Rec::Start()
 
     if (((Timer*)((char*)this + 0x1f0))->FUN_0088fefb())
         goto out;
-    if (F(int,0x14c) != 0) {
-    if (F(char*,0x17c) != F(char*,0x180)) {
+    if (f_0x14c != 0) {
+    if (f_0x17c != f_0x180) {
         d = (char*)this + 0x178;
         if (!FUN_0091b6ca(d)) {
             FUN_0091b738(d);
@@ -232,49 +231,49 @@ char Rec::Start()
     }
     s.init();
     name = (char*)this + 0x18c;
-    F(Win*,0xe0)->GetText(name);
+    f_0xe0->GetText(name);
     FUN_00796210(name);
-    F(int,0x1c0)++;
-    F(int,0x1c4) = 0;
-    F(Win*,0xf8)->GetText(&s);
-    F(int,0x1c8) = (int)FUN_00910991(s.start);
-    F(Win*,0x110)->GetText(&s);
+    f_0x1c0++;
+    f_0x1c4 = 0;
+    f_0xf8->GetText(&s);
+    f_0x1c8 = (int)FUN_00910991(s.start);
+    f_0x110->GetText(&s);
     f = FUN_00910991(s.start);
-    F(float,0x1cc) = f;
-    F(int,0x1d0) = (int)(f * (1000.0f / F(int,0x1c8)));
+    f_0x1cc = f;
+    f_0x1d0 = (int)(f * (1000.0f / f_0x1c8));
     sv = (SV*)((char*)this + 0x164);
     sv->FUN_004863f0(sv->start, sv->finish);
-    if (F(char,0x1bc) == 0 && F(int,0x1d0) > F(int,0x170))
-        F(int,0x1d0) = F(int,0x170);
-    F(int,0x208) = F(int,0x1d0);
+    if (f_0x1bc == 0 && f_0x1d0 > f_0x170)
+        f_0x1d0 = f_0x170;
+    f_0x208 = f_0x1d0;
     FUN_00794700((char*)this + 0x1d4);
     if (FUN_00794ed0()) {
     ((Timer*)((char*)this + 0x1f0))->FUN_0089058f();
-    w = F(Holder*,0x128)->Get();
+    w = f_0x128->Get();
     w->SetCaption(t.FUN_00408480("Stop"));
     t.kill();
-    F(Holder*,0x130)->Get()->SetFlag(2, 1);
-    F(App*,4)->Notify(this, 0x8802d2ff, 0, 0, 0);
+    f_0x130->Get()->SetFlag(2, 1);
+    f_0x4->Notify(this, 0x8802d2ff, 0, 0, 0);
     FUN_00795020();
-    F(Win*,0xd8)->FUN_00794260(0, 1);
-    F(Win*,0xd8)->SetFlag(0x200000, 1);
+    f_0xd8->FUN_00794260(0, 1);
+    f_0xd8->SetFlag(0x200000, 1);
     tick = 0;
     fac = FUN_008793ec();
     if (fac != 0)
         fac->Q(0x86ad10ec, 0x86ad10ed, &tick);
-    if (F(char,0x1bc) != 0 && tick != 0) {
+    if (f_0x1bc != 0 && tick != 0) {
         tick->A(1);
-        tick->B(F(int,0x1c8) * 1000);
-        F(int,0x20c) = 4;
+        tick->B(f_0x1c8 * 1000);
+        f_0x20c = 4;
     }
-    F(int,0x210) = 0;
+    f_0x210 = 0;
     ((TickPtr*)&tick)->FUN_005f8f20();
     s.kill();
     return 1;
     }
     s.vt = &DAT_00a80810;
     } else {
-    F(App*,4)->Msg(t.FUN_00408480("Screencapture cIGZGDriver extension not present."),
+    f_0x4->Msg(t.FUN_00408480("Screencapture cIGZGDriver extension not present."),
                    s.FUN_00408480("Animation Recorder"), 0, 1, 0);
     t.kill();
     s.vt = &DAT_00a80810;

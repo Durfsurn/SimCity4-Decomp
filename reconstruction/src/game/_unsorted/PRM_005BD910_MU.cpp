@@ -1,6 +1,6 @@
 //@@block 005BD910
-struct E { virtual void d0_005BD910(); virtual void d1_005BD910(); virtual void d2_005BD910(); virtual void d3_005BD910(); virtual void M(int a); virtual bool Q(); };
-struct D { virtual void d0_005BD910(); virtual void d1_005BD910(); virtual void Del(); virtual void d3_005BD910(); virtual void M(int a); };
+struct E { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void M(int a); virtual bool Q(); };
+struct D { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Del(); virtual void vfn_0xc(); virtual void M(int a); };
 struct VV_005BD910 { E** b; E** e; char Erase(E** f, E** l); };
 void __fastcall FUN_00527180_005BD910(VV_005BD910* c, int d, E** f, E** l);
 struct O { char p[0x10]; char m10; char q[0x87]; D* m98; VV_005BD910 v; void F(int a); };

@@ -22,7 +22,7 @@ struct DApp_00734E10 {
 };
 struct DWm_00734E10 { V4 V1 V1 virtual void Pop(DWin_00734E10 *); V1 V1 V1 virtual void Push(DWin_00734E10 *, int); };
 struct DG94_00734E10 { V16 V1 virtual void Refresh(); };
-struct DGs_00734E10 { char pad[0x4ec]; char b; };
+struct DGs_00734E10 { char pad_0xad[0x4ec]; char b; };
 extern void *DAT_00b43cc0_00734E10;
 extern DWm_00734E10 *DAT_00b43ce0_00734E10;
 extern DGs_00734E10 *DAT_00b43cd8_00734E10;

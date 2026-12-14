@@ -32,14 +32,14 @@ struct Reg { V4 V1 V1 V1 virtual void Add(void (*f)(), int id, int on); };
 struct Ar { V64 V16 V16 V4 V4 V4 virtual int Col(int a, int b, int c); };
 struct Pic { V1 virtual void AddRef(); virtual void Release(); V16 V4 virtual void SetCol(int c); };
 struct SLBuf {
-    int x0; Pic *pic; char pad[0x28];
+    int x0; Pic *pic; char pad_0xad[0x28];
     SLBuf(Key *k, int a, int b);
     ~SLBuf();
 };
 struct StrV { V4 V4 V4 V1 virtual void Assign(Str *s); int d[4]; };
 struct Item {
     V1 virtual void AddRef(); V4 V4 virtual void SetOn(int x);
-    StrV s1; StrV s2; int x2c; Pic *x30; int x34; int x38; char pad[8];
+    StrV s1; StrV s2; int x2c; Pic *x30; int x34; int x38; char pad_0xad[8];
     Item();
 };
 void cb_78eac0();

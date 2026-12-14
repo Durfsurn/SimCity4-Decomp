@@ -53,7 +53,7 @@ struct G177_I_00794700 {
     virtual G177_R_00794700 *GetRect();
 };
 struct G177_W_00794700 {
-    char pad[0xd8];
+    char pad_0xad[0xd8];
     G177_I_00794700 *f;
     void GetCapture(G177_R_00794700 &out);
 };

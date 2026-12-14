@@ -493,7 +493,7 @@ struct K734_Ref3 {
     V0* p;
     K734_Ref3& operator=(V0* n) { V0* o = p; if (n != o) { if (n) n->s1(); p = n; if (o) o->s2(); } return *this; }
 };
-struct K734_T { void* vt; K734_Sub f4; int f8; int fc; char f10; char p11[7]; void* f18; void* f1c; void* f20; void* f24; int f28; int f2c; void* f30; void* f34; int f38; void* f3c; void* f40; char pad[0x50 - 0x44]; K734_Ref3 f50; K734_Vec v54; char pad2[0x74 - 0x60]; void* f74; char pad3[0xd4 - 0x78]; int fd4; void InitBR(); char Init(); };
+struct K734_T { void* vt; K734_Sub f4; int f8; int fc; char f10; char pad_0x11[7]; void* f18; void* f1c; void* f20; void* f24; int f28; int f2c; void* f30; void* f34; int f38; void* f3c; void* f40; char pad_0x44[0x50 - 0x44]; K734_Ref3 f50; K734_Vec v54; char pad_0x60[0x74 - 0x60]; void* f74; char pad_0x78[0xd4 - 0x78]; int fd4; void InitBR(); char Init(); };
 #pragma code_seg(".text$00734030")
 char K734_T::Init()
 {

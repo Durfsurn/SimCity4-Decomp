@@ -4,10 +4,10 @@ extern "C" int abs(int);
 struct G189S_0064F230_0064F230 { int first, last, x; };
 struct G189Pt_0064F230_0064F230 { int x, y; };
 struct G189T_0064F230_0064F230 {
-    char pad0[0x54]; G189S_0064F230_0064F230 *steps;
-    char pad1[0x60 - 0x58]; G189Pt_0064F230_0064F230 *pts;
-    char pad2[0x74 - 0x64]; int limit;
-    char pad3[0x118 - 0x78]; G189Pt_0064F230_0064F230 *pts2;
+    char pad_0xad0[0x54]; G189S_0064F230_0064F230 *steps;
+    char pad_0x58[0x60 - 0x58]; G189Pt_0064F230_0064F230 *pts;
+    char pad_0x64[0x74 - 0x64]; int limit;
+    char pad_0x78[0x118 - 0x78]; G189Pt_0064F230_0064F230 *pts2;
     int GetPrimaryCell(int a, int b);
 };
 #pragma code_seg(".text$0064F230")

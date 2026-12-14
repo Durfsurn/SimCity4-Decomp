@@ -1,6 +1,6 @@
 #include <vector>
 //@@block 00587BA0
-struct O587BA0 { virtual void v0(); virtual void Release(); virtual void AddRef(); };
+struct O587BA0 { virtual void vfn_0x0(); virtual void Release(); virtual void AddRef(); };
 struct R587BA0 {
     O587BA0* p;
     R587BA0(const R587BA0& o) : p(o.p) { if (p) p->AddRef(); }

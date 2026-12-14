@@ -6,9 +6,9 @@
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
 struct Obj_9910 { V4 V4 virtual void Get(unsigned *, unsigned *); };
-struct E_9910 { Obj_9910 *o; char p4[5]; char flag; char pad[0x2c - 10]; };
+struct E_9910 { Obj_9910 *o; char pad_u1[5]; char flag; char pad_0xa[0x2c - 10]; };
 struct S_9910 {
-    char pad[0xac]; E_9910 *b, *e; char p2[0xc8 - 0xb4]; unsigned lo, hi;
+    char pad_0xad[0xac]; E_9910 *b, *e; char pad_0xb4[0xc8 - 0xb4]; unsigned lo, hi;
     void F(Obj_9910 *o, bool chk);
 };
 #pragma code_seg(".text$00649910")

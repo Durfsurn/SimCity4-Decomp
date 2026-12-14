@@ -172,11 +172,11 @@ extern char DAT_00a80810[];
 #pragma code_seg(".text$00688E90")
 struct S00688E90 {
     D32(a) D32(b) D4(c) virtual void v68(int, int);
-    char p0[0xd8];
+    char pad_u1[0xd8];
     Sub sub;
-    char p1[0x10];
+    char pad_u2[0x10];
     int f0;
-    char p2[8];
+    char pad_u3[8];
     int ffc;
     void FUN_00687960();
     char FUN_0099bc31();

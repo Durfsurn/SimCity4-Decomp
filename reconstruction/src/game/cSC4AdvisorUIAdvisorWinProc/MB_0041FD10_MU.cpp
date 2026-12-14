@@ -26,11 +26,11 @@ struct AdvOwner_0041FD10 {
     void FUN_0041d9b0(void* m);
 };
 struct AdvProc_0041FD10 {
-    char pad0[0xc];
+    char pad_0xad0[0xc];
     int mC;
     int pad10;
     Q_0041FD10* m14;
-    char pad18[0x34 - 0x18];
+    char pad_0x18[0x34 - 0x18];
     Ctrl_0041FD10* m34; Ctrl_0041FD10* m38; Ctrl_0041FD10* m3c; Ctrl_0041FD10* m40; Ctrl_0041FD10* m44; Ctrl_0041FD10* m48; Ctrl_0041FD10* m4c;
     __forceinline AdvOwner_0041FD10* owner_0041FD10() { return (AdvOwner_0041FD10*)((char*)this - 4); }
     char DoMessage(Msg_0041FD10* msg);

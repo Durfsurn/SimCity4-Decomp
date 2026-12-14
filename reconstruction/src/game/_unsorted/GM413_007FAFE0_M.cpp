@@ -1,9 +1,9 @@
 struct FS_007FAFE0 {
-    char pad[0x84];
+    char pad_0xad[0x84];
     unsigned char fl;
-    char pad2[0x94 - 0x85];
+    char pad_0x85[0x94 - 0x85];
     float v94;
-    char pad3[0x9e - 0x98];
+    char pad_0x98[0x9e - 0x98];
     unsigned char g9e;
     int F(char a, float f);
 };

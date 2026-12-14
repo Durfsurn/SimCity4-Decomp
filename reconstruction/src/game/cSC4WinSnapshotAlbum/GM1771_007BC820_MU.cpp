@@ -15,7 +15,7 @@ struct ES_7BC8_007BC820 { char* b; char* e; char* c; int pad; void assign(char*,
 struct EL_7BC8_007BC820 : EB_7BC8_007BC820, ES_7BC8_007BC820 {};
 struct N_7BC8_007BC820 { N_7BC8_007BC820* next; N_7BC8_007BC820* prev; W_prmw_007BC820<int> val; };
 struct A_7BC8_007BC820 {
-    char p0[0x24]; W_7BC8_007BC820* m24; char p28[0x54 - 0x28]; EL_7BC8_007BC820* vb; EL_7BC8_007BC820* ve; char p5c[0x64 - 0x5c];
+    char pad_u1[0x24]; W_7BC8_007BC820* m24; char pad_0x28[0x54 - 0x28]; EL_7BC8_007BC820* vb; EL_7BC8_007BC820* ve; char pad_0x5c[0x64 - 0x5c];
     ES_7BC8_007BC820 str; std::list<int> lst;
     char SaveDescriptionOfFile_007BC820(); char RefreshGraphicList_007BC820(int); void set_image_count_text_007BC820(int, unsigned);
     char SetCurrentFile_007BC820(void*, int); bool set_to_no_image_file_007BC820(int);

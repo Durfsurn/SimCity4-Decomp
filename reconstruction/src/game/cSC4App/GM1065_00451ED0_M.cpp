@@ -11,7 +11,7 @@ struct G_451 { V16 V16 V4 V4 V1 V1 V1 virtual void Slot43(); };
 extern G_451* DAT_00b43ca8;
 struct Msg_451 { V4 virtual unsigned GetType(); };
 struct Sub_451 {
-    char pad[0x40]; int m40; char pad2[0x374 - 0x44]; Tmr_451 tmr;
+    char pad_0xad[0x40]; int m40; char pad_0x44[0x374 - 0x44]; Tmr_451 tmr;
     bool DoMessage(Msg_451* m);
 };
 #pragma code_seg(".text$00451ED0")

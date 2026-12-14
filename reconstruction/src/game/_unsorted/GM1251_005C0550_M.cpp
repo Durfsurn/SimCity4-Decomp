@@ -10,12 +10,12 @@ struct I4_005C0550 { virtual void q4(); };
 struct C_005C0550 : I0_005C0550, I4_005C0550 {
     int f8;
     V_005C0550 vc;
-    char pad18[0x114 - 0x18];
+    char pad_0x18[0x114 - 0x18];
     L_005C0550 l114;
-    char pad120[0x12c - 0x120];
+    char pad_0x120[0x12c - 0x120];
     V_005C0550 v12c;
     V_005C0550 v138;
-    char pad144[0x148 - 0x144];
+    char pad_0x144[0x148 - 0x144];
     AR_005C0550 r;
     ~C_005C0550();
     virtual void q0();

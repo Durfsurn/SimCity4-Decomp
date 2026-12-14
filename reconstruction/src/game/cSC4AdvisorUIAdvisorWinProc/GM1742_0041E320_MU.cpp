@@ -23,7 +23,7 @@ char __cdecl k41e_align_0041E320(WSet41_0041E320 *, int);
 void __cdecl k41e_clear_0041E320(void *);
 extern IWin41_0041E320 *k41e_gdc8_0041E320;
 struct K41E_Key_0041E320 { unsigned a, b, c; };
-struct K41E_T_0041E320 { char pad[0x18]; IW41_0041E320 *f18; void Setup_0041E320(); void Init(); };
+struct K41E_T_0041E320 { char pad_0xad[0x18]; IW41_0041E320 *f18; void Setup_0041E320(); void Init(); };
 #pragma code_seg(".text$0041E320")
 void K41E_T_0041E320::Init()
 {

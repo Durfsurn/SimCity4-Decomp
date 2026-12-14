@@ -61,9 +61,9 @@ extern "C" char FUN_005ffcc0_006A8790(DemProp_006A8790*, unsigned, DemIntVec_006
 extern "C" char FUN_005fd4f0_006A8790(DemProp_006A8790*, unsigned, float*);
 extern "C" char FUN_005ff510_006A8790(DemProp_006A8790*, unsigned, DemIntVec_006A8790*);
 struct DemSim_006A8790 {
-    char pad0[0x68]; int m_68[12];
-    char pad1[0xb0 - 0x98]; DemCurve_006A8790* m_b0; DemCurve_006A8790* m_b4; int m_b8; int* m_bc;
-    char pad2[0xc8 - 0xc0]; float m_c8, m_cc, m_d0, m_d4, m_d8;
+    char pad_0xad0[0x68]; int m_68[12];
+    char pad_0x98[0xb0 - 0x98]; DemCurve_006A8790* m_b0; DemCurve_006A8790* m_b4; int m_b8; int* m_bc;
+    char pad_0xc0[0xc8 - 0xc0]; float m_c8, m_cc, m_d0, m_d4, m_d8;
     void AddToAgentEffectMap_006A8790(unsigned id, DemKey_006A8790* key);
     void ReadSimulatorTunableValues();
 };

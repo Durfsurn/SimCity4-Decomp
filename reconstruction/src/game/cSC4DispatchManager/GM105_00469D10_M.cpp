@@ -7,7 +7,7 @@ struct G105_L_00469D10 {
 struct G105_D_00469D10 {
 	virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6();
 	virtual void Revoke(int c);
-	char pad[0x20 - 4];
+	char pad_0x4[0x20 - 4];
 	G105_L_00469D10 lst;
 	bool RevokeAllDispatches(int unused);
 };

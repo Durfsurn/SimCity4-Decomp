@@ -167,7 +167,7 @@ struct Src682_006823D0 { V16_006823D0(a) V16_006823D0(b) V4_006823D0(c) V4_00682
 struct Txt682_006823D0 { V16_006823D0(a) V16_006823D0(b) V16_006823D0(c) V16_006823D0(d) V4_006823D0(e) V4_006823D0(f) V1_006823D0(g0) V1_006823D0(g1) virtual void SetText(RZStr682_006823D0 *s); };
 struct Win682_006823D0 { V1_006823D0(a0) V1_006823D0(a1) V1_006823D0(a2) virtual Txt682_006823D0 *Get(); };
 struct KeyView682_006823D0 {
-    char pad[0xf4]; unsigned unsigned id; RZStr682_006823D0 name; char pad2[0x6]; Src682_006823D0 *src; Win682_006823D0 *win;
+    char pad_0xad[0xf4]; unsigned unsigned id; RZStr682_006823D0 name; char pad_0xad2[0x6]; Src682_006823D0 *src; Win682_006823D0 *win;
     void SetFileName();
 };
 #pragma code_seg(".text$006823D0")

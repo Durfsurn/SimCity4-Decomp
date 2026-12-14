@@ -12,7 +12,7 @@ struct List474_00474350 {
 };
 struct Buf474_00474350 { virtual void v0_00474350(); void *p; ~Buf474_00474350() { if (p) RZFree_90CF63_00474350(p); } };
 struct C474350_00474350 {
-    List474_00474350 *list; IObj474_00474350 *obj; Buf474_00474350 buf; char pad[0x2c - 0x10]; bool active;
+    List474_00474350 *list; IObj474_00474350 *obj; Buf474_00474350 buf; char pad_0x10[0x2c - 0x10]; bool active;
     ~C474350_00474350();
 };
 #pragma code_seg(".text$00474350")

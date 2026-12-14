@@ -1,6 +1,6 @@
 //@@block 0057C1A0
 struct P412j_0057C1A0 { float x, y; };
-struct Msg412j_0057C1A0 { P412j_0057C1A0 p, p2; int z0; char f; float s1, s2; int three; char pad[0x34 - 0x24 - 0x0]; float hundred; };
+struct Msg412j_0057C1A0 { P412j_0057C1A0 p, p2; int z0; char f; float s1, s2; int three; char pad_0xad[0x34 - 0x24 - 0x0]; float hundred; };
 struct S412j_0057C1A0 { virtual void v0_0057C1A0(); virtual void v1_0057C1A0(); virtual void v2_0057C1A0(); virtual void v3(); virtual void v4(); virtual void v5_0057C1A0(); virtual float v6(); virtual void v7_0057C1A0(); virtual void v8_0057C1A0(); virtual void v9_0057C1A0(); };
 struct N412j_0057C1A0 {
     virtual void v0_0057C1A0(); virtual void v1_0057C1A0(); virtual void v2_0057C1A0(); virtual void v3(); virtual void v4(); virtual void v5_0057C1A0(); virtual float v6();

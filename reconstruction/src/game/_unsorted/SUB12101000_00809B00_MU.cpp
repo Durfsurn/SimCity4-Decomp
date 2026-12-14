@@ -2,7 +2,7 @@
 struct S { int a, b, c, d; };
 struct V_00809B00 { int a; S *s; };
 typedef std::hash_map<unsigned, V_00809B00> HM_00809B00;
-struct C { char pad[0x3c]; HM_00809B00 m; char pad2[0x70 - 0x3c - sizeof(HM_00809B00)]; int cur; void Set(int v); };
+struct C { char pad_0xad[0x3c]; HM_00809B00 m; char pad_0xad2[0x70 - 0x3c - sizeof(HM_00809B00)]; int cur; void Set(int v); };
 #pragma code_seg(".text$00809B00")
 void C::Set(int v)
 {

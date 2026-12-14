@@ -144,9 +144,9 @@ class cHtmlRow;
 class cHtmlParserView
 {
 public:
-	char pad0[0x28];
+	char pad_0xad0[0x28];
 	bool dirty;           // +0x28
-	char pad1[0xe8 - 0x29];
+	char pad_0x29[0xe8 - 0x29];
 	int state;            // +0xE8
 
 	void Step(int flag);                   // 0x00905CF0
@@ -248,7 +248,7 @@ struct cURL2
 	~cURL2();   // 0x008128A0
 	void Resolve(cRZString *rel, void *base);   // 0x00823A90
 	cRZString *Get();   // 0x008216C0
-	char pad[0xc0];
+	char pad_0xad[0xc0];
 };
 struct cObjV
 {
@@ -260,7 +260,7 @@ struct cObjV
 	virtual void v20(); virtual void v21(); virtual void v22(); virtual void v23();
 	virtual bool Check(cRZString *s);
 };
-struct cDocX { char pad[0x30]; int v30; int v34; };
+struct cDocX { char pad_0xad[0x30]; int v30; int v34; };
 struct cPtrVec { void PushBack(cHtmlItem04 *const &p); };   // 0x008FF785
 
 class cHtmlItem23 : public cHtmlContainer
@@ -294,13 +294,13 @@ class cHtmlItem02 : public cHtmlContainer
 {
 public:
 	cHtmlItem02();   // 0x008FED70
-	char pad[4];
+	char pad_0xad[4];
 };
 class cHtmlItem17 : public cHtmlContainer
 {
 public:
 	cHtmlItem17();   // 0x008FEDAC
-	char pad[4];
+	char pad_0xad[4];
 	cBrowserString *SetName(const cRZString &s);   // 0x00900519
 };
 

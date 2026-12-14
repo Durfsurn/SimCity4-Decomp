@@ -7,7 +7,7 @@ struct SubE { void *vt; void *buf; void *e; void *c; int z; void Ctor_00408be0(c
 struct EE { int x; SubE s; };
 struct VV { char *base; int a, b; };
 struct ZZ { void Fn_007e5220(EE *e); };
-struct SS { char pad0[0x90]; char *arr; char pad1[0xa0 - 0x94]; int *cnt; };
+struct SS { char pad_0xad0[0x90]; char *arr; char pad_0x94[0xa0 - 0x94]; int *cnt; };
 void __cdecl FUN_0067a660(LL *l, VV *v, int n);
 int __cdecl FUN_0067aaf0(char *p, char *name, int z);
 struct T5160 { void Do(VV *v, SS *s); };

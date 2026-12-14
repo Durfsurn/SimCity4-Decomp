@@ -18,7 +18,7 @@ struct Cfg981o_00483C80 { V1 virtual int AddRef(); virtual int Release(); };
 struct LCM981o_00483C80 { V16 V4 V1 V1 V1 virtual int Check(Cfg981o_00483C80 *c); char ReadLotConfiguration(int id, Cfg981o_00483C80 **out); };
 extern LCM981o_00483C80 *DAT_00b43d18_00483C80;
 struct Ed981o_00483C80 {
-    char p0[0x12c]; char m12c; char p12d[0x190 - 0x12d]; Cfg981o_00483C80 *m190;
+    char pad_u1[0x12c]; char m12c; char pad_0x12d[0x190 - 0x12d]; Cfg981o_00483C80 *m190;
     void SetTitle_00483C80();
     int MessageBoxA_00483C80(const RZStr981o_00483C80 &s, int f);
     char Read(int id);

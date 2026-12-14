@@ -6,7 +6,7 @@
 #define V64 V16 V16 V16 V16
 struct Src70_006EB070 { V64 V16 V4 V4 V4 V1 virtual int Get(); };
 struct Sim70_006EB070 {
-    char p0[0x18]; Src70_006EB070 *src; char p1c[0x2d4 - 0x1c]; int sink;
+    char pad_u1[0x18]; Src70_006EB070 *src; char pad_0x1c[0x2d4 - 0x1c]; int sink;
     void Notify(int a, int b);
 };
 void __cdecl FUN_00603dd0_006EB070(int sink, int v, int a, int b);

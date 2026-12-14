@@ -1,7 +1,7 @@
 struct G93I_00580300 { virtual void v0(); virtual void v1(); virtual void Rel(); };
 struct G93B_00580300 { void Base(); };
 struct G93Dis_00580300 {
-  char pad0[4]; char on; char pad[0x94-5]; G93I_00580300 *a94; char p2[0xac-0x98]; G93I_00580300 *aac; G93I_00580300 *ab0;
+  char pad_0xad0[4]; char on; char pad_0x5[0x94-5]; G93I_00580300 *a94; char pad_0x98[0xac-0x98]; G93I_00580300 *aac; G93I_00580300 *ab0;
   static void Rl(G93I_00580300 *&r) { G93I_00580300 *p = r; if (p) { r = 0; p->Rel(); } }
   bool Shut();
   void Base_4bac30();

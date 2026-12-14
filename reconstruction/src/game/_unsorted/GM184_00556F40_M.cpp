@@ -2,11 +2,11 @@ void __cdecl FUN_0090cf63(void *p);
 struct G184R_00556F40 { virtual void d0(); virtual void d1(); virtual void Release(); };
 struct G184B_00556F40 { void Base_00504E70(); };
 struct G184D_00556F40 : G184B_00556F40 {
-    char pad[0x2b8];
+    char pad_0xad[0x2b8];
     void *a;
-    char pad2[0x2c4 - 0x2bc];
+    char pad_0x2bc[0x2c4 - 0x2bc];
     void *b;
-    char pad3[0x2dc - 0x2c8];
+    char pad_0x2c8[0x2dc - 0x2c8];
     G184R_00556F40 *r;
     void F();
 };

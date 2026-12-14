@@ -1,12 +1,12 @@
 struct G161O_006E2A80 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5();
 	virtual void *Get(); };
 struct G161N_006E2A80 { G161N_006E2A80 *next, *prev; G161O_006E2A80 *obj; };
-struct G161P_006E2A80 { char pad[0xe0]; int amt; char pade4[0x124 - 0xe4]; float rate; void F006e1240(); void F006e2570(); void F006e11f0(); void F006e1190(); };
+struct G161P_006E2A80 { char pad_0xad[0xe0]; int amt; char pad_0xe4[0x124 - 0xe4]; float rate; void F006e1240(); void F006e2570(); void F006e11f0(); void F006e1190(); };
 void __cdecl G161Get_005fd480(void *o, unsigned id, void *out);
 struct G161_006E2A80 {
-	char pad0[0xcc];
+	char pad_0xad0[0xcc];
 	G161N_006E2A80 *list;
-	char padd0[8];
+	char pad_0xadd0[8];
 	int amt2;
 	void F00407990();
 	void DoMonthlySimulation();

@@ -120,9 +120,9 @@ extern int gHtml62490, gHtml62498, gHtml6249c;
 class cHtmlParserView
 {
 public:
-	char pad0[0x28];
+	char pad_0xad0[0x28];
 	bool dirty;           // +0x28
-	char pad1[0xe8 - 0x29];
+	char pad_0x29[0xe8 - 0x29];
 	int state;            // +0xE8
 
 	void Step(int flag);                   // 0x00905CF0

@@ -40,7 +40,7 @@ struct HashSet5_0048C6D0 {
     __forceinline ~HashSet5_0048C6D0() { clear(); if (b) FUN_0090cf63_0048C6D0(b); }
 };
 struct IOcc5_0048C6D0 { V1 V1 virtual void Release(); V1 V1 V1 virtual void* f18(); };
-struct R5_0048C6D0 { char pad[0xc]; int a; int b; void Set(int x, int y) { a = x; b = y; } };
+struct R5_0048C6D0 { char pad_0xad[0xc]; int a; int b; void Set(int x, int y) { a = x; b = y; } };
 struct IOM5_0048C6D0 { V16 V16 V4 V1 V1 virtual void f98(OccList5_0048C6D0* l, int x, int y, R5_0048C6D0* r, int n); };
 struct cSC4MissingPluginPacksDialog_0048C6D0 {
     virtual void v0_0048C6D0(); virtual void AddRef(); virtual void Release();
@@ -57,7 +57,7 @@ bool GetPropertyValue_0048C6D0(void* holder, unsigned id, unsigned* out);
 bool SC4GetPopupModalDialogsEnabled_0048C6D0();
 extern R5_0048C6D0* g_view_b43dd8_0048C6D0;
 extern IOM5_0048C6D0* g_om_b43d0c_0048C6D0;
-struct cSC4PluginCheck5_0048C6D0 { char pad[0x10]; R5_0048C6D0* m10; bool Check(); };
+struct cSC4PluginCheck5_0048C6D0 { char pad_0xad[0x10]; R5_0048C6D0* m10; bool Check(); };
 #pragma code_seg(".text$0048C6D0")
 bool cSC4PluginCheck5_0048C6D0::Check()
 {

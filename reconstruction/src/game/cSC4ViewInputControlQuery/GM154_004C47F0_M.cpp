@@ -4,7 +4,7 @@ struct G154_Svc_004C47F0 { virtual void s0(); virtual void s1(); virtual void s2
 struct G154_P_004C47F0 {
     virtual void p0(); virtual void p1(); virtual void p2(); virtual void p3(); virtual void p4(); virtual void p5(); virtual void p6(); virtual void p7(); virtual void p8(); virtual void p9(); virtual void p10(); virtual void p11(); virtual void p12(); virtual void p13(); virtual void p14(); virtual void p15(); virtual void p16(); virtual void p17(); virtual void p18(); virtual void p19(); virtual void p20(); virtual void p21(); virtual void p22(); virtual void p23(); virtual void p24(); virtual void p25(); virtual void p26(); virtual void p27(); virtual void p28(); virtual void p29(); 
     virtual void V30(int k, int *lo, int *hi);
-    char pad[0x78 - 4];
+    char pad_0x4[0x78 - 4];
     G154_R_004C47F0 *r;
 };
 extern G154_Svc_004C47F0 *DAT_00b43da4;

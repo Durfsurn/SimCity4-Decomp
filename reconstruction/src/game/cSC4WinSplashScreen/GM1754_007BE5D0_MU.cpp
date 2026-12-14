@@ -282,7 +282,7 @@ struct G153_007BE5D0_007BE5D0 {
     virtual void a35_007BE5D0();
     virtual void a36_007BE5D0();
     virtual void V37_007BE5D0(int a, int b, int c, int d);
-    char pad[0xe0 - 4];
+    char pad_0x4[0xe0 - 4];
     G153Ref_007BE5D0_007BE5D0 *fe0;
     G153Ref_007BE5D0_007BE5D0 *fe4;
     G153Em_007BE5D0_007BE5D0 fe8;

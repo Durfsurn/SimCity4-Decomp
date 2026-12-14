@@ -14,12 +14,12 @@ void __cdecl G205_RB_005D9FA0(G205_S_00702340 *s, void *p);
 void __cdecl G205_RT_005DA1C0(G205_S_00702340 *s, G205_T_00702340 *t);
 void __cdecl G205_RD_005DA170(G205_S_00702340 *s, void *p);
 struct G205_O_00702340 {
-    char pad[0x29];
+    char pad_0xad[0x29];
     unsigned char b29, b2a, b2b;
     unsigned d2c;
-    char pad2[0x38 - 0x30];
+    char pad_0x30[0x38 - 0x30];
     unsigned d38, d3c;
-    char pad3[0x74 - 0x40];
+    char pad_0x40[0x74 - 0x40];
     unsigned char d74[0x38];
     unsigned d_ac[11];
     unsigned char bl[11];

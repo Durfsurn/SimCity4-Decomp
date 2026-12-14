@@ -16,9 +16,9 @@ struct E_46A820_0046A820 { unsigned long d[11]; };
 IStr_46A820_0046A820 *__cdecl Op_00469790_0046A820(IStr_46A820_0046A820 *s, E_46A820_0046A820 *e);
 bool __cdecl ReadGZ_005d9730_0046A820(IStr_46A820_0046A820 *s, unsigned id, void *p, int a);
 struct Disp_46A820_0046A820 {
-    char pad0[0xc];
+    char pad_0xad0[0xc];
     bool m0c;
-    char pad1[0x18 - 0xd];
+    char pad_0xd[0x18 - 0xd];
     std::list<E_46A820_0046A820> l18;
     unsigned long m1c;
     int m20;

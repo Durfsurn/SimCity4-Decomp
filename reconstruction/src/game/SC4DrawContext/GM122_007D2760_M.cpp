@@ -5,7 +5,7 @@ struct G122I_007D2760 {
 	virtual void Set(bool b);
 };
 struct G122_007D2760 {
-	char pad[0x30]; G122I_007D2760 *ctx; char pad2[0x80 - 0x34]; unsigned flags;
+	char pad_0xad[0x30]; G122I_007D2760 *ctx; char pad_0x34[0x80 - 0x34]; unsigned flags;
 	void Enable(bool on);
 };
 #pragma code_seg(".text$007D2760")

@@ -1,27 +1,27 @@
 struct G224L_St_005EA490 {
-    virtual void s0();
-    virtual void s1();
-    virtual void s2();
-    virtual void s3();
-    virtual void s4();
-    virtual void s5();
-    virtual void s6();
+    virtual void vfn_0x0();
+    virtual void vfn_0x4();
+    virtual void vfn_0x8();
+    virtual void vfn_0xc();
+    virtual void vfn_0x10();
+    virtual void vfn_0x14();
+    virtual void vfn_0x18();
     virtual void GetU16(unsigned short *p);
-    virtual void s8();
+    virtual void vfn_0x20();
     virtual void GetU32(unsigned *p);
-    virtual void s10();
-    virtual void s11();
-    virtual void s12();
-    virtual void s13();
-    virtual void s14();
-    virtual void s15();
-    virtual void s16();
-    virtual void s17();
+    virtual void vfn_0x28();
+    virtual void vfn_0x2c();
+    virtual void vfn_0x30();
+    virtual void vfn_0x34();
+    virtual void vfn_0x38();
+    virtual void vfn_0x3c();
+    virtual void vfn_0x40();
+    virtual void vfn_0x44();
     virtual bool Fail();
 };
 struct G224L_V_005EA490 { unsigned *b; unsigned *e; unsigned *c; void F_6bdf10(unsigned n, unsigned *v); };
 struct G224L_S_005EA490 {
-    char pad[8]; G224L_V_005EA490 v;
+    char pad_0xad[8]; G224L_V_005EA490 v;
     bool Read(G224L_St_005EA490 *s);
 };
 #pragma code_seg(".text$005EA490")

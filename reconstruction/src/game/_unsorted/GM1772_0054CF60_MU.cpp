@@ -42,8 +42,8 @@ struct cS3DModelProcessor_0054CF60 {
 };
 struct Crew54_0054CF60 {
   virtual void v0_0054CF60(); virtual void v1_0054CF60(); virtual void v2_0054CF60(); virtual void v3(); virtual void v4(); virtual Lot54_0054CF60 *GetLot_0054CF60();
-  char pad[0xc0 - 4]; std::vector<Key54_0054CF60> keys; char pad2[0x110 - 0xcc]; Holder54_0054CF60 *holder;
-  char pad3[0x2b8 - 0x114]; cRZAutoRefCount<Model54_0054CF60> model; cS3DModelProcessor_0054CF60 proc;
+  char pad_0x4[0xc0 - 4]; std::vector<Key54_0054CF60> keys; char pad_0xcc[0x110 - 0xcc]; Holder54_0054CF60 *holder;
+  char pad_0x114[0x2b8 - 0x114]; cRZAutoRefCount<Model54_0054CF60> model; cS3DModelProcessor_0054CF60 proc;
   void SetupModel();
 };
 #pragma code_seg(".text$0054CF60")

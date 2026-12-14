@@ -6,7 +6,7 @@ struct VB5E_005E0050 { virtual void v0_005E0050(); };
 struct OB5E_005E0050 { virtual void q0_005E0050(); virtual void AddRef(); virtual void Release(); virtual void q3_005E0050();
     virtual void Set(int a, int b, int c, int d); int f4; };
 struct Occ5E_005E0050 : OB5E_005E0050, virtual VB5E_005E0050 {
-    char pad0c[0x18 - 0xc]; int f18; char pad1c[0x30 - 0x1c]; unsigned char f30; char pad31[3]; S16_5E_005E0050 s34;
+    char pad_0xc[0x18 - 0xc]; int f18; char pad_0x1c[0x30 - 0x1c]; unsigned char f30; char pad_0xad31[3]; S16_5E_005E0050 s34;
 };
 struct Mem5E_005E0050 { Occ5E_005E0050 *Init(int k); }; // 0x5DF880
 struct Hd5E_005E0050 { int a, b; void *free; int cnt; };
@@ -20,7 +20,7 @@ struct Grp5E_005E0050 : Fill<0> {
 };
 struct Src5E_005E0050 : Fill<19> { virtual Grp5E_005E0050 *Get(); };
 struct Lot5E_005E0050 {
-    int vt; Src5E_005E0050 src; char pad8[0x33 - 8]; unsigned char f33; char pad34[0x54 - 0x34];
+    int vt; Src5E_005E0050 src; char pad_0x8[0x33 - 8]; unsigned char f33; char pad_0x34[0x54 - 0x34];
     S16_5E_005E0050 *b, *e;
     void F(bool flag);
 };

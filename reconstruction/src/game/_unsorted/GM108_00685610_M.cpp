@@ -61,7 +61,7 @@ struct G108C_00685610 {
     virtual void v58();
     virtual void v59();
     virtual void C(int *x, int *y);
-    char pad[0xf4 - 4];
+    char pad_0x4[0xf4 - 4];
     int fx, fy;
     void Pre();
     bool OnDown(int a, int b, int c);

@@ -2,19 +2,19 @@
 struct Ps227_00761FF0_00761FF0 { void Pack(int,int,int,int,int,int,int,int,int,int,int,float,int,int); };
 struct Fr227_00761FF0_00761FF0 { bool Test(void* a, void* b); };
 struct Ls227_00761FF0_00761FF0 { Ls227_00761FF0_00761FF0* next; };
-struct Sh227_00761FF0_00761FF0 { char pad[0xc]; Ls227_00761FF0_00761FF0* head; char pad2[0x20 - 0x10]; char bx[0xc]; char bx2[0xc]; char pad3[0x38 - 0x38]; };
-struct Rt227_00761FF0_00761FF0 { char pad[0xc]; char* base; };
-struct Pt227_00761FF0_00761FF0 { char pad[0xc]; char* base; };
-struct Sp227_00761FF0_00761FF0 { char pad[0x7c]; bool flag; };
+struct Sh227_00761FF0_00761FF0 { char pad_0xad[0xc]; Ls227_00761FF0_00761FF0* head; char pad_0x10[0x20 - 0x10]; char bx[0xc]; char bx2[0xc]; char pad_0x38[0x38 - 0x38]; };
+struct Rt227_00761FF0_00761FF0 { char pad_0xad[0xc]; char* base; };
+struct Pt227_00761FF0_00761FF0 { char pad_0xad[0xc]; char* base; };
+struct Sp227_00761FF0_00761FF0 { char pad_0xad[0x7c]; bool flag; };
 struct Cx227_00761FF0_00761FF0 {
-    char pad0[0x14]; int f14; char pad1[0x24 - 0x18]; Fr227_00761FF0_00761FF0* fr; char pad2[0x38 - 0x28];
-    struct In { char pad[0xc]; Sp227_00761FF0_00761FF0* b; }* p38;
+    char pad_0xad0[0x14]; int f14; char pad_0x18[0x24 - 0x18]; Fr227_00761FF0_00761FF0* fr; char pad_0x28[0x38 - 0x28];
+    struct In { char pad_0xad[0xc]; Sp227_00761FF0_00761FF0* b; }* p38;
     void SetState(void* s); void Reset();
 };
 struct Rw227_00761FF0_00761FF0 {
-    char pad0[0x18]; bool on; char pad1[0x34 - 0x19];
+    char pad_0xad0[0x18]; bool on; char pad_0x19[0x34 - 0x19];
     Sh227_00761FF0_00761FF0* beg; Sh227_00761FF0_00761FF0* end;
-    char pad2[0x40 - 0x3c]; int f40;
+    char pad_0x3c[0x40 - 0x3c]; int f40;
     void Detect_00761FF0(); void Create(); void Draw_00761FF0(void* node, Cx227_00761FF0_00761FF0* c);
     bool Update(Cx227_00761FF0_00761FF0* c);
 };

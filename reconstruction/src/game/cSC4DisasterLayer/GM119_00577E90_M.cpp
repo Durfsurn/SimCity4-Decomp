@@ -7,7 +7,7 @@ struct G119_P_00577E90 { int vp; void F_00577CA0(); void F_005774C0(unsigned a, 
 extern G119_A_00577E90 *DAT_00b43cec;
 extern G119_B_00577E90 *DAT_00b43d5c;
 struct G119_S_00577E90 {
-    int vp; char pad[0x3c - 4]; bool on; char p2[3]; unsigned cnt;
+    int vp; char pad_0x4[0x3c - 4]; bool on; char pad_u1[3]; unsigned cnt;
     void End();
 };
 #pragma code_seg(".text$00577E90")

@@ -24,7 +24,7 @@ extern Mgr_00578FC0 *DAT_00b43ccc_00578FC0;
 struct Outer578_00578FC0 { void FUN_00578f10(); };
 struct S578_00578FC0 {
     V4 V4 V4 virtual void f30(Prm_00578FC0 *, int *, int *);
-    char pad[0x3c];
+    char pad_0xad[0x3c];
     int cnt;
     void F(Prm_00578FC0 *p);
 };

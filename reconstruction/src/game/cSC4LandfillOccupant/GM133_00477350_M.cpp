@@ -20,7 +20,7 @@ struct G133_00477350St_00477350 {
   virtual bool F48();
 };
 void __cdecl G133_00477350W_005da580(G133_00477350St_00477350 *s, void *p);
-struct G133_00477350Self_00477350 { char pad[0x30]; char f30[0x54-0x30]; int f54; int f58; bool f5c;
+struct G133_00477350Self_00477350 { char pad_0xad[0x30]; char f30[0x54-0x30]; int f54; int f58; bool f5c;
   bool Base_005e8cd0(G133_00477350St_00477350 *s);
   int Write(G133_00477350St_00477350 *s); };
 #pragma code_seg(".text$00477350")

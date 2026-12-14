@@ -41,12 +41,12 @@ __forceinline Alloc *GetAlloc_006F2480() {
   return DAT_00b207e4_006F2480;
 }
 struct Dev_006F2480 {
-  char p0[0xa14];
+  char pad_u1[0xa14];
   Store *store;
   Grid_006F2480 *grid;
-  char p1[0x20];
+  char pad_u2[0x20];
   char flag;
-  char p2[0x27];
+  char pad_u3[0x27];
   Node_006F2480 *list2;
   void FUN_006f2480(int *rect);
 };

@@ -18,7 +18,7 @@ struct Grid_004B06F0 {
     S4 S4 S4 S1 S1 S1 virtual int *Lookup(cISC4Occupant_004B06F0 *o, unsigned char side, int a, int b);
     char pad[0x28 - 4];
     CellMap_004B06F0 cells;
-    char pad2[0x60 - 0x29];
+    char pad_0x29[0x60 - 0x29];
     int minX, minZ, maxX, maxZ;
     int Fn(cISC4Occupant_004B06F0 *obj, int id, unsigned char side, float *out);
 };

@@ -15,7 +15,7 @@ struct G192S_005ED710 {
 void __cdecl Wa192_005DA0A0(G192S_005ED710 *s, void *p);
 void __cdecl Wb192_005DA520(G192S_005ED710 *s, void *p);
 struct G192T_005ED710 {
-    char pad0[0x5c]; int f5c; char f60[0x0c]; int f6c; char f70[8]; int f78; int f7c; int f80; int f84;
+    char pad_0xad0[0x5c]; int f5c; char f60[0x0c]; int f6c; char f70[8]; int f78; int f7c; int f80; int f84;
     unsigned char f88, f89, f8a;
     bool Sub(G192S_005ED710 *s);
     bool Write(G192S_005ED710 *s);

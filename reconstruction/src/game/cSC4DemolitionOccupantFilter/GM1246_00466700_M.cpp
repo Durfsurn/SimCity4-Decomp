@@ -9,7 +9,7 @@ struct Z_466700 { int a; int b; Z_466700() : a(0), b(0) {} };
 struct C_466700 : Base_466700 {
     C_466700();
     virtual void f0(); virtual void g0();
-    char c; char d; char e; char pf; char f10; char p11[0x2c - 0x11]; Z_466700 z;
+    char c; char d; char e; char pf; char f10; char pad_0x11[0x2c - 0x11]; Z_466700 z;
 };
 #pragma code_seg(".text$00466700")
 C_466700::C_466700()

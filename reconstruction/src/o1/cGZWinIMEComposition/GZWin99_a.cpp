@@ -14,11 +14,11 @@ int __cdecl Fn9106A9(const char *p, unsigned n, int k);
 
 SLOT(S0C0, 0x0C0, void, (uint32_t a, uint32_t b))
 SLOT(S108, 0x108, void, (uint32_t a))
-struct Cnt { char pad[0xc]; unsigned count; };
+struct Cnt { char pad_0xad[0xc]; unsigned count; };
 
 struct TextA
 {
-	char pad[0xe8];
+	char pad_0xad[0xe8];
 	const char *begin;
 	const char *end;
 	void f994B08(Cnt *c);

@@ -15,7 +15,7 @@ struct RZS4E_004E6D20 {
     __forceinline ~RZS4E_004E6D20() { vt = g_vt_a80810_004E6D20; if (b) op_del_90cf63_004E6D20(b); }
     void __stdcall Sprintf(const char* fmt, ...);
 };
-struct C4E_004E6D20 { V4 V4 V4 V1 V1 V4 V1 virtual bool Load(Key4E_004E6D20* k); char pad[0x1d0]; unsigned* fb; unsigned* fe; void LoadFreshnessScore(); };
+struct C4E_004E6D20 { V4 V4 V4 V1 V1 V4 V1 virtual bool Load(Key4E_004E6D20* k); char pad_0xad[0x1d0]; unsigned* fb; unsigned* fe; void LoadFreshnessScore(); };
 #pragma code_seg(".text$004E6D20")
 void C4E_004E6D20::LoadFreshnessScore()
 {

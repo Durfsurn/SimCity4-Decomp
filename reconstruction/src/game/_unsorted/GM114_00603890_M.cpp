@@ -8,7 +8,7 @@ struct G114C_00603890 {
  virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7();
  virtual void v8(); virtual void v9();
  virtual bool Apply(void *w, int y);
- char pad[8]; G114C_R_00603890 *r;
+ char pad_0xad[8]; G114C_R_00603890 *r;
  bool M(int x, int y);
 };
 #pragma code_seg(".text$00603890")

@@ -77,15 +77,15 @@ struct cSC4Automaton_00a95a38_VT_0050D870 {        // vtable 00a95a38, 34 slots 
 #define V1 virtual void VP(vslot,__COUNTER__)();
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
-struct HN50_0050D870 { HN50_0050D870* next; unsigned char key; char p[3]; int val; };
+struct HN50_0050D870 { HN50_0050D870* next; unsigned char key; char pad_u1[3]; int val; };
 struct T50_0050D870;
 struct It50_0050D870 { HN50_0050D870* n; T50_0050D870* t; HN50_0050D870* Bump(); };
 struct HT50_0050D870 { int a, b, c, d; int cnt; void Begin(It50_0050D870*); };
-struct M50_0050D870 { char p[0x70]; HT50_0050D870 h; };
+struct M50_0050D870 { char pad_u2[0x70]; HT50_0050D870 h; };
 struct K50_0050D870 { V4 V4 V4 V1 virtual void Stop(void*, int); };
 struct C50_0050D870 {
     V16 V16 V16 V4 V4 V1 virtual char* S57_0050D870(int); V4 V4 V1 virtual M50_0050D870* S67_0050D870();
-    char pad[0x18c - 4]; K50_0050D870 k;
+    char pad_0x4[0x18c - 4]; K50_0050D870 k;
     void F();
 };
 #pragma code_seg(".text$0050D870")

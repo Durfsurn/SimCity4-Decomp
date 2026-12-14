@@ -36,7 +36,7 @@ template <class T> inline bool operator!=(const A328i_00448730<T> &, const A328i
 typedef std::list<E328i_00448730, A328i_00448730<E328i_00448730> > L328i_00448730;
 struct C328i_00448730 {
   virtual void v0_00448730(); virtual void v1_00448730(); virtual void v2_00448730(); virtual void v3(); virtual void v4(); virtual void A(U328i_00448730 *u, int a); virtual void B(U328i_00448730 *u, int a);
-  char pad[0xaa]; L328i_00448730 lst; M328i_00448730 m;
+  char pad_0xad[0xaa]; L328i_00448730 lst; M328i_00448730 m;
   void F();
 };
 #pragma code_seg(".text$00448730")

@@ -113,7 +113,7 @@ struct R554_00554230 { virtual void v0_00554230(); virtual void AddRef(); };
 struct AR554_00554230 { R554_00554230 *p; AR554_00554230(const AR554_00554230 &o) : p(o.p) { if (p) p->AddRef(); } };
 struct E554_00554230 { AR554_00554230 p; int a; char c; };
 struct D554_00554230 {
-    char pad[0x10];
+    char pad_0xad[0x10];
     E554_00554230 *cur, *first, *last;
     void push_back(const E554_00554230 &v);
     void aux(const E554_00554230 &v);

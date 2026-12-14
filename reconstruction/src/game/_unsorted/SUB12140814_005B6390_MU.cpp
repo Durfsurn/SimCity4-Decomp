@@ -40,13 +40,13 @@ struct B1Box_005B6390 { B1Vec_005B6390 mn, mx;
         }
     }
 };
-struct B1Item_005B6390 { char p0[0xc]; B1Vec_005B6390 pos; };
+struct B1Item_005B6390 { char pad_u1[0xc]; B1Vec_005B6390 pos; };
 struct B1Node_005B6390 { B1Node_005B6390* next; B1Node_005B6390* prev; B1Item_005B6390* item; };
-struct B1Desc_005B6390 { char p0[0xac]; float* rad; };
+struct B1Desc_005B6390 { char pad_u2[0xac]; float* rad; };
 struct B1Fx_005B6390 {
-    char p0[0x14]; B1Node_005B6390* head; char p18[0x24 - 0x18]; B1Desc_005B6390* desc;
-    char p28[0xc8 - 0x28]; B1M3_d_005B6390 rot; B1Vec_005B6390 t; SCT_005B6390 s;
-    char pfc[0x1a0 - 0xfc]; B1Box_005B6390 box;
+    char pad_u3[0x14]; B1Node_005B6390* head; char pad_0x18[0x24 - 0x18]; B1Desc_005B6390* desc;
+    char pad_0x28[0xc8 - 0x28]; B1M3_d_005B6390 rot; B1Vec_005B6390 t; SCT_005B6390 s;
+    char pad_0xfc[0x1a0 - 0xfc]; B1Box_005B6390 box;
     void Calc();
 };
 #define mn box.mn

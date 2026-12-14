@@ -7,9 +7,9 @@ struct G195P_00701F70 {
     void D_00701A60(int id);
 };
 struct G195T_00701F70 {
-    char pad[0x44];
+    char pad_0xad[0x44];
     G195N_00701F70 *head;
-    char pad2[0x60 - 0x48];
+    char pad_0x48[0x60 - 0x48];
     char f60, f61;
     void Z_006E9120(unsigned k);
     void Tick();

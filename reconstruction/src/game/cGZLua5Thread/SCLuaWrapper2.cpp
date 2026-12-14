@@ -6,8 +6,8 @@
 #include "cRZAutoRefCount.h"
 
 struct sLuaGlobal;
-struct lua_State { char pad0[0x10]; sLuaGlobal *l_G; char pad1[0x2e - 0x14]; unsigned short nCcalls; };
-struct sLuaGlobal { char pad[0x50]; lua_State *mainthread; };
+struct lua_State { char pad_0xad0[0x10]; sLuaGlobal *l_G; char pad_0x14[0x2e - 0x14]; unsigned short nCcalls; };
+struct sLuaGlobal { char pad_0xad[0x50]; lua_State *mainthread; };
 typedef int (*lua_CFunction)(lua_State *L);
 extern "C" {
 int lua_gettop(lua_State *L);

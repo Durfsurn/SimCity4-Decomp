@@ -5,7 +5,7 @@
 struct Zone {
 	int *curX;            // +0
 	int *curY;            // +4
-	char pad[0x20];
+	char pad_0xad[0x20];
 	unsigned char *touch; // +0x28
 };
 struct Exec;

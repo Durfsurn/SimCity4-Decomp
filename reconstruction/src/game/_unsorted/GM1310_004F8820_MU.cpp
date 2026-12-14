@@ -25,13 +25,13 @@ struct __declspec(novtable) I1_4F8820_004F8820 { virtual void i1(); };
 struct __declspec(novtable) I2_4F8820_004F8820 { virtual void i2(); };
 struct __declspec(novtable) I3_4F8820_004F8820 { virtual void i3_004F8820(); };
 struct O_4F8820_004F8820 : I0_4F8820_004F8820, I1_4F8820_004F8820, I2_4F8820_004F8820, I3_4F8820_004F8820 {
-    char pad[0x34 - 0x10];
+    char pad_0x10[0x34 - 0x10];
     B_4F8820_004F8820 b;
-    char pad2[0x48 - 0x3c];
+    char pad_0x3c[0x48 - 0x3c];
     A_4F8820_004F8820 a;
     RP_4F8820_004F8820 r5c;
     RP_4F8820_004F8820 r60;
-    char pad4[0x70 - 0x64];
+    char pad_0x64[0x70 - 0x64];
     Buf_4F8820_004F8820 p70;
     ~O_4F8820_004F8820();
 };

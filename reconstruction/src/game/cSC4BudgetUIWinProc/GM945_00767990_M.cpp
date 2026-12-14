@@ -38,13 +38,13 @@ struct gm611A { V1 V1 V1 virtual gm611B* GetB(); };
 struct gm611GS { V16 V16 V1 V1 virtual unsigned int Color(int r, int g, int b); };
 gm611GS* gm611_GS();
 struct gm611Budget {
-  char p0[0x10];
+  char pad_u1[0x10];
   gm611A* m10;
-  char p14[0x28 - 0x14];
+  char pad_0x14[0x28 - 0x14];
   __int64 v[37];
-  char p150[0x194 - 0x150];
+  char pad_0x150[0x194 - 0x150];
   char m194;
-  char p195[3];
+  char pad_0x195[3];
   int m198;
   void CalculateValues();
   void Set(unsigned int id, __int64 amount);

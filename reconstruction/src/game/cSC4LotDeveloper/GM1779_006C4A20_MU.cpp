@@ -18,8 +18,8 @@ void __cdecl FUN_005fd480_006C4A20(PH_C4A_006C4A20 *, unsigned, void *);
 void __cdecl FUN_005fd390_006C4A20(PH_C4A_006C4A20 *, unsigned, void *);
 struct Sub_C4A_006C4A20 { void FUN_005f4620(PP_C4A_006C4A20 *); };
 struct X_C4A_006C4A20 {
-    char p0[0xa0]; int fa0; int fa4; char pa8[0xc0 - 0xa8]; int fc0; float fc4, fc8, fcc;
-    int fd0, fd4, fd8, fdc; char fe0, fe1; char pe2[2]; int fe4, fe8; Sub_C4A_006C4A20 fec;
+    char pad_u1[0xa0]; int fa0; int fa4; char pad_0xa8[0xc0 - 0xa8]; int fc0; float fc4, fc8, fcc;
+    int fd0, fd4, fd8, fdc; char fe0, fe1; char pad_0xe2[2]; int fe4, fe8; Sub_C4A_006C4A20 fec;
     void FUN_006c4a20();
 };
 #pragma code_seg(".text$006C4A20")

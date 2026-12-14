@@ -373,7 +373,7 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 struct IM447 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual void a5(); virtual void Unreg(void *, unsigned); };
 int __cdecl F447350(int, int, int, char *, int);
 void __cdecl F447550(int, int, char *);
-struct AC447 { char pad[8]; bool f8; bool Shutdown(); };
+struct AC447 { char pad_0xad[8]; bool f8; bool Shutdown(); };
 bool AC447::Shutdown()
 {
     int arg1 = (int)this;

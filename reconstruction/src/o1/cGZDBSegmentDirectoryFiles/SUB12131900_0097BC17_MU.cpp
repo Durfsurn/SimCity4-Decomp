@@ -450,7 +450,7 @@ struct tExtNode_0097BC17
 {
 	char hdr[8];
 	tExtNode_0097BC17 *left;
-	char pad0C[4];
+	char pad_0xad0c[4];
 	uint32_t key;      // +0x10
 	cRZString name;    // +0x14
 };

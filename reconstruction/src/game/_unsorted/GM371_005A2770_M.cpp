@@ -1,6 +1,6 @@
 void *__cdecl FUN_0090cf54(unsigned n);
 struct E5A2770_005A2770 { void Ctor(void *p); };
-struct N5A2770_005A2770 { char pad[0x10]; E5A2770_005A2770 e; };
+struct N5A2770_005A2770 { char pad_0xad[0x10]; E5A2770_005A2770 e; };
 #pragma code_seg(".text$005A2770")
 N5A2770_005A2770 *__stdcall F5A2770(void *p)
 {

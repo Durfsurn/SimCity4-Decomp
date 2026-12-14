@@ -3,7 +3,7 @@ struct G128N_00577A70 { G128N_00577A70 *next; G128N_00577A70 *prev; G128U_00577A
 struct G128B_00577A70 { void Shut_005779C0(); };
 void __cdecl Del_0090CF63(void *p);
 struct G128D_00577A70 {
-  char pad0[8]; bool active; char pad[3]; G128N_00577A70 *head; char busy;
+  char pad_0xad0[8]; bool active; char pad_0xad[3]; G128N_00577A70 *head; char busy;
   bool Shutdown();
 };
 #pragma code_seg(".text$00577A70")

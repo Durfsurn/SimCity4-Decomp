@@ -22,7 +22,7 @@ struct AR_00665E80 { SMgr_00665E80* p; __forceinline AR_00665E80() { p = 0; }
   __forceinline void** pp() { if (p) { SMgr_00665E80* t = p; p = 0; t->Release(); } return (void**)&p; }
   __forceinline ~AR_00665E80() { if (p) p->Release(); } };
 struct Picker_00665E80 { V1 virtual void AddRef(); virtual void Release(); V16 V16 V16 V1 V1 V1 virtual void Init(Rect_00665E80*);
-  char pad4[0xd4]; char d8; char d9; char pada[0x3a]; int m114;
+  char pad_0xad4[0xd4]; char d8; char d9; char pad_0xada[0x3a]; int m114;
   void Base(); void SetColor(int); };
 #pragma code_seg(".text$00665E80")
 int FUN_00665e80_00665E80(int color)

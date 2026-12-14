@@ -18,7 +18,7 @@ ISys_47_004746A0* FUN_008793ec_004746A0();
 struct B1_47_004746A0 { virtual void a0_004746A0(); };
 struct B2_47_004746A0 { virtual bool Shutdown(); };
 struct D_47_004746A0 : B1_47_004746A0, B2_47_004746A0 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     H_47_004746A0* h;
     MapA_47_004746A0 ma;
     MapB_47_004746A0 mb;

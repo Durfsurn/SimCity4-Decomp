@@ -30,7 +30,7 @@ struct Y990 { V16 V16 V16 virtual void f48(List990*); };
 struct Mgr990 { V16 V16 V1 V1 virtual Y990* f34(); };
 struct This990 {
   V4 V4 V4 V1 V1 V1 virtual Obj990* f15(unsigned);
-  char pad[0x1c - 4]; Mgr990* m1c;
+  char pad_0x4[0x1c - 4]; Mgr990* m1c;
   int Count(unsigned id);
 };
 #pragma code_seg(".text$0046AF10")

@@ -13,7 +13,7 @@ extern ITexMgr_00620BC0* g_b43cd4_00620BC0;
 struct InsRes_00620BC0 { void* it; InsRes_00620BC0() {} };
 struct SelMap_00620BC0 { InsRes_00620BC0 insert(const SelEntry_00620BC0&); };
 struct cSC4NetworkPreview_00620BC0 {
-    char p0[0x1c];
+    char pad_u1[0x1c];
     SelMap_00620BC0 m1c;
     void SetVertexPositions_00620BC0(Sel_00620BC0*, int*, int, int, int, int, int, int);
     void AddUntexturedSelection_00620BC0(int*, int, int, int, int);

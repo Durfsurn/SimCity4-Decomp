@@ -38,7 +38,7 @@ void __cdecl RZFree_0090CF63(void *p);
 struct M5D8900 { N5D8900 *head; int count; void Free_005d82e0(N5D8900 *n); };
 struct B4_5D8900 { void *vt; void D_0091dd53(); };
 struct B38_5D8900 { void D_005650a0(); };
-struct O5D8900 { void *v0; B4_5D8900 b4; void *v8; char pad[0x14]; void *v20; char pad2[8]; M5D8900 m; char pad3[4]; B38_5D8900 b38; void F(); };
+struct O5D8900 { void *v0; B4_5D8900 b4; void *v8; char pad_0xad[0x14]; void *v20; char pad_0xad2[8]; M5D8900 m; char pad_0xad3[4]; B38_5D8900 b38; void F(); };
 #pragma code_seg(".text$005D8900")
 void O5D8900::F()
 {

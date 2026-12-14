@@ -3,7 +3,7 @@ struct G177_E_00610AD0 {
     signed char c; char flag; char p[2];
 };
 struct G177_N_00610AD0 {
-    char pad[0x44];
+    char pad_0xad[0x44];
     G177_E_00610AD0 *b, *e;
     unsigned Map(unsigned v, unsigned char &out);
 };

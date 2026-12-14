@@ -4,7 +4,7 @@ struct G96S_0043BBD0 { virtual void s0(); virtual void s1(); virtual void s2(); 
 struct G96A_0043BBD0 { void M(void *p); };
 extern G96S_0043BBD0 *DAT_00b43ca8;
 void G96Cb_0043BBD0();
-struct G96T_0043BBD0 { char p0[8]; bool inited; char p1[3]; char data[8]; void Init(); void Get(G96A_0043BBD0 *a); };
+struct G96T_0043BBD0 { char pad_u1[8]; bool inited; char pad_u2[3]; char data[8]; void Init(); void Get(G96A_0043BBD0 *a); };
 #pragma code_seg(".text$0043BBD0")
 void G96T_0043BBD0::Get(G96A_0043BBD0 *a)
 {

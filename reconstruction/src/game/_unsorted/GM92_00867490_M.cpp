@@ -1,4 +1,4 @@
-struct G92E_00867490 { int id; char pad[0x5d-4]; char on; char pad2[0x80-0x5e]; };
+struct G92E_00867490 { int id; char pad_0x4[0x5d-4]; char on; char pad_0x5e[0x80-0x5e]; };
 extern char DAT_00b50a78;
 extern char DAT_00b50a79;
 extern short DAT_00b50a80;

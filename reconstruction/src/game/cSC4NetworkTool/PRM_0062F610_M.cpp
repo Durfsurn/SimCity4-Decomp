@@ -1,9 +1,9 @@
-struct G196In_0062F610 { char p[4]; int x; int y; char pad[0x50-0xc]; };
-struct G196Ot_0062F610 { char p[8]; int lim; int idx; char p2[0x1c-0x10]; G196In_0062F610 *b; G196In_0062F610 *e; char p3[0x28-0x24]; };
-struct G196T_0062F610 { char pad[0x30]; char *arr; };
-struct G196O_0062F610 { char pad[0x51]; char flag; };
+struct G196In_0062F610 { char p[4]; int x; int y; char pad_0xc[0x50-0xc]; };
+struct G196Ot_0062F610 { char p[8]; int lim; int idx; char pad_0x10[0x1c-0x10]; G196In_0062F610 *b; G196In_0062F610 *e; char pad_0x24[0x28-0x24]; };
+struct G196T_0062F610 { char pad_0xad[0x30]; char *arr; };
+struct G196O_0062F610 { char pad_0xad[0x51]; char flag; };
 struct G196N_0062F610 {
-    char pad[0x78]; int limit; char p1[0xd8-0x7c]; G196Ot_0062F610 *b; G196Ot_0062F610 *e; char p2[0x358-0xe0]; G196T_0062F610 *t;
+    char pad_0xad[0x78]; int limit; char pad_0x7c[0xd8-0x7c]; G196Ot_0062F610 *b; G196Ot_0062F610 *e; char pad_0xe0[0x358-0xe0]; G196T_0062F610 *t;
     G196O_0062F610 *F633220(int key);
     void F62eeb0(G196In_0062F610 *i, G196O_0062F610 *o, char *p, int a);
     void Insert(int a);

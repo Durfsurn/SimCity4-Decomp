@@ -19,11 +19,11 @@ extern Ref* DAT_00b43d64;
 extern Ref* DAT_00b43d08;
 struct Disp { V4 V1 virtual void Sub(void*, uint); };
 extern Disp* DAT_00b43ccc;
-struct App { char pad[0xc]; int f0c; };
+struct App { char pad_0xad[0xc]; int f0c; };
 extern App* DAT_00b43dd8;
 struct Sim { V64 V16 V4 V4 V4 V1 virtual int Get(); virtual void Done(); };
 extern Sim* DAT_00b43cec;
-struct Diff { char pad[0xf16]; uchar level; };
+struct Diff { char pad_0xad[0xf16]; uchar level; };
 extern Diff* DAT_00b43cd8;
 struct HT { char a; void** b; void** e; void** c; int n; void Resize(int); void Clear(); };
 struct RowTmp { void* b; void* e; void* c; };
@@ -44,7 +44,7 @@ __forceinline void AutoSet(Ref*& dst, Ref* src)
 }
 struct cSC4AnimationCoordinator
 {
-    char p0[8];
+    char pad_u1[8];
     bool f08;
     Ref* f0c; Ref* f10; Ref* f14; Ref* f18; Ref* f1c; Ref* f20; Ref* f24;
     int f28;

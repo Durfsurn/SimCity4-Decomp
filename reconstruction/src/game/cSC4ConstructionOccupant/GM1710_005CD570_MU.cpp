@@ -4,7 +4,7 @@ extern Rnd_005CD570 g_rnd_005CD570;
 extern float g_b0a7ec_005CD570;
 extern const float DAT_00aa1e8c_005CD570;
 struct CO_005CD570 {
-    char pad[0x174]; int state; float lo; float hi; char p2[4]; unsigned t; unsigned dur; float yaw; float yaw0;
+    char pad_0xad[0x174]; int state; float lo; float hi; char pad_u1[4]; unsigned t; unsigned dur; float yaw; float yaw0;
     void SetCraneYaw_005CD570(float y);
     void AnimateCrane(unsigned dt);
 };

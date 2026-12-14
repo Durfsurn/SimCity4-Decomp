@@ -8,7 +8,7 @@ void __cdecl Rd1_6F5920(S6F5920_006F5920 *s, unsigned id, void *p, int z);
 void __cdecl Rd2_6F5920(S6F5920_006F5920 *s, void *p);
 void __cdecl Rd3_6F5920(S6F5920_006F5920 *s, void *p);
 void __cdecl Rd4_6F5920(S6F5920_006F5920 *s, void *p);
-struct T6F5920_006F5920 { char pad[0x2c]; bool Read(S6F5920_006F5920 *s); };
+struct T6F5920_006F5920 { char pad_0xad[0x2c]; bool Read(S6F5920_006F5920 *s); };
 #define FLD(t, o) (*(t *)((char *)this + (o)))
 #pragma code_seg(".text$006F5920")
 bool T6F5920_006F5920::Read(S6F5920_006F5920 *s)

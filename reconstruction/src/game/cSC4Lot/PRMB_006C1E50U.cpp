@@ -1,7 +1,7 @@
 //@@block 006C1E50
 void *__cdecl RZAlloc_6C_006C1E50(unsigned int);
 template <class T> struct W_prmw_006C1E50 { T v; W_prmw_006C1E50() {} W_prmw_006C1E50(T x) : v(x) {} operator T &() { return v; } operator const T &() const { return v; } W_prmw_006C1E50 &operator=(T x) { v = x; return *this; } };
-struct TNode_6C_006C1E50 { char color; char pad[3]; TNode_6C_006C1E50 *parent; TNode_6C_006C1E50 *left; TNode_6C_006C1E50 *right; int kv[2]; };
+struct TNode_6C_006C1E50 { char color; char pad_0xad[3]; TNode_6C_006C1E50 *parent; TNode_6C_006C1E50 *left; TNode_6C_006C1E50 *right; int kv[2]; };
 struct Map_6C_006C1E50 {
     TNode_6C_006C1E50 *h; int n; int cmp;
     __forceinline Map_6C_006C1E50()

@@ -28,12 +28,12 @@ struct Y_4FA4C0_004FA4C0 {
 };
 struct X_4FA4C0_004FA4C0 {
     virtual void v0_004FA4C0();
-    virtual void v1_004FA4C0();
-    virtual void v2_004FA4C0();
+    virtual void vfn_0x4();
+    virtual void vfn_0x8();
     virtual void v3();
     virtual void v4();
     virtual void v5_004FA4C0();
-    virtual Y_4FA4C0_004FA4C0 *S6();
+    virtual Y_4FA4C0_004FA4C0 *vfn_0x18();
 };
 struct C_4FA4C0_004FA4C0 {
     bool H_004FA260_004FA4C0(int a, float b, float c, float d);
@@ -43,7 +43,7 @@ struct C_4FA4C0_004FA4C0 {
 bool C_4FA4C0_004FA4C0::F(X_4FA4C0_004FA4C0 *x)
 {
     if (!x) return false;
-    Y_4FA4C0_004FA4C0 *y = x->S6();
+    Y_4FA4C0_004FA4C0 *y = x->vfn_0x18();
     if (y) {
         y->AddRef();
         H_004FA260_004FA4C0(y->S9(), (float)y->S14(), (float)y->S19(), (float)y->S24());

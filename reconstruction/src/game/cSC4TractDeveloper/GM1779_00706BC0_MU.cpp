@@ -19,7 +19,7 @@ struct XMgr_00706BC0 { V4 V1 V1 V1 virtual void v7(XList_00706BC0 *l, int x0, in
 struct XRnd_00706BC0 { int s[2]; int Ctor_00913a5c(unsigned seed); double Uniform_00913761(double lo, double hi); int _pad_prm[4]; };
 inline void Rel706_00706BC0(XLot_00706BC0 *const &p) { if (p) p->v2(); }
 struct X706_00706BC0 {
-    char pad[0x2c]; XMgr_00706BC0 *f2c; char pad30[0x30]; float f60, f64, f68;
+    char pad_0xad[0x2c]; XMgr_00706BC0 *f2c; char pad_0xad30[0x30]; float f60, f64, f68;
     void F_00706BC0(XCell_00706BC0 *p);
 };
 #pragma code_seg(".text$00706BC0")

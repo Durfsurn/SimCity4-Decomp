@@ -1,10 +1,10 @@
 struct Lock_49E050_0049E050 { virtual void v0_0049E050(); virtual void Lock(); virtual void Unlock(); };
 struct C_49E050_0049E050 {
-    char pad[0xc];
+    char pad_0xad[0xc];
     bool busy;
-    char pad2[7];
+    char pad_0xad2[7];
     Lock_49E050_0049E050 lock;
-    char pad3[4];
+    char pad_0xad3[4];
     float x, y;
     int cx64, cy64, cx16, cy16;
     bool SetPos(float px, float py);

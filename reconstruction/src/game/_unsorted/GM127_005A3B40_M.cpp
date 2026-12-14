@@ -2,7 +2,7 @@ struct G127_P1_005A3B40 { virtual void v0(); virtual void AddRef(); };
 struct G127_P2_005A3B40 { virtual void x0(); };
 struct G127_In_005A3B40 { bool QueryInterface(unsigned int id, void **ppv); };
 struct G127_A_005A3B40 : G127_P1_005A3B40, G127_P2_005A3B40 {
-    char pad[0x11c - 8];
+    char pad_0x8[0x11c - 8];
     G127_In_005A3B40 in;
     bool QueryInterface(unsigned int id, void **ppv);
 };

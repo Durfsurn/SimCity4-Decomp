@@ -64,7 +64,7 @@ struct TTree_577E_00577EF0 {
 };
 class cSC4DisasterLayer_577EF0_00577EF0 {
 public:
-    char p0[0x10];
+    char pad_u1[0x10];
     TTree_577E_00577EF0 mTimersA;
     TTree_577E_00577EF0 mTimersB;
     cRZTimer_00577EF0 mDispatchTimer;

@@ -47,7 +47,7 @@ extern Mgr_006C17E0_006C17E0 *g_b43d08_006C17E0_006C17E0;
 extern ZoneMgr_006C17E0_006C17E0 *g_b43d68_006C17E0_006C17E0;
 struct cOcc270_006C17E0_006C17E0 {
   V16 V4 V4 V4 virtual bool Pred_006C17E0();     // +0x70
-  char pad[0x3c];
+  char pad_0xad[0x3c];
   DevMap_006C17E0_006C17E0 devs;   // 0x40
   bool Set(DeveloperType_006C17E0_006C17E0 type);
 };

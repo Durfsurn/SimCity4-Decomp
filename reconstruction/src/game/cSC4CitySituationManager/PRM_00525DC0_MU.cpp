@@ -113,7 +113,7 @@ struct P525_00525DC0 { V16 V16 V16 V4 V1 virtual bool Match(Q525_00525DC0* q); }
 struct W525_00525DC0 { P525_00525DC0* p; Q525_00525DC0* key; };
 struct S525_00525DC0 {
     V16 V16 V4 virtual bool Init(P525_00525DC0* p, Q525_00525DC0* q, int f);
-    char pad[0xa04 - 4];
+    char pad_0x4[0xa04 - 4];
     std::list<W525_00525DC0> lst;
     bool Initiate(Occ525_00525DC0* o, P525_00525DC0* p);
 };

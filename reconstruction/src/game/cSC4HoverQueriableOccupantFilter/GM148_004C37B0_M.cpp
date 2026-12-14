@@ -1,6 +1,6 @@
-struct G148_P_004C37B0 { virtual void p0(); virtual void p1(); virtual void p2(); virtual char Has(unsigned id); };
+struct G148_P_004C37B0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual char Has(unsigned id); };
 struct G148_O_004C37B0 {
-    virtual void o0(); virtual void o1(); virtual void o2(); virtual void o3(); virtual void o4(); virtual void o5();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();
     virtual G148_P_004C37B0* Props();
     virtual unsigned Type();
 };

@@ -13,7 +13,7 @@ struct Svc836a { V1 V1 V1 virtual bool M0C(void *k, unsigned id, void **out, int
 extern Svc836a *DAT_00b43ca8;
 void *__cdecl New_005e55e0(unsigned n);
 struct Obj836a { V1 V1 virtual void Release(); };
-struct This836a { V4 V1 V1 virtual Q836a *M18(); char pad[0xe8]; int fec; void Sel(); void assignCohort_00669b90(void *o); };
+struct This836a { V4 V1 V1 virtual Q836a *M18(); char pad_0xad[0xe8]; int fec; void Sel(); void assignCohort_00669b90(void *o); };
 #pragma code_seg(".text$00669CB0")
 void This836a::Sel()
 {

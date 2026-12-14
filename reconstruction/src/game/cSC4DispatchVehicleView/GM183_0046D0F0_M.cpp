@@ -1,5 +1,5 @@
 struct G183_M_0046D0F0 {
-    virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
     virtual unsigned Type();
 };
 struct G183_N_0046D0F0 {
@@ -8,7 +8,7 @@ struct G183_N_0046D0F0 {
 };
 struct G183_P_0046D0F0 { void H_0046C8B0(void *p); };
 struct G183_S_0046D0F0 {
-    char pad[0x3c];
+    char pad_0xad[0x3c];
     G183_N_0046D0F0 *head;
     bool DoMessage(G183_M_0046D0F0 *m);
 };

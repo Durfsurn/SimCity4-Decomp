@@ -9,7 +9,7 @@ struct K_6ea_006EA840 { unsigned t, g, i; };
 struct RM_6ea_006EA840 { V1_006EA840(0) V1_006EA840(1) V1_006EA840(2) virtual bool Load(K_6ea_006EA840 *, unsigned, R_6ea_006EA840 **, int, int); };
 extern RM_6ea_006EA840 *g_6ea_b43ca8_006EA840;
 struct PD_6ea_006EA840 {
-    void *vt; char p4[8]; bool m0c; char p0d[7]; unsigned m14; int m18; char p1c[0x54 - 0x1c];
+    void *vt; char pad_u1[8]; bool m0c; char pad_0xd[7]; unsigned m14; int m18; char pad_0x1c[0x54 - 0x1c];
     std::vector<unsigned> v54;
     void readTunableVars(); bool LoadLot_006EA840(int);
 };

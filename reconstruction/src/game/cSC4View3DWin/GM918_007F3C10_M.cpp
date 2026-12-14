@@ -46,7 +46,7 @@ struct Menu { V1 V1 virtual void Release(); };
 struct Msg712 { int f0, f4; unsigned f8; };
 struct View3D712 {
     V16 V16 V16 V4 V4 V4 virtual void CloseMenu();
-    char pad[0x200];
+    char pad_0xad[0x200];
     unsigned f204;
     Menu *FUN_007f06b0(unsigned, RbSet *, RbSet *, int, int);
     void FUN_007eaeb0(unsigned, int, unsigned, Menu *, unsigned, void *);

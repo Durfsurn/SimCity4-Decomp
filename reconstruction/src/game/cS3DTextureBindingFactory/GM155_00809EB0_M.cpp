@@ -5,7 +5,7 @@ struct G155Rec_00809EB0 { int *a; int *b; int c; int d; int e; int f; };
 struct G155T_00809EB0 { int *p; int n; };
 void G155Free_00809EB0(void *p);
 struct G155_00809EB0 {
-    char pad[0x78];
+    char pad_0xad[0x78];
     G155I_00809EB0 *i78;
     void Destroy(G155Rec_00809EB0 *rec);
 };

@@ -15,9 +15,9 @@ inline void G117E_Vec_0082CFF0::PushBack(const G117E_S_0082CFF0 &x)
     }
 }
 struct G117E_Ctx_0082CFF0 {
-    char pad0[0x44];
+    char pad_0xad0[0x44];
     G117E_S_0082CFF0 cur;
-    char pad1[0x88 - 0x54];
+    char pad_0x54[0x88 - 0x54];
     G117E_Vec_0082CFF0 vec;
     void Push();
 };

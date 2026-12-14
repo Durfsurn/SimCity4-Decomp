@@ -1,6 +1,6 @@
 //@@block 005FB9C0
-struct G13Bs_005FB9C0 { G13Bs_005FB9C0(); virtual void b(); char pad[0xdc - 4]; };
-struct G13Mq_005FB9C0 { void Ctor_005FB9C0(int); char pad[0x1c]; };
+struct G13Bs_005FB9C0 { G13Bs_005FB9C0(); virtual void b(); char pad_0x4[0xdc - 4]; };
+struct G13Mq_005FB9C0 { void Ctor_005FB9C0(int); char pad_0xad[0x1c]; };
 struct G13Reg_005FB9C0 : G13Bs_005FB9C0 {
 	int f[10]; float f104; bool b108, b109; int f10c, f110, f114; float f118, f11c; G13Mq_005FB9C0 m;
 	G13Reg_005FB9C0(); virtual void b();

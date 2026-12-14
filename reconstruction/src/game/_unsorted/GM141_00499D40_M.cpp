@@ -96,7 +96,7 @@ struct G141P_00499D40 {
     virtual int V66();
     virtual void SetStyle(int a, int b);
     G141T_00499D40* t;
-    char pad[0xd8 - 8];
+    char pad_0x8[0xd8 - 8];
     bool Base();
     void Base2();
     bool Init();

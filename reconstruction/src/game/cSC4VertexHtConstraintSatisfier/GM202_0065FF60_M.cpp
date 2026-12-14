@@ -2,7 +2,7 @@ struct G202C_0065FF60 { int a, b; float f; };
 struct G202N_0065FF60 { G202N_0065FF60 *next, *prev; G202C_0065FF60 v; };
 void *__cdecl G202A_0090CF54(unsigned);
 struct G202S_0065FF60 {
-    char pad[0x40];
+    char pad_0xad[0x40];
     G202N_0065FF60 *head;
     bool Mark_0065ECA0(int v, int k);
     void Ins(int a, int b, float f);

@@ -10,7 +10,7 @@ struct Occ6C5_006C5360 { V4 V4 V1 virtual Sub6C5_006C5360 *Sub(); V4 virtual voi
 struct Tm6C5_006C5360 { V16 V4 V4 V4 V1 V1 virtual float Height(int, int); V1 V1 V1 virtual bool Test(int, int); };
 struct Ter6C5_006C5360 { V64 V16 V16 V1 virtual void Find(int, int, int *, int *); };
 extern Tm6C5_006C5360 *DAT_00b43cf4_006C5360;
-struct Dev6C5_006C5360 { char pad[0x1c]; Ter6C5_006C5360 *ter; float Pick(Occ6C5_006C5360 *o, int, int, float *h); };
+struct Dev6C5_006C5360 { char pad_0xad[0x1c]; Ter6C5_006C5360 *ter; float Pick(Occ6C5_006C5360 *o, int, int, float *h); };
 #pragma code_seg(".text$006C5360")
 float Dev6C5_006C5360::Pick(Occ6C5_006C5360 *o, int, int, float *h)
 {

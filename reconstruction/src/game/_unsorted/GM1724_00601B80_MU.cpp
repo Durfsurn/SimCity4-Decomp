@@ -81,7 +81,7 @@ struct G1724M_00601B80_00601B80 : std::map<cRZString, G1724P_00601B80_00601B80> 
 	G1724P_00601B80_00601B80 &At(const cRZString &k); // 0x006019F0 operator[]
 };
 struct G1724_00601B80_00601B80 {
-	char pad[0x14];
+	char pad_0xad[0x14];
 	G1724M_00601B80_00601B80 table;
 	void Set(const cIGZString &name, uint32_t a, uint32_t b);
 };

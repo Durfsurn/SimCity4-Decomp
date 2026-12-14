@@ -461,7 +461,7 @@ struct Q47_G {
 };
 struct Q47_C { Q47_Rs *FUN_0067cc50(); };
 struct Q47_X { static void *FUN_005e55e0(int); };
-struct Q47_N { Q47_N(); char pad[0x40]; static void *operator new(unsigned int); };
+struct Q47_N { Q47_N(); char pad_0xad[0x40]; static void *operator new(unsigned int); };
 struct Q47 {
     virtual int q0(); virtual int q1(); virtual int q2();
     W4 W1 W1 W1

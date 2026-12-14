@@ -1,6 +1,6 @@
 #pragma pack(push,1)
 struct G62S_0081FA00 { int a, b, c, d; };
-struct G62J_0081FA00 { char pad[0x12]; G62S_0081FA00 m; bool Fn(const G62S_0081FA00 *s); };
+struct G62J_0081FA00 { char pad_0xad[0x12]; G62S_0081FA00 m; bool Fn(const G62S_0081FA00 *s); };
 #pragma pack(pop)
 #pragma code_seg(".text$0081FA00")
 bool G62J_0081FA00::Fn(const G62S_0081FA00 *s)

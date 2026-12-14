@@ -88,9 +88,9 @@ public:
 	int GlyphAdvance(const char *p, uint32_t n);
 
 	char pad4;                // +0x04 -> overlaid below
-	char pad[3];
+	char pad_0xad[3];
 	int refCount;             // +0x08 (shares the object's +8 with the glyph path's flags)
-	char padc[0x74 - 0x0c];
+	char pad_0xc[0x74 - 0x0c];
 	int m74;                  // +0x74
 	int pad78;
 	int encoding;             // +0x7C

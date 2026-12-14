@@ -1,12 +1,12 @@
 struct G198U_004B9B70 { virtual void d0(); virtual void AddRef(); virtual void Release(); };
 struct G198P_004B9B70 { int x, y; };
 struct G198_004B9B70 {
-    char pad[0x44];
+    char pad_0xad[0x44];
     bool m44;
-    char pad1[3];
+    char pad_0xad1[3];
     char m48[0x10];
     int m58, m5c, m60, m64;
-    char pad2[0x70 - 0x68];
+    char pad_0x68[0x70 - 0x68];
     G198U_004B9B70 *m70;
     bool FUN_004b8980(int a, int b, G198P_004B9B70 *p);
     bool FUN_004b8d10(int a, int b, void *p);

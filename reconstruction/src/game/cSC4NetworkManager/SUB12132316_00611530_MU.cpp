@@ -77,7 +77,7 @@ typedef unsigned char uchar;
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
 struct Ref_00611530 { virtual void v0_00611530(); virtual void AddRef(); virtual void Release(); };
-struct ORF_00611530 { ORF_00611530(int); char pad[0x10]; };
+struct ORF_00611530 { ORF_00611530(int); char pad_0xad[0x10]; };
 struct RP_00611530 { Ref_00611530* p; __forceinline RP_00611530(Ref_00611530* q) : p(q) { if (p) p->AddRef(); } };
 struct Net_00611530
 {

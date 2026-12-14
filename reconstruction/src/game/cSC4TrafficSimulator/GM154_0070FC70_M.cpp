@@ -1,7 +1,7 @@
-struct G154_N_0070FC70 { char pad[6]; unsigned char type; char pad2[13]; G154_N_0070FC70 *next; void Del_0070F040(int f); };
+struct G154_N_0070FC70 { char pad_0xad[6]; unsigned char type; char pad_0xad2[13]; G154_N_0070FC70 *next; void Del_0070F040(int f); };
 struct G154_T_0070FC70 { G154_N_0070FC70 **row; int a, b; };
 struct G154_Cls_0070FC70 {
-    char pad[0x7c];
+    char pad_0xad[0x7c];
     G154_T_0070FC70 *tab;
     void F(unsigned type, int i, int j);
 };

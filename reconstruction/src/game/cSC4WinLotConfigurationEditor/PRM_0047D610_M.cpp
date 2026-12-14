@@ -9,7 +9,7 @@ struct Str_47D610 { void *vt; char *b, *e, *c; int z; };
 #define SFREE(s) s.vt = (void *)0xa80810; if (s.b) Free_0090CF63(s.b);
 struct B_47D610 { D32(a) D8(b) D4(c) virtual int V44(unsigned, Str_47D610 *, unsigned, int, int); };
 struct C_47D610 { D4(a) virtual void V4(Str_47D610 *); };
-struct T_47D610 { char p0[4]; B_47D610 *b4; char p1[0x190 - 8]; C_47D610 *c190; int F(unsigned a, unsigned b); };
+struct T_47D610 { char pad_u1[4]; B_47D610 *b4; char pad_0x8[0x190 - 8]; C_47D610 *c190; int F(unsigned a, unsigned b); };
 #pragma code_seg(".text$0047D610")
 int T_47D610::F(unsigned a, unsigned b)
 {

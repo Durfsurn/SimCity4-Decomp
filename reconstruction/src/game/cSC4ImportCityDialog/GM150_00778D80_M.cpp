@@ -1,9 +1,9 @@
 struct G150A_00778D80 {
-    virtual void v0();
+    virtual void vfn_0x0();
     virtual void AddRef();
     virtual void Release();
-    virtual void v3();
-    virtual void v4();
+    virtual void vfn_0xc();
+    virtual void vfn_0x10();
     virtual int Init(int a);
     G150A_00778D80* Ctor(int a, int b);
     void Go(int a, int b, int c, int d);

@@ -178,7 +178,7 @@ public:
 	bool HasAlpha(uint32_t texture);                 // 0x0088A4F0
 	bool GetParams(uint32_t texture, sTexParams *out);   // 0x0088A6B0
 	bool IsTexture(uint32_t texture);                // 0x0088A450
-	struct sTexObj { char pad[0x2C]; void *surface; };
+	struct sTexObj { char pad_0xad[0x2C]; void *surface; };
 	sTexObj *GetEntry(uint32_t texture);             // 0x0088A550
 	void SetPriority(uint32_t texture, float priority);   // 0x0088A5A0
 	bool Init(uint32_t texture, uint32_t hints, uint32_t format, uint32_t width, uint32_t height, uint32_t levels);   // 0x0088A900
@@ -360,7 +360,7 @@ struct sRect4 { int32_t l, t, r, b; void Set(int32_t l_, int32_t t_, int32_t r_,
 inline void SetRect4(sRect4 *p, int32_t l, int32_t t, int32_t r, int32_t b) { p->l = l; p->t = t; p->r = r; p->b = b; }
 
 class cStageVector : public std::vector<sStage> { public: void resize(size_type n); };   // 0x00888670
-struct sDevCaps { char pad0[0x48]; uint32_t zCmpCaps; char pad4C[0x14]; uint32_t texFilterCaps; char pad64[0x48]; uint32_t stencilCaps; char padB0[8]; uint32_t blendStages; char padBC[0x30]; };   // D3DDEVICEDESC7 (0xEC bytes)
+struct sDevCaps { char pad_0xad0[0x48]; uint32_t zCmpCaps; char pad_0xad4c[0x14]; uint32_t texFilterCaps; char pad_0xad64[0x48]; uint32_t stencilCaps; char pad_0xadb0[8]; uint32_t blendStages; char pad_0xadbc[0x30]; };   // D3DDEVICEDESC7 (0xEC bytes)
 class cGDriver : public cIGZGBufferRegionExtension, public cIGZGSnapshotExtension,
 	public cIGZGLightingExtension, public cIGZGDriver, public cRZRefCount
 {
@@ -501,10 +501,10 @@ public:
 	uint32_t stageCount;   // +0x118
 	cStageVector stages;   // +0x11C
 	bool stagesDirty;   // +0x128
-	char pad129[0x3];
+	char pad_0xad129[0x3];
 	uint32_t unknown12C;   // +0x12C
 	bool flag130;   // +0x130
-	char pad131[0x3];
+	char pad_0xad131[0x3];
 	uint32_t pixelStoreAlign;   // +0x134
 	WNDPROC prevProc;   // +0x138
 	float f13C;   // +0x13C
@@ -522,12 +522,12 @@ public:
 	bool arraysDirty;   // +0x1C0
 	bool unknown1C1;   // +0x1C1
 	bool unknown1C2;   // +0x1C2
-	char pad1C3[0x1];
+	char pad_0xad1c3[0x1];
 	voidcp vertexPointer;   // +0x1C4
 	uint32_t modeCount;   // +0x1C8
 	uint32_t unknown1CC;   // +0x1CC
 	bool unknown1D0;   // +0x1D0
-	char pad1D1[0x3];
+	char pad_0xad1d1[0x3];
 	sGDMode mode;   // +0x1D4
 	uint32_t matrixMode;   // +0x208
 	uint32_t unknown20C;   // +0x20C
@@ -554,11 +554,11 @@ public:
 	int32_t unknown268;   // +0x268
 	bool b26C;   // +0x26C
 	bool b26D;   // +0x26D
-	char pad26E[0x2];
+	char pad_0xad26e[0x2];
 	std::vector<sRegion> regions;   // +0x270
 	bool b27C;   // +0x27C
 	bool b27D;   // +0x27D
-	char pad27E[0x2];
+	char pad_0xad27e[0x2];
 	D3DMATERIAL7 material;   // +0x280
 	cLightVector lights;   // +0x2C4
 	bool lightingOn;   // +0x2D0

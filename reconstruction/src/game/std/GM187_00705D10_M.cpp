@@ -14,12 +14,12 @@ struct G187Map_00704990_00705D10 {
     }
 };
 struct G187W_00705D10 {
-    char pad0[0x18];
+    char pad_0xad0[0x18];
     G187Map_00704990_00705D10 map;
-    char pad1[0x70 - 0x20];
-    void* p70; char pad2[0x7c - 0x74];
-    void* p7c; char pad3[0x88 - 0x80];
-    void* p88; char pad4[0x94 - 0x8c];
+    char pad_0x20[0x70 - 0x20];
+    void* p70; char pad_0x74[0x7c - 0x74];
+    void* p7c; char pad_0x80[0x88 - 0x80];
+    void* p88; char pad_0x8c[0x94 - 0x8c];
     void* p94;
     void Fn();
 };

@@ -1,4 +1,4 @@
-struct S7D_007D2720 { char on; char pad[0x37]; int v; };
+struct S7D_007D2720 { char on; char pad_0xad[0x37]; int v; };
 #pragma code_seg(".text$007D2720")
 void __fastcall FUN_007d2720_007D2720(char *p)
 {

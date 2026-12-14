@@ -379,19 +379,19 @@ struct gm1336_L7ADA00 { void *n; void Clear_00473ec0();
 struct gm1336_ARef7ADA00 { int *p; __forceinline ~gm1336_ARef7ADA00() { if (p) { VC0(p,2); } } };
 struct gm1336_C7ADA00
 {
-    char pad00[0x1c];
+    char pad_0xad00[0x1c];
     gm1336_ARef7ADA00 r1c;
     gm1336_ARef7ADA00 r20;
     gm1336_ARef7ADA00 r24;
     gm1336_ARef7ADA00 r28;
     gm1336_ARef7ADA00 r2c;
     gm1336_ARef7ADA00 r30;
-    char pad34[4];
+    char pad_0xad34[4];
     std::vector<int> v38;
     std::vector<int> v44;
     std::vector<int> v50;
     std::vector<int> v5c;
-    char pad68[8];
+    char pad_0xad68[8];
     gm1336_L7ADA00 l70;
     std::vector<int> v74;
     ~gm1336_C7ADA00();

@@ -2,11 +2,11 @@
 struct G183_C_007FB1E0_007FB1E0 {
     virtual void v0_007FB1E0(); virtual void v1_007FB1E0(); virtual void v2_007FB1E0(); virtual void v3(); virtual void v4(); virtual void v5_007FB1E0(); virtual void v6_007FB1E0(); virtual void v7_007FB1E0(); virtual void v8_007FB1E0(); virtual void v9_007FB1E0(); virtual void v10_007FB1E0(); virtual void v11_007FB1E0();
     virtual int Count_007FB1E0();
-    char pad[0x9c - 4];
+    char pad_0x4[0x9c - 4];
     unsigned char flag;
-    char pad1[2];
+    char pad_0xad1[2];
     unsigned char frame;
-    char pad2[4];
+    char pad_0xad2[4];
     int d_a4;
     unsigned char mode;
     signed char dir;

@@ -164,7 +164,7 @@ struct Str_00673CF0 { void* vt; SS_00673CF0 s; int rc; };
 extern "C" SS_00673CF0* FUN_0041e270_00673CF0(SS_00673CF0*, SS_00673CF0*, const char*);
 extern "C" void FUN_0090f574_00673CF0(Str_00673CF0*, const char*, ...);
 struct Ini_00673CF0 { char d[0x3c]; Ini_00673CF0(); ~Ini_00673CF0(); void SetPath(Str_00673CF0*); char Has(Str_00673CF0*); char Enum(Str_00673CF0*, void*, int); };
-struct TN_00673CF0 { int color; TN_00673CF0* parent; TN_00673CF0* left; TN_00673CF0* right; char p10[0x40]; uint type; char p54[0x14]; uint id; };
+struct TN_00673CF0 { int color; TN_00673CF0* parent; TN_00673CF0* left; TN_00673CF0* right; char pad_0x10[0x40]; uint type; char pad_0x54[0x14]; uint id; };
 extern char PTR_FUN_00a80810_00673CF0;
 extern Str_00673CF0 DAT_00b4693c_00673CF0;
 extern char DAT_00b468f0_00673CF0;

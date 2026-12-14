@@ -1,5 +1,5 @@
-struct A_8024F0_008024F0 { char pad[0x2c]; short rc; void AddRef() { ++rc; } void Release(); /* 0x50c660 */ };
-struct B_8024F0_008024F0 { char pad[0xc]; short rc; void AddRef() { ++rc; } void Release(); /* 0x6160d0 */ };
+struct A_8024F0_008024F0 { char pad_0xad[0x2c]; short rc; void AddRef() { ++rc; } void Release(); /* 0x50c660 */ };
+struct B_8024F0_008024F0 { char pad_0xad[0xc]; short rc; void AddRef() { ++rc; } void Release(); /* 0x6160d0 */ };
 struct C_8024F0_008024F0 { short rc; void AddRef() { ++rc; } void Release(); /* 0x616490 */ };
 template <class T> struct IP_8024F0_008024F0 {
     T *p;

@@ -1,4 +1,4 @@
-struct G113O_00562C90 { virtual void o0(); virtual void o1(); virtual void o2(); virtual void o3(); virtual void o4(); virtual void o5(); virtual void o6(); virtual unsigned Type(); };
+struct G113O_00562C90 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual unsigned Type(); };
 struct G113S_00562C90 { bool Inc(G113O_00562C90 *o); };
 #pragma code_seg(".text$00562C90")
 bool G113S_00562C90::Inc(G113O_00562C90 *o)

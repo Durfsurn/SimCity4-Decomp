@@ -99,9 +99,9 @@ struct Tank_0054C880 {
 };
 struct PV_0054C880 { void** vb; void** ve; void** vc; unsigned size() const { return ve - vb; } void*& operator[](unsigned n) { return vb[n]; } };
 struct TankF_0054C880 {
-    char p0[0x3c]; char x3c; char p3d[0xd3]; PV_0054C880 v110;
-    char p11c[0x224]; char x340; char p341[0xb]; float x34c; float x350; float x354;
-    char x358; char x359; char p35a[2]; void* x35c; void* x360; Eff_0054C880* x364;
+    char pad_u1[0x3c]; char x3c; char pad_0x3d[0xd3]; PV_0054C880 v110;
+    char pad_0x11c[0x224]; char x340; char pad_0x341[0xb]; float x34c; float x350; float x354;
+    char x358; char x359; char pad_0x35a[2]; void* x35c; void* x360; Eff_0054C880* x364;
 };
 struct TankB_0054C880 { void FUN_0055b9b0(); };
 struct VBq_0054C880 { int x; };

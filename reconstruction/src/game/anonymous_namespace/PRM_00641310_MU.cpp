@@ -3,9 +3,9 @@ struct G179_M_00641310_00641310 {
     short F0030(int* out, unsigned* key);
     int* F0D40(unsigned* key);
 };
-struct G179_O_00641310_00641310 { char pad[4]; unsigned lo; unsigned hi; char pad2[0x16c - 0xc]; G179_M_00641310_00641310 map; };
+struct G179_O_00641310_00641310 { char pad_0xad[4]; unsigned lo; unsigned hi; char pad_0xc[0x16c - 0xc]; G179_M_00641310_00641310 map; };
 struct G179_C_00641310_00641310 {
-    char pad[0x20]; unsigned key;
+    char pad_0xad[0x20]; unsigned key;
     int FDDF0_00641310();
     bool FEA50_00641310(G179_O_00641310_00641310* o, int* v);
     bool Run(G179_O_00641310_00641310* o);

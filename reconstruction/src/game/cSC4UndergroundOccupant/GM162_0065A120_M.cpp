@@ -99,7 +99,7 @@ struct G162Occ_0065A120 {
   virtual void d96();
   virtual void d97();
   virtual int M98(G162Occ_0065A120 *o, int p, int n);
-  char pad[0xfc - 4]; int f_fc; char pad1[0x23c - 0x100]; int x23c; int x240; char pad2[0x264 - 0x244]; int x264;
+  char pad_0x4[0xfc - 4]; int f_fc; char pad_0x100[0x23c - 0x100]; int x23c; int x240; char pad_0x244[0x264 - 0x244]; int x264;
   int F(G162Occ_0065A120 *o, int p, int n);
 };
 extern int DAT_00b0cfe8[];

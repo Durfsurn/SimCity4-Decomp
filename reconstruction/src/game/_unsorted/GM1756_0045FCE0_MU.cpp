@@ -1,8 +1,8 @@
 struct G281R_0045FCE0_0045FCE0 { unsigned int *row; int a, b; };
 struct G281_0045FCE0_0045FCE0 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     long shift;
-    char pad2[0x38 - 0x20];
+    char pad_0x20[0x38 - 0x20];
     G281R_0045FCE0_0045FCE0 *rows;
     unsigned F(int x, int y, int w, int h);
 };

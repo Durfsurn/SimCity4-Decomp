@@ -15,7 +15,7 @@ struct InputStream {
 	void *nonRamID;                 // +8
 	unsigned char byteBuf;          // +0xC
 	unsigned char cache[512];       // +0xD
-	unsigned char pad20D[3];
+	unsigned char pad_0xad20d[3];
 	unsigned long cacheRemaining;   // +0x210
 	unsigned long cacheCount;       // +0x214
 	unsigned long cachePos;         // +0x218
@@ -101,7 +101,7 @@ void *New_8A7A36(tsiMemObject *mem, int flag, InputStream *in);
 void *New_8A7B4C(tsiMemObject *mem, InputStream *in);
 void *New_8A6CF5(tsiMemObject *mem, InputStream *in, sfntClass *t);
 struct CbInfo { long a; HmtxCB cb; long ctx[4]; };
-struct T1Info { char pad[0x214]; long v214; short v218, v21a; };
+struct T1Info { char pad_0xad[0x214]; long v214; short v218, v21a; };
 void tsi_DeleteMemhandler(tsiMemObject *t);
 int SizeInStream(InputStream *in);                         // 89AB40
 T1Info *New_T1Font(tsiMemObject *mem, InputStream *in, long size);   // 8A1834

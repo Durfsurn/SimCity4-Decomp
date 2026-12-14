@@ -160,7 +160,7 @@ virtual void d54();
 virtual void d55();
 virtual void d56();
 virtual int Has(int m);
-char pad[0x40 - 4];
+char pad_0x4[0x40 - 4];
 int f40;
 void Base_0052FF60(int a);
 void F_00543D60();

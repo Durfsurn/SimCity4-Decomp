@@ -7,9 +7,9 @@ struct ARC_005AAE80_005AAE80 {
     ARC_005AAE80_005AAE80 &operator=(const ARC_005AAE80_005AAE80 &o);
 };
 struct Part_005AAE80_005AAE80 {
-    char pad0[0xb];
+    char pad_0xad0[0xb];
     unsigned char enabled;       // +0xb
-    char pad0c[4];
+    char pad_0xad0c[4];
     ARC_005AAE80_005AAE80 geom;           // +0x10
 };
 struct ISrc_005AAE80_005AAE80 {
@@ -21,7 +21,7 @@ struct ISrc_005AAE80_005AAE80 {
     virtual Part_005AAE80_005AAE80 *GetAt(unsigned i);  // +0x18
 };
 struct cSC4GeometrySourcedParticlesEffect_005AAE80_005AAE80 {
-    char pad0[0x248];
+    char pad_0xad0[0x248];
     std::vector<ARC_005AAE80_005AAE80> parts;          // +0x248
     ISrc_005AAE80_005AAE80 *src;          // +0x254
     void Update_005AAE80();

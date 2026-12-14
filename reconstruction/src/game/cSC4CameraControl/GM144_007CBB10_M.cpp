@@ -21,7 +21,7 @@ struct G144S_007CBB10 {
 };
 void G144_wr_007CBB10(G144S_007CBB10 *s, void *p);
 struct G144_007CBB10 {
-    char p0[0x44]; char blk[0x100-0x44]; int f100, f104, f108, f10c, f110, f114;
+    char pad_u1[0x44]; char blk[0x100-0x44]; int f100, f104, f108, f10c, f110, f114;
     bool F(G144S_007CBB10 *s);
 };
 #pragma code_seg(".text$007CBB10")

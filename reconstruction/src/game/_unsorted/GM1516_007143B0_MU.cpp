@@ -249,10 +249,10 @@ struct M_714_007143B0 {
         return (y == header || k < y->key) ? header : y;
     }
 };
-struct El_714_007143B0 { M_714_007143B0 m; char pad[0x1c - 12]; };
+struct El_714_007143B0 { M_714_007143B0 m; char pad_0xc[0x1c - 12]; };
 struct Out_714_007143B0 { unsigned int *b; unsigned int *e; unsigned int *cap; void assign(unsigned int n, const unsigned int &v); };
 struct C_714_007143B0 {
-    char pad[0x70]; El_714_007143B0 *eb; El_714_007143B0 *ee; El_714_007143B0 *ec;
+    char pad_0xad[0x70]; El_714_007143B0 *eb; El_714_007143B0 *ee; El_714_007143B0 *ec;
     void F(unsigned int key, Out_714_007143B0 *out);
 };
 #pragma code_seg(".text$007143B0")

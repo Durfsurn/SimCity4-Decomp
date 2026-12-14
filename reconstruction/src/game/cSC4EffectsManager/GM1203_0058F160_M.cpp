@@ -82,10 +82,10 @@ struct cISC4EffectsManagerDraw_VT {        // interface of cSC4EffectsManager, 4
 };
 // ---- end generated types ----
 struct G167Str_58F160 { virtual void x0();virtual void x1();virtual void x2();virtual void x3();virtual void x4(); virtual const char *S(); };
-struct G167A_58F160 { virtual void y0();virtual void y1();virtual void y2(); virtual int Cnt(); virtual void z0();virtual void z1();virtual void z2();virtual void z3();virtual void z4();virtual void z5();virtual void z6();virtual void z7();virtual void z8();virtual void z9();virtual void z10();virtual void z11(); virtual G167Str_58F160 *Get(int i); };
+struct G167A_58F160 { virtual void vfn_0x0();virtual void vfn_0x4();virtual void vfn_0x8(); virtual int Cnt(); virtual void z0();virtual void z1();virtual void z2();virtual void z3();virtual void z4();virtual void z5();virtual void z6();virtual void z7();virtual void z8();virtual void z9();virtual void z10();virtual void z11(); virtual G167Str_58F160 *Get(int i); };
 double __cdecl G167Atof_0090FC5B(const char *s);
 struct G167X_58F160 {
-    char pad[0xdbc]; int mdbc; int pad2; float mdc4, mdc8, mdcc;
+    char pad_0xad[0xdbc]; int mdbc; int pad2; float mdc4, mdc8, mdcc;
     void Go(bool b);
     bool F(G167A_58F160 *a);
 };

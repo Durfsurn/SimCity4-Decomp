@@ -169,8 +169,8 @@ extern undefined PTR_PTR_00aa7db8;
 extern "C" void* __cdecl memcpy(void*, const void*, unsigned int);
 #pragma intrinsic(memcpy)
 void* __cdecl k619_new(int); void __cdecl k619_free(void*);
-struct K619_E { unsigned char k; char p[3]; int v; };
-struct K619_T { unsigned char n; char p[3]; unsigned char k0; char p2[3]; int v0; K619_E* arr; void Set(unsigned char k, int v); };
+struct K619_E { unsigned char k; char pad_u1[3]; int v; };
+struct K619_T { unsigned char n; char pad_u2[3]; unsigned char k0; char pad_u3[3]; int v0; K619_E* arr; void Set(unsigned char k, int v); };
 #pragma code_seg(".text$00619A40")
 void K619_T::Set(unsigned char k, int v)
 {

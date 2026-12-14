@@ -115,8 +115,8 @@ struct IW_529_00529560 { V4 V1 V1 virtual float Water(u32_00529560 x, u32_005295
 struct IT_529_00529560 { V4 V4 V4 V1 virtual float Alt(float x, float z); };
 extern IA_529_00529560* g_b43cec_529_00529560; extern IW_529_00529560* g_b43cf0_529_00529560; extern IT_529_00529560* g_b43cf4_529_00529560;
 struct ISub_529_00529560 { V4 V4 V1 virtual void SetPos(V3_529_00529560*); };
-struct Ctrl_529_00529560 { virtual void c0_00529560(); virtual void AddRef(); virtual void Release(); char pad[8]; ISub_529_00529560 sub; static void* New(u32_00529560); Ctrl_529_00529560* Ctor(); };
-struct Mgr_529_00529560 { char pad[0xa50]; ISub_529_00529560* a50; char pad2[0xab8 - 0xa54]; W_prmw_00529560<int> ab8; char pad3[0xad8 - 0xabc]; unsigned short cx, cz;
+struct Ctrl_529_00529560 { virtual void c0_00529560(); virtual void AddRef(); virtual void Release(); char pad_0xad[8]; ISub_529_00529560 sub; static void* New(u32_00529560); Ctrl_529_00529560* Ctor(); };
+struct Mgr_529_00529560 { char pad_0xad[0xa50]; ISub_529_00529560* a50; char pad_0xa54[0xab8 - 0xa54]; W_prmw_00529560<int> ab8; char pad_0xabc[0xad8 - 0xabc]; unsigned short cx, cz;
   bool FindClosest_00529560(unsigned short* cell, void* out); void SetTarget_00529560(ISub_529_00529560*); void Update(); };
 template <class T> inline T *W_addr_00529560(T &r) { return &r; }
 #pragma code_seg(".text$00529560")

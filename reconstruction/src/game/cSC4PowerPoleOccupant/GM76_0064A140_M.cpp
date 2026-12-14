@@ -1,10 +1,10 @@
 struct G76M_0064A140 {
-	virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3();
+	virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
 	virtual unsigned Type();
-	virtual void d5(); virtual void d6(); virtual void d7(); virtual void d8(); virtual void d9();
+	virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24();
 	virtual int Data();
 };
-struct G76B_0064A140 { char pad[4]; };
+struct G76B_0064A140 { char pad_0xad[4]; };
 struct G76W_0064A140 : G76B_0064A140 {
 	int x;
 	void Do_0064A0F0(int a);

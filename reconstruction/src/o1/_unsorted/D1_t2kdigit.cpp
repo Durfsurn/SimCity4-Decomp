@@ -14,7 +14,7 @@ struct InputStream {
 	void *nonRamID;                 // +8
 	unsigned char byteBuf;          // +0xC
 	unsigned char cache[512];       // +0xD
-	unsigned char pad20D[3];
+	unsigned char pad_0xad20d[3];
 	unsigned long cacheRemaining;   // +0x210
 	unsigned long cacheCount;       // +0x214
 	unsigned long cachePos;         // +0x218
@@ -52,7 +52,7 @@ __forceinline int RUB(InputStream *in)
 #define ReadUnsignedByteMacro(in, dst) dst = RUB(in)
 void tsi_EmergencyShutDown(tsiMemObject *t);   // 0x0089A632
 long Size_InputStream(InputStream *in);   // 0x0089AB40
-struct T1Rec { char pad[0x214]; long f214; short f218; short f21a; };
+struct T1Rec { char pad_0xad[0x214]; long f214; short f218; short f21a; };
 struct sfntClass;
 typedef void (*GlyphProcA)(void *a);
 struct sfntClass {

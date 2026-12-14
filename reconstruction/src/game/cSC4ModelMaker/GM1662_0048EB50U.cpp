@@ -1,7 +1,7 @@
 //@@block 0048EB50
 #define RNDM_0048EB50(e, stmt) { float rx = (e); float rt = (rx - 0.5f) + 12582912.0f; int ri = *(int *)&rt - 0x4b400000; if (rx == (float)(ri + 1)) ri = ri + 1; stmt }
 struct Ob48_0048EB50 { char d[0x22]; Ob48_0048EB50(); ~Ob48_0048EB50(); bool Get(unsigned *a, unsigned *b); };
-struct M48_0048EB50 { char pad[0x78]; int r[5]; void F(); };
+struct M48_0048EB50 { char pad_0xad[0x78]; int r[5]; void F(); };
 #pragma code_seg(".text$0048EB50")
 void M48_0048EB50::F()
 {

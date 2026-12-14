@@ -17,7 +17,7 @@ struct X6_0064FD00 { V4_0064FD00(xa) V1_0064FD00(xb) V1_0064FD00(xc) virtual int
 extern Svc_0064FD00 *g_B43D14_0064FD00;
 extern X6_0064FD00 *g_B43D08_0064FD00;
 struct S_0064FD00_0064FD00 {
-	char pad[0x48];
+	char pad_0xad[0x48];
 	W *w;
 	int F(int a, int b);
 };

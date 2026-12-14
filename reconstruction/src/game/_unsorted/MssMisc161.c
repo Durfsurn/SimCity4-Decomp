@@ -2,20 +2,20 @@
 // flags.rsp (/O2-like) reproduces these functions byte for byte; the original has 0x90
 // padding up to the next 16-byte boundary after each one.  Names inferred.
 typedef struct MSSVOICE {                  // 0x50 bytes
-	char pad0[0x34];
+	char pad_0xad0[0x34];
 	int (*fn34)(int a, int b);
 	int arg38;
 	void *rd3c;
-	char pad40[0x50 - 0x40];
+	char pad_0x40[0x50 - 0x40];
 } MSSVOICE;
 extern MSSVOICE *gMssVoices;               // 0xB52A78
 
 typedef struct RD {
 	int proc;
-	char pad[0x1c - 4];
+	char pad_0x4[0x1c - 4];
 	int f1c, f20, f24, f28, f2c;
 } RD;
-typedef struct SRC { int f0; char pad[0x10 - 4]; int f10, f14, f18; int f1c; int f20; int f24; } SRC;
+typedef struct SRC { int f0; char pad_0x4[0x10 - 4]; int f10, f14, f18; int f1c; int f20; int f24; } SRC;
 
 extern int Mss_869380(void);
 extern int Mss_86f0e0(int a, int b);

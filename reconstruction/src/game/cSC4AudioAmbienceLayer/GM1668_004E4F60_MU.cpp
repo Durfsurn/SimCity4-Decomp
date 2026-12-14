@@ -33,7 +33,7 @@ struct cSC4AudioAmbienceLayer_VT_004E4F60 {        // vtable 00a934a8, 29 slots 
 // ---- end generated types ----
 //@@block 004E4F60
 struct G230S_T_004E4F60 {
-    virtual void v0_004E4F60(); virtual void AddRef(); virtual void Release();
+    virtual void vfn_0x0(); virtual void AddRef(); virtual void Release();
     G230S_T_004E4F60* Ctor_004F12E0(int a);
     void Fn_00648F00();
 };
@@ -50,7 +50,7 @@ struct G230S_R_004E4F60 {
     }
 };
 struct G230S_X_004E4F60 {
-    char pad[0x20];
+    char pad_0xad[0x20];
     int f20, f24;
     G230S_R_004E4F60 r28, r2c, r30;
     int f34;

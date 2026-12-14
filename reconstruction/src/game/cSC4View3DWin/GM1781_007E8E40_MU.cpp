@@ -14,10 +14,10 @@ struct W_7E_007E8E40 {
 struct ENode_7E_007E8E40 { ENode_7E_007E8E40* next; ENode_7E_007E8E40* prev; int d0, d1; char a[0x14]; char b[0x14]; int n; };
 struct IPick_7E_007E8E40 { V16 V16 V1 V1 virtual void f88(void*, long*, long*); };
 struct View_7E_007E8E40 {
-    char pad[0xc];
+    char pad_0xad[0xc];
     char m0c[4];
     IPick_7E_007E8E40* m10;
-    char pad2[0x3d8 - 0x14];
+    char pad_0x14[0x3d8 - 0x14];
     W_7E_007E8E40* m3d8;
     ENode_7E_007E8E40* m3dc;
     int m3e0;

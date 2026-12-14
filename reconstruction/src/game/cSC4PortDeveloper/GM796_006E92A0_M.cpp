@@ -16,12 +16,12 @@ struct L { V1 virtual void lock(); virtual void unlock(); V1 V1 V1 virtual O *ge
 struct K { V4 V4 virtual int conv(int); };
 struct W { V16 V16 V4 virtual G *group(); };
 struct C { V16 V4 V1 V1 V1 virtual char make(int, int, int, int, int, O **); };
-struct Rec { char p[0xc]; char dirty; char q; short x; short z; char r[6]; char busy; char s[7]; O *o; };
+struct Rec { char pad_u1[0xc]; char dirty; char q; short x; short z; char r[6]; char busy; char s[7]; O *o; };
 extern L *DAT_00b43d08;
 extern K *DAT_00b43d18;
 extern W *DAT_00b43d68;
 struct S {
-    char p[0x24]; C *m24;
+    char pad_u2[0x24]; C *m24;
     char F(Rec *rec, int key);
 };
 #pragma code_seg(".text$006E92A0")

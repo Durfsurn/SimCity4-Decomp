@@ -20,19 +20,19 @@ inline bool operator==(const E29_00529ED0 &e, const K29_00529ED0 &k) { return e.
 #include <algorithm>
 struct S529_00529ED0 {
     V16 V16 V4 V1 V1 virtual void f98_00529ED0();
-    char p0[0x9f0 - 4];
+    char pad_0x4[0x9f0 - 4];
     unsigned char b9f0;
-    char p1[3];
+    char pad_u1[3];
     O29_00529ED0 *f9f4;
-    char p2[0xa04 - 0x9f8];
+    char pad_0x9f8[0xa04 - 0x9f8];
     std::list<E29_00529ED0> lst;
-    char p3[0xa2c - 0xa08];
+    char pad_0xa08[0xa2c - 0xa08];
     A29_00529ED0 *fa2c;
-    char p4[0xa4c - 0xa30];
+    char pad_0xa30[0xa4c - 0xa30];
     int fa4c;
-    char p5[0xa94 - 0xa50];
+    char pad_0xa50[0xa94 - 0xa50];
     int fa94;
-    char p6[4];
+    char pad_u2[4];
     R29_00529ED0 fa9c;
     R29_00529ED0 faa0;
     void F528ed0_00529ED0(int, int *, int);

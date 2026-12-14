@@ -10,12 +10,12 @@ extern Reg_0046D810_0046D810 *DAT_00b43ccc_0046D810;
 extern void *DAT_00b43ca4_0046D810;
 struct NodeB_0046D810_0046D810 { int color; NodeB_0046D810_0046D810 *parent; NodeB_0046D810_0046D810 *left; NodeB_0046D810_0046D810 *right; };
 struct NodeA_0046D810_0046D810 : NodeB_0046D810_0046D810 {
-    unsigned char key; char pad11[0x1c - 0x11];
+    unsigned char key; char pad_0x11[0x1c - 0x11];
     IRel_0046D810_0046D810 *obj;      // +0x1c
     int tex;                 // +0x20
-    char pad24[0x114 - 0x24];
+    char pad_0x24[0x114 - 0x24];
     VB_0046D810_0046D810 *vb;         // +0x114
-    char pad118[0x120 - 0x118];
+    char pad_0x118[0x120 - 0x118];
     Proc_0046D810_0046D810 *proc;     // +0x120
 };
 __forceinline NodeB_0046D810_0046D810 *next_0046D810_0046D810(NodeB_0046D810_0046D810 *x)
@@ -50,10 +50,10 @@ struct Map_0046D810_0046D810 {
     }
 };
 struct View_0046D810_0046D810 {
-    char pad0[0xc];
+    char pad_0xad0[0xc];
     char reg[4];             // +0xc
     bool init;               // +0x10
-    char pad11[0x2c - 0x11];
+    char pad_0x11[0x2c - 0x11];
     TexB_0046D810_0046D810 *tex[7];   // +0x2c
     Map_0046D810_0046D810 map;        // +0x48
     void Shutdown();

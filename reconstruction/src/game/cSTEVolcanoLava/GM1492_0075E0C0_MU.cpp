@@ -421,11 +421,11 @@ struct Rect75_0075E0C0 { int x0, y0, x1, y1; bool Intersect(const Rect75_0075E0C
 struct PRS75_0075E0C0 { PRS75_0075E0C0* FUN_007d2b50(char,char,char,char,char,int,char,int,int,int,int,float,int,int); };
 extern PRS75_0075E0C0 g75_b4d4f8_0075E0C0;
 extern char g75_b4d4e9_0075E0C0;
-struct DC75_0075E0C0 { char p[0x30]; int m30; void SetRenderState(void*); void ResetMV(); };
+struct DC75_0075E0C0 { char pad_u1[0x30]; int m30; void SetRenderState(void*); void ResetMV(); };
 struct Ext75_0075E0C0 { void FUN_0075ca90(); };
 int __cdecl FUN_0075cd40__0075E0C0(int);
 struct Lava75_0075E0C0 {
-    char p[0x5c];
+    char pad_u2[0x5c];
     Rect75_0075E0C0 r5c;
     Rect75_0075E0C0 r6c;
     Rect75_0075E0C0 r7c;

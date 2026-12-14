@@ -77,11 +77,11 @@ public:
 	void Init9DB1BC();   // 0x009DB1BC
 	void Shut9DB279();   // 0x009DB279
 protected:
-	char pad0[0x28];
+	char pad_0xad0[0x28];
 	bool inited;   // +0x28
-	char pad1[0x168 - 0x29];
+	char pad_0x29[0x168 - 0x29];
 	int32_t curX, curY;   // +0x168
-	char pad2[0x1B8 - 0x170];
+	char pad_0x170[0x1B8 - 0x170];
 	uint32_t key1B8[2];
 	uint32_t key1C0[2];
 	uint32_t key1C8[2];

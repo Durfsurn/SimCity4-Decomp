@@ -3,18 +3,18 @@ struct Fmt {
     void Convert(const Fmt& src, const Fmt& dst);
 };
 struct cIStream {
-    virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5();
-    virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();
+    virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28();
     virtual void GetFormat(Fmt* out);
 };
 class cMpegBase {
 public:
-    virtual void v0();
+    virtual void vfn_0x0();
     int m4;
     cIStream* m8;
     int mc, m10;
     Fmt m14;
-    char pad[0x3e - 0x24];
+    char pad_0x24[0x3e - 0x24];
     bool m3e;
     void SetFormat(const Fmt& f);
 };

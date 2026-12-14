@@ -1,6 +1,6 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
 struct Sink_0086AA10 { int (*fn)(Sink_0086AA10 *s, int n, int a, int b, int c); };
-struct Ent_0086AA10 { char pad[0xcc]; int src; char pd0[4]; Sink_0086AA10 *sink; char pd8[0xf8 - 0xd8]; int (*avail)(int src); char pfc[0x104 - 0xfc]; };
+struct Ent_0086AA10 { char pad_0xad[0xcc]; int src; char pad_0xd0[4]; Sink_0086AA10 *sink; char pad_0xd8[0xf8 - 0xd8]; int (*avail)(int src); char pad_0xfc[0x104 - 0xfc]; };
 extern Ent_0086AA10 *g_b50900_0086AA10;
 extern unsigned char g_b5093e_0086AA10;
 extern short g_b50a80_0086AA10;

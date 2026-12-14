@@ -23,13 +23,13 @@ public:
 	bool Method794BC();   // 0x009794BC
 	bool Method794FD();   // 0x009794FD
 private:
-	char pad00[0x44];
+	char pad_0xad00[0x44];
 	unsigned char flag44;     // +0x44
-	char pad45[3];
+	char pad_0xad45[3];
 	h13RdIface obj48;         // +0x48
-	char pad4C[0x7C];
+	char pad_0xad4c[0x7C];
 	h13RdIface obj0C8;        // +0xC8
-	char padCC[0x7C];
+	char pad_0xadcc[0x7C];
 	uint32_t state148;        // +0x148
 };
 

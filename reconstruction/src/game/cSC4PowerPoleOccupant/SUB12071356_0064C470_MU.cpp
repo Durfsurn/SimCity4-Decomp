@@ -4,9 +4,9 @@ struct Seg_0064C470 { int x; int y; int z; };
 
 class C64C_0064C470 {
 public:
-    char pad0[0xc0];
+    char pad_0xad0[0xc0];
     int dir;            // +0xc0
-    char pad1[0xf4 - 0xc4];
+    char pad_0xc4[0xf4 - 0xc4];
     Seg_0064C470 segs[2];        // +0xf4
     void Fn_0064c2c0_0064C470(int a, int b, Seg_0064C470* s);
     void FUN_0064c470();

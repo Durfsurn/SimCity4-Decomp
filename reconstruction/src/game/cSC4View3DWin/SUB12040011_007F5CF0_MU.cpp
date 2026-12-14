@@ -26,7 +26,7 @@ struct Entry_007F5CF0 { uint id; uint prio; cRZString s1; cRZString s2; uint x; 
 typedef std::list<Entry_007F5CF0> EList_007F5CF0;
 struct cSC4View3DWin_007F5CF0 {
   V4 V4 V1 V4 V16 V1  V1 V1 V4 V1 V1 V1 virtual void RemoveCursorText_007F5CF0(uint);
-  char pad[0x3d8];
+  char pad_0xad[0x3d8];
   EList_007F5CF0 texts;
   void FUN_007e8e40_007F5CF0();
   void SetCursorText(uint id, uint prio, cIGZString* s1, cIGZString* s2, uint x);

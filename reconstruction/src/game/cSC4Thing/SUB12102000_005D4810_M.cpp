@@ -18,7 +18,7 @@ struct cBase2 {
     virtual int Apply(cIGZStream* s, cIGZVariant* v);
 };
 struct cSC4Thing : cBase1, cBase2 {
-    char pad[0x28 - 0x0c];
+    char pad_0xc[0x28 - 0x0c];
     int m28;
     int m2c;
     int m30;

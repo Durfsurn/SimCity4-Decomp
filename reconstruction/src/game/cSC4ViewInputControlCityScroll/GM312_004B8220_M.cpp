@@ -1,5 +1,5 @@
-struct G312Rec_004B8220 { virtual void s0(); virtual void s1(); virtual void Release(); virtual void s3(); virtual void s4(); virtual void s5(); virtual void s6(); virtual unsigned Val(); };
-struct G312Svc_004B8220 { virtual void s0(); virtual void s1(); virtual void s2(); virtual bool Get(void* id, unsigned k, G312Rec_004B8220** out, int x, int y); };
+struct G312Rec_004B8220 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual unsigned Val(); };
+struct G312Svc_004B8220 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual bool Get(void* id, unsigned k, G312Rec_004B8220** out, int x, int y); };
 extern G312Svc_004B8220* DAT_00b43ca8;
 void FUN_005fd480(unsigned v, unsigned k, unsigned* out);
 #pragma code_seg(".text$004B8220")

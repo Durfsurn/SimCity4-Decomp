@@ -10,7 +10,7 @@ struct G169I_00441BD0 {
     virtual G169P_00441BD0* f18();
 };
 struct G169_00441BD0 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     G169I_00441BD0 *a18, *a1c, *a20;
     void F();
 };

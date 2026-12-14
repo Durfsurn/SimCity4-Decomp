@@ -4,9 +4,9 @@ struct G126L_00745760 { int v; int a; G126S_00745760 *b; unsigned short w;
   bool Ok_005D9670();
   void Dtor_005D9C30(); };
 struct G126T_00745760 {
-  char pad[0x5c];
+  char pad_0xad[0x5c];
   unsigned count;
-  char pad2[0x6c - 0x60];
+  char pad_0x60[0x6c - 0x60];
   char *data;
   bool Fn_00745760(G126S_00745760 *s);
 };

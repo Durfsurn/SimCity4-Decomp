@@ -5,7 +5,7 @@
 #define V4 V1 V1 V1 V1
 struct Strm { V4 V1 virtual char f14(void *v); V1 virtual char R16(unsigned short *v); V1 virtual char R32(unsigned *v); V1 V1 virtual char RF(float *v); V4 V1 virtual bool Fail(); };
 struct NO {
-    char p0[0x170]; float m170, m174, m178; char p17c[0x194 - 0x17c]; unsigned m194; float m198, m19c, m1a0, m1a4; unsigned m1a8; char m1ac[4];
+    char pad_u1[0x170]; float m170, m174, m178; char pad_0x17c[0x194 - 0x17c]; unsigned m194; float m198, m19c, m1a0, m1a4; unsigned m1a8; char m1ac[4];
     bool BRead(Strm *s); bool Read(Strm *s);
 };
 #pragma code_seg(".text$0061D9B0")

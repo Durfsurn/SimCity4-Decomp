@@ -29,25 +29,25 @@ template <class T> __forceinline void ReleaseRef_0056D0E0(T *&r)
 struct cPathSlot_0056D0E0
 {
     cIGZUnknown *obj;
-    char pad[0x2d];
+    char pad_0xad[0x2d];
     bool active;
-    char pad2[2];
+    char pad_0xad2[2];
     void Reset() { active = false; ReleaseRef_0056D0E0(obj); }
 };
 
 struct cWatercraftBase_0056D0E0 { void Shutdown_0050BA50(); };
 struct cWatercraft_0056D0E0 : cWatercraftBase_0056D0E0
 {
-    char pad0[4];
+    char pad_0xad0[4];
     cIUnknownSub_0056D0E0 sub;
-    char pad8[0x38 - 8];
+    char pad_0x8[0x38 - 8];
     char key38[0x1e4 - 0x38];
     cPathSlot_0056D0E0 slot[3];
     cISound_0056D0E0 *sound;
     cIGZUnknown *u284;
-    char pad288[0x318 - 0x288];
+    char pad_0x288[0x318 - 0x288];
     cIGZUnknown *u318;
-    char pad31c[0xdb0 - 0x31c];
+    char pad_0x31c[0xdb0 - 0x31c];
     cIEffect_0056D0E0 *fx[6];
     void Shutdown();
 };

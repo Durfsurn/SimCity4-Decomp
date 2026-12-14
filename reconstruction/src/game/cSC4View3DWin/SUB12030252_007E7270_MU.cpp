@@ -32,15 +32,15 @@ struct View3D_007E7270 {
     V16 V4 V4 V1 V1 V1 virtual void S27(int); V16 V4 V4 V4 V1 V1 V1 virtual void S59_007E7270();
     int a4, a8;
     W1_007E7270 w1;
-    char p10[0x18c - 0x10];
+    char pad_0x10[0x18c - 0x10];
     Ctl_007E7270* c18c;
-    char p190[0x1f8 - 0x190];
+    char pad_0x190[0x1f8 - 0x190];
     F1_007E7270* f1f8;
     int p1fc;
     long id200;
     int p204;
     int* cfg208;
-    char p20c[0x3d8 - 0x20c];
+    char pad_0x20c[0x3d8 - 0x20c];
     Tool_007E7270* t3d8;
     void InvokeSecondaryMenu(int id, Par_007E7270* par, int child, Menu_007E7270* menu, int rsc, int* cfg);
 };

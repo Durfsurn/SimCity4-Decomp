@@ -23,7 +23,7 @@ struct Entry {
     unsigned cnt;
     char f0c;
     unsigned char f0d;
-    char pad0e[2];
+    char pad_0xad0e[2];
     int f10;
     float t;
     unsigned tries;
@@ -34,11 +34,11 @@ struct Spawner {
     virtual int Spawn(int a, int* p, int* q, int b, int c, Tri* t, int d);
     V16 V16 V16 V4
     virtual int Attach(Item* it, int a, int b, int c, int d, int e);
-    char pad4[0x4c];
+    char pad_0xad4[0x4c];
     Rng rng;
-    char pad54[0xa28];
+    char pad_0xad54[0xa28];
     Finder* finder;
-    char pada80[0x28];
+    char pad_0xada80[0x28];
     Entry* begin;
     Entry* end;
     char Tick(float dt);

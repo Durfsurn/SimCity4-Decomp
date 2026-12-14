@@ -25,9 +25,9 @@ struct SvcP
 
 struct HookUser
 {
-	char pad[0x29];
+	char pad_0xad[0x29];
 	bool b29;
-	char pad2[0x90 - 0x2a];
+	char pad_0x2a[0x90 - 0x2a];
 	char f90[8];
 	unsigned f98;
 	void f996126(bool on);

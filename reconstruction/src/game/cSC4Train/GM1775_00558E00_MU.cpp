@@ -89,7 +89,7 @@ struct Car_P_00558E00 {
     V16 V16 V4 virtual void Slot36_00558E00(int a, int b);
     V4 V4 V4 V1 V1 V1 virtual char TryState(int s, int a, float b, int c, int d, int e, int f);
     V4 V1 V1 virtual int GetState();
-    char pad[0x54]; W_prmw_00558E00<float> dirx, diry, dirz; char pad2[0x30]; W_prmw_00558E00<int> m94; char pad3[0x238]; Car_P_00558E00** cb; Car_P_00558E00** ce;
+    char pad_0xad[0x54]; W_prmw_00558E00<float> dirx, diry, dirz; char pad_0xad2[0x30]; W_prmw_00558E00<int> m94; char pad_0xad3[0x238]; Car_P_00558E00** cb; Car_P_00558E00** ce;
     char HandleCollision(int a, int b);
 };
 #pragma code_seg(".text$00558E00")

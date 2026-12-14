@@ -177,7 +177,7 @@ struct BStr_00675DF0 {
 };
 struct BSrc_00675DF0 { V4 V4 V4 virtual int Info(); };
 struct BBuf_00675DF0 {
-    int f0; BSrc_00675DF0* src; char pad[0x28];
+    int f0; BSrc_00675DF0* src; char pad_0xad[0x28];
     void FUN_00602b70(int, int, int, int, int);
     void FUN_00602be0();
 };

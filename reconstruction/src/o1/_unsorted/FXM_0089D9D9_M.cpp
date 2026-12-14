@@ -38,14 +38,14 @@ void Fin_8aab3e(Obj_0089D9D9 *o, int f30, int cmd, long a, long b, long c, long 
 void DelObj_8ab42b(Obj_0089D9D9 *o);
 }
 struct T2KRec_0089D9D9 {
-	char p0[4];
+	char pad_u1[4];
 	tsiMemObject_0089D9D9 *mem;     // +4
-	char p8[0x30 - 8];
+	char pad_0x8[0x30 - 8];
 	int own118;            // +0x30
 	int own11c;            // +0x34
-	char p38[0x104 - 0x38];
+	char pad_0x38[0x104 - 0x38];
 	void *glyph;           // +0x104
-	char p108[0x118 - 0x108];
+	char pad_0x108[0x118 - 0x108];
 	void *buf118;          // +0x118
 	void *buf11c;          // +0x11c
 };

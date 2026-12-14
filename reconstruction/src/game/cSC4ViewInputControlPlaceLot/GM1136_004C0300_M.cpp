@@ -50,7 +50,7 @@ struct G306P1_004C0300 { virtual void v0();virtual void v1();virtual void v2();v
  virtual void v10();virtual void v11();virtual void v12();virtual void v13();virtual void v14();virtual void v15();virtual void v16();virtual void v17();virtual void v18();virtual void v19();
  virtual void v20();virtual void v21();virtual void v22();virtual void v23();virtual void v24();virtual void v25();virtual void v26();virtual void v27();virtual void v28();virtual void v29();
  virtual void v30();virtual void v31();virtual void v32();virtual void v33();virtual void v34();virtual void v35();virtual void v36();virtual void v37();virtual void v38();virtual void v39();
- virtual void v40();virtual void s41(unsigned);virtual void v42();virtual void v43();virtual void s44(int);virtual void v45();virtual void v46();virtual void v47();virtual void v48();
+ virtual void v40();virtual void vfn_0xa4(unsigned);virtual void v42();virtual void v43();virtual void vfn_0xb0(int);virtual void v45();virtual void v46();virtual void v47();virtual void v48();
  virtual G306Q_004C0300 *s49(int); };
 struct G306Y_004C0300 { virtual void v0();virtual void v1();virtual void v2();virtual void v3();virtual void v4();virtual void s5(int); };
 struct G306R_004C0300 { virtual void v0();virtual void v1();virtual void Release(); };
@@ -59,8 +59,8 @@ struct G306U_004C0300 { void F_005FB2A0(); };
 G306Y_004C0300 *F602180();
 extern G306N_004C0300 *DAT_00b43ccc;
 struct G306S_004C0300 {
-    char pad0[4]; char flag; char pad5[0x17]; G306P0_004C0300 *p1c; char pad20[8]; char sub28[0x24]; G306R_004C0300 *r4c; char pad50[0x18]; G306R_004C0300 *r68;
-    char pad6c[0x40]; G306U_004C0300 u_ac; char pad_b0[0x6b]; char f118; char pad119[0x27]; int f140;
+    char pad_0xad0[4]; char flag; char pad_0xad5[0x17]; G306P0_004C0300 *p1c; char pad_0xad20[8]; char sub28[0x24]; G306R_004C0300 *r4c; char pad_0xad50[0x18]; G306R_004C0300 *r68;
+    char pad_0xad6c[0x40]; G306U_004C0300 u_ac; char pad_b0[0x6b]; char f118; char pad_0xad119[0x27]; int f140;
     void F_004C0090(); void G_005FAFD0();
     bool F();
 };
@@ -75,8 +75,8 @@ bool G306S_004C0300::F()
         }
         if (f140)
             F602180()->s5(f140);
-        ((G306P1_004C0300 *)p1c)->s41(0xe9c877fa);
-        ((G306P1_004C0300 *)p1c)->s44(0);
+        ((G306P1_004C0300 *)p1c)->vfn_0xa4(0xe9c877fa);
+        ((G306P1_004C0300 *)p1c)->vfn_0xb0(0);
         ((G306P1_004C0300 *)p1c)->s49(0)->B_007D1D10();
         p1c->s49()->A_007D20E0();
         u_ac.F_005FB2A0();

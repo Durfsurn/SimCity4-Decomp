@@ -164,7 +164,7 @@ extern undefined PTR_PTR_00ab6718;
 #define W16 W4 W4 W4 W4
 struct E79 { W4 W4 virtual int Get(); };
 struct S79 { W16 W16 W16 W4 W4 W4 virtual void Show(int *, int *); };
-struct O79 { int p0; S79 s; char pad[0xdc - 8]; E79 **b; E79 **e; char p2[0xec - 0xe4]; int first; char p3[0xf8 - 0xf0]; int base; int w; int gap; };
+struct O79 { int p0; S79 s; char pad_0x8[0xdc - 8]; E79 **b; E79 **e; char pad_0xe4[0xec - 0xe4]; int first; char pad_0xf0[0xf8 - 0xf0]; int base; int w; int gap; };
 #pragma code_seg(".text$0079A480")
 bool __fastcall FUN_0079a480(int arg1, int _edx, int arg2, int *arg3, int *arg4)
 {

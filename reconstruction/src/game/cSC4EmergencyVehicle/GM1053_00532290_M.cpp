@@ -168,7 +168,7 @@ struct G1017l_RS : G1017l_VT, G1017l_S {
 extern "C" void __cdecl G1017l_Sprintf(G1017l_RS*, const char*, ...);
 struct G1017l_Veh {
     V16 V4 V4 V4 V1 V1 V1 virtual bool HasFlag(int f);
-    char pad[0x2c8 - 4]; unsigned char f2c8; char p2[3]; int f2cc;
+    char pad_0x4[0x2c8 - 4]; unsigned char f2c8; char pad_u1[3]; int f2cc;
     G1017l_RS* BaseText();
     G1017l_RS* GetText();
 };

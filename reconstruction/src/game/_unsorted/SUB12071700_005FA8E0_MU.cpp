@@ -10,7 +10,7 @@ struct FS6RZ_005FA8E0 { void* vt; FS6Str_005FA8E0 s; unsigned int rc;
     void FUN_00424380(void*); };
 struct FS6Tmp_005FA8E0 { void* vt; char* start; char* finish; char* eos; unsigned int rc;
     void FUN_00408480(const char*); };
-struct FS6Out_005FA8E0 { virtual void a0_005FA8E0(); virtual void a1_005FA8E0(); virtual void a2(); virtual bool FromChar(const char*, unsigned int); };
+struct FS6Out_005FA8E0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual bool FromChar(const char*, unsigned int); };
 struct FS6Mal_005FA8E0 { virtual long __stdcall QI_005FA8E0(void*, void**); virtual unsigned long __stdcall AddRef(); virtual unsigned long __stdcall Release();
     virtual void* __stdcall Alloc(unsigned int); virtual void* __stdcall Realloc_005FA8E0(void*, unsigned int); virtual void __stdcall Free(void*); };
 extern "C" __declspec(dllimport) long __stdcall SHGetSpecialFolderLocation_005FA8E0(void*, int, void**);

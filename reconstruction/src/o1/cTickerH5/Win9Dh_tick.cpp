@@ -223,12 +223,12 @@ protected:
 	uint32_t f1C;
 	uint32_t f20;
 	uint32_t f24;
-	char p28[0x3C - 0x28];
+	char pad_0x28[0x3C - 0x28];
 	uint32_t f3C;
 	uint32_t f40;
-	char p44[0x50 - 0x44];
+	char pad_0x44[0x50 - 0x44];
 	uint8_t flags50;
-	char p51[0x12A - 0x51];
+	char pad_0x51[0x12A - 0x51];
 	uint8_t f12A;
 	uint8_t f12B;
 	cTickOuterH5 *Outer() { return (cTickOuterH5 *)((char *)this - 0xD8); }

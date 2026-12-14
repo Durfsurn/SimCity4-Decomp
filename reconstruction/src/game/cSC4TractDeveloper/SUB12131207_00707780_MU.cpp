@@ -13,7 +13,7 @@ struct cSC4TractDeveloper_7780_00707780 {
     int target;
     int p8;
     bool initialized;
-    char pd[3];
+    char pad_u1[3];
     cIGZUnknown_7780_00707780 *m10;
     cIGZUnknown_7780_00707780 *m14, *m18, *m1c, *m20, *m24, *m28, *m2c, *m30, *m34, *m38, *m3c;
     void Setup_00707780();

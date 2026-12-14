@@ -1,5 +1,5 @@
 struct G78_006F35D0 {
-	char pad[0x10]; unsigned count;
+	char pad_0xad[0x10]; unsigned count;
 	void Resize_004F0940(unsigned);
 	void Ins_006F2A90(void *, int);
 	void *Run(void *k, int v);

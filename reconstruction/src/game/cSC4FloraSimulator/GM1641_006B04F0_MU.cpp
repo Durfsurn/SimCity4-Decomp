@@ -89,7 +89,7 @@ struct Obj9_006B04F0 { V4 V4 V1 V1 virtual void GetBBox(V3_9_006B04F0* mn, V3_9_
 struct Chk9_006B04F0 { V1 V1 V1 virtual bool Check(Obj9_006B04F0* p); };
 struct Self9_006B04F0 {
     V16 V4 V1 virtual void Query_006B04F0(V3_9_006B04F0* mn, V3_9_006B04F0* mx, int f);
-    char pad[0x24]; Chk9_006B04F0* chk;
+    char pad_0xad[0x24]; Chk9_006B04F0* chk;
     void F(Obj9_006B04F0* p, unsigned msg);
 };
 #pragma code_seg(".text$006B04F0")

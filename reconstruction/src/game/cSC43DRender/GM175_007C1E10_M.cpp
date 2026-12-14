@@ -1,11 +1,11 @@
 struct G175_V3_007C1E10 { float x, y, z; };
 struct G175_A_007C1E10 {
-	char pad[0x10]; int idx; char pad2[0x28 - 0x14]; int w; int h;
+	char pad_0xad[0x10]; int idx; char pad_0x14[0x28 - 0x14]; int w; int h;
 	void Conv(G175_V3_007C1E10 *v);
 };
 struct G175_T_007C1E10 {
-	char pad[0x114]; G175_A_007C1E10 *a;
-	char pad2[0x268 - 0x118]; float fx[4]; float fy[4];
+	char pad_0xad[0x114]; G175_A_007C1E10 *a;
+	char pad_0x118[0x268 - 0x118]; float fx[4]; float fy[4];
 	void F(float *out);
 };
 #pragma code_seg(".text$007C1E10")

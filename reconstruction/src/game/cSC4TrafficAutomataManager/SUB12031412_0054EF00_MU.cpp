@@ -10,7 +10,7 @@ struct TVec_0054EF00 { unsigned a; long b; int c; };
 struct TPos_0054EF00 { float x, y, z; };
 struct TLink_0054EF00 { TLink_0054EF00* next; int pad; struct TOcc_0054EF00* data; };
 struct TOcc_0054EF00 { V64 V64 V4 V4 V4 V1 virtual char Blocks(); };
-struct TCell_0054EF00 { char pad[0x1c]; TLink_0054EF00* head; char pad2[0x54 - 0x20]; TCell_0054EF00* next; };
+struct TCell_0054EF00 { char pad[0x1c]; TLink_0054EF00* head; char pad_0x20[0x54 - 0x20]; TCell_0054EF00* next; };
 struct TBounds_0054EF00 { V4 V4 V1 V1 V1 virtual void GetRect(TRect_0054EF00* r); };
 struct TPaths_0054EF00 {
   V1 V1 V1 virtual void** Lookup(int key, unsigned char zero);
@@ -57,9 +57,9 @@ struct TMgr_0054EF00 {
   V16 V16 V4 V4 V4 V1 V1 V1
   virtual int TypeA_0054EF00(int a);
   virtual int TypeB_0054EF00(int a);
-  char pad4[0x4c];
+  char pad_0xad4[0x4c];
   TRnd_0054EF00 rnd;
-  char pad51[0xa7c - 0x51];
+  char pad_0x51[0xa7c - 0x51];
   void* store;
   char CheckType_0054EF00(int t);
   char Spawn(TLayerOwner_0054EF00* o, int a2, int a3, float a4, unsigned char a5, unsigned char a6, double a7, float a9);

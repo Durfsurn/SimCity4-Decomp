@@ -21,7 +21,7 @@ public:
     void Rebuild_00485040();
     void Refresh_00485040();
     void Nudge(Obj_485040_00485040* o, int key, unsigned int mods);
-    char pad[0x128];
+    char pad_0xad[0x128];
     bool dirty;
 };
 //@@block 00485040

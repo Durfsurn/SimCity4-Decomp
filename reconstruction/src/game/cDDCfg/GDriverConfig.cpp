@@ -17,7 +17,7 @@ class cDDCfg : public cPrim, public cIItemList
 public:
 	bool Unpack98E880(cIStrOut *a, cIStrOut *b, u32 idx);
 	bool Unpack98E910(cIStrOut *a, cIStrOut *b);
-	char pad2[0x80 - 8];
+	char pad_0x8[0x80 - 8];
 	cIItem2 *item;       // +0x80
 };
 

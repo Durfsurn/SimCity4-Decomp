@@ -5,10 +5,10 @@ struct G163_Bud_0080BF90 { virtual void v0(); virtual void v1(); virtual void v2
 extern G163_City_0080BF90 *DAT_00b43cec;
 extern G163_Bud_0080BF90 *DAT_00b43d64;
 struct G163_S_0080BF90 {
-    char pad[0x80];
+    char pad_0xad[0x80];
     long long base;
     float rate;
-    char pad2[0xa0 - 0x8c];
+    char pad_0x8c[0xa0 - 0x8c];
     G163_R_0080BF90 *parks;
     void Set(G163_R_0080BF90 *p) {
         G163_R_0080BF90 *old = parks;

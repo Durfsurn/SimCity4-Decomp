@@ -5,7 +5,7 @@
 struct GTM_B0 { virtual void a0(); };
 struct RSS_0 { virtual void r0(); };
 struct RSS_4 { virtual void r4(); };
-struct cRZSystemService : RSS_0, RSS_4 { cRZSystemService(unsigned id, int prio); char pad[0x14]; };
+struct cRZSystemService : RSS_0, RSS_4 { cRZSystemService(unsigned id, int prio); char pad_0xad[0x14]; };
 struct GTM_B20 { virtual void b20(); };
 struct GTM_V18 { int a[6]; };
 struct GTM_V10 { int a[4]; };

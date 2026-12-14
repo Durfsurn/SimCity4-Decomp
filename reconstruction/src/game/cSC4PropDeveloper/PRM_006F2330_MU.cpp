@@ -5,7 +5,7 @@
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
-struct E981f_006F2330 { char f0; unsigned char f1; char pad[0x22]; int id; char rest[0xc]; };
+struct E981f_006F2330 { char f0; unsigned char f1; char pad_0xad[0x22]; int id; char rest[0xc]; };
 struct Arr981f_006F2330 { E981f_006F2330 *b, *e; };
 struct B981f_006F2330 { V16 V4 V1 V1 V1 virtual Arr981f_006F2330 *Get(); };
 struct O981f_006F2330 { V4 V4 V1 virtual B981f_006F2330 *Get(); };
@@ -35,7 +35,7 @@ struct List981f_006F2330 {
     ~List981f_006F2330();
 };
 struct Mgr981f_006F2330 { V16 V4 V4 virtual void Collect(List981f_006F2330 *l, O981f_006F2330 *o); V4 virtual void Add(Occ981f_006F2330 *o); };
-struct Net981f_006F2330 { char p0[0xa14]; Mgr981f_006F2330 *mgr; void Do(O981f_006F2330 *o); };
+struct Net981f_006F2330 { char pad_u1[0xa14]; Mgr981f_006F2330 *mgr; void Do(O981f_006F2330 *o); };
 #pragma code_seg(".text$006F2330")
 void Net981f_006F2330::Do(O981f_006F2330 *o)
 {

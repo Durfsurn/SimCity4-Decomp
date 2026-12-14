@@ -1,7 +1,7 @@
-struct Fl227_006B23A0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual bool Test(unsigned k); };
+struct Fl227_006B23A0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual bool Test(unsigned k); };
 struct Pr227_006B23A0 { int a, b; char c; };
 struct Hs227_006B23A0 {
-    char pad[0x10]; int cnt;
+    char pad_0xad[0x10]; int cnt;
     void Resize(int n);
     void Ins(Pr227_006B23A0* out, unsigned* k);
 };

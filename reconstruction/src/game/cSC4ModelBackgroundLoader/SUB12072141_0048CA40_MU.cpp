@@ -4,9 +4,9 @@ struct G145O_0048CA40_0048CA40 {
     ~G145O_0048CA40_0048CA40();
     bool Query(int *a, int *b); int _pad_prm[3]; };
 struct G145_0048CA40_0048CA40 {
-    char pad[0x161];
+    char pad_0xad[0x161];
     unsigned *mins;
-    char pad2[0x170 - 0x168];
+    char pad_0x168[0x170 - 0x168];
     float *scale;
     void Expand(int *r, int idx);
 };

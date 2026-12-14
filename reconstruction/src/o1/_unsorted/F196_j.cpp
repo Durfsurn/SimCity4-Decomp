@@ -3,7 +3,6 @@
 typedef unsigned int uint32_t;
 typedef unsigned char uint8_t;
 typedef unsigned short uint16_t;
-#define FLD(t, o) (*(t *)((char *)this + (o)))
 
 template <int N> struct Idx {};
 template <int N> struct Fill : Fill<N - 1> { virtual void f(Idx<N>) = 0; };
@@ -33,7 +32,7 @@ struct AR { IQI *p; AR(IQI *); };
 struct KM { KM *ctorD(); };
 
 struct Obj
-{
+{ char pad_0x0[0x30]; void * f_0x30; 
 	Obj *f99610A(uint32_t);
 	bool f9961E7(uint32_t);
 	void f9962D9(int, uint32_t, uint32_t, uint32_t);
@@ -56,7 +55,7 @@ void Obj::f9962D9(int, uint32_t ch, uint32_t arg3, uint32_t n)
 		AR ar((IQI *)k);
 		IQI *p = *(IQI * volatile *)&ar.p;
 		((VS8 *)p)->s8(4, buf[i], mods, arg3);
-		((VS3 *)FLD(void *, 0x30))->s3(p);
+		((VS3 *)f_0x30)->s3(p);
 		p->Release();
 	}
 }

@@ -379,7 +379,7 @@ struct U_424F30_00424F30 { virtual void s0_00424F30(); virtual void s1(); virtua
 struct Q_424F30_00424F30 { virtual bool QI(unsigned iid, U_424F30_00424F30 **pp); virtual void s1(); virtual void s2(); virtual void s3_00424F30(); virtual void s4_00424F30(); virtual void s5_00424F30(); virtual void s6_00424F30(); virtual int Type(); };
 extern M_424F30_00424F30 *DAT_00b43d08_00424F30;
 extern float DAT_00b07d80_00424F30;
-struct O_424F30_00424F30 { char pad[0xc]; char f0c; unsigned char Run(Q_424F30_00424F30 *q); };
+struct O_424F30_00424F30 { char pad_0xad[0xc]; char f0c; unsigned char Run(Q_424F30_00424F30 *q); };
 unsigned char O_424F30_00424F30::Run(Q_424F30_00424F30 *q)
 {
 	unsigned char r = 0;

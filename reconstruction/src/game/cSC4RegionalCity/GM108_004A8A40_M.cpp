@@ -5,7 +5,7 @@ struct G108M_004A8A40 {
 };
 struct G108V_004A8A40 { void Assign(int *src); };
 struct G108C_004A8A40 {
-    char pad[0x194];
+    char pad_0xad[0x194];
     G108M_004A8A40 m;
     void GetPointsOfInterest(unsigned key, G108V_004A8A40 *out);
 };

@@ -10,7 +10,7 @@ struct G4600 { V16 V4 V1 V1 V1 virtual __int64 g23(); };
 extern G4600* DAT_00b43d90;
 #pragma pack(push, 4)
 struct C4600 {
-    char pad[0x18]; O4600* p18; int pad1c; __int64 a20; __int64 a28; int z[12];
+    char pad_0xad[0x18]; O4600* p18; int pad1c; __int64 a20; __int64 a28; int z[12];
     void Init(int); void Set(int, __int64); void Fin(); void Run();
 };
 #pragma pack(pop)

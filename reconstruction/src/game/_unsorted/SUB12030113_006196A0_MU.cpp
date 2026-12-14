@@ -206,7 +206,7 @@ struct G178_C_006196A0_006196A0 {
 	virtual void v47_006196A0();
 	virtual void v48_006196A0();
 	virtual void MC4_006196A0();
-	char pad[0x144 - 4];
+	char pad_0x4[0x144 - 4];
 	unsigned char grid[1][4];
 	char Exists(int idx, unsigned char a, unsigned char b);
 };

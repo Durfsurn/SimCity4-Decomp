@@ -4,7 +4,7 @@ struct G166D_Map_006C6CF0 {
     void Find_006C0030(G166D_Node_006C6CF0 **out, const int *key);
 };
 struct G166D_Obj_006C6CF0 {
-    char pad[0xfc];
+    char pad_0xad[0xfc];
     G166D_Map_006C6CF0 map;
     void Get(const int *k, unsigned *a, unsigned char *b, unsigned char *c);
 };

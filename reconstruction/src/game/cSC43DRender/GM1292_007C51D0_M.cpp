@@ -1,7 +1,7 @@
 //@@block 007C51D0
 struct Src { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void S8(float *); };
 struct T { void A(float *, float *); void B(float *, float *); };
-struct C { char pad[0x114]; T *t; void F(Src *s, int mode); };
+struct C { char pad_0xad[0x114]; T *t; void F(Src *s, int mode); };
 #pragma code_seg(".text$007C51D0")
 void C::F(Src *s, int mode)
 {

@@ -20,7 +20,7 @@ struct G224Q_M_0079E400 { virtual void v0(); virtual void AddRef(); G224Q_M_0079
 extern char DAT_00b4dfe8;
 extern G224Q_N_0079E400 *DAT_00b43ccc;
 struct G224Q_S_0079E400 {
-    char pad[0xd8-0]; G224Q_W_0079E400 w; char pad1[0x128-0xdc]; char f128; char pad2[0x130-0x129]; G224Q_N_0079E400 *f130; G224Q_M_0079E400 *f134;
+    char pad_0x0[0xd8-0]; G224Q_W_0079E400 w; char pad_0xdc[0x128-0xdc]; char f128; char pad_0x129[0x130-0x129]; G224Q_N_0079E400 *f130; G224Q_M_0079E400 *f134;
     void F_99afa8();
     bool Init();
 };

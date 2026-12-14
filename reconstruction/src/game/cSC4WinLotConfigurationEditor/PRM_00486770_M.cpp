@@ -93,13 +93,13 @@ struct G223E_00486770 {
     virtual void v90();
     virtual void v91();
     virtual void Redraw170();
-    char pad[0x19c - 4];
+    char pad_0x4[0x19c - 4];
     int f19c;
-    char pad2[0x1b0 - 0x1a0];
+    char pad_0x1a0[0x1b0 - 0x1a0];
     int f1b0;
-    char pad3[0x1b8 - 0x1b4];
+    char pad_0x1b4[0x1b8 - 0x1b4];
     char f1b8;
-    char pad4[3];
+    char pad_0xad4[3];
     float f1bc, f1c0;
     int HitTest_00483DC0(int a, int b, unsigned c, char **o);
     void Sel_0047B100(char *o);

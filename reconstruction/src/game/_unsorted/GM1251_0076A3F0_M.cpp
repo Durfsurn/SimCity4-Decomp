@@ -8,7 +8,7 @@ struct C_0076A3F0 {
     virtual void q0();
     int f4;
     V_0076A3F0 v8;
-    char pad[0x18 - 0x14];
+    char pad_0x14[0x18 - 0x14];
     AR_0076A3F0 r;
     ~C_0076A3F0()
     {

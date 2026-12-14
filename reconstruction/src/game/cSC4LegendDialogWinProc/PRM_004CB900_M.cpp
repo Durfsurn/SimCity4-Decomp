@@ -138,7 +138,7 @@ virtual void s69();
 virtual void s70();
 };
 struct X_004CB900 { void F7ddc30(); };
-struct Inner_004CB900 { char p[0x30]; char f30[4]; char q[0x14]; Q1_004CB900 *a48; Q1_004CB900 *a4c; char r[0x4c]; X_004CB900 *a9c; void F4ca460(void *); void F4cac30(); void F4c4630(int); };
+struct Inner_004CB900 { char pad_u1[0x30]; char f30[4]; char q[0x14]; Q1_004CB900 *a48; Q1_004CB900 *a4c; char r[0x4c]; X_004CB900 *a9c; void F4ca460(void *); void F4cac30(); void F4c4630(int); };
 void FUN_009afe69(Sv_004CB900 *, unsigned, int);
 struct M_004CB900 { int pad[2]; Inner_004CB900 *in; long H(Sv_004CB900 *, int *); };
 #pragma code_seg(".text$004CB900")

@@ -5,8 +5,8 @@ struct E711_007114E0_007114E0 { unsigned short flags, id; int p; };
 struct N711_007114E0_007114E0 { char p[0x14]; void *val; };
 struct M711_007114E0_007114E0 { N711_007114E0_007114E0 *head; N711_007114E0_007114E0 *Find(const unsigned short *k); };
 struct T711_007114E0_007114E0 {
-    char p0[0x88]; E711_007114E0_007114E0 *e88; char p8c[8]; E711_007114E0_007114E0 *e94; char p98[8]; E711_007114E0_007114E0 *ea0; char pa4[8];
-    E711_007114E0_007114E0 *eac; char pb0[8]; M711_007114E0_007114E0 mb8; char pbc[8]; void *fc4; char pc8[0x194 - 0xc8]; int f194;
+    char pad_u1[0x88]; E711_007114E0_007114E0 *e88; char pad_0x8c[8]; E711_007114E0_007114E0 *e94; char pad_0x98[8]; E711_007114E0_007114E0 *ea0; char pad_0xa4[8];
+    E711_007114E0_007114E0 *eac; char pad_0xb0[8]; M711_007114E0_007114E0 mb8; char pad_0xbc[8]; void *fc4; char pad_0xc8[0x194 - 0xc8]; int f194;
     void *Get(int dir, int x, int y);
 };
 #pragma code_seg(".text$007114E0")

@@ -1,5 +1,5 @@
 struct G125T_00747800 {
-    char pad[0x68];
+    char pad_0xad[0x68];
     char f68;
     bool A(int);
     bool B(int);

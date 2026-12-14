@@ -4,7 +4,7 @@ extern G166F_Svc_007CCF80 *DAT_00b43dd8;
 struct G166F_Cam_007CCF80 {
     int p0, p1, p2;
     int f0c;
-    char pad[0x14c - 0x10];
+    char pad_0x10[0x14c - 0x10];
     int f14c, f150;
     void A_007CC000(int m);
     void B_007CBE40();

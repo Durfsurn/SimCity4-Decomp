@@ -99,7 +99,7 @@ struct Ob13_006C9480 { virtual bool QI(unsigned id, Ob13b_006C9480 **out); virtu
 struct K13_006C9480 { int a, b; K13_006C9480(int x, int y) : a(x), b(y) {} };
 struct Qs13_006C9480 { D32_006C9480(q) D4_006C9480(r) D4_006C9480(s) virtual void t0_006C9480(); virtual bool V41(LList_006C9480 *l, K13_006C9480 *a, K13_006C9480 *b, unsigned key, int n); };
 struct T13_006C9480 {
-    char pad[0x28];
+    char pad_0xad[0x28];
     Qs13_006C9480 *q;
     Ob13b_006C9480 *F(unsigned a1_006C9480, int a2, int a3);
 };

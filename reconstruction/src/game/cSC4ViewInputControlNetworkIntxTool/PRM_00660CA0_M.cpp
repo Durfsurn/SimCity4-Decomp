@@ -15,8 +15,8 @@ struct AR_0CA0 {
     __forceinline R_0CA0 **AsPP() { if (p) { R_0CA0 *t = p; p = 0; t->Release(); } return &p; }
 };
 struct S_0CA0 {
-    int f0; char inited; char p5[0x10 - 5]; unsigned f10; char p14[0x28 - 0x14];
-    R_0CA0 *f28; float f2c; char p30[0x3c - 0x30]; AR_0CA0 f3c; char p40[4]; G_0CA0 grid;
+    int f0; char inited; char pad_0x5[0x10 - 5]; unsigned f10; char pad_0x14[0x28 - 0x14];
+    R_0CA0 *f28; float f2c; char pad_0x30[0x3c - 0x30]; AR_0CA0 f3c; char pad_0x40[4]; G_0CA0 grid;
     char BaseInit();
     char Init();
 };

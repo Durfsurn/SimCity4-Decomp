@@ -1,7 +1,7 @@
 extern unsigned DAT_00b23b80;
 struct G95_005F0C50 {
     virtual void d0_0(); virtual void d0_1(); virtual void d0_2(); virtual void d0_3(); virtual void d0_4(); virtual void d0_5(); virtual void d0_6(); virtual void d0_7(); virtual void d0_8(); virtual void d0_9(); virtual void d0_10(); virtual void d0_11(); virtual int Kind();
-    char pad[0x68 - 4]; char dirty; char pad2[0x1a4 - 0x69]; char blink;
+    char pad_0x4[0x68 - 4]; char dirty; char pad_0x69[0x1a4 - 0x69]; char blink;
     void Tick(unsigned dt);
 };
 #pragma code_seg(".text$005F0C50")

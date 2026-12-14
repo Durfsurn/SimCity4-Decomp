@@ -30,13 +30,13 @@ struct cSC4TrainBase_00559E70
 };
 struct cSC4Train_00559E70 : cSC4TrainBase_00559E70
 {
-	char pad0[0x204];
+	char pad_0xad0[0x204];
 	std::deque<sTrainSeg12_00559E70> segs;          // +0x204
-	char pad22c[0x27c - 0x22c];
+	char pad_0x22c[0x27c - 0x22c];
 	std::deque<sTrainSeg8_00559E70> segs2;          // +0x27c
-	char pad2a4[0x2d0 - 0x2a4];
+	char pad_0x2a4[0x2d0 - 0x2a4];
 	std::vector<cISC4TrainCarObj_00559E70 *> cars;  // +0x2d0
-	char pad2dc[0x2e8 - 0x2dc];
+	char pad_0x2dc[0x2e8 - 0x2dc];
 	cISC4TrainCarObj_00559E70 *ref2e8;              // +0x2e8
 	bool Shutdown();
 };

@@ -1,7 +1,7 @@
 struct G137S_005DB520 {
-	virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4();
+	virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10();
 	virtual void Read(void* p);
-	virtual void s6(); virtual void s7(); virtual void s8();
+	virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20();
 	virtual void Size(unsigned* n);
 };
 struct G137Str_005DB520 {

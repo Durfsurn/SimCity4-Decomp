@@ -14,10 +14,10 @@ struct S_684 {
     V4 V4 V4 V1 virtual void Notify(int a);
     int pad4;
     void* cvt;
-    char pad0c[0xf8];
+    char pad_0xad0c[0xf8];
     A_684* a;
     void* bvt;
-    char pad10c[0x11];
+    char pad_0xad10c[0x11];
     char flag;
     void F();
 };

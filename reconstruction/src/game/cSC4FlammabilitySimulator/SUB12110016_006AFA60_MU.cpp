@@ -17,7 +17,7 @@ struct A8W2_006AFA60 { V1 V1 V1 virtual bool Is(unsigned id); };
 struct A8X2_006AFA60 { V4 V1 V1 virtual A8W2_006AFA60* Kind(); };
 struct A8Sim_006AFA60 { void DoDaily(int d); void DoOccupantUpdate(A8X_006AFA60* o, bool add); void DoOccupantUpdate(A8X2_006AFA60* o, bool add); float ComputeGlobalMultiplier(); };
 struct A8Msg_006AFA60 {
-    void* vt; char p4[0x60 - 4]; float f60;
+    void* vt; char pad_0x4[0x60 - 4]; float f60;
     __forceinline A8Sim_006AFA60* Sim_006AFA60() { return (A8Sim_006AFA60*)((char*)this - 4); }
     bool DoMessage(A8M_006AFA60* m);
 };

@@ -9,7 +9,7 @@ struct Surf { V1 V1 V1 virtual char Create(unsigned w, unsigned h, Fmt f); virtu
 struct Mode { int a; int bpp; };
 struct Dev { V1 V1 V1 virtual void CreateSurf(Surf **pp); V4 V1 virtual Mode *GetMode(Mode *m); };
 Dev *FUN_00913c1a();
-struct SurfOwner { char pad[0x1f4]; Surf *surf; char Init(unsigned w, unsigned h); };
+struct SurfOwner { char pad_0xad[0x1f4]; Surf *surf; char Init(unsigned w, unsigned h); };
 #pragma code_seg(".text$0080FB60")
 char SurfOwner::Init(unsigned w, unsigned h)
 {

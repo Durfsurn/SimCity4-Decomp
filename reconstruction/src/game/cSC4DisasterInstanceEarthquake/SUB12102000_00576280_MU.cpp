@@ -1,18 +1,18 @@
 // @place 00576280 ?ReleaseAll@cSC4ItemOwner_00576280@@QAEXXZ
 #include <vector>
 struct cISC4Item_00576280 { virtual int QueryInterface(unsigned int, void**); virtual int AddRef(); virtual int Release(); };
-struct cISC4Registry_00576280 { virtual void p0_00576280(); virtual void p1(); virtual void p2_00576280(); virtual void p3_00576280(); virtual void p4_00576280(); virtual void p5_00576280(); virtual void p6_00576280(); virtual void Remove(cISC4Item_00576280* e); };
+struct cISC4Registry_00576280 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void Remove(cISC4Item_00576280* e); };
 struct cISC4App_00576280 {
-    virtual void p0_00576280(); virtual void p1(); virtual void p2_00576280(); virtual void p3_00576280(); virtual void p4_00576280(); virtual void p5_00576280(); virtual void p6_00576280(); virtual void p7_00576280(); virtual void p8_00576280(); virtual void p9_00576280();
-    virtual void p10_00576280(); virtual void p11_00576280(); virtual void p12_00576280(); virtual void p13_00576280(); virtual void p14_00576280(); virtual void p15_00576280(); virtual void p16_00576280(); virtual void p17_00576280(); virtual void p18_00576280(); virtual void p19_00576280();
-    virtual void p20_00576280(); virtual void p21_00576280(); virtual void p22_00576280(); virtual void p23_00576280(); virtual void p24_00576280(); virtual void p25_00576280(); virtual void p26_00576280(); virtual void p27_00576280(); virtual void p28_00576280(); virtual void p29_00576280();
-    virtual void p30_00576280(); virtual void p31_00576280(); virtual void p32_00576280(); virtual void p33_00576280(); virtual void p34_00576280(); virtual void p35_00576280(); virtual void p36_00576280(); virtual void p37_00576280(); virtual void p38_00576280(); virtual void p39_00576280();
-    virtual void p40_00576280(); virtual void p41_00576280(); virtual void p42_00576280(); virtual void p43_00576280(); virtual void p44_00576280(); virtual void p45_00576280(); virtual void p46_00576280();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24();
+    virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44(); virtual void vfn_0x48(); virtual void vfn_0x4c();
+    virtual void vfn_0x50(); virtual void vfn_0x54(); virtual void vfn_0x58(); virtual void vfn_0x5c(); virtual void vfn_0x60(); virtual void vfn_0x64(); virtual void vfn_0x68(); virtual void vfn_0x6c(); virtual void vfn_0x70(); virtual void vfn_0x74();
+    virtual void vfn_0x78(); virtual void vfn_0x7c(); virtual void vfn_0x80(); virtual void vfn_0x84(); virtual void vfn_0x88(); virtual void vfn_0x8c(); virtual void vfn_0x90(); virtual void vfn_0x94(); virtual void vfn_0x98(); virtual void vfn_0x9c();
+    virtual void vfn_0xa0(); virtual void vfn_0xa4(); virtual void vfn_0xa8(); virtual void vfn_0xac(); virtual void vfn_0xb0(); virtual void vfn_0xb4(); virtual void vfn_0xb8();
     virtual cISC4Registry_00576280* GetRegistry();
 };
 extern cISC4App_00576280* gApp_00576280;
 struct cSC4ItemOwner_00576280 {
-    char pad[0x114];
+    char pad_0xad[0x114];
     std::vector<cISC4Item_00576280*> items;
     void ReleaseAll();
 };

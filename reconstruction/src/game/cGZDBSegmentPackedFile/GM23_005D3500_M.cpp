@@ -1,5 +1,5 @@
 struct GM23P { virtual void q0(); virtual void q1(); bool B8(); };
-struct GM23T { virtual void a0();virtual void a1();virtual void a2();virtual void a3();virtual void a4();virtual void a5();virtual void a6(); virtual bool V1c(); char p[0x20-4]; int st; char p2[0x29-0x24]; bool fl; bool F(); };
+struct GM23T { virtual void a0();virtual void a1();virtual void a2();virtual void a3();virtual void a4();virtual void a5();virtual void a6(); virtual bool V1c(); char pad_0x4[0x20-4]; int st; char pad_0x24[0x29-0x24]; bool fl; bool F(); };
 struct GM23C : GM23P, GM23T { };
 #pragma code_seg(".text$005D3500")
 bool GM23T::F()

@@ -9,9 +9,9 @@ struct G136A_00649FA0 { virtual void a0(); };
 struct G136B_00649FA0 { virtual void b0(); };
 struct G136C_00649FA0 {
     virtual void c0();
-    char p0[0xb4 - 4];
+    char pad_0x4[0xb4 - 4];
     G136R_00649FA0* r;
-    char p1[0x109 - 0xb8];
+    char pad_0xb8[0x109 - 0xb8];
     bool flag;
     void Sub_005E8C90();
     bool Init();

@@ -1,5 +1,5 @@
 #include <vector>
-struct Elem_0062F9D0 { char p[0x98]; char f98; char f99; char q[0x178 - 0x9a]; };
+struct Elem_0062F9D0 { char pad_u1[0x98]; char f98; char f99; char q[0x178 - 0x9a]; };
 #pragma code_seg(".text$0062F9D0")
 void CollectFlags_0062F9D0(std::vector<Elem_0062F9D0> *list, std::vector<unsigned long> *a, std::vector<unsigned long> *b)
 {

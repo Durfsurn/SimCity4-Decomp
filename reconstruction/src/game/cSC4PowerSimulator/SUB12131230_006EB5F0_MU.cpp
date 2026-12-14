@@ -13,7 +13,7 @@ extern cISC4Mgr_006EB5F0* g_b43d64_006EB5F0;
 extern SC4Percentage_006EB5F0 g_b4a5b0_006EB5F0;
 struct cSC4PowerSimulator_006EB5F0 {
     V16 V16 V4 V4 V4 V1 V1 virtual SC4Percentage_006EB5F0 GetX_006EB5F0(cISC4Occupant_006EB5F0* occ);
-    char p[0x378 - 4]; cRZCurve_006EB5F0 curve;
+    char pad_0x4[0x378 - 4]; cRZCurve_006EB5F0 curve;
     SC4Percentage_006EB5F0 GetCurrentPlantEfficiencyPercent(cISC4Occupant_006EB5F0* occ);
 };
 #pragma code_seg(".text$006EB5F0")

@@ -1,4 +1,4 @@
-struct G43F { char pad[0x80]; float v; void Upd(); void Set(float f); };
+struct G43F { char pad_0xad[0x80]; float v; void Upd(); void Set(float f); };
 #pragma code_seg(".text$005F7B10")
 void G43F::Set(float f)
 {

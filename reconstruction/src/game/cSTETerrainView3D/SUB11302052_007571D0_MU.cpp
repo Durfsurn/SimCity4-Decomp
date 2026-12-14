@@ -4,7 +4,7 @@ struct cGZPersistResourceKey {
     cGZPersistResourceKey(unsigned t, unsigned g, unsigned i) : type(t), group(g), instance(i) {}
 };
 struct cIResLoader_007571D0 {
-    virtual void v0_007571D0(); virtual void v1_007571D0(); virtual void v2_007571D0(); virtual void v3(); virtual void v4(); virtual void v5_007571D0();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();
     virtual bool Load(const cGZPersistResourceKey& key, void** out);
 };
 extern cIResLoader_007571D0* gResLoader_007571D0;

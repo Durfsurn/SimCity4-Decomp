@@ -9,10 +9,10 @@ struct G76S_00544650 {
 void __cdecl G76F_005D9FD0(G76S_00544650 *s, unsigned char a);
 void __cdecl G76F_005DA580(G76S_00544650 *s, void *p);
 struct G76W_00544650 {
-	char pad[0x24c];
+	char pad_0xad[0x24c];
 	int f24c;
 	unsigned char f250;
-	char pad1[3];
+	char pad_0xad1[3];
 	char f254[0x10];
 	int f264;
 	bool Chk_00551DE0(G76S_00544650 *s);

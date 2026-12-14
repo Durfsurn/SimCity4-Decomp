@@ -12,9 +12,9 @@ struct gm1254_C4DC : gm1254_I0_4DC, gm1254_I1_4DC, gm1254_I2_4DC
     int i18, i1c, i20, i24, i28, i2c;
     gm1254_Rnd4DC rnd30;
     int i48;
-    char pad4c[0x10c - 0x4c];
+    char pad_0x4c[0x10c - 0x4c];
     int i10c, i110, i114, i118;
-    char pad11c[0x360 - 0x11c];
+    char pad_0x11c[0x360 - 0x11c];
     char b360;
     std::map<int, int> m364;
     std::map<int, int> m370;

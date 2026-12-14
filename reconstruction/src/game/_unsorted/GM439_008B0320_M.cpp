@@ -5,7 +5,7 @@ void __cdecl Free439c(void *p);
 struct Base439c_008B0320 { void Body(); };
 struct D439c_008B0320 {
 	int vt0, vt4, vt8;
-	char pad[0x34 - 0xc];
+	char pad_0xc[0x34 - 0xc];
 	Ref439c_008B0320 *r34;
 	Ref439c_008B0320 *r38;
 	Tree439c_008B0320 tree;

@@ -1,8 +1,8 @@
-struct G190_O_00772E90 { virtual void v0(); virtual void v1(); virtual void Release(); };
+struct G190_O_00772E90 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
 struct G190_N_00772E90 { G190_N_00772E90* next; G190_N_00772E90* prev; G190_O_00772E90* obj; };
 void FUN_0090cf63(void*);
 struct G190_S_00772E90 {
-    char pad[0x40];
+    char pad_0xad[0x40];
     G190_N_00772E90* head;
     void F(G190_O_00772E90* o);
 };

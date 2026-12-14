@@ -4,7 +4,7 @@ struct G114R_Sub_00600410 {
 	bool F00600370(G114R_S_00600410 *s);
 };
 struct G114R_00600410 {
-	char pad[0x20]; G114R_Sub_00600410 sub;
+	char pad_0xad[0x20]; G114R_Sub_00600410 sub;
 	bool M(int a, int b, char c);
 };
 #pragma code_seg(".text$00600410")

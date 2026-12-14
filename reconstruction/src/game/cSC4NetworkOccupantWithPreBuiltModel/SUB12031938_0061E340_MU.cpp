@@ -7,7 +7,7 @@
 #define V64 V16 V16 V16 V16
 struct KeyT_0061E340 { unsigned type, group, inst; };
 struct SubOcc_0061E340 { V16 V16 virtual char Flag(int); };
-struct App61_0061E340 { char p[0x18]; struct Opt_0061E340 { char p[0x1fc]; int detail; }* opt; };
+struct App61_0061E340 { char pad_u1[0x18]; struct Opt_0061E340 { char pad_u2[0x1fc]; int detail; }* opt; };
 struct Vec2_0061E340 { float x, z; };
 struct IShadow_0061E340 {
     V4 V4 V1
@@ -45,10 +45,10 @@ struct NetOcc_0061E340 {
     virtual EdgeStore_0061E340* Edges_0061E340();
     V4 V4 V4
     V1 virtual void GetTile_0061E340(int*, int*);
-    SubOcc_0061E340 sub; char p8[0x98];
-    Corner_0061E340 corners[4]; char p100[0x3c];
-    unsigned flags; char p140[0x70];
-    int ovModel; char ovRot; char p1b5[3];
+    SubOcc_0061E340 sub; char pad_u3[0x98];
+    Corner_0061E340 corners[4]; char pad_0x100[0x3c];
+    unsigned flags; char pad_0x140[0x70];
+    int ovModel; char ovRot; char pad_0x1b5[3];
     int h0, h1;
     void UpdateShadow(bool force);
 };

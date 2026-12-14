@@ -18,7 +18,7 @@ struct Obj54_0054D8D0 {
     virtual bool Allowed(int dir, int mask, unsigned char i);
 };
 struct C54_0054D8D0 {
-    unsigned char pad[0x1f7];
+    unsigned char pad_0xad[0x1f7];
     unsigned char flags;
     int F(Obj54_0054D8D0* o, V3_54D_0054D8D0* p, unsigned char* out, char check);
 };

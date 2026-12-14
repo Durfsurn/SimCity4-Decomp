@@ -205,7 +205,7 @@ __forceinline const int& mx(const int& a, const int& b) { return a < b ? b : a; 
 #define RESET(pm) { U* q_ = *(U**)(pm); if (q_) { *(U**)(pm) = 0; q_->Release(); } }
 struct Scr {
   V16 V16 V4 V4 V1 virtual int s41(); virtual int s42();
-  char p4[0x158 - 4]; U* m158; U* m15c; Cam* m160; Cc* m164; Rd* m168; U* m16c; char p170[0x1a4 - 0x170]; int m1a4;
+  char pad_0x4[0x158 - 4]; U* m158; U* m15c; Cam* m160; Cc* m164; Rd* m168; U* m16c; char pad_0x170[0x1a4 - 0x170]; int m1a4;
   char FUN_007ac1a0();
   void Init();
 };

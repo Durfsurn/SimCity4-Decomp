@@ -40,7 +40,7 @@ struct ISink_4F0 { V4 V4 V1 V1 virtual void Put(Str_4F0*, u32, int); };
 struct IApp_4F0 { V16 V16 V4 V4 V4 V1 V1 V1 virtual ISink_4F0* Get47(); };
 extern IApp_4F0* g_app4F0;
 extern char* g_name4F0;
-struct Park_4F0 { char p0[0x1c]; LN_4F0* m1c; char p1[8]; IDisp_4F0* m28; char p2[0x1c]; Rand_4F0 m48; void DoMonthlySimulation(); };
+struct Park_4F0 { char pad_u1[0x1c]; LN_4F0* m1c; char pad_u2[8]; IDisp_4F0* m28; char pad_u3[0x1c]; Rand_4F0 m48; void DoMonthlySimulation(); };
 #pragma code_seg(".text$006D54F0")
 void Park_4F0::DoMonthlySimulation()
 {

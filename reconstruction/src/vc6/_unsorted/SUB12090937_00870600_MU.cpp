@@ -1,6 +1,6 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
-struct Flt_00870600 { int f0; int f4; char p8[0x18 - 8]; short f18; };
-struct Ent_00870600 { char pad[0x30]; char f30[0x1c]; Flt_00870600 *flt; };
+struct Flt_00870600 { int f0; int f4; char pad_0x8[0x18 - 8]; short f18; };
+struct Ent_00870600 { char pad_0xad[0x30]; char f30[0x1c]; Flt_00870600 *flt; };
 extern Ent_00870600 *g_b52a78_00870600;
 extern unsigned short g_b5093a_00870600;
 void *FUN_00868a60_00870600(int bytes);

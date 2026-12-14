@@ -22,13 +22,13 @@ template <class T> struct GAl51_0051BD50 {
 template <class T, class U> inline bool operator==(const GAl51_0051BD50<T>&, const GAl51_0051BD50<U>&) { return true; }
 template <class T, class U> inline bool operator!=(const GAl51_0051BD50<T>&, const GAl51_0051BD50<U>&) { return false; }
 struct Info51_0051BD50 { bool Remove(void*); };
-struct M51_0051BD50 { char pad[0x6c]; std::hash_map<unsigned long, Info51_0051BD50> h;
+struct M51_0051BD50 { char pad_0xad[0x6c]; std::hash_map<unsigned long, Info51_0051BD50> h;
     Info51_0051BD50* Find(unsigned long k) { std::hash_map<unsigned long, Info51_0051BD50>::iterator it = h.find(k); return it != h.end() ? &(*it).second : 0; } };
 struct G51_0051BD50 { V16 V16 V4 V4 V4 V1 V1 V1 virtual M51_0051BD50* Get(); };
 struct A51_0051BD50 { virtual void f0_0051BD50(); virtual void f1(); virtual void f2(); };
 extern G51_0051BD50* g_b43cec_0051BD50;
 typedef std::list<A51_0051BD50*, GAl51_0051BD50<A51_0051BD50*> > L51_0051BD50;
-struct C51_0051BD50 { char p0[0xc]; unsigned long key; char p1[0x44 - 0x10]; L51_0051BD50 list; int cnt; bool F(A51_0051BD50* a); };
+struct C51_0051BD50 { char pad_u1[0xc]; unsigned long key; char pad_0x10[0x44 - 0x10]; L51_0051BD50 list; int cnt; bool F(A51_0051BD50* a); };
 #pragma code_seg(".text$0051BD50")
 bool C51_0051BD50::F(A51_0051BD50* a)
 {

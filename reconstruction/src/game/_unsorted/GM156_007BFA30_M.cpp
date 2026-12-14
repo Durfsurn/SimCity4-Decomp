@@ -4,7 +4,7 @@ struct G156S_007BFA30 {
     char f4, f5;
 };
 struct G156T_007BFA30 {
-    char pad[0xfc];
+    char pad_0xad[0xfc];
     G156S_007BFA30 s;
     bool F(int key, int b);
 };

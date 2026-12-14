@@ -28,7 +28,7 @@ struct DQ_561_00561910 {
 };
 struct W_561_00561910 {
     V16 V4 V4 V4 V1 V1 V1 virtual char Has_00561910(int);
-    char pad[0x1e8]; AR_561_00561910 cur; int f1f0; int f1f4;
+    char pad_0xad[0x1e8]; AR_561_00561910 cur; int f1f0; int f1f4;
     void Trim(DQ_561_00561910* dq, unsigned char n);
 };
 #pragma code_seg(".text$00561910")

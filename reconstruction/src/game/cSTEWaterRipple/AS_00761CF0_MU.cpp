@@ -1,7 +1,7 @@
 //@@block 00761CF0
 template <class T> struct W_prmw_00761CF0 { T v; W_prmw_00761CF0() {} W_prmw_00761CF0(T x) : v(x) {} operator T &() { return v; } operator const T &() const { return v; } W_prmw_00761CF0 &operator=(T x) { v = x; return *this; } };
 struct LR1C_00761CF0 { void clear(); };
-struct Rip1C_00761CF0 { char p[0xc]; LR1C_00761CF0 lst; char p2[0x2b]; };
+struct Rip1C_00761CF0 { char p[0xc]; LR1C_00761CF0 lst; char pad_u1[0x2b]; };
 extern unsigned char* g_b4d584_00761CF0;
 extern unsigned char* g_b4d578_00761CF0;
 extern float* g_b4d560_00761CF0;
@@ -11,8 +11,8 @@ extern unsigned g_b0d7c4_00761CF0;
 Rip1C_00761CF0* __cdecl F761630_00761CF0(Rip1C_00761CF0*, Rip1C_00761CF0*, Rip1C_00761CF0*, char*, int);
 void __cdecl F761710_00761CF0(Rip1C_00761CF0*, Rip1C_00761CF0*, char*);
 struct cSTEWaterRipple_00761CF0 {
-    char p0[0x34]; Rip1C_00761CF0* m34; Rip1C_00761CF0* m38; char p3c[4]; W_prmw_00761CF0<int> m40; char p44[0x13]; unsigned unsigned char m57;
-    char p58[0x17]; unsigned char m6f; char p70[8]; W_prmw_00761CF0<bool> m78; char p79[7];
+    char pad_u2[0x34]; Rip1C_00761CF0* m34; Rip1C_00761CF0* m38; char pad_0x3c[4]; W_prmw_00761CF0<int> m40; char pad_0x44[0x13]; unsigned unsigned char m57;
+    char pad_0x58[0x17]; unsigned char m6f; char pad_0x70[8]; W_prmw_00761CF0<bool> m78; char pad_0x79[7];
     unsigned char m80, m81, m82, m83; float m84; int m88;
     bool DetectShores_00761CF0(); void CreateRipplesForShore_00761CF0(Rip1C_00761CF0*); void ComputeBoundRects_00761CF0(); void CreateRipples();
 };

@@ -6,7 +6,7 @@ struct O743_00743840 {
 };
 extern float K743;
 struct C743_00743840 {
-    char p0[0x100]; O743_00743840* o;
+    char pad_u1[0x100]; O743_00743840* o;
     void F(const int* in);
 };
 #pragma code_seg(".text$00743840")

@@ -21,14 +21,14 @@ struct cApp_007E8170 {
 struct HandlerList_007E8170 { cIGZWinMouseHandler_007E8170** b; cIGZWinMouseHandler_007E8170** e; cIGZWinMouseHandler_007E8170** c; unsigned size() const { return e - b; } };
 struct cGZWinBase_007E8170 {
     V16_007E8170(a) V4_007E8170(b) V4_007E8170(c) virtual cParentWin_007E8170* GetParentWin();   // +0x60
-    char pad[8];
+    char pad_0xad[8];
 };
 struct cGZMouseBase_007E8170 {
     virtual bool GZOnMouseUpL(int x, int z, unsigned flags);
     bool WinMgrCall28();
-    char pad[0x110 - 4];
+    char pad_0x4[0x110 - 4];
     unsigned mouseFlags;
-    char pad2[0x128 - 0x114];
+    char pad_0x114[0x128 - 0x114];
     HandlerList_007E8170 late;
     HandlerList_007E8170 early;
 };

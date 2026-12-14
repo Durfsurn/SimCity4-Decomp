@@ -1,6 +1,6 @@
-struct G135X_005354F0 { char pad[0x5c]; int f5c; };
-struct G135S_005354F0 { G135X_005354F0 *x; char pad[0xc8-4]; int fc8; char pad2[0xdc-0xcc]; int fdc; };
-struct G135M_005354F0 { char pad[4]; int id; };
+struct G135X_005354F0 { char pad_0xad[0x5c]; int f5c; };
+struct G135S_005354F0 { G135X_005354F0 *x; char pad_0x4[0xc8-4]; int fc8; char pad_0xcc[0xdc-0xcc]; int fdc; };
+struct G135M_005354F0 { char pad_0xad[4]; int id; };
 struct G135C_005354F0 {
 	virtual void d0();
 	virtual void d1();
@@ -28,7 +28,7 @@ struct G135C_005354F0 {
 	virtual void d23();
 	virtual void d24();
 	virtual void V25(int a);
-	char pad[0x254 - 4];
+	char pad_0x4[0x254 - 4];
 	G135S_005354F0 *s;
 	bool Base_004FA830(G135M_005354F0 *m);
 	void Fn_005340A0(G135X_005354F0 *x);

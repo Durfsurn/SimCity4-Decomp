@@ -9,7 +9,7 @@ struct G177_Strm_006F7B00 {
 };
 struct G177_D_006F7B00 {
     int a, b, c, d, e;
-    char pad[0x44 - 0x14];
+    char pad_0x14[0x44 - 0x14];
     unsigned char f44;
     int f48, f4c, f50, f54, f58, f5c;
 };

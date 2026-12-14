@@ -28,7 +28,7 @@ struct Ptr_005C4240 { Obj2_005C4240 *p; void Dtor_00562dd0(); };
 struct Sub2_005C4240 { void Clear_0091359f(void *owner, int z); };
 Fw_005C4240 *GetFw_008793ec_005C4240();
 struct T5 {
-    char pad[8]; W_prmw_005C4240<bool> on; char pa[3]; Sub2_005C4240 sub; char pb[0xb];
+    char pad_0xad[8]; W_prmw_005C4240<bool> on; char pad_u1[3]; Sub2_005C4240 sub; char pad_u2[0xb];
     Rel_005C4240 *p18; Rel_005C4240 *p1c; Rel_005C4240 *p20;
     bool Shutdown();
 };

@@ -236,7 +236,7 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 #define VC5(o,n,a0,a1,a2,a3,a4) ((V5*)(o))->s##n((int)(a0),(int)(a1),(int)(a2),(int)(a3),(int)(a4))
 
 struct G62n_006808D0 { virtual void v00();virtual void v01();virtual void v02();virtual void v03(); virtual unsigned Id(); };
-struct G62o_006808D0 { char pad[0x30]; bool f30; bool Fn(G62n_006808D0 *o); };
+struct G62o_006808D0 { char pad_0xad[0x30]; bool f30; bool Fn(G62n_006808D0 *o); };
 #pragma code_seg(".text$006808D0")
 bool G62o_006808D0::Fn(G62n_006808D0 *o)
 {

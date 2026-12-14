@@ -27,7 +27,7 @@ struct G224K_St_00546E20 {
 G224K_R_00546E20 *__cdecl F_5d9730(G224K_St_00546E20 *s, unsigned id, G224K_R_00546E20 **out, int z);
 void __cdecl F_5d9fa0(G224K_St_00546E20 *s, void *p);
 struct G224K_S_00546E20 {
-    char pad[0x268]; G224K_R_00546E20 *m; unsigned f26c; char f270; char f271;
+    char pad_0xad[0x268]; G224K_R_00546E20 *m; unsigned f26c; char f270; char f271;
     bool Base(G224K_St_00546E20 *s);
     bool Read(G224K_St_00546E20 *s);
 };

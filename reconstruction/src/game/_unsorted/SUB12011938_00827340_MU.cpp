@@ -15,7 +15,7 @@ struct gm1250_A_I2_00827340_00827340 { virtual void i2(); };
 struct gm1250_A_D_00827340_00827340 : gm1250_A_I1_00827340_00827340, gm1250_A_I2_00827340_00827340
 {
     bool m8;
-    char pad[0x3f];
+    char pad_0xad[0x3f];
     gm1250_A_RP_00827340_00827340 m48;
     void Shutdown();
     void i2();

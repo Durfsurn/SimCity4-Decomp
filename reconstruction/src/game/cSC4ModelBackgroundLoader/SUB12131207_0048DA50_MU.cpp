@@ -1,7 +1,7 @@
 #include <vector>
 struct Q271_005BFE60_0048DA50 { int x; };
 struct G191_0048DA50_0048DA50 {
-	char pad[0x7c];
+	char pad_0xad[0x7c];
 	std::vector<Q271_005BFE60_0048DA50> v;
 	bool dirty;
 	void PostCommand(unsigned x);

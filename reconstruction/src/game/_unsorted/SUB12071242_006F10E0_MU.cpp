@@ -12,7 +12,7 @@ struct Occ6_006F10E0 { V1 V1 V1 virtual Mdl6_006F10E0* GetModel(); V4 V1 V1 V1 v
 struct Grid6_006F10E0 { V16 V16 V4 V1 virtual bool Test(int x, int z); };
 extern Cam6_006F10E0* DAT_00b43cec_006F10E0;
 extern float DAT_00b4a5b8_006F10E0;
-struct Lyr6_006F10E0 { char p[0xa18]; Grid6_006F10E0* grid; char p2[4]; std::vector<Occ6_006F10E0*> v; int a2c; int a30; void f(unsigned char vis); };
+struct Lyr6_006F10E0 { char p[0xa18]; Grid6_006F10E0* grid; char pad_u1[4]; std::vector<Occ6_006F10E0*> v; int a2c; int a30; void f(unsigned char vis); };
 #pragma code_seg(".text$006F10E0")
 void Lyr6_006F10E0::f(unsigned char vis)
 {

@@ -17,7 +17,7 @@ struct ParseErr_00596AB0 { int d[7]; };
 void FUN_0067a250_00596AB0(ParseErr_00596AB0 *e, const char *fmt, unsigned id);
 extern "C" __declspec(noreturn) void __stdcall FUN_009ef84f_00596AB0(void *, void *);
 extern char DAT_00b024f4_00596AB0;
-struct Ctx_00596AB0 { char pad[0x90]; int fx; };
+struct Ctx_00596AB0 { char pad_0xad[0x90]; int fx; };
 struct cLoadResourceCommand_00596AB0 { void Parse(Args_00596AB0 *a, Ctx_00596AB0 *c); };
 #pragma code_seg(".text$00596AB0")
 void cLoadResourceCommand_00596AB0::Parse(Args_00596AB0 *a, Ctx_00596AB0 *c)

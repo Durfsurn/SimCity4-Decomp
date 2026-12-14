@@ -1,4 +1,4 @@
-struct cSC4OccupantGroupTemplate { char pad[0xc]; cSC4OccupantGroupTemplate *next; unsigned id; bool IsOccupantGroup(unsigned g); };
+struct cSC4OccupantGroupTemplate { char pad_0xad[0xc]; cSC4OccupantGroupTemplate *next; unsigned id; bool IsOccupantGroup(unsigned g); };
 #pragma code_seg(".text$0051C380")
 bool cSC4OccupantGroupTemplate::IsOccupantGroup(unsigned g)
 {

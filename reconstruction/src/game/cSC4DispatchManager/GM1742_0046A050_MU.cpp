@@ -19,7 +19,7 @@ extern Sched_0046A050* DAT_00b43dd0_0046A050;
 extern Ref_0046A050* DAT_00b43cec_0046A050;
 struct cSC4DispatchManager_0046A050 {
   V16 V1 V1 V1 virtual void v4C_0046A050(int);
-  int sub4[2]; char fc; char pd[7]; char f14; char p15[3]; W_prmw_0046A050<Msg_0046A050 *> f18; W_prmw_0046A050<Ref_0046A050 *> f1c; Rec_0046A050 *f20; int f24; View_0046A050 *f28; int p2c[4]; int f3c;
+  int sub4[2]; char fc; char pad_u1[7]; char f14; char pad_0x15[3]; W_prmw_0046A050<Msg_0046A050 *> f18; W_prmw_0046A050<Ref_0046A050 *> f1c; Rec_0046A050 *f20; int f24; View_0046A050 *f28; int p2c[4]; int f3c;
   void FUN_00469e10_0046A050();
   char Init();
 };

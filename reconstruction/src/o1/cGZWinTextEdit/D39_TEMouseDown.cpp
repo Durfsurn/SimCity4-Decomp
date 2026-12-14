@@ -22,8 +22,6 @@
 typedef unsigned int uint32_t;
 typedef unsigned char uint8_t;
 typedef unsigned short uint16_t;
-#define FLD(t, o) (*(t *)((char *)this + (o)))
-#define VF(t, o) (*(t *)((char *)this + (o)))
 #define AT(t, p, o) (*(t *)((char *)(p) + (o)))
 
 template <int N> struct Idx {};
@@ -77,7 +75,7 @@ struct TEs
 	unsigned Find(const char *p, unsigned a, unsigned n, bool cs);
 };
 struct TE
-{
+{ char pad_0x0[0x4c]; int f_0x4c; char pad_0x50[0xcc]; unsigned f_0x11c; unsigned f_0x120; unsigned f_0x124; unsigned f_0x128; char pad_0x12c[0x44]; int f_0x170; char pad_0x174[0xac]; unsigned f_0x220; 
 	unsigned AvailW();
 	unsigned AvailH();
 	void PlaceScrollbars();
@@ -133,13 +131,13 @@ int __cdecl CharCheck(unsigned a, unsigned b, int c);   // 0x00911A40
 #pragma code_seg(".text$009BE862")
 bool TE::GZOnMouseDownL(int x, int z, unsigned flags)
 {
-	if (FLD(unsigned, 0x128) & 1)
+	if (f_0x128 & 1)
 	{
 		bool dbl = false;
 		cSpinTimerX *t = (cSpinTimerX *)((char *)this + 0x208);
 		if (t->Running())
 		{
-			if (t->GetElapsedTime() < FLD(unsigned, 0x220))
+			if (t->GetElapsedTime() < f_0x220)
 			{
 				dbl = true;
 				t->Reset();
@@ -154,16 +152,16 @@ bool TE::GZOnMouseDownL(int x, int z, unsigned flags)
 		vcall<0xec, void>((char *)this + 0xd8, &a, &b, x, z);
 		vcall<0x110, void>((char *)this + 0xd8, a, b);
 		TrimTrailingNewline();
-		FLD(unsigned, 0x124) = FLD(unsigned, 0x11c);
+		f_0x124 = f_0x11c;
 		if (!(flags & 1))
-			FLD(unsigned, 0x120) = FLD(unsigned, 0x11c);
+			f_0x120 = f_0x11c;
 		if (dbl)
 			SelectWord();
 		vcall<0x170, void>(this);
-		FLD(int, 0x170) = -1;
+		f_0x170 = -1;
 	}
 	else
-		vcall<0x240, void>(this, FLD(int, 0x4c), 0x9b1552d6, (char *)this + 0xd8, x, z);
+		vcall<0x240, void>(this, f_0x4c, 0x9b1552d6, (char *)this + 0xd8, x, z);
 	return true;
 }
 

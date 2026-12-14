@@ -5,7 +5,7 @@ struct UV_007169C0_00718BB0 {
 };
 struct G1519RGB_00718BB0_00718BB0 { unsigned char r, g, b; };
 struct G1519C_00718BB0_00718BB0 {
-    char pad[0xc5c];
+    char pad_0xad[0xc5c];
     G1519RGB_00718BB0_00718BB0 col[1];
     void GetColor(int i, UV_007169C0_00718BB0 *out);
 };

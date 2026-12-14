@@ -1,5 +1,5 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
-struct V_0086CE40 { int f0; short link[13]; char p1e; char n1f; char pad[0x45 - 0x20]; signed char f45; char pad2[0x56 - 0x46]; short f56; char pad3[0x80 - 0x58]; };
+struct V_0086CE40 { int f0; short link[13]; char p1e; char n1f; char pad_0x20[0x45 - 0x20]; signed char f45; char pad_0x46[0x56 - 0x46]; short f56; char pad_0x58[0x80 - 0x58]; };
 struct Ev_0086CE40 { int f0; short idx; };
 extern V_0086CE40 *g_b50ae4_0086CE40;
 void FUN_0086bf50_0086CE40(int v, int a, float f);

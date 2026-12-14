@@ -2,7 +2,7 @@ struct G113M_00458C90 { virtual void d0(); virtual void AddRef(); virtual void R
 struct G113V_00458C90 { virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3(); virtual void Send(G113M_00458C90 *m, int z); };
 extern G113V_00458C90 *DAT_00b43ccc;
 void *__cdecl G113N_00458C90(unsigned n);
-struct G113L_00458C90 { virtual void d0(); virtual void d1(); virtual void d2(); virtual int Get(); char pad[0x55-4]; unsigned char f; void SetLit(unsigned char v); };
+struct G113L_00458C90 { virtual void d0(); virtual void d1(); virtual void d2(); virtual int Get(); char pad_0x4[0x55-4]; unsigned char f; void SetLit(unsigned char v); };
 #pragma code_seg(".text$00458C90")
 void G113L_00458C90::SetLit(unsigned char v)
 {

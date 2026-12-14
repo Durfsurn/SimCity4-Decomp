@@ -13,7 +13,7 @@ struct RZS60_00602D00 {
 char __cdecl MakeTempPathName60_00602D00(RZS60_00602D00 *out, RZS60_00602D00 *dir);
 int __cdecl SC4ReadBinaryRecord60_00602D00(unsigned *key, RZS60_00602D00 *path);
 char __cdecl RZFileRemove60_00602D00(RZS60_00602D00 *path);
-struct Cur60_00602D00 { virtual void a0_00602D00(); virtual void AddRef(); virtual void Release(); Cur60_00602D00(void *src); char pad[0x2c]; };
+struct Cur60_00602D00 { virtual void a0_00602D00(); virtual void AddRef(); virtual void Release(); Cur60_00602D00(void *src); char pad_0xad[0x2c]; };
 struct Res60_00602D00 { virtual void a0_00602D00(); virtual void a1_00602D00(); virtual void Release(); };
 struct RM60_00602D00 {
     virtual void a0_00602D00(); virtual void a1_00602D00(); virtual void a2(); virtual void a3_00602D00(); virtual void a4_00602D00(); virtual void a5_00602D00(); virtual void a6_00602D00(); virtual void a7_00602D00();

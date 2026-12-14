@@ -8,11 +8,11 @@ struct V3_505A40_00505A40 {
     V3_505A40_00505A40 &operator-=(const V3_505A40_00505A40 &o) { x -= o.x; y -= o.y; z -= o.z; return *this; }
 };
 struct S_505A40_00505A40 {
-    char pad[0x40];
+    char pad_0xad[0x40];
     V3_505A40_00505A40 pos;
-    char pad2[0x58 - 0x4c];
+    char pad_0x4c[0x58 - 0x4c];
     V3_505A40_00505A40 dir;
-    char pad3[0x7c - 0x64];
+    char pad_0x64[0x7c - 0x64];
     float s;
     void F(V3_505A40_00505A40 &out);
 };

@@ -136,8 +136,8 @@ struct Curve_6ad_006AD430 { float GetOutputValue(float); char pad[0x14]; };
 struct F_6ad_006AD430 { float v; F_6ad_006AD430(float a) : v(a) {} };
 struct Sim_6ad_006AD430 {
     V16 V1 V1 virtual bool Check(Obj_6ad_006AD430*);
-    char p04[0x70]; M74_6ad_006AD430* m74; char p78[0x38]; int mb0; char pb4[0x20];
-    Curve_6ad_006AD430 curve; float me8; char pec[0x14]; float m100;
+    char pad_0x4[0x70]; M74_6ad_006AD430* m74; char pad_0x78[0x38]; int mb0; char pad_0xb4[0x20];
+    Curve_6ad_006AD430 curve; float me8; char pad_0xec[0x14]; float m100;
     F_6ad_006AD430 Calc(Obj_6ad_006AD430* o);
 };
 extern G08_6ad_006AD430* DAT_00b43d08_006AD430;

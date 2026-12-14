@@ -5,9 +5,9 @@ class Base1_005D5570 {
 public:
 	virtual void a0();
 	Ref_005D5570 *pA;            // +0x04
-	char pad08[0x1a0 - 0x08];
+	char pad_0x8[0x1a0 - 0x08];
 	Ref_005D5570 *pB;            // +0x1a0
-	char pad1a4[0x208 - 0x1a4];
+	char pad_0x1a4[0x208 - 0x1a4];
 };
 class Base2_005D5570 {
 public:

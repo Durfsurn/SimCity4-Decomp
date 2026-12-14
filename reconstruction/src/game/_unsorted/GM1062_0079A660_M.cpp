@@ -9,8 +9,8 @@ struct W6 { V1 V1 virtual void Release(); V4 virtual void Set(bool, bool); };
 struct Q6 { virtual bool QI(unsigned, void**); };
 struct Sub6 { V4 V4 V1 V1 V1 virtual Q6* GetQ(); V64 V16 virtual void Refresh(); };
 struct C6 {
-	int f0; Sub6 sub; char p8[0xb0 - 8]; int b0; int pb4; int b8; char pbc[0xe8 - 0xbc];
-	int e8; int ec; char pf0[0xfc - 0xf0]; int fc; int f100;
+	int f0; Sub6 sub; char pad_0x8[0xb0 - 8]; int b0; int pb4; int b8; char pad_0xbc[0xe8 - 0xbc];
+	int e8; int ec; char pad_0xf0[0xfc - 0xf0]; int fc; int f100;
 	void F(int pos);
 };
 #pragma code_seg(".text$0079A660")

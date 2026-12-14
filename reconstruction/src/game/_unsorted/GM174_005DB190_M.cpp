@@ -6,9 +6,9 @@ struct G174_Vec_005DB190 {
 };
 struct G174_Cv_005DB190 { void Get(G174_Vec_005DB190* v); };
 struct G174_Os_005DB190 {
-    virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20();
     virtual void WriteU(unsigned n);
-    virtual void v10(); virtual void v11();
+    virtual void vfn_0x28(); virtual void vfn_0x2c();
     virtual void WriteF(unsigned v);
 };
 void G174Del_005DB190(void* p);

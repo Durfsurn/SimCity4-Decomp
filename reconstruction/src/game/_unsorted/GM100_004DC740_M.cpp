@@ -5,7 +5,7 @@ struct G100M_004DC740 {
 	virtual void v16(); virtual void v17(); virtual void v18(); virtual void v19(); virtual void v20(); virtual void v21(); virtual void v22(); virtual void v23();
 	virtual G100T_004DC740 *GetTable();
 };
-struct G100Z_004DC740 { char pad[0x48]; G100M_004DC740 *m; int GetZoneType(int x, int y); };
+struct G100Z_004DC740 { char pad_0xad[0x48]; G100M_004DC740 *m; int GetZoneType(int x, int y); };
 #pragma code_seg(".text$004DC740")
 int G100Z_004DC740::GetZoneType(int x, int y)
 {

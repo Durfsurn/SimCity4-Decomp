@@ -6,14 +6,14 @@ struct HM_641r {
     void Init(int);
 };
 struct C_641r {
-    int m0; char m4; char p5[0x1f];
+    int m0; char m4; char pad_u1[0x1f];
     std::vector<int> m24; std::vector<int> m30;
     HM_641r m3c;
-    char p50[0x28];
+    char pad_0x50[0x28];
     std::vector<int> m78;
-    char p84[0x20];
+    char pad_0x84[0x20];
     std::vector<int> ma4; std::vector<int> mb0; std::vector<int> mbc;
-    char pc8[0x28];
+    char pad_0xc8[0x28];
     std::vector<int> mf0;
     int mfc;
     float m100, m104, m108, m10c, m110;

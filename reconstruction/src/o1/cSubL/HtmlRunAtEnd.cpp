@@ -27,9 +27,9 @@ struct cRunB
 	int width;        // +0x10
 	int height;       // +0x14
 	int align;        // +0x18
-	char pad1c[4];
+	char pad_0xad1c[4];
 	char flag;        // +0x20
-	char pad21[7];
+	char pad_0xad21[7];
 	int pos;          // +0x28
 	cRZRect &Area() { return *(cRZRect *)((char *)this - 0x10); }
 	char &Done() { return *((char *)this - 0x13); }

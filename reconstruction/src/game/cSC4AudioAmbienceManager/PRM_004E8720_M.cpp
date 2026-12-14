@@ -10,7 +10,7 @@ struct Occ4E8 { V4 V1 V1 virtual void *Props(); V1 virtual void Pos(V3_4E8 *); }
 struct Msg4E8 { V4 V4 V1 V1 V1 virtual void Send(unsigned, int, int, int, int); };
 extern float DAT_00b21974;
 char __cdecl FUN_005fd480(void *, unsigned, int *);
-struct C4E8 { char pad[0x20]; Msg4E8 *m; void F(Occ4E8 *o, char flag); };
+struct C4E8 { char pad_0xad[0x20]; Msg4E8 *m; void F(Occ4E8 *o, char flag); };
 #pragma code_seg(".text$004E8720")
 void C4E8::F(Occ4E8 *o, char flag)
 {

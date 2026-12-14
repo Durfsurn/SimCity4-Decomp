@@ -375,7 +375,7 @@ struct D_661200 : Base_661200 {
     RP_661200 f40;
     Grid_661200 f44;
     Obj_661200 f60;
-    char pad[0xc];
+    char pad_0xad[0xc];
     Obj_661200 f74;
     ~D_661200();
 };

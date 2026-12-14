@@ -29,7 +29,7 @@ inline unsigned char F2B_7AE0_007D7AE0(float f)
 struct cSC4LightingManager_7AE0_007D7AE0 {
     V16 V4 V1 V1 V1
     virtual V3_7AE0_007D7AE0 vf23_007D7AE0(const V3_7AE0_007D7AE0& n);
-    char pad[0x70 - 4]; V3_7AE0_007D7AE0 amb; char pad2[0x14c - 0x7c]; V3_7AE0_007D7AE0 lpos; V3_7AE0_007D7AE0 ldir; float f164; V3_7AE0_007D7AE0 lcol;
+    char pad_0x4[0x70 - 4]; V3_7AE0_007D7AE0 amb; char pad_0x7c[0x14c - 0x7c]; V3_7AE0_007D7AE0 lpos; V3_7AE0_007D7AE0 ldir; float f164; V3_7AE0_007D7AE0 lcol;
     void GetTerrainColorFloor(const V3_7AE0_007D7AE0& pos, const V3_7AE0_007D7AE0& n, unsigned char* r, unsigned char* g, unsigned char* b);
 };
 #pragma code_seg(".text$007D7AE0")

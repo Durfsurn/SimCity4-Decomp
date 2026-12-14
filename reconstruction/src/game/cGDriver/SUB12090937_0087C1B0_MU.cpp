@@ -6,9 +6,9 @@ struct ISub_0087C1B0 {
 };
 class cT_0087C1B0 {
 public:
-	char pad[0xc];
+	char pad_0xad[0xc];
 	ISub_0087C1B0 sub;
-	char pad2[0x90 - 0x10];
+	char pad_0x10[0x90 - 0x10];
 	int f90;
 	int pitch;
 	char *base;

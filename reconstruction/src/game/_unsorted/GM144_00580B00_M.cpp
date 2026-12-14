@@ -7,7 +7,7 @@ struct G144R_00580B00 {
   virtual bool Active();
 };
 struct G144_00580B00 {
-    char p0[0x30]; G144R_00580B00 *r30; char p1[0x60-0x34]; char f60;
+    char pad_u1[0x30]; G144R_00580B00 *r30; char pad_0x34[0x60-0x34]; char f60;
     void Send(unsigned id, int a, int b, int c);
     bool F();
 };

@@ -33,9 +33,9 @@ struct OccMgr { V16 V16 V4 V1 virtual void Query(List*, float*, float*, int, int
 extern OccMgr* DAT_00b43d0c;
 struct Ctrl {
     V4 V4 virtual void Notify(unsigned);
-    char pad[0x18];
+    char pad_0xad[0x18];
     View* view;
-    char pad20[0xc];
+    char pad_0xad20[0xc];
     Ref hit;
     char OnMove(int, int, int);
 };

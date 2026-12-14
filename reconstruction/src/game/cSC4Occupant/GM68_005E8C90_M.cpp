@@ -4,7 +4,7 @@ struct G68_005E8C90 {
 	virtual void A(unsigned id, int z);
 	virtual void c16();
 	virtual void B(int z, int y);
-	char pad[0x2e - 4];
+	char pad_0x4[0x2e - 4];
 	unsigned char flags;
 	bool Init();
 };

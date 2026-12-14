@@ -16,7 +16,7 @@ typedef std::vector<uint> UV_006A00D0;
 typedef uint E;
 #define ID(x) (x)
 struct Cls_006A00D0 {
-  char p0[0x68];
+  char pad_u1[0x68];
   std::vector<Pair*> pairs;
   uint Pick(std::vector<uint>* list, uint a, uint b);
 };

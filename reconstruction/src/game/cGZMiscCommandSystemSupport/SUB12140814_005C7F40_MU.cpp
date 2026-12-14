@@ -6,12 +6,12 @@ struct MiscIdLess_005C7F40 { bool operator()(unsigned long a, unsigned long b) c
 #define V4 V1 V1 V1 V1
 struct cIGZMessageServer2_005C7F40 { V1 V1 virtual void Release(); V1 V1 V1 virtual bool RemoveNotification(void* target, unsigned long id); };
 struct cIGZCommandServer_005C7F40 { V4 V4 V1 virtual bool UnregisterCommand(unsigned long id); };
-struct cRZAutoMsg2Notification_005C7F40 { char pad[0xc]; void RemoveAllNotifications(void* target, cIGZMessageServer2_005C7F40* srv); };
+struct cRZAutoMsg2Notification_005C7F40 { char pad_0xad[0xc]; void RemoveAllNotifications(void* target, cIGZMessageServer2_005C7F40* srv); };
 struct cGZMiscCommandSystemSupport_005C7F40 {
     void* vt;
     int f4;
     bool init;
-    char pad9[3];
+    char pad_0xad9[3];
     cRZAutoMsg2Notification_005C7F40 notif;
     cIGZCommandServer_005C7F40* cmds;
     cIGZMessageServer2_005C7F40* msgs;

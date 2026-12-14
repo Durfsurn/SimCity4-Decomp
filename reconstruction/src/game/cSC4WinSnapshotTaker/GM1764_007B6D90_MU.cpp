@@ -57,7 +57,7 @@ struct G228_007B6D90_007B6D90 {
  virtual void q52_007B6D90();
  virtual void q53_007B6D90();
  virtual void Set(Rc228_007B6D90*);
- char pad[0xe0-4]; long cur; char pad2[0xec-0xe4]; std::vector<Sz228_007B6D90> v;
+ char pad_0x4[0xe0-4]; long cur; char pad_0xe4[0xec-0xe4]; std::vector<Sz228_007B6D90> v;
  bool Cycle(unsigned idx);
 };
 void __fastcall FUN_007b6680_007B6D90(G228_007B6D90_007B6D90*);

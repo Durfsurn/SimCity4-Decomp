@@ -4,9 +4,9 @@ struct cSC4LandfillZone_006B9AC0 {
     virtual int QI_006B9AC0(unsigned, void**);
     virtual unsigned AddRef();
     virtual unsigned Release();
-    char p4[8];
+    char pad_u1[8];
     Rect_006B9AC0* mRect;
-    char p10[0x38 - 0x10];
+    char pad_0x10[0x38 - 0x10];
     float m38;
     cSC4LandfillZone_006B9AC0* Init_6bbd60(Rect_006B9AC0*);
     void FUN_006ba190();
@@ -18,7 +18,7 @@ struct cSC4LandfillZone_006B9AC0 {
     void FUN_006ba6b0(Rect_006B9AC0*, float, int);
 };
 struct cSC4LandfillDeveloper_006B9AC0 {
-    char p0[0x30];
+    char pad_u2[0x30];
     std::list<cSC4LandfillZone_006B9AC0*> mZones;
     void FUN_006b96e0_006B9AC0(cSC4LandfillZone_006B9AC0*, Rect_006B9AC0*, int, int);
     void FUN_006b8fb0_006B9AC0();

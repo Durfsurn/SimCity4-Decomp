@@ -1,5 +1,5 @@
 struct G203B_0070EB60 {
-    char pad[0x81c];
+    char pad_0xad[0x81c];
     bool has;
     int x0, y0, x1, y1;
     static const int& Min(const int& a, const int& b) { return b < a ? b : a; }

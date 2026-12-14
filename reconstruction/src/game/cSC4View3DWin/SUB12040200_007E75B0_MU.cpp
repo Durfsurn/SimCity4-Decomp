@@ -7,13 +7,13 @@ struct Msg_007E75B0_007E75B0 {
     virtual void v0c_007E75B0(); virtual void v10_007E75B0(); virtual void SetType(unsigned t);
     virtual void v18_007E75B0(); virtual void v1c_007E75B0(); virtual void v20_007E75B0(); virtual void v24_007E75B0(); virtual void v28_007E75B0();
     virtual void SetFlag(int f);
-    char pad[0x28];
+    char pad_0xad[0x28];
 };
 struct Cmd_007E75B0_007E75B0 {
     static void* operator new(unsigned n) { return G20NewArray_007E75B0_007E75B0(n); }
     Cmd_007E75B0_007E75B0();
     virtual void v0_007E75B0(); virtual void AddRef(); virtual void Release();
-    char pad[0x54];
+    char pad_0xad[0x54];
 };
 struct Sound_007E75B0_007E75B0 { virtual void v0_007E75B0(); virtual void AddRef(); virtual void Release(); virtual void v0c_007E75B0(); virtual void v10_007E75B0(); virtual void v14_007E75B0(); virtual void v18_007E75B0(); virtual void Play(int a, int id, int b, int c, int d); };
 struct Cfg_007E75B0_007E75B0 { int a, b, c, mc; };

@@ -18,7 +18,7 @@ struct T20Str_00688000 : T20IStr_00688000, T20Std_00688000 { int ref;
 struct T20DC_00688000 { V16 V16 V16 V4 V1 V1 V1 virtual void GetText(T20Str_00688000*); };
 struct T20View_00688000 {
   V64 V4 virtual void SetFlag(unsigned long, int);
-  char p[0xd8]; T20DC_00688000 dc; char p2[0x10]; int mf0;
+  char p[0xd8]; T20DC_00688000 dc; char pad_u1[0x10]; int mf0;
   bool get_init_flag_00688000(); bool BaseInit_00688000(); void AddBackgroundFillControl_00688000(); bool Init(); };
 void __cdecl createLineInput_00688000(int, int, T20View_00688000*, unsigned long, T20Str_00688000*, int);
 #pragma code_seg(".text$00688000")

@@ -1,11 +1,11 @@
 struct G146R_0064D910 { virtual void v0(); virtual void AddRef(); virtual void Release(); };
 struct G146P_0064D910 { void A(); void B(); void C(G146P_0064D910 *o); };
-struct G146E_0064D910 { G146P_0064D910 *o; char pad[0x28]; };
+struct G146E_0064D910 { G146P_0064D910 *o; char pad_0xad[0x28]; };
 struct G146S_0064D910 {
     virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3();
     virtual G146R_0064D910 *Get();
     G146R_0064D910 *r;
-    char pad[0x88 - 8];
+    char pad_0x8[0x88 - 8];
     G146E_0064D910 *b; G146E_0064D910 *e;
     void Set(G146R_0064D910 *n);
 };

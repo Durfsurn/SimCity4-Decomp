@@ -7,7 +7,7 @@
 struct Info_8F80_00508F80 { float a, b, c, d, t; };
 struct AnimBase_8F80_00508F80 { W4 W4 W4 W1 W1 W1 virtual void GetInfo(Info_8F80_00508F80 *); };
 struct Anim_8F80_00508F80 : virtual AnimBase_8F80_00508F80 { W4 W4 W1 W1 W1 virtual int GetCur(); virtual int GetCount(); W4 W1 virtual void SetT(int, float); };
-struct State_8F80_00508F80 { char pad[0x28]; Anim_8F80_00508F80 *anim; bool done; char p2[3]; int mode; };
+struct State_8F80_00508F80 { char pad_0xad[0x28]; Anim_8F80_00508F80 *anim; bool done; char pad_u1[3]; int mode; };
 extern float g_b21c84_00508F80;
 struct cSC4Airplane_8F80_00508F80 {
     W4 W4 W4 W4 W4 W4 W4 W1 W1 W1 virtual bool s31_00508F80(int);

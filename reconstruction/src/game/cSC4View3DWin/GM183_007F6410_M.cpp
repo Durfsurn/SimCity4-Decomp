@@ -21,12 +21,12 @@ struct G183_V_007F6410 { int x, y, z; };
 struct G183_R_007F6410 : G183_P_007F6410, G183_Sec_007F6410 {
     G183_V_007F6410 v1, v2, v3;
 };
-struct G183_S_007F6410 { char pad[0xc]; struct { char pad[0x3dc]; bool on; } *p; };
+struct G183_S_007F6410 { char pad_0xad[0xc]; struct { char pad_0xad[0x3dc]; bool on; } *p; };
 struct G183_W_007F6410 {
-    char pad[0x388];
+    char pad_0xad[0x388];
     int f388;
-    struct A_007F6410 { char pad[12]; void Sub_007F5F00(const void *v); } s1;
-    struct B_007F6410 { char pad[12]; void Sub_007F6010(const void *v); } s2, s3;
+    struct A_007F6410 { char pad_0xad[12]; void Sub_007F5F00(const void *v); } s1;
+    struct B_007F6410 { char pad_0xad[12]; void Sub_007F6010(const void *v); } s2, s3;
     void DoScrollBegin();
 };
 extern G183_S_007F6410 *DAT_00b43cc4;

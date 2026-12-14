@@ -5,8 +5,8 @@ extern char DAT_00abfca0_00818140[];
 extern char DAT_00abfca4_00818140[];
 struct Vec_00818140 { G168R_00818140_00818140 *b, *e; bool empty() const { return b == e; } G168R_00818140_00818140 *begin() { return b; } G168R_00818140_00818140 *end() { return e; } };
 struct G168_00818140_00818140 {
-    char pad0[0x44]; int major, minor;
-    char pad1[0x58 - 0x4c]; Vec_00818140 v;
+    char pad_0xad0[0x44]; int major, minor;
+    char pad_0x4c[0x58 - 0x4c]; Vec_00818140 v;
     bool F(int *pmaj, int *pmin);
 };
 __forceinline int Find(const char *b, const char *e)

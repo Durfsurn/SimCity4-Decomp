@@ -1,6 +1,6 @@
 //@@block 0047B310
 struct C47B_0047B310 {
-    char p0[0x1ac]; float s;
+    char pad_u1[0x1ac]; float s;
     void F(const float* in, int* out);
 };
 #pragma code_seg(".text$0047B310")

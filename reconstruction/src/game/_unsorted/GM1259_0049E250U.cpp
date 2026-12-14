@@ -14,7 +14,7 @@ struct X397a_0049E250 {
     virtual bool r36_0049E250(int, float *, float *, int, int);
 };
 struct Y397a_0049E250 : X397a_0049E250 {
-    char pad[8]; char ok; char pad1[0x1f]; int w; int h;
+    char pad_0xad[8]; char ok; char pad_0xad1[0x1f]; int w; int h;
     bool F(int a1, int *p, int *qq, int a4, int a5);
 };
 #pragma code_seg(".text$0049E250")

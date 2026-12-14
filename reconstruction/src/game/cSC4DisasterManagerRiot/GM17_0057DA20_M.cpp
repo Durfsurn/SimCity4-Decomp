@@ -1,5 +1,5 @@
 struct G17O { void F0057d720(); };
-struct G17Tp { char pad[8]; bool on; bool F00577a70(); bool Shutdown(); };
+struct G17Tp { char pad_0xad[8]; bool on; bool F00577a70(); bool Shutdown(); };
 #pragma code_seg(".text$0057DA20")
 bool G17Tp::Shutdown()
 {

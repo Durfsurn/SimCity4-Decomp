@@ -23,9 +23,9 @@ struct IFw11 : FillF83<11> { virtual bool m(unsigned a, unsigned b) = 0; };
 
 struct cFwd2F83
 {
-	char pad[0x30];
+	char pad_0xad[0x30];
 	RefBF83 r30;
-	char pad2[4];
+	char pad_0xad2[4];
 	void *p38;
 	bool SetRef(void *q);                                       // 0x00929B92
 	int Fw30(unsigned a, unsigned b, unsigned c);               // 0x00929BA8

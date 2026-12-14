@@ -1,16 +1,16 @@
 struct G175_Sv_0069EEB0 { virtual void d0(); virtual void d1(); virtual void Release(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void d6(); virtual void d7(); virtual void d8(); virtual void d9(); virtual void d10(); virtual int *Val(); };
 struct G175_Svc_0069EEB0 { virtual bool QI(unsigned id, G175_Sv_0069EEB0 **out); };
 struct G175_M_0069EEB0 {
-	virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3();
+	virtual void d0(); virtual void d1(); virtual void vfn_0x8(); virtual void d3();
 	virtual unsigned Type();
 	virtual void d5(); virtual void d6(); virtual void d7(); virtual void d8(); virtual void d9();
 	virtual G175_Svc_0069EEB0 *Svc();
-	virtual void d11(); virtual void d12(); virtual void d13(); virtual void d14(); virtual void d15(); virtual void d16(); virtual void d17(); virtual void d18();
+	virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44(); virtual void vfn_0x48();
 	virtual unsigned Data();
 };
 struct G175_P_0069EEB0 { void H(int v); };
 struct G175_T_0069EEB0 {
-	int pad[6]; char pad2[4]; char flag;
+	int pad[6]; char pad_0xad2[4]; char flag;
 	bool F(G175_M_0069EEB0 *m);
 };
 #pragma code_seg(".text$0069EEB0")

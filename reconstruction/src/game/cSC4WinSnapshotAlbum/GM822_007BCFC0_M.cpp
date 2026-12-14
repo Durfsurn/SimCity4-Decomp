@@ -5,7 +5,7 @@ typedef unsigned int uint;
 #define V1 virtual void VP(vslot,__COUNTER__)();
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
-struct Bmp { char pad[0x140]; char m140; char FUN_007b63d0(int inOut); };
+struct Bmp { char pad_0xad[0x140]; char m140; char FUN_007b63d0(int inOut); };
 struct WCtrl {
     V1 virtual void AddRef(); virtual void Release();
     V4 V4 V1 V1 V1
@@ -17,9 +17,9 @@ struct WCtrl {
 };
 struct WWin { V16 V16 V1 V1 V1 virtual WCtrl* Find(uint id); };
 struct Album {
-    char pad[0x20];
+    char pad_0xad[0x20];
     Bmp* m20;
-    char pad24[0x78 - 0x24];
+    char pad_0x24[0x78 - 0x24];
     char m78[4];
     char FUN_007ba9d0(void* path, int a);
     char FUN_007bca60();

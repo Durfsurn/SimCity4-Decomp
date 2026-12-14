@@ -1,18 +1,18 @@
-struct G229O_Bld_00700350 { virtual void v0(); virtual void v1(); virtual void Release(); };
+struct G229O_Bld_00700350 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
 struct G229O_Svc_00700350 { virtual bool QI(unsigned id, G229O_Bld_00700350** out); };
 struct G229O_Msg_00700350 {
-    virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3();  virtual unsigned GetType();
-    virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9();  virtual G229O_Svc_00700350* GetSvc();
-    virtual void v11(); virtual void v12(); virtual void v13(); virtual void v14(); virtual void v15(); virtual void v16(); virtual void v17(); virtual void v18();  virtual unsigned Get4C();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();  virtual unsigned GetType();
+    virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24();  virtual G229O_Svc_00700350* GetSvc();
+    virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44(); virtual void vfn_0x48();  virtual unsigned Get4C();
 };
 struct G229O_Pri_00700350 {
-    virtual void p0();
+    virtual void vfn_0x0();
     bool Daily_006FF520(int n);
     void Changed_006FB120(G229O_Bld_00700350* b, bool f);
 };
 struct G229O_Sec_00700350 {
     virtual void s0();
-    char pad[0x90 - 4]; int cnt; char pad2[0x9c - 0x94]; bool flag;
+    char pad_0x4[0x90 - 4]; int cnt; char pad_0x94[0x9c - 0x94]; bool flag;
     bool Do_00700350(G229O_Msg_00700350* m);
 };
 #pragma code_seg(".text$00700350")

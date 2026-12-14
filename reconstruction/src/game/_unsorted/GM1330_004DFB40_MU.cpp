@@ -24,12 +24,12 @@ struct C_004DFB40_004DFB40 {
     int f8;
     M0c_DFB40_004DFB40 m0c;
     Obj_DFB40_004DFB40 m2c;
-    char pad0[0xc];
+    char pad_0xad0[0xc];
     M40_DFB40_004DFB40 m40;
     Obj_DFB40_004DFB40 m48;
-    char pad1[0xc];
+    char pad_0xad1[0xc];
     Obj_DFB40_004DFB40 m5c;
-    char pad2[0xc];
+    char pad_0xad2[0xc];
     void *p70;
     M74_DFB40_004DFB40 m74;
     M7c_DFB40_004DFB40 m7c;

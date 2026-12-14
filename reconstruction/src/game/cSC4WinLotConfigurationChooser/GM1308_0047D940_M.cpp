@@ -10,7 +10,7 @@ struct G180_Nd_0047D940
 struct G180_K_0047D940 { int KeyOf(); };
 struct G180_O_0047D940
 {
-	char pad[0x140];
+	char pad_0xad[0x140];
 	G180_Nd_0047D940 *head;
 	void *sel;
 	bool F();

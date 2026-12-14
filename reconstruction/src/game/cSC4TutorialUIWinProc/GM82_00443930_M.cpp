@@ -7,7 +7,7 @@ struct G82P_00443930 { virtual void s0(); virtual void s1(); virtual void s2(); 
  virtual void M(void *a, void *b); };
 struct G82T_00443930 { int v0; int p; };
 struct G82_00443930 {
-    char pad[0x14]; G82P_00443930 *obj;
+    char pad_0xad[0x14]; G82P_00443930 *obj;
     void Other(G82T_00443930 *x);
     void Set(G82T_00443930 *x);
 };

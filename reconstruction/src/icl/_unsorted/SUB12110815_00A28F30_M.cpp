@@ -1,6 +1,6 @@
 // flags: icl
 int lib1_A2DEA0i(void *p, int n, int e);
-struct Ent { char pad[0x3c]; unsigned char *data; char pad2[0x58 - 0x40]; };
+struct Ent { char pad_0xad[0x3c]; unsigned char *data; char pad_0x40[0x58 - 0x40]; };
 #pragma code_seg(".text$00A28F30")
 void lib1_A28F30(Ent *t, int idx, unsigned char *obj, int e)
 {

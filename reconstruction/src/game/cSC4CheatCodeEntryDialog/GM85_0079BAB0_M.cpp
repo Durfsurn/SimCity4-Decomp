@@ -1,6 +1,6 @@
 struct G85_0079BAB0 {
 	virtual void d0(); virtual void AddRef();
-	char pad[0x108]; int f10c;
+	char pad_0xad[0x108]; int f10c;
 	bool QI(unsigned id, void **pp);
 	bool Base_009C218F(unsigned id, void **pp);
 };

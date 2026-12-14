@@ -1,7 +1,7 @@
 //@@block 007C20E0
-struct View_20e0 { char p0[0x10]; int rot; void UnProj(float* v); void Proj(float* v); };
+struct View_20e0 { char pad_u1[0x10]; int rot; void UnProj(float* v); void Proj(float* v); };
 struct Ctl_20e0 {
-    char p0[0x114]; View_20e0* view; char p1[0x124 - 0x118]; float lim; char p2[0x268 - 0x128]; float offx[4]; float offy[4];
+    char pad_u2[0x114]; View_20e0* view; char pad_0x118[0x124 - 0x118]; float lim; char pad_0x128[0x268 - 0x128]; float offx[4]; float offy[4];
     void F(int x, int y, float* out);
 };
 #pragma code_seg(".text$007C20E0")

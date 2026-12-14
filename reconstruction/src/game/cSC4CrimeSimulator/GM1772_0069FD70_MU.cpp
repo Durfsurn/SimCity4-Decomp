@@ -81,20 +81,20 @@ template <class T> struct W_prmw_0069FD70 { T v; W_prmw_0069FD70() {} W_prmw_006
 struct G991_VB8_0069FD70 { unsigned char* b; unsigned char* e; unsigned char* c; };
 struct G991_VV_0069FD70 { G991_VB8_0069FD70* b; G991_VB8_0069FD70* e; G991_VB8_0069FD70* c; };
 struct G991_Grid_0069FD70 {
-    virtual void a0_0069FD70(); virtual void a1_0069FD70(); virtual void a2(); virtual void a3_0069FD70(); virtual void a4_0069FD70();
-    virtual void a5_0069FD70(); virtual void a6_0069FD70(); virtual void a7_0069FD70(); virtual void a8(); virtual void a9_0069FD70();
-    virtual int CellSize(); virtual void a11_0069FD70(); virtual int SizeX(); virtual int SizeZ();
-    virtual void b14_0069FD70(); virtual void b15_0069FD70(); virtual void b16_0069FD70(); virtual void b17_0069FD70(); virtual void b18_0069FD70();
-    virtual void b19_0069FD70(); virtual void b20_0069FD70(); virtual void b21_0069FD70(); virtual void b22_0069FD70(); virtual void b23_0069FD70();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10();
+    virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24();
+    virtual int CellSize(); virtual void vfn_0x2c(); virtual int SizeX(); virtual int SizeZ();
+    virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44(); virtual void vfn_0x48();
+    virtual void vfn_0x4c(); virtual void vfn_0x50(); virtual void vfn_0x54(); virtual void vfn_0x58(); virtual void vfn_0x5c();
     virtual G991_VV_0069FD70* Data();
 };
 struct G991_Occ_0069FD70 {
-    virtual void a0_0069FD70(); virtual void a1_0069FD70(); virtual void a2(); virtual void a3_0069FD70(); virtual void a4_0069FD70(); virtual void a5_0069FD70();
-    virtual void a6_0069FD70(); virtual void a7_0069FD70(); virtual void a8(); virtual void a9_0069FD70(); virtual void a10_0069FD70(); virtual void a11_0069FD70();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();
+    virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c();
     virtual int Test(int, int);
 };
 extern G991_Occ_0069FD70* g991_occ_0069FD70;
-struct G991_Crime_0069FD70 { char pad[0x5c]; G991_Grid_0069FD70* grid; char pad60[0xc]; W_prmw_0069FD70<float> avg; void ComputeAverageCrime(); };
+struct G991_Crime_0069FD70 { char pad_0xad[0x5c]; G991_Grid_0069FD70* grid; char pad_0xad60[0xc]; W_prmw_0069FD70<float> avg; void ComputeAverageCrime(); };
 #pragma code_seg(".text$0069FD70")
 void G991_Crime_0069FD70::ComputeAverageCrime()
 {

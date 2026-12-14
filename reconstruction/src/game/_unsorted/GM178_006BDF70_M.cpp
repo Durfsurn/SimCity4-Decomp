@@ -82,10 +82,10 @@ void __cdecl G178_Del_005E5620(void *p);
 void __cdecl G178_Free_0090CF63(void *p);
 extern G178_M_006BDF70 *DAT_00b43cec;
 struct G178_C_006BDF70 {
-	char pad0[4];
+	char pad_0xad0[4];
 	char f4[8];
 	char fC;
-	char padD[7];
+	char pad_0xadd[7];
 	G178_L_006BDF70 *m14;
 	G178_R_006BDF70 *m18;
 	G178_R_006BDF70 *m1C;
@@ -94,10 +94,10 @@ struct G178_C_006BDF70 {
 	G178_T_006BDF70 *m28;
 	G178_T_006BDF70 *m2C;
 	G178_T_006BDF70 *m30;
-	char pad34[8];
+	char pad_0xad34[8];
 	void *m3C;
 	void *m40;
-	char pad44[0x84 - 0x44];
+	char pad_0x44[0x84 - 0x44];
 	G178_B_006BDF70 *m84;
 	G178_B_006BDF70 *m88;
 	char Shutdown();

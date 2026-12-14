@@ -1,5 +1,5 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
-struct E86_0086A9A0 { char pad[0x1c]; char st[0x100 - 0x1c]; int (*poll)(void *); };
+struct E86_0086A9A0 { char pad_0xad[0x1c]; char st[0x100 - 0x1c]; int (*poll)(void *); };
 extern E86_0086A9A0 *g_tbl_00b50900_0086A9A0;
 extern int g_tick_00b52878_0086A9A0;
 extern short g_cnt_00b50a80_0086A9A0;

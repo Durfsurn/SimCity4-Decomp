@@ -47,7 +47,7 @@ struct BldGrid_0069D240 : GridA_0069D240, GridB_0069D240 {
     unsigned m10;
     int m14;
     int m18;
-    char p1c[0x38 - 0x1c];
+    char pad_0x1c[0x38 - 0x1c];
     int m38, m3c, m40;
     __forceinline BldGrid_0069D240() {
         vt0 = VT_00a878c0;
@@ -71,7 +71,7 @@ struct cISC4Demand_0069D240 {
 };
 struct cSC4Demand_0069D240 {
     cSC4Demand_0069D240();
-    char pad[0x54];
+    char pad_0xad[0x54];
     void* operator new(unsigned n) { return GZNewArray_0069D240(n); }
 };
 struct IRef_0069D240 { V1 virtual void AddRef(); virtual void Release(); };
@@ -135,7 +135,7 @@ struct DevMap_0069D240 {
 };
 struct cSC4BuildingDevelopmentSimulator_0069D240 {
     void* vt0; void* vt4; void* vt8; int mC;
-    bool m10; bool mInit; char p12[6];
+    bool m10; bool mInit; char pad_0x12[6];
     IMsgServer_0069D240* m18;
     IZoneMgr_0069D240* m1c;
     IRef_0069D240* m20;

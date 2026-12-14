@@ -3,11 +3,11 @@
 struct A_007E4180_007E4180 { int base; };
 struct Vec_007E4180_007E4180 { int *b; int *e; int *c; };
 struct Pr_007E4180_007E4180 { int a; int b; };
-struct Elem_007E4180_007E4180 { char pad[0x70]; std::vector<Pr_007E4180_007E4180> v; };
+struct Elem_007E4180_007E4180 { char pad_0xad[0x70]; std::vector<Pr_007E4180_007E4180> v; };
 struct Obj_007E4180_007E4180 {
-    char pad[0x90];
+    char pad_0xad[0x90];
     char *f90;
-    char pad2[0xa0 - 0x94];
+    char pad_0x94[0xa0 - 0x94];
     int *fa0;
 };
 extern char DAT_00abbdc0_007E4180_007E4180[];

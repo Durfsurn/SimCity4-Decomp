@@ -106,11 +106,11 @@ struct H711_00711590 { size_t operator()(unsigned short v) const { return v; } }
 struct Rand711_00711590 { double RandomDoubleUniform(); };
 class cSC4TrafficSimulator711_00711590 {
 public:
-    char pad0[0x6fa];
+    char pad_0xad0[0x6fa];
     Rand711_00711590 *rnd;
-    char pad1[0x800 - 0x700];
+    char pad_0x700[0x800 - 0x700];
     std::hash_multiset<unsigned short, H711_00711590> rail;
-    char pad2[0xd04 - 0x814];
+    char pad_0x814[0xd04 - 0x814];
     float accidentProb;
     bool CheckRailAccident(unsigned char x, unsigned z);
 };

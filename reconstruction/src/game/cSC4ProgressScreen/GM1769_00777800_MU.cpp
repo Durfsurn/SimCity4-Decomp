@@ -24,7 +24,7 @@ struct C777_00777800 : B0_00777800, B4_00777800 {
   RP_00777800 r0c, r10, r14, r18, r1c;
   VecE_00777800 v20;
   cRZString a2c[3];
-  char pad[0x98 - 0x68];
+  char pad_0x68[0x98 - 0x68];
   RP_00777800 r98;
   int f9c;
   M_A0_00777800 ma0;

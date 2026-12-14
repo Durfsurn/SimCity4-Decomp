@@ -375,7 +375,7 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 struct P5EA { V4 V1 V1 V1 virtual void s7(int); V1 virtual void s9(int); V4 V4 virtual char s18(); };
 typedef std::hash_set<unsigned long> S5EA;
 struct O5EA {
-    char pad[8];
+    char pad_0xad[8];
     S5EA set;
     bool Write(P5EA *s);
 };

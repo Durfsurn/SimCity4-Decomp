@@ -54,7 +54,7 @@ struct cISC4DisasterLayer_VT_005780A0 {        // interface of cSC4DisasterLayer
 struct Ref_005780A0 { virtual void v0_005780A0(); virtual void v1_005780A0(); virtual void Rel(); virtual void v3(); virtual void Fn(); };
 struct N { int color; N *parent, *left, *right; int key; Ref_005780A0 *obj; };
 struct Tree_005780A0 { N *head; int size; void Erase(N *root); void Clear() { if (size != 0) { Erase(head->parent); head->left = head; head->parent = 0; head->right = head; size = 0; } } };
-struct Outer_005780A0 { char pad[0x3c]; char dirty; char pad2[0xb0 - 0x3d]; Tree_005780A0 t; void Base(); bool M(); };
+struct Outer_005780A0 { char pad_0xad[0x3c]; char dirty; char pad_0x3d[0xb0 - 0x3d]; Tree_005780A0 t; void Base(); bool M(); };
 #pragma code_seg(".text$005780A0")
 bool Outer_005780A0::M()
 {

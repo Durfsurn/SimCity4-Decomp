@@ -142,7 +142,7 @@ extern undefined PTR_PTR_00a94018;
 
 #pragma code_seg(".text$004F22C0")
 struct I4F22 { virtual void a0(); virtual void a1(); virtual void Release(); virtual void a3(); virtual void a4(); virtual void a5(); virtual void a6(); virtual int Get7(); };
-struct R4F22 { virtual void a0(); virtual void a1(); virtual void a2(); virtual bool Get(int *key, unsigned id, I4F22 **out, int a, int b); };
+struct R4F22 { virtual void a0(); virtual void a1(); virtual void vfn_0x8(); virtual bool Get(int *key, unsigned id, I4F22 **out, int a, int b); };
 void  FUN_004f22c0()
 {
   I4F22 *pi3;

@@ -10,7 +10,7 @@ struct RsImg_007AC620 {
     V4 V1 V1 virtual int MakeColor(int, int, int);
 };
 struct RsImgLoader_007AC620 {
-    int a; RsImg_007AC620 *img; char pad[0x28];
+    int a; RsImg_007AC620 *img; char pad_0xad[0x28];
     RsImgLoader_007AC620(unsigned, unsigned, unsigned, int, int);
     ~RsImgLoader_007AC620();
 };
@@ -25,12 +25,12 @@ struct RsParent_007AC620 { V4 V4 V4 V4 V4 V1 V1 V1 virtual void Add(RsWin_007AC6
 struct cSC4WinRegionScroll_007AC620 {
     V4 V1 V1 virtual RsParent_007AC620 *GetParent_007AC620(); V4 V1 V1 V1 virtual bool TryAdd_007AC620(RsWin_007AC620 *);
     V4 V4 V1 V1 V1 virtual void AddChild(RsWin_007AC620 *);
-    char pad[0xd8];
+    char pad_0xad[0xd8];
     int mx;
     int my;
-    char pad2[0x25];
+    char pad_0xad2[0x25];
     char active;
-    char pad3[2];
+    char pad_0xad3[2];
     RsImg_007AC620 *img;
     void SetMouseScroll(int x, int y);
 };

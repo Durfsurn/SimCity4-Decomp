@@ -84,7 +84,7 @@ void __cdecl WriteStr_5da580_0055F640(cIGZOStream_0055F640 &s, const void *str);
 extern char g_b09a04_0055F640[];
 class cSC4Vehicle55F640_0055F640 {
 public:
-    char pad0[0x258];
+    char pad_0xad0[0x258];
     float f258;
     char str25c[0x274 - 0x25c];
     std::deque<Ent55F640_0055F640> path;

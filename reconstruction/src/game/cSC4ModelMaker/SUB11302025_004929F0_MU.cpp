@@ -13,14 +13,14 @@ cIGZMessageServer_004929F0 *FUN_00602600_004929F0();
 void FUN_0048eea0_004929F0(void *, PtrVec_004929F0 *, int *);
 struct C004929F0_004929F0 : cIGZMessageTarget_004929F0 {
     int m4;
-    char m8; char m9; char pa[2]; int mc;
+    char m8; char m9; char pad_u1[2]; int mc;
     cIGZUnknown *m10; cIGZUnknown *m14; int m18; cIGZUnknown *m1c;
-    char p20[0x54 - 0x20];
+    char pad_0x20[0x54 - 0x20];
     cIGZUnknown *m54, *m58, *m5c, *m60, *m64, *m68, *m6c, *m70;
     Sub74_004929F0 *m74;
-    char p78[0xbc - 0x78];
+    char pad_0x78[0xbc - 0x78];
     SubBC_004929F0 *mbc;
-    char pc0[0xd0 - 0xc0];
+    char pad_0xc0[0xd0 - 0xc0];
     char md0[0x14];
     PtrVec_004929F0 me4;
     bool Shutdown();

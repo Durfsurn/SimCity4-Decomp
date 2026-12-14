@@ -137,8 +137,8 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 
 struct gm1306I_R { virtual void v0(); virtual void AddRef(); virtual void Release(); };
 struct gm1306I_T {
-    int vt; char m4; char pad5[0xa4 - 5];
-    char ma4; char padA5[3]; unsigned ma8; gm1306I_R *ctx;
+    int vt; char m4; char pad_0x5[0xa4 - 5];
+    char ma4; char pad_0xada5[3]; unsigned ma8; gm1306I_R *ctx;
     char Init_004BABE0();
     bool Init();
 };

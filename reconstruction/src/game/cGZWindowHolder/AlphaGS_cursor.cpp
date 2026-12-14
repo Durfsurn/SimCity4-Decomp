@@ -6,7 +6,7 @@ class cGZWindowHolder
 {
 public:
 	bool GetCursorPosition(long &x, long &y);
-	char pad[0x15c];
+	char pad_0xad[0x15c];
 	HWND hwnd;
 };
 

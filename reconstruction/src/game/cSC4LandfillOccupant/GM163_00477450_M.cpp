@@ -8,9 +8,9 @@ struct G163_O_00477450 {
     virtual void v12(int *p);
 };
 struct G163_S_00477450 {
-    char pad[0x24];
+    char pad_0xad[0x24];
     G163_O_00477450 *obj;
-    char pad2[0x34];
+    char pad_0xad2[0x34];
     int tile;
     int SetTileID(int id);
 };

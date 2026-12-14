@@ -113,11 +113,11 @@ typedef std::hash_map<unsigned long, ASet_50F790_0050F790> GMap_50F790_0050F790;
 struct cSC4AutomataManager_50F790_0050F790 {
     V16 V16 V16 V4 V4 V4 V1
     virtual void OnAdd_0050F790(cISC4Automaton_0050F790 *);
-    char p0[0x40];
+    char pad_u1[0x40];
     std::list<cISC4Automaton_0050F790 *> all;
     int count;
     bool visible;
-    char p1[0xa50 - 0x4d];
+    char pad_0x4d[0xa50 - 0x4d];
     GMap_50F790_0050F790 groups;
     bool AddAutomaton(cISC4Automaton_0050F790 *a);
 };

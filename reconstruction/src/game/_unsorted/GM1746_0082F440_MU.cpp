@@ -11,7 +11,7 @@ public:
     virtual void v40_0082F440(); virtual void v41_0082F440(); virtual void v42_0082F440(); virtual void v43_0082F440(); virtual void v44_0082F440();
     virtual void DrawVerts_0082F440(int mode, const float *v, unsigned int count);
     void FillEllipses(const float *r, int n);
-    char pad[0x9c];
+    char pad_0xad[0x9c];
     std::vector<float> verts;
 };
 #pragma code_seg(".text$0082F440")

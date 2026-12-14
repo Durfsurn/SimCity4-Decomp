@@ -16,7 +16,7 @@ char __cdecl FUN_005fd4f0_006959E0(cIPH_006959E0 *ph, unsigned id, float *out);
 __int64 __cdecl FUN_005fd480_006959E0(cIPH_006959E0 *ph, unsigned id, int *out);
 char __cdecl FUN_005ffcc0_006959E0(cIPH_006959E0 *ph, unsigned id, void *out);
 struct cSC4BuildingDevelopmentSimulator_006959E0 {
-    char pad[0xc0];
+    char pad_0xad[0xc0];
     int fc0; int fc4; float fc8; int fcc; char fd0[4];
     void ReadSimulatorTunableValues();
 };

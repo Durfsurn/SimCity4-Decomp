@@ -5,7 +5,7 @@ struct Blk6_00606980 { int v[6]; };
 struct Rec606_00606980 {
     Rec606_00606980(const Rec606_00606980 &o);
     int a0, a4, a8, ac; G243_00606980 s10; std::list<int> l1c; Blk6_00606980 b20;
-    char c38; char p39[3]; char c3c; int i40, i44, i48, i4c, i50; char c54, c55; int i58; char c5c;
+    char c38; char pad_0x39[3]; char c3c; int i40, i44, i48, i4c, i50; char c54, c55; int i58; char c5c;
     int i60, i64, i68, i6c, i70; char c74, c75; int i78;
 };
 #pragma code_seg(".text$00606980")

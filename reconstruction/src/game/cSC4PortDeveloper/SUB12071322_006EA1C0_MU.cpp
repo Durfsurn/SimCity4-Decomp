@@ -15,9 +15,9 @@ struct Item_006EA1C0_006EA1C0 { void Upd(); };
 struct A_006EA1C0_006EA1C0 { VS16 virtual void S40(); };
 struct B_006EA1C0_006EA1C0 { virtual bool DoMessage(IMsg_006EA1C0_006EA1C0 *m); };
 struct T_006EA1C0_006EA1C0 : A_006EA1C0_006EA1C0, B_006EA1C0_006EA1C0 {
-    char p8[0x24 - 0x8];
+    char pad_0x8[0x24 - 0x8];
     ILotMgr_006EA1C0_006EA1C0 *lotMgr;
-    char p28[0x44 - 0x28];
+    char pad_0x28[0x44 - 0x28];
     std::list<Item_006EA1C0_006EA1C0 *> items;
     void F6e9980_006EA1C0();
     bool Fn_006EA1C0(IOcc_006EA1C0_006EA1C0 *);

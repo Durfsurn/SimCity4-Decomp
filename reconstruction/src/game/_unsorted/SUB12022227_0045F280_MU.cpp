@@ -1,9 +1,9 @@
 //@@block 0045F280
 struct G397Vec_0045F280 { double *b; double *e; double *c; };
 struct G397b_0045F280 {
-    char pad0[0x1c];
+    char pad_0xad0[0x1c];
     int shift;
-    char pad1[0x38 - 0x20];
+    char pad_0x20[0x38 - 0x20];
     G397Vec_0045F280 *tbl;
     double F(int x, int y, int w, int h);
 };

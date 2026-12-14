@@ -11,7 +11,7 @@ template<class T, int N> struct DqIt12
 void *__cdecl RZSTLAlloc(unsigned n);   // 0x0090CF54
 struct DqFin12
 {
-	char pad[0x10];
+	char pad_0xad[0x10];
 	DqIt12<GMTI8_12, 16> finish;
 	void PopBackAux();
 	void PushBackAux(const GMTI8_12 &v);

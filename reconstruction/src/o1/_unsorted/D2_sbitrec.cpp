@@ -13,7 +13,7 @@ struct InputStream {
 	void *nonRamID;                 // +8
 	unsigned char byteBuf;          // +0xC
 	unsigned char cache[512];       // +0xD
-	unsigned char pad20D[3];
+	unsigned char pad_0xad20d[3];
 	unsigned long cacheRemaining;   // +0x210
 	unsigned long cacheCount;       // +0x214
 	unsigned long cachePos;         // +0x218
@@ -66,7 +66,7 @@ struct BFont {
 	tsiMemObject *mem;   // +0
 	int v4;              // +4
 	int v8;              // +8
-	char pad0c[0x48 - 0xc];
+	char pad_0xc[0x48 - 0xc];
 	int count;           // +0x48
 	GlyphRec **list;     // +0x4c
 };

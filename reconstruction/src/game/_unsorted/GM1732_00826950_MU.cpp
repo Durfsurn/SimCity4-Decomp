@@ -1,9 +1,9 @@
 // 00826950: release the held object, Init the new one on this, then assign the smart pointer
 #include "cRZAutoRefCount.h"
 struct C_826950_00826950;
-struct I_826950_00826950 { virtual void f0_00826950(); virtual void AddRef(); virtual void Release(); virtual bool Init(C_826950_00826950 *owner); };
+struct I_826950_00826950 { virtual void vfn_0x0(); virtual void AddRef(); virtual void Release(); virtual bool Init(C_826950_00826950 *owner); };
 struct C_826950_00826950 {
-    char pad[0x48];
+    char pad_0xad[0x48];
     cRZAutoRefCount<I_826950_00826950> m48;
     bool Set(I_826950_00826950 *s);
 };

@@ -18,7 +18,7 @@ struct IHolder_007BCE40 { V1 V1 V1 virtual IWin_007BCE40 *Get(); V1 V1 V1 virtua
 struct WinKey_007BCE40 { int a; uint b; uint c; };
 char __cdecl FUN_005f9480_007BCE40(WinKey_007BCE40 *, int, uint, uint, IHolder_007BCE40 **);
 struct Album_007BCE40 {
-    char p0[0xc]; IWin_007BCE40 *m0c; char p10[0xc8 - 0x10]; IHolder_007BCE40 *mc8;
+    char pad_u1[0xc]; IWin_007BCE40 *m0c; char pad_0x10[0xc8 - 0x10]; IHolder_007BCE40 *mc8;
     char FUN_007bc350_007BCE40(IWin_007BCE40 *);
     char Create(IWin_007BCE40 **out);
 };

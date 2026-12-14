@@ -14,15 +14,15 @@ struct Str_748_00748130 { unsigned vptr; Sub_748_00748130 st; unsigned ref; };
 struct Cfg_748_00748130 { char name[0x200]; int f200; int f204; };
 struct IO50_00748130 { V16 V4 virtual int s20(); };
 struct IC94_00748130 { V16 V16 V1 V1 V1 virtual IO50_00748130 *s35(); V1 V1 V1 virtual Cfg_748_00748130 *s39(); };
-struct Cell_748_00748130 { float h; char pad[0x20]; };
+struct Cell_748_00748130 { float h; char pad_0xad[0x20]; };
 struct SW_00748130 { void FUN_0073d180(void *); };
 extern IC94_00748130 *DAT_00b43c94_00748130;
 extern float DAT_00b0d5e4_00748130;
 extern float DAT_00b0d5e8_00748130;
 struct TR_00748130 {
     V64 V16 V8 V1 virtual void s89_00748130(int, int, int); V4 V1 virtual void s95_00748130(int);
-    char pad4[0x24 - 4]; SW_00748130 *m24; char pad28[0x40 - 0x28]; char f40[0x5c - 0x40];
-    unsigned n5c; char pad60[0x68 - 0x60]; bool b68; char pad69[3]; Cell_748_00748130 *cells; float f70, f74;
+    char pad_0x4[0x24 - 4]; SW_00748130 *m24; char pad_0x28[0x40 - 0x28]; char f40[0x5c - 0x40];
+    unsigned n5c; char pad_0x60[0x68 - 0x60]; bool b68; char pad_0xad69[3]; Cell_748_00748130 *cells; float f70, f74;
     bool Create();
     char FUN_00740d60_00748130(int);
     char FUN_00742860_00748130(Str_748_00748130 *);

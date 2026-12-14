@@ -4,7 +4,7 @@
 #define V4 V1 V1 V1 V1
 struct K6Bud_00690200_00690200 {
     V4 V1 V1 V1 virtual bool DepositFunds_00690200(__int64 amt); virtual bool WithdrawFunds(__int64 amt);
-    char pad[0x20]; __int64 funds; __int64 shown;
+    char pad_0xad[0x20]; __int64 funds; __int64 shown;
     void Reset();
 };
 #pragma code_seg(".text$00690200")

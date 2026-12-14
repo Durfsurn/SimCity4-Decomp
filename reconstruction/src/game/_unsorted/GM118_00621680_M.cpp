@@ -1,7 +1,7 @@
 struct G118Sub_00621680 { int d; void Rot621380(int rot, void *out); };
-struct G118Out_00621680 { unsigned char b; char pad[3]; char s1[4]; char s2[4]; };
+struct G118Out_00621680 { unsigned char b; char pad_0xad[3]; char s1[4]; char s2[4]; };
 struct G118C_00621680 {
-    unsigned char b; char pad[3];
+    unsigned char b; char pad_0xad[3];
     G118Sub_00621680 s4, s8;
     void F(int rot, G118Out_00621680 *out);
 };

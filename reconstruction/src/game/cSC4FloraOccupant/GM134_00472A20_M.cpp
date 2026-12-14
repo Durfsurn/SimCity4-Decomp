@@ -9,7 +9,7 @@ struct G134S_00472A20 {
 };
 void __cdecl G134_Rd_005DA550(G134S_00472A20 *s, void *p);
 struct G134C_00472A20 {
-    char pad[0x30];
+    char pad_0xad[0x30];
     char f30[4];
     char f34[4];
     char f38[12];

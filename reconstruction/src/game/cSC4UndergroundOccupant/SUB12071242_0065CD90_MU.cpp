@@ -5,10 +5,10 @@ struct Tag65_0065CD90 { Tag65_0065CD90() {} };
 Elt65_0065CD90 *__cdecl Copy65_0065CD90(Elt65_0065CD90 *f, Elt65_0065CD90 *l, Elt65_0065CD90 *r, const Tag65_0065CD90 &t, int *d);
 struct Vec65_0065CD90 { Elt65_0065CD90 *b, *e, *c; void erase(Elt65_0065CD90 *f, Elt65_0065CD90 *l) { Elt65_0065CD90 *i = Copy65_0065CD90(l, e, f, Tag65_0065CD90(), (int*)0); e = i; } void clear() { erase(b, e); } };
 struct Occ65_0065CD90 {
-    char p0[0x178]; TexB65_0065CD90 *t178; char p17c[4]; Vec65_0065CD90 v180[4];
+    char pad_u1[0x178]; TexB65_0065CD90 *t178; char pad_0x17c[4]; Vec65_0065CD90 v180[4];
     TexB65_0065CD90 *t1b0; Vec65_0065CD90 v1b4; Vec65_0065CD90 v1c0;
     TexB65_0065CD90 *t1cc, *t1d0, *t1d4, *t1d8, *t1dc, *t1e0;
-    Vec65_0065CD90 v1e4; Vec65_0065CD90 v1f0; char p1fc[0x244 - 0x1fc]; I65_0065CD90 *p244;
+    Vec65_0065CD90 v1e4; Vec65_0065CD90 v1f0; char pad_0x1fc[0x244 - 0x1fc]; I65_0065CD90 *p244;
     void F00619100_0065CD90();
     void ReleaseRes();
 };

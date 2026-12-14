@@ -133,11 +133,11 @@ public:
 	bool CloseFile();
 protected:
 	uint32_t refCount;
-	char padA[0x1c - 8];
+	char pad_0x8[0x1c - 8];
 	void *name;
-	char padB[0xf24 - 0x20];
+	char pad_0x20[0xf24 - 0x20];
 	HANDLE file;
-	char padC[0xf64 - 0xf28];
+	char pad_0xf28[0xf64 - 0xf28];
 	uint32_t count;
 	char buffer[0xf7c - 0xf68];
 	uint32_t bytes;
@@ -224,13 +224,13 @@ public:
 protected:
 	uint32_t refCount;
 	uint32_t triple[3];
-	char pad14[0x1c - 0x14];
+	char pad_0x14[0x1c - 0x14];
 	char name[0x14];
-	char pad30[0x34 - 0x30];
+	char pad_0x30[0x34 - 0x30];
 	char *buffer34;
 	uint32_t lockCount;
 	char *buffer3C;
-	char pad40[0x4c - 0x40];
+	char pad_0x40[0x4c - 0x40];
 	bool flag4C;
 	bool flag4D;
 };
@@ -305,18 +305,18 @@ struct cStmC
 	bool SetValue50(uint32_t v);
 	bool SetFlag5C(bool value);
 
-	char pad0[0x24];
+	char pad_0xad0[0x24];
 	uint32_t triple[3];
-	char pad30[0x38 - 0x30];
+	char pad_0x30[0x38 - 0x30];
 	char name[0x14];
 	bool flag4C;
-	char pad4D[3];
+	char pad_0xad4d[3];
 	uint32_t value50;
 	char *buffer54;
 	uint32_t lockCount;
 	bool flag5C;
 	bool flag5D;
-	char pad5E[0x70 - 0x5E];
+	char pad_0x5e[0x70 - 0x5E];
 	uint32_t value70;
 };
 

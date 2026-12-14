@@ -25,7 +25,7 @@ cIGZOStream_00725E80& operator<<(cIGZOStream_00725E80&, const WD_00725E80_00725E
 cIGZOStream_00725E80& operator<<(cIGZOStream_00725E80&, const WE_00725E80_00725E80&);
 cIGZOStream_00725E80& operator<<(cIGZOStream_00725E80&, const WF_00725E80_00725E80&);
 struct cSC4WeatherSimulator_00725E80_00725E80 {
-    char pad[0x20];
+    char pad_0xad[0x20];
     long i20, i24;
     float f28, f2c, f30, f34, f38, f3c;
     long i40, i44, i48, i4c, i50, i54;

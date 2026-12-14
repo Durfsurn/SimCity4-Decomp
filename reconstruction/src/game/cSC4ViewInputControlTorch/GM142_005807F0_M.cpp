@@ -1,14 +1,14 @@
 struct G142I_005807F0 {
-  virtual void v0(); virtual void v1();
+  virtual void vfn_0x0(); virtual void vfn_0x4();
   virtual void Rel();
-  virtual void v3();
+  virtual void vfn_0xc();
   virtual void SetX(bool b);
   virtual bool IsX();
 };
 struct G142_005807F0 {
-  char pad[0x30];
+  char pad_0xad[0x30];
   G142I_005807F0* fx;
-  char pad2[0x2c];
+  char pad_0xad2[0x2c];
   char flag;
   void Snd(unsigned a, int b, int c, int d);
   void Shutdown();

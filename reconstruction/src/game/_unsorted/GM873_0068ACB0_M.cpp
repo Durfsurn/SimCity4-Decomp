@@ -11,7 +11,7 @@ struct Sub873 { V1 V1 V1 virtual int Type(); virtual unsigned int Count(); V64 V
 struct Var873 { char d[0x14]; Var873(); ~Var873(); void Set(int v); };
 struct CB873 {
     V64 V4 virtual void f68(unsigned int, int);
-    char pad[0xd8]; Sub873 sub;
+    char pad_0xad[0xd8]; Sub873 sub;
     char InitFlag(); void Populate(); void AddBg(); void Create(Ref873** r, void* src); char Init();
     char Do();
 };

@@ -8,7 +8,7 @@ struct TN690990_00690990 { int c; TN690990_00690990 *par, *left, *right; int key
 struct LN690990_00690990 { LN690990_00690990 *next; int pad[11]; long long v; };
 extern VG690990_00690990 *DAT_00b43d8c_00690990;
 struct K690990_00690990 {
-	char pad0[0x24]; VA690990_00690990 *a; char pad1[0x2c]; TN690990_00690990 *tree; char pad2[0x728]; LN690990_00690990 *lst;
+	char pad_0xad0[0x24]; VA690990_00690990 *a; char pad_0xad1[0x2c]; TN690990_00690990 *tree; char pad_0xad2[0x728]; LN690990_00690990 *lst;
 	long long Go();
 };
 #pragma code_seg(".text$00690990")

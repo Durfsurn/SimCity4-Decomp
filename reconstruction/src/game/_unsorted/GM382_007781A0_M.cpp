@@ -5,9 +5,9 @@ struct O_007781A0 { virtual bool QI(unsigned id, O_007781A0 **out); virtual void
     D16(a) D1(b) D1(c) D1(d) virtual void V22(); };
 struct P_007781A0 { D16(a) D16(b) D1(c) D1(d) D1(e) virtual O_007781A0 *Get(int k); };
 struct S_007781A0 {
-    char pad[0xc];
+    char pad_0xad[0xc];
     P_007781A0 *p;
-    char pad2[0x48 - 0x10];
+    char pad_0x10[0x48 - 0x10];
     int a0, a1, a2, a3, a4, a5, a6, a7;
     void F();
 };

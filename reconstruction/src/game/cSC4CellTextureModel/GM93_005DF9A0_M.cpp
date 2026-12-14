@@ -1,6 +1,6 @@
 struct G93R_005DF9A0 { int a, b, c, d; };
 struct G93Cell_005DF9A0 {
-  char pad[0x34]; G93R_005DF9A0 r;
+  char pad_0xad[0x34]; G93R_005DF9A0 r;
   void Sub1(int a);
   void Sub2();
   void Upd(int a, G93R_005DF9A0 *q);

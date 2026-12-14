@@ -19,7 +19,7 @@ struct Net_004332F0 {
 extern Net_004332F0* g_b43d54_004332F0;
 struct DQ_004332F0 { unsigned char* s_cur; int a, b, c; unsigned char* f_cur; long size(); unsigned char* at(unsigned); bool empty() const { return f_cur == s_cur; } };
 struct Sim_004332F0 {
-    char p0[0x2c]; int f2c; unsigned f30; char p34[0xf4]; DQ_004332F0 dq;
+    char pad_u1[0x2c]; int f2c; unsigned f30; char pad_0x34[0xf4]; DQ_004332F0 dq;
     void getLocationCellRect_004332F0(Rect_004332F0*, Pos_004332F0*);
     bool snap(Pos_004332F0* p);
 };

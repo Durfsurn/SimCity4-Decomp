@@ -49,8 +49,8 @@ struct IReg { V16 V1 V1 V1 virtual void Register(void*, int, const RZS&, int); }
 extern IReg* DAT_00b43d5c;
 extern IGZ* DAT_00b43cec; extern IGZ* DAT_00b43cf4; extern IGZ* DAT_00b43d9c; extern IGZ* DAT_00b43d64; extern IGZ* DAT_00b43ccc;
 struct LandfillDev {
-    void* vt; char m04[8]; bool m0c; char p0d[0x18 - 0xd];
-    IGZ* m18; IGZ* m1c; IGZ* m20; IGZ* m24; IGZ* m28; char p2c[0x48 - 0x2c]; bool m48;
+    void* vt; char m04[8]; bool m0c; char pad_0xd[0x18 - 0xd];
+    IGZ* m18; IGZ* m1c; IGZ* m20; IGZ* m24; IGZ* m28; char pad_0x2c[0x48 - 0x2c]; bool m48;
     void ReadTuningParams();
     bool Init();
 };

@@ -108,7 +108,7 @@ struct gm1277_S_4A1 {
   virtual void v12(); virtual void v13(); virtual void v14(); virtual void v15(); virtual void v16(); virtual void v17();
   virtual void v18(); virtual void v19(); virtual void v20(); virtual void v21(); virtual void v22(); virtual void v23();
   virtual bool C(int a, void *o);
-  char pad[0x1c]; gm1277_P_4A1 *p20;
+  char pad_0xad[0x1c]; gm1277_P_4A1 *p20;
   bool F0(int a, int b, int c);
 };
 #pragma code_seg(".text$004A1FD0")

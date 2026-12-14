@@ -1,4 +1,4 @@
-struct cIntRule { char pad[0x18]; int x; int y; unsigned w; unsigned h; int IsWithinBounds(int dx, int dy, unsigned mw, unsigned mh); };
+struct cIntRule { char pad_0xad[0x18]; int x; int y; unsigned w; unsigned h; int IsWithinBounds(int dx, int dy, unsigned mw, unsigned mh); };
 #pragma code_seg(".text$00608CD0")
 int cIntRule::IsWithinBounds(int dx, int dy, unsigned mw, unsigned mh)
 {

@@ -116,11 +116,11 @@ struct cSTETerrain_00ab3d18_VT {        // vtable 00ab3d18, 98 slots (OpenSC4 AB
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
 struct G30g_Img { V1 V1 virtual void Release(); V4 V1 V1 virtual unsigned Width(); virtual unsigned Height(); V4 V4 V1 V1 virtual unsigned char Pixel(int x, int y); };
-struct G30g_Cell { float h; char p[0x20]; };
+struct G30g_Cell { float h; char pad_u1[0x20]; };
 extern float g30g_k15;
 __forceinline int G30g_Rnd(float f) { float t = (f - 0.5f) + DAT_00ab3bdc; int r = *(int*)&t - 0x4b400000; if (f == (float)(r + 1)) r = r + 1; return r; }
 struct G30g_T {
-    char p[0x38]; unsigned w; unsigned h; char p40[0x2c]; G30g_Cell* cells; char p70[0x10]; char loaded;
+    char pad_u2[0x38]; unsigned w; unsigned h; char pad_0x40[0x2c]; G30g_Cell* cells; char pad_0x70[0x10]; char loaded;
     bool CreateFromGrayScaleImage(G30g_Img* img);
 };
 #pragma code_seg(".text$00740D60")

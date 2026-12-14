@@ -553,15 +553,15 @@ struct VEff_0042C940
 
 extern VEff_0042C940 *gEffectsMgr_0042C940;      // 0x00B43DC4
 
-struct Rec10_0042C940 { char pad[0x10]; char b10; char pad2[0x2b]; int m3c; };
-struct Rec3c_0042C940 { char pad[0x3c]; int m3c; void Fn434670_0042C940(); };
+struct Rec10_0042C940 { char pad_0xad[0x10]; char b10; char pad_0xad2[0x2b]; int m3c; };
+struct Rec3c_0042C940 { char pad_0xad[0x3c]; int m3c; void Fn434670_0042C940(); };
 
 // command tools created by the MySim (ChangeHouse, ChangeJob_0042C940, Dispatch)
 struct M;
 struct cToolBase_0042C940 : cIGZUnknown { virtual bool QueryInterface(uint32_t, void **); virtual uint32_t AddRef(); virtual uint32_t Release(); };
-struct cTool1_0042C940 : cToolBase_0042C940 { char pad[0x90 - 4]; cTool1_0042C940(M *owner); virtual bool Init(); };
-struct cTool2_0042C940 : cToolBase_0042C940 { char pad[0x4c - 4]; cTool2_0042C940(); bool Init(M *owner); };
-struct cTool3_0042C940 : cToolBase_0042C940 { char pad[0x4c - 4]; cTool3_0042C940(); bool Init(M *owner); };
+struct cTool1_0042C940 : cToolBase_0042C940 { char pad_0x4[0x90 - 4]; cTool1_0042C940(M *owner); virtual bool Init(); };
+struct cTool2_0042C940 : cToolBase_0042C940 { char pad_0x4[0x4c - 4]; cTool2_0042C940(); bool Init(M *owner); };
+struct cTool3_0042C940 : cToolBase_0042C940 { char pad_0x4[0x4c - 4]; cTool3_0042C940(); bool Init(M *owner); };
 extern cRZAutoRefCount<cIGZUnknown> gActiveTool_0042C940;   // 0x00B20E0C
 
 template <class T> struct ARC2_0042C940
@@ -628,7 +628,7 @@ struct IMSS_0042C940
 
 struct M : MV_0042C940
 {
-	char pad[0x2b8 - 4];
+	char pad_0x4[0x2b8 - 4];
 	M();
 	bool Fn426CE0_0042C940();
 	void Fn426DF0_0042C940(uint32_t id);

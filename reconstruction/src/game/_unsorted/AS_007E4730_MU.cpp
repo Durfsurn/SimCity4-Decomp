@@ -4,12 +4,12 @@ void __cdecl FUN_0067a660_007E4730(Vec8_007E4730 *v, char **a, int n);
 int __cdecl FUN_0067bc70_007E4730(void *p);
 struct Sub8_007E4730 { void Fn_00424380(void *p); };
 struct Obj8_007E4730 {
-    char pad[0xc4];
+    char pad_0xad[0xc4];
     int c4;
     char c8;
-    char p2[7];
+    char pad_u1[7];
     int d0, d4;
-    char p3[8];
+    char pad_u2[8];
     Sub8_007E4730 e0;
 };
 #pragma code_seg(".text$007E4730")

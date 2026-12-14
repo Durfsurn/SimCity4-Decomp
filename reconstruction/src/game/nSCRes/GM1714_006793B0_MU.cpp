@@ -4,7 +4,7 @@ extern const char DAT_00a80bf0_006793B0[];
 struct G67_W_006793B0 { int pre; std::string s; int post; G67_W_006793B0(const char *a, const char *b) : s(a, b) {} };
 struct G67_A_006793B0 {
     virtual void a0_006793B0();
-    char p0[8]; int m0c; char p1[0x48 - 0x10]; std::vector<unsigned> v; char p2[4]; std::string m58; char p3[0x98 - 0x64];
+    char pad_u1[8]; int m0c; char pad_0x10[0x48 - 0x10]; std::vector<unsigned> v; char pad_u2[4]; std::string m58; char pad_0x64[0x98 - 0x64];
     void F678ff0_006793B0();
 };
 struct G67_B_006793B0 { virtual void Bf(); };

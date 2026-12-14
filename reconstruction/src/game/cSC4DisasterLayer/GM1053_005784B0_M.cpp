@@ -172,7 +172,7 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 struct T84_ { T84_ *Ctor(int); void SetUnits(int); bool IsTimerRunning(); void Start(); void Stop(); };
 struct M84_ { void *head; int a, b; void find(void **out, int *key); T84_ *&at(int *key); };
 void *__cdecl opnew84_(unsigned);
-struct D84_ { char p0[0x10]; M84_ m10; M84_ m1c; void Dispatch(V0 *msg); };
+struct D84_ { char pad_u1[0x10]; M84_ m10; M84_ m1c; void Dispatch(V0 *msg); };
 #pragma code_seg(".text$005784B0")
 void D84_::Dispatch(V0 *msg)
 {

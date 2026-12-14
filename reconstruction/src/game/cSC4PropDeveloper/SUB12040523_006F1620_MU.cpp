@@ -2,9 +2,9 @@
 //@@block 006F1620
 void SetProp_5FE3C0_006F1620(void *props, unsigned id, int v);
 typedef std::vector<unsigned long> IdVec_6F1620_006F1620;
-struct Elem_6F1620_006F1620 { char p[0x28]; IdVec_6F1620_006F1620 ids; };
+struct Elem_6F1620_006F1620 { char pad_u1[0x28]; IdVec_6F1620_006F1620 ids; };
 struct Loc_6F1620_006F1620 { unsigned char x, z; short pad; std::vector<Elem_6F1620_006F1620> *list; int idx; };
-struct Info_6F1620_006F1620 { char p[0x10]; unsigned long type; };
+struct Info_6F1620_006F1620 { char pad_u2[0x10]; unsigned long type; };
 struct Store_6F1620_006F1620 {
     virtual void a0_006F1620(); virtual void a1_006F1620(); virtual void a2(); virtual void a3_006F1620();
     virtual void a4_006F1620(); virtual void a5_006F1620(); virtual void a6_006F1620(); virtual void a7_006F1620();
@@ -60,13 +60,13 @@ struct Lots_6F1620_006F1620 {
 };
 struct Rng_6F1620_006F1620 { char d[0x9cc]; unsigned long Rand(unsigned long n); };
 struct Dev_6F1620_006F1620 {
-    char p0[0x38];
+    char pad_u3[0x38];
     Rng_6F1620_006F1620 rng;
     Zone_6F1620_006F1620 **zones;
-    char p1[8];
+    char pad_u4[8];
     Grid_6F1620_006F1620 *grid;
     Store_6F1620_006F1620 *store;
-    char p2[4];
+    char pad_u5[4];
     Lots_6F1620_006F1620 *lots;
     bool Develop(Loc_6F1620_006F1620 *a, int zi);
 };

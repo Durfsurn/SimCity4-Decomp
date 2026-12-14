@@ -82,7 +82,7 @@ template <class T> struct cRZAutoRefCount {
     }
     operator T *() const { return p; }
 };
-struct cRZString { virtual void s0_005D8150(); virtual void s1(); virtual void s2(); virtual void s3_005D8150(); virtual void s4_005D8150(); virtual void s5_005D8150(); virtual void s6_005D8150(); virtual void s7_005D8150(); virtual void s8_005D8150(); virtual void s9_005D8150(); virtual void s10_005D8150(); virtual void s11_005D8150(); virtual void s12_005D8150(); virtual void FromIGZStr(const cIGZString &); char pad[0xf]; };
+struct cRZString { virtual void s0_005D8150(); virtual void s1(); virtual void s2(); virtual void s3_005D8150(); virtual void s4_005D8150(); virtual void s5_005D8150(); virtual void s6_005D8150(); virtual void s7_005D8150(); virtual void s8_005D8150(); virtual void s9_005D8150(); virtual void s10_005D8150(); virtual void s11_005D8150(); virtual void s12_005D8150(); virtual void FromIGZStr(const cIGZString &); char pad_0xad[0xf]; };
 struct cSC4GlyphTextureManager_005D8150;
 struct cSC4StringTextureInfo_005D8150 : cIGZUnknown {
     unsigned short width;

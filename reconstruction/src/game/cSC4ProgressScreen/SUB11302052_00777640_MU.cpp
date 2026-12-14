@@ -15,11 +15,11 @@ struct RS3_00777640 : IStr_00777640, std::string {
 struct O3_00777640 { V4 V4 V4 V1 virtual void s13(int); };
 struct Tmr3_00777640 { unsigned GetElapsed(); void SetElapsed(int); };
 struct P3_00777640 {
-    char p0[0x20];
+    char pad_u1[0x20];
     std::vector<RS3_00777640> vec;
     O3_00777640 o; char po[0x10];
     RS3_00777640 s[2];
-    char p1[0xa0 - 0x68]; Tmr3_00777640 t;
+    char pad_0x68[0xa0 - 0x68]; Tmr3_00777640 t;
     void Refresh_00777640();
     void F(int a, int b);
 };

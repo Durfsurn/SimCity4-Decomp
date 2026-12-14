@@ -1,6 +1,6 @@
 struct E_00624510 { char p[8]; unsigned f8; };
 struct T_00624510 {
-    char pad[0x240]; unsigned cnt;
+    char pad_0xad[0x240]; unsigned cnt;
     E_00624510 *Get_00633220(unsigned);
     bool F(unsigned a, unsigned s, unsigned m);
 };

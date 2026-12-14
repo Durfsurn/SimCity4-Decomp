@@ -30,11 +30,11 @@ struct G183_T_004D8D10 {
 extern G183_T_004D8D10 *DAT_00b43dd8;
 void __cdecl FUN_007f6ab0(float *a, float *b, float *c);
 struct G183_C_004D8D10 {
-    char pad0[0x1c];
+    char pad_0xad0[0x1c];
     G183_P_004D8D10 *p;
-    char pad1[0x64 - 0x20];
+    char pad_0x20[0x64 - 0x20];
     bool flag;
-    char pad2[0x124 - 0x65];
+    char pad_0x65[0x124 - 0x65];
     float f124;
     bool F(int a1, int a2, float *a3);
 };

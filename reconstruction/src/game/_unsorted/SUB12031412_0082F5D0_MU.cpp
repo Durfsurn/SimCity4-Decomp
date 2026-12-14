@@ -15,7 +15,7 @@ struct Mesh82F_0082F5D0 {
     virtual void v18_0082F5D0(); virtual void v19_0082F5D0(); virtual void v1a_0082F5D0(); virtual void v1b_0082F5D0(); virtual void v1c_0082F5D0(); virtual void v1d_0082F5D0(); virtual void v1e_0082F5D0(); virtual void v1f_0082F5D0();
     virtual void v20_0082F5D0(); virtual void v21_0082F5D0(); virtual void v22_0082F5D0(); virtual void v23_0082F5D0(); virtual void v24_0082F5D0(); virtual void v25_0082F5D0(); virtual void v26_0082F5D0(); virtual void v27_0082F5D0();
     virtual void v28_0082F5D0(); virtual void v29_0082F5D0(); virtual void v2a_0082F5D0(); virtual void v2b_0082F5D0(); virtual void v2c_0082F5D0(); virtual void Draw_0082F5D0(int, float*, unsigned);
-    char pad[0x9c];
+    char pad_0xad[0x9c];
     FVec_0082F5D0 tris;
     void SetQuads(const float* src, int n);
 };

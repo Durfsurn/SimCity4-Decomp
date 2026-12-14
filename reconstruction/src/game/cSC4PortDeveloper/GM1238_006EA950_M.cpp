@@ -48,7 +48,7 @@ struct IReg { V16 V1 V1 V1 virtual void Register(void*, int, const RZS&, int); }
 extern IReg* DAT_00b43d5c;
 extern IGZ* DAT_00b43cec; extern IGZ* DAT_00b43d14; extern IGZ* DAT_00b43d08; extern IGZ* DAT_00b43d64; extern IGZ* DAT_00b43ccc;
 struct PortDev {
-    void* vt; char m04[9]; bool m0d; char p0e[0x1c - 0xe];
+    void* vt; char m04[9]; bool m0d; char pad_0xe[0x1c - 0xe];
     IGZ* m1c; IGZ* m20; IGZ* m24; IGZ* m28; IGZ* m2c;
     void readTunableVars();
     bool Init();

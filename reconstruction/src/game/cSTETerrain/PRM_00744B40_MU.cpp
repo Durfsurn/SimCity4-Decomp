@@ -2,12 +2,12 @@
 // rewrite gm1496: count cells with positive value inside a rectangle
 // KEEP-WORSE: the earlier draft used an uninitialised row stride
 struct Cell744_00744B40 { float v; int rest[8]; };
-struct Grid744_00744B40 { char pad[0x18]; Cell744_00744B40 *cells; };
+struct Grid744_00744B40 { char pad_0xad[0x18]; Cell744_00744B40 *cells; };
 struct Rect744_00744B40 { int x0, y0, x1, y1; };
 struct C744B40_00744B40 {
-  char pad[0x24];
+  char pad_0xad[0x24];
   Grid744_00744B40 *grid;
-  char pad2[0x38 - 0x28];
+  char pad_0x28[0x38 - 0x28];
   int width;
   int FUN_00744b40(const Rect744_00744B40 *r);
 };

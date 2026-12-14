@@ -2,8 +2,8 @@ struct G169Q_00431D00 { virtual void v0(); virtual void v1(); virtual void Relea
 struct G169P_00431D00 { virtual bool QI(unsigned, G169Q_00431D00**); };
 struct G169H_00431D00 { bool M431640(void*); };
 struct G169_00431D00 {
-    char pad[0x40]; int st40; char pad1[0x50 - 0x44]; int c50; char pad2[0x5c - 0x54]; G169H_00431D00 h5c; char pad3[0x84 - 0x5d]; int a84[20]; int ad4[1]; 
-    char pad4[0x118 - 0xd8]; G169P_00431D00 *a118;
+    char pad_0xad[0x40]; int st40; char pad_0x44[0x50 - 0x44]; int c50; char pad_0x54[0x5c - 0x54]; G169H_00431D00 h5c; char pad_0x5d[0x84 - 0x5d]; int a84[20]; int ad4[1]; 
+    char pad_0xd8[0x118 - 0xd8]; G169P_00431D00 *a118;
     bool F();
 };
 #pragma code_seg(".text$00431D00")

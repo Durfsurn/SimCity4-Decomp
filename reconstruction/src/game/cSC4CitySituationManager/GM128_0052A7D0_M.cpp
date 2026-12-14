@@ -1,6 +1,6 @@
 struct G128U_0052A7D0 { virtual void v0(); virtual void v1(); virtual void Release(); };
 struct G128R_0052A7D0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual bool Has(unsigned k); };
-struct G128O_0052A7D0 { virtual bool QI(unsigned iid, G128U_0052A7D0 **out); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual G128R_0052A7D0 *Get(); };
+struct G128O_0052A7D0 { virtual bool QI(unsigned iid, G128U_0052A7D0 **out); virtual void v1(); virtual void v2(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual G128R_0052A7D0 *Get(); };
 struct G128M_0052A7D0 {
   void Ins_005291C0(G128U_0052A7D0 *o);
   void F(G128O_0052A7D0 *occ);

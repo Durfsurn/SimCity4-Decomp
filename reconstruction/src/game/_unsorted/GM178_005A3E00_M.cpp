@@ -16,7 +16,7 @@ struct G178_S_005A3E00 {
 struct G178_D_005A3E00 {
 	unsigned a, b;
 	unsigned char c, d;
-	char pad[2];
+	char pad_0xad[2];
 	float e;
 	char v1[0xc], v2[0xc], v3[0xc], v4[0xc], v5[0xc];
 	float f1, f2, f3, f4;

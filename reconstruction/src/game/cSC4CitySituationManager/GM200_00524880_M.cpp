@@ -1,5 +1,5 @@
 struct G200X_00524880 { virtual void v0(); virtual void AddRef(); virtual void Release();
-    G200X_00524880 *Ctor_00915E8E(unsigned p); void Dtor_00915EB5(); char pad[0x14 - 4]; };
+    G200X_00524880 *Ctor_00915E8E(unsigned p); void Dtor_00915EB5(); char pad_0x4[0x14 - 4]; };
 struct G200L_00524880 { char b[0x14]; G200X_00524880 *Ctor_00915E8E(unsigned p); void Dtor_00915EB5(); };
 struct G200V_00524880 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9();
     virtual void Get(char *out); };

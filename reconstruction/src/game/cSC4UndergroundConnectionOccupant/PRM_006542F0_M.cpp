@@ -2,12 +2,12 @@ struct G87_Mgr_006542F0 { virtual void v0_006542F0(); virtual void v1_006542F0()
 extern G87_Mgr_006542F0 *DAT_00b43dd0;
 struct G87_O_006542F0 {
 	virtual void w0_006542F0(); virtual void w1_006542F0(); virtual void w2_006542F0(); virtual void w3_006542F0(); virtual void w4_006542F0(); virtual void w5_006542F0(); virtual void w6_006542F0(); virtual void w7_006542F0(); virtual void w8_006542F0(); virtual void w9_006542F0(); virtual void w10_006542F0(); virtual void w11_006542F0(); virtual void w12_006542F0(); virtual void w13_006542F0(); virtual void w14_006542F0(); virtual void w15_006542F0(); virtual void w16_006542F0(); virtual void w17_006542F0(); virtual void w18_006542F0(); virtual void w19_006542F0(); virtual void w20_006542F0(); virtual void w21_006542F0(); virtual void w22_006542F0(); virtual void w23_006542F0(); virtual void w24_006542F0(); virtual void w25_006542F0(); virtual void w26_006542F0(); virtual void w27_006542F0(); virtual void w28_006542F0(); virtual void w29_006542F0(); virtual void w30_006542F0(); virtual void w31_006542F0(); virtual void w32_006542F0(); virtual void w33_006542F0(); virtual void w34_006542F0(); virtual void w35_006542F0(); virtual void w36_006542F0(); virtual void w37_006542F0(); virtual void w38_006542F0(); virtual void w39_006542F0(); virtual void w40_006542F0(); virtual void w41_006542F0(); virtual void Get_006542F0(void *a, void *b);
-	char pad1[0x2b];
+	char pad_0xad1[0x2b];
 	unsigned char fl;
-	char pad2[0xc];
+	char pad_0xad2[0xc];
 	int *vb;
-	char pad3[0x17c - 0x40];
-	char flag; char pad4[3]; char d180[12]; char d18c[12];
+	char pad_0x40[0x17c - 0x40];
+	char flag; char pad_0xad4[3]; char d180[12]; char d18c[12];
 	void Model_006542F0();
 };
 #pragma code_seg(".text$006542F0")

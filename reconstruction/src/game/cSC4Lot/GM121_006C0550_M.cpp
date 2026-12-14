@@ -14,7 +14,7 @@ struct T121_006C0550 {
     }
 };
 struct L121_006C0550 {
-    char pad[0x60];
+    char pad_0xad[0x60];
     T121_006C0550 t;
     int pad2; int a, b, c;
     void Base_006BF6A0();

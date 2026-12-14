@@ -1,4 +1,4 @@
-struct IStream_00463EA0_00463EA0 { virtual void v0_00463EA0_00463EA0(); virtual void v1_00463EA0_00463EA0(); virtual void v2_00463EA0_00463EA0(); virtual void v3(); virtual void v4(); virtual void v5_00463EA0_00463EA0(); virtual bool R18_00463EA0_00463EA0(void*p); virtual bool ReadU16(unsigned short*p); virtual bool ReadU32(void*p); virtual bool ReadF32(float*p); virtual bool R28_00463EA0(__int64*p); virtual bool R2c_00463EA0_00463EA0(void*p); virtual bool ReadS32(int*p); virtual bool R34_00463EA0_00463EA0(void*p); };
+struct IStream_00463EA0_00463EA0 { virtual void v0_00463EA0_00463EA0(); virtual void v1_00463EA0_00463EA0(); virtual void v2_00463EA0_00463EA0(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void v5_00463EA0_00463EA0(); virtual bool R18_00463EA0_00463EA0(void*p); virtual bool ReadU16(unsigned short*p); virtual bool ReadU32(void*p); virtual bool ReadF32(float*p); virtual bool R28_00463EA0(__int64*p); virtual bool R2c_00463EA0_00463EA0(void*p); virtual bool ReadS32(int*p); virtual bool R34_00463EA0_00463EA0(void*p); };
 bool ReadBool_00463EA0_00463EA0(IStream_00463EA0_00463EA0*s, bool*b);
 void FreeMem_00463EA0_00463EA0(void*);
 __int64* CopyU_00463EA0_00463EA0(__int64*, __int64*, __int64*);
@@ -14,7 +14,7 @@ struct UVec_00463EA0_00463EA0 {
 };
 struct Rows_00463EA0_00463EA0 { UVec_00463EA0_00463EA0 *s, *f, *e; void resize(unsigned n, const UVec_00463EA0_00463EA0 &x); };
 struct Grid_00463EA0_00463EA0 {
-    int vp; bool b; char pad[7];
+    int vp; bool b; char pad_0xad[7];
     float f0, f1; int c, d, n, m; int g0, g1, g2, g3;
     Rows_00463EA0_00463EA0 rows;
     bool Read(IStream_00463EA0_00463EA0 *s);

@@ -96,9 +96,9 @@ struct G146P_004839A0_004839A0 {
     virtual void v83_004839A0();
     virtual void v84_004839A0();
     virtual void Notify(int id, int f);
-    char pad0[0x148 - 4];
+    char pad_0x4[0x148 - 4];
     int id;
-    char pad1[0x19c - 0x14c];
+    char pad_0x14c[0x19c - 0x14c];
     int state;
     G146Sub_004839A0_004839A0 s;
     bool Chk_004839A0(G146Sub_004839A0_004839A0 *p, int z);

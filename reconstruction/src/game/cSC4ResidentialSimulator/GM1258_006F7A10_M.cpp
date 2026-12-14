@@ -103,7 +103,7 @@ struct G1258I_006F7A10 {
     virtual unsigned S28();
 };
 struct G1258_006F7A10 {
-    char pad[0x48];
+    char pad_0xad[0x48];
     char f48[0x40];
     G1258I_006F7A10 *g;
     float M(unsigned a, unsigned b);

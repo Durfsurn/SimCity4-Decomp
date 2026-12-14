@@ -3,9 +3,9 @@ struct G125Pk_004D8CB0 { virtual void a0(); virtual void a1(); virtual void a2()
 struct G125Hg_004D8CB0 { virtual void b0(); virtual void b1(); virtual void b2(); virtual void b3(); virtual void b4(); virtual void b5(); virtual void b6(); virtual void b7(); virtual void b8(); virtual void b9(); virtual void b10(); virtual void b11(); virtual void b12();  virtual float Height(float, float); };
 extern G125Hg_004D8CB0 *DAT_00b43cf4;
 struct G125C_004D8CB0 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     G125Pk_004D8CB0 *pk;
-    char pad2[0x124 - 0x20];
+    char pad_0x20[0x124 - 0x20];
     float h;
     bool F(float a, float b);
 };

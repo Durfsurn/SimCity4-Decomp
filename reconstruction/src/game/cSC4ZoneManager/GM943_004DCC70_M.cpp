@@ -16,7 +16,7 @@ struct G320T_004DCC70 {
 };
 struct G320C_004DCC70 {
     int *vp[3];
-    char pad[0x364 - 12];
+    char pad_0xc[0x364 - 12];
     G320T_004DCC70 a;
     G320T_004DCC70 b;
     void Dtor();

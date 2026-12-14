@@ -1,8 +1,8 @@
 struct E { unsigned short id, v; };
-struct Cell_00740690 { char pad[0x16]; E e[3]; char pad2[2]; };
+struct Cell_00740690 { char pad_0xad[0x16]; E e[3]; char pad_0xad2[2]; };
 struct R_00740690 { int x0, y0, x1, y1; };
 struct G_00740690 {
-    char pad[0x38]; int w; char pad2[0x6c - 0x3c]; Cell_00740690 *cells;
+    char pad_0xad[0x38]; int w; char pad_0x3c[0x6c - 0x3c]; Cell_00740690 *cells;
     void Norm(R_00740690 *r);
 };
 #pragma code_seg(".text$00740690")

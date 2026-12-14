@@ -29,7 +29,7 @@ struct d24Sb { d24Loc PubImbue(const d24Loc &l); };       // 0x009EAFD0
 void d24Free(void *p);                                    // 0x0090CF63
 // --- ios
 struct d24Ios {
-	void *vptr; int f4; int f8; char padC[8]; int f14, f18, f1c; char pad20[0x20]; d24Facet *ctype, *cvt; d24Str12 s48; char b54; char pad55[3]; d24Sb *sb; int f5c;
+	void *vptr; int f4; int f8; char pad_0xadc[8]; int f14, f18, f1c; char pad_0xad20[0x20]; d24Facet *ctype, *cvt; d24Str12 s48; char b54; char pad_0xad55[3]; d24Sb *sb; int f5c;
 	d24Loc Imbue(const d24Loc &l);   // 0x0092CC14
 	void Init(d24Fb *sb);            // 0x0092CCA5
 	void InitB(d24Fb *sb);           // 0x0092B4EE
@@ -38,10 +38,10 @@ struct d24Ios {
 struct d24Sub2 { char d[1]; void Init(); };                            // 0x0092BDB5
 struct d24Ostr { void *vptr; int gcount; char sub[1]; };
 struct d24Ostr2 { void *vptr; char sub[1]; int gcount; };
-struct d24StrOwner { char pad[0x10]; d24Delv *obj; void *vptr_; };
+struct d24StrOwner { char pad_0xad[0x10]; d24Delv *obj; void *vptr_; };
 
 #pragma code_seg(".text$0092B9C3")
-struct d24Owner { void *vptr; char pad[0xC]; char *held; void Dtor(); void Base(); };   // Base = 0x0092B62D
+struct d24Owner { void *vptr; char pad_0xad[0xC]; char *held; void Dtor(); void Base(); };   // Base = 0x0092B62D
 void d24Owner::Dtor()
 {
 	vptr = (void *)0xAD19F8;

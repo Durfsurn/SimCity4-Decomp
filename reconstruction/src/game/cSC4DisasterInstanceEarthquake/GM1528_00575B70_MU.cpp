@@ -59,7 +59,7 @@ struct K8Terr_00575B70 { V4 V4 V4 V1 virtual float Height(float x, float z); };
 struct K8Eff_00575B70 { V4 V4 virtual void Apply(K8Xf_00575B70 *t); };
 struct K8Pt_00575B70 { float x, z; };
 struct K8V3_00575B70 { float x, y, z; };
-struct K8Dis_00575B70 { char pad[0x1c]; K8Terr_00575B70 *terr; void Place(K8Eff_00575B70 *e, K8Pt_00575B70 *pt); };
+struct K8Dis_00575B70 { char pad_0xad[0x1c]; K8Terr_00575B70 *terr; void Place(K8Eff_00575B70 *e, K8Pt_00575B70 *pt); };
 #pragma code_seg(".text$00575B70")
 void K8Dis_00575B70::Place(K8Eff_00575B70 *e, K8Pt_00575B70 *pt)
 {

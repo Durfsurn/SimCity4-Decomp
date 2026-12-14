@@ -5,7 +5,7 @@ struct g1344_R_60C_0060C960 {
     g1344_R_60C_0060C960(int a0, int a1, int a2, int a3) : l(a0), t(a1), r(a2), b(a3) {}
 };
 struct g1344_C_60C_0060C960 {
-    char p0[0x10]; g1344_R_60C_0060C960 rc;
+    char pad_u1[0x10]; g1344_R_60C_0060C960 rc;
     void Set(int a0, int a1, int a2, int a3);
 };
 #pragma code_seg(".text$0060C960")

@@ -253,7 +253,7 @@ extern RMgr_6B_006B00F0 *g_b43ca8_6B_006B00F0;
 bool __cdecl PropF_6B_006B00F0(void *, uint, float *);
 bool __cdecl PropU_6B_006B00F0(void *, uint, uint *);
 struct Flora_6B_006B00F0 {
-    char p0[0x30];
+    char pad_u1[0x30];
     float m30;
     float m34;
     int m38;
@@ -262,9 +262,9 @@ struct Flora_6B_006B00F0 {
     uint m44;
     uint m48;
     uint m4c;
-    char p50[0xa0 - 0x50];
+    char pad_0x50[0xa0 - 0x50];
     float ma0;
-    char pa4[0xb0 - 0xa4];
+    char pad_0xa4[0xb0 - 0xa4];
     float mb0;
     float mb4;
     void Read();

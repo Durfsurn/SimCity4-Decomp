@@ -14,7 +14,7 @@ struct M_4B6_004B6F60 {
 };
 void Free_0090CF63_004B6F60(void* p);
 extern void* VT_a80810_004B6F60[];
-struct S_4B6_004B6F60 { char pad[0xc]; M_4B6_004B6F60 m; RZS_4B6_004B6F60* GetDefDir(RZS_4B6_004B6F60* r, long key); };
+struct S_4B6_004B6F60 { char pad_0xad[0xc]; M_4B6_004B6F60 m; RZS_4B6_004B6F60* GetDefDir(RZS_4B6_004B6F60* r, long key); };
 #pragma code_seg(".text$004B6F60")
 RZS_4B6_004B6F60* S_4B6_004B6F60::GetDefDir(RZS_4B6_004B6F60* res, long key)
 {

@@ -2,7 +2,7 @@ struct G133I_004F1400 { virtual void v0(); virtual void v1(); virtual void v2();
     virtual void Unreg(void *self, unsigned id) = 0; };
 struct G133R_004F1400 { virtual void v0(); virtual void v1(); virtual void Rel() = 0; };
 struct G133L_004F1400 {
-    char pad[8]; bool up; char pad2[0x74 - 9];
+    char pad_0xad[8]; bool up; char pad_0x9[0x74 - 9];
     G133R_004F1400 *a; G133I_004F1400 *b;
     bool Shutdown();
 };

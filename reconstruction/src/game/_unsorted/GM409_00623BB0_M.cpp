@@ -4,9 +4,9 @@ struct O623BB0_00623BB0 {
   virtual float V12(float x);
 };
 struct S623BB0_00623BB0 {
-  char pad[0x44];
+  char pad_0xad[0x44];
   O623BB0_00623BB0 *o;
-  char pad2[0x2c8 - 0x48];
+  char pad_0x48[0x2c8 - 0x48];
   float thr;
   unsigned F(char *a);
 };

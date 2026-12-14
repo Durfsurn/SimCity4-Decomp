@@ -11,7 +11,7 @@ struct Info {
   void FUN_00647850(); char FUN_00647830(); Info* FUN_00632d50(Info*);
 };
 struct Cache_00633030 { Info* FUN_00647e10(unsigned); };
-struct Tool_00633030 { char p0[0x1c]; Cache_00633030 c; char p1[0x248-0x1d]; int w; char p2[0x364-0x24c]; int a364; Info* FUN_00633030(unsigned cell); char FUN_00624b70_00633030(int,int,int,Occ_00633030**); };
+struct Tool_00633030 { char pad_u1[0x1c]; Cache_00633030 c; char pad_0x1d[0x248-0x1d]; int w; char pad_0x24c[0x364-0x24c]; int a364; Info* FUN_00633030(unsigned cell); char FUN_00624b70_00633030(int,int,int,Occ_00633030**); };
 #pragma code_seg(".text$00633030")
 Info* Tool_00633030::FUN_00633030(unsigned cell)
 {

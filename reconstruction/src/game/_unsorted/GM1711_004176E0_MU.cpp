@@ -6,7 +6,7 @@ d26Tm_004176E0 *__cdecl d26Tm_912C42_004176E0(void *buf, int n);              //
 void __cdecl d26Tm_9131FA_004176E0(uint32_t days, int z);            // 0x9131FA
 uint32_t __cdecl d26Tm_9128A3_004176E0();                            // 0x9128A3
 extern int g_d26_B6289C, g_d26_B18BA8, g_d26_B18BAC_004176E0;
-struct d26Sx_004176E0 { virtual void s0_004176E0(); virtual void s1(); virtual void s2(); virtual void s3_004176E0(); virtual void s4_004176E0();
+struct d26Sx_004176E0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10();
     virtual int Create(uint32_t clsid, uint32_t iid, void *out); };
 d26Sx_004176E0 *__cdecl d26GetSrv_8793EC_004176E0();   // 0x8793EC
 void __cdecl d26Rel_4177F0_004176E0();        // 0x4177F0

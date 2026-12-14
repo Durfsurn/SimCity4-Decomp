@@ -1,7 +1,7 @@
 //@@block 006189E0
 struct G1519R_006189E0_006189E0 { int a; int before; int delta; };
 struct G1519T_006189E0_006189E0 {
-    char pad[0x2c];
+    char pad_0xad[0x2c];
     short *b, *e;
     void Apply(int p, int len, int d);
     int Update(G1519R_006189E0_006189E0 *recs, int p, int n);

@@ -1,12 +1,12 @@
 extern const float DAT_00a81054_005B8410;
 struct Vc227_005B8410_005B8410 { int id; int f4, f8; float fc; };
-struct En227_005B8410_005B8410 { char flag; char pad[3]; float f4; int f8; float fc; };
+struct En227_005B8410_005B8410 { char flag; char pad_0xad[3]; float f4; int f8; float fc; };
 struct Nd227_005B8410_005B8410 { Nd227_005B8410_005B8410* next; Nd227_005B8410_005B8410* prev; En227_005B8410_005B8410* e; };
 struct Vv227_005B8410_005B8410 { Vc227_005B8410_005B8410* beg; Vc227_005B8410_005B8410* end; };
-struct Vh227_005B8410_005B8410 { char pad[0x1cc]; Vv227_005B8410_005B8410 vec; };
-struct Ow227_005B8410_005B8410 { char pad[0x24]; Vh227_005B8410_005B8410* vh; };
+struct Vh227_005B8410_005B8410 { char pad_0xad[0x1cc]; Vv227_005B8410_005B8410 vec; };
+struct Ow227_005B8410_005B8410 { char pad_0xad[0x24]; Vh227_005B8410_005B8410* vh; };
 struct Z227_005B8410_005B8410 {
-    char pad[0x14]; Nd227_005B8410_005B8410* head; char pad1[0x24 - 0x18]; Vh227_005B8410_005B8410* vh; char pad2[0x108 - 0x28]; float f108;
+    char pad_0xad[0x14]; Nd227_005B8410_005B8410* head; char pad_0x18[0x24 - 0x18]; Vh227_005B8410_005B8410* vh; char pad_0x28[0x108 - 0x28]; float f108;
     void Hit_005B8410(int id, float* p);
     void Run();
 };

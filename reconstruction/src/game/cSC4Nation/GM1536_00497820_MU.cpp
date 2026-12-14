@@ -96,7 +96,7 @@ protected:
 #define VP(a,b) VP_(a,b)
 #define VS4 VS5 VS5 VS5 VS5
 #define VS16 VS4 VS4 VS4 VS4
-struct Prefs49_00497820 { char pad[0xebc]; char region[0x40]; };
+struct Prefs49_00497820 { char pad_0xad[0xebc]; char region[0x40]; };
 struct App49_00497820 { VS16 VS16 VS4 VS5 VS5 virtual Prefs49_00497820 *GetPrefs(); };
 extern App49_00497820 *g49_app_00497820;
 struct Rgn49_00497820 { VS5 VS5 VS5 virtual cIGZString *GetName(); };

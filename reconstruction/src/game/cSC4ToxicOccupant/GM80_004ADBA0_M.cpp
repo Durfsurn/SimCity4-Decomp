@@ -1,8 +1,8 @@
-struct G80S_004ADBA0 { virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4(); virtual void s5(); virtual void s6();
-  virtual void GetU16(short *p); virtual void s8(); virtual void GetU32(unsigned *p); virtual void s10(); virtual void s11(); virtual void s12(); virtual void s13(); virtual void s14(); virtual void s15(); virtual void s16(); virtual void s17();
+struct G80S_004ADBA0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18();
+  virtual void GetU16(short *p); virtual void vfn_0x20(); virtual void GetU32(unsigned *p); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c(); virtual void vfn_0x40(); virtual void vfn_0x44();
   virtual bool Fail(); };
 struct G80X_004ADBA0 {
-  char pad[0x30]; unsigned a; unsigned b;
+  char pad_0xad[0x30]; unsigned a; unsigned b;
   bool ReadBase_005E8D60(G80S_004ADBA0 *s);
   bool Read(G80S_004ADBA0 *s);
 };

@@ -22,7 +22,7 @@ void cb_417af0_0041A3B0();
 struct C41_0041A3B0 {
     V16 V8 V4 virtual void Close();
     Lsn41_0041A3B0 l4;
-    char pad[0x29 - 8]; bool f29; char pad2[0x58 - 0x2a];
+    char pad_0x8[0x29 - 8]; bool f29; char pad_0x2a[0x58 - 0x2a];
     Win41_0041A3B0* f58; RC41_0041A3B0* f5c; int f60; Tmr41_0041A3B0* f64;
     void F41a2c0_0041A3B0();   // 0x41A2C0
     bool Hide();

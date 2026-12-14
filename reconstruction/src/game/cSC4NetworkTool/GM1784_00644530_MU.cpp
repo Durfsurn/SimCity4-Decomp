@@ -10,12 +10,12 @@ extern "C" double fabs(double);
 typedef unsigned uint;
 #include <vector>
 typedef std::vector<unsigned> Vec_00644530;
-struct Sat_00644530 { char p[0xc0]; void Rewind(); char Next(uint*, float*); };
+struct Sat_00644530 { char pad_u1[0xc0]; void Rewind(); char Next(uint*, float*); };
 struct Terr_00644530 { V4 V4 V4 virtual float f12(uint); V16 V16 V4 V1 virtual void f50(uint, float); V16 V1 virtual void f68(int, int, void*, int); V16 V1 V1 virtual void f87(); virtual void f88(); };
 struct G_00644530 { V64 V16 V4 V4 V4 V1 virtual int f93(); virtual int f94(); };
 extern G_00644530* DAT_00b43cec_00644530;
 struct RC_00644530 { int x0, z0, x1, z1; };
-struct NTool_00644530 { char pad[0x44]; Terr_00644530* m44; char p48[0x140]; Sat_00644530 sat; uint m248; uint m24c;
+struct NTool_00644530 { char pad_0xad[0x44]; Terr_00644530* m44; char pad_0x48[0x140]; Sat_00644530 sat; uint m248; uint m24c;
   void UpdateTerrainHeights(Vec_00644530*); };
 #pragma code_seg(".text$00644530")
 void NTool_00644530::UpdateTerrainHeights(Vec_00644530* out)

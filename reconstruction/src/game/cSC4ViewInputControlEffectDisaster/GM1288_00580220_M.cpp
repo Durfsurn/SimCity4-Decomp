@@ -1,9 +1,9 @@
 //@@block 00580220
-struct g88PH { virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4(); virtual void s5(); virtual void s6(); virtual int Holder(); };
+struct g88PH { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual int Holder(); };
 bool __cdecl g88GetPropertyValue(int holder, unsigned id, bool &v);
 struct g88VICE {
     g88VICE(); virtual void v0();
-    char p4[8]; unsigned m0c, m10; char p14[0x8f - 0x14]; bool m8f; char p90[0xac - 0x90];
+    char pad_u1[8]; unsigned m0c, m10; char pad_0x14[0x8f - 0x14]; bool m8f; char pad_0x90[0xac - 0x90];
 };
 struct g88Z { int p; g88Z() : p(0) {} };
 struct g88VICED : g88VICE {

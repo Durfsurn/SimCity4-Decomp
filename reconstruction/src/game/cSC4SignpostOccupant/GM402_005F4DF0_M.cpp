@@ -1,4 +1,4 @@
-struct Pk_005F4DF0 { char pad[0xc]; char b[0x1c]; float m; };
+struct Pk_005F4DF0 { char pad_0xad[0xc]; char b[0x1c]; float m; };
 struct V3_005F4DF0 { int x, y, z; };
 unsigned char __cdecl FUN_005d6580(Pk_005F4DF0 *, void *, void *, void *, void *);
 float __cdecl FUN_005d7660(Pk_005F4DF0 *, void *);

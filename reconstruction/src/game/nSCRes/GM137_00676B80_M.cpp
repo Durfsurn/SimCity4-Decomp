@@ -1,12 +1,12 @@
-struct G137O_00676B80 { virtual void s0(); virtual void s1(); virtual void AddRef(); };
+struct G137O_00676B80 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void AddRef(); };
 struct G137Pair_00676B80 { unsigned key; G137O_00676B80* val; };
-struct G137Node_00676B80 { char pad[8]; G137O_00676B80* val; };
+struct G137Node_00676B80 { char pad_0xad[8]; G137O_00676B80* val; };
 struct G137Map_00676B80 {
 	G137Node_00676B80* Find_006762F0(const unsigned* k);
 	G137Pair_00676B80* Ins_006766F0(G137Pair_00676B80* p);
 };
 struct G137C_00676B80 {
-	char pad[4];
+	char pad_0xad[4];
 	G137Map_00676B80 map;
 	void Reg(unsigned key, G137O_00676B80* o);
 };

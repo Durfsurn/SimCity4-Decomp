@@ -1,7 +1,7 @@
 extern const float G60_C_00A81054;
 extern const float G60_K_00A81228;
 struct G60_007AA350 {
-	char pad[0x14]; int w; int h; int q; float s;
+	char pad_0xad[0x14]; int w; int h; int q; float s;
 	int M(float x, float y);
 };
 #pragma code_seg(".text$007AA350")

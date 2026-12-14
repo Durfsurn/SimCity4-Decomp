@@ -1,5 +1,5 @@
 struct G190_S_0063EA00 {
-    char pad[0x20];
+    char pad_0xad[0x20];
     unsigned u20;
     int v24;
     int Q();

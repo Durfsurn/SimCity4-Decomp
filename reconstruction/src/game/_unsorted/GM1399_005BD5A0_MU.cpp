@@ -197,7 +197,7 @@ struct Blk_005BD5A0_005BD5A0
 {
     unsigned char serial;
     unsigned char b1;
-    unsigned char pad[2];
+    unsigned char pad_0xad[2];
     int d[13];
     __forceinline Blk_005BD5A0_005BD5A0 &operator=(const Blk_005BD5A0_005BD5A0 &o)
     {

@@ -9,7 +9,6 @@ template <int N> struct SlotIdx_00876A11 {};
 template <int N> struct Fill : Fill<N - 1> { virtual void f(SlotIdx_00876A11<N>) = 0; };
 template <> struct Fill<0> {};
 #define IFACE_00876A11(name, slot, ret, args) struct name : Fill<slot> { virtual ret m args = 0; }
-#define FLD_00876A11(T, off) (*(T *)((char *)this + (off)))
 IFACE_00876A11(S23b, 23, bool, ());
 IFACE_00876A11(S7v, 7, bool, ());
 IFACE_00876A11(S42v, 42, void, ());
@@ -101,7 +100,7 @@ struct sBufState_00876A11
 };
 
 struct SV3b_00876A11
-{
+{ char pad_0x0[0x80]; void * f_0x80; 
 	void UpdateState_00876A11();   // 0x008760C3
 	bool M6603_00876A11(void *src);
 	bool M66D8_00876A11(sDSDesc_00876A11 *d);
@@ -118,17 +117,17 @@ bool SV3b_00876A11::M6A11(void **out)
 {
     for (int i = 0; i < 8; i++)
     {
-        if ((&FLD_00876A11(void *, 0x80))[i])
+        if ((&f_0x80)[i])
         {
             uint32_t st;
-            if (((DSGetStatus *)(&FLD_00876A11(void *, 0x80))[i])->m(&st) == 0 && st == 0)
+            if (((DSGetStatus *)(&f_0x80)[i])->m(&st) == 0 && st == 0)
             {
-                *out = (&FLD_00876A11(void *, 0x80))[i];
+                *out = (&f_0x80)[i];
                 return true;
             }
         }
         else
-            return ((DSDup *)gSndDS_00876A11)->m((&FLD_00876A11(void *, 0x80))[i], out) ? false : true;
+            return ((DSDup *)gSndDS_00876A11)->m((&f_0x80)[i], out) ? false : true;
     }
     return false;
 }

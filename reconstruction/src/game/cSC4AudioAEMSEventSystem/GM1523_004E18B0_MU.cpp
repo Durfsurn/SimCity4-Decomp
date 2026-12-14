@@ -129,7 +129,7 @@ bool FUN_005fd480_h_004E18B0(void *, unsigned int, unsigned int *);
 struct A4e1_004E18B0 { virtual void a0_004E18B0(); };
 struct B4e1_004E18B0 { virtual bool Load(void *, unsigned int); };
 struct AE4e1_004E18B0 : A4e1_004E18B0, B4e1_004E18B0 {
-    char pad[0x20];
+    char pad_0xad[0x20];
     std::vector<unsigned long> v;
     void FUN_004e1320();
     bool FUN_004e1790(unsigned int id);

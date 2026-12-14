@@ -9,7 +9,7 @@ struct Pos { int x, y; };
 struct Key { unsigned a, b, c; };
 struct __declspec(align(8)) Loc { int out; Pos pos; Key key; };
 struct Arg { int i0; uchar b4; };
-struct Sel { int x, y; unsigned mask; int pad; char b10; char p1[0x41]; char b52; char p2[3]; uchar b56; char p3; char s58[4]; };
+struct Sel { int x, y; unsigned mask; int pad; char b10; char pad_u1[0x41]; char b52; char pad_u2[3]; uchar b56; char p3; char s58[4]; };
 struct NM { V4 V4 V4 V1 virtual unsigned s13(int, uchar*); };
 struct Prev {
 	void FUN_00620cf0(Pos*);
@@ -19,9 +19,9 @@ extern "C" NM* __cdecl FUN_00602680();
 extern unsigned DAT_00aa835c[];
 extern unsigned DAT_00aa83f0[];
 struct NTool {
-	char p0[0xfc];
+	char pad_u3[0xfc];
 	int fc;
-	char p1[0x1f0 - 0x100];
+	char pad_0x100[0x1f0 - 0x100];
 	Prev* pv;
 	char FUN_00633fa0(Pos*, int, int*, uchar*, char*);
 	void AddCellPreview(Sel* c, Arg* a);

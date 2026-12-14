@@ -1,4 +1,4 @@
-struct G69M_004EAAA0 { virtual void a0(); virtual void AddRef(); virtual void Release(); void Handle(void *o); };
+struct G69M_004EAAA0 { virtual void vfn_0x0(); virtual void AddRef(); virtual void Release(); void Handle(void *o); };
 #pragma code_seg(".text$004EAAA0")
 bool G69Cb_004EAAA0(void *occ, G69M_004EAAA0 *m)
 {

@@ -9,7 +9,7 @@ struct V3_649_00649BA0 {
 };
 struct Quad_649_00649BA0 { V3_649_00649BA0 v[4]; };
 struct Obj_649_00649BA0 {
-    char pad[0xa0]; V3_649_00649BA0 pos; char pad2[0xe4 - 0xac]; V3_649_00649BA0 *quads;
+    char pad_0xad[0xa0]; V3_649_00649BA0 pos; char pad_0xac[0xe4 - 0xac]; V3_649_00649BA0 *quads;
     V3_649_00649BA0 GetPos_00649BA0() const { return pos; }
     bool GetCorners(unsigned char idx, V3_649_00649BA0 *out);
 };

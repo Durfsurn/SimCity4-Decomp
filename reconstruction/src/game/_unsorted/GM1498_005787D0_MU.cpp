@@ -33,11 +33,11 @@ struct d26D00578B10_005787D0 : SysSvc_578_005787D0, IA_578_005787D0, IB_578_0057
     std::map<unsigned long, SpA_578_005787D0*> m1c;
     Timer_578_005787D0 timer;
     bool initialized;
-    char pad45[0xa0 - 0x45];
+    char pad_0x45[0xa0 - 0x45];
     BldgVec_578_005787D0 bldgs;
-    char padAc[0xb8 - 0xac];
+    char pad_0xac[0xb8 - 0xac];
     std::map<unsigned long, SpB_578_005787D0*> mb8;
-    char padC4[0xcc - 0xc4];
+    char pad_0xc4[0xcc - 0xc4];
     std::vector<unsigned long> vcc;
     virtual bool Shutdown();
     virtual ~d26D00578B10_005787D0();

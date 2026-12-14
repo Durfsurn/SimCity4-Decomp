@@ -1,11 +1,11 @@
 struct G149Str_007BFD60;
 struct G149Buf_007BFD60;
 struct G149Fac_007BFD60 {
-    virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
     virtual bool Load(const G149Str_007BFD60* name, G149Buf_007BFD60** out, int fmt);
 };
 struct G149Com_007BFD60 {
-    virtual void v0(); virtual void v1(); virtual void v2();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8();
     virtual void GetFactory(unsigned clsid, unsigned iid, void* out);
 };
 G149Com_007BFD60* __cdecl G149GZCOM_0090DDF1();

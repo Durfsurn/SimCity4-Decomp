@@ -51,7 +51,7 @@ struct G133_00505B50Self_00505B50 {
   virtual void d3();
   virtual void d4();
   virtual int F14();
-  char pad[0x8c-4]; int f8c;
+  char pad_0x4[0x8c-4]; int f8c;
   bool StopSFX(int a);
 };
 extern G133_00505B50Srv_00505B50 *DAT_00b43ccc;

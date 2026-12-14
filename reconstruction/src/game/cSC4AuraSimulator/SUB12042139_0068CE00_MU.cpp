@@ -14,7 +14,7 @@ struct ILotC_0068CE00 { V4 V4 V4 V1 V1 virtual void GetRect(Rect4_0068CE00* r); 
 struct ITerr_0068CE00 { V4 V1 virtual int GetHeight(int x, int z); };
 extern ITerr_0068CE00* g_b43d88_0068CE00;
 struct Curve_0068CE00 { float GetOutputValue(float v); };
-struct CDemand_0068CE00 { char pad[0x100]; Curve_0068CE00* curve; char Fn(ILotC_0068CE00* lot); };
+struct CDemand_0068CE00 { char pad_0xad[0x100]; Curve_0068CE00* curve; char Fn(ILotC_0068CE00* lot); };
 __forceinline char Clamp8_0068CE00(int v) { char c; if (v > 127) c = 127; else if (v < -127) c = -127; else c = (char)v; return c; }
 __forceinline char ClampE_0068CE00(int v) { if (v > 127) return 127; if (v < -127) return -127; return (char)v; }
 #pragma code_seg(".text$0068CE00")

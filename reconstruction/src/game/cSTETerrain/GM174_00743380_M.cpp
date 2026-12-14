@@ -1,19 +1,19 @@
 struct G174_Msg_00743380 {
-    virtual void q0(); virtual void AddRef(); virtual void Release();
-    virtual void b3(); virtual void b4();
+    virtual void vfn_0x0(); virtual void AddRef(); virtual void Release();
+    virtual void vfn_0xc(); virtual void vfn_0x10();
     virtual void S1(unsigned v);
-    virtual void c6(); virtual void c7(); virtual void c8(); virtual void c9(); virtual void c10();
+    virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28();
     virtual void S2(unsigned v);
-    virtual void d12(); virtual void d13(); virtual void d14(); virtual void d15();
+    virtual void vfn_0x30(); virtual void vfn_0x34(); virtual void vfn_0x38(); virtual void vfn_0x3c();
     virtual void S3(unsigned v);
-    virtual void e17(); virtual void e18(); virtual void e19(); virtual void e20();
+    virtual void vfn_0x44(); virtual void vfn_0x48(); virtual void vfn_0x4c(); virtual void vfn_0x50();
     virtual void S4(unsigned v);
-    virtual void f22(); virtual void f23(); virtual void f24(); virtual void f25();
+    virtual void vfn_0x58(); virtual void vfn_0x5c(); virtual void vfn_0x60(); virtual void vfn_0x64();
     virtual void S5(unsigned v);
     G174_Msg_00743380* Ctor_009134D6();
 };
 struct G174_MS_00743380 {
-    virtual void m0(); virtual void m1(); virtual void m2(); virtual void m3();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
     virtual void Post(G174_Msg_00743380* m, int f);
 };
 extern G174_MS_00743380* DAT_00b43ccc;

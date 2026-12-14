@@ -2,7 +2,7 @@ struct G130R_0054A700 { virtual void v0(); virtual void AddRef(); virtual void R
 struct G130W_0054A700 {
     int pad[3];
     char flag;
-    char pad2[0x28 - 0x10 + 3];
+    char pad_0xad2[0x28 - 0x10 + 3];
     G130R_0054A700 *obj;
     bool Init_0054A700(G130R_0054A700 *p);
     bool Cb_004202F0(G130R_0054A700 *p);

@@ -6,9 +6,9 @@ struct Bf_004465D0 { int a[4]; };
 struct O_004465D0 : FB_004465D0<14,E_004465D0> { virtual void s14(Bf_004465D0 *b) = 0; };
 struct Q1_004465D0 : FB_004465D0<14,E_004465D0> { virtual O_004465D0 *s14(int a) = 0; };
 struct P_004465D0 {
-  char pad[0x24];
+  char pad_0xad[0x24];
   Q1_004465D0 *q;
-  char pad2[0x28];
+  char pad_0xad2[0x28];
   int f50;
   void FUN_00445f10(Bf_004465D0 *a, Bf_004465D0 *b);
   void FUN_00446510(Bf_004465D0 *a);

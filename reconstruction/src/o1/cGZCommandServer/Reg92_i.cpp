@@ -64,7 +64,7 @@ struct cLazy2F83 : FillF83<15>
 	virtual void v16() = 0;
 	virtual int Has34() = 0;             // 17
 	virtual void Set34(void *p) = 0;     // 18
-	char pad[0x34 - 4];
+	char pad_0x4[0x34 - 4];
 	RefBF83 r34, r38;
 	bool Create();   // 0x0092A982
 };
@@ -93,9 +93,9 @@ struct IRel4F83 : FillF83<4> { virtual void Rel4() = 0; };
 struct cShutF83 : FillF83<18>
 {
 	virtual void Set34(void *p) = 0;     // 18
-	char pad[0x24 - 4];
+	char pad_0x4[0x24 - 4];
 	TreeCF83 t24;
-	char pad2[0x34 - 0x24 - 1];
+	char pad_0xad2[0x34 - 0x24 - 1];
 	RefBF83 r34, r38;
 	TreeDF83 t3c;
 	bool Shutdown();   // 0x0092AE88

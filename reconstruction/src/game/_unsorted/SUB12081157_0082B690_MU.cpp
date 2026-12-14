@@ -8,7 +8,7 @@ struct Dev_0082B690 {
   virtual void V98(void *src, Rect_0082B690 *dst, const Rect_0082B690 *srcr);
   virtual void m3_0082B690(); virtual void Va0();
 };
-struct B0_0082B690 { virtual void x0(); char p[8]; };
+struct B0_0082B690 { virtual void x0(); char pad_u1[8]; };
 struct B2_0082B690 { virtual void y0_0082B690(); virtual void y1(); virtual void y2(); virtual void y3_0082B690(); virtual void y4_0082B690(); virtual void y5_0082B690(); virtual void y6_0082B690(); virtual void y7_0082B690(); virtual void y8_0082B690();
   virtual void Use(void *src); };
 struct C : B0_0082B690, B2_0082B690 { Dev_0082B690 *d; bool Blit(void *src, const Pt_0082B690 *pt, const Rect_0082B690 *rc, int fx); };

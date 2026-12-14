@@ -1,7 +1,7 @@
 struct S_0080B3B0_0080B3B0 { int a, b, c; };
 void __cdecl Fn_0080aef0_0080B3B0(void *p, int i, S_0080B3B0_0080B3B0 *r);
 struct T_0080B3B0_0080B3B0 {
-    char pad[4]; void *q; char p2[0x1c - 8]; int flag; int lim; char p3[4]; int idx;
+    char pad_0xad[4]; void *q; char pad_0x8[0x1c - 8]; int flag; int lim; char pad_u1[4]; int idx;
     void Fn_0080b090_0080B3B0(S_0080B3B0_0080B3B0 *a, S_0080B3B0_0080B3B0 *b);
     void Fn_0080b020_0080B3B0(S_0080B3B0_0080B3B0 *a, void *x);
     bool F(void *x);

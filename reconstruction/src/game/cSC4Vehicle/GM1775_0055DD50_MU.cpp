@@ -7,7 +7,7 @@
 #define F_0055DD50(T,o) (*(T*)((char*)this+(o)))
 struct V3D_0055DD50 { float x, y, z; V3D_0055DD50(float a, float b, float c) : x(a), y(b), z(c) {} V3D_0055DD50(const V3D_0055DD50 &o) : x(o.x), y(o.y), z(o.z) {} V3D_0055DD50 &operator=(const V3D_0055DD50 &o) { x = o.x; y = o.y; z = o.z; return *this; } };
 struct M3D_0055DD50 { V3D_0055DD50 r0_0055DD50, r1_0055DD50, r2_0055DD50; M3D_0055DD50(float g) : r0_0055DD50(g, g, g), r1_0055DD50(g, g, g), r2_0055DD50(g, g, g) {} };
-struct Prm_0055DD50 { char a; char b; char pad[2]; M3D_0055DD50 m; V3D_0055DD50 pos; float w; Prm_0055DD50() : m(0), pos(0, 0, 0) {} };
+struct Prm_0055DD50 { char a; char b; char pad_0xad[2]; M3D_0055DD50 m; V3D_0055DD50 pos; float w; Prm_0055DD50() : m(0), pos(0, 0, 0) {} };
 struct VB_0055DD50 { V4 V4 V1 V1 virtual void s10(Prm_0055DD50*); };
 struct Model_0055DD50 { virtual int s0(); V16 V1 virtual void s18(int, float); };
 struct Gl_0055DD50 { V16 V4 V4 V4 virtual void s28(int); V1 virtual void s30(int); };

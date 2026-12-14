@@ -125,7 +125,7 @@ struct C_6956A0_006956A0 {
     virtual void S7(int a, float *v, int c);
 };
 struct D_6956A0_006956A0 : C_6956A0_006956A0 {
-    char pad[0x18]; A_6956A0_006956A0 *a; char pad2[0x18]; B_6956A0_006956A0 *b;
+    char pad_0xad[0x18]; A_6956A0_006956A0 *a; char pad_0xad2[0x18]; B_6956A0_006956A0 *b;
     void F(int a1, int a2, int a3, int a4);
 };
 #pragma code_seg(".text$006956A0")

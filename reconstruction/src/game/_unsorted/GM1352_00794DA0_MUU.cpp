@@ -6,7 +6,7 @@
 class Base_gm1352_794DA0_00794DA0_00794DA0 {
 public:
     virtual ~Base_gm1352_794DA0_00794DA0_00794DA0();
-    char pad[0xe4 - 4];
+    char pad_0x4[0xe4 - 4];
 };
 class Station_gm1352_794DA0_00794DA0_00794DA0 {
 public:
@@ -21,15 +21,15 @@ public:
     cRZString s0fc;
     int p110;
     cRZString s114;
-    char p128[0x150 - 0x128];
+    char pad_0x128[0x150 - 0x128];
     cRZString s150;
     std::vector<cRZString> v164;
-    char p170[8];
+    char pad_0x170[8];
     cRZString s178;
     cRZString s18c;
-    char p1a0[8];
+    char pad_0x1a0[8];
     cRZString s1a8;
-    char p1bc[0x1e4 - 0x1bc];
+    char pad_0x1bc[0x1e4 - 0x1bc];
     std::vector<int> v1e4;
     Station_gm1352_794DA0_00794DA0_00794DA0 st1f0;
 };

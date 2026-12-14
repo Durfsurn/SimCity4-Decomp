@@ -2,8 +2,8 @@
 extern char vt_aa9970_6488f0[], vt_aa1f38_6488f0[], vt_aa97b8_6488f0[], vt_aa9730_6488f0[], vt_aa9714_6488f0[], vt_aa96b0_6488f0[], vt_aa9698_6488f0[], vt_aa9694_6488f0[], vt_aa9648_6488f0[];
 struct UOcc_6488f0 { UOcc_6488f0* Ctor(int md); };
 struct C_6488f0 : UOcc_6488f0 {
-    void* v0; void* v4; void* v8; void* vc; char p10[0x10]; void* v20; char p24[0x14]; void* v38; int* vbptr;
-    char p40[0x270 - 0x40]; int f270;
+    void* v0; void* v4; void* v8; void* vc; char pad_0x10[0x10]; void* v20; char pad_0x24[0x14]; void* v38; int* vbptr;
+    char pad_0x40[0x270 - 0x40]; int f270;
     C_6488f0* Ctor(int md);
 };
 #pragma code_seg(".text$006488F0")

@@ -129,12 +129,12 @@ virtual void d126_0079BC70(){}
 virtual void d127_0079BC70(){}
 virtual void d128_0079BC70(){}
 virtual void d129_0079BC70(){}
-virtual int s130(int,int);
+virtual int vfn_0x208(int,int);
 virtual void d131_0079BC70(){}
 virtual void d132_0079BC70(){}
 virtual void d133_0079BC70(){}
 virtual void d134_0079BC70(){}
-virtual int s135(int,int,int);
+virtual int vfn_0x21c(int,int,int);
 };
 #pragma code_seg(".text$0079BC70")
 unsigned char __fastcall FUN_0079bc70_0079BC70(char *self, int _edx, int unused, int *p)
@@ -154,14 +154,14 @@ unsigned char __fastcall FUN_0079bc70_0079BC70(char *self, int _edx, int unused,
                         O * c_102;
                         c_102 = c_206;
                         O * c_150 = c_102;
-                        return c_150->s130(c_82[1], c_82[2]);
+                        return c_150->vfn_0x208(c_82[1], c_82[2]);
                     }
                 }
                 if (8 == c_82[0])
                 {
                     O * c_283 = ((O *)(c_153 - 0x10c));
                     O * c_184 = c_283;
-                    return c_184->s135((short)c_82[1], (short)c_82[2], *(unsigned short *)((char *)c_82 + 0xe));
+                    return c_184->vfn_0x21c((short)c_82[1], (short)c_82[2], *(unsigned short *)((char *)c_82 + 0xe));
                 }
             }
         }

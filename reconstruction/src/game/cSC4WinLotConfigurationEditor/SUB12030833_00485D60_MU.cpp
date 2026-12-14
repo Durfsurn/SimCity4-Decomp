@@ -59,14 +59,14 @@ struct Parent_00485D60 {
   V16 V16 V4 V1 virtual void Add(Editor_00485D60*);
   V1 V1 V1 virtual uint Run(Win*);
 };
-struct Found_00485D60 { char pad[0x20]; uint id; };
+struct Found_00485D60 { char pad_0xad[0x20]; uint id; };
 Win* __cdecl ABI_005f9390_00485D60(Key*, void*, uint);
 extern void* DAT_00b43dc8_00485D60;
 extern Mgr_00485D60* DAT_00b43d68_00485D60;
 extern Modal_00485D60* DAT_00b43ce0_00485D60;
 struct Editor_00485D60 {
   V64 V16 V4 V4 V4 virtual void Refresh_00485D60();
-  Parent_00485D60* parent; char pad[0x124]; char dirty;
+  Parent_00485D60* parent; char pad_0xad[0x124]; char dirty;
   void FUN_0047ff30_00485D60(uint, Str_00485D60*, Mgr_00485D60*);
   void FUN_00484530_00485D60(uint, int);
   void FUN_0047f0b0_00485D60();

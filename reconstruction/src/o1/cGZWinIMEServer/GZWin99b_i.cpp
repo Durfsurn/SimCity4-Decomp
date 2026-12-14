@@ -24,9 +24,9 @@ cISrcU *GetSvc913BC3();
 struct LazySvc : Fill<0x1c / 4>
 {
 	virtual void m1c(bool a);
-	char pad[0x28 - 4];
+	char pad_0x4[0x28 - 4];
 	char b28, b29;
-	char pad2[2];
+	char pad_0xad2[2];
 	RefH r2c, r30;
 	bool f9939C1();
 };

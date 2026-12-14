@@ -7,7 +7,7 @@ struct cMap_0075DE60 { V4 V1 V1 virtual char IsValid(int x, int z); };
 struct cFireMgr_0075DE60 { V4 V1 virtual void Ignite(int x, int z, int a, int b, int c); V1 virtual void Extinguish(int x, int z); V1 virtual void Update(int n); };
 extern cMap_0075DE60 *DAT_00b43d7c_0075DE60;
 struct cSTEVolcanoLava_0075DE60 {
-    char pad[0x38]; int width; char p2[0x13c - 0x3c]; cFireMgr_0075DE60 *fire;
+    char pad_0xad[0x38]; int width; char pad_0x3c[0x13c - 0x3c]; cFireMgr_0075DE60 *fire;
     void SetThingsOnFire(int cell, float t, float dt);
 };
 #pragma code_seg(".text$0075DE60")

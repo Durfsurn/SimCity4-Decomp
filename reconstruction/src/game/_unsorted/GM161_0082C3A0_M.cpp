@@ -6,7 +6,7 @@ struct G161D_0082C3A0 {
 	virtual char Test(unsigned a, float b, float c, unsigned d, unsigned e, void *f);
 };
 struct G161_0082C3A0 {
-	char pad0[0x28];
+	char pad_0xad0[0x28];
 	G161D_0082C3A0 *dev;
 	float fx, fy;
 	char r34[0x30];

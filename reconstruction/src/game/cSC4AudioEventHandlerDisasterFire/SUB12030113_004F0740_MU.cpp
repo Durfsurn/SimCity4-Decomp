@@ -32,7 +32,7 @@ struct SPAsm_004F0740 {
     void Dtor();
 };
 struct cSC4AudioEventHandlerDisasterFire_004F0740 {
-    char pad[0x14]; bool inited; char pad2[7]; cISC4AudioScapeManager_004F0740* mgr;
+    char pad_0xad[0x14]; bool inited; char pad_0xad2[7]; cISC4AudioScapeManager_004F0740* mgr;
     bool Init();
 };
 #pragma code_seg(".text$004F0740")

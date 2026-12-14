@@ -230,7 +230,7 @@ IFACE(Slot36D, 36, void, (void *));
 IFACE(Slot3E, 3, void, (uint32_t, uint32_t));
 
 struct V8
-{
+{ char pad_0x0[0x1c]; void * f_0x1c; 
 	int Fwd20();
 	bool Fwd21(bool a);
 };
@@ -352,12 +352,12 @@ IFACE(SlotIdxStr15, 15, void, (uint32_t));
 IFACE(Slot24, 24, void, (uint32_t, uint32_t, uint32_t));
 
 #pragma code_seg(".text$00874A68")
-int V8::Fwd20() { return ((Slot20 *)FLD(void *, 0x1C))->m(); }
+int V8::Fwd20() { return ((Slot20 *)f_0x1c)->m(); }
 #pragma code_seg(".text$00874A70")
 bool V8::Fwd21(bool a)
 {
-	if (FLD(void *, 0x1C))
-		return ((Slot21 *)FLD(void *, 0x1C))->m(a);
+	if (f_0x1c)
+		return ((Slot21 *)f_0x1c)->m(a);
 	return false;
 }
 

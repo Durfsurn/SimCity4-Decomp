@@ -1,9 +1,9 @@
 struct G186R_006E3BC0 { int x0, y0, x1, y1; };
-struct G186P_006E3BC0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void Get(int, int, unsigned*); };
+struct G186P_006E3BC0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void Get(int, int, unsigned*); };
 struct G186C_006E3BC0 { float Out_005f4250(float); };
 extern G186C_006E3BC0* DAT_00b49bac;
 struct G186S_006E3BC0 {
-    char pad[8];
+    char pad_0xad[8];
     int GetShare(G186R_006E3BC0* r);
 };
 #pragma code_seg(".text$006E3BC0")

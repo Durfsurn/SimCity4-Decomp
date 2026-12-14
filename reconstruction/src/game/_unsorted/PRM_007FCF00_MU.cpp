@@ -11,7 +11,7 @@ struct G107_007FCF00_007FCF00 {
     G107A_007FCF00_007FCF00 *a;
     char pad2[0x9c - 0x38];
     unsigned char dirty;
-    char pad3[2];
+    char pad_0xad3[2];
     unsigned char frame;
     int SetFrame(int f);
 };

@@ -4,7 +4,7 @@ struct G172N_00626EB0 {
     void Recompute();
 };
 struct G172T_00626EB0 {
-    char pad[0x100]; G172E_00626EB0* b; G172E_00626EB0* e; char pad2[0x35c - 0x108]; int idx;
+    char pad[0x100]; G172E_00626EB0* b; G172E_00626EB0* e; char pad_0x108[0x35c - 0x108]; int idx;
     G172N_00626EB0* Cell(unsigned id);
     void F();
 };

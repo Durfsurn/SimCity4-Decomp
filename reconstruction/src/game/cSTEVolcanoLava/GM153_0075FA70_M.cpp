@@ -1,5 +1,5 @@
 struct G153Msg_0075FA70 {
-    virtual void v0(); virtual void v4(); virtual void v8(); virtual void vc();
+    virtual void vfn_0x0(); virtual void v4(); virtual void v8(); virtual void vc();
     virtual unsigned Type();
     virtual void v14(); virtual void v18(); virtual void v1c(); virtual void v20();
     virtual int G24();
@@ -12,7 +12,7 @@ struct G153P_0075FA70 {
     void F0075f9e0(int a);
 };
 struct G153_0075FA70 {
-    char pad[4];
+    char pad_0xad[4];
     char f4;
     bool DoMessage(G153Msg_0075FA70 *m);
 };

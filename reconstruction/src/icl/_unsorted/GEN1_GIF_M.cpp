@@ -6,7 +6,7 @@ typedef struct { int signature, size, frames, framenum; void *gstream; void *gre
 typedef struct GifPriv_00A05EF0 {
 	u32 Flags; int f1; int BitsPerPixel, ClearCode, EOFCode, RunningCode, RunningBits, MaxCode1, CrntCode,
 		CrntShiftState; u32 CrntShiftDWord; int PixelCount; void *File; unsigned char Buf[256];
-	void *Hash; unsigned char CodeMask[9]; char pad2[3];
+	void *Hash; unsigned char CodeMask[9]; char pad_0xad2[3];
 } GifPriv_00A05EF0;
 typedef struct GifFile_00A05EF0 {
 	int SWidth, SHeight, SColorRes, SBpp, SBg; int ImgLeft, ImgTop, ImgW, ImgH, ImgInterlace, ImgBpp; int i11, i12, i13, i14;

@@ -15,7 +15,7 @@ struct InputStream {
 	void *nonRamID;                 // +8
 	unsigned char byteBuf;          // +0xC
 	unsigned char cache[512];       // +0xD
-	unsigned char pad20D[3];
+	unsigned char pad_0xad20d[3];
 	unsigned long cacheRemaining;   // +0x210
 	unsigned long cacheCount;       // +0x214
 	unsigned long cachePos;         // +0x218
@@ -38,24 +38,24 @@ struct Metrics {
 	long vc, v10;           // +0xC, +0x10
 	short v14, v16;         // +0x14
 };
-struct T1Font { char pad[0x1e8]; short a1e8; short p1ea; short a1ec; short p1ee; short a1f0; short p1f2; short a1f4; short p1f6; long a1f8; short a1fc; short p1fe; short a200; };
+struct T1Font { char pad_0xad[0x1e8]; short a1e8; short p1ea; short a1ec; short p1ee; short a1f0; short p1f2; short a1f4; short p1f6; long a1f8; short a1fc; short p1fe; short a200; };
 struct MetTab { tsiMemObject *mem; long x; short a8, aa, ac, ae; long p10; short p14, a16, a18; };
 struct sfntClass {
 	void *dir;                      // +0
 	unsigned short (*fn)(void *, unsigned short); // +4 (see below)
-	char pad08[4];
+	char pad_0xad08[4];
 	unsigned short (*fnc)(void *, unsigned short); // +0xc
 	void *arg10;                    // +0x10
 	unsigned short *keys;           // +0x14
 	unsigned short *vals;           // +0x18
-	char pad1c[4];
+	char pad_0xad1c[4];
 	T1Font *t1;                     // +0x20
-	char pad24[0x4c - 0x24];
+	char pad_0x24[0x4c - 0x24];
 	MetTab *t4c;                    // +0x4c
 	MetTab *t50;                    // +0x50
-	char pad54[0x78 - 0x54];
+	char pad_0x54[0x78 - 0x54];
 	short f78, f7a;
-	char pad7c[0xc8 - 0x7c];
+	char pad_0x7c[0xc8 - 0x7c];
 	tsiMemObject *mem;              // +0xC8
 };
 long Fix_8A1DBD(long a);

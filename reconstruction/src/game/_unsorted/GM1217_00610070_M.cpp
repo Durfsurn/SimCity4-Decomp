@@ -13,9 +13,9 @@ struct S610_14 {
 struct C610070 {
     B610_479 base4;
     S610_14 m14;
-    char pad1c[0x34 - 0x1c];
+    char pad_0x1c[0x34 - 0x1c];
     P610 m34;
-    char pad38[0x48 - 0x38];
+    char pad_0x38[0x48 - 0x38];
     P610 m48;
     virtual ~C610070() {}
     C610070 *Destroy(unsigned char f);

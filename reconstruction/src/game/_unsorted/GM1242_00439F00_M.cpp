@@ -402,11 +402,11 @@ struct Sub_439F00 { ~Sub_439F00(); char d[0x1c]; };
 struct B0_439F00 { virtual ~B0_439F00(); char d[0x24]; };
 struct B1_439F00 { virtual void b0(); };
 struct D_439F00 : B0_439F00, B1_439F00 {
-    char pad[0x14];
+    char pad_0xad[0x14];
     Sub_439F00 f40;
     RP_439F00 f5c;
     Obj_439F00 f60;
-    char pad2[0x10];
+    char pad_0xad2[0x10];
     RP_439F00 f78;
     RP_439F00 f7c;
     virtual ~D_439F00();

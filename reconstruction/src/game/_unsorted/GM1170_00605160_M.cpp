@@ -16,11 +16,11 @@ struct C_00605160 {
     int a24[5];
     void *v38;
     int *vb;
-    char p40[0x13c - 0x40];
+    char pad_0x40[0x13c - 0x40];
     unsigned f13c;
-    char p140[0x1d0 - 0x140];
+    char pad_0x140[0x1d0 - 0x140];
     M_005e8670 m1d0;
-    char p1d1[0x1ec - 0x1d1];
+    char pad_0x1d1[0x1ec - 0x1d1];
     void *v1ec;
     void FUN_0061e1a0(int);
     C_00605160 *F(int flag);

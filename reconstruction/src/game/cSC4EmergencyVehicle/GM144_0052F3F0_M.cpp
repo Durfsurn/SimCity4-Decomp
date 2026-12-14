@@ -163,7 +163,7 @@ struct G144_0052F3F0 {
   virtual void s145();
   virtual void s146();
   virtual void Q3(int a, int b);
-    char p0[0x40-4]; float f40, f44, f48; char p1[0x1ec-0x4c];
+    char pad_0x4[0x40-4]; float f40, f44, f48; char pad_0x4c[0x1ec-0x4c];
     int f1ec;
     bool Base(int a, int b);
     bool F(int a, int b);

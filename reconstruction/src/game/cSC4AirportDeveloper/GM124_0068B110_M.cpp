@@ -2,13 +2,13 @@ struct G124S_0068B110 { virtual void a0(); virtual void a1(); virtual void a2();
 struct G124O_0068B110 { virtual void a0(); virtual void a1(); virtual void Release(); };
 struct G124B_0068B110 { bool Fin_006E9F60(); };
 struct G124_0068B110 {
-    char pad0[4];
+    char pad_0xad0[4];
     G124B_0068B110 base;
-    char pad1[0x11 - 5];
+    char pad_0x5[0x11 - 5];
     char on;
-    char pad2[0x20 - 0x12];
+    char pad_0x12[0x20 - 0x12];
     G124S_0068B110 *srv;
-    char pad3[0x34 - 0x24];
+    char pad_0x24[0x34 - 0x24];
     G124O_0068B110 *obj;
     bool Shutdown();
 };

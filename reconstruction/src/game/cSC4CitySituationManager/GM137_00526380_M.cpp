@@ -1,7 +1,7 @@
 struct G137Node_00526380 { G137Node_00526380* next; G137Node_00526380* prev; unsigned val; };
 struct G137Rng_00526380 { unsigned Rand(unsigned n); };
 struct G137Mgr_00526380 {
-    char pad[0x28];
+    char pad_0xad[0x28];
     G137Rng_00526380 rng;
     unsigned Choose(G137Node_00526380** l);
 };

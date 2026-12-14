@@ -318,7 +318,7 @@ struct gm1304_I_6CF330 {
   virtual gm1304_J_6CF330 *Get();
 };
 extern gm1304_I_6CF330 *gm1304_g2_b43c94;
-struct gm1304_T_6CF330 { char pad[0x24]; int a, b; int GetCityOnOtherSideOfConnection(); };
+struct gm1304_T_6CF330 { char pad_0xad[0x24]; int a, b; int GetCityOnOtherSideOfConnection(); };
 #pragma code_seg(".text$006CF330")
 int gm1304_T_6CF330::GetCityOnOtherSideOfConnection()
 {

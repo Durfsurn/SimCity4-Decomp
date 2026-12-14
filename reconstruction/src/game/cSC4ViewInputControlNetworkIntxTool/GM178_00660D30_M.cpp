@@ -50,15 +50,15 @@ struct G178_B_00660D30 : G178_R_00660D30 { virtual void v3(); virtual void M10(i
 struct G178_D_00660D30 : G178_R_00660D30 { virtual void v3(); virtual void M10(int a); };
 struct G178_Sub_00660D30 { void Clr(); };
 struct G178_C_00660D30 {
-	char pad0[4]; char f4; char pad5[0x1c - 5];
+	char pad_0xad0[4]; char f4; char pad_0x5[0x1c - 5];
 	G178_A_00660D30 *m1C;
-	char pad20[8];
+	char pad_0xad20[8];
 	G178_R_00660D30 *m28;
-	char pad2C[0x10];
+	char pad_0xad2c[0x10];
 	G178_B_00660D30 *m3C;
 	G178_D_00660D30 *m40;
 	G178_Sub_00660D30 s44;
-	char pad48[0x78 - 0x44 - 1];
+	char pad_0xad48[0x78 - 0x44 - 1];
 	char *m78;
 	char *m7C;
 	char Shutdown();

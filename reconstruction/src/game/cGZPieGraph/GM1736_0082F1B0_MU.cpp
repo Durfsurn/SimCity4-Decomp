@@ -48,7 +48,7 @@ virtual void p42_0082F1B0();
 virtual void p43_0082F1B0();
 virtual void p44_0082F1B0();
  virtual void Draw_0082F1B0(int mode, int *b, unsigned n);
- char pad[0xa0-4];
+ char pad_0x4[0xa0-4];
  G132Y_Vec_0082F1B0 v;
  void Ins(int *p, int n);
 };

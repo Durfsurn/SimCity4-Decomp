@@ -14,7 +14,7 @@ struct ARefG42_0042F4A0 {
     ARefG42_0042F4A0 &operator=(const ARefG42_0042F4A0 &o);
 };
 struct GlyphSet42_0042F4A0 {
-    char pad[0x14];
+    char pad_0xad[0x14];
     cIGlyphTexG_0042F4A0 **textures;
     bool GetTextures(std::vector<ARefG42_0042F4A0> &out);
 };

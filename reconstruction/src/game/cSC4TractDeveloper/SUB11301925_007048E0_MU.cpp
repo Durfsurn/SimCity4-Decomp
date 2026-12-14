@@ -1,10 +1,10 @@
 //@@block 007048E0
 #include <vector>
-struct G135M_007048E0_007048E0 { virtual void d0_007048E0(); virtual void d1_007048E0(); virtual void d2_007048E0(); virtual void d3_007048E0(); virtual unsigned V4(); };
+struct G135M_007048E0_007048E0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual unsigned vfn_0x10(); };
 struct G135C_007048E0_007048E0 {
-	char pad[0x78];
+	char pad_0xad[0x78];
 	int lim;
-	char pad2[0x114 - 0x7c];
+	char pad_0x7c[0x114 - 0x7c];
 	std::vector<int> v;
 	unsigned cur;
 	int sub;
@@ -14,7 +14,7 @@ struct G135C_007048E0_007048E0 {
 bool G135C_007048E0_007048E0::F(G135M_007048E0_007048E0 *m)
 {
     bool r;
-    switch (m->V4())
+    switch (m->vfn_0x10())
     {
     case 0x66956816:
         r = true;

@@ -2,11 +2,11 @@
 #include <vector>
 struct Cell_04F0_004404F0 { int a, b; bool done; };
 struct T_04F0_004404F0 {
-    char p[0x6c];
+    char pad_u1[0x6c];
     std::vector<std::vector<Cell_04F0_004404F0> > grid;
-    char p2[0xa0 - 0x78];
+    char pad_0x78[0xa0 - 0x78];
     int state;
-    char p3[0xb4 - 0xa4];
+    char pad_0xa4[0xb4 - 0xa4];
     int x0, y0, x1, y1;
     bool Mark(int x, int y);
 };

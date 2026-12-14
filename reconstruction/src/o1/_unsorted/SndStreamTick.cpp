@@ -9,7 +9,6 @@ template <int N> struct SlotIdx {};
 template <int N> struct Fill : Fill<N - 1> { virtual void f(SlotIdx<N>) = 0; };
 template <> struct Fill<0> {};
 #define IFACE(name, slot, ret, args) struct name : Fill<slot> { virtual ret m args = 0; }
-#define FLD(T, off) (*(T *)((char *)this + (off)))
 
 class cRZCriticalSection
 {
@@ -79,14 +78,14 @@ IFACE(S5u, 5, uint32_t, ());
 extern cRZCriticalSection gSndCS;   // 0x00B54098
 extern std::set<uint32_t> gSndBufs;   // 0x00B5408C
 struct SVt
-{
+{ char pad_0x0[0x14]; char f_0x14; char pad_0x15[0x36]; bool f_0x4b; bool f_0x4c; bool f_0x4d; char pad_0x4e[0x2]; int f_0x50; char pad_0x54[0x1c]; int f_0x70; int f_0x74; void * f_0x78; 
 	void UpdateState();   // 0x008760C3
 	void M7177();
 	void M7102();
 	void M7585();
 };
 struct SVtc
-{
+{ char pad_0x0[0x3e]; bool f_0x3e; bool f_0x3f; bool f_0x40; char pad_0x41[0x7f]; bool f_0xc0; 
 	void M7620(int);
 };
 #pragma code_seg(".text$00877102")
@@ -95,15 +94,15 @@ void SVt::M7102()
 	cRZCriticalSectionHolder lock(gSndCS);
 	if (gSndBufs.find((uint32_t)this) != gSndBufs.end())
 	{
-		int step = FLD(int, 0x70);
-		int cur = FLD(int, 0x50) + step;
-		if ((step < 0 && cur <= FLD(int, 0x74)) || (step > 0 && cur >= FLD(int, 0x74)))
+		int step = f_0x70;
+		int cur = f_0x50 + step;
+		if ((step < 0 && cur <= f_0x74) || (step > 0 && cur >= f_0x74))
 		{
 			if (cur == 0)
 				((S8v *)this)->m();
-			FLD(bool, 0x4B) = false;
+			f_0x4b = false;
 			UpdateState();
-			cur = FLD(int, 0x74);
+			cur = f_0x74;
 		}
 		((S21i *)this)->m(cur);
 	}
@@ -117,15 +116,15 @@ void SVt::M7585()
 	}
 	if (!((S7v *)this)->m())
 	{
-		if (FLD(void *, 0x78))
-			((S3cb *)FLD(void *, 0x78))->m(this);
-		FLD(bool, 0x4C) = false;
+		if (f_0x78)
+			((S3cb *)f_0x78)->m(this);
+		f_0x4c = false;
 	}
 	else
 	{
-		uint32_t v = ((S5u *)&FLD(char, 0x14))->m();
-		FLD(bool, 0x4D) = 250 >= v;
-		FLD(bool, 0x4C) = true;
+		uint32_t v = ((S5u *)&f_0x14)->m();
+		f_0x4d = 250 >= v;
+		f_0x4c = true;
 	}
 	UpdateState();
 }
@@ -135,16 +134,16 @@ void SVtc::M7620(int)
 {
 	SVt *b = (SVt *)((char *)this - 0xC);
 	bool a = ((S7v *)b)->m();
-	if (!a && FLD(bool, 0xC0))
+	if (!a && f_0xc0)
 	{
-		FLD(bool, 0xC0) = false;
+		f_0xc0 = false;
 		((S2v *)b)->m();
 	}
-	if (FLD(bool, 0x3E))
+	if (f_0x3e)
 		b->M7177();
-	if (FLD(bool, 0x3F))
+	if (f_0x3f)
 		b->M7102();
-	if (FLD(bool, 0x40))
+	if (f_0x40)
 		b->M7585();
 }
 #pragma code_seg()

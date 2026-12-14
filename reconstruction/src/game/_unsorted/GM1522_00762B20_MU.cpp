@@ -1,6 +1,6 @@
 //@@block 00762B20
 struct S762B20_00762B20 {
-  char pad[0xf0];
+  char pad_0xad[0xf0];
   float lo, hi, cur;
   void FUN_00762770_00762B20();
   void F(float v);

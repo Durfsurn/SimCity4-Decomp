@@ -5,9 +5,9 @@ struct Rng65_0065ED80 { float lo, hi; };
 struct Ent65_0065ED80 { Rng65_0065ED80 r; float cur, mn, mx, def; unsigned flags; };
 typedef std::hash_map<int, Ent65_0065ED80> EntMap65_0065ED80;
 struct Mgr65_0065ED80 {
-    char p0[0x10]; int f10; char p14[0x14];
+    char pad_u1[0x10]; int f10; char pad_0x14[0x14];
     EntMap65_0065ED80 ents;
-    char pad[0x50 - 0x28 - sizeof(EntMap65_0065ED80)];
+    char pad_0xad[0x50 - 0x28 - sizeof(EntMap65_0065ED80)];
     std::vector<std::pair<int, float> > pending;
     char Next(int *id, float *val, char *changed);
 };

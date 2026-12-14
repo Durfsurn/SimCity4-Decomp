@@ -24,9 +24,9 @@ extern City_00562620* DAT_00b43cec_00562620;
 void FUN_00512cf0_00562620();
 struct Base { bool Do(Msg_00562620*); };
 struct VM_00562620 : Base {
-  char pad0[0x38];
+  char pad_0xad0[0x38];
   std::list<Occ_00562620*> occs;     // +0x38
-  char pad3c[0xa70 - 0x3c];
+  char pad_0x3c[0xa70 - 0x3c];
   Upd_00562620* upd;                 // +0xa70
   bool DoMessage(Msg_00562620* m);
 };

@@ -59,7 +59,7 @@ extern void* DAT_00a9293c_004D84B0;
 extern void* DAT_00a92924_004D84B0;
 void* __cdecl FUN_005e55e0_004D84B0(unsigned);
 struct Tool_004D84B0 {
-    char p0[0x2c];
+    char pad_u1[0x2c];
     int state;
     Ref_004D84B0* sel;
     int ox, oy;

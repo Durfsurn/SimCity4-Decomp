@@ -22,7 +22,7 @@ extern const sArgTab kArgTab[];   // 0x00AC4604
 
 struct sStageC
 {
-	char pad0[0x24];
+	char pad_0xad0[0x24];
 	uint32_t rgbMode;        // +0x24
 	uint32_t alphaMode;      // +0x28
 	uint32_t rgbSource[3];   // +0x2C

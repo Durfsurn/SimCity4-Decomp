@@ -8,7 +8,7 @@ struct G163_O_00695920_00695920 {
     virtual void Commit();
 };
 struct G163_S_00695920_00695920 {
-    char pad[0x70];
+    char pad_0xad[0x70];
     G163_O_00695920_00695920 *o;
     bool Claim(unsigned short amt);
 };

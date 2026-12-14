@@ -3,7 +3,7 @@ struct G151_L_006F7D00 { virtual void d0(); virtual void d1(); virtual void d2()
 struct G151_M_006F7D00 { G151_O_006F7D00 *Ctor_009134D6(); };
 void *__cdecl G151_New_009133DA(unsigned n);
 struct G151_B_006F7D00 {
-    char pad[0x14]; G151_L_006F7D00 *l;
+    char pad_0xad[0x14]; G151_L_006F7D00 *l;
     void Rec(unsigned a, unsigned b);
 };
 #pragma code_seg(".text$006F7D00")

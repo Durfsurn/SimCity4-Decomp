@@ -14,7 +14,7 @@ struct I9Props_00596630_00596630 {
     virtual void SetBool(int, bool); virtual void SetInt(int, int); virtual void SetFloat(int, float);
     virtual int FindBool(const char*); virtual int FindInt(const char*); virtual int FindFloat(const char*);
 };
-struct I9Obj_00596630_00596630 { char p0[0xa8]; I9Props_00596630_00596630* props; };
+struct I9Obj_00596630_00596630 { char pad_u1[0xa8]; I9Props_00596630_00596630* props; };
 struct cParseError986_00596630_00596630 { char d[0x1c]; };
 cParseError986_00596630_00596630* __cdecl I9MakeError_00596630_00596630(cParseError986_00596630_00596630*, const char*);
 __declspec(noreturn) void __stdcall I9Throw_00596630_00596630(void*, void*);

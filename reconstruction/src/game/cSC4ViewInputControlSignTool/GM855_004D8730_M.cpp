@@ -17,7 +17,7 @@ extern void *PTR_FUN_00a80810;
 void *__cdecl FUN_0090cf54(unsigned);
 void __cdecl FUN_0090cf63(void *);
 struct Sign8730 {
-    char pad0[0x2c]; int state; Tool8730 *tool; char pad34[8]; R8730 r3c; char pad4c[8]; S2_8730 s54;
+    char pad_0xad0[0x2c]; int state; Tool8730 *tool; char pad_0xad34[8]; R8730 r3c; char pad_0xad4c[8]; S2_8730 s54;
     char OnMouseUpL(int, int, int);
 };
 #pragma code_seg(".text$004D8730")

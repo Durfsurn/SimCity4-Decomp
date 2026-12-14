@@ -423,7 +423,7 @@ struct Str_78C9E0 { void *p; ~Str_78C9E0() { if (p) FUN_0090cf63(p); } };
 struct D_78C9E0 {
     int f4;
     Str_78C9E0 f8;
-    char pad[0xc];
+    char pad_0xad[0xc];
     RP_78C9E0 f18;
     RP_78C9E0 f1c;
     RP_78C9E0 f20;

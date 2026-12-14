@@ -15,7 +15,7 @@ struct Ptr6A_006AB040 {
     }
 };
 struct X6A_006AB040 : RC_006AB040 {
-    int p4; bool b8; char p9[0x54 - 9]; int id; char p58[4]; unsigned char flag; char p5d[3]; Ptr6A_006AB040 owner; char p64[4];
+    int p4; bool b8; char pad_0x9[0x54 - 9]; int id; char pad_0x58[4]; unsigned char flag; char pad_0x5d[3]; Ptr6A_006AB040 owner; char pad_0x64[4];
     X6A_006AB040();
 };
 #pragma code_seg(".text$006AB040")

@@ -13,9 +13,9 @@ struct G161N_00584B30 {
 struct G161Pool_00584B30 { void F005bb9e0(void *p); };
 void __cdecl G161Del_0090cf63(void *p);
 struct G161_00584B30 {
-	char pad0[0x10];
+	char pad_0xad0[0x10];
 	G161N_00584B30 *head;
-	char pad14[0x20];
+	char pad_0xad14[0x20];
 	G161Pool_00584B30 pool;
 	void F00584740(int a, int b, int c);
 	void DeleteParticle(G161D_00584B30 *key);

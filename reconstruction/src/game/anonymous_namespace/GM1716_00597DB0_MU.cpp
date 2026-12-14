@@ -8,7 +8,7 @@ bool __cdecl G_67a7d0_00597DB0_00597DB0(std::vector<unsigned long> *, Args_00597
 struct Pt_00597DB0_00597DB0 { int a, b; };
 Pt_00597DB0_00597DB0 *__cdecl G_5965b0_00597DB0_00597DB0(void *, Args_00597DB0_00597DB0 *, std::vector<unsigned long> *);
 extern char DAT_00aa0084[], DAT_00aa007c[], DAT_00aa0074[], DAT_00aa006c[], DAT_00aa0060[], DAT_00aa0054[], DAT_00a9628c[], DAT_00a80a20[], DAT_00aa0048_00597DB0[];
-struct Eff_00597DB0_00597DB0 { char p0[0xf0]; unsigned flags; char p1[0x104 - 0xf4]; float f104; int f108; char p2[0x110 - 0x10c]; int f110, f114, f118, f11c; };
+struct Eff_00597DB0_00597DB0 { char pad_u1[0xf0]; unsigned flags; char pad_0xf4[0x104 - 0xf4]; float f104; int f108; char pad_0x10c[0x110 - 0x10c]; int f110, f114, f118, f11c; };
 #pragma code_seg(".text$00597DB0")
 void __cdecl F_00597DB0_00597DB0(Args_00597DB0_00597DB0 *a, Eff_00597DB0_00597DB0 *e)
 {

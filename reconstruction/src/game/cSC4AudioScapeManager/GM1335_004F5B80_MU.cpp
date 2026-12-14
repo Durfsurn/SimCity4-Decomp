@@ -5,9 +5,9 @@ extern G_4F5B80_004F5B80 *DAT_00b21aec_004F5B80;
 struct N_4F5B80_004F5B80 { N_4F5B80_004F5B80 *next; N_4F5B80_004F5B80 *prev; char *val; };
 void __cdecl FUN_0090cf63_004F5B80(void *p);
 struct S_4F5B80_004F5B80 {
-    char pad[0x28];
+    char pad_0xad[0x28];
     N_4F5B80_004F5B80 *head;
-    char pad2[0x34 - 0x2c];
+    char pad_0x2c[0x34 - 0x2c];
     int count;
     bool Clear();
 };

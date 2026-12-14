@@ -64,7 +64,7 @@ class cHtmlCell2
 {
 public:
 	virtual void v0();
-	char pad[0x39 - 4];
+	char pad_0x4[0x39 - 4];
 	bool nowrap;
 	void SetNowrap(const cRZString &s);   // 0x008FFF0A
 };

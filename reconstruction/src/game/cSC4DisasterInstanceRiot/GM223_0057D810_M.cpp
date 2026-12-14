@@ -12,8 +12,8 @@ struct G223_Obj_0057D810 { virtual void v0(); virtual void v1(); virtual void v2
     virtual int M14(); };
 struct G223_N_0057D810 { G223_N_0057D810 *next; int f4; G223_Obj_0057D810 *o; int fc, f10, f14, f18; };
 struct G223_R_0057D810 {
-    char pad[0x10];
-    G223_N_0057D810 *head; char pad2[8];
+    char pad_0xad[0x10];
+    G223_N_0057D810 *head; char pad_0xad2[8];
     int f1c; int pad3; char f24[0x18]; int f3c;
     bool Write(G223_Strm_0057D810 *s);
 };

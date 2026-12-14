@@ -75,8 +75,8 @@ struct cISC4DisasterInstanceFire__internal__VT_00579600 {        // interface of
     virtual int GetFireCount___00579600();   // +0x40
 };
 // ---- end generated types ----
-struct G167Msg_579600_00579600 { virtual void x0();virtual void x1();virtual void x2();virtual void x3_00579600(); virtual unsigned Id(); };
-struct G167Pri_579600_00579600 { virtual void y0_00579600();virtual void y1();virtual void y2();virtual void y3_00579600(); virtual void V4(); };
+struct G167Msg_579600_00579600 { virtual void vfn_0x0();virtual void vfn_0x4();virtual void vfn_0x8();virtual void vfn_0xc(); virtual unsigned Id(); };
+struct G167Pri_579600_00579600 { virtual void vfn_0x0();virtual void vfn_0x4();virtual void vfn_0x8();virtual void vfn_0xc(); virtual void vfn_0x10(); };
 struct G167Eff_579600_00579600 { virtual void z0();virtual void z1_00579600();virtual void z2_00579600();virtual void z3_00579600();virtual void z4_00579600();virtual void z5_00579600();virtual void z6_00579600();virtual void z7_00579600();virtual void z8_00579600();virtual void z9_00579600();virtual void z10_00579600();virtual void z11_00579600();virtual void z12_00579600();virtual void z13_00579600();virtual void z14_00579600();virtual void z15_00579600();virtual void z16_00579600();virtual void z17_00579600();virtual void z18_00579600();virtual void z19_00579600();virtual void z20_00579600();virtual void z21_00579600(); virtual int Mode(); };
 extern G167Eff_579600_00579600 *DAT_00b43dc4_00579600;
 struct G167Ch_579600_00579600 { void A(bool f); void B(); };
@@ -95,7 +95,7 @@ char G167X_579600_00579600::F(G167Msg_579600_00579600 *m)
     {
         case 0x86ad10ee:
         case 0x66956813:
-        ((G167Pri_579600_00579600 *)((char *)this - 8))->V4();
+        ((G167Pri_579600_00579600 *)((char *)this - 8))->vfn_0x10();
         return true;
         case 0x06cdb65b:
         {

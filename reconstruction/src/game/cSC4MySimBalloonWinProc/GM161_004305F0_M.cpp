@@ -103,13 +103,13 @@ struct G161Y_004305F0 {
 };
 struct G161Z_004305F0 { void F0089058f(); void F008905f0(); };
 struct G161_004305F0 {
-	char pad0[0x10];
+	char pad_0xad0[0x10];
 	int state; int pad14;
 	G161Y_004305F0 *y;
 	G161X_004305F0 *x;
-	char pad20[0x10];
+	char pad_0xad20[0x10];
 	G161Z_004305F0 z;
-	char pad31[0x23];
+	char pad_0xad31[0x23];
 	char enabled;
 	bool check_enabled();
 };

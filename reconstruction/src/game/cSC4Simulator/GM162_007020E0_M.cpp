@@ -27,7 +27,7 @@ struct G162M_007020E0 {
 struct G162S_007020E0 { virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3();
   virtual void Post(G162M_007020E0 *m, int a); };
 struct G162X_007020E0 {
-  char pad[0xf8]; G162S_007020E0 *srv;
+  char pad_0xad[0xf8]; G162S_007020E0 *srv;
   void F(int a, int b, int c, int d);
 };
 #pragma code_seg(".text$007020E0")

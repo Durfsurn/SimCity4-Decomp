@@ -9,9 +9,9 @@ struct G165_S_006B3960 {
 };
 void G165_Put_006B3960(G165_S_006B3960 *s, int v);
 struct G165_W_006B3960 {
-    char pad[0xfc];
+    char pad_0xad[0xfc];
     int f0, f1, f2;
-    char pad2[4];
+    char pad_0xad2[4];
     int f3, f4, f5, f6;
     unsigned char Write(G165_S_006B3960 *s);
 };

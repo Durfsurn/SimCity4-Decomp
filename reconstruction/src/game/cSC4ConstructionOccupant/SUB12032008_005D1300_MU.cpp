@@ -122,9 +122,9 @@ struct TexVecVec_005D1300 {
   void resize(unsigned n, const TexVecPod_005D1300& x);
 };
 struct CO_005D1300 : B0_005D1300, B4_005D1300, Occ8_005D1300 {
-  char pad[0xf8 - 0xc];
+  char pad_0xc[0xf8 - 0xc];
   RenderState_005D1300 rs;
-  char pad2[0x118 - 0xf9];
+  char pad_0xf9[0x118 - 0xf9];
   TexVecVec_005D1300 tex;
   bool Init();
   void StaticInit_005D1300();

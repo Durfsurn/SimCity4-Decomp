@@ -189,8 +189,8 @@ struct G3W_007E9900 {
   V4 V4 V1 V1 virtual G3Par_007E9900* Parent_007E9900(); V16 V16 V4 V4 V4 virtual void Move_007E9900(int a, int b, int c, int d);
   V4 V4 virtual void SetId_007E9900(unsigned id); V4 V4 V1 virtual void SetName_007E9900(const G3Str_007E9900& s);
   V4 V4 V1 V1 virtual void SetCursor(int c);
-  char p4[0xd8 - 4]; char md8; char pd9[0xf4 - 0xd9]; G3Tmr_007E9900 tf4; char pf5[0x114 - 0xf5]; int m114; char p118; char m119;
-  char p11a[2]; G3Auto_007E9900 a11c; char p11d[0x150 - 0x11d]; char m150; char p151[0x3d8 - 0x151]; G3Help_007E9900 h3d8;
+  char pad_0x4[0xd8 - 4]; char md8; char pad_0xd9[0xf4 - 0xd9]; G3Tmr_007E9900 tf4; char pad_0xf5[0x114 - 0xf5]; int m114; char p118; char m119;
+  char pad_0x11a[2]; G3Auto_007E9900 a11c; char pad_0x11d[0x150 - 0x11d]; char m150; char pad_0x151[0x3d8 - 0x151]; G3Help_007E9900 h3d8;
   char InitFlag_007E9900(); char BaseInit_007E9900(); G3Cur_007E9900* Cursors_007E9900();
   char Init();
 };

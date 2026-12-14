@@ -459,13 +459,13 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 struct N14Rand { double RandomDoubleUniform(); };
 extern N14Rand g_rand_00b21d78;
 extern int DAT_00b22960_i;
-struct KHParams { char pad[0x4c]; float limit; };
+struct KHParams { char pad_0xad[0x4c]; float limit; };
 struct KHTmpl { KHParams *GetParams(); };
-struct KHObj { char pad[0xc]; KHTmpl *tmpl; char pad2[0x54]; KHParams *params; };
+struct KHObj { char pad_0xad[0xc]; KHTmpl *tmpl; char pad_0xad2[0x54]; KHParams *params; };
 struct Aems_3dc0 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual void a5(); virtual void a6(); virtual void a7(); virtual void a8(); virtual void Play(int); };
 Aems_3dc0 *__cdecl Aems_602640();
 
-struct TCar { char pad[0x58]; float x, y, z; };
+struct TCar { char pad_0xad[0x58]; float x, y, z; };
 __forceinline float TDot(const TCar &a, const TCar &b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
 struct TMsg { float a, b, c; TMsg() : a(0.0f), b(0.0f), c(0.0f) {} };
 

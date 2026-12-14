@@ -27,7 +27,7 @@ struct G152_B_005E90E0 {
     virtual void a6(); virtual void a7(); virtual void a8(); virtual void a9(); virtual void a10(); virtual void a11();
     virtual void a12(); virtual void a13(); virtual void a14(); virtual void M3C(unsigned id, int x);
     virtual int M40();
-    char pad[0x2e - 4]; unsigned char f2e;
+    char pad_0x4[0x2e - 4]; unsigned char f2e;
     void Set(int v, char quiet);
 };
 #pragma code_seg(".text$005E90E0")

@@ -147,7 +147,7 @@ struct G200_0052F210 {
     virtual void u144();
     virtual void u145();
     virtual bool V248();
-    char pad[0x2c8 - 4]; char f2c8; char pad1[3]; int f2cc;
+    char pad_0x4[0x2c8 - 4]; char f2c8; char pad_0xad1[3]; int f2cc;
     void Base_00505820();
     void Reached();
 };

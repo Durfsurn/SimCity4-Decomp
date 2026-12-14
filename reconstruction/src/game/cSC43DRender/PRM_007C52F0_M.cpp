@@ -1,6 +1,6 @@
 struct G210N_007C52F0 { G210N_007C52F0* next; G210N_007C52F0* prev; int val; };
 struct G210_007C52F0 {
-	char pad[0x188];
+	char pad_0xad[0x188];
 	G210N_007C52F0* l188;
 	G210N_007C52F0* l18c;
 	char m190[4];

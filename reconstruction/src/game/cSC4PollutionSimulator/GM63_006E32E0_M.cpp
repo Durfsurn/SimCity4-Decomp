@@ -1,5 +1,5 @@
 struct G63O_006E32E0 {
-	char pad[0x22c]; int v;
+	char pad_0xad[0x22c]; int v;
 	void F(int d);
 };
 #pragma code_seg(".text$006E32E0")

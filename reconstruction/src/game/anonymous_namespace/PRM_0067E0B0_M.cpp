@@ -1,7 +1,7 @@
 void *__cdecl G218_memchr_009F0B40(const void *, int, unsigned);
 struct G218Str_0067E0B0 { void Assign_0044D3A0(const char *a, const char *b); };
 struct G218Out_0067E0B0 {
-    char pad[4];
+    char pad_0xad[4];
     G218Str_0067E0B0 s;
     long Fin_0090E8A6();
 };

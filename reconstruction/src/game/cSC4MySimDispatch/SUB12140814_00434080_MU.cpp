@@ -27,20 +27,20 @@ struct Track434_00434080 {
 };
 struct List434_00434080 { void clear(); };
 struct Disp434_00434080 {
-    char p0[8];
+    char pad_u1[8];
     char m8[0x34 - 8];
     int m34;
-    char p38[0x40 - 0x38];
+    char pad_0x38[0x40 - 0x38];
     int m40, m44, m48;
-    char p4c[0x50 - 0x4c];
+    char pad_0x4c[0x50 - 0x4c];
     int m50;
-    char p54[0x5c - 0x54];
+    char pad_0x54[0x5c - 0x54];
     Track434_00434080 m5c;
     Track434_00434080 m84;
     Track434_00434080 mac;
-    char pd4[0x118 - 0xd4];
+    char pad_0xd4[0x118 - 0xd4];
     IUnk434_00434080 *m118;
-    char p11c[0x160 - 0x11c];
+    char pad_0x11c[0x160 - 0x11c];
     List434_00434080 m160;
 
     bool Untrack_00434080();

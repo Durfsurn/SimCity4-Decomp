@@ -59,7 +59,7 @@ struct StrNVF83
 {
 	void *vt;
 	char *start;
-	char pad[0xC];
+	char pad_0xad[0xC];
 	StrNVF83(const char *s);   // 0x00408480
 	StrNVF83 &operator=(const StrNVF83 &o);   // 0x00424380
 	~StrNVF83() { if (start) RZSTLFree(start); }
@@ -112,9 +112,9 @@ struct sEnt2F83
 struct cRegF83 : FillF83<8>
 {
 	virtual void Hook(unsigned id, unsigned z) = 0;   // 8
-	char pad[0x24 - 4];
+	char pad_0x4[0x24 - 4];
 	TreeEF83 t24;
-	char pad30[0x48 - 0x30];
+	char pad_0x30[0x48 - 0x30];
 	bool flag48;
 	bool Notify(sEntF83 *a, bool flag, void *c);   // 0x00929E54
 	bool SetLocalName(unsigned id, const char *name);   // 0x0092AD10

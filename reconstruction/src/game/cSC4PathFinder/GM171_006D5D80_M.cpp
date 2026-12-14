@@ -7,7 +7,7 @@ struct G171_Q_006D5D80 {
   unsigned Used(unsigned a, unsigned b);
 };
 struct G171_C_006D5D80 {
-  char pad0[0xc]; G171_Q_006D5D80 *q; char pad1[0x68 - 0x10]; unsigned lim; unsigned cur; char pad2[0x8c - 0x70]; unsigned id;
+  char pad_0xad0[0xc]; G171_Q_006D5D80 *q; char pad_0x10[0x68 - 0x10]; unsigned lim; unsigned cur; char pad_0x70[0x8c - 0x70]; unsigned id;
   bool Chk(unsigned a, unsigned char b);
 };
 #pragma code_seg(".text$006D5D80")

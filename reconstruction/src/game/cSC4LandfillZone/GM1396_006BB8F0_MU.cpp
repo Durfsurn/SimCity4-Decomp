@@ -32,7 +32,7 @@ struct UVec859_006BB8F0 {
 struct Mgr859_006BB8F0 { V16 V16 V4 V4 V1 virtual void GetA(ZoneMap859_006BB8F0*, UVec859_006BB8F0*); virtual void GetB(unsigned, UVec859_006BB8F0*); };
 extern Mgr859_006BB8F0* g859_b43da8_006BB8F0;
 extern unsigned g859_ab15e0_006BB8F0[12];
-struct Zone859_006BB8F0 { char p[0xc]; ZoneMap859_006BB8F0* zm; bool Fn(); };
+struct Zone859_006BB8F0 { char pad_u1[0xc]; ZoneMap859_006BB8F0* zm; bool Fn(); };
 #pragma code_seg(".text$006BB8F0")
 bool Zone859_006BB8F0::Fn()
 {

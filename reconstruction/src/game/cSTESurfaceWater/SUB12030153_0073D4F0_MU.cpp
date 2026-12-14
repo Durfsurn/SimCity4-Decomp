@@ -1,15 +1,15 @@
-struct Cell_d4f0_0073D4F0 { float h; char p[0x20]; };
+struct Cell_d4f0_0073D4F0 { float h; char pad_u1[0x20]; };
 struct Ter_d4f0_0073D4F0 {
-    virtual void v00_0073D4F0(); virtual void v04_0073D4F0(); virtual void v08_0073D4F0(); virtual void v0c_0073D4F0();
+    virtual void vfn_0x0(); virtual void v04_0073D4F0(); virtual void v08_0073D4F0(); virtual void v0c_0073D4F0();
     virtual void v10_0073D4F0(); virtual void v14_0073D4F0(); virtual void v18_0073D4F0(); virtual void v1c_0073D4F0();
     virtual void v20_0073D4F0();
     virtual int Idx(int x, int z);
     virtual void Coords(int i, int* a, int* b);
-    char p0[0x6c - 4]; Cell_d4f0_0073D4F0* cells; char p1[0x7c - 0x70]; float base; char p2[0x84 - 0x80]; int nb[8];
+    char pad_0x4[0x6c - 4]; Cell_d4f0_0073D4F0* cells; char pad_0x70[0x7c - 0x70]; float base; char pad_0x80[0x84 - 0x80]; int nb[8];
     unsigned char GetNeighbors(int a, int b);
 };
 struct W_d4f0_0073D4F0 {
-    char p0[0x14]; Ter_d4f0_0073D4F0* ter; Cell_d4f0_0073D4F0* water;
+    char pad_u2[0x14]; Ter_d4f0_0073D4F0* ter; Cell_d4f0_0073D4F0* water;
     float F(int x, int z);
 };
 #define UPD_0073D4F0(n) { int i_ = (n); w = water[i_].h; s = w + ter->cells[i_].h; if (w > 0.0f && best < s) best = s; }

@@ -8,13 +8,13 @@
 
 struct TNode_008944B2
 {
-	char pad0[8];
+	char pad_0xad0[8];
 	TNode_008944B2 *first8;
-	char pad1[0x28 - 0xc];
+	char pad_0xc[0x28 - 0xc];
 	cRZString name;     // +0x28
 	uint32_t val3c;
 };
-struct THdr_008944B2 { char pad[8]; TNode_008944B2 *first; };
+struct THdr_008944B2 { char pad_0xad[8]; TNode_008944B2 *first; };
 void *__cdecl MapNext(void *node);     // 0x0040D4C0
 
 struct M28_008944B2 { void *header; uint32_t size; uint32_t x; void *Find(const cRZString &k); };   // 0x00662840
@@ -24,9 +24,9 @@ class cLangFind_008944B2
 {
 public:
 	bool FindName(const cIGZString &name, uint32_t unused, uint32_t flags);    // 0x008944B2
-	char pad[0x28];
+	char pad_0xad[0x28];
 	M28_008944B2 m28;
-	char pad2[0x40 - 0x34];
+	char pad_0x34[0x40 - 0x34];
 	M40_008944B2 m40;
 };
 

@@ -11,7 +11,7 @@ struct G143I_006E3F50 {
 struct G143N_006E3F50 { G143N_006E3F50 *next; G143N_006E3F50 *prev; G143I_006E3F50 *item; };
 bool __cdecl G143Q_005FD480(G143S_006E3F50 *s, unsigned id, unsigned *out);
 struct G143_006E3F50 {
-    char pad[0x70]; G143N_006E3F50 *head;
+    char pad_0xad[0x70]; G143N_006E3F50 *head;
     void F();
 };
 #pragma code_seg(".text$006E3F50")

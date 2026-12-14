@@ -138,7 +138,7 @@ struct M_Occ { V4 V4 virtual void GetPos(M_V3*); };
 struct M_Lot;
 struct M_Mgr { V16 V16 V4 V1 V1 V1 virtual void GetObjPos(M_Lot*, M_Cfg*, M_Item*, M_V3*, int*); };
 extern M_Mgr* DAT_00b43d20;
-struct M_Lot { char pad[0x34]; M_Cfg* cfg; M_Item* GetLotConfigurationObject(M_Occ* o); };
+struct M_Lot { char pad_0xad[0x34]; M_Cfg* cfg; M_Item* GetLotConfigurationObject(M_Occ* o); };
 #pragma code_seg(".text$006BFEA0")
 M_Item* M_Lot::GetLotConfigurationObject(M_Occ* o)
 {

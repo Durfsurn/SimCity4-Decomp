@@ -2,7 +2,7 @@
 void __cdecl Free15(void* p);
 struct STN15 { int col; STN15* parent; STN15* left; STN15* right; };
 struct ST15 { STN15* hdr; unsigned cnt; void erase(STN15* x); };
-struct N15 { int col; N15* parent; N15* left; N15* right; int key; char p[8]; void* svt; char* sb; char* se; char* sc; int sz; char p2[0x10]; ST15 tr; };
+struct N15 { int col; N15* parent; N15* left; N15* right; int key; char p[8]; void* svt; char* sb; char* se; char* sc; int sz; char pad_u1[0x10]; ST15 tr; };
 struct T15 { void erase(N15* x); };
 #pragma code_seg(".text$00693D30")
 void T15::erase(N15* x)

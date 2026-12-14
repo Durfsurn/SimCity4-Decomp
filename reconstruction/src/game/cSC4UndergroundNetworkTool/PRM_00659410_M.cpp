@@ -1,6 +1,6 @@
 struct G136E_00659410 { int a, b, c; };
 struct G136C_00659410 {
-    char pad[0x98];
+    char pad_0xad[0x98];
     G136E_00659410* b0;
     G136E_00659410* e0;
     void* GetCellInfo_00633220(int);

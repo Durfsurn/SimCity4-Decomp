@@ -2,7 +2,7 @@ struct G214_O_00700FE0 { virtual void a0(); virtual void a1(); virtual void a2()
 struct G214_P_00700FE0 { virtual void b0(); virtual void b1(); virtual void b2(); virtual void b3(); virtual void b4(); virtual void b5(); virtual void b6(); virtual void b7(); virtual void b8(); virtual void b9(); virtual void b10(); virtual void b11(); virtual void b12(); virtual void b13(); virtual void b14(); virtual void b15(); virtual void b16(); virtual void b17(); virtual void b18(); virtual void b19();  virtual G214_O_00700FE0 *M20(int v); };
 struct G214_B_00700FE0 { bool Sub_006E9770(int a, unsigned *p1, unsigned *p2); };
 struct G214_C_00700FE0 {
-    char pad0[4]; G214_B_00700FE0 b; char pad[0x34 - 5]; G214_P_00700FE0 *f34;
+    char pad_0xad0[4]; G214_B_00700FE0 b; char pad_0x5[0x34 - 5]; G214_P_00700FE0 *f34;
     bool F(int a, unsigned *p1, unsigned *p2);
 };
 #pragma code_seg(".text$00700FE0")

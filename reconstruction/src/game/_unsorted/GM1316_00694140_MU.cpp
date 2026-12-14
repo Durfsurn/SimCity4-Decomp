@@ -15,20 +15,20 @@ struct __declspec(novtable) I0_1316_00694140_00694140 { virtual void a0_00694140
 struct __declspec(novtable) I1_1316_00694140_00694140 { virtual void b0_00694140() = 0; };
 struct __declspec(novtable) I2_1316_00694140_00694140 { virtual void c0_00694140() = 0; };
 struct D1316_00694140_00694140 : I0_1316_00694140_00694140, I1_1316_00694140_00694140, I2_1316_00694140_00694140 {
-    char pad0[0x54 - 0xc];
+    char pad_0xc[0x54 - 0xc];
     TA1316_00694140_00694140 t54;
     TB1316_00694140_00694140 t60;
-    char pad1[0x780 - 0x6c];
+    char pad_0x6c[0x780 - 0x6c];
     L1316_00694140_00694140 l780;
-    char pad2[0x790 - 0x788];
+    char pad_0x788[0x790 - 0x788];
     P1316_00694140_00694140 p790;
-    char pad3[0x7f8 - 0x794];
+    char pad_0x794[0x7f8 - 0x794];
     P1316_00694140_00694140 p7f8;
-    char pad4[0x804 - 0x7fc];
+    char pad_0x7fc[0x804 - 0x7fc];
     P1316_00694140_00694140 p804;
-    char pad5[0x814 - 0x808];
+    char pad_0x808[0x814 - 0x808];
     P1316_00694140_00694140 p814;
-    char pad6[0x820 - 0x818];
+    char pad_0x818[0x820 - 0x818];
     P1316_00694140_00694140 p820;
     virtual void a0_00694140(); virtual void b0_00694140(); virtual void c0_00694140();
     virtual ~D1316_00694140_00694140();

@@ -1,10 +1,10 @@
 struct G130S_00509070 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void V5(int x); virtual void V6(int x); };
 G130S_00509070 *G130Svc_00602640();
 struct G130A_00509070 {
-    char pad0[0x7c];
+    char pad_0xad0[0x7c];
     int A[13];
     int A2[13];
-    char pad1[0x128 - 0xe4 - 0];
+    char pad_0xad1[0x128 - 0xe4 - 0];
     int B[13];
     int C[13];
     float E[13];

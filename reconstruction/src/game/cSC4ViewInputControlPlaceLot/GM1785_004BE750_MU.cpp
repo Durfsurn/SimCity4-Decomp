@@ -8,7 +8,7 @@ extern Terrain_004BE750* g_b43cf4_004BE750;
 struct LotCfg_004BE750 { V4 V1 V1 V1 virtual void GetSize(int* w, int* d); };
 struct LotMgr_004BE750 { V4 V4 virtual LotCfg_004BE750* Find(int id); };
 struct PlaceLot_004BE750 {
-    char p0[0x30]; int lotId; char p34[0x4c - 0x34]; LotMgr_004BE750* mgr;
+    char pad_u1[0x30]; int lotId; char pad_0x34[0x4c - 0x34]; LotMgr_004BE750* mgr;
     bool GetLotCenterAndCellCoverage(int rot, float x, float z, float* ox, float* oz, int* rect);
 };
 #pragma code_seg(".text$004BE750")

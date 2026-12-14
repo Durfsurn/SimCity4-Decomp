@@ -128,8 +128,8 @@ struct Par_00510910 { char p[0x28]; E* e; };
 struct Auto_00510910 {
     V16 V4 V4 V4 V1 V1 virtual void SetFlag(int,int);
     bool Add(Par_00510910* p);
-    char p4[0x40 - 4]; R3_00510910 pos40; char p4c[0x58 - 0x4c]; R3_00510910 dir58;
-    char p64[0x94 - 0x64]; float f94; char p98[0x110 - 0x98]; G_00510910** g110; G_00510910** g114;
+    char pad_0x4[0x40 - 4]; R3_00510910 pos40; char pad_0x4c[0x58 - 0x4c]; R3_00510910 dir58;
+    char pad_0x64[0x94 - 0x64]; float f94; char pad_0x98[0x110 - 0x98]; G_00510910** g110; G_00510910** g114;
 };
 #pragma code_seg(".text$00510910")
 bool Auto_00510910::Add(Par_00510910* p)

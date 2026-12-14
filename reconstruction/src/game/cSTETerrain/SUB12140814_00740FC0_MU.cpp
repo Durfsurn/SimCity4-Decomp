@@ -7,7 +7,7 @@ public:
 	void GetHeightRange(const cRect_00740FC0 &r, float &minH, float &maxH);
 	char pad[0x38];
 	int mWidth;
-	char pad2[0x30];
+	char pad_0xad2[0x30];
 	cSC4Vertex_00740FC0 *mVerts;
 };
 #pragma code_seg(".text$00740FC0")

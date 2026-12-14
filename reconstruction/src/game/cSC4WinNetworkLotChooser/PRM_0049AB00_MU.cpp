@@ -15,8 +15,8 @@ extern IG_0049AB00 *DAT_00b43ca8_0049AB00;
 void *__cdecl FUN_005e55e0_0049AB00(unsigned);
 struct Chooser_0049AB00 {
     V16 V16 V4 virtual void S36(unsigned, unsigned, IW_0049AB00 **);
-    char p4[0x128 - 4];
-    IQ_0049AB00 *p128; IW_0049AB00 *p12c; char p130[4]; LSet_0049AB00 s134;
+    char pad_0x4[0x128 - 4];
+    IQ_0049AB00 *p128; IW_0049AB00 *p12c; char pad_0x130[4]; LSet_0049AB00 s134;
     short SetupLotConfigurationList_0049AB00();
     void PostInit();
 };

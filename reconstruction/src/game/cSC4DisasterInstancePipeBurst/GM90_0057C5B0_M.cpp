@@ -1,10 +1,10 @@
 struct G90E_0057C5B0 { virtual void v0(); virtual void v1(); virtual void Release(); virtual void v3(); virtual void Stop(int v); };
-struct G90P_0057C5B0 { char pad[0xc]; int a, b; int c; int d; G90E_0057C5B0 *eff; };
+struct G90P_0057C5B0 { char pad_0xad[0xc]; int a, b; int c; int d; G90E_0057C5B0 *eff; };
 struct G90G_0057C5B0 { int Rnd(int a, int b); };
 extern int DAT_00b0a1d8;
 extern int DAT_00b0a1dc;
 extern char DAT_00b22b60[];
-struct G90M_0057C5B0 { char pad[0x24]; int mode;
+struct G90M_0057C5B0 { char pad_0xad[0x24]; int mode;
   void Make(const char *n, G90P_0057C5B0 *p, int m, G90E_0057C5B0 **out);
   void Post(unsigned id, int a, int b, int c);
   void Create(G90P_0057C5B0 *p); };

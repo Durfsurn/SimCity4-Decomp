@@ -11,7 +11,7 @@ struct G108T_006814C0 {
     }
 };
 struct G108C_006814C0 {
-    char pad[0x38];
+    char pad_0xad[0x38];
     G108T_006814C0 t;
     bool Shutdown();
 };

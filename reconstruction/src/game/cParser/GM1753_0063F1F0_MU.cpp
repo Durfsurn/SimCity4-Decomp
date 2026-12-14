@@ -16,12 +16,12 @@ int __cdecl FUN_00a04487_0063F1F0(const char*, const char*);
 extern const char* PTR_DAT_00aa845c_0063F1F0[13];
 struct cParser_0063F1F0 {
   virtual void Error(const cRZString& s);
-  char p0[0xc];
+  char pad_u1[0xc];
   uint m10;
   SRaw_0063F1F0 tok;
-  char p1[8];
+  char pad_u2[8];
   char m28;
-  char p2[3];
+  char pad_u3[3];
   char m2c[4];
   int ent[4];
   char b40, b41, b42;

@@ -15,7 +15,7 @@ struct S388e {
     D4(c) D1(d) virtual void W15(void *p); virtual void d16(); virtual void d17(); virtual bool V18();
 };
 struct T388e {
-    char pad[0x60]; char f60[0x14]; int f74; int f78; int f7c; unsigned char f80; unsigned char f81;
+    char pad_0xad[0x60]; char f60[0x14]; int f74; int f78; int f7c; unsigned char f80; unsigned char f81;
     bool Sub_005ece90(S388e *s);
     bool F(S388e *s);
 };

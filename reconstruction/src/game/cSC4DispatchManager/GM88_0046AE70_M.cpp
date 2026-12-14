@@ -1,6 +1,6 @@
 struct G88N_0046AE70 { G88N_0046AE70 *next; int pad[2]; int v; int pad2[8]; void *key; };
 struct G88L_0046AE70 { G88N_0046AE70 *head; };
-struct G88K_0046AE70 { virtual void k0(); virtual void k1(); virtual void k2(); virtual void k3(); virtual void k4(); virtual void k5(); virtual void k6(); virtual void k7(); virtual void k8(); virtual void k9();
+struct G88K_0046AE70 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24();
   virtual int Id(G88K_0046AE70 *self); };
 struct G88X_0046AE70 {
   virtual void x0(); virtual void x1(); virtual void x2(); virtual void x3(); virtual void x4(); virtual void x5(); virtual void x6();

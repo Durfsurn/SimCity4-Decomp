@@ -15,7 +15,7 @@ template <class T> struct AutoRef_4E5110_004E5110 {
     void **AsPPVoid() { if (p) { T *t = p; p = 0; t->Release(); } return (void **)&p; }
     T *operator->() const { return p; }
 };
-struct Flags_4E5110_004E5110 { char p0[4]; bool ready; };
+struct Flags_4E5110_004E5110 { char pad_u1[4]; bool ready; };
 struct App_4E5110_004E5110 {
     virtual void v00_004E5110(); virtual void v01_004E5110(); virtual void v02_004E5110(); virtual void v03_004E5110(); virtual void v04_004E5110(); virtual void v05_004E5110(); virtual void v06_004E5110(); virtual void v07_004E5110();
     virtual void v08_004E5110(); virtual void v09_004E5110(); virtual void v0a_004E5110(); virtual void v0b_004E5110(); virtual void v0c_004E5110(); virtual void v0d_004E5110(); virtual void v0e_004E5110(); virtual void v0f_004E5110();
@@ -25,20 +25,20 @@ struct App_4E5110_004E5110 {
     virtual Flags_4E5110_004E5110 *GetFlags(); // 0x98
 };
 extern App_4E5110_004E5110 *gApp_4E5110_004E5110;
-struct ObList_4E5110_004E5110 { Ob_4E5110_004E5110 **items; char pad[8]; int count; };
+struct ObList_4E5110_004E5110 { Ob_4E5110_004E5110 **items; char pad_0xad[8]; int count; };
 struct AL_4E5110_004E5110 {
-    char p0[0x12c];
+    char pad_u2[0x12c];
     bool mResult;
     bool mDone;
-    char p12e[0x144 - 0x12e];
+    char pad_0x12e[0x144 - 0x12e];
     std::vector<bool> mA;
     std::vector<bool> mB;
     std::vector<bool> mC;
-    char p180[0x214 - 0x180];
+    char pad_0x180[0x214 - 0x180];
     ObList_4E5110_004E5110 mLA;
-    char p224[0x230 - 0x224];
+    char pad_0x224[0x230 - 0x224];
     ObList_4E5110_004E5110 mLB;
-    char p240[0x24c - 0x240];
+    char pad_0x240[0x24c - 0x240];
     ObList_4E5110_004E5110 mLC;
     bool Check();
 };

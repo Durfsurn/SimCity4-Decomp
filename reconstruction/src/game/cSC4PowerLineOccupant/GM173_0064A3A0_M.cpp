@@ -22,7 +22,7 @@ struct G173_S_0064A3A0 {
 void __cdecl FUN_005d9fa0(G173_S_0064A3A0 *s, void *out);
 void __cdecl FUN_005d9730(G173_S_0064A3A0 *s, unsigned iid, void *out, int z);
 struct G173_0064A3A0 {
-    char pad[0x30];
+    char pad_0xad[0x30];
     int f30, f34, f38, f3c, f40, f44, f48, f4c;
     bool Fn005e8d60(G173_S_0064A3A0 *s);
     bool Read(G173_S_0064A3A0 *s);

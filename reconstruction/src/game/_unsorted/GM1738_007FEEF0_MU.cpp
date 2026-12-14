@@ -7,11 +7,11 @@ struct Tex7F_007FEEF0 { void Release(); };
 extern "C" void __cdecl FUN_005e5620_007FEEF0(void* p);
 struct VB7F_007FEEF0 { virtual void vb0_007FEEF0(); };
 struct A7F_007FEEF0 : virtual VB7F_007FEEF0 { virtual void a0_007FEEF0(); };
-struct B87F_007FEEF0 { virtual void b0_007FEEF0(); ~B87F_007FEEF0(); char pad[0x94 - 0xc]; };
+struct B87F_007FEEF0 { virtual void b0_007FEEF0(); ~B87F_007FEEF0(); char pad_0xc[0x94 - 0xc]; };
 struct D7F_007FEEF0 : A7F_007FEEF0, B87F_007FEEF0 {
     void* p94;
-    char pad2[0xc4 - 0x98]; Tex7F_007FEEF0* tex; Node7F_007FEEF0* nodes[5];
-    char pad3[0x16c - 0xdc];
+    char pad_0x98[0xc4 - 0x98]; Tex7F_007FEEF0* tex; Node7F_007FEEF0* nodes[5];
+    char pad_0xdc[0x16c - 0xdc];
     D7F_007FEEF0(); ~D7F_007FEEF0();
     void vb0_007FEEF0(); void a0_007FEEF0(); void b0_007FEEF0();
 };

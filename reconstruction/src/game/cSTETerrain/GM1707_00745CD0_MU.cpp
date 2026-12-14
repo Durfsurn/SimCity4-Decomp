@@ -1,10 +1,10 @@
 // 00745CD0: terrain level adjust; clean rewrite of the Ghidra draft (thiscall, bool).
 extern "C" double fabs(double);
 #pragma intrinsic(fabs)
-struct Rec_745C_00745CD0 { float v; char pad[0x20]; };
-struct Tab_745C_00745CD0 { char pad[0x18]; Rec_745C_00745CD0* recs; };
-struct Q_745C_00745CD0 { char pad[0x1c]; float* arr; char pad2[8]; unsigned char b28; };
-struct P_745C_00745CD0 { char pad[0x10]; int idx; unsigned char b14; char pad2[7]; float f1c; Q_745C_00745CD0* q; };
+struct Rec_745C_00745CD0 { float v; char pad_0xad[0x20]; };
+struct Tab_745C_00745CD0 { char pad_0xad[0x18]; Rec_745C_00745CD0* recs; };
+struct Q_745C_00745CD0 { char pad_0xad[0x1c]; float* arr; char pad_0xad2[8]; unsigned char b28; };
+struct P_745C_00745CD0 { char pad_0xad[0x10]; int idx; unsigned char b14; char pad_0xad2[7]; float f1c; Q_745C_00745CD0* q; };
 struct C_745C_00745CD0 {
     virtual void v00_00745CD0(); virtual void v01_00745CD0(); virtual void v02_00745CD0(); virtual void v03_00745CD0(); virtual void v04_00745CD0();
     virtual void v05_00745CD0(); virtual void v06_00745CD0(); virtual void v07_00745CD0(); virtual void v08_00745CD0(); virtual void v09_00745CD0();
@@ -17,7 +17,7 @@ struct C_745C_00745CD0 {
     virtual void v40_00745CD0(); virtual void v41_00745CD0(); virtual void v42_00745CD0(); virtual void v43_00745CD0(); virtual void v44_00745CD0();
     virtual void v45_00745CD0(); virtual void v46_00745CD0(); virtual void v47_00745CD0(); virtual void v48_00745CD0(); virtual void v49_00745CD0();
     virtual void SetLevel_00745CD0(int i, float h);
-    char pad[0x20]; Tab_745C_00745CD0* tab; char pad2[0x44]; Rec_745C_00745CD0* recs;
+    char pad_0xad[0x20]; Tab_745C_00745CD0* tab; char pad_0xad2[0x44]; Rec_745C_00745CD0* recs;
     void Raise_00745CD0(int i, float d);   // 0x744ca0
     void Lower(int i, float d);   // 0x744af0
     bool Adjust(int i, P_745C_00745CD0* p);

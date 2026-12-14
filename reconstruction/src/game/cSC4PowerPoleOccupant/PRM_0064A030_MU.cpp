@@ -127,7 +127,7 @@ struct G306X_0064A030_0064A030 { virtual bool QI(unsigned id, void **out); };
 struct G306QI_0064A030_0064A030 {
     virtual void v0_0064A030();
     virtual void AddRef();
-    char pad[0xbc - 4];
+    char pad_0x4[0xbc - 4];
     G306X_0064A030_0064A030 *f_bc;
     bool F(unsigned id, void** out);
 };

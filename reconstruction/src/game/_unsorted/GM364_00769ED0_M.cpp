@@ -1,5 +1,5 @@
 struct H_769ED0_00769ED0 {
-	char pad[0x10]; unsigned f;
+	char pad_0xad[0x10]; unsigned f;
 	void A();
 	void B();
 	bool On(unsigned x, unsigned *msg);

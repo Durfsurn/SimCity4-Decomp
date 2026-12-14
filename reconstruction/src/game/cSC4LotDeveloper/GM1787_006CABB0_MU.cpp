@@ -23,10 +23,10 @@ struct Grid830_006CABB0 { V64 V16 V4 V4 V1 V1 V1 virtual float s91(); virtual fl
 struct F18_830_006CABB0 { V16 V16 V16 V4 V1 V1 V1 virtual bool s55(); };
 struct F34_830_006CABB0 { V16 V16 V4 V1 virtual bool s37(int, int); };
 struct LotDev830_006CABB0 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     F18_830_006CABB0 *f18;
     Grid830_006CABB0 *f1c;
-    char pad20[0x34 - 0x20];
+    char pad_0x20[0x34 - 0x20];
     F34_830_006CABB0 *f34;
     int TestPower(Lot830_006CABB0 *lot, char needs, int);
     void FUN_006c98c0_006CABB0(Lot830_006CABB0 *, unsigned, int);

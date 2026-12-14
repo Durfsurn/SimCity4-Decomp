@@ -32,13 +32,13 @@ struct DeferredOccupantOperation_3B90_00493B90 {
 };
 struct cSC4ModelMaker_3B90_00493B90 {
     void *vt;
-    char p0[0x58 - 4];
+    char pad_0x4[0x58 - 4];
     Q93B_00493B90 *b58;
     Q93A_00493B90 *a5c;
     Q93A_00493B90 *a60;
-    char p1[0x74 - 0x64];
+    char pad_0x64[0x74 - 0x64];
     cSC4AnimationCoordinator_3B90_00493B90 *m74;
-    char p2[0xe4 - 0x78];
+    char pad_0x78[0xe4 - 0x78];
     std::vector<DeferredOccupantOperation_3B90_00493B90> deferred;
     int f0;
     bool DoTerrainHidingForOccupantCells_00493B90(cISC4Occupant_3B90_00493B90 *, unsigned int, bool);

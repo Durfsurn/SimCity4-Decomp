@@ -143,7 +143,7 @@ struct cIfA_008F9E2B
 	virtual void v11_008F9E2B();
 	virtual bool v12_008F9E2B(int a);
 };
-struct cObjB_008F9E2B { char pad[0xe8]; cObjB_008F9E2B(); void F819650_008F9E2B(cRZString *s); void F8196B0_008F9E2B(cRZString *s); void F81cc10_008F9E2B(int a); virtual void v0_008F9E2B(); virtual void v1_008F9E2B(); virtual void v2_008F9E2B(); virtual void v3(); virtual void v4(); void F817a40_008F9E2B(int a); };   // 0x00817A40
+struct cObjB_008F9E2B { char pad_0xad[0xe8]; cObjB_008F9E2B(); void F819650_008F9E2B(cRZString *s); void F8196B0_008F9E2B(cRZString *s); void F81cc10_008F9E2B(int a); virtual void v0_008F9E2B(); virtual void v1_008F9E2B(); virtual void v2_008F9E2B(); virtual void v3(); virtual void v4(); void F817a40_008F9E2B(int a); };   // 0x00817A40
 struct cObjC_008F9E2B { void F813C50_008F9E2B(cRZString *s); void F8120b0_008F9E2B(int a); void F81cc10_008F9E2B(int a); };   // 0x008120B0
 struct cObjD_008F9E2B { void F45e110_008F9E2B(); };        // 0x0045E110
 
@@ -191,15 +191,15 @@ public:
 
 	uint32_t pad4[0x20 / 4 - 1];  // +4 .. +0x1f
 	bool flag20;
-	char pad21[0x2c - 0x21];
+	char pad_0x21[0x2c - 0x21];
 	cRZCriticalSection cs2c;
 	cIfA_008F9E2B *m34;
-	char pad38[0x3c - 0x38];
+	char pad_0x38[0x3c - 0x38];
 	std::list<sElem_008F9E2B> l3c;
 	std::list<sElem_008F9E2B> l40;
 	bool b44;
 	bool b45;
-	char pad46[0x48 - 0x46];
+	char pad_0x46[0x48 - 0x46];
 	cIfA_008F9E2B *m48;
 	cObjB_008F9E2B *m4c;
 	cObjC_008F9E2B *m50;
@@ -247,7 +247,7 @@ public:
 };
 
 struct sR3_008F9E2B { int a, b, c; };
-struct cObjQ_008F9E2B { char pad[0x1c]; int f1c; bool F819170_008F9E2B(int id, std::string *s, unsigned idx); };   // 0x00819170
+struct cObjQ_008F9E2B { char pad_0xad[0x1c]; int f1c; bool F819170_008F9E2B(int id, std::string *s, unsigned idx); };   // 0x00819170
 struct cIfB_008F9E2B
 {
 	virtual void w0_008F9E2B(); virtual void w1_008F9E2B(); virtual void w2_008F9E2B(); virtual void w3_008F9E2B(); virtual void w4_008F9E2B(); virtual void w5_008F9E2B();
@@ -270,9 +270,9 @@ struct cEPrimary_008F9E2B
 	virtual void v15_008F9E2B(cIGZMessageServer2_008F9E2B *srv, sElem_008F9E2B *e);     // 0x008F6A9A
 	virtual void v16_008F9E2B(cIGZMessageServer2_008F9E2B *srv, void *a, void *b);   // 0x008F6B15
 };
-struct cObjC2_008F9E2B { char pad[0x48]; cObjC2_008F9E2B(); int F817600_008F9E2B(cRZString *s, int a, int b); virtual void c0_008F9E2B(); virtual void c1_008F9E2B(); virtual void c2_008F9E2B(); void F8120b0_008F9E2B(int a); };
-struct cNetCacheX_008F9E2B { cNetCacheX_008F9E2B(); virtual void c0_008F9E2B(); virtual void c1_008F9E2B(); virtual void c2_008F9E2B(); virtual void c3_008F9E2B(); virtual void c4_008F9E2B(); char pad[0x58]; };   // 0x008FD389
-struct cJarX_008F9E2B { cJarX_008F9E2B(); virtual void c0_008F9E2B(); virtual void c1_008F9E2B(); virtual void c2_008F9E2B(); virtual void c3_008F9E2B(); virtual void c4_008F9E2B(); virtual void c5_008F9E2B(); virtual void c6_008F9E2B(); virtual void c7_008F9E2B(); virtual void c8_008F9E2B(); virtual void c9_008F9E2B(std::string *s, void *p); char pad[0x38]; };   // 0x008F9BAD
+struct cObjC2_008F9E2B { char pad_0xad[0x48]; cObjC2_008F9E2B(); int F817600_008F9E2B(cRZString *s, int a, int b); virtual void c0_008F9E2B(); virtual void c1_008F9E2B(); virtual void c2_008F9E2B(); void F8120b0_008F9E2B(int a); };
+struct cNetCacheX_008F9E2B { cNetCacheX_008F9E2B(); virtual void c0_008F9E2B(); virtual void c1_008F9E2B(); virtual void c2_008F9E2B(); virtual void c3_008F9E2B(); virtual void c4_008F9E2B(); char pad_0xad[0x58]; };   // 0x008FD389
+struct cJarX_008F9E2B { cJarX_008F9E2B(); virtual void c0_008F9E2B(); virtual void c1_008F9E2B(); virtual void c2_008F9E2B(); virtual void c3_008F9E2B(); virtual void c4_008F9E2B(); virtual void c5_008F9E2B(); virtual void c6_008F9E2B(); virtual void c7_008F9E2B(); virtual void c8_008F9E2B(); virtual void c9_008F9E2B(std::string *s, void *p); char pad_0xad[0x38]; };   // 0x008F9BAD
 struct sCtorCS_008F9E2B { void C(); };   // 0x00930B91
 struct sCtorL_008F9E2B { void C(const void *a); };   // 0x008F6D78
 struct sCtorL2_008F9E2B { void C(const void *a); };   // 0x0093F7EB
@@ -290,7 +290,7 @@ public:
 	virtual bool v10_008F9E2B(cObjQ_008F9E2B *o);
 	virtual bool v9_008F9E2B(cObjP_008F9E2B *o, int *out);
 	virtual int v6_008F9E2B(cURL_008F9E2B *url, int a, int b, int c);
-	char pad0c[0x2c - 0xc];
+	char pad_0xc[0x2c - 0xc];
 	int cnt;
 	cRZCriticalSection cs;
 	cIfB_008F9E2B *m38;
@@ -298,7 +298,7 @@ public:
 	std::list<sElem_008F9E2B> l3c;
 	std::list<sElem_008F9E2B> l40;
 	bool b48, b49;
-	char pad4a[2];
+	char pad_0xad4a[2];
 	cNetCacheX_008F9E2B *m4c;
 	cObjB_008F9E2B *m50;
 	cObjC2_008F9E2B *m54;
@@ -335,9 +335,9 @@ struct sJarRec_008F9E2B
 {
 	std::string name;
 	std::vector<std::string> v;
-	char pad2[0x4c - 0x18];
+	char pad_0x18[0x4c - 0x18];
 	unsigned expiry;
-	char pad3[0x94 - 0x50];
+	char pad_0x50[0x94 - 0x50];
 };
 struct sPackIn_008F9E2B { char x; };
 extern "C" long __cdecl time(long *t);
@@ -351,7 +351,7 @@ public:
 	virtual void Expire_008F9E2B();     // slot 17 (+0x44)
 	char pad4[0xc - 4];
 	bool binary;               // +0xc
-	char pad0d[0x14 - 0xd];
+	char pad_0xd[0x14 - 0xd];
 	cRZCriticalSection cs;     // +0x14
 	std::vector<sJarRec_008F9E2B> items;   // +0x1c
 	cRZString path;            // +0x28

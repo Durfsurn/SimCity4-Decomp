@@ -431,7 +431,7 @@ struct B2Desc {
     char grp;
     B2Desc *FUN_00580f10();
 };
-struct B2Parser { char pad[0x430]; B2Ent cur; void FUN_005a2960(B2Args *, B2Desc *, int); };
+struct B2Parser { char pad_0xad[0x430]; B2Ent cur; void FUN_005a2960(B2Args *, B2Desc *, int); };
 struct B2Err { char d[0x1c]; };
 extern B2Idx B2_g22d2c;
 extern char B2_t24f4;

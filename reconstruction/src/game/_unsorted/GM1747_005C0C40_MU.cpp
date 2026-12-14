@@ -1,11 +1,11 @@
 struct IU_G1747_005C0C40 { virtual void f0_005C0C40(); virtual void AddRef(); virtual void Release(); };
 struct CS_G1747_005C0C40 { virtual void f0_005C0C40(); virtual void Lock(); virtual void Unlock(); };
-struct Own_G1747_005C0C40 { char pad[0x10]; CS_G1747_005C0C40 cs; };
+struct Own_G1747_005C0C40 { char pad_0xad[0x10]; CS_G1747_005C0C40 cs; };
 //@DECL
 struct S5C0_G1747_005C0C40 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     IU_G1747_005C0C40 *m1c;
-    char pad2[0x28 - 0x20];
+    char pad_0x20[0x28 - 0x20];
     Own_G1747_005C0C40 *m28;
     void Set(IU_G1747_005C0C40 *p);
 };

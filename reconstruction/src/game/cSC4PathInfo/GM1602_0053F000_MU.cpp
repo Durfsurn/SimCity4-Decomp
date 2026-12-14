@@ -90,10 +90,10 @@ struct cISC4PathInfo_VT_0053F000 {        // interface of cSC4PathInfo_0053F000,
 //@@block 0053F000
 #include <hash_map>
 #include <vector>
-struct JV_0053F000 { char pad[0x10]; unsigned char flags; };
+struct JV_0053F000 { char pad_0xad[0x10]; unsigned char flags; };
 union JK_0053F000 { unsigned long v; struct { unsigned lo : 8; unsigned mid : 8; unsigned m2 : 8; unsigned hi : 4; } b; };
 struct cSC4PathInfo_0053F000 {
-    char pad[0x1c]; std::hash_map<unsigned long, JV_0053F000> set;
+    char pad_0xad[0x1c]; std::hash_map<unsigned long, JV_0053F000> set;
     bool GetJunctionKeys(unsigned a, unsigned char b, std::vector<unsigned long> *out);
 };
 #pragma code_seg(".text$0053F000")

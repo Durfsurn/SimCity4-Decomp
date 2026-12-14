@@ -7,7 +7,7 @@
 #define V64 V16 V16 V16 V16
 struct F2Str { char* b; char* e; char* cap; void append(F2Str*); };
 struct F2Rz { void* vt; F2Str s; int x; F2Rz(); F2Rz(F2Str*, int, int); ~F2Rz(); };
-struct F2Buf { int a; int key; char pad[0x28]; F2Buf(int, int, int, int, int); F2Buf(F2Rz*, int, int); ~F2Buf(); };
+struct F2Buf { int a; int key; char pad_0xad[0x28]; F2Buf(int, int, int, int, int); F2Buf(F2Rz*, int, int); ~F2Buf(); };
 struct F2Inner { V16 V4 V1 V1 V1 virtual void Show(); V16 V16 V4 V4 V4 V1 virtual void Hide(); };
 struct F2Win;
 struct F2Ar { F2Win* p; void** PP(); };

@@ -71,7 +71,7 @@ public:
 
 struct SubZ_009999BA
 {
-	char pad[0xd8];
+	char pad_0xad[0xd8];
 	bool f9999BA(unsigned a, bool b, bool c, RectP_009999BA *r);
 };
 

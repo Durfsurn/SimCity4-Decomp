@@ -6,7 +6,7 @@ struct M2_00553860 { void D(); };
 struct M1_00553860 { void *p; int x; M2_00553860 m2; void D(); };
 struct B_00553860 { ~B_00553860(); };
 struct C_00553860 : B_00553860 {
-	char pad[0xa94]; M94_00553860 m94; char q[0xaa8-0xa95]; void *f2a8; char r[0xab8-0xaac]; M1_00553860 m1;
+	char pad_0xad[0xa94]; M94_00553860 m94; char q[0xaa8-0xa95]; void *f2a8; char r[0xab8-0xaac]; M1_00553860 m1;
 	~C_00553860();
 };
 #pragma code_seg(".text$00553860")

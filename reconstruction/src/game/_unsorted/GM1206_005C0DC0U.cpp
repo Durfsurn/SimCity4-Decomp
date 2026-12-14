@@ -14,9 +14,9 @@ typedef struct _iobuf_005C0DC0 FILE; typedef int BOOL; typedef struct _tiddata_0
 extern "C" __declspec(dllimport) int __stdcall FindCloseChangeNotification_005C0DC0(void *);
 extern "C" __declspec(dllimport) int __stdcall CloseHandle_005C0DC0(void *);
 struct IV_005C0DC0 { virtual int s0_005C0DC0(); virtual void Lock(); virtual void Unlock(); };
-struct Inner_005C0DC0 { char flag; char pad[0xf]; IV_005C0DC0 iv; char pad2[4]; void *h18; void *h1c; };
+struct Inner_005C0DC0 { char flag; char pad_0xad[0xf]; IV_005C0DC0 iv; char pad_0xad2[4]; void *h18; void *h1c; };
 struct C5C_005C0DC0;
-struct Outer_005C0DC0 { char pad[0x1c]; IV_005C0DC0 *p1c; char pad2[8]; Inner_005C0DC0 *in; void M_005c0d20_005C0DC0(); char Close(); };
+struct Outer_005C0DC0 { char pad_0xad[0x1c]; IV_005C0DC0 *p1c; char pad_0xad2[8]; Inner_005C0DC0 *in; void M_005c0d20_005C0DC0(); char Close(); };
 #pragma code_seg(".text$005C0DC0")
 char Outer_005C0DC0::Close()
 {

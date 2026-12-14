@@ -4,7 +4,7 @@ extern const float DAT_00a92e9c;
 extern const float DAT_00a92e98;
 struct Sub_004DE690 { virtual void v0(); virtual void v1(); virtual void v2(); };
 struct T4_004DE690 {
-    char pad[0xc]; Sub_004DE690 s; char pad2[8]; unsigned n;
+    char pad_0xad[0xc]; Sub_004DE690 s; char pad_0xad2[8]; unsigned n;
     int F();
 };
 #pragma code_seg(".text$004DE690")

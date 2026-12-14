@@ -26,7 +26,7 @@ struct G224G_D_00794100 { int pad[3]; G224G_C_00794100 *c; };
 struct G224G_R_00794100 { int a, b, c, d; };
 void __cdecl G224G_Draw(G224G_B_00794100 *, G224G_A_00794100 *, G224G_R_00794100 *, void *, int);
 struct G224G_S_00794100 {
-    char pad[0x24]; char f24[0x68-0x24]; G224G_B_00794100 *b68; char pad2[0xe4-0x6c]; G224G_A_00794100 *a; G224G_D_00794100 *d;
+    char pad[0x24]; char f24[0x68-0x24]; G224G_B_00794100 *b68; char pad_0x6c[0xe4-0x6c]; G224G_A_00794100 *a; G224G_D_00794100 *d;
     bool Paint();
 };
 #pragma code_seg(".text$00794100")

@@ -18,7 +18,7 @@ struct Ref_0042FD30_0042FD30 {
         return *this;
     }
 };
-struct P_0042FD30_0042FD30 { virtual void p0_0042FD30(); Ref_0042FD30_0042FD30 r; int f8, fc, f10; };
+struct P_0042FD30_0042FD30 { virtual void vfn_0x0(); Ref_0042FD30_0042FD30 r; int f8, fc, f10; };
 struct C_0042FD30_0042FD30 : P_0042FD30_0042FD30 {
     cRZString name;
     int f28; char c2c;

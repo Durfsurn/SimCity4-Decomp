@@ -44,7 +44,7 @@ public:
     bool WriteBase_005CD250(cIGZOStream_005CD250 *s);                        // 005E8CD0
     bool Write(cIGZOStream_005CD250 *s);
 
-    char pad0[0x5c];
+    char pad_0xad0[0x5c];
     void *obj5c;
     void *obj60;
     char rect64[0x38];
@@ -52,18 +52,18 @@ public:
     char boxb4[0x44];
     int   flagf8;
     char vecfc[0x1c];
-    bool b118; char pad119[3];
+    bool b118; char pad_0xad119[3];
     std::list<void*> l11c;
     std::list<void*> l120;
     std::vector<ObjAB_005CD250*> v124;
     ObjX_005CD250 *p130;
-    bool b134; char pad135[3];
+    bool b134; char pad_0xad135[3];
     unsigned long u138, u13c, u140, u144, u148;
     float f14c, f150;
     unsigned long u154, u158, u15c, u160, u164;
-    bool b168; char pad169[3];
+    bool b168; char pad_0xad169[3];
     float f16c, f170;
-    bool b174; char pad175[3];
+    bool b174; char pad_0xad175[3];
     unsigned long u178, u17c;
     float f180, f184;
     std::list<Entry_005CD250> l188;

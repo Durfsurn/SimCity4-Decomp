@@ -30,7 +30,7 @@ struct MsgRegistry
 	virtual void v18(); virtual void v19(); virtual void v20(); virtual void v21(); virtual void v22();
 	virtual void v23();
 	virtual void m60(unsigned key);
-	char pad[0x44 - 4];
+	char pad_0x4[0x44 - 4];
 	TreeM tree;
 	void f99A90B(unsigned key, cIGZMessage2L *msg);
 };

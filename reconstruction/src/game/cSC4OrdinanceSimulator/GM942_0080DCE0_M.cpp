@@ -69,7 +69,7 @@ struct cISC4OrdinanceSimulator_VT {        // interface of cSC4OrdinanceSimulato
 struct G160O_0080DCE0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual unsigned GetID(); };
 struct G160N_0080DCE0 { int color; G160N_0080DCE0 *parent; G160N_0080DCE0 *left; G160N_0080DCE0 *right; int key; G160O_0080DCE0 *val; };
 struct G160_0080DCE0 {
-	char pad[0x30];
+	char pad_0xad[0x30];
 	G160N_0080DCE0 *head;
 	int GetOrdinanceIDArray(unsigned *out, unsigned *count);
 };

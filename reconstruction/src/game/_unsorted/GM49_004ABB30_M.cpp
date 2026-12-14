@@ -1,5 +1,5 @@
-struct G49A_004ABB30 { virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual void s4();
- virtual void s5(); virtual void s6(); virtual void s7(); virtual void s8(); virtual void s9(); virtual void s10(); virtual void s11(); virtual void s12();
+struct G49A_004ABB30 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10();
+ virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30();
  virtual void F(void *p); };
 struct G49B_004ABB30 { void M004ABB30(G49A_004ABB30 *o); void M004ABBC0(G49A_004ABB30 *o); };
 #pragma code_seg(".text$004ABB30")

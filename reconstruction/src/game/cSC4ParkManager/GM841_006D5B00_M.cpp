@@ -20,7 +20,7 @@ extern char DAT_00b0d3cc[];
 extern char DAT_00a80810[];
 void __cdecl FUN_0090cf63(void *);
 struct Park {
-    void *vt; char f4[8]; char b0c; char p0d[7]; char b14; char p15[0x20 - 0x15];
+    void *vt; char f4[8]; char b0c; char pad_0xd[7]; char b14; char pad_0x15[0x20 - 0x15];
     IR *p20; IB *p24; IA *p28; IC *p2c; IR *p30;
     void ReadTuningParams();
     char Init();

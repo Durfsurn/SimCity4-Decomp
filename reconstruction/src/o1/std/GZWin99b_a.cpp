@@ -32,7 +32,7 @@ struct tWStringX : tWString { void RangeAssign919114(const u16 *a, const u16 *b)
 
 struct NameHolder
 {
-	char pad[0x48];
+	char pad_0xad[0x48];
 	tWString name;
 	bool f995B24(const u16 *p, unsigned n);
 };

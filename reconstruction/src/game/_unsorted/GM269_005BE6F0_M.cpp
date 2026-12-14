@@ -1,9 +1,9 @@
 struct G269W_005BE6F0 {
-  virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6();
+  virtual void v0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18();
   virtual void Begin(int);
-  virtual void v8();
+  virtual void vfn_0x20();
   virtual void PutA(int);
-  virtual void v10(); virtual void v11();
+  virtual void vfn_0x28(); virtual void vfn_0x2c();
   virtual void PutB(int);
 };
 struct G269_005BE6F0 {

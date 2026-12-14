@@ -1,5 +1,5 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
-struct V_0086C310 { int f0; char pad[0x22 - 4]; unsigned char grp; char pad2[0x5d - 0x23]; char f5d; char pad3[0x80 - 0x5e]; };
+struct V_0086C310 { int f0; char pad_0x4[0x22 - 4]; unsigned char grp; char pad_0x23[0x5d - 0x23]; char f5d; char pad_0x5e[0x80 - 0x5e]; };
 extern V_0086C310 *g_b50ae4_0086C310;
 extern short g_b50a80_0086C310;
 #pragma code_seg(".text$0086C310")

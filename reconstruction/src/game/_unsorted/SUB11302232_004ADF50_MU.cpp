@@ -29,9 +29,9 @@ struct cISC4Occupant_004ADF50 {
     virtual void o44_004ADF50(); virtual void o45_004ADF50(); virtual void o46_004ADF50(); virtual void o47_004ADF50(); virtual void o48_004ADF50();
     virtual cISC4Sink_004ADF50 *GetSink();   // +0xc4
 };
-struct OccNode_004ADF50 { cISC4Occupant_004ADF50 *occ; char pad[0x50]; OccNode_004ADF50 *next; };
+struct OccNode_004ADF50 { cISC4Occupant_004ADF50 *occ; char pad_0xad[0x50]; OccNode_004ADF50 *next; };
 struct OccGrid_004ADF50 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     OccNode_004ADF50 **cells;   // +0x18
     int width;         // +0x1c
     int height;        // +0x20

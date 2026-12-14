@@ -40,7 +40,7 @@ template <class T> struct W_prmw_004E8AD0 { T v; W_prmw_004E8AD0() {} W_prmw_004
 struct Occ4E_004E8AD0 { virtual bool QI(unsigned, void **); V1 V1 V1 V1 V1 virtual void *AsPH(); V1 virtual void GetPos(float *); V16 V4 V1 V1 V1 virtual bool F80(int); };
 struct Q4E_004E8AD0 { V1 V1 virtual void Release(); V16 V16 V4 virtual void F9c(void *); };
 struct Snd4E_004E8AD0 { V4 V4 V1 V1 V1 virtual void F2c(unsigned, int, int, int, int); };
-struct Amb4E_004E8AD0 { int p0; int iface; char p8[0x18]; Snd4E_004E8AD0 *snd; };
+struct Amb4E_004E8AD0 { int p0; int iface; char pad_u1[0x18]; Snd4E_004E8AD0 *snd; };
 extern float DAT_00b21974_004E8AD0;
 char __cdecl FUN_005fd390_004E8AD0(void *, unsigned, char *);
 #pragma code_seg(".text$004E8AD0")

@@ -52,7 +52,7 @@ struct G177_S_0079A2E0 {
     virtual void v14();
     virtual void v15();
     virtual void M40(int a);
-    char pad[0x100 - 4];
+    char pad_0x4[0x100 - 4];
     G177_Rf_0079A2E0 *a;
     G177_Bo_0079A2E0 *b;
     G177_Rf_0079A2E0 *c;

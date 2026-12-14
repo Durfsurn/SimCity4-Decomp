@@ -1,7 +1,7 @@
 //@@block 006358C0
 #include <hash_set>
 typedef std::hash_set<unsigned long> HS_635_006358C0;
-struct P2_635_006358C0 { char pad[0x10]; unsigned int num; };
+struct P2_635_006358C0 { char pad_0xad[0x10]; unsigned int num; };
 struct Tool_635_006358C0 {
     void Apply(HS_635_006358C0* dst, P2_635_006358C0* src, HS_635_006358C0* tmp_006358C0, int, int, int);
     void Run(HS_635_006358C0* dst, P2_635_006358C0* src, int a, int b, int c);

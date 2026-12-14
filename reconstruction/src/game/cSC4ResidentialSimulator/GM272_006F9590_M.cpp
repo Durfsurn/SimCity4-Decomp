@@ -5,7 +5,7 @@ struct G272L_006F9590 {
 };
 struct G272V_006F9590 { G272L_006F9590* b; G272L_006F9590* e; unsigned size() const { return e - b; } G272L_006F9590& operator[](unsigned i) { return b[i]; } };
 struct G272_006F9590 {
-  char pad[0x19c]; G272L_006F9590 l0; char pad2[8]; G272V_006F9590 v;
+  char pad_0xad[0x19c]; G272L_006F9590 l0; char pad_0xad2[8]; G272V_006F9590 v;
   unsigned Total();
 };
 #pragma code_seg(".text$006F9590")

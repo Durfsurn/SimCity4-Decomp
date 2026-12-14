@@ -37,7 +37,7 @@ extern float DAT_00b09ffc;
 extern G219Pl_00543C70 *DAT_00b43d98;
 extern G219Cs_00543C70 *DAT_00b43cec;
 struct G219W_00543C70 {
-    char pad0[0x2c4]; int id; char pad1[0x2d8 - 0x2c8]; G219RP_00543C70 *rp;
+    char pad_0xad0[0x2c4]; int id; char pad_0x2c8[0x2d8 - 0x2c8]; G219RP_00543C70 *rp;
     void F();
 };
 #pragma code_seg(".text$00543C70")

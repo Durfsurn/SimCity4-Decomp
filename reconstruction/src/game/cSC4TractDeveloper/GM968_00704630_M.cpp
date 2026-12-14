@@ -50,7 +50,7 @@ int FUN_00704360(...);
 int FUN_00704450(...);
 undefined4  FUN_007045a0();
 undefined4 __fastcall FUN_007045b0(int *arg1, int _edx, uint arg2, int *arg3);
-struct T704 { int pad0; int *o; int x, y; int dir; unsigned char w, h; char pad16[0x38 - 0x16]; int r[4]; };
+struct T704 { int pad0; int *o; int x, y; int dir; unsigned char w, h; char pad_0x16[0x38 - 0x16]; int r[4]; };
 void __stdcall FUN_00704630(T704 *t);
 undefined4  FUN_00704770(int arg1, int arg2);
 undefined4 *  FUN_00704790(undefined4 *arg1, undefined4 *arg2, undefined4 *arg3, code *arg4);

@@ -8,7 +8,7 @@ struct IImg_007C0390 { V4 V4 V4 V1 V1 virtual unsigned W(); virtual unsigned H()
 struct Rect_007C0390 { int l, t, r, b; __forceinline void Offset(int dx, int dy) { l += dx; r += dx; t += dy; b += dy; } };
 struct BMPView_007C0390 {
     V16 V16 V4 V4 V1 virtual unsigned VW_007C0390(); virtual unsigned VH_007C0390();
-    char p4[0xfc - 4]; char img[4]; int p100; float fmin, fmax; int p10c; int centered;
+    char pad_0x4[0xfc - 4]; char img[4]; int p100; float fmin, fmax; int p10c; int centered;
     float zoom; Rect_007C0390 rc; int sx, sy;
     void CalculateAllMetrics();
 };

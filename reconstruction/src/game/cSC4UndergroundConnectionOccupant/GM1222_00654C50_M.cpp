@@ -356,8 +356,8 @@ struct St_0064B010 { virtual void s0(); virtual void s1(); virtual void s2(); vi
     virtual void s13(); virtual void s14(); virtual void s15(); virtual void s16(); virtual void s17(); virtual bool Failed(); };
 #pragma code_seg()
 struct IRef_0064B010 { virtual int QI(unsigned, void**); };
-struct Obj0_0064B010 { char pad[0xc]; IRef_0064B010 ref; };
-struct Obj1_0064B010 { char pad[8]; IRef_0064B010 ref; };
+struct Obj0_0064B010 { char pad_0xad[0xc]; IRef_0064B010 ref; };
+struct Obj1_0064B010 { char pad_0xad[8]; IRef_0064B010 ref; };
 struct Y12_0064B010 { int a, b, c; };
 struct Rect12_0064B010;
 struct Occ_0064B010 { bool Write(St_0064B010* s); };
@@ -373,9 +373,9 @@ struct E44_0064B010 {
     std::vector<std::vector<Y12_0064B010> > v14, v20;
 };
 struct gm463_O_0064B010 : Occ_0064B010 {
-    char pad0[0x48]; bool b48; bool b49; char pad4a[0xe]; int m58; char m5c[0x38];
+    char pad_0xad0[0x48]; bool b48; bool b49; char pad_0xad4a[0xe]; int m58; char m5c[0x38];
     int m94; int m98; int m9c; std::vector<E44_0064B010> ab; int mac; int padb0;
-    int mb4; int mb8; int mbc; int mc0; char padc4[0x14]; Y12_0064B010* md8;
+    int mb4; int mb8; int mbc; int mc0; char pad_0xadc4[0x14]; Y12_0064B010* md8;
     std::vector<E24_654C50> vdc, ve8, vf4;
     int m100; bool b104; char pad105; bool b106;
     bool Write(St_0064B010* s);

@@ -1,4 +1,4 @@
-struct G104T_005F4960 { char pad[0xad]; bool flip; char p2[2]; unsigned timer; void F(unsigned d); };
+struct G104T_005F4960 { char pad_0xad[0xad]; bool flip; char pad_u1[2]; unsigned timer; void F(unsigned d); };
 #pragma code_seg(".text$005F4960")
 void G104T_005F4960::F(unsigned d)
 {

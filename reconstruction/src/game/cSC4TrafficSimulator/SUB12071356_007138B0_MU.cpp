@@ -2,13 +2,13 @@
 #include <map>
 #include <vector>
 typedef unsigned short ushort;
-struct Obj_7138_007138B0 { virtual void s0_007138B0(); virtual void s1(); virtual void Release(); };
+struct Obj_7138_007138B0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
 struct Cell_7138_007138B0 { ushort a; ushort id; int x; };
 struct Grid_007138B0 {
-    char p0[0x88];
+    char pad_u1[0x88];
     std::vector<Cell_7138_007138B0> rows[4];
     std::map<ushort, Obj_7138_007138B0*> objs;
-    char pc0[0x194 - 0xc4];
+    char pad_0xc4[0x194 - 0xc4];
     int count;
     void Sweep();
 };

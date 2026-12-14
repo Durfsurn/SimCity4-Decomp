@@ -21,13 +21,13 @@ struct Key { unsigned a, b, c; };
 char GetRes_004EBF40(Key* k, IF_004EBF40** f, int z);
 Sys_004EBF40* GetSys_004EBF40();
 struct IniSub_004EBF40 { bool Enum(); };
-struct Ini_004EBF40 { Ini_004EBF40(IF_004EBF40* f); ~Ini_004EBF40(); char pad[0x3c]; IniSub_004EBF40 sub; char pad2[0x1f]; int pad3[3]; };
+struct Ini_004EBF40 { Ini_004EBF40(IF_004EBF40* f); ~Ini_004EBF40(); char pad_0xad[0x3c]; IniSub_004EBF40 sub; char pad_0xad2[0x1f]; int pad3[3]; };
 __forceinline void** PP_004EBF40(IF_004EBF40** r) {
     if (*r) { IF_004EBF40* t = *r; *r = 0; t->Release(); }
     return (void**)r;
 }
 struct Dir_004EBF40 {
-    char pad[0x48];
+    char pad_0xad[0x48];
     IF_004EBF40* m48; IF_004EBF40* m4c; IF_004EBF40* m50; IF_004EBF40* m54; IF_004EBF40* m58; IF_004EBF40* m5c; IF_004EBF40* m60; IF_004EBF40* m64;
     bool PostAppInit();
 };

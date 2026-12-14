@@ -2,8 +2,8 @@ void __cdecl G176_Free_0090CF63(void *p);
 struct G176_Z_0064D450 { void *p; int a, b; };
 struct G176_LN_0064D450 { G176_LN_0064D450 *next, *prev; };
 struct G176_E_0064D450 {
-    int f0; G176_LN_0064D450 *head; char pad8[0xc]; G176_Z_0064D450 *s14; G176_Z_0064D450 *e14; int f1c;
-    G176_Z_0064D450 *s20; G176_Z_0064D450 *e20; char pad28[4];
+    int f0; G176_LN_0064D450 *head; char pad_0xad8[0xc]; G176_Z_0064D450 *s14; G176_Z_0064D450 *e14; int f1c;
+    G176_Z_0064D450 *s20; G176_Z_0064D450 *e20; char pad_0xad28[4];
 };
 #pragma code_seg(".text$0064D450")
 void G176_0064D450(G176_E_0064D450 *f, G176_E_0064D450 *l)

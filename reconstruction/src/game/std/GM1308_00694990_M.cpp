@@ -5,7 +5,7 @@ struct gm1308_S694 : public std::string { virtual ~gm1308_S694() {} unsigned ref
 struct gm1308_E694 { int a; gm1308_S694 s; int rest[4]; gm1308_E694(); gm1308_E694(const gm1308_E694 &); };
 struct gm1308_N694 { int c; gm1308_N694 *par, *left, *right; int k[2]; gm1308_E694 el; };
 struct gm1308_O694 {
-    char pad[0x60]; gm1308_N694 *head; int cnt;
+    char pad_0xad[0x60]; gm1308_N694 *head; int cnt;
     void F(std::vector<gm1308_E694> *v);
 };
 #pragma code_seg(".text$00694990")

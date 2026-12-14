@@ -5,7 +5,7 @@ extern "C" int __fastcall abs(int);
 #define FL_007FD3D0(p,o) (*(float*)((char*)(p)+(o)))
 struct Info_D_007FD3D0 { unsigned char page, shift, u, v; signed char sx, sy, ox, oy; };
 struct Out_D_007FD3D0 { unsigned page; float w, h, ox, oy; };
-struct Spr_D_007FD3D0 { char p0[0xaf]; float sc[16]; void GetTextureData(int idx, int frame, int unused, Info_D_007FD3D0* info, Out_D_007FD3D0* out); };
+struct Spr_D_007FD3D0 { char pad_u1[0xaf]; float sc[16]; void GetTextureData(int idx, int frame, int unused, Info_D_007FD3D0* info, Out_D_007FD3D0* out); };
 #pragma code_seg(".text$007FD3D0")
 void Spr_D_007FD3D0::GetTextureData(int idx, int frame, int, Info_D_007FD3D0* info, Out_D_007FD3D0* out)
 {

@@ -35,10 +35,10 @@ struct sEntF83 { unsigned id; char b[0x14]; char c[1]; };
 
 struct cNotifyF83
 {
-	char pad[0x24];
+	char pad_0xad[0x24];
 	sNodeF83 *h24;           // +0x24
 	unsigned n24;            // +0x28
-	char pad2[0x3c - 0x2c];
+	char pad_0x2c[0x3c - 0x2c];
 	TreeGF83 t3c;            // +0x3c
 	bool Notify(sEntF83 *a, bool flag, IObsF83 *c);    // 0x00929E54
 	bool AddObserver(cIGZUnknown *x);                  // 0x0092AB0B

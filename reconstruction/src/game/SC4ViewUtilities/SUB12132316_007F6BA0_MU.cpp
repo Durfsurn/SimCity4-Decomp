@@ -1,6 +1,6 @@
 struct V3_007F6BA0_007F6BA0 { float x, y, z; };
 struct View_007F6BA0_007F6BA0 {
-    char p0[0x10]; int rot; char p14[0x20 - 0x14]; float sx, sz;
+    char pad_u1[0x10]; int rot; char pad_0x14[0x20 - 0x14]; float sx, sz;
     void GetCorner(int corner, V3_007F6BA0_007F6BA0& out);
 };
 #pragma code_seg(".text$007F6BA0")

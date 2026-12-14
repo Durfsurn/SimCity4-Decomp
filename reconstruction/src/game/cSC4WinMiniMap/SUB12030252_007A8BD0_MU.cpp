@@ -29,13 +29,13 @@ void* FUN_0090ffb1_007A8BD0(void*, int, unsigned);
 struct SPFactory_007A8BD0 { IFactory_007A8BD0* p; void FUN_004495c0(); };
 struct cSC4WinMiniMap_007A8BD0 {
     V4 V1 virtual void Shutdown();
-    char p4[0xd8 - 4];
+    char pad_0x4[0xd8 - 4];
     char mD8[4];
     char mDC[8];
     int mE4;
-    char pE8[8];
+    char pad_0xe8[8];
     TexRef_007A8BD0 mF0;
-    char pF4[0x160 - 0xf4];
+    char pad_0xf4[0x160 - 0xf4];
     char m160[0x400];
     char m560[0x400];
     char FUN_0099bc31_007A8BD0();

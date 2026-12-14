@@ -159,10 +159,10 @@ extern unsigned short* DAT_00b4c6b8_00759750;
 extern VO818_00759750* DAT_00b4c6b0_00759750;
 extern VE818_00759750* DAT_00b4c6ac_00759750;
 struct TB818_00759750 { void FUN_00756350(int, int, int); void FUN_007564f0(int, int, int); void FUN_00752af0(int, int); };
-struct Cell818_00759750 { char pad[0x22]; unsigned short lo : 5, fl : 2, hi : 9; };
-struct Sub818_00759750 { char pad[0x6c]; Cell818_00759750* cells; };
+struct Cell818_00759750 { char pad_0xad[0x22]; unsigned short lo : 5, fl : 2, hi : 9; };
+struct Sub818_00759750 { char pad_0xad[0x6c]; Cell818_00759750* cells; };
 struct View818_00759750 {
-    char pad[0x14];
+    char pad_0xad[0x14];
     Sub818_00759750* sub;
     void Level(int x, int y, float h);
 };

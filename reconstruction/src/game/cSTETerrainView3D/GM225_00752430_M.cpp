@@ -1,4 +1,4 @@
-struct G225V_00752430 { float x, pad; float y; char pad2[3]; unsigned char c; int pad3[2]; int a, b; };
+struct G225V_00752430 { float x, pad; float y; char pad_0xad2[3]; unsigned char c; int pad3[2]; int a, b; };
 extern unsigned DAT_00b4c754;
 extern unsigned DAT_00b4c74c;
 extern G225V_00752430* DAT_00b4c758;

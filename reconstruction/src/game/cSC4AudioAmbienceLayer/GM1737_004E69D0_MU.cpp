@@ -4,7 +4,7 @@ struct Tri69_004E69D0 { float x, y, z; Tri69_004E69D0() {} Tri69_004E69D0(const 
 struct Loop69_004E69D0 { int id; float st; Tri69_004E69D0 t; float z;
   Loop69_004E69D0(int i) : id(i), st(0) { t.x = DAT_00b2194c_004E69D0; t.y = DAT_00b2194c_004E69D0; t.z = DAT_00b2194c_004E69D0; z = 0; } };
 struct Layer69_004E69D0 {
-    char pad[0x184];
+    char pad_0xad[0x184];
     std::list<Loop69_004E69D0> loops;
     bool AddAmbienceLoop(int id);
 };

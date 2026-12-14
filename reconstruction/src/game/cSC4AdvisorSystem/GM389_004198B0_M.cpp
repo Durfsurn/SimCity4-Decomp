@@ -29,7 +29,7 @@ struct St2_004198B0 {
 void *__cdecl F5d9730(St2_004198B0 *s, unsigned id, SP_004198B0 *out, int z);
 struct Tb_004198B0 { SP_004198B0 *Find_00419640(unsigned *k); };
 struct CC_004198B0 {
-    char pad[0x18]; char ok; char pad2[0x23]; Tb_004198B0 tbl;
+    char pad_0xad[0x18]; char ok; char pad_0xad2[0x23]; Tb_004198B0 tbl;
     bool Read(St2_004198B0 *s);
 };
 #pragma code_seg(".text$004198B0")

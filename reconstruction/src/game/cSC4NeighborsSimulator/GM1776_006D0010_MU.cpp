@@ -43,7 +43,7 @@ template <class T, class U> inline bool operator!=(const G230L_Al_006D0010<T>&, 
 typedef std::list<G230L_AR_006D0010, G230L_Al_006D0010<G230L_AR_006D0010> > G230L_LT_006D0010;
 struct G230L_List_006D0010 : G230L_LT_006D0010 { void Clear_00411D70(); };
 struct G230L_X_006D0010 {
-    char pad[0x1c]; G230L_List_006D0010 lst;
+    char pad_0xad[0x1c]; G230L_List_006D0010 lst;
     void Fn_006D0010(unsigned a, unsigned b, G230L_List_006D0010* out);
 };
 #pragma code_seg(".text$006D0010")

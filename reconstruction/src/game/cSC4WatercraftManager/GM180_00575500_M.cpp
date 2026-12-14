@@ -6,16 +6,16 @@ struct G180_Ob_00575500 {
 struct G180_Msg_00575500 {
 	virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3();
 	virtual unsigned Type();
-	virtual void v5(); virtual void v6(); virtual void v78(); virtual void v8(); virtual void v9();
+	virtual void v5(); virtual void vfn_0x18(); virtual void v78(); virtual void vfn_0x20(); virtual void vfn_0x24();
 	virtual G180_Ob_00575500 *Obj();
 };
 struct G180_Pri_00575500 {
-	char pad[0xa7c + 0xc];
+	char pad_0xad[0xa7c + 0xc];
 	void A(G180_Ob_00575500 *o);   // 0x00574520
 	void B(G180_Ob_00575500 *o);   // 0x00575170
 };
 struct G180_Sec_00575500 {
-	char pad[0xa7c];
+	char pad_0xad[0xa7c];
 	char flag;
 	bool Base(G180_Msg_00575500 *m);   // 0x00506970
 	int F(G180_Msg_00575500 *m);

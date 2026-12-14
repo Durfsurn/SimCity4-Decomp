@@ -4,7 +4,7 @@ struct G90T_0057ECD0 { virtual void v0(); virtual void v1(); virtual void v2(); 
 extern G90S_0057ECD0 *DAT_00b43cb0;
 extern G90T_0057ECD0 *DAT_00b43ccc;
 struct G90P_0057ECD0 { void Base(); };
-struct G90X_0057ECD0 { char pad[4]; int sec; void Shutdown(); };
+struct G90X_0057ECD0 { char pad_0xad[4]; int sec; void Shutdown(); };
 #pragma code_seg(".text$0057ECD0")
 void G90X_0057ECD0::Shutdown()
 {

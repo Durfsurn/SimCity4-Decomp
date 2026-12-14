@@ -12,7 +12,7 @@ struct cISC4Occupant : cIGZUnknown {
 bool GetOccupantInterface(cISC4Occupant* occ, unsigned int iid, cIGZUnknown** out, int flags); // 0x5d9730
 
 struct cSC4LotBaseTextureHolder {
-    char pad[0x28];
+    char pad_0xad[0x28];
     cIGZUnknown* m28;
     bool Accepts(cISC4Occupant* occ); // 0x505e50
     bool SetOccupant(cISC4Occupant* occ);

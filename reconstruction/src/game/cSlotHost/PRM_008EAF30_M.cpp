@@ -27,7 +27,7 @@ public:
 	virtual void v07();
 	virtual bool vIsUsed(u32 handle);
 	int IsUsed(u32 handle);   // 0x008EAF00
-	char pad[0x340 - 4];
+	char pad_0x4[0x340 - 4];
 	int count;        // +0x340
 	int capacity;     // +0x344
 	sSlot_008EAF30 *slots;     // +0x348

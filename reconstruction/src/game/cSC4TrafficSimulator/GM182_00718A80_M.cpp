@@ -1,6 +1,6 @@
 void *__cdecl RZAlloc_90CF54(unsigned int n);
 struct N182_00718A80 { N182_00718A80 *l, *r; };
-struct G182_00718A80 { char p[0x10]; N182_00718A80 *h1; N182_00718A80 *h2; G182_00718A80* Ctor();
+struct G182_00718A80 { char pad_u1[0x10]; N182_00718A80 *h1; N182_00718A80 *h2; G182_00718A80* Ctor();
  void I1() { h1=0; N182_00718A80*a=(N182_00718A80*)RZAlloc_90CF54(0x28); a->l=a;a->r=a;h1=a; }
  void I2() { h2=0; N182_00718A80*a=(N182_00718A80*)RZAlloc_90CF54(0x34); a->l=a;a->r=a;h2=a; }
  };

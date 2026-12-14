@@ -9,7 +9,7 @@ struct Pt_0059CC20_0059CC20 { int a, b; };
 Pt_0059CC20_0059CC20 *__cdecl G_5965b0_0059CC20_0059CC20(void *, Args_0059CC20_0059CC20 *, std::vector<unsigned long> *);
 extern char DAT_00a9628c_0059CC20[];
 struct VF_0059CC20_0059CC20 : std::vector<float> { void Resize_00464130(unsigned n, const float &x); };
-struct Eff_0059CC20_0059CC20 { char p0[0xf0]; unsigned flags; char p1[0x110 - 0xf4]; int f110, f114; char p2[0x178 - 0x118]; VF_0059CC20_0059CC20 v; };
+struct Eff_0059CC20_0059CC20 { char pad_u1[0xf0]; unsigned flags; char pad_0xf4[0x110 - 0xf4]; int f110, f114; char pad_0x118[0x178 - 0x118]; VF_0059CC20_0059CC20 v; };
 struct Cmd_0059CC20_0059CC20 { void Parse(Args_0059CC20_0059CC20 *a, Eff_0059CC20_0059CC20 *e); };
 #pragma code_seg(".text$0059CC20")
 void Cmd_0059CC20_0059CC20::Parse(Args_0059CC20_0059CC20 *a, Eff_0059CC20_0059CC20 *e)

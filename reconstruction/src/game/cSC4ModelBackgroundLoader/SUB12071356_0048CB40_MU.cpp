@@ -6,7 +6,7 @@ struct BLPos_0048CB40 { int x, y; };
 struct BLP8_0048CB40 { int a, b; };
 struct BLTask_0048CB40 { int busy; int f4; int f8; BLRect_0048CB40 rect; BLPos_0048CB40 pos; };
 struct BLSpiral_0048CB40 {
-    char pad[0x10];
+    char pad_0xad[0x10];
     BLRect_0048CB40 rect;
     void SetRect(const BLRect_0048CB40& r) {
         rect = r;
@@ -17,13 +17,13 @@ struct BLSpiral_0048CB40 {
 };
 class cSC4ModelBackgroundLoader_0048CB40 {
 public:
-    char pad0[0x6c];
+    char pad_0xad0[0x6c];
     BLLock_0048CB40 lock;            // +0x6c
     int f70;
     std::list<BLTask_0048CB40> tasks; // +0x74
-    char pad78[0x98 - 0x78];
+    char pad_0x78[0x98 - 0x78];
     BLSpiral_0048CB40 spiral;        // +0x98
-    char padb8[0xc8 - 0x98 - sizeof(BLSpiral_0048CB40)];
+    char pad_0xadb8[0xc8 - 0x98 - sizeof(BLSpiral_0048CB40)];
     std::vector<BLP8_0048CB40> pending; // +0xc8
     void BeginLoadTask(const BLRect_0048CB40& r, const BLPos_0048CB40& p);
 };

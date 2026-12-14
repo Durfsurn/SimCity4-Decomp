@@ -27,7 +27,7 @@ struct T { V64 V4 V1 virtual void s69(); virtual void s70(); V1 V1 V1 virtual vo
 extern Mgr_006695A0* g_b43ca8_006695A0;
 struct cSCExemplarResourceView_006695A0 {
   V16 V16 V1 V1 virtual W* child(uint);
-  char p4[0xe4]; uint kind; unsigned pec; char key[4];
+  char pad_u1[0xe4]; uint kind; unsigned pec; char key[4];
   void FUN_0066a7c0_006695A0(); void FUN_0066aa00_006695A0(LB_006695A0*, P*, int, char);
   void updateView(bool keep);
 };
@@ -214,14 +214,14 @@ struct cSCGrid_00685AE0 {
     virtual cGZPersistResourceKey* GetItemKey(int col, unsigned row);
     V4 V4 V1 V1 virtual void Sort(int col, int a, int b, int c);
 };
-struct cSCResourceType_00685AE0 { unsigned type; unsigned instance; char pad[24]; };
+struct cSCResourceType_00685AE0 { unsigned type; unsigned instance; char pad_0xad[24]; };
 extern cISCResourceManager_00685AE0* gResourceManager_00685AE0;
 struct cSCResourceCatalogView_00685AE0 {
     char pad0[0xf4];
     unsigned typeIndex;
-    char padf8[8];
+    char pad_0xadf8[8];
     std::vector<cSCResourceType_00685AE0> types;
-    char pad10c[4];
+    char pad_0xad10c[4];
     cSCGrid_00685AE0* grid;
     void SetKey(cGZPersistResourceKey* key);
     void UpdateKeyList(cGZPersistResourceKey* key);

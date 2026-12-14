@@ -35,7 +35,7 @@ struct TT_006D5990 { TT_006D5990() {} };
 struct PV_006D5990 { Pt_006D5990 *b, *e, *c; void ins_006D5990(Pt_006D5990 *pos, const Pt_006D5990 &v, const TT_006D5990 &tag, unsigned a, bool b2);
   __forceinline void push_back(const Pt_006D5990 &x) { if (e != c) { new (e) Pt_006D5990(x); ++e; } else ins_006D5990(e, x, TT_006D5990(), 1, true); } };
 struct Curve_006D5990 { char SetData(void *d); void SetPts(PV_006D5990 *v); };
-struct PM_006D5990 { char p0[0x34]; unsigned m34; Curve_006D5990 curve; bool ReadTuning(); };
+struct PM_006D5990 { char pad_u1[0x34]; unsigned m34; Curve_006D5990 curve; bool ReadTuning(); };
 #pragma code_seg(".text$006D5990")
 bool PM_006D5990::ReadTuning()
 {

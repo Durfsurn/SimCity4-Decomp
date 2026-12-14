@@ -11,7 +11,7 @@ struct T_0082BB40_0082BB40 {
     virtual void v6(); virtual void v7_0082BB40(); virtual void v8_0082BB40(); virtual bool v9(); virtual void v10_0082BB40(); virtual unsigned v11();
 };
 struct S_0082BB40_0082BB40 {
-    char pad[0x24];
+    char pad_0xad[0x24];
     std::list<T_0082BB40_0082BB40 *> l;
     unsigned f28;
     M_0082BB40_0082BB40 mtx;

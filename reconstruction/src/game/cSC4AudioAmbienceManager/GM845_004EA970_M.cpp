@@ -15,7 +15,7 @@ bool FUN_005ffcc0(Pr845i *, unsigned, V845i *);
 bool FUN_005fd480(Pr845i *, unsigned, unsigned *);
 void FUN_0090cf63(void *);
 struct Amb845i {
-    char pad[0x118];
+    char pad_0xad[0x118];
     Ch845i *p118;
     int c11c;
     bool _AddAlarmOccupant_004ea690(Occ845i *, unsigned, V845i *, bool);

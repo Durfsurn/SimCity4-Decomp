@@ -33,8 +33,8 @@ struct G194_004E8180 {
     virtual void S30(int a);
     virtual void t13();
     virtual void S38();
-    char b4; char pad0[0x1d0-5];
-    int f1d0; char pad1[0x1f8-0x1d4];
+    char b4; char pad_0x5[0x1d0-5];
+    int f1d0; char pad_0x1d4[0x1f8-0x1d4];
     int f1f8;
     bool F_004e4eb0();
     void F_004e7a90(int a);

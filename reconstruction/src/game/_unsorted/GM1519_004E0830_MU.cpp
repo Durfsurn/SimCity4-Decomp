@@ -1,7 +1,7 @@
 //@@block 004E0830
 class cRZString { char d[0x14]; };
 bool __cdecl RZFileExists_004E0830(const cRZString &);
-struct V3_004E0830_004E0830 { float x, y, z; char pad[8]; };
+struct V3_004E0830_004E0830 { float x, y, z; char pad_0xad[8]; };
 char __cdecl FUN_00454bb0_004E0830(V3_004E0830_004E0830 *, V3_004E0830_004E0830 *);
 struct G1519Lk_004E0830_004E0830 { virtual void v0_004E0830(); virtual void Lock(); virtual void Unlock(); void *p; };
 struct G1519N_004E0830_004E0830 { G1519N_004E0830_004E0830 *next; };
@@ -11,12 +11,12 @@ struct G1519O_004E0830_004E0830 {
     int f4, f8;
     G1519Lk_004E0830_004E0830 lock;
     bool b14;
-    char pad15[0x28 - 0x15];
+    char pad_0x15[0x28 - 0x15];
     bool b28;
-    char pad29[3];
+    char pad_0xad29[3];
     cRZString path;
     G1519N_004E0830_004E0830 *head;
-    char pad44[4];
+    char pad_0xad44[4];
     V3_004E0830_004E0830 v48;
     V3_004E0830_004E0830 v5c;
     bool F4e05a0_004E0830();

@@ -7,7 +7,7 @@ template <class T> struct Z_prmz_00704120 { T v; Z_prmz_00704120() : v(0) {} Z_p
 struct Timer_70_00704120 { int d[6]; Timer_70_00704120(int); };
 struct Calib_70_00704120 { float rate; int d[9]; Calib_70_00704120(); };
 struct Date_70_00704120 { int d[4]; Date_70_00704120(unsigned int, unsigned int, unsigned int); };
-struct TNode_70_00704120 { Z_prmz_00704120<char> color; char pad[3]; Z_prmz_00704120<TNode_70_00704120 *> parent; TNode_70_00704120 *left; TNode_70_00704120 *right; int kv[8]; };
+struct TNode_70_00704120 { Z_prmz_00704120<char> color; char pad_0xad[3]; Z_prmz_00704120<TNode_70_00704120 *> parent; TNode_70_00704120 *left; TNode_70_00704120 *right; int kv[8]; };
 struct Map_70_00704120 {
     TNode_70_00704120 *h; W_prmw_00704120<int> n; int cmp;
     __forceinline Map_70_00704120()

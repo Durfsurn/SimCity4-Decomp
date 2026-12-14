@@ -1,11 +1,11 @@
 struct G166I_Obj_00652D70 {
-    char pad[0x270];
+    char pad_0xad[0x270];
     float f270, f274, f278;
-    char pad2[0x28c - 0x27c];
+    char pad_0x27c[0x28c - 0x27c];
     float f28c;
-    char pad3[0x2a4 - 0x290];
+    char pad_0x290[0x2a4 - 0x290];
     float f2a4;
-    char pad4[0x2bc - 0x2a8];
+    char pad_0x2a8[0x2bc - 0x2a8];
     float f2bc;
     float Alt(float a, float b);
 };

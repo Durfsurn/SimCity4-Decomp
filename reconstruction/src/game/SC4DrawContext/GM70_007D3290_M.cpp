@@ -4,7 +4,7 @@ struct I2_007D3290 { virtual void a0(); virtual void a1(); virtual void a2(); vi
  virtual void a16(); virtual void a17(); virtual void a18(); virtual void a19(); virtual void a20(); virtual void a21(); virtual void a22(); virtual void a23();
  virtual void a24(); virtual void a25(); virtual void a26(); virtual void a27(); virtual void a28(); virtual void a29(); virtual void a30(); virtual void a31();
  virtual void V32(int a, int b, int c); };
-struct C70_007D3290 { char p0[0x30]; I2_007D3290 *d; char p1[0x94-0x34]; int x, y, z; char p2[0x1f8-0xa0]; char dirty; void M(); };
+struct C70_007D3290 { char pad_u1[0x30]; I2_007D3290 *d; char pad_0x34[0x94-0x34]; int x, y, z; char pad_0xa0[0x1f8-0xa0]; char dirty; void M(); };
 #pragma code_seg(".text$007D3290")
 void C70_007D3290::M()
 {

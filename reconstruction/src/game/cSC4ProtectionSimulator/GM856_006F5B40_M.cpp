@@ -18,7 +18,7 @@ struct cSC4ProtectionSimulator {
     virtual void Check(PSStation* s, int* flag, int a, int b);
     V1
     virtual void Dispatch(PSStation* s, int* out);
-    char pad[0x7c - 4];
+    char pad_0x4[0x7c - 4];
     PSNode* list;
     PSStation* DispatchFromNearestStation(float x, float z, int* out);
 };

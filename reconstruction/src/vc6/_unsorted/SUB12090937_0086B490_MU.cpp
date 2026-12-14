@@ -1,5 +1,5 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
-struct V_0086B490 { char pad[0x55]; unsigned char ctl[0x2b]; };
+struct V_0086B490 { char pad_0xad[0x55]; unsigned char ctl[0x2b]; };
 extern V_0086B490 *g_b50ae4_0086B490;
 extern unsigned char g_b50a78_0086B490;
 int FUN_0086c810_0086B490(int a);

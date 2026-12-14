@@ -25,7 +25,7 @@ struct G193_004A1E70 {
 	virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11();
 	virtual void v12(); virtual void v13(); virtual void v14();
 	virtual bool s15(int id, G193P_004A1E70 **out);
-	char pad[0x14 - 4];
+	char pad_0x4[0x14 - 4];
 	G193M_004A1E70 *m14;
 	bool Add(G193P_004A1E70 *p, int b, int c);
 };

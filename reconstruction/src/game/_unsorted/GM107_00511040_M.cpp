@@ -4,7 +4,7 @@ struct G107O_00511040 {
     char *vb;
     int c;
     G107A_00511040 al;
-    char pad[0x2c - 0x14];
+    char pad_0x14[0x2c - 0x14];
     unsigned short ref;
 };
 void G107D_00511040(void *p, unsigned sz);

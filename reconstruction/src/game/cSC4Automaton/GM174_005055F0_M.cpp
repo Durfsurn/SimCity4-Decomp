@@ -1,4 +1,4 @@
-struct G174_Mv_005055F0 { char pad[0x28]; float lim; float vel; };
+struct G174_Mv_005055F0 { char pad_0xad[0x28]; float lim; float vel; };
 struct G174_K_005055F0 { float v; G174_K_005055F0(float x) { v = x; } };
 struct G174_V3_005055F0 { float x, y, z; };
 struct G174_A_005055F0 {
@@ -8,7 +8,7 @@ struct G174_A_005055F0 {
     virtual bool Chk(int f);
     virtual void c32(); virtual void c33(); virtual void c34(); virtual void c35(); virtual void c36(); virtual void c37(); virtual void c38(); virtual void c39(); virtual void c40(); virtual void c41(); virtual void c42(); virtual void c43(); virtual void c44(); virtual void c45(); virtual void c46(); virtual void c47(); virtual void c48(); virtual void c49(); virtual void c50(); virtual void c51(); virtual void c52(); virtual void c53(); virtual void c54(); virtual void c55();
     virtual G174_Mv_005055F0* Mover();
-    char pad[0x40 - 4];
+    char pad_0x4[0x40 - 4];
     float px, py, pz;
     bool F(float dt);
 };

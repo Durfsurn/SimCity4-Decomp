@@ -86,12 +86,12 @@ public:
 	bool Push(uint32_t x);
 	bool Pop(uint32_t x);
 
-	char pad[0x4c - 4];
+	char pad_0x4[0x4c - 4];
 	int m4c;        // +0x4C
-	char pad2[0x7c - 0x50];
+	char pad_0x50[0x7c - 0x50];
 	int encoding;   // +0x7C
 	int m80;        // +0x80
-	char pad3[0x8c - 0x84];
+	char pad_0x84[0x8c - 0x84];
 	cListener *m8c; // +0x8C
 };
 

@@ -2,13 +2,13 @@
 unsigned int __cdecl RZCountChars_004D8670(char const *, unsigned int, int);
 unsigned int __cdecl NextCharLenB_004D8670(char const *, unsigned int, int);
 struct IStr4D8_004D8670 {
-    virtual void s0_004D8670(); virtual void s1(); virtual void s2(); virtual void s3_004D8670(); virtual void s4_004D8670(); virtual void s5_004D8670();
+    virtual void s0_004D8670(); virtual void s1(); virtual void s2(); virtual void s3_004D8670(); virtual void vfn_0x10(); virtual void vfn_0x14();
     virtual const char *Data() const; virtual unsigned int Strlen() const;
 };
 struct RStr4D8_004D8670 : IStr4D8_004D8670 { std::string s; };
 struct L4D8_004D8670 { virtual void s0_004D8670(); virtual void s1(); virtual void s2(); virtual void s3_004D8670(); virtual void SetText(IStr4D8_004D8670 *); };
 struct C4D8_004D8670 {
-    char p0[0x30]; L4D8_004D8670 *f30; char p1[0x3c - 0x34]; RStr4D8_004D8670 str; char p2[0x64 - 0x3c - sizeof(RStr4D8_004D8670)]; int f64;
+    char pad_u1[0x30]; L4D8_004D8670 *f30; char pad_0x34[0x3c - 0x34]; RStr4D8_004D8670 str; char pad_u2[0x64 - 0x3c - sizeof(RStr4D8_004D8670)]; int f64;
     void AppendText(IStr4D8_004D8670 *src);
 };
 #pragma code_seg(".text$004D8670")

@@ -172,7 +172,7 @@ struct G204_M_007E6500 { G204_O_007E6500 *Ctor_009134D6(); };
 void *__cdecl G204_New_009133DA(unsigned n);
 extern G204_L_007E6500 *DAT_00b43ccc;
 struct G204_B_007E6500 {
-    char pad[0x324]; int lvl;
+    char pad_0xad[0x324]; int lvl;
     void Set(int *p);
 };
 #pragma code_seg(".text$007E6500")

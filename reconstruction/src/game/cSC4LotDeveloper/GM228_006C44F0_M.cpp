@@ -41,7 +41,7 @@ struct G228_006C44F0 {
  virtual void p27();
  virtual void p28();
  virtual float B(int*,int);
- char pad[0x20-4]; G228_Tgt_006C44F0* tgt; char pad2[0xe8-0x24]; float dflt;
+ char pad_0x4[0x20-4]; G228_Tgt_006C44F0* tgt; char pad_0x24[0xe8-0x24]; float dflt;
  int Run(int* r, int a2, int a3, int a4, float lim, int a6);
 };
 #pragma code_seg(".text$006C44F0")

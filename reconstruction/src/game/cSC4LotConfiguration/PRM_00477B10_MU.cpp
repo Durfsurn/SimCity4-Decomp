@@ -1,7 +1,7 @@
 //@@block 00477B10
 #include <vector>
 struct CO47_00477B10 { unsigned unsigned char type; char rest[0x33]; };
-struct LC47_00477B10 { char pad[0x90]; std::vector<CO47_00477B10> objs; CO47_00477B10* GetPrimary(int type); };
+struct LC47_00477B10 { char pad_0xad[0x90]; std::vector<CO47_00477B10> objs; CO47_00477B10* GetPrimary(int type); };
 #pragma code_seg(".text$00477B10")
 CO47_00477B10* LC47_00477B10::GetPrimary(int type)
 {

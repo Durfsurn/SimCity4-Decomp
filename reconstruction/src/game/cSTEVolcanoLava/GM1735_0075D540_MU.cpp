@@ -6,11 +6,11 @@ struct B1735_D540_0075D540 {
     virtual float s31(int);
     bool m745950(int);
 };
-struct Ent1735_D540_0075D540 { int p; float f; char pad[24]; };
+struct Ent1735_D540_0075D540 { int p; float f; char pad_0xad[24]; };
 extern float DAT_00b0d788_0075D540;
 extern const float DAT_00a81054_0061D840_0075D540;
 struct C1735_D540_0075D540 {
-    char p0[0x14]; B1735_D540_0075D540* b; char p1[0x2c]; Ent1735_D540_0075D540* e; float* f;
+    char pad_u1[0x14]; B1735_D540_0075D540* b; char pad_u2[0x2c]; Ent1735_D540_0075D540* e; float* f;
     bool IsGood(int i);
 };
 #pragma code_seg(".text$0075D540")

@@ -38,34 +38,33 @@ struct cDXObj
 };
 
 class cDX7Thing136
-{
+{ u32 f_0x0; u32 f_0x4; u32 f_0x8; u32 f_0xc; char pad_0x10[0x374]; u32 f_0x384; char pad_0x388[0x1c]; u32 f_0x3a4; char pad_0x3a8[0x44]; u32 f_0x3ec; char pad_0x3f0[0x14]; u32 f_0x404; 
 public:
 	void Destroy();             // 0x008DCC80
 };
 
-#define W(o) (*(u32 *)((char *)this + (o)))
 
 #pragma code_seg(".text$008DCC80")
 void cDX7Thing136::Destroy()
 {
 	cDXSub8 *sub8 = (cDXSub8 *)((char *)this + 8);
 	cDXRef *ref = (cDXRef *)((char *)this + 0xc);
-	W(0) = 0xacc634;
-	W(4) = 0xacc624;
-	W(8) = 0xacc4d8;
-	W(0xc) = 0xacc4c0;
+	f_0x0 = 0xacc634;
+	f_0x4 = 0xacc624;
+	f_0x8 = 0xacc4d8;
+	f_0xc = 0xacc4c0;
 	sub8->Dtor8E1240();
 	((cDXThis *)this)->Dtor8E0080();
 	((cDXThis *)this)->Dtor8EB110();
-	if (W(0x404))
-		RZSTLFree136((void *)W(0x404));
+	if (f_0x404)
+		RZSTLFree136((void *)f_0x404);
 	((cDXMem3F8 *)((char *)this + 0x3f8))->Dtor4638B0();
-	if (W(0x3ec))
-		RZSTLFree136((void *)W(0x3ec));
-	if (W(0x3a4))
-		RZSTLFree136((void *)W(0x3a4));
-	if (W(0x384))
-		((cDXObj *)W(0x384))->Release();
+	if (f_0x3ec)
+		RZSTLFree136((void *)f_0x3ec);
+	if (f_0x3a4)
+		RZSTLFree136((void *)f_0x3a4);
+	if (f_0x384)
+		((cDXObj *)f_0x384)->Release();
 	((cDXTable *)((char *)this + 0x35c))->Dtor8DEE80();
 	((cDXMem38 *)((char *)this + 0x38))->Dtor8EBDF0();
 	ref->Dtor90D964();

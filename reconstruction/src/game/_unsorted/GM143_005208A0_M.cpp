@@ -12,9 +12,9 @@ G143Reg_005208A0 *__cdecl G143GetReg_00602600();
 struct G143Tgt_005208A0;
 void __cdecl G143Fn_0058DF10(G143Tgt_005208A0 *t, void *p);
 struct G143Tgt_005208A0 {
-    char pad[4]; char pad4[0xc];
+    char pad[4]; char pad_0xad4[0xc];
     char on;
-    char pad11[7];
+    char pad_0xad11[7];
     G143O_005208A0 *obj;
     void A_00520120(); void B_005201D0();
     bool M();

@@ -14,16 +14,16 @@ struct V2_004859E0_004859E0 { float x, y; V2_004859E0_004859E0(float a, float b)
 extern char DAT_00a8e224_004859E0[];
 int __cdecl FUN_0090f574_004859E0(Str_004859E0_004859E0 *s, const char *fmt, ...);
 struct L_004859E0_004859E0 { D4_004859E0(a) virtual void V4(Str_004859E0_004859E0 *); };
-struct P_004859E0_004859E0 { char pad[4]; float f4; char pad2[4]; float fc; char pad3[0x24 - 0x10]; unsigned id; };
+struct P_004859E0_004859E0 { char pad_0xad[4]; float f4; char pad_0xad2[4]; float fc; char pad_0x10[0x24 - 0x10]; unsigned id; };
 struct W_004859E0_004859E0 {
-    char pad[0x13c];
+    char pad_0xad[0x13c];
     L_004859E0_004859E0 *l;
-    char pad2[0x1ac - 0x140];
+    char pad_0x140[0x1ac - 0x140];
     float sc;
     P_004859E0_004859E0 *p;
-    char pad3[4];
+    char pad_0xad3[4];
     char flag;
-    char pad4[3];
+    char pad_0xad4[3];
     float o1bc, o1c0;
     bool GZAmCapturing_004859E0();
     void MoveObject_004859E0(P_004859E0_004859E0 *, float, float);

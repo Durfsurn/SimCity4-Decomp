@@ -1,6 +1,6 @@
-struct G255M_006584A0 { virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual unsigned Type(); virtual void s5(); virtual void s6(); virtual void s7(); virtual void s8(); virtual void s9(); virtual int Data(); };
+struct G255M_006584A0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual unsigned Type(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual int Data(); };
 struct G255_006584A0 {
-	char pad[0xc];
+	char pad_0xad[0xc];
 	void Handle_006583F0(int);
 	bool Msg(G255M_006584A0 *m);
 };

@@ -1,10 +1,10 @@
 struct G220_R_004A2370 { virtual void v0(); virtual void v1(); virtual void Release(); };
 struct G220_N_004A2370 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void Reg(void *p, unsigned id); };
-struct G220_M_004A2370 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void Done(unsigned id); };
+struct G220_M_004A2370 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void Done(unsigned id); };
 extern char DAT_00b43ccc[];
 extern char DAT_00b43cb0[];
 struct G220_S_004A2370 {
-    void *vp; char pad[8]; char flag; char pad2[3];
+    void *vp; char pad_0xad[8]; char flag; char pad_0xad2[3];
     int a; G220_R_004A2370 *f14, *f18, *f1c, *f20, *f24;
     bool F();
 };

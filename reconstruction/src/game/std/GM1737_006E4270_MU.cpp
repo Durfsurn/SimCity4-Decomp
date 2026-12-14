@@ -3,7 +3,7 @@
 #include <stddef.h>
 #include <new>
 typedef unsigned int u32_006E4270;
-struct G6E4O_6E4_006E4270 { virtual void a0_006E4270(); virtual void AddRef(); };
+struct G6E4O_6E4_006E4270 { virtual void vfn_0x0(); virtual void AddRef(); };
 struct G6E4Sa_6E4_006E4270 { virtual void s0_006E4270(); virtual void s1(); virtual void s2(); virtual void s3_006E4270(); virtual void s4_006E4270();
     virtual int Create(u32_006E4270 clsid, u32_006E4270 iid, void *out); };
 struct G6E4Sb_6E4_006E4270 { virtual void s0_006E4270(); virtual void s1(); virtual void s2(); virtual void *Alloc(int n); virtual void Free(void *p); };

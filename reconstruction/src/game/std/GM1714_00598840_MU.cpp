@@ -6,7 +6,7 @@ extern std::vector<unsigned long> g_idx_8840_00598840_00598840;
 void __cdecl FindNonSwitch_8840_00598840_00598840(std::vector<unsigned long> *idx, Args_8840_00598840_00598840 *a, int n);
 float __cdecl ParseFloat_8840_00598840_00598840(Arg_8840_00598840_00598840 *a);
 bool __cdecl FindSwitch_8840_00598840_00598840(std::vector<unsigned long> *idx, Args_8840_00598840_00598840 *a, const char *name, int n);
-struct Eff_8840_00598840_00598840 { char p[0x3d8]; float lifeMax, lifeMin; char q[0x42c-0x3e0]; float f42c; };
+struct Eff_8840_00598840_00598840 { char pad_u1[0x3d8]; float lifeMax, lifeMin; char q[0x42c-0x3e0]; float f42c; };
 #pragma code_seg(".text$00598840")
 void __stdcall Parse_8840_00598840_00598840(Args_8840_00598840_00598840 *a, Eff_8840_00598840_00598840 *e)
 {

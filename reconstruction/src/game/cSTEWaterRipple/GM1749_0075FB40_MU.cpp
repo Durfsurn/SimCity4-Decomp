@@ -9,7 +9,7 @@ struct R_0075FB40_0075FB40 {
     bool Overlaps(const A_0075FB40_0075FB40 &a) const { return r >= a.x0 && l <= a.x1 && b >= a.y0 && t <= a.y1; }
 };
 struct G1749_0075FB40_0075FB40 {
-    char pad0[0x18];
+    char pad_0xad0[0x18];
     R_0075FB40_0075FB40 rc;
     std::vector<Sh_0075FB40_0075FB40> v;
     static bool __stdcall Intersects(A_0075FB40_0075FB40 *a, G1749_0075FB40_0075FB40 *b);

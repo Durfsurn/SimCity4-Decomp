@@ -441,13 +441,13 @@ struct Val6125B0_006125B0 { unsigned first; Dt6125B0_006125B0 second; Val6125B0_
 struct It6125B0_006125B0 { void *n; void *ht; };
 struct Pr6125B0_006125B0 { It6125B0_006125B0 first; bool second; };
 struct HM6125B0_006125B0 {
-    char pad[0x10]; unsigned num;
+    char pad_0xad[0x10]; unsigned num;
     void resize_004f0940_006125B0(unsigned n);
     Pr6125B0_006125B0 insert_unique_noresize_00611890_006125B0(const Val6125B0_006125B0 &v);
     Pr6125B0_006125B0 insert(const Val6125B0_006125B0 &v) { resize_004f0940_006125B0(num + 1); return insert_unique_noresize_00611890_006125B0(v); }
 };
 struct Mgr613_006125B0 {
-    char pad[0x30]; HM6125B0_006125B0 map;
+    char pad_0xad[0x30]; HM6125B0_006125B0 map;
     void AddShadowMappingByEdges(int a, unsigned key, unsigned b, unsigned c, unsigned char e);
 };
 #pragma code_seg(".text$006125B0")

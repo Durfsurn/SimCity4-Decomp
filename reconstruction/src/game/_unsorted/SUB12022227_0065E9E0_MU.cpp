@@ -1,6 +1,6 @@
 #include <list>
 struct Sg19_0065E9E0 { int a, b; float lo, hi; };
-struct C19_0065E9E0 { char p[0x48]; std::list<Sg19_0065E9E0> lst; bool F(const Sg19_0065E9E0* s); };
+struct C19_0065E9E0 { char pad_u1[0x48]; std::list<Sg19_0065E9E0> lst; bool F(const Sg19_0065E9E0* s); };
 #pragma code_seg(".text$0065E9E0")
 bool C19_0065E9E0::F(const Sg19_0065E9E0* s)
 {

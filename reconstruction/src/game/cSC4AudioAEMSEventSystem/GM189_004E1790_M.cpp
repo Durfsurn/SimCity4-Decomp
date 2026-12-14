@@ -8,7 +8,7 @@ struct G189N_004E1790 { G189N_004E1790 *next, *prev; G189T_004E1790 *obj; };
 extern void (*DAT_00b107e0)(int);
 void FUN_0090cf63(void *);
 struct G189S_004E1790 {
-    char pad[0x138]; G189N_004E1790 *head;
+    char pad_0xad[0x138]; G189N_004E1790 *head;
     bool F(int key);
 };
 #pragma code_seg(".text$004E1790")

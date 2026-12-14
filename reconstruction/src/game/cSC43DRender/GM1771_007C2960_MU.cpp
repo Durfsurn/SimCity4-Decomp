@@ -15,7 +15,7 @@ struct Blt7C_007C2960 { V4 V1 V1 virtual void Blit(void *, int, int, int, int, i
 extern Blt7C_007C2960 *DAT_00b4e1f0_007C2960;
 extern void *DAT_00b4e1e4_007C2960;
 extern void *DAT_00b4e1e8_007C2960;
-struct R7C_007C2960 { char p[0x64]; unsigned char full; char p65[3]; int w, h; char p70[0x258 - 0x70]; int ox, oy; };
+struct R7C_007C2960 { char pad_u1[0x64]; unsigned char full; char pad_0x65[3]; int w, h; char pad_0x70[0x258 - 0x70]; int ox, oy; };
 #pragma code_seg(".text$007C2960")
 char __fastcall FUN_007c2960_007C2960(R7C_007C2960 *s, int, int x, int y, int w, int h)
 {

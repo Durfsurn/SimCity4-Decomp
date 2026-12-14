@@ -1,6 +1,6 @@
 struct G117K_U_007D1890 { virtual void v0(); virtual void AddRef(); virtual void Release(); };
 struct G117K_007D1890 {
-    char pad[0x40]; G117K_U_007D1890 *p;
+    char pad_0xad[0x40]; G117K_U_007D1890 *p;
     void S7cf780(); bool S7cfe10(); void S7d13c0();
     void Init(G117K_U_007D1890 *n);
 };

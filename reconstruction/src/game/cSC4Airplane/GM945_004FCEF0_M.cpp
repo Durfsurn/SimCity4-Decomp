@@ -76,7 +76,7 @@ struct G235X_004FCEF0 { virtual void v0(); virtual void v1(); virtual void v2();
     virtual void B(int a); virtual void A(int a); };
 G235X_004FCEF0 *G235Get_00602640();
 struct G235_004FCEF0 {
-    char pad[0x1e8]; char flag; char pad1[3]; int state; char pad2[0x230 - 0x1f0]; int m230;
+    char pad_0xad[0x1e8]; char flag; char pad_0xad1[3]; int state; char pad_0x1f0[0x230 - 0x1f0]; int m230;
     void F(int s);
 };
 #pragma code_seg(".text$004FCEF0")

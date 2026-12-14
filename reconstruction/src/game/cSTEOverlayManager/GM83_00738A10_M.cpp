@@ -1,5 +1,5 @@
 struct C83_00738A10 {
-    char pad0[0x15]; bool flag; char pad1[0x82]; char *tbl;
+    char pad_0xad0[0x15]; bool flag; char pad_0xad1[0x82]; char *tbl;
     void F_00738230(int i, void *p);
     void F_00737D40(int i);
     void M(int i);

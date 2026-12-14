@@ -7,7 +7,7 @@
 struct Vec3_007D5710 { float x, y, z; };
 struct Box_007D5710 { Vec3_007D5710 a; Vec3_007D5710 b; };
 struct Color_007D5710 { float r, g, b, a; };
-struct Xf_007D5710 { char b0, b1; char pad[2]; float m[3][3]; float t[3]; float s; };
+struct Xf_007D5710 { char b0, b1; char pad_0xad[2]; float m[3][3]; float t[3]; float s; };
 struct IInst_007D5710 {
     V1 V1 virtual void Release(); virtual void* GetModel();
     V4 virtual void GetBox(Box_007D5710*); virtual void GetXf(Xf_007D5710*); virtual void GetBounds(Vec3_007D5710*, Vec3_007D5710*);
@@ -19,13 +19,13 @@ struct IMeshes_007D5710 {
 };
 struct State { unsigned flags; int c0, c1, c2; };
 struct IDev_007D5710 { V16 V16 virtual void SetColor(int, int, int); virtual void SetAlpha(float); };
-struct Opt_007D5710 { char p0[0x17c]; char b17c; char p1[0x35c-0x17d]; char b35c; char p2[0x3dc-0x35d]; char b3dc; };
-struct Far_007D5710 { char p0[0x184]; float f184; };
-struct Env_007D5710 { char p0[0xc]; Opt_007D5710* o; char p1[0x24-0x10]; Far_007D5710* f; };
-struct Cam_007D5710 { char p0[0x154]; float f154; };
+struct Opt_007D5710 { char pad_u1[0x17c]; char b17c; char pad_0x17d[0x35c-0x17d]; char b35c; char pad_0x35d[0x3dc-0x35d]; char b3dc; };
+struct Far_007D5710 { char pad_u2[0x184]; float f184; };
+struct Env_007D5710 { char pad_u3[0xc]; Opt_007D5710* o; char pad_0x10[0x24-0x10]; Far_007D5710* f; };
+struct Cam_007D5710 { char pad_u4[0x154]; float f154; };
 struct Ctx_007D5710 {
-    char p0[0x24]; Cam_007D5710* cam; char p1[8]; IDev_007D5710* dev; char p2[4]; Env_007D5710* env;
-    char p3[0x94-0x3c]; int c0, c1, c2; char p4[0x1f8-0xa0]; char tinted;
+    char pad_u5[0x24]; Cam_007D5710* cam; char pad_u6[8]; IDev_007D5710* dev; char pad_u7[4]; Env_007D5710* env;
+    char pad_0x3c[0x94-0x3c]; int c0, c1, c2; char pad_0xa0[0x1f8-0xa0]; char tinted;
     void DrawBoundingBox_007D5710(Box_007D5710*, Color_007D5710*);
     void SetModelTransform_007D5710(Xf_007D5710*);
     void SetModelShade_007D5710(IInst_007D5710*, int*);

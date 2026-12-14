@@ -2,7 +2,7 @@
 #include <stddef.h>
 #include <new>
 typedef unsigned int u32_004A3770;
-struct G6DCO_6DC_004A3770 { virtual void a0_004A3770(); virtual void AddRef(); };
+struct G6DCO_6DC_004A3770 { virtual void vfn_0x0(); virtual void AddRef(); };
 struct G6DCSa_6DC_004A3770 { virtual void s0_004A3770(); virtual void s1(); virtual void s2(); virtual void s3_004A3770(); virtual void s4_004A3770();
     virtual int Create(u32_004A3770 clsid, u32_004A3770 iid, void *out); };
 struct G6DCSb_6DC_004A3770 { virtual void s0_004A3770(); virtual void s1(); virtual void s2(); virtual void *Alloc(int n); virtual void Free(void *p); };
@@ -42,9 +42,9 @@ template <class T, class U> inline bool operator!=(const A6DC_004A3770<T> &, con
 typedef std::list<G6DCO_6DC_004A3770 *, A6DC_004A3770<G6DCO_6DC_004A3770 *> > OL6DC_004A3770;
 struct G230K_Out_004A3770 { virtual void o0_004A3770(); virtual void o1(); virtual void Release(); };
 struct G230K_Vec_004A3770 { G230K_Out_004A3770 *vt; G6DCO_6DC_004A3770** b; G6DCO_6DC_004A3770** e; };
-struct G230K_Q_004A3770 { virtual void q0_004A3770(); virtual void q1_004A3770(); virtual void q2_004A3770(); virtual void q3_004A3770(); virtual void q4_004A3770(); virtual void q5_004A3770();
+struct G230K_Q_004A3770 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();
     virtual bool Get(u32_004A3770 id, int one, G230K_Vec_004A3770** out); };
-struct G230K_P_004A3770 { virtual void p0_004A3770(); virtual void p1(); virtual void p2_004A3770(); virtual void p3_004A3770(); virtual void p4_004A3770(); virtual void p5_004A3770();
+struct G230K_P_004A3770 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14();
     virtual G230K_Q_004A3770* GetQ(); };
 struct G230K_X_004A3770 {
     static bool __stdcall Fn_004A3770(OL6DC_004A3770* l, G230K_P_004A3770* p);

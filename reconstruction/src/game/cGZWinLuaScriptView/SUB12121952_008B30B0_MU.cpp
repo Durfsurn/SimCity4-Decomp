@@ -89,9 +89,9 @@ void F8B28B0_008B30B0(cRZString *s);
 struct cHost8B30B0_008B30B0 : Fill<0x128 / 4>
 {
 	virtual void Out_008B30B0(const cRZString *s) = 0;   // +0x128
-	char pad[0x138 - 4];
+	char pad_0x4[0x138 - 4];
 	int f138;
-	char pad2[0x150 - 0x13c];
+	char pad_0x13c[0x150 - 0x13c];
 	LS_008B30B0 l150;
 	void Fn8B30B0();
 };

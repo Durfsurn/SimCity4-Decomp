@@ -104,7 +104,7 @@ extern undefined PTR_PTR_00a81174;
 extern undefined PTR_PTR_00a9e0e4;
 extern undefined PTR_PTR_00a9e8ec;
 
-struct G1284R_0057D8D0 { virtual void v0(); virtual void AddRef(); };
+struct G1284R_0057D8D0 { virtual void vfn_0x0(); virtual void AddRef(); };
 #pragma code_seg(".text$0057D8D0")
 int * __stdcall FUN_0057d8d0(int *arg1, int arg2, int *arg3)
 {

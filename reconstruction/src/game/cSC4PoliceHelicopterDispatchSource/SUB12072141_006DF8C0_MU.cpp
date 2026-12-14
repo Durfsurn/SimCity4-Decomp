@@ -1,14 +1,14 @@
 struct IObj_006DF8C0 {
-    virtual void f0_006DF8C0();
+    virtual void vfn_0x0();
     virtual void AddRef();
-    virtual void f2(); virtual void f3_006DF8C0(); virtual void f4_006DF8C0();
+    virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10();
     virtual void Subscribe(void* who, unsigned long msg);
 };
 struct IMgr_006DF8C0 {
-    virtual void f0_006DF8C0(); virtual void f1(); virtual void f2(); virtual void f3_006DF8C0();
-    virtual void f4_006DF8C0(); virtual void f5_006DF8C0(); virtual void f6_006DF8C0(); virtual void f7();
-    virtual void f8_006DF8C0(); virtual void f9_006DF8C0(); virtual void f10(); virtual void f11_006DF8C0();
-    virtual void f12_006DF8C0();
+    virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc();
+    virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c();
+    virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c();
+    virtual void vfn_0x30();
     virtual void Register(void* p);
 };
 extern IObj_006DF8C0* g_b43cec_006DF8C0;
@@ -18,7 +18,7 @@ struct Thing_006DF8C0 {
     int vt;
     char sub[8];
     char inited;
-    char pad[11];
+    char pad_0xad[11];
     IObj_006DF8C0* a;
     int x1c;
     IObj_006DF8C0* b;

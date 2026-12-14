@@ -21,14 +21,14 @@ public:
     virtual void v0();
     int m4;
     RefPtr<cIGZUnknown> m8;
-    char pad0c[0x24 - 0x0c];
+    char pad_0xc[0x24 - 0x0c];
     RefPtr<cIGZUnknown> m24;
-    char pad28[0x3d - 0x28];
+    char pad_0x28[0x3d - 0x28];
     bool m3d;
     bool m3e;
-    char pad3f[0x50 - 0x3f];
+    char pad_0x3f[0x50 - 0x3f];
     bool m50;
-    char pad51[0x84 - 0x51];
+    char pad_0x51[0x84 - 0x51];
     bool m84;
     Buf m88;
     Buf m94;

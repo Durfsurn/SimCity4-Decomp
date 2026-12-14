@@ -6,15 +6,15 @@ struct LN_0055FB50 { LN_0055FB50* next; LN_0055FB50* prev; PairIF_0055FB50 data;
 struct cSC4TrafficAutomataManager_0055FB50 {
     cSC4TrafficAutomataManager_0055FB50();
     void* vt0; void* vt1; void* vt2; void* vt3;
-    char pad10[0xa40 - 0x10];
+    char pad_0x10[0xa40 - 0x10];
     int m_a40; int m_a44; unsigned m_a48;
-    char pad4c[0xa8c - 0xa4c];
+    char pad_0xa4c[0xa8c - 0xa4c];
     int m_a8c; int m_a90;
     LN_0055FB50* m_list;   // 0xa94
     LN_0055FB50* m_cur;    // 0xa98
-    char pad9c[0xaa4 - 0xa9c];
+    char pad_0xa9c[0xaa4 - 0xa9c];
     float m_aa4;
-    char padaa8[0xae0 - 0xaa8];
+    char pad_0xaa8[0xae0 - 0xaa8];
     int m_ae0;
 };
 __forceinline void PushBack_0055FB50(LN_0055FB50* head, const PairIF_0055FB50& p)

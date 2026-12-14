@@ -12,7 +12,7 @@ inline void Slash373f_00813C50(RZ373f_00813C50 &r)
     }
 }
 struct T373f_00813C50 {
-    char pad[0x1c];
+    char pad_0xad[0x1c];
     RZ373f_00813C50 s;
     void F(RZ373f_00813C50 *o);
 };

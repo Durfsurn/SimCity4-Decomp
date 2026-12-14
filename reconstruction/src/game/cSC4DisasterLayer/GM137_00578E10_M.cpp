@@ -1,4 +1,4 @@
-struct G137Msg_00578E10 { virtual void s0(); virtual void s1(); virtual void s2(); virtual void s3(); virtual unsigned Type(); };
+struct G137Msg_00578E10 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual unsigned Type(); };
 struct G137Pri_00578E10 { void A_00578BA0(G137Msg_00578E10* m); void B_005784B0(G137Msg_00578E10* m); };
 struct G137Sec_00578E10 {
 	bool DoMessage(G137Msg_00578E10* m);

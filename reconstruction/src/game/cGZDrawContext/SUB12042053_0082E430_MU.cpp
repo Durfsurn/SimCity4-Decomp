@@ -8,11 +8,11 @@ struct G1713Poly_0082E430 {
 };
 struct G1713Sink_0082E430 { virtual void v0_0082E430(); virtual void v1_0082E430(); virtual void v2_0082E430(); virtual void v3(); virtual void v4(); virtual void v5_0082E430(); virtual void v6_0082E430(); virtual void v7_0082E430(); virtual void v8_0082E430(); virtual void v9_0082E430(); virtual void v10_0082E430(); virtual void v11_0082E430(); virtual void v12_0082E430(); virtual void v13_0082E430(); virtual void v14_0082E430(); virtual void v15_0082E430(); virtual void v16_0082E430(); virtual void v17_0082E430(); virtual void v18_0082E430(); virtual void v19_0082E430(); virtual void v20_0082E430(); virtual void v21_0082E430(); virtual void Span(unsigned *p, int n); };
 struct G1713R_0082E430_0082E430 {
-    char pad0[0x28];
+    char pad_0xad0[0x28];
     G1713Sink_0082E430 *sink;
-    char pad1[0x34 - 0x2c];
+    char pad_0x2c[0x34 - 0x2c];
     int xmin, ymin, xmax, ymax;
-    char pad2[0xb8 - 0x44];
+    char pad_0x44[0xb8 - 0x44];
     std::vector<unsigned int> v;
     void F(const char *verts, int n);
 };

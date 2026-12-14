@@ -6,7 +6,7 @@
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
 typedef unsigned short ushort;
-struct TrafficStats { char pad[0x118]; ushort road, rail, highway, street; char p1[4]; ushort avenue, subway, elrail, monorail; char p2[2]; ushort dirtroad, groundhwy; char p3[2]; ushort pothole; char p4[2]; ushort bus; char p5[0x12]; ushort train; char p6[0x12]; ushort subwaySt; char p7[0x12]; ushort elevated; char p8[0x12]; ushort monorailSt; char p9[0x12]; ushort freight; char pa[0x12]; ushort rapid; };
+struct TrafficStats { char pad_0xad[0x118]; ushort road, rail, highway, street; char pad_u1[4]; ushort avenue, subway, elrail, monorail; char pad_u2[2]; ushort dirtroad, groundhwy; char pad_u3[2]; ushort pothole; char pad_u4[2]; ushort bus; char pad_u5[0x12]; ushort train; char pad_u6[0x12]; ushort subwaySt; char pad_u7[0x12]; ushort elevated; char pad_u8[0x12]; ushort monorailSt; char pad_u9[0x12]; ushort freight; char pad_u10[0x12]; ushort rapid; };
 struct cISC4Sim { V4 V4 V4 V1 virtual void SetVar(const char *name, double v); };
 struct cNetMgr { V16 V16 V1 V1 virtual TrafficStats *GetStats(); };
 struct cCounter { V4 V4 V1 virtual int Count(int type, int stage); };

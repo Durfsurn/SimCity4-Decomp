@@ -77,13 +77,13 @@ extern undefined PTR_FUN_00a8738c_0047B100;
 extern undefined PTR_FUN_00a8ceb8_0047B100;
 struct LotCfg47_0047B100 { char d[0x34]; };
 struct Data47_0047B100 {
-    char pad[0x90];
+    char pad_0xad[0x90];
     std::vector<LotCfg47_0047B100> v;
 };
 struct Ed47_0047B100 {
-    char pad[0x190];
+    char pad_0xad[0x190];
     Data47_0047B100 *data;
-    char pad194[0x1b0 - 0x194];
+    char pad_0x194[0x1b0 - 0x194];
     LotCfg47_0047B100 *sel;
     int idx;
     bool capturing;

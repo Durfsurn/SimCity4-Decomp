@@ -7,7 +7,7 @@ struct V3_007FBE90 {
     V3_007FBE90 &operator+=(const V3_007FBE90 &o) { x += o.x; y += o.y; z += o.z; return *this; }
 };
 struct Xf_007FBE90 {
-    char pad[0x38];
+    char pad_0xad[0x38];
     float m[3][3];
     V3_007FBE90 t;
     float s;

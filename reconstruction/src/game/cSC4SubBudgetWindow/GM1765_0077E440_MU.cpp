@@ -39,9 +39,9 @@ struct G991_VecU_0077E440 {
 };
 struct G991_Win_0077E440 {
     virtual void v0_0077E440(); virtual void v1_0077E440(); virtual void v2_0077E440();
-    int m4; W_prmw_0077E440<bool> m8; G991_IUnk_0077E440* m0c; G991_IUnk_0077E440* m10; char pad14[0x18];
+    int m4; W_prmw_0077E440<bool> m8; G991_IUnk_0077E440* m0c; G991_IUnk_0077E440* m10; char pad_0xad14[0x18];
     G991_VecS_0077E440 v2c; G991_VecS_0077E440 v38; G991_VecR_0077E440 v44; G991_VecQ_0077E440 v50; std::vector<std::pair<int,int> > v5c; G991_VecS_0077E440 v68; std::vector<unsigned> v74;
-    char pad80[0x24]; void* pa4; void* pa8;
+    char pad_0xad80[0x24]; void* pa4; void* pa8;
     unsigned char on_shutdown(int);
 };
 #pragma code_seg(".text$0077E440")

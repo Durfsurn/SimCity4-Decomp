@@ -28,7 +28,7 @@ struct Text { V1 V1 virtual void s2(); V16 V16 V4 V4 V1 V1 virtual void s45(Str*
 struct Win { V1 V1 virtual void s2(); V1 V1 virtual void s5(); V16 V4 V4 V4 V1 V1 virtual char s36(unsigned, unsigned, Text**); };
 struct Mgr { V4 V1 V1 virtual void s6(Win*); V1 V1 V1 virtual void s10(Win*, int); };
 struct Host { V16 V16 V4 V1 virtual void s37(void*); V1 V1 V1 virtual int s41(Win*); };
-struct Data { char p[0x28]; unsigned v28; };
+struct Data { char pad_u1[0x28]; unsigned v28; };
 struct Key { unsigned a, b, c; };
 extern "C" Win* __cdecl FUN_005f9390(Key*, void*, unsigned);
 extern Mgr* DAT_00b43ce0;
@@ -36,7 +36,7 @@ extern void* DAT_00b43dc8;
 struct Editor {
 	V64 V64 V16 V4 V4 V4 V1 V1 V1 virtual void s159();
 	Host* h;
-	char pad[0x1ec - 8];
+	char pad_0x8[0x1ec - 8];
 	Data* d;
 	void FUN_00480590(int);
 	char DoSetNetworkTileUI();

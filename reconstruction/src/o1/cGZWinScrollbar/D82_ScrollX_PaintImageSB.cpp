@@ -5,8 +5,6 @@
 typedef unsigned int uint32_t;
 typedef unsigned char uint8_t;
 typedef unsigned short uint16_t;
-#define FLD(t, o) (*(t *)((char *)this + (o)))
-#define VF(t, o) (*(t *)((char *)this + (o)))
 #define AT(t, p, o) (*(t *)((char *)(p) + (o)))
 
 template <int N> struct Idx {};
@@ -74,7 +72,7 @@ void __cdecl RZDrawBltEdgeP(void *draw, void *bmp, R4 *r0, R4 *r1, bool b);   //
 
 struct PanelX { bool GZPaint(); };
 
-struct ScrollX { bool PaintImageSB(); };
+struct ScrollX { char pad_0x0[0x24]; int f_0x24; int f_0x28; int f_0x2c; int f_0x30; char pad_0x34[0x38]; void * f_0x6c; char pad_0x70[0x6c]; int f_0xdc; char pad_0xe0[0x1c]; int f_0xfc; int f_0x100; char pad_0x104[0xc]; void * f_0x110; char pad_0x114[0x34]; int f_0x148;  bool PaintImageSB(); };
 #pragma code_seg(".text$009C40F4")
 bool ScrollX::PaintImageSB()
 {
@@ -83,63 +81,63 @@ bool ScrollX::PaintImageSB()
 	R4 dst = *rs;
 	int w = rs->r - rs->l;
 	int h = rs->b - rs->t;
-	if (FLD(int, 0xdc) == 1)
+	if (f_0xdc == 1)
 	{
-		if (FLD(int, 0x148) == 1)
+		if (f_0x148 == 1)
 		{
 			src.l += w;
 			src.r += w;
 		}
 		dst.MoveTo((int *)((char *)this + 0x24));
-		vcall<0x98, void>(FLD(void *, 0x6c), FLD(void *, 0x110), &src, &dst);
+		vcall<0x98, void>(f_0x6c, f_0x110, &src, &dst);
 		src = *rs;
 		src.l += w * 3;
 		src.r += w * 3;
 		dst.l = dst.r;
-		dst.r = FLD(int, 0x2c) - w;
-		vcall<0x9c, void>(FLD(void *, 0x6c), FLD(void *, 0x110), &src, &dst, 0, 0);
+		dst.r = f_0x2c - w;
+		vcall<0x9c, void>(f_0x6c, f_0x110, &src, &dst, 0, 0);
 		src = *rs;
-		int off = (FLD(int, 0x148) == 2) ? w * 5 : w * 4;
+		int off = (f_0x148 == 2) ? w * 5 : w * 4;
 		src.l += off;
 		src.r += off;
 		dst.l = dst.r;
-		dst.r = FLD(int, 0x2c);
-		vcall<0x98, void>(FLD(void *, 0x6c), FLD(void *, 0x110), &src, &dst);
+		dst.r = f_0x2c;
+		vcall<0x98, void>(f_0x6c, f_0x110, &src, &dst);
 		src = *rs;
 		src.l += w * 2;
 		src.r += w * 2;
 		dst = *rs;
-		dst.Shift(FLD(int, 0xfc) + FLD(int, 0x24), FLD(int, 0x28));
-		vcall<0x98, void>(FLD(void *, 0x6c), FLD(void *, 0x110), &src, &dst);
+		dst.Shift(f_0xfc + f_0x24, f_0x28);
+		vcall<0x98, void>(f_0x6c, f_0x110, &src, &dst);
 	}
 	else
 	{
-		if (FLD(int, 0x148) == 1)
+		if (f_0x148 == 1)
 		{
 			src.l += w;
 			src.r += w;
 		}
 		dst.MoveTo((int *)((char *)this + 0x24));
-		vcall<0x98, void>(FLD(void *, 0x6c), FLD(void *, 0x110), &src, &dst);
+		vcall<0x98, void>(f_0x6c, f_0x110, &src, &dst);
 		src = *rs;
 		src.l += w * 3;
 		src.r += w * 3;
 		dst.t = dst.b;
-		dst.b = FLD(int, 0x30) - h;
-		vcall<0x9c, void>(FLD(void *, 0x6c), FLD(void *, 0x110), &src, &dst, 0, 0);
+		dst.b = f_0x30 - h;
+		vcall<0x9c, void>(f_0x6c, f_0x110, &src, &dst, 0, 0);
 		src = *rs;
-		int off = (FLD(int, 0x148) == 2) ? w * 5 : w * 4;
+		int off = (f_0x148 == 2) ? w * 5 : w * 4;
 		src.l += off;
 		src.r += off;
 		dst.t = dst.b;
-		dst.b = FLD(int, 0x30);
-		vcall<0x98, void>(FLD(void *, 0x6c), FLD(void *, 0x110), &src, &dst);
+		dst.b = f_0x30;
+		vcall<0x98, void>(f_0x6c, f_0x110, &src, &dst);
 		src = *rs;
 		src.l += w * 2;
 		src.r += w * 2;
 		dst = *rs;
-		dst.Shift(FLD(int, 0x24), FLD(int, 0x100) + FLD(int, 0x28));
-		vcall<0x98, void>(FLD(void *, 0x6c), FLD(void *, 0x110), &src, &dst);
+		dst.Shift(f_0x24, f_0x100 + f_0x28);
+		vcall<0x98, void>(f_0x6c, f_0x110, &src, &dst);
 	}
 	return true;
 }

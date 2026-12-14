@@ -7,11 +7,11 @@ struct G127_Own_00801FC0 {
 };
 struct G127_Obj_00801FC0 {
     G127_Own_00801FC0 *owner;
-    char pad[0x3c - 4];
+    char pad_0x4[0x3c - 4];
     G127_Bnd_00801FC0 b;
-    char pad2[0x72 - 0x54];
+    char pad_0x54[0x72 - 0x54];
     char dirty;
-    char pad3[5];
+    char pad_0xad3[5];
 };
 struct G127_Sub_00801FC0 {
     void GetBounds(G127_Bnd_00801FC0 *out);

@@ -25,7 +25,7 @@ void *__cdecl GlobalHeapAlloc_009133da(int n);
 struct G153_D_0061B880 {
     int pad[1];
     int f4;
-    char pad2[0xf8];
+    char pad_0xad2[0xf8];
     int f100;
     void SetUnderTexture(int v);
 };

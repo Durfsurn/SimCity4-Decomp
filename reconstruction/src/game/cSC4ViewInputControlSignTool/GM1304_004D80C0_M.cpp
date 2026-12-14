@@ -8,13 +8,13 @@ struct Obj_4D80C0 { const void *vt; Str_4D80C0 s; ~Obj_4D80C0() { vt = gm1304_vt
 struct Base_4D80C0 { ~Base_4D80C0(); char d[0x30]; };
 struct cSC4ViewInputControlSignTool : Base_4D80C0 {
     RP_4D80C0 f30;
-    char pad0[8];
+    char pad_0xad0[8];
     Obj_4D80C0 f3c;
-    char pad1[0xc];
+    char pad_0xad1[0xc];
     Obj_4D80C0 f50;
-    char pad2[0x10];
+    char pad_0xad2[0x10];
     Obj_4D80C0 f68;
-    char pad3[0xc];
+    char pad_0xad3[0xc];
     RP_4D80C0 f7c;
     ~cSC4ViewInputControlSignTool();
 };

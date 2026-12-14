@@ -47,13 +47,13 @@ struct cSC4Automaton_4ED90_0054ED90 {
     virtual void Stop(int a, int b, int c, int d);   // +0x210 (slot 132)
     V2
     virtual void Remove();                   // +0x21c (slot 135)
-    char pad[0x1ec - 4];
+    char pad_0x4[0x1ec - 4];
     cISC4NetOcc_4ED90_0054ED90 *occ;                  // +0x1ec
 };
 struct ListNode_4ED90_0054ED90 { ListNode_4ED90_0054ED90 *next; ListNode_4ED90_0054ED90 *prev; cSC4Automaton_4ED90_0054ED90 *a; };
 struct A1_4ED90_0054ED90 { bool f(cISC4NetOcc_4ED90_0054ED90 *o); };
 struct cSC4TrafficAutomataManager_4ED90_0054ED90 : A1_4ED90_0054ED90 {
-    char pad[0x44];
+    char pad_0xad[0x44];
     ListNode_4ED90_0054ED90 *list;
     bool HandleRemoveNetworkOccupant(cISC4NetOcc_4ED90_0054ED90 *occ);
 };

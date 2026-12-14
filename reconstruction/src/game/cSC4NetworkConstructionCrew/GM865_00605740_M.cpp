@@ -13,7 +13,7 @@ struct Veh2 { V1 virtual void AddRef(); V16 V4 V4 V4 virtual void s30(int, int);
 struct Fac2 { V4 V4 V4 V1 V1 V1 virtual Veh2* Create(unsigned, V2*, unsigned, K2*, int, int, int); };
 struct Mgr2 { V16 V16 V4 V4 V1 V1 V1 virtual Fac2* s43(); };
 extern Mgr2* g2_b43cec;
-struct Info2 { char p[4]; unsigned inst; Veh2* veh; char p2[0xd]; bool b19; char p3[2]; Occ2* occ; };
+struct Info2 { char pad_u1[4]; unsigned inst; Veh2* veh; char pad_u2[0xd]; bool b19; char pad_u3[2]; Occ2* occ; };
 struct Crew2 { void F(Occ2* occ, Info2* info); };
 #pragma code_seg(".text$00605740")
 void Crew2::F(Occ2* occ, Info2* info)

@@ -24,11 +24,11 @@ struct Occ879_00607AD0 {
 };
 struct Tmr879_00607AD0 { void Restart(); };
 struct Crew879_00607AD0 {
-    unsigned x0; int x4; Occ879_00607AD0* x8; int xc; char pad0[0x1c - 0x10]; int x1c; Tmr879_00607AD0 x20; char pad1[0x38 - 0x21];
-    unsigned char x38; char pad2[0x5c - 0x39]; char x5c[8]; W_prmw_00607AD0<int> x64; char pad3[0x74 - 0x68]; char x74;
+    unsigned x0; int x4; Occ879_00607AD0* x8; int xc; char pad_0x10[0x1c - 0x10]; int x1c; Tmr879_00607AD0 x20; char pad_0x21[0x38 - 0x21];
+    unsigned char x38; char pad_0x39[0x5c - 0x39]; char x5c[8]; W_prmw_00607AD0<int> x64; char pad_0x68[0x74 - 0x68]; char x74;
 };
 struct NCC879_00607AD0 {
-    void* vt; W_prmw_00607AD0<unsigned> x4; char pad[0x18 - 8]; int x18;
+    void* vt; W_prmw_00607AD0<unsigned> x4; char pad_0x8[0x18 - 8]; int x18;
     unsigned char Stop_00607AD0(Crew879_00607AD0*, int);
     bool GetNext_00607AD0(int*, Occ879_00607AD0* const*, Occ879_00607AD0**, bool*);
     int Particles_00607AD0(Occ879_00607AD0*);

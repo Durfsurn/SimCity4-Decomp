@@ -12,7 +12,7 @@ struct DMap878 { Dem878 **FUN_00497a00(const unsigned *key); };
 struct Sim878 { V4 V4 V4 virtual void s12(unsigned id, int v); };
 extern Sim878 *DAT_00b43dc0;
 struct DS878 {
-    char pad[0x50];
+    char pad_0xad[0x50];
     DMap878 map;
     void FUN_006a4e70();
     void DoDailySimulation();

@@ -5,7 +5,7 @@ struct F6Str_005A0350_005A0350_005A0350 { int vt; char* b; char* e; char* cap; i
 struct F6Toks_005A0350_005A0350_005A0350 { F6Str_005A0350_005A0350_005A0350* first; F6Str_005A0350_005A0350_005A0350* last; F6Str_005A0350_005A0350_005A0350* end; };
 struct F6UVec_005A0350_005A0350_005A0350 { unsigned* first; unsigned* last; unsigned* end; };
 struct F6Rec_005A0350_005A0350_005A0350 {
-    char* b; char* e; char* cap; int mC; unsigned m10; char p14[0x64 - 0x14]; short m64; char p66[0x6c - 0x66];
+    char* b; char* e; char* cap; int mC; unsigned m10; char pad_0x14[0x64 - 0x14]; short m64; char pad_0x66[0x6c - 0x66];
     F6Rec_005A0350_005A0350_005A0350* Ctor();
     void Assign(const char* b, const char* e);
     F6Rec_005A0350_005A0350_005A0350* Copy(const F6Rec_005A0350_005A0350_005A0350* src);
@@ -22,8 +22,8 @@ struct F6Vec_005A0350_005A0350_005A0350 { F6Rec_005A0350_005A0350_005A0350* firs
     }
 };
 struct F6Parser_005A0350_005A0350_005A0350 {
-    char p0[0x434]; int m434, m438; char p43c[0x44c - 0x43c]; F6Vec_005A0350_005A0350_005A0350 recs; char p458[0x4a0 - 0x458];
-    short m4a0; char p4a2[0x4ac - 0x4a2]; char m4ac;
+    char pad_u1[0x434]; int m434, m438; char pad_0x43c[0x44c - 0x43c]; F6Vec_005A0350_005A0350_005A0350 recs; char pad_0x458[0x4a0 - 0x458];
+    short m4a0; char pad_0x4a2[0x4ac - 0x4a2]; char m4ac;
     void ParseOpts(F6Toks_005A0350_005A0350_005A0350* t, F6Rec_005A0350_005A0350_005A0350* r);
 };
 struct F6Err_005A0350_005A0350_005A0350 { char d[28]; };

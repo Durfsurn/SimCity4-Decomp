@@ -11,9 +11,9 @@ public:
 	bool DecodeMono(void *a, void *b);                       // 0x0096B34F
 	bool DecodeStereo(void *a, void *b, void *c, void *d);   // 0x0096B544
 
-	char pad[0xF6A];
+	char pad_0xad[0xF6A];
 	uint16_t format;       // +0xF6A
-	char pad2[0xF80 - 0xF6C];
+	char pad_0xf6c[0xF80 - 0xF6C];
 	int remaining;         // +0xF80
 };
 

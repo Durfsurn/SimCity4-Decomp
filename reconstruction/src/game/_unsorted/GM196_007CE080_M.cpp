@@ -1,5 +1,5 @@
 struct G196C_007CE080 {
-    char pad[0xf0]; float f0; char p1[0x108-0xf4]; int lvl; 
+    char pad_0xad[0xf0]; float f0; char pad_0xf4[0x108-0xf4]; int lvl; 
     bool Set_007cdc50(float v);
     bool ZoomIn();
 };

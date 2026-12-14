@@ -43,15 +43,15 @@ struct G153T_005BD340 {
     virtual void b64();
     virtual void S68(int a);
 };
-struct G153Cfg_005BD340 { char pad[0xc]; unsigned flags; bool G4() const { return ((flags >> 4) & 1) != 0; } bool G5() const { return ((flags >> 5) & 1) != 0; } bool G6() const { return ((flags >> 6) & 1) != 0; } };
+struct G153Cfg_005BD340 { char pad_0xad[0xc]; unsigned flags; bool G4() const { return ((flags >> 4) & 1) != 0; } bool G5() const { return ((flags >> 5) & 1) != 0; } bool G6() const { return ((flags >> 6) & 1) != 0; } };
 extern G153S_005BD340 *DAT_00b43d5c;
 extern G153T_005BD340 *DAT_00b43dbc;
 struct G153_005BD340 {
-    char pad[0xc];
+    char pad_0xad[0xc];
     G153Cfg_005BD340 *cfg;
-    char pad2[0x25 - 0x10];
+    char pad_0x10[0x25 - 0x10];
     char f25;
-    char pad3[0x40 - 0x26];
+    char pad_0x26[0x40 - 0x26];
     char f40;
     void F005bcdd0();
     void Stop(int u);

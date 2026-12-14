@@ -21,7 +21,7 @@ extern Vec3_007D8B20 g_b0dca4_007D8B20;
 __forceinline unsigned char ToB_007D8B20(float f) { float t = f + 49152.0f; unsigned i = *(unsigned*)&t - 0x47400000; return (unsigned char)((unsigned char)i - (unsigned char)(i >> 8)); }
 struct cSC4LightingManager_007D8B20 {
     V16 V4 V1 V1 V1 virtual Vec3_007D8B20* Color_007D8B20(Vec3_007D8B20*, const Vec3_007D8B20*);
-    char pad[0x1d0]; bool m1d4;
+    char pad_0xad[0x1d0]; bool m1d4;
     void GetTerrainNormalClamped_007D8B20(float, float, Vec3_007D8B20*);
     float ShadowDepth_007D8B20(const Vec3_007D8B20*);
     Vec3_007D8B20* BendShadowedNormal_007D8B20(Vec3_007D8B20*, const Vec3_007D8B20*, float);

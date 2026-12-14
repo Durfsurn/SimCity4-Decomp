@@ -12,7 +12,7 @@ struct Ent881_007BCA60 : Hd881_007BCA60, Str881_007BCA60 {};
 struct Cur881_007BCA60 { int x; Cur881_007BCA60(int); ~Cur881_007BCA60(); };
 typedef std::list<Ent881_007BCA60> L881_007BCA60;
 struct Alb881_007BCA60 {
-  char p0[0x20]; int m20; char p1[0x74 - 0x24]; L881_007BCA60 lst; Ent881_007BCA60 cur;
+  char pad_u1[0x20]; int m20; char pad_0x24[0x74 - 0x24]; L881_007BCA60 lst; Ent881_007BCA60 cur;
   int SaveDescriptionOfFile_007BCA60();
   void set_image_count_text_007BCA60(int, int);
   char GoToGraphic_007BCA60(Ent881_007BCA60*);

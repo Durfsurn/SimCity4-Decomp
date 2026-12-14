@@ -1,7 +1,7 @@
 struct N_00526320 { N_00526320* next; unsigned key; unsigned short val; };
 struct V_00526320 { N_00526320** b; N_00526320** e; unsigned size() const { return e - b; } N_00526320*& at(unsigned i) { return b[i]; } };
 struct T_00526320 {
-  char pad[0xa38]; V_00526320 bk;
+  char pad_0xad[0xa38]; V_00526320 bk;
   unsigned bn(unsigned k) const { return k % bk.size(); }
   unsigned short Get(unsigned k);
 };

@@ -1,6 +1,6 @@
 struct G35P { void Cp(int a, int b, G35P** x); int a, b, c, d; };
 struct G35Q2 { void Cp(G35Q2* src); int a,b,c; int d,e,f,g; };
-struct G35T { unsigned char n; char p1[3]; unsigned char key; char p2[3]; int dflt; struct E { unsigned char k; char p[3]; int v; }* tab; int M(unsigned char k); };
+struct G35T { unsigned char n; char pad_u1[3]; unsigned char key; char pad_u2[3]; int dflt; struct E { unsigned char k; char p[3]; int v; }* tab; int M(unsigned char k); };
 #pragma code_seg(".text$005B0F40")
 void F5B0F40(G35P* first, G35P* last, G35P* src) { for (G35P* p = first; p != last; p++) { if (src != p) p->Cp(src->a, src->b, &first); p->d = src->d; } }
 #pragma code_seg(".text$007146B0")

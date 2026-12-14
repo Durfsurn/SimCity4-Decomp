@@ -18,7 +18,7 @@ struct IDB_490_00698490 { V1 V1 V1 virtual bool Load(void*, u32_00698490, IUnk_4
 struct HN_490_00698490 { HN_490_00698490* next; u32_00698490 key; char val[4]; };
 struct HT_490_00698490 { HN_490_00698490** b; HN_490_00698490** e; };
 extern HT_490_00698490 g_ht490_00698490;
-struct Sim_490_00698490 { char pad[0x24]; IDB_490_00698490* m24; char LoadBuildingProperties(IA_490_00698490* a, u32_00698490 id); };
+struct Sim_490_00698490 { char pad_0xad[0x24]; IDB_490_00698490* m24; char LoadBuildingProperties(IA_490_00698490* a, u32_00698490 id); };
 template <class T> inline T *W_addr_00698490(T &r) { return &r; }
 #pragma code_seg(".text$00698490")
 char Sim_490_00698490::LoadBuildingProperties(IA_490_00698490* a, u32_00698490 id)

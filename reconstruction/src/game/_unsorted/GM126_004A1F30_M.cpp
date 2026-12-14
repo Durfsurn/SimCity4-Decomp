@@ -9,7 +9,7 @@ struct G126Q_004A1F30 {
   virtual bool M20_004A1F30(G126P_004A1F30 *p, int a);
 };
 struct G126T_004A1F30 {
-  char pad[0x14];
+  char pad_0xad[0x14];
   G126Q_004A1F30 *q;
   bool Fn_004A1F30(G126P_004A1F30 *p);
   void F_004A1F00(G126P_004A1F30 *p, int x);

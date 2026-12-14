@@ -29,7 +29,7 @@ struct F4B_004BDA40 {
     void Reset() { if (p) { O4B_004BDA40 *t = p; p = 0; t->Release(); } }
 };
 struct C4B_004BDA40 {
-    char p0[0x2c]; int state; F4B_004BDA40 obj;
+    char pad_u1[0x2c]; int state; F4B_004BDA40 obj;
     bool Check(O4B_004BDA40 *o);
     bool F(int a, int b, int c);
 };

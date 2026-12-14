@@ -369,40 +369,39 @@ struct O_6CF_006CFBC0 { Q16 Q4 virtual void Set3(void *); };
 struct C_6CF_006CFBC0 { Q16 Q16 Q16 Q1 Q1 virtual O_6CF_006CFBC0 *G50(); };
 struct L1_6CF_006CFBC0 { void *n; void clear(); };
 struct L2_6CF_006CFBC0 { void *n; void clear(); };
-#define FLD_006CFBC0(T, o) (*(T *)((char *)this + (o)))
-struct S_6CF_006CFBC0 { bool Shutdown(); };
+struct S_6CF_006CFBC0 { char pad_0x0[0xd]; char f_0xd; char pad_0xe[0x6]; U_6CF_006CFBC0 * f_0x14; D_6CF_006CFBC0 * f_0x18; char pad_0x1c[0xc]; U_6CF_006CFBC0 * f_0x28;  bool Shutdown(); };
 #pragma code_seg(".text$006CFBC0")
 bool S_6CF_006CFBC0::Shutdown()
 {
-    if (FLD_006CFBC0(char, 0xd))
+    if (f_0xd)
     {
-        FLD_006CFBC0(char, 0xd) = 0;
-        if (FLD_006CFBC0(U_6CF_006CFBC0 *, 0x14))
+        f_0xd = 0;
+        if (f_0x14)
         {
-            FLD_006CFBC0(U_6CF_006CFBC0 *, 0x14)->Release();
-            FLD_006CFBC0(U_6CF_006CFBC0 *, 0x14) = 0;
+            f_0x14->Release();
+            f_0x14 = 0;
         }
-        if (FLD_006CFBC0(D_6CF_006CFBC0 *, 0x18))
+        if (f_0x18)
         {
-            FLD_006CFBC0(D_6CF_006CFBC0 *, 0x18)->M18((char *)this + 4, 0xaa7a014d);
-            FLD_006CFBC0(D_6CF_006CFBC0 *, 0x18)->M18((char *)this + 4, 0x278e6003);
-            FLD_006CFBC0(D_6CF_006CFBC0 *, 0x18)->M18((char *)this + 4, 0xea418d8f);
-            FLD_006CFBC0(D_6CF_006CFBC0 *, 0x18)->M18((char *)this + 4, 0x6ac284f3);
-            FLD_006CFBC0(D_6CF_006CFBC0 *, 0x18)->M18((char *)this + 4, 0x99ef1143);
-            FLD_006CFBC0(D_6CF_006CFBC0 *, 0x18)->M18((char *)this + 4, 0x26d31ec5);
-            FLD_006CFBC0(D_6CF_006CFBC0 *, 0x18)->M18((char *)this + 4, 0x26d31ec4);
-            FLD_006CFBC0(D_6CF_006CFBC0 *, 0x18)->Release();
-            FLD_006CFBC0(D_6CF_006CFBC0 *, 0x18) = 0;
+            f_0x18->M18((char *)this + 4, 0xaa7a014d);
+            f_0x18->M18((char *)this + 4, 0x278e6003);
+            f_0x18->M18((char *)this + 4, 0xea418d8f);
+            f_0x18->M18((char *)this + 4, 0x6ac284f3);
+            f_0x18->M18((char *)this + 4, 0x99ef1143);
+            f_0x18->M18((char *)this + 4, 0x26d31ec5);
+            f_0x18->M18((char *)this + 4, 0x26d31ec4);
+            f_0x18->Release();
+            f_0x18 = 0;
         }
         O_6CF_006CFBC0 *o = (*(C_6CF_006CFBC0 **)&DAT_00b43cec_006CFBC0)->G50();
         if (o)
             o->Set3((char *)this + 4);
         ((L1_6CF_006CFBC0 *)((char *)this + 0x1c))->clear();
         ((L2_6CF_006CFBC0 *)((char *)this + 0x20))->clear();
-        if (FLD_006CFBC0(U_6CF_006CFBC0 *, 0x28))
+        if (f_0x28)
         {
-            U_6CF_006CFBC0 *p = FLD_006CFBC0(U_6CF_006CFBC0 *, 0x28);
-            FLD_006CFBC0(U_6CF_006CFBC0 *, 0x28) = 0;
+            U_6CF_006CFBC0 *p = f_0x28;
+            f_0x28 = 0;
             p->Release();
         }
     }

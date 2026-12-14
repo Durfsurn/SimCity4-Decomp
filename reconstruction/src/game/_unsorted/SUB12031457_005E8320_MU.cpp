@@ -39,7 +39,7 @@ extern cRZString gPrefix_005E8320_005E8320;
 extern "C" int __cdecl IsAlpha_9EF61D_005E8320(int c);
 
 typedef std::map<cRZString, unsigned long> PropMap_005E8320;
-struct cPropHolder_005E8320 { char pad[0x18]; PropMap_005E8320 props; };
+struct cPropHolder_005E8320 { char pad_0xad[0x18]; PropMap_005E8320 props; };
 struct cPropSrc_005E8320 { virtual void s0_005E8320(); virtual void s1(); virtual void s2(); virtual cPropHolder_005E8320 *GetProps(); };
 struct cOwner_005E8320 {
     virtual void o0_005E8320(); virtual void o1(); virtual void o2_005E8320(); virtual void o3_005E8320(); virtual void o4_005E8320(); virtual void o5_005E8320();

@@ -147,9 +147,9 @@ struct G914SP {
 };
 struct G914B8 { virtual void b0(); virtual void b1(); virtual void b2(); virtual void b3(); virtual void b4(); virtual void b5(); virtual void b6(); virtual void b7(); virtual void b8(); virtual void b9(); virtual void b10(); virtual void b11(); virtual void b12(); virtual void b13(); virtual void b14(); virtual void b15(); virtual void b16(); virtual void b17(); virtual void b18(); virtual void b19(); virtual void b20(); virtual void b21(); virtual void b22(); virtual void b23(); virtual void b24(); virtual void b25(); virtual void b26(); virtual void b27(); virtual void b28(); virtual void b29(); virtual void b30(); virtual void b31(); virtual void b32(); virtual void b33(); virtual void b34(); virtual void b35(); virtual void b36(); virtual void b37(); virtual void b38(); virtual void b39(); virtual void b40(); virtual void b41(); virtual void b42(); virtual void b43(); virtual void b44(); virtual void b45(); virtual void b46(); virtual void b47(); virtual void b48(); virtual void b49(); virtual void b50(); virtual void b51(); virtual void b52(); virtual void b53(); virtual void b54(); virtual void b55(); virtual void b56(); virtual void b57(); virtual void b58(); virtual void b59(); virtual void b60(); virtual void b61(); virtual void b62(); virtual void b63(); virtual void b64(); virtual void b65(); virtual void b66(); virtual void b67(); virtual void Tick(); };
 struct G914Sim {
-    char p0[0x58]; int m58; char p5c[0xb8 - 0x5c]; G914B8 sb8; int pbc; int mc0; char pc4[0xe0 - 0xc4];
-    int me0, me4; char pe8[0x128 - 0xe8]; unsigned char m128, m129; char p12a[0x17c - 0x12a];
-    float f17c, f180; char p184[0x1a8 - 0x184]; float h1[6]; float h2[6]; unsigned char i1, i2; char p1da[2]; float d1, d2;
+    char pad_u1[0x58]; int m58; char pad_0x5c[0xb8 - 0x5c]; G914B8 sb8; int pbc; int mc0; char pad_0xc4[0xe0 - 0xc4];
+    int me0, me4; char pad_0xe8[0x128 - 0xe8]; unsigned char m128, m129; char pad_0x12a[0x17c - 0x12a];
+    float f17c, f180; char pad_0x184[0x1a8 - 0x184]; float h1[6]; float h2[6]; unsigned char i1, i2; char pad_0x1da[2]; float d1, d2;
     void FUN_0042d9e0(); void FUN_0042aa40(); void FUN_00407990();
     void Update();
 };

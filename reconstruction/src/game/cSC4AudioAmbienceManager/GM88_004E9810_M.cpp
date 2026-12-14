@@ -3,7 +3,7 @@ struct G88S_004E9810 { virtual void s0(); virtual void s1(); virtual void s2(); 
   virtual void Remove(void *p); };
 G88S_004E9810 *__cdecl G88Get_008793EC();
 extern G88S_004E9810 *DAT_00b628ac;
-struct G88X_004E9810 { char pad[0x24]; G88R_004E9810 *p24; G88R_004E9810 *p28; char pad2[0x24]; char f50;
+struct G88X_004E9810 { char pad_0xad[0x24]; G88R_004E9810 *p24; G88R_004E9810 *p28; char pad_0xad2[0x24]; char f50;
   void Clear_004E9660();
   bool Shutdown(); };
 #pragma code_seg(".text$004E9810")

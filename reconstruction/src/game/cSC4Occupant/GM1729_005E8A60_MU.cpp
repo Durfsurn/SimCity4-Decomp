@@ -1,4 +1,4 @@
-struct S5E8_005E8A60 { char pad[0x2c]; unsigned char x, y; void Inc(unsigned char f); void Dec(unsigned char f); };
+struct S5E8_005E8A60 { char pad_0xad[0x2c]; unsigned char x, y; void Inc(unsigned char f); void Dec(unsigned char f); };
 #pragma code_seg(".text$005E8A60")
 void S5E8_005E8A60::Inc(unsigned char f)
 {

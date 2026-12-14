@@ -36,14 +36,14 @@ extern char PTR_00a80810[];
 void* FUN_009133da(int n);
 void FUN_0090cf63(int p);
 struct Net {
-    char p0[0x28];
+    char pad_u1[0x28];
     Msg* m28;
-    char p1[0x1b8 - 0x2c];
+    char pad_0x2c[0x1b8 - 0x2c];
     int m1b8;
     int m1bc;
-    char p2[0x1c8 - 0x1c0];
+    char pad_0x1c0[0x1c8 - 0x1c0];
     Str m1c8;
-    char p3[0xa14 - 0x1d0];
+    char pad_0x1d0[0xa14 - 0x1d0];
     char ma14;
     char ma15;
     void FUN_00816ac0();

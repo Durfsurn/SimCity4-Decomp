@@ -6,7 +6,7 @@ struct gm1254_I2_6E9 { virtual void x2(); };
 struct gm1254_M6E9 { int a; ~gm1254_M6E9(); };
 struct gm1254_V6E9 { void *b, *e, *c; ~gm1254_V6E9() { if (b) FUN_0090cf63(b); } };
 struct gm1254_D6E9 : gm1254_I0_6E9, gm1254_I1_6E9, gm1254_I2_6E9 {
-    char padc[0x44 - 0xc];
+    char pad_0xc[0x44 - 0xc];
     gm1254_M6E9 m44;
     gm1254_V6E9 v48;
     gm1254_V6E9 v54;

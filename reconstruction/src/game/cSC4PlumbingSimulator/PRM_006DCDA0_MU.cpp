@@ -102,7 +102,7 @@ struct K12_006DCDA0 { int a, b; };
 struct Qs12_006DCDA0 { D32_006DCDA0(q) D4_006DCDA0(r) D4_006DCDA0(s) virtual void t0_006DCDA0(); virtual bool V41(LList_006DCDA0 *l, K12_006DCDA0 *a, K12_006DCDA0 *b, unsigned key, int n); };
 bool __cdecl FUN_005fd480_006DCDA0(unsigned id, unsigned k, int *out);
 struct T12_006DCDA0 {
-    char pad[0x20];
+    char pad_0xad[0x20];
     Qs12_006DCDA0 *q;
     int F(int a1_006DCDA0, int a2);
 };

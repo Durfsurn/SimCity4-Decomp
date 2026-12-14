@@ -1,5 +1,5 @@
 struct G336U_006B1070_006B1070 { virtual void a0_006B1070_006B1070(); virtual void a1_006B1070_006B1070(); virtual void Release(); };
-struct G336O_006B1070_006B1070 { char pad[0x154]; void *buf; char pad2[0x10]; G336U_006B1070_006B1070 *u; int pad3; int ref; };
+struct G336O_006B1070_006B1070 { char pad_0xad[0x154]; void *buf; char pad_0xad2[0x10]; G336U_006B1070_006B1070 *u; int pad3; int ref; };
 struct G336N_006B1070_006B1070 { int c; G336N_006B1070_006B1070 *parent; G336N_006B1070_006B1070 *left; G336N_006B1070_006B1070 *right; int k; G336O_006B1070_006B1070 *val; };
 struct G336T_006B1070_006B1070 { G336N_006B1070_006B1070 *hdr; int count; void Erase(G336N_006B1070_006B1070 *n); };
 extern char G336Flag_006B1070_006B1070;

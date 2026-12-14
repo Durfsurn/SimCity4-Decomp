@@ -10,7 +10,7 @@ struct G183_S_0070E0B0 {
     virtual bool Err();
 };
 struct G183_T_0070E0B0 {
-    char p0[0xc];
+    char pad_u1[0xc];
     char sub[0xc];
     unsigned f18;
     unsigned char b1c, b1d, b1e, b1f;

@@ -1,7 +1,7 @@
 struct G192A_004C8B30 {
     virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3();
     virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7();
-    virtual void V8(void *out);
+    virtual void vfn_0x20(void *out);
 };
 struct G192B_004C8B30 {
     virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3();
@@ -53,7 +53,7 @@ bool __cdecl G192F_004C8B30(unsigned a0, unsigned a1, unsigned a2, G192A_004C8B3
         G192R_004C8B30 r;
         unsigned s0;
         r.f = 0;
-        o->V8(&r);
+        o->vfn_0x20(&r);
         DAT_00b43cec->V95(r.a, r.c, &s0, &a2);
         if (DAT_00b43da8->V35(s0, a2, &r.d))
             return G192F_004C6D50(a0, a1, r.h, 0);

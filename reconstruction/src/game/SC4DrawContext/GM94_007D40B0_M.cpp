@@ -52,13 +52,13 @@ struct G94D_007D40B0 {
   virtual void d50();
   virtual void m51(int);
 };
-struct G94E_007D40B0 { char p[0x22]; short w; char q[0x68-0x24]; };
-struct G94I_007D40B0 { char p[0xc]; char *g; };
-struct G94X_007D40B0 { char p[0x17c]; char f; };
+struct G94E_007D40B0 { char pad_u1[0x22]; short w; char q[0x68-0x24]; };
+struct G94I_007D40B0 { char pad_u2[0xc]; char *g; };
+struct G94X_007D40B0 { char pad_u3[0x17c]; char f; };
 struct G94T_007D40B0 {
-  char p0[0x30]; G94D_007D40B0 *dev; char p1[4]; struct { char p[0xc]; G94X_007D40B0 *c; } *x38; char p2[0x80 - 0x3c];
+  char pad_u4[0x30]; G94D_007D40B0 *dev; char pad_u5[4]; struct { char pad_u6[0xc]; G94X_007D40B0 *c; } *x38; char pad_0x3c[0x80 - 0x3c];
   unsigned : 25; unsigned a : 3; unsigned : 1; unsigned b : 3;
-  char p3[0xe0 - 0x84]; G94E_007D40B0 *tex;
+  char pad_0x84[0xe0 - 0x84]; G94E_007D40B0 *tex;
   void SetTexEnvMode(int mode, int idx);
 };
 #pragma code_seg(".text$007D40B0")

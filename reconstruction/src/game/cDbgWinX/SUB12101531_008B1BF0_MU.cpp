@@ -27,7 +27,7 @@ struct cIMsgReg_008B1BF0 : Fill<5>
 };
 typedef cSvcP_008B1BF0<cIMsgReg_008B1BF0, 0x652294c7, 0x4fa845b> cSvcM_008B1BF0;
 struct cVec150_008B1BF0 { void Clear(); };
-struct cWinV_008B1BF0 { virtual void v0_008B1BF0(); };
+struct cWinV_008B1BF0 { virtual void vfn_0x0(); };
 struct cDbgWinX_008B1BF0 : cWinV_008B1BF0 {
 	bool Base99BC31_008B1BF0();
 	void SetA_008B1BF0(int);

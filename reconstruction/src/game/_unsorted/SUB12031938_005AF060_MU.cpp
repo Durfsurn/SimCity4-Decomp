@@ -27,13 +27,13 @@ extern Mgr_005AF060 *g_mgr_b43d1c_005AF060;
 struct cRZRandom_005AF060 { double RandomDoubleRangeUniform(double a, double b); };
 extern cRZRandom_005AF060 g_rng_b22df8_005AF060;
 struct Vec3I_005AF060 { int x, y, z; Vec3I_005AF060 &operator=(const Vec3I_005AF060 &o) { x = o.x; y = o.y; z = o.z; return *this; } };
-struct Spawn_005AF060 { bool active; int f4; float f8; char pc[0x10]; Vec3I_005AF060 pos; char p28[0x1c]; IModel_005AF060 *model; };
+struct Spawn_005AF060 { bool active; int f4; float f8; char pad_u1[0x10]; Vec3I_005AF060 pos; char pad_0x28[0x1c]; IModel_005AF060 *model; };
 struct Desc_005AF060 {
     unsigned b0_22 : 23; unsigned flag23 : 1; unsigned b24 : 8;
     int f4;
     unsigned b8_0 : 9; unsigned flag9 : 1; unsigned b8_10 : 22;
     float fc, f10;
-    char p14[0x14c];
+    char pad_0x14[0x14c];
     std::string name;
     bool Flag9() const { return flag9; }
     bool Flag23() const { return flag23; }
@@ -45,9 +45,9 @@ struct Ref2_005AF060 { void *p; void Assign(const Ref2_005AF060 *o); };
 struct IA { virtual void Start(int); V1 virtual bool Running(); };
 struct IB_005AF060 { V4 V4 V1 V1 V1 virtual void Add(Spawn_005AF060 *p); };
 struct Eff_005AF060 : IA, IB_005AF060 {
-    char p8[0x1c]; Desc_005AF060 *desc; char p28[0x120]; int f148; int p14c; Vec3I_005AF060 f150;
-    char p15c[0x2c]; int f188; int f18c; char p190[0x90]; Ref_005AF060 f220; Ref2_005AF060 f224;
-    char p228[0x47]; bool f26f; int f270; int p274; Eff_005AF060 *f278;
+    char pad_u2[0x1c]; Desc_005AF060 *desc; char pad_0x28[0x120]; int f148; int p14c; Vec3I_005AF060 f150;
+    char pad_0x15c[0x2c]; int f188; int f18c; char pad_0x190[0x90]; Ref_005AF060 f220; Ref2_005AF060 f224;
+    char pad_0x228[0x47]; bool f26f; int f270; int p274; Eff_005AF060 *f278;
     void Init(Spawn_005AF060 *p);
     void Walk(int a);
     void DoSpawn(Spawn_005AF060 *p);

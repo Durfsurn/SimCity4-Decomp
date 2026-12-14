@@ -1,7 +1,7 @@
 extern const double DAT_00a80990;
 struct G46U_004AA080_Map { double *Find(int *key); };
 struct G46U_004AA080 {
-  char pad[0x180];
+  char pad_0xad[0x180];
   G46U_004AA080_Map m;
   void Set(int key, double v);
 };

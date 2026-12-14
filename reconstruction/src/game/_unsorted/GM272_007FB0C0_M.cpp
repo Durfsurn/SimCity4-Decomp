@@ -1,4 +1,4 @@
-struct G272_007FB0C0 { char pad[0x84]; unsigned char fl; int F007FB0C0(unsigned char v); };
+struct G272_007FB0C0 { char pad_0xad[0x84]; unsigned char fl; int F007FB0C0(unsigned char v); };
 #pragma code_seg(".text$007FB0C0")
 int G272_007FB0C0::F007FB0C0(unsigned char v)
 {

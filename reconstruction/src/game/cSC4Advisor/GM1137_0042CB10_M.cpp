@@ -131,8 +131,8 @@ extern GfxK* DAT_00b43dc4;
 extern RefK* DAT_00b20e0c;
 struct AdvK {
     virtual void Icon(int, RefK**);
-    char p4[0x12c - 4]; int id; char s130[4]; RangeK name; char p13c[0x244 - 0x13c];
-    char f244; char f245; char p246[2]; WinK* win;
+    char pad_0x4[0x12c - 4]; int id; char s130[4]; RangeK name; char pad_0x13c[0x244 - 0x13c];
+    char f244; char f245; char pad_0x246[2]; WinK* win;
     WinK* Run();
 };
 #pragma code_seg(".text$0042CB10")

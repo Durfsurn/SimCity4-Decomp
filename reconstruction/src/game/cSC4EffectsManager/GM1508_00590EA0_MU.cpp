@@ -24,11 +24,11 @@ template <class T> struct AR_590EA0_00590EA0 {
     operator T *() const { return p; }
 };
 struct Pool_590EA0_00590EA0 {
-    char pad[0xc54];
+    char pad_0xad[0xc54];
     std::vector<AR_590EA0_00590EA0<Obj_590EA0_00590EA0> > objs;
     std::vector<unsigned long> used;
     std::vector<unsigned long> freeList;
-    char pad2[0xca0 - 0xc78];
+    char pad_0xc78[0xca0 - 0xc78];
     char owner[4];
     Obj_590EA0_00590EA0 *Get();
 };

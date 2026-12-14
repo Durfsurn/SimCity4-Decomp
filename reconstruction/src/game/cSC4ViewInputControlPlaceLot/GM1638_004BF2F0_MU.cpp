@@ -111,7 +111,7 @@ char* FUN_0090cf54_004BF2F0(unsigned n);
 int FUN_0090f574_004BF2F0(RZS_004BF2F0* s, const char* f, ...);
 unsigned FUN_0090fcef_004BF2F0(char* s);
 struct Pick_004BF2F0 {
-    char p0[0x68]; Names* m68; unsigned* m6c; unsigned* m70;
+    char pad_u1[0x68]; Names* m68; unsigned* m6c; unsigned* m70;
     unsigned FUN_004bf2f0(unsigned cur);
 };
 #pragma code_seg(".text$004BF2F0")

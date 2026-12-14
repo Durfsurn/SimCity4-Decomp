@@ -5,7 +5,7 @@ struct cSC4BuildingOccupant : public cISC4BuildingOccupant, public cSC4Occupant 
 	virtual unsigned AddRef();
 };
 struct cSC4View3DWin {
-	char pad[0x328]; float x0, x1; bool scrolling; char pad2[8]; bool f339;
+	char pad_0xad[0x328]; float x0, x1; bool scrolling; char pad_0xad2[8]; bool f339;
 	void SetScrolling(bool, float, float);
 	void DoScrollBegin(); void DoScrollEnd();
 };

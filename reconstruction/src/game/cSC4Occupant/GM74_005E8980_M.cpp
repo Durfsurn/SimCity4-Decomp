@@ -4,7 +4,7 @@ struct G74G_Occ_005E8980 {
 	virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9();
 	virtual void v10(); virtual void v11(); virtual void v12(); virtual void v13(); virtual void v14();
 	virtual void Msg(unsigned id, int a);
-	char pad[0x2e - 4];
+	char pad_0x4[0x2e - 4];
 	unsigned char flags;
 	bool Shutdown();
 };

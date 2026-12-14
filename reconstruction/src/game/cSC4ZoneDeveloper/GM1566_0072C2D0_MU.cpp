@@ -1,5 +1,5 @@
 //@@block 0072C2D0
-struct O { virtual void d0_0072C2D0(); virtual void d1_0072C2D0(); virtual void d2_0072C2D0(); virtual void d3_0072C2D0(); virtual void d4_0072C2D0(); virtual void d5_0072C2D0(); virtual void d6_0072C2D0(); virtual void d7_0072C2D0(); virtual void d8_0072C2D0(); virtual void d9_0072C2D0(); virtual void d10_0072C2D0(); virtual void d11_0072C2D0(); virtual void d12_0072C2D0(); virtual void d13_0072C2D0(); virtual char V(); };
+struct O { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void vfn_0x8(); virtual void vfn_0xc(); virtual void vfn_0x10(); virtual void vfn_0x14(); virtual void vfn_0x18(); virtual void vfn_0x1c(); virtual void vfn_0x20(); virtual void vfn_0x24(); virtual void vfn_0x28(); virtual void vfn_0x2c(); virtual void vfn_0x30(); virtual void vfn_0x34(); virtual char V(); };
 struct D { int G(int x, int y, int a, char f); };
 struct C { int F(int x, int y, int w, int h, int a, char f, O* o); };
 #pragma code_seg(".text$0072C2D0")

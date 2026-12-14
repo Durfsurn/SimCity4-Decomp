@@ -19,7 +19,7 @@ extern G202L_007ECCE0_007ECCE0 *DAT_00b43ccc_007ECCE0;
 extern G202L_007ECCE0_007ECCE0 *DAT_00b43ccc_007ECCE0;
 typedef std::hash_map<unsigned long, unsigned long> HM_007ECCE0_007ECCE0;
 struct G202V_007ECCE0_007ECCE0 {
-    char pad[0x428];
+    char pad_0xad[0x428];
     HM_007ECCE0_007ECCE0 map;
     void Assert(unsigned long id);
 };

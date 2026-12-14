@@ -4,7 +4,7 @@ extern Pool5BF0 DAT_00b098a8;
 void __cdecl FUN_0090cf63(void *);
 struct Node5BF0 { Node5BF0 *next; Node5BF0 *prev; int *val; };
 struct Obj5BF0 {
-    char pad[0x18]; int m18; char pad2[0x24 - 0x1c]; Node5BF0 *head; char pad3[0x30 - 0x28]; int count;
+    char pad_0xad[0x18]; int m18; char pad_0x1c[0x24 - 0x1c]; Node5BF0 *head; char pad_0x28[0x30 - 0x28]; int count;
     bool F();
 };
 #pragma code_seg(".text$004F5BF0")

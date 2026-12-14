@@ -89,9 +89,9 @@ struct sSvc78 { void Ctor(uint32_t id, int prio); void Dtor(); };   // 0x0091DE0
 struct cSysSvc78 { bool QI(uint32_t iid, void **out); };            // 0x0091DD67
 struct cSub78
 {
-	virtual void d0();
-	virtual void d1();
-	virtual void d2();
+	virtual void vfn_0x0();
+	virtual void vfn_0x4();
+	virtual void vfn_0x8();
 	virtual void Del(int flags);
 };
 
@@ -318,7 +318,7 @@ public:
 
 	uint8_t pad4[0x20 - 4];
 	bool inited;            // +0x20
-	char pad21[3];
+	char pad_0xad21[3];
 	uint32_t refCount;      // +0x24
 	sMapB78 clips;          // +0x28
 	uint8_t csbuf[8];       // +0x34

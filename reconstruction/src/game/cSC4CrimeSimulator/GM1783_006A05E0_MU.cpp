@@ -110,7 +110,7 @@ struct Entry_006A05E0 {
     AR_006A05E0 p; unsigned long f4; cRZString s; V3p_006A05E0 v; bool f28;
 };
 struct Crime_006A05E0 {
-    char pad0[5]; bool f5; char pad6[6];
+    char pad_0xad0[5]; bool f5; char pad_0xad6[6];
     char fc[0x44];
     int f50, f54; unsigned long f58, f5c; float f60; std::vector<unsigned> v64;
     unsigned long f70; int f74, f78, f7c; float f80;

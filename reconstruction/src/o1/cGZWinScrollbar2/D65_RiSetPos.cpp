@@ -1173,7 +1173,7 @@ public:
 
 
 
-struct cRWObj { cRWObj(); char pad[0x154]; };   // constructor 0x009D9445
+struct cRWObj { cRWObj(); char pad_0xad[0x154]; };   // constructor 0x009D9445
 
 
 #pragma code_seg()

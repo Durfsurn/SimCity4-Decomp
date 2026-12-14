@@ -377,7 +377,7 @@ extern "C" void __cdecl Free_55FA90_0055FA90(int p);   // 0x0090cf63
 struct I_0055FA90_0055FA90 { virtual void a(); virtual void b(); virtual void Release(); };
 struct E_0055FA90_0055FA90 { I_0055FA90_0055FA90 *p; int x; ~E_0055FA90_0055FA90() { if (p) p->Release(); } };
 struct D_0055FA90_0055FA90 {
-	char pad[0x10];
+	char pad_0xad[0x10];
 	E_0055FA90_0055FA90 *cur, *first, *last;
 	E_0055FA90_0055FA90 **node;
 	void pop_back();

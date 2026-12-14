@@ -7,7 +7,7 @@ struct O56_005563C0 {
     virtual void Shutdown(int f);
 };
 struct C56_005563C0 {
-    char pad[0x2c4]; O56_005563C0 **b, **e; char pad2[0x10]; R56_005563C0 *obj;
+    char pad_0xad[0x2c4]; O56_005563C0 **b, **e; char pad_0xad2[0x10]; R56_005563C0 *obj;
     bool Base_005602F0();
     bool F();
 };

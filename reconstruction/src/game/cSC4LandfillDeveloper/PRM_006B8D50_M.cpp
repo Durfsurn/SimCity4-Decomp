@@ -3,7 +3,7 @@ extern int DAT_00b0d2c0;
 struct G145_006B8D50 {
     virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7();
     virtual long long Cur();
-    char pad[0x38 - 4];
+    char pad_0x4[0x38 - 4];
     long long total;
     void GetEff(float *out);
 };

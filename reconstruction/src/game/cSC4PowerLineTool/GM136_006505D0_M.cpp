@@ -1,11 +1,11 @@
-struct G136I_006505D0 { virtual void v0(); virtual void v1(); virtual void Release(); };
+struct G136I_006505D0 { virtual void vfn_0x0(); virtual void vfn_0x4(); virtual void Release(); };
 struct G136E_006505D0 { char p[0x24]; G136I_006505D0* a; G136I_006505D0* b; char q[0x30 - 0x2c]; };
 struct G136V_006505D0 {
     G136E_006505D0* b; G136E_006505D0* e;
     void Erase_006502F0(G136E_006505D0*, G136E_006505D0*);
 };
 struct G136C_006505D0 {
-    char pad[0x36c];
+    char pad_0xad[0x36c];
     G136V_006505D0 v;
     void F();
 };

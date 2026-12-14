@@ -27,9 +27,9 @@ struct Full80_005F26F0 { void RebuildModel(); void DoAnimationTick(unsigned); };
 struct Pylon80_005F26F0 {
     int vp;
     I2_80_005F26F0 i2;
-    char pad0[0x3c - 8];
+    char pad_0x8[0x3c - 8];
     int* vbptr;
-    char pad1[0x64 - 0x40];
+    char pad_0x40[0x64 - 0x40];
     unsigned char flag64;
     bool DoMessage(Msg80_005F26F0* m);
 };

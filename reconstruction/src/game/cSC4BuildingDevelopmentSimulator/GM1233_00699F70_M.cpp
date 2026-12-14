@@ -5,7 +5,7 @@ struct SxB { void *p; ~SxB() { if (p) FUN_0090cf63(p); } };
 struct Sx { char *vt; SxB b; ~Sx() { vt = PTR_FUN_00a80810; } };
 struct N { N *next; unsigned key; Sx s; };
 struct V { N **b, **e; unsigned size() const { return (unsigned)(e - b); } N *&operator[](unsigned i) { return b[i]; } };
-struct H { char pad[4]; V bk; char pad2[4]; int count; void F0047EA10(N *n); void Erase(N **pn); };
+struct H { char pad_0xad[4]; V bk; char pad_0xad2[4]; int count; void F0047EA10(N *n); void Erase(N **pn); };
 #pragma code_seg(".text$00699F70")
 void H::Erase(N **pn)
 {

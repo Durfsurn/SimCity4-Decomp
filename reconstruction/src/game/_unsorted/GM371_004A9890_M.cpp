@@ -3,7 +3,7 @@ struct M4A9890_004A9890 { int *Idx(int *k); };
 extern const float DAT_00a8faf0;
 extern const float DAT_00a8faf4;
 struct T4A9890_004A9890 {
-    char pad[0x3c]; Nd4A9890_004A9890 *head; char pad2[0x54 - 0x40]; M4A9890_004A9890 map;
+    char pad_0xad[0x3c]; Nd4A9890_004A9890 *head; char pad_0x40[0x54 - 0x40]; M4A9890_004A9890 map;
     void F(int unused);
 };
 #pragma code_seg(".text$004A9890")

@@ -4,7 +4,7 @@ struct G78O_0057F220 {
 };
 struct G78P_0057F220 { G78O_0057F220 *Get_0057EFD0(); };
 struct G78_0057F220 {
-	char pad[8];
+	char pad_0xad[8];
 	int Run(int a, int b);
 };
 #pragma code_seg(".text$0057F220")

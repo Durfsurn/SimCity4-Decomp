@@ -5,7 +5,7 @@ struct C { void *vt; __forceinline void *operator new(unsigned n) { return FUN_0
 D(00a9feac) D(00a9fe9c) D(00a9fe8c) D(00a9fe7c) D(00a9fe6c) D(00a9fe5c) D(00a9fe4c) D(00a9fe3c)
 D(00a9fe2c) D(00a9fe1c) D(00a9fe0c) D(00a9fdfc) D(00a9fdec) D(00a9fddc)
 extern char PTR_FUN_00a9fdc0;
-struct E16 : C { char pad[0x14]; void FUN_00595850(); __forceinline E16() { FUN_00595850(); vt = &PTR_FUN_00a9fdc0; } };
+struct E16 : C { char pad_0xad[0x14]; void FUN_00595850(); __forceinline E16() { FUN_00595850(); vt = &PTR_FUN_00a9fdc0; } };
 struct E17 { void *FUN_00596f20(); };
 extern void *DAT_00b0a2c4, *DAT_00b0a2c8, *DAT_00b0a2cc, *DAT_00b0a2d0, *DAT_00b0a2d4, *DAT_00b0a2d8, *DAT_00b0a2dc, *DAT_00b0a2e0, *DAT_00b0a2e4;
 extern void *DAT_00b0a2e8, *DAT_00b0a2ec, *DAT_00b0a2f0, *DAT_00b0a2f4, *DAT_00b0a2f8, *DAT_00b0a2fc, *DAT_00b0a300, *DAT_00b0a304, *DAT_00b0a308, *DAT_00b0a30c;

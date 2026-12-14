@@ -1,5 +1,5 @@
 // flags: vc6 /Og /Oi /Ot /Oy /Ob1 /Gs /GF /MT /Zl
-struct Ch_00867C50 { char p0[0x36]; short s36; char p1[6]; short s3e; char p2[4]; signed char b44; signed char out; char p3[0x15]; unsigned char b5b; char p4[8]; signed char *t64; char p5[4]; signed char *t6c; char p6[0x10]; };
+struct Ch_00867C50 { char pad_u1[0x36]; short s36; char pad_u2[6]; short s3e; char pad_u3[4]; signed char b44; signed char out; char pad_u4[0x15]; unsigned char b5b; char pad_u5[8]; signed char *t64; char pad_u6[4]; signed char *t6c; char pad_u7[0x10]; };
 extern Ch_00867C50 *g_b50ae4_00867C50;
 extern signed char g_b50a79_00867C50;
 #pragma code_seg(".text$00867C50")

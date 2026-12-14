@@ -1,6 +1,6 @@
 //@@block 006150D0
 #include <vector>
-struct Mtx_6150D0 { virtual void v0(); virtual void Lock(); virtual void Unlock(); };
+struct Mtx_6150D0 { virtual void vfn_0x0(); virtual void Lock(); virtual void Unlock(); };
 extern char g_mtx_B62698_6150D0[];
 struct Pool_6150D0 { void *Alloc(unsigned n); };
 extern Pool_6150D0 g_pool_B626A0_6150D0;

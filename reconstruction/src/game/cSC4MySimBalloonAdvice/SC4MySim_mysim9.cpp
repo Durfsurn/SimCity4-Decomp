@@ -10,7 +10,7 @@ public:
 	virtual bool QueryInterface(uint32_t iid, void **out);
 	virtual uint32_t AddRef();
 	virtual uint32_t Release();
-	char pad[0xc0 - 4];
+	char pad_0x4[0xc0 - 4];
 };
 struct AdvPrim
 {
@@ -67,13 +67,13 @@ struct AB1 { virtual void a1(); };
 struct AB2 { virtual void a2(); };
 struct AgentSimF : AB0, AB1, AB2
 {
-	char pad[0x3c - 12];
+	char pad_0xc[0x3c - 12];
 	AgentSimF();
 };
 struct Rec48 { int a; int b; int c[10]; };
 struct VecH
 {
-	char pad[4];
+	char pad_0xad[4];
 	std::vector<Rec48> v;
 	int Fn42F880();
 	int Fn42F8A0(int idx);

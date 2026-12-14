@@ -61,7 +61,7 @@ public:
 	int DecodeChar(const char *text, uint32_t length, uint32_t *advance);   // 0x0089671F
 	int IndexOf_0089671F(const char *text, uint32_t length, int code);               // 0x0089738F
 
-	char pad[0x7c - 4];
+	char pad_0x4[0x7c - 4];
 	int encoding;   // +0x7C
 };
 

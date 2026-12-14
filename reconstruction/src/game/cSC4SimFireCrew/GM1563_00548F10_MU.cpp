@@ -86,7 +86,7 @@ extern const char *g_regpoint01_00548F10;
 struct cSC4SimFireCrew_00548F10 {
     char pad[0x110];
     Model_8F10_00548F10 **model;
-    char pad2[0x284 - 0x114];
+    char pad_0x114[0x284 - 0x114];
     std::vector<cS3DVector3_00548F10> regPoints;
     void InitRegTranslationArray();
 };

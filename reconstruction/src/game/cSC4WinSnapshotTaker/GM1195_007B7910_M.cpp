@@ -8,9 +8,9 @@ struct G7910_Str { void* p; ~G7910_Str() { if (p) G7910_Free_90cf63(p); } };
 struct G7910_Obj { const void* vt; G7910_Str s; ~G7910_Obj() { vt = g7910_vt_a80810; } };
 struct G7910_Taker {
     const void* vt;
-    char pad[0xec - 4];
+    char pad_0x4[0xec - 4];
     G7910_Str mec;
-    char pad2[0xf8 - 0xf0];
+    char pad_0xf0[0xf8 - 0xf0];
     G7910_Obj mf8;
     G7910_Taker* DelDtor(unsigned char flags);
 };

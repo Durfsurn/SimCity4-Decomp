@@ -1,7 +1,7 @@
 //@@block 0047DA80
 extern "C" void *FUN_0090cf54_0047DA80(unsigned n);
-struct G1185A0_0047DA80 { virtual void a0_0047DA80(); char pad[0xd8 - 4]; };
-struct G1185B0_0047DA80 { virtual void b0_0047DA80(); char pad[0x50 - 4]; };
+struct G1185A0_0047DA80 { virtual void a0_0047DA80(); char pad_0x4[0xd8 - 4]; };
+struct G1185B0_0047DA80 { virtual void b0_0047DA80(); char pad_0x4[0x50 - 4]; };
 struct G1185WinGen_0047DA80 : G1185A0_0047DA80, G1185B0_0047DA80 { G1185WinGen_0047DA80(); };
 struct G1185C0_0047DA80 { virtual void c0_0047DA80(); G1185C0_0047DA80() {} };
 #include <string>

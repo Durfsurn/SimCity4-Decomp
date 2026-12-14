@@ -160,7 +160,6 @@ struct cSC4WinCatalogView_VT {        // vtable 00ab6d88, 151 slots (OpenSC4 ABI
 #define V4 V1 V1 V1 V1
 #define V16 V4 V4 V4 V4
 #define V64 V16 V16 V16 V16
-#define M(T,o) (*(T*)((char*)this+(o)))
 void rz_free(void*);
 extern char g_a80810[];
 struct Std { char *b; char *e; char *c; void app(const char*); void app2(const Std*); };
@@ -181,21 +180,21 @@ struct Tip {
 };
 struct Item { V1 V1 V1 virtual const char *Name(); virtual int Img(); virtual int Cost(); };
 struct Base { V16 V16 V16 V4 V4 V1 V1 V1 V1 virtual void ToPt(Pt*,int*); V16 V4 V4 V4 V1 V1 V1 virtual void Inval(); };
-struct CV { void SetHighlightedItem(int idx); };
+struct CV { char pad_0x0[0xdc]; Item** f_0xdc; char pad_0xe0[0xc]; int f_0xec; int f_0xf0; char pad_0xf4[0x4]; int f_0xf8; int f_0xfc; int f_0x100; int f_0x104; Tip* f_0x108;  void SetHighlightedItem(int idx); };
 #pragma code_seg(".text$0079B850")
 void CV::SetHighlightedItem(int idx)
 {
-    if (idx != M(int,0xf0))
+    if (idx != f_0xf0)
     {
         Base *bs = (Base*)((char*)this + 4);
-        M(int,0xf0) = idx;
+        f_0xf0 = idx;
         bs->Inval();
-        if (M(Tip*,0x108) != 0)
+        if (f_0x108 != 0)
         {
-            if (M(int,0xf0) >= 0)
+            if (f_0xf0 >= 0)
             {
-                Item *it = M(Item**,0xdc)[M(int,0xf0)];
-                int *q = M(Tip*,0x108)->GetRc();
+                Item *it = f_0xdc[f_0xf0];
+                int *q = f_0x108->GetRc();
                 Rc rc;
                 rc.a = q[0];
                 int * c_6;
@@ -206,7 +205,7 @@ void CV::SetHighlightedItem(int idx)
                 RZ s(it->Name());
                 if ((unsigned)it->Cost() > 0)
                 {
-                    if (M(int,0x104) != 0)
+                    if (f_0x104 != 0)
                     {
                         RZ2 m;
                         SC4MakeMoneyString((unsigned)it->Cost(), &m);
@@ -215,28 +214,28 @@ void CV::SetHighlightedItem(int idx)
                     }
                 }
                 Pt pt;
-                pt.x = M(int,0xf8) + 0x10;
-                pt.y = (M(int,0xf0) - M(int,0xec)) * (M(int,0x100) + M(int,0xfc)) + M(int,0xfc) / 2;
+                pt.x = f_0xf8 + 0x10;
+                pt.y = (f_0xf0 - f_0xec) * (f_0x100 + f_0xfc) + f_0xfc / 2;
                 bs->ToPt(&pt, &pt.y);
                 rc.a = pt.x;
-                M(Tip*,0x108)->SetText(&s);
-                Tip *tp = M(Tip*,0x108);
+                f_0x108->SetText(&s);
+                Tip *tp = f_0x108;
                 tp->SetImg(it->Img());
-                M(Tip*,0x108)->SetPos(&pt);
+                f_0x108->SetPos(&pt);
                 {
                     Rc z;
                     z.a = 0;
                     z.b = 0;
                     z.c = 0;
                     z.d = 0;
-                    M(Tip*,0x108)->SetB(&z);
+                    f_0x108->SetB(&z);
                 }
-                M(Tip*,0x108)->SetC(&rc);
-                M(Tip*,0x108)->W()->Show();
+                f_0x108->SetC(&rc);
+                f_0x108->W()->Show();
             }
             else
             {
-                M(Tip*,0x108)->W()->Hide();
+                f_0x108->W()->Hide();
             }
         }
     }

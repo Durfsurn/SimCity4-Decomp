@@ -359,14 +359,14 @@ struct V5 { virtual int s0(int,int,int,int,int); virtual int s1(int,int,int,int,
 #define VC5(o,n,a0,a1,a2,a3,a4) ((V5*)(o))->s##n((int)(a0),(int)(a1),(int)(a2),(int)(a3),(int)(a4))
 
 #include <vector>
-struct E_006BBBC0 { virtual ~E_006BBBC0(); char pad[0x1c]; };
+struct E_006BBBC0 { virtual ~E_006BBBC0(); char pad_0xad[0x1c]; };
 struct I_006BBBC0 { virtual void a(); virtual void b(); virtual void Release(); };
 struct P_006BBBC0 { I_006BBBC0 *p; ~P_006BBBC0() { if (p) p->Release(); } };
 struct C_006BBBC0 {
   virtual ~C_006BBBC0();
-  char pad[0x18];
+  char pad_0xad[0x18];
   std::vector<E_006BBBC0> v;
-  char pad2[0x44 - 0x28];
+  char pad_0x28[0x44 - 0x28];
   P_006BBBC0 ptr;
 };
 #pragma code_seg(".text$006BBBC0")

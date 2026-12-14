@@ -1,4 +1,4 @@
-struct G83A_005D1780 { virtual void V0(); virtual void AddRef(); char pad[0x4]; };
+struct G83A_005D1780 { virtual void V0(); virtual void AddRef(); char pad_0xad[0x4]; };
 struct G83B_005D1780 { virtual void B0(); int x; };
 struct G83_005D1780 : G83A_005D1780, G83B_005D1780 {
 	bool QI(unsigned id, void **out);

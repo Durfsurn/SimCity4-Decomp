@@ -4,7 +4,7 @@ struct G198E_0069F780 { int id[6]; };
 extern G198S_0069F780 *DAT_00b43d74;
 extern G198E_0069F780 DAT_00b0d1f8[3];
 struct G198_0069F780 {
-    char pad[0xcc];
+    char pad_0xad[0xcc];
     float out[3];
     void F();
 };

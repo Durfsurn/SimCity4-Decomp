@@ -11,7 +11,7 @@ extern I5D4* DAT_00b43cec;
 extern I5D4* DAT_00b43ccc;
 struct T5D4 {
     int m0, m4; char m8; char m9; char pa, pb; int mc;
-    int m10, m14, m18, m1c, m20, m24, m28, m2c, m30, m34; char m38; char p39[3]; int m3c, m40, m44, m48;
+    int m10, m14, m18, m1c, m20, m24, m28, m2c, m30, m34; char m38; char pad_0x39[3]; int m3c, m40, m44, m48;
     I5D4* m4c; I5D4* m50;
     bool Init();
 };

@@ -1,6 +1,6 @@
 //@@block 007E9300
 template <class T> struct W_prmw_007E9300 { T v; W_prmw_007E9300() {} W_prmw_007E9300(T x) : v(x) {} operator T &() { return v; } operator const T &() const { return v; } W_prmw_007E9300 &operator=(T x) { v = x; return *this; } };
-struct cRZCallbackTimer_7E9300_007E9300 { cRZCallbackTimer_7E9300_007E9300() { Init(); } void Init(); char pad[0x20]; };
+struct cRZCallbackTimer_7E9300_007E9300 { cRZCallbackTimer_7E9300_007E9300() { Init(); } void Init(); char pad_0xad[0x20]; };
 class cSC4ToolTipManager_007E9300 {
 public:
     cSC4ToolTipManager_007E9300();

@@ -35,9 +35,9 @@ void *__cdecl GZNew_005A2CF0(unsigned n);
 inline void *cSC4BrushDescription_005A2CF0::operator new(unsigned n) { return GZNew_005A2CF0(n); }
 typedef std::map<std::string, int> BrushMap_005A2CF0;
 struct cSC4EffectsParser_005A2CF0 {
-    char pad0[0xd0];
+    char pad_0xad0[0xd0];
     BrushMap_005A2CF0 brushes;
-    char padd4[0x430 - 0xd0 - sizeof(BrushMap_005A2CF0)];
+    char pad_0xadd4[0x430 - 0xd0 - sizeof(BrushMap_005A2CF0)];
     cRZString block;
     short AddAnonDescription(std::vector<cRZString> *args, cSC4BrushDescription_005A2CF0 *d, int x);
 };

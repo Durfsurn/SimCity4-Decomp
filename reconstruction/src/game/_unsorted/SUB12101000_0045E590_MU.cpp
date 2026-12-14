@@ -1,5 +1,5 @@
 #include <vector>
-struct G_0045E590_0045E590 { char pad[0x38]; std::vector<std::vector<short> > rows; int Avg(int x, int y, int w, int h); };
+struct G_0045E590_0045E590 { char pad_0xad[0x38]; std::vector<std::vector<short> > rows; int Avg(int x, int y, int w, int h); };
 #pragma code_seg(".text$0045E590")
 int G_0045E590_0045E590::Avg(int x, int y, int w, int h)
 {

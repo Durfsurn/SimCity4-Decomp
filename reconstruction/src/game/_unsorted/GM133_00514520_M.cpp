@@ -32,7 +32,7 @@ struct G133_00514520Svc_00514520 {
 int __cdecl G133_00514520A_00512c80(int a, int b, int c, char *t, int z);
 void __cdecl G133_00514520B_00510650(int a, int b, char *t);
 extern G133_00514520Svc_00514520 *DAT_00b43ca8;
-struct G133_00514520Self_00514520 { char pad[0xa18]; int vb, ve; void Reload(); };
+struct G133_00514520Self_00514520 { char pad_0xad[0xa18]; int vb, ve; void Reload(); };
 #pragma code_seg(".text$00514520")
 void G133_00514520Self_00514520::Reload()
 {

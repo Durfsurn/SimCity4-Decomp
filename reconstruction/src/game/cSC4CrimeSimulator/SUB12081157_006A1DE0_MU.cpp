@@ -97,8 +97,8 @@ struct Curve6A_006A1DE0 { float Get(float x); };
 struct Rnd6A_006A1DE0 { double Uniform(); };
 extern Rnd6A_006A1DE0 DAT_00b48630_006A1DE0;
 struct Crime6A_006A1DE0 {
-    char p0[0x58]; M58_006A1DE0* m58; M5C_006A1DE0* m5c; Mp6A_006A1DE0* m60; char p1[0x80 - 0x64];
-    long maxX; int maxY; int maxV; char p2[0x14c - 0x8c]; Curve6A_006A1DE0 curve;
+    char pad_u1[0x58]; M58_006A1DE0* m58; M5C_006A1DE0* m5c; Mp6A_006A1DE0* m60; char pad_0x64[0x80 - 0x64];
+    long maxX; int maxY; int maxV; char pad_0x8c[0x14c - 0x8c]; Curve6A_006A1DE0 curve;
     char AddEvent_006A1DE0(Ev6A_006A1DE0* e);
     int AddCrimes(int n);
 };

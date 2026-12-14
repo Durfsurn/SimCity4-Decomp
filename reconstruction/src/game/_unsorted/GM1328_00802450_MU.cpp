@@ -99,8 +99,8 @@ extern undefined PTR_FUN_00abd508_00802450;
 extern undefined PTR_FUN_00abd554_00802450;
 extern undefined PTR_PTR_00aa1f38_00802450;
 
-struct OA_00802450_00802450 { char pad[0x2c]; short rc; };
-struct OB_00802450_00802450 { char pad[0xc]; short rc; };
+struct OA_00802450_00802450 { char pad_0xad[0x2c]; short rc; };
+struct OB_00802450_00802450 { char pad_0xad[0xc]; short rc; };
 struct OC_00802450_00802450 { short rc; };
 struct S_00802450_00802450 { OA_00802450_00802450 *a; OB_00802450_00802450 *b; OC_00802450_00802450 *c; };
 #pragma code_seg(".text$00802450")

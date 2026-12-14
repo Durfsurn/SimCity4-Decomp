@@ -2,12 +2,11 @@ template <int N> struct Idx_007A75D0 {};
 template <int N> struct Fill_007A75D0 : Fill_007A75D0<N - 1> { virtual void f(Idx_007A75D0<N>) = 0; };
 template <> struct Fill_007A75D0<0> {};
 #define VS(T_007A75D0, N, R, ARGS) struct T_007A75D0 : Fill_007A75D0<N> { virtual R s ARGS = 0; };
-#define FLD(t, o) (*(t *)((char *)this + (o)))
 VS(V6, 6, void, (void *, unsigned))
 VS(V4, 4, void, ())
 VS(V2, 2, void, ())
 extern V6 *DAT_00b43ccc;
-struct G_007A75D0 {
+struct G_007A75D0 { char pad_0x0[0xf0]; void * f_0xf0; 
     bool Base_0099bc31();
     void Sub_007a71a0();
     void Base_0099d2fe();
@@ -29,12 +28,12 @@ bool G_007A75D0::Shutdown()
         svc->s(SUB, 0x278e6003);
         svc->s(SUB, 0x678e6e3a);
         svc->s(SUB, 0x89171496);
-        void *o = FLD(void *, 0xf0);
+        void *o = f_0xf0;
         if (o) {
             ((V4 *)o)->s();
-            void *o2 = FLD(void *, 0xf0);
+            void *o2 = f_0xf0;
             if (o2) {
-                FLD(void *, 0xf0) = 0;
+                f_0xf0 = 0;
                 ((V2 *)o2)->s();
             }
         }

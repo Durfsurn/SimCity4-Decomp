@@ -4,7 +4,7 @@ struct G196Hp_004F03A0 { G196P_004F03A0 *p; void Dtor_004495c0(); };
 struct G196Sv_004F03A0 { virtual void a0(); virtual void a1(); virtual void a2(); virtual void a3(); virtual void a4(); virtual void V14(unsigned a, unsigned b, G196P_004F03A0 **pp); };
 G196Sv_004F03A0 *FUN_008793ec();
 struct G196R_004F03A0 { G196U_004F03A0 *p; void Rel() { if (p) { G196U_004F03A0 *t = p; p = 0; t->Release(); } } };
-struct G196B_004F03A0 { char pad[0x14]; bool on; char p1[7]; G196R_004F03A0 u; bool Shutdown(); };
+struct G196B_004F03A0 { char pad_0xad[0x14]; bool on; char pad_u1[7]; G196R_004F03A0 u; bool Shutdown(); };
 #pragma code_seg(".text$004F03A0")
 bool G196B_004F03A0::Shutdown()
 {

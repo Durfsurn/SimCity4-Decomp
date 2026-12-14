@@ -1,4 +1,4 @@
-struct G230I_005988D0 { virtual int q0(); virtual void AddRef(); virtual void Release(); };
+struct G230I_005988D0 { virtual int vfn_0x0(); virtual void AddRef(); virtual void Release(); };
 struct G230M_005988D0 { virtual bool QI(unsigned id, void** out); virtual void AddRef(); virtual void Release(); };
 struct G230R_005988D0 {
     G230M_005988D0* p;
@@ -14,9 +14,9 @@ struct G230S_005988D0;
 struct G230O_005988D0 {
     G230M_005988D0* mgr;
     G230R_005988D0 b;
-    char pad[0x18 - 8];
+    char pad_0x8[0x18 - 8];
     char flag;
-    char pad2[0x460 - 0x18 - 1];
+    char pad_0xad2[0x460 - 0x18 - 1];
     char sub;
 };
 struct G230S_005988D0 {

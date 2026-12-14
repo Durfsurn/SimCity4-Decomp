@@ -85,7 +85,7 @@ char *sIosAdj::SDel(unsigned flags)
 }
 struct sKeyedDel
 {
-	void *vptr; char pad[0x14]; void *vptr18;
+	void *vptr; char pad_0xad[0x14]; void *vptr18;
 	void Dtor();   // 0x009393BD
 	sKeyedDel *SDelA(unsigned flags);   // 0x00939727
 	sKeyedDel *SDelB(unsigned flags);   // 0x009397CF

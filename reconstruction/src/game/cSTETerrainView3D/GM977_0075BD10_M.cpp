@@ -1,9 +1,9 @@
 //@@block 0075BD10
 struct DC { void FUN_007d3ef0(int,int); void FUN_007d4010(int); void FUN_007d28f0(int,int); void FUN_007d40b0(int,int); void FUN_007d4280(int,int,int); void FUN_007d41e0(int,int,int); };
 struct Ext { void FUN_0075cab0(int,int); };
-struct Terr { char p[0x6c]; char* verts; };
+struct Terr { char pad_u1[0x6c]; char* verts; };
 extern int DAT_00b4c6f4; extern char* DAT_00b4c758; extern char* DAT_00b4c8b4; extern int DAT_00b4c74c;
-struct TV { char p0[0x20]; Terr* m20; char p1[0x98-0x24]; int m98; int m9c; char p2[0xb0-0xa0]; int mb0; int mb4;
+struct TV { char pad_u2[0x20]; Terr* m20; char pad_0x24[0x98-0x24]; int m98; int m9c; char pad_0xa0[0xb0-0xa0]; int mb0; int mb4;
     bool FUN_007521c0(Ext*); bool FUN_00752100(DC*); bool FUN_0075ba90(DC*, Ext*); bool FUN_0075bd10(DC*, Ext*); };
 #pragma code_seg(".text$0075BD10")
 bool TV::FUN_0075bd10(DC* dc, Ext* ext)

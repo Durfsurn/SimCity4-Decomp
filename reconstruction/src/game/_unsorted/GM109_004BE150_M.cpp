@@ -5,8 +5,8 @@ struct G109P_004BE150 {
     virtual void s3();
     virtual void s4();
     virtual void s5();
-    virtual void s6();
-    virtual void s7();
+    virtual void vfn_0x18();
+    virtual void vfn_0x1c();
     virtual void Pos(float *v);
 
 };

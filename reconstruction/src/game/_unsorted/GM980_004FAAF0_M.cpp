@@ -10,7 +10,7 @@ struct V3_4FA { float x, y, z; };
 extern float g_b21af8_4FA;
 struct ITer_4FA { V4 V4 V1 V1 V1 virtual bool Inside(float, float); V1 virtual float Alt(float, float); V4 V4 V4 V1 V1 V1 virtual float Def(); };
 struct IProps_4FA { V16 V4 V1 V1 virtual bool Has(u32); };
-struct IOcc_4FA { V4 V1 virtual IProps_4FA* Props(); V4 virtual void SetPos(V3_4FA*); V16 V16 V4 V4 V1 virtual void Anim(u32, u32, float, u32, u32, u32, u32); char pad[0x1e0]; u32 m1e4; };
+struct IOcc_4FA { V4 V1 virtual IProps_4FA* Props(); V4 virtual void SetPos(V3_4FA*); V16 V16 V4 V4 V1 virtual void Anim(u32, u32, float, u32, u32, u32, u32); char pad_0xad[0x1e0]; u32 m1e4; };
 struct R4_4FA { u32 v; R4_4FA() {} };
 struct IA_4FA { V16 V4 V1 V1 virtual bool Has(u32); V1 V1 virtual R4_4FA Get(u32); };
 struct IB_4FA { V4 V1 V1 V1 virtual bool Has(u32); V1 V1 virtual R4_4FA Get(u32); };

@@ -16,7 +16,7 @@ int lib_A26AE0(char *p, int x)
 	return (lib_A2DEA0(p + 1, 3, x) << 8) >> 8;
 }
 #pragma code_seg()
-struct E58 { char pad[0x24]; char *s24; char pad2[4]; char *s2c; char pad3[0x58-0x30]; };
+struct E58 { char pad_0xad[0x24]; char *s24; char pad_0xad2[4]; char *s2c; char pad_0x30[0x58-0x30]; };
 #pragma code_seg(".text$00A28EC0")
 void lib_A28EC0(E58 *e, int i, char *d)
 {
@@ -27,7 +27,7 @@ void lib_A28EC0(E58 *e, int i, char *d)
 }
 #pragma code_seg()
 #pragma code_seg(".text$00A28EF0")
-struct D65 { char pad[0x65c]; char name[64]; };
+struct D65 { char pad_0xad[0x65c]; char name[64]; };
 void lib_A28EF0(E58 *e, int i, D65 *d)
 {
 	d->name[0] = 0;

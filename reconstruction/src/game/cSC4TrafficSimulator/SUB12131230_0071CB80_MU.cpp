@@ -15,7 +15,7 @@ struct D71_0071CB80 {
     V16 V4 V1 V1
     virtual char s51(PH71_0071CB80 *, unsigned, T71_0071CB80 *);
 };
-struct E71_0071CB80 { K71_0071CB80 *k; char pad[8]; W_prmw_0071CB80<float> mc; W_prmw_0071CB80<int> pad10; float m14; int m18; };
+struct E71_0071CB80 { K71_0071CB80 *k; char pad_0xad[8]; W_prmw_0071CB80<float> mc; W_prmw_0071CB80<int> pad10; float m14; int m18; };
 struct Map71_0071CB80 { E71_0071CB80 *FUN_006d90f0(int *); };
 struct L71_0071CB80 { V4 V1 V1 V1 virtual int s7(int, int); };
 struct Sub71_0071CB80 { V1 V1 V1 virtual K71_0071CB80 *s3(); };
@@ -26,13 +26,13 @@ struct Lot71_0071CB80 {
     virtual Sub71_0071CB80 *s48();
 };
 struct Lots71_0071CB80 { V4 V1 V1 virtual Lot71_0071CB80 *s6(int, int, int); };
-struct Node71_0071CB80 { Node71_0071CB80 *next; char pad[0x1c]; unsigned short m20; char pad22[2]; unsigned char m24, m25; };
+struct Node71_0071CB80 { Node71_0071CB80 *next; char pad_0xad[0x1c]; unsigned short m20; char pad_0xad22[2]; unsigned char m24, m25; };
 extern int DAT_00b4b2e8_0071CB80;
 extern int DAT_00b0d478_0071CB80;
 extern D71_0071CB80 *DAT_00b43d64_0071CB80;
 extern Lots71_0071CB80 *DAT_00b43d08_0071CB80;
 struct C71_0071CB80 {
-    char pad0[0x104]; Node71_0071CB80 *m104; char pad108[0x5fc]; L71_0071CB80 *m704; char pad708[4]; Map71_0071CB80 m70c; char pad70d[0x97]; int m7a4;
+    char pad_0xad0[0x104]; Node71_0071CB80 *m104; char pad_0xad108[0x5fc]; L71_0071CB80 *m704; char pad_0xad708[4]; Map71_0071CB80 m70c; char pad_0xad70d[0x97]; int m7a4;
     char Get(int x, int y, int *out);
 };
 #pragma code_seg(".text$0071CB80")

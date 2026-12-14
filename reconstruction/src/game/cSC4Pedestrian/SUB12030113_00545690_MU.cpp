@@ -23,7 +23,7 @@ struct Ped56_00545690 {
     V16 V4 V1 virtual void Idle_00545690();
     V1 V1 virtual Crowd56_00545690 *GetCrowd_00545690();
     V16 V16 V16 virtual void Tick_00545690();
-    char p4[0x3c]; float f40, f44, f48;
+    char pad_u1[0x3c]; float f40, f44, f48;
     char DoStraightLineTick_00545690(float);
     char DoQueueTick(float dt);
 };

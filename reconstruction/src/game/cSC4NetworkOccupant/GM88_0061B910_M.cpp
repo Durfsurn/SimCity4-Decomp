@@ -10,7 +10,7 @@ struct C88_0061B910 {
   virtual void c30(); virtual void c31(); virtual void c32(); virtual void c33(); virtual void c34(); virtual void c35(); virtual void c36(); virtual void c37(); virtual void c38(); virtual void c39();
   virtual void c40(); virtual void c41(); virtual void c42(); virtual void c43(); virtual void c44(); virtual void c45(); virtual void c46(); virtual void c47(); virtual int Col(); virtual void c49(); virtual void c50(); virtual void c51(); virtual void c52(); virtual void c53(); virtual void c54(); virtual void c55(); virtual void c56(); virtual void c57(); virtual void c58(); virtual void c59();
   virtual void c60(); virtual void c61(); virtual bool Lit();
-  char pad[0x138]; unsigned fl;
+  char pad_0xad[0x138]; unsigned fl;
   void SetLit(bool v); };
 #pragma code_seg(".text$0061B910")
 void C88_0061B910::SetLit(bool v)

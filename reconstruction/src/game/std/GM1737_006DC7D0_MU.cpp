@@ -39,11 +39,11 @@ public:
 };
 template <class T, class U> inline bool operator==(const A6DC_006DC7D0<T> &, const A6DC_006DC7D0<U> &) { return true; }
 template <class T, class U> inline bool operator!=(const A6DC_006DC7D0<T> &, const A6DC_006DC7D0<U> &) { return false; }
-struct E6DC_006DC7D0 { char pad[0x2c]; G6DCO_6DC_006DC7D0 *v; };
+struct E6DC_006DC7D0 { char pad_0xad[0x2c]; G6DCO_6DC_006DC7D0 *v; };
 typedef std::list<G6DCO_6DC_006DC7D0 *, A6DC_006DC7D0<G6DCO_6DC_006DC7D0 *> > OL6DC_006DC7D0;
 typedef std::list<E6DC_006DC7D0, A6DC_006DC7D0<E6DC_006DC7D0> > SL6DC_006DC7D0;
 struct G6DC_6DC_006DC7D0 {
-    char pad[0xbc];
+    char pad_0xad[0xbc];
     SL6DC_006DC7D0 l;
     void F(OL6DC_006DC7D0 *out);
 };

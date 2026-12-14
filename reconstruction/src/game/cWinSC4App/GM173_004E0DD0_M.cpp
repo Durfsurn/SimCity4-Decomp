@@ -69,7 +69,7 @@ struct G173_S_004E0DD0 {
     virtual void Fn();
 };
 struct G173_C_004E0DD0 {
-    char pad[0xc];
+    char pad_0xad[0xc];
     G173_S_004E0DD0 sub;
     G173_C_004E0DD0 *Ctor_007f0a70();
 };
@@ -80,7 +80,7 @@ struct G173_T_004E0DD0 {
     virtual void v9(); virtual void v10(); virtual void v11(); virtual void v12();
     virtual void v13();
     virtual void Set(G173_S_004E0DD0 *s);
-    char pad[0xec - 4];
+    char pad_0x4[0xec - 4];
     G173_S_004E0DD0 *ref;
     G173_C_004E0DD0 *obj;
     bool Do();

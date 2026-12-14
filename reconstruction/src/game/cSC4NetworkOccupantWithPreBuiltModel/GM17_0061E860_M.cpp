@@ -1,5 +1,5 @@
-struct G17RP { char pad[0x1fc]; char val; };
-struct G17RS { char pad[0x18]; G17RP *p; };
+struct G17RP { char pad_0xad[0x1fc]; char val; };
+struct G17RS { char pad_0xad[0x18]; G17RP *p; };
 extern G17RS *DAT_00b43cc4;
 struct G17Bs { void F0061a850(int a, int b); };
 struct G17Mo { void F0061e340(bool b); };

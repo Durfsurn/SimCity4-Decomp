@@ -12,7 +12,7 @@ extern int g_maxRings75_0075FEE0;                    // 00b0d7c4
 extern int g_alphaIdxA75_0075FEE0;                   // 00b4d584
 extern int g_alphaIdxB75_0075FEE0;                   // 00b4d578
 
-struct Vtx75_0075FEE0 { char p[0xf]; unsigned char alpha; char q[8]; };
+struct Vtx75_0075FEE0 { char pad_u1[0xf]; unsigned char alpha; char q[8]; };
 struct Ripple75_0075FEE0 {
     Vtx75_0075FEE0 *b, *e, *c;
     unsigned seed;      // +c
@@ -22,14 +22,14 @@ struct Ripple75_0075FEE0 {
 struct Info75_0075FEE0 { int f0; unsigned f4; };
 
 struct WaterRipple75_0075FEE0 {
-    char p0[0x40];
+    char pad_u2[0x40];
     unsigned char *alphaTable;  // +40
-    char p44[0x80 - 0x44];
+    char pad_0x44[0x80 - 0x44];
     unsigned char a0;           // +80
     unsigned char a1;           // +81
     unsigned char d0;           // +82
     unsigned char d1;           // +83
-    char p84[0xb4 - 0x84];
+    char pad_0x84[0xb4 - 0x84];
     Info75_0075FEE0 *info;               // +b4
     void PrepareRippleForDisplay(Ripple75_0075FEE0 *r);
 };

@@ -1,6 +1,6 @@
 //@@block 005684C0
 struct P5_005684C0 { int x, y, a, b; };
-struct C5_005684C0 { char pad[0x2a4]; P5_005684C0* b; P5_005684C0* e; int F(unsigned i); };
+struct C5_005684C0 { char pad_0xad[0x2a4]; P5_005684C0* b; P5_005684C0* e; int F(unsigned i); };
 #pragma code_seg(".text$005684C0")
 int C5_005684C0::F(unsigned i)
 {

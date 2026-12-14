@@ -11,7 +11,7 @@ class XAStream81_008115F0 {
 public:
     bool Decode(const unsigned char *p, unsigned int len);
     void *vt; short *begin; short *end; int pad0c; short *rd; short *wr; ILock81_008115F0 lock;
-    char pad1c[0x38 - 0x1c]; int hist[2][2];
+    char pad_0x1c[0x38 - 0x1c]; int hist[2][2];
 };
 #pragma code_seg(".text$008115F0")
 

@@ -20,9 +20,9 @@ class cHtmlParserView
 {
 public:
 	void Assign(void *dst, cHtmlItem *sink);   // 0x008FE6E2
-	char pad0[0x130];
+	char pad_0xad0[0x130];
 	void *f130;
-	char pad1[0x158 - 0x134];
+	char pad_0x134[0x158 - 0x134];
 	void *f158;
 };
 

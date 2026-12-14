@@ -12,18 +12,18 @@ struct G193Y_005ED8D0 {
 struct G193P_005ED8D0 { G193X_005ED8D0 *p; void FUN_005447b0(int v); };
 G193Y_005ED8D0 *FUN_00602160();
 struct G193_005ED8D0 {
-	char pad[0x2f];
+	char pad_0xad[0x2f];
 	unsigned char b2f;
-	char pad2[0x60 - 0x30];
+	char pad_0x30[0x60 - 0x30];
 	int m60;
 	char m64[8];
 	int m6c;
 	float f70;
 	char m74[8];
 	int m7c;
-	char pad3[0x88 - 0x80];
+	char pad_0x80[0x88 - 0x80];
 	float f88;
-	char pad4[0x90 - 0x8c];
+	char pad_0x8c[0x90 - 0x8c];
 	G193P_005ED8D0 m90;
 	void FUN_005e8b90(unsigned f);
 	void SetAllFlags(unsigned flags);

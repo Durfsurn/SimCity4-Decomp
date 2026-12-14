@@ -136,11 +136,11 @@ protected:
 extern "C" void* __cdecl memmove(void*, const void*, unsigned int);
 extern "C" unsigned long __cdecl strtoul(const char*, char**, int);
 void __cdecl operator delete(void*);
-struct A1Tgt_0051CBF0 { char pad[0x60]; std::vector<unsigned long> ids; };
+struct A1Tgt_0051CBF0 { char pad_0xad[0x60]; std::vector<unsigned long> ids; };
 struct A1Lua_0051CBF0 { V4 V4 V1 V1 V1 virtual void Pop(int); };
 bool __cdecl A1GetField_0051CBF0(A1Lua_0051CBF0*, const char*, int);
 bool __cdecl A1ReadTable_0051CBF0(A1Lua_0051CBF0*, std::vector<cRZString>*, int);
-struct A1Sys_0051CBF0 { char pad[0x18]; A1Lua_0051CBF0* L; bool ImportSFXList(int key, A1Tgt_0051CBF0* t); };
+struct A1Sys_0051CBF0 { char pad_0xad[0x18]; A1Lua_0051CBF0* L; bool ImportSFXList(int key, A1Tgt_0051CBF0* t); };
 #pragma code_seg(".text$0051CBF0")
 bool A1Sys_0051CBF0::ImportSFXList(int key, A1Tgt_0051CBF0* t)
 {

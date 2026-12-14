@@ -14,7 +14,7 @@ public:
 	cItemF2 *FindItem(int32_t id);   // 0x009D1EE1
 
 protected:
-	char pad000[0xE0];
+	char pad_0xad000[0xE0];
 	std::map<int32_t, cItemF2 *> items;   // +0xE0
 };
 

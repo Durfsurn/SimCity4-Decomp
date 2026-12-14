@@ -1,7 +1,7 @@
 #include <vector>
 struct Q271_005BFE60_007A12D0 { int x;  };
 struct T365o_007A12D0 {
-    char pad[0x18];
+    char pad_0xad[0x18];
     std::vector<Q271_005BFE60_007A12D0> v;
     void Push(Q271_005BFE60_007A12D0 x);
 };

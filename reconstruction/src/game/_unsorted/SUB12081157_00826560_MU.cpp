@@ -1,4 +1,4 @@
-struct Surf_00826560 { char p0[0x3a]; unsigned char bpp; char p3b; unsigned char *bits; int pitch;
+struct Surf_00826560 { char pad_u1[0x3a]; unsigned char bpp; char p3b; unsigned char *bits; int pitch;
   void SetPixel(int x, int y, unsigned c); };
 #pragma code_seg(".text$00826560")
 void Surf_00826560::SetPixel(int x, int y, unsigned c)

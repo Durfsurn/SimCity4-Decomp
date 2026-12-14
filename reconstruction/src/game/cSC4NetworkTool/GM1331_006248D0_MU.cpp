@@ -1,6 +1,6 @@
 //@@block 006248D0
-struct Rec331_006248D0 { char pad[8]; unsigned mask; char pad2[0xc]; unsigned arr[16]; };
-struct H331_006248D0 { char pad[0x35c]; int idx; Rec331_006248D0 *Find(unsigned k); bool F(unsigned a, unsigned b, unsigned m, unsigned *out); };
+struct Rec331_006248D0 { char pad_0xad[8]; unsigned mask; char pad_0xad2[0xc]; unsigned arr[16]; };
+struct H331_006248D0 { char pad_0xad[0x35c]; int idx; Rec331_006248D0 *Find(unsigned k); bool F(unsigned a, unsigned b, unsigned m, unsigned *out); };
 #pragma code_seg(".text$006248D0")
 bool H331_006248D0::F(unsigned a, unsigned b, unsigned m, unsigned *out)
 {
