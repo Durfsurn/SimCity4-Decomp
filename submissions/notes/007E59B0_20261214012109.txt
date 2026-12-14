@@ -1,1 +1,0 @@
-007E59B0	noratheexplora	agentD b46: reviewed: the original calls v30 through w's cached vptr with ecx=[esp+18] (this spill), a cl CSE quirk; no new lever tried.

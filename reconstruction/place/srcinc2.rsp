@@ -294,6 +294,7 @@
 /INCLUDE:??_C@_01MAHCEEAD@?M?$AA@
 /INCLUDE:??_C@_01MEGAGODG@?$LO?$AA@
 /INCLUDE:??_C@_01MMEEDKFM@X?$AA@
+/INCLUDE:??_C@_01MNNFJEPP@?$DM?$AA@
 /INCLUDE:??_C@_01NANMIPIL@N?$AA@
 /INCLUDE:??_C@_01NBENCBCI@?$CK?$AA@
 /INCLUDE:??_C@_01NIPINLOB@?$KI?$AA@
@@ -313,6 +314,7 @@
 /INCLUDE:??_C@_02BMJICGCB@rt?$AA@
 /INCLUDE:??_C@_02BNHDNHGN@Za?$AA@
 /INCLUDE:??_C@_02BPBMPCEP@pt?$AA@
+/INCLUDE:??_C@_02CBLDBPFN@?1?1?$AA@
 /INCLUDE:??_C@_02CCBOKCCK@Wt?$AA@
 /INCLUDE:??_C@_02CHFBLEKP@Pt?$AA@
 /INCLUDE:??_C@_02CHMGDJHD@iw?$AA@
@@ -373,6 +375,7 @@
 /INCLUDE:??_C@_02HDBGODGB@?2?2?$AA@
 /INCLUDE:??_C@_02HFIGGPJL@Vr?$AA@
 /INCLUDE:??_C@_02HHAEMJFE@?2?1?$AA@
+/INCLUDE:??_C@_02HJDGHLHA@?5?$DO?$AA@
 /INCLUDE:??_C@_02HJDGIJBC@sp?$AA@
 /INCLUDE:??_C@_02HMLFANIE@sg?$AA@
 /INCLUDE:??_C@_02IAODKDFB@al?$AA@
@@ -463,6 +466,7 @@
 /INCLUDE:??_C@_03CFAPFCDD@REV?$AA@
 /INCLUDE:??_C@_03CFINJAEB@ven?$AA@
 /INCLUDE:??_C@_03CNMDKL@May?$AA@
+/INCLUDE:??_C@_03CNODDBJO@?3?$CFu?$AA@
 /INCLUDE:??_C@_03CPDLAENO@Fre?$AA@
 /INCLUDE:??_C@_03DAJFNHMI@?5T?3?$AA@
 /INCLUDE:??_C@_03DAPAKLGM@dir?$AA@
@@ -938,6 +942,7 @@
 /INCLUDE:??_C@_06DPMIMFNG@bounce?$AA@
 /INCLUDE:??_C@_06EBOICPLG@Hebrew?$AA@
 /INCLUDE:??_C@_06ECPGDIMA@comic9?$AA@
+/INCLUDE:??_C@_06EDAOGGDL@?5?$CFd?0?$CFd?$AA@
 /INCLUDE:??_C@_06EFFGMHNP@Luglio?$AA@
 /INCLUDE:??_C@_06EFHNNCIL@danish?$AA@
 /INCLUDE:??_C@_06EGBLANDJ@Cookie?$AA@
@@ -1928,7 +1933,9 @@
 /INCLUDE:??_C@_0BE@IGACDEMP@kParticleEffectsLOD?$AA@
 /INCLUDE:??_C@_0BE@IGJKJDAJ@ForwardInertialTime?$AA@
 /INCLUDE:??_C@_0BE@IMIANMFE@standardhilitefixed?$AA@
+/INCLUDE:??_C@_0BE@IOOLDPKB@PipeBridgeExemplars?$AA@
 /INCLUDE:??_C@_0BE@JHCMMHOH@l_road_congestion_h?$AA@
+/INCLUDE:??_C@_0BE@JPKOGDIE@RoadBridgeExemplars?$AA@
 /INCLUDE:??_C@_0BE@KAKLHBIB@g_incinerator_count?$AA@
 /INCLUDE:??_C@_0BE@KNOGEHDH@INVALID_DISPOSITION?$AA@
 /INCLUDE:??_C@_0BE@LLPOLJNI@winflag_acceptfocus?$AA@
@@ -1956,6 +1963,7 @@
 /INCLUDE:??_C@_0BE@ONHKDJNL@Illegal?5Register?5Id?$AA@
 /INCLUDE:??_C@_0BE@PBGDHEDB@kForceTextureRepeat?$AA@
 /INCLUDE:??_C@_0BE@PCNKEMNP@Module?3?5?$CFs?6Line?3?5?$CFd?$AA@
+/INCLUDE:??_C@_0BE@PKJCJEIA@RailBridgeExemplars?$AA@
 /INCLUDE:??_C@_0BE@POPMPBIH@failure_aura_radius?$AA@
 /INCLUDE:??_C@_0BE@PPPKHBFF@ILLEGAL_INSTRUCTION?$AA@
 /INCLUDE:??_C@_0BF@BAHDOBLE@ga_subway_congestion?$AA@
@@ -2042,6 +2050,8 @@
 /INCLUDE:??_C@_0BG@BFEBNKHK@Uint32ValueMap_0x?$CF08X?$AA@
 /INCLUDE:??_C@_0BG@BMAEBGLJ@glMultiTexCoord4dvARB?$AA@
 /INCLUDE:??_C@_0BG@BNAAHIFO@Expected?5network?5name?$AA@
+/INCLUDE:??_C@_0BG@CCELJHAB@SubwayBridgeExemplars?$AA@
+/INCLUDE:??_C@_0BG@CDLHPGFF@StreetBridgeExemplars?$AA@
 /INCLUDE:??_C@_0BG@CHEFBABP@num_targets_remaining?$AA@
 /INCLUDE:??_C@_0BG@CHOKDGNG@building_monthly_cost?$AA@
 /INCLUDE:??_C@_0BG@CNHCEJK@glMultiTexCoord4svARB?$AA@
@@ -2063,6 +2073,7 @@
 /INCLUDE:??_C@_0BG@FAOPALDN@glMultiTexCoord1svARB?$AA@
 /INCLUDE:??_C@_0BG@FBMMLHLC@glMultiTexCoord4fvARB?$AA@
 /INCLUDE:??_C@_0BG@FDCLBPHA@glPointParameterfvEXT?$AA@
+/INCLUDE:??_C@_0BG@FFPFOMFF@AvenueBridgeExemplars?$AA@
 /INCLUDE:??_C@_0BG@FHFGBDBJ@IntersectionSolutions?$AA@
 /INCLUDE:??_C@_0BG@FOKEOIEC@LiftFactorLevelFlight?$AA@
 /INCLUDE:??_C@_0BG@GBAHBBKA@glMultiTexCoord2svARB?$AA@
@@ -2143,6 +2154,7 @@
 /INCLUDE:??_C@_0BH@KAHBHDEA@BaseBackwardTurnRadius?$AA@
 /INCLUDE:??_C@_0BH@KKOMFHLL@burst_pipe_underground?$AA@
 /INCLUDE:??_C@_0BH@KOGAEDEG@GZWinEnableUserInput?50?$AA@
+/INCLUDE:??_C@_0BH@LDPPNMBO@HighwayBridgeExemplars?$AA@
 /INCLUDE:??_C@_0BH@LEDLKOIO@burst_pipe_aboveground?$AA@
 /INCLUDE:??_C@_0BH@LHHLHCAH@GZWinEnableUserInput?51?$AA@
 /INCLUDE:??_C@_0BH@LJKDIKLB@cSC4OrdinanceSimulator?$AA@
@@ -2169,6 +2181,7 @@
 /INCLUDE:??_C@_0BI@BFOKPGOO@GZFRAMEWORK_DEBUG_LEVEL?$AA@
 /INCLUDE:??_C@_0BI@BKHCNHNB@g_nd_can_export_garbage?$AA@
 /INCLUDE:??_C@_0BI@BPCKIFKE@cSC4CommercialSimulator?$AA@
+/INCLUDE:??_C@_0BI@BPMHKGCC@DirtRoadBridgeExemplars?$AA@
 /INCLUDE:??_C@_0BI@CBELFIAP@SideMotionPitchMaxAngle?$AA@
 /INCLUDE:??_C@_0BI@DNECKALD@Can?8t?5nest?5definitions?$CB?$AA@
 /INCLUDE:??_C@_0BI@ENNENKCP@event_disaster_distance?$AA@
@@ -2177,6 +2190,7 @@
 /INCLUDE:??_C@_0BI@HBBMPNLH@event_building_distance?$AA@
 /INCLUDE:??_C@_0BI@HMBAGNMK@l_uncollected_garbage_h?$AA@
 /INCLUDE:??_C@_0BI@IFJKAIMM@Cycle?5Lot?5Condition?5?$CIC?$CJ?$AA@
+/INCLUDE:??_C@_0BI@IHPIEMPG@MonorailBridgeExemplars?$AA@
 /INCLUDE:??_C@_0BI@IIIPINHL@g_power_plant_count_oil?$AA@
 /INCLUDE:??_C@_0BI@IOHCPKLC@g_power_plant_count_gas?$AA@
 /INCLUDE:??_C@_0BI@IPDLFADC@g_bond_payments_monthly?$AA@
@@ -2207,17 +2221,6 @@
 /INCLUDE:??_C@_0BJ@CIBLEPKO@g_large_airport_s1_count?$AA@
 /INCLUDE:??_C@_0BJ@CONAEJLG@fx_00_fireplanepropstill?$AA@
 /INCLUDE:??_C@_0BJ@DPMIOKEC@mysim_local_school_grade?$AA@
+/INCLUDE:??_C@_0BJ@ELABHKBN@LightRailBridgeExemplars?$AA@
 /INCLUDE:??_C@_0BJ@EPDHPBDA@l_seaport_no_road_access?$AA@
 /INCLUDE:??_C@_0BJ@FGEDOABA@drivenamebackgroundcolor?$AA@
-/INCLUDE:??_C@_0BJ@FGPPHNCN@g_elevated_station_count?$AA@
-/INCLUDE:??_C@_0BJ@GGEADBMA@g_small_airport_s1_count?$AA@
-/INCLUDE:??_C@_0BJ@GKDOEIND@g_large_airport_s3_count?$AA@
-/INCLUDE:??_C@_0BJ@GOFKGFEI@drivenameforegroundcolor?$AA@
-/INCLUDE:??_C@_0BJ@HGMLIBJK@l_airport_no_road_access?$AA@
-/INCLUDE:??_C@_0BJ@HIEDLMOL@PlopMode_Health_Existing?$AA@
-/INCLUDE:??_C@_0BJ@HONCONAA@NONCONTINUABLE_EXCEPTION?$AA@
-/INCLUDE:??_C@_0BJ@INCNOIBA@g_watered_building_count?$AA@
-/INCLUDE:??_C@_0BJ@INJKENHP@rooticonexpandedselected?$AA@
-/INCLUDE:??_C@_0BJ@JDLJOKBA@PlopMode_Police_Existing?$AA@
-/INCLUDE:??_C@_0BJ@JEFKDHMD@CreateToolhelp32Snapshot?$AA@
-/INCLUDE:??_C@_0BJ@JFNKIBLH@g_power_plant_count_wind?$AA@

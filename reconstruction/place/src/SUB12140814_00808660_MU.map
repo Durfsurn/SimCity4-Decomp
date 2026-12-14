@@ -1,0 +1,9 @@
+# COMDATs of src/game/_unsorted/SUB12140814_00808660_MU.cpp placed at their original addresses (tools/check.py)
+S _kSpriteSizes .rdata$00ABD668
+L _kSpriteSizes
+S __real@43120000 .rdata$00ABD70C
+S __real@42920000 .rdata$00ABD710
+R __real@41000000
+R __real@41800000
+R __real@42000000
+N __real@41800000 __real@41800000$00A8D45C

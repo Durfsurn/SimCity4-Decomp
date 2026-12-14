@@ -1,1 +1,0 @@
-006F70E0	noratheexplora	agentD b46: skipped after review: remaining diff is x87 fstp of the first product spilled before vs after push edi (scheduling only); earlier named-temp attempts much worse.

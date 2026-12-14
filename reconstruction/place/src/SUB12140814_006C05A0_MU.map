@@ -1,0 +1,3 @@
+# COMDATs of src/game/cSC4Lot/SUB12140814_006C05A0_MU.cpp placed at their original addresses (tools/check.py)
+R ?_M_find@?$_Rb_tree@IU?$pair@$$CBIH@_STL@@U?$_Select1st@U?$pair@$$CBIH@_STL@@@2@U?$less@I@2@V?$allocator@U?$pair@$$CBIH@_STL@@@2@@_STL@@ABEPAU?$_Rb_tree_node@U?$pair@$$CBIH@_STL@@@2@ABI@Z
+R ?find@?$_Rb_tree@IU?$pair@$$CBIH@_STL@@U?$_Select1st@U?$pair@$$CBIH@_STL@@@2@U?$less@I@2@V?$allocator@U?$pair@$$CBIH@_STL@@@2@@_STL@@QAE?AU?$_Rb_tree_iterator@U?$pair@$$CBIH@_STL@@U?$_Nonconst_traits@U?$pair@$$CBIH@_STL@@@2@@2@ABI@Z

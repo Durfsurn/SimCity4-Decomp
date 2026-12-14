@@ -1,0 +1,7 @@
+# COMDATs of src/game/tControllerQInfo/SUB12140814_00516070_MU.cpp placed at their original addresses (tools/check.py)
+S __real@3d800000 .rdata$00A95D54
+L __real@3d800000
+R __real@4b400000
+R __real@3f000000
+R __real@3f800000
+N __real@4b400000 __real@4b400000$00A95D58

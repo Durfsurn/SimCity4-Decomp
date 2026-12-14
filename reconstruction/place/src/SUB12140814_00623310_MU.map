@@ -1,0 +1,14 @@
+# COMDATs of src/game/cSC4NetworkTool/SUB12140814_00623310_MU.cpp placed at their original addresses (tools/check.py)
+S ??_C@_0O@NCOLMMIF@TileVerifiers?$AA@ .rdata$00AA85B4
+S ??_C@_0BG@CCELJHAB@SubwayBridgeExemplars?$AA@ .rdata$00AA85C4
+S ??_C@_0BE@IOOLDPKB@PipeBridgeExemplars?$AA@ .rdata$00AA85DC
+S ??_C@_0BG@FFPFOMFF@AvenueBridgeExemplars?$AA@ .rdata$00AA85F0
+S ??_C@_0BN@NCDOKEKI@GroundHighwayBridgeExemplars?$AA@ .rdata$00AA8608
+S ??_C@_0BH@LDPPNMBO@HighwayBridgeExemplars?$AA@ .rdata$00AA8628
+S ??_C@_0BG@CDLHPGFF@StreetBridgeExemplars?$AA@ .rdata$00AA8640
+S ??_C@_0BI@IHPIEMPG@MonorailBridgeExemplars?$AA@ .rdata$00AA8658
+S ??_C@_0BJ@ELABHKBN@LightRailBridgeExemplars?$AA@ .rdata$00AA8670
+S ??_C@_0BE@PKJCJEIA@RailBridgeExemplars?$AA@ .rdata$00AA868C
+S ??_C@_0BI@BPMHKGCC@DirtRoadBridgeExemplars?$AA@ .rdata$00AA86A0
+S ??_C@_0BK@LPEAIADK@OneWayRoadBridgeExemplars?$AA@ .rdata$00AA86B8
+S ??_C@_0BE@JPKOGDIE@RoadBridgeExemplars?$AA@ .rdata$00AA86D4

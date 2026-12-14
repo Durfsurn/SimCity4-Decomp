@@ -1,0 +1,5 @@
+# COMDATs of src/game/_unsorted/SUB12140814_005D4600_MU.cpp placed at their original addresses (tools/check.py)
+S __ehhandler$?LoadRecord@cDbSaver_5D4600_005D4600@@QAE_NPAUReadable_5D4600_005D4600@@II@Z .text$00A6EFE0
+S _kMaxRecord_5D4600 .rdata$00AA2278
+L _kMaxRecord_5D4600
+S .xdata$x~1 .rdata$00B02694

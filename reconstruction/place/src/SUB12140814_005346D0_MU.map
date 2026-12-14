@@ -1,0 +1,12 @@
+# COMDATs of src/game/cSC4Helicopter/SUB12140814_005346D0_MU.cpp placed at their original addresses (tools/check.py)
+S __real@3cc0ad04 .rdata$00A98F38
+S __real@3c9374bc .rdata$00A98F3C
+S __real@3b23d70a .rdata$00A98F40
+S __real@3ba3d70a .rdata$00A98F44
+R __real@41200000
+R __real@40800000
+R __real@3f800000
+R __real@00000000
+R __real@43c80000
+R __real@42c80000
+N __real@42c80000 __real@42c80000$00A98E8C
