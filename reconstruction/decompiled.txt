@@ -35279,3 +35279,5 @@
 00AA04F4 8 rdata  # ??_8Effects_0059EEC0@@7BEfxB_0059EEC0@@@  src/game/_unsorted/SUB12141723_0059EEC0_MU.cpp
 00AA04FC 10 rdata  # ??_8Effects_0059EEC0@@7BEfxObj67_0059EEC0@@@  src/game/_unsorted/SUB12141723_0059EEC0_MU.cpp
 00653130 3ED text  # ?F@Self7_00653130@@QAEXXZ  src/game/_unsorted/SUB12141723_00653130_MU.cpp
+00565A10 588 text  # ?Init@cSC4ViewInputControlPlayerDrive_00565A10@@QAE_NXZ  src/game/cSC4ViewInputControlPlayerDrive/SUB12141748_00565A10_MU.cpp
+00731C80 2E0 text  # ?Examine@ZD_00731C80@@QAEXXZ  src/game/cSC4ZoneDeveloper/SUB12141748_00731C80_MU.cpp

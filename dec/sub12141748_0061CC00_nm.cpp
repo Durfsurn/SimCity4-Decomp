@@ -179,8 +179,8 @@ void FUN_005da710(Stream*, void*);
 unsigned FUN_006191a0(unsigned);
 char FUN_005d9820(Stream*, unsigned, void*);
 struct Net {
-    char p0[0x34]; int* m34; char p38[0x24]; char m5c[0x30];
-    Part m94[4]; int mf4; int mf8; float mfc; char mfd; char pfe[3]; Edge m100; char p101[0x13];
+    char p0[0x34]; int* m34; char p38[0x24]; char m5c[0x38];
+    Part m94[4]; int mf4; int mf8; char mfc; char mfd; char pfe[2]; Edge m100; char p101[0xf];
     AddVec m110; char p114[8]; float m11c[3]; float m128[3]; unsigned m134; char m138[0x23]; int m15c; char p160[5]; int m168;
     char FUN_005e8d60(Stream*);
     bool FUN_0061cc00(Stream* s);
@@ -196,11 +196,9 @@ static __forceinline int FastInt(float x)
 #pragma code_seg(".text$0061CC00")
 bool Net::FUN_0061cc00(Stream* s)
 {
-    float fa;
     unsigned short ver;
     int count;
     AddOn tmp;
-    float fb;
     Mat mat;
     s->r1c(&ver);
     if (ver < 4)
@@ -222,16 +220,15 @@ bool Net::FUN_0061cc00(Stream* s)
             int n = 4;
             do
             {
-                s->r30(&p->z);
                 s->r30(&p->x);
-                s->r30(&p->v);
                 s->r30(&p->y);
+                s->r30(&p->z);
                 s->r30(&p->u);
-                s->r14(&p->c0);
-                void* a_32 = &p->c3;
-                s->r14(&p->c1);
+                s->r30(&p->v);
                 s->r14(&p->c2);
-                s->r14(a_32);
+                s->r14(&p->c1);
+                s->r14(&p->c0);
+                s->r14(&p->c3);
                 ++p;
             }
             while (--n);
@@ -293,6 +290,7 @@ bool Net::FUN_0061cc00(Stream* s)
         {
             if (ver < 7)
             {
+                float fa, fb;
                 void* a_134 = &fb;
                 c_1113->r30(&fa);
                 c_1113->r30(a_134);
@@ -335,4 +333,7 @@ bool Net::FUN_0061cc00(Stream* s)
 #pragma code_seg()
 // submitted: wave20-b; model claude-opus-5-5
 // fixes-bug: best draft reads the AddOn vector with an uninitialised offset ('ofs += 0x4c' before first use, ofs never set to 0); original starts at offset 0 and advances after each element
+// improves: 0061CC00
+// submitted: ploppable-llama; model claude-opus-5-5
+// fixes-bug: member layout off by 8 after m5c (m5c is 0x38 bytes, not 0x30): every field from m94 on was read at the wrong offset (m94 at 0x8c instead of 0x94, mfc read as a float before mfd at 0x100 instead of chars at 0xfc/0xfd); Part fields read in the wrong order (orig x,y,z,u,v then bytes +0xe,+0xd,+0xc,+0xf)
 // improves: 0061CC00

@@ -33456,3 +33456,5 @@
 00000000 X ??_8Effects_0059EEC0@@7BEfxC_0059EEC0@@@  # src/game/_unsorted/SUB12141723_0059EEC0_MU.cpp
 00000000 X ??_8Effects_0059EEC0@@7BEfxObj67_0059EEC0@@@  # src/game/_unsorted/SUB12141723_0059EEC0_MU.cpp
 00000000 X ?F@Self7_00653130@@QAEXXZ  # src/game/_unsorted/SUB12141723_00653130_MU.cpp
+00000000 X ?Init@cSC4ViewInputControlPlayerDrive_00565A10@@QAE_NXZ  # src/game/cSC4ViewInputControlPlayerDrive/SUB12141748_00565A10_MU.cpp
+00000000 X ?Examine@ZD_00731C80@@QAEXXZ  # src/game/cSC4ZoneDeveloper/SUB12141748_00731C80_MU.cpp

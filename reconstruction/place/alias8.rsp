@@ -330,6 +330,7 @@
 "/alternatename:?Construct@cBrowserString_009959CD@@QAEXXZ=??0gm1269_578390@@QAE@XZ"
 "/alternatename:?Construct@cF99Str@@QAEXXZ=??0gm1269_578390@@QAE@XZ"
 "/alternatename:?Construct@cGZDBSegmentPackedFile@@QAEPAV1@XZ=??0cGZDBSegmentPackedFile@@QAE@XZ"
+"/alternatename:?Construct@cRefPair_00565A10@@QAEXXZ=??0gm1269_5ea080@@QAE@XZ"
 "/alternatename:?Construct@tStr@@QAEXXZ=??0gm1269_578390@@QAE@XZ"
 "/alternatename:?ConstructPairUU@@YAXPAU?$pair@$$CBII@_STL@@ABU12@@Z=??$_Construct@UHoleRecord@cGZDBSegmentPackedFile@@U12@@_STL@@YAXPAUHoleRecord@cGZDBSegmentPackedFile@@ABU12@@Z"
 "/alternatename:?Construct_736280_00739EC0@@YAXPAUE30_00739EC0@@ABU1@@Z=?FUN_00736280@@YAXPAI0@Z"
@@ -892,4 +893,3 @@
 "/alternatename:?Ctor_004711c0@d26F004715E0@@QAEPAXXZ=??0gm1277_F4711@@QAE@XZ"
 "/alternatename:?Ctor_00476a40@d26F00476BB0@@QAEPAXXZ=??0X_00476A40@@QAE@XZ"
 "/alternatename:?Ctor_004774C0@G74K_N_004776B0@@QAEXXZ=?FUN_004774C0_004774C0_004774C0@@YIPAHPAH@Z"
-"/alternatename:?Ctor_004774C0_00458F40@G74K_N_004776B0_00458F40_005EEED0@@QAEXXZ=??0G1271_B458x@@QAE@XZ"

@@ -1,3 +1,5 @@
+"/alternatename:?_M_insert_overflow@?$vector@UP_007E1450@@V?$allocator@UP_007E1450@@@_STL@@@_STL@@IAEXPAUP_007E1450@@ABU3@ABU__false_type@2@I_N@Z=?_M_insert_overflow@?$vector@UP_007E1000@@V?$allocator@UP_007E1000@@@_STL@@@_STL@@IAEXPAUP_007E1000@@ABU3@ABU__false_type@2@I_N@Z"
+"/alternatename:?_M_insert_overflow@?$vector@UP_007E1530@@V?$allocator@UP_007E1530@@@_STL@@@_STL@@IAEXPAUP_007E1530@@ABU3@ABU__false_type@2@I_N@Z=?_M_insert_overflow@?$vector@UP_007E1000@@V?$allocator@UP_007E1000@@@_STL@@@_STL@@IAEXPAUP_007E1000@@ABU3@ABU__false_type@2@I_N@Z"
 "/alternatename:?_M_insert_overflow@?$vector@UP_007E1610@@V?$allocator@UP_007E1610@@@_STL@@@_STL@@IAEXPAUP_007E1610@@ABU3@ABU__false_type@2@I_N@Z=?_M_insert_overflow@?$vector@UP_007E1000@@V?$allocator@UP_007E1000@@@_STL@@@_STL@@IAEXPAUP_007E1000@@ABU3@ABU__false_type@2@I_N@Z"
 "/alternatename:?_M_insert_overflow@?$vector@UP_007E16F0@@V?$allocator@UP_007E16F0@@@_STL@@@_STL@@IAEXPAUP_007E16F0@@ABU3@ABU__false_type@2@I_N@Z=?_M_insert_overflow@?$vector@UP_007E1000@@V?$allocator@UP_007E1000@@@_STL@@@_STL@@IAEXPAUP_007E1000@@ABU3@ABU__false_type@2@I_N@Z"
 "/alternatename:?_M_insert_overflow@?$vector@UP_007E17D0@@V?$allocator@UP_007E17D0@@@_STL@@@_STL@@IAEXPAUP_007E17D0@@ABU3@ABU__false_type@2@I_N@Z=?_M_insert_overflow@?$vector@UP_007E1000@@V?$allocator@UP_007E1000@@@_STL@@@_STL@@IAEXPAUP_007E1000@@ABU3@ABU__false_type@2@I_N@Z"
@@ -626,7 +628,3 @@
 "/alternatename:?argc@cLocalCmdLine@@QBEHXZ=?argc@cRZCmdLine@@UBEHXZ"
 "/alternatename:?argv@CmdLine10_00703420@@QAEPBDH@Z=?argv@cRZCmdLine@@UBEPBDH@Z"
 "/alternatename:?asg@M5@@QAEXPBU1@@Z=??4V_1307_462_00464430_00464430@@QAEAAU0@ABU0@@Z"
-"/alternatename:?assign3@G1017l_S@@QAEXPBD0PAX@Z=??$_M_assign_dispatch@PAD@?$basic_string@DV?$char_traits@D@_STL@@V?$allocator@D@2@@_STL@@AAEAAV01@PAD0ABU__false_type@1@@Z"
-"/alternatename:?assign@?$basic_string@DV?$char_traits@D@_STL@@V?$allocator@D@2@@_STL@@QAEAAV12@ABV12@II@Z=?A@G128S_0044ED40_0044ED40_0044ED40@@QAEPAU1@PBU1@II@Z"
-"/alternatename:?assign@?$basic_string@GV?$char_traits@G@_STL@@V?$allocator@G@2@@_STL@@QAEAAV12@PBG0@Z=?Assign@D12Str3@@QAEAAU1@PBG0@Z"
-"/alternatename:?assign@?$basic_string@GV?$char_traits@G@_STL@@V?$allocator@G@2@@_STL@@QAEAAV12@PBG@Z=??4?$basic_string@GV?$char_traits@G@_STL@@V?$allocator@G@2@@_STL@@QAEAAV01@PBG@Z"
