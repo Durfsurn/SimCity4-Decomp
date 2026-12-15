@@ -1,0 +1,23 @@
+# COMDATs of src/game/cSC4CitySituationManager/SUB12141659_0052C190_MU.cpp placed at their original addresses (tools/check.py)
+N ?ToChar@cRZString@@UBEPBDXZ ?ToChar@cRZString@@UBEPBDXZ$F
+R ??_H@YGXPAXIHP6EPAX0@Z@Z
+R ??0?$_STLP_alloc_proxy@PAPAXPAXV?$allocator@PAX@_STL@@@_STL@@QAE@ABV?$allocator@PAX@1@PAPAX@Z
+R ??0?$_STLP_alloc_proxy@PAPAXPAXV?$allocator@PAX@_STL@@@_STL@@QAE@ABV01@@Z
+R ??$fill_n@PAPAXIPAX@_STL@@YAPAPAXPAPAXIABQAX@Z
+R ??0?$_STLP_alloc_proxy@PADDV?$allocator@D@_STL@@@_STL@@QAE@ABV?$allocator@D@1@PAD@Z
+R ??0?$_Vector_base@PAXV?$allocator@PAX@_STL@@@_STL@@QAE@IABV?$allocator@PAX@1@@Z
+R ??$__uninitialized_fill_n@PAPAXIPAX@_STL@@YAPAPAXPAPAXIABQAXABU__true_type@0@@Z
+R ??0?$_String_base@DV?$allocator@D@_STL@@@_STL@@QAE@ABV?$allocator@D@1@@Z
+R ?swap@?$vector@PAXV?$allocator@PAX@_STL@@@_STL@@QAEXAAV12@@Z
+R ??$uninitialized_fill_n@PAPAXIPAX@_STL@@YAPAPAXPAPAXIABQAX@Z
+R ??$__lower_bound@PBIIU?$less@I@_STL@@H@_STL@@YAPBIPBI0ABIU?$less@I@0@PAH@Z
+R ??0?$basic_string@DV?$char_traits@D@_STL@@V?$allocator@D@2@@_STL@@QAE@XZ
+R ?insert_unique_noresize@?$hashtable@U?$pair@$$CBKF@_STL@@KU?$hash@K@2@U?$_Select1st@U?$pair@$$CBKF@_STL@@@2@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKF@_STL@@@2@@_STL@@QAE?AU?$pair@U?$_Ht_iterator@U?$pair@$$CBKF@_STL@@U?$_Nonconst_traits@U?$pair@$$CBKF@_STL@@@2@KU?$hash@K@2@U?$_Select1st@U?$pair@$$CBKF@_STL@@@2@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKF@_STL@@@2@@_STL@@_N@2@ABU?$pair@$$CBKF@2@@Z
+R ??0?$vector@PAXV?$allocator@PAX@_STL@@@_STL@@QAE@IABQAXABV?$allocator@PAX@1@@Z
+R ?_M_list@?$_Stl_prime@_N@_STL@@2QBIB
+R ??0cRZString@@QAE@XZ
+R ??_7cRZString@@6B@
+R ??1cRZString@@UAE@XZ
+R ??_GcRZString@@UAEPAXI@Z
+R ?find@?$hash_map@KFU?$hash@K@_STL@@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKF@_STL@@@2@@_STL@@QAE?AU?$_Ht_iterator@U?$pair@$$CBKF@_STL@@U?$_Nonconst_traits@U?$pair@$$CBKF@_STL@@@2@KU?$hash@K@2@U?$_Select1st@U?$pair@$$CBKF@_STL@@@2@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKF@_STL@@@2@@2@ABK@Z
+R ?resize@?$hashtable@U?$pair@$$CBKF@_STL@@KU?$hash@K@2@U?$_Select1st@U?$pair@$$CBKF@_STL@@@2@U?$equal_to@K@2@V?$allocator@U?$pair@$$CBKF@_STL@@@2@@_STL@@QAEXI@Z
