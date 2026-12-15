@@ -1,3 +1,5 @@
+/INCLUDE:??_C@_0BH@LOJJEGLA@trip_at_transit_switch?$AA@
+/INCLUDE:??_C@_0BH@LPAPJPGH@fileextensionalignment?$AA@
 /INCLUDE:??_C@_0BH@MCHMACNM@ga_freight_trip_length?$AA@
 /INCLUDE:??_C@_0BH@MDEBICPN@kRenderParticleEffects?$AA@
 /INCLUDE:??_C@_0BH@MEPLHCKC@?$CFc?$CFc?$CFs?$FL?5?$CFd?0?5?$CFd?0?5?$CFd?5?$FN?$DN?5?$AA@
@@ -1881,5 +1883,3 @@
 /INCLUDE:?QueryInterface@cRZCOMDllDirector@@W3AE_NIPAPAX@Z
 /INCLUDE:?QueryInterface@cRZLanguageManager@@W3AE_NIPAPAX@Z
 /INCLUDE:?QueryInterface@cRZLanguageManager@@W7AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@cRZPoolService@@W3AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@cRZPoolService@@W7AE_NIPAPAX@Z

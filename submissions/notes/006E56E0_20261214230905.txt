@@ -1,1 +1,0 @@
-006E56E0	ploppable-llama	ploppable-llama: zero int runs as std::vector<int> (the lever that matched 00429890/005912B0/00796380) makes it worse here (0.018-0.036); global double vs literal, ifc as pointer / init order: no change (0.006).

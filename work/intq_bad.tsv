@@ -12,3 +12,4 @@ sub12141918_006D89C0_m	e0ff0a12ad1a384ffc0b64c746faec25f31693db	range 00AB2150+8
 sub12142016_00408C70_m	e6e4f8dc97f2b44f8f0de77a6bc0e9b0f943b98a	lld-link: error: <root>: undefined symbol: void __cdecl Blit_008417B0(unsigned int *, int, struct Surf_008417B0, struct Surf_008417B0, struct Par_008417B0)
 sub12142301_00694650_mu	9dbbdebb966cb82c80424030b5534de0f70e4022	range 00AB08E0+C (rdata) overlaps 00AB08E0+4 of src/game/_unsorted/GM1316_00694140_MU.cpp (gen_scaffold would refuse the build)
 sub12142301_006D89C0_m	d108d320b848d5bc53cf04296ecef2bb2829629c	range 00AB2150+88 (rdata) overlaps 00AB2150+4 of src/game/cSC4PathFinder/GM5_006D6CA0_M.cpp (gen_scaffold would refuse the build)
+sub12142312_007B8C70_mu	0299137711a1aa817aa327efad3a199443366e2f	range 00AB9E54+C (rdata) overlaps 00AB9E54+4 of src/game/_unsorted/GM1322_007B77B0_MU.cpp (gen_scaffold would refuse the build)
