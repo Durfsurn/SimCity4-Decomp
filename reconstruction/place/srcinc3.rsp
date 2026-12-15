@@ -1,3 +1,9 @@
+/INCLUDE:??_C@_0BH@PMEMHADK@SymFunctionTableAccess?$AA@
+/INCLUDE:??_C@_0BI@BFOKPGOO@GZFRAMEWORK_DEBUG_LEVEL?$AA@
+/INCLUDE:??_C@_0BI@BKHCNHNB@g_nd_can_export_garbage?$AA@
+/INCLUDE:??_C@_0BI@BPCKIFKE@cSC4CommercialSimulator?$AA@
+/INCLUDE:??_C@_0BI@BPMHKGCC@DirtRoadBridgeExemplars?$AA@
+/INCLUDE:??_C@_0BI@CBELFIAP@SideMotionPitchMaxAngle?$AA@
 /INCLUDE:??_C@_0BI@DNECKALD@Can?8t?5nest?5definitions?$CB?$AA@
 /INCLUDE:??_C@_0BI@ENNENKCP@event_disaster_distance?$AA@
 /INCLUDE:??_C@_0BI@GCJDFKGN@GL_EXT_point_parameters?$AA@
@@ -1877,9 +1883,3 @@
 /INCLUDE:?QueryInterface@cSC4AdviceSubject@@W7AE_NIPAPAX@Z
 /INCLUDE:?QueryInterface@cSC4AdviceSubject@@WM@AE_NIPAPAX@Z
 /INCLUDE:?QueryInterface@cSC4Advisor@@W7AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@cSC4Advisor@@WBA@AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@cSC4Advisor@@WM@AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@cSC4AdvisorCityPlanning@@W7AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@cSC4AdvisorCityPlanning@@WBA@AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@cSC4AdvisorCityPlanning@@WM@AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@cSC4City@@W3AE_NIPAPAX@Z

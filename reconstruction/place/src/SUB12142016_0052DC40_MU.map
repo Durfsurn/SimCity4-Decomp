@@ -1,0 +1,13 @@
+# COMDATs of src/game/cSC4CitySituationManager/SUB12142016_0052DC40_MU.cpp placed at their original addresses (tools/check.py)
+S ??_C@_08MEKMGFFG@show_CSI?$AA@ .rdata$00A97FF8
+S ??_C@_0BA@IHDNNAIP@get_target_name?$AA@ .rdata$00A98004
+S ??_C@_0BA@JJINOKJ@get_active_auto?$AA@ .rdata$00A98014
+S ??_C@_0BD@ENOKHAEF@get_current_target?$AA@ .rdata$00A98024
+S ??_C@_0BD@DJAJJGAF@activate_situation?$AA@ .rdata$00A98038
+S ??_C@_0BC@KGHICOOK@get_success_count?$AA@ .rdata$00A9804C
+S ??_C@_06FGHBLKF@sitmgr?$AA@ .rdata$00A98060
+R ??1cRZString@@QAE@XZ
+R ?_M_insert_overflow@?$vector@UARC_0052DC40@@V?$allocator@UARC_0052DC40@@@_STL@@@_STL@@IAEXPAUARC_0052DC40@@ABU3@ABU__false_type@2@I_N@Z
+R ??_C@_0BG@CHEFBABP@num_targets_remaining?$AA@
+R ??_C@_0BB@MPOOHFNP@cur_target_index?$AA@
+R ??_C@_0M@HAPPELHE@num_targets?$AA@

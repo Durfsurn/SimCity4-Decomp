@@ -33479,3 +33479,17 @@
 00000000 X ?GetPropertyValue@G995a_Help_005FDAC0@@SA_NPAUG995a_Holder_005FDAC0@@KAAUSC4Percentage_005FDAC0@@@Z  # src/game/cSCPropertyHelp/SUB12141918_005FDAC0_MU.cpp
 00000000 X ?GetLowestOrHighestAreaAltitude@cSC4LotDeveloper_006C56C0@@UBEMPBUSC4MetreRect_006C56C0@@_N1@Z  # src/game/cSC4LotDeveloper/SUB12141918_006C56C0_MU.cpp
 00000000 X ?Read@PDv_6F3620_006F3620@@QAE_NPAUSt_6F3620_006F3620@@@Z  # src/game/cSC4PropDeveloper/SUB12141918_006F3620_MU.cpp
+00000000 X ?GetBuildingOccupantTipInfo@cSC4ViewInputControlQuery_004D5E30@@QAEXAAVcRZString@@0AAI1AAM@Z  # src/game/cSC4ViewInputControlQuery/SUB12142016_004D5E30_MU.cpp
+00000000 X ??_C@_06FGHBLKF@sitmgr?$AA@  # src/game/cSC4CitySituationManager/SUB12142016_0052DC40_MU.cpp
+00000000 X ??_C@_08MEKMGFFG@show_CSI?$AA@  # src/game/cSC4CitySituationManager/SUB12142016_0052DC40_MU.cpp
+00000000 X ??_C@_0BA@IHDNNAIP@get_target_name?$AA@  # src/game/cSC4CitySituationManager/SUB12142016_0052DC40_MU.cpp
+00000000 X ??_C@_0BA@JJINOKJ@get_active_auto?$AA@  # src/game/cSC4CitySituationManager/SUB12142016_0052DC40_MU.cpp
+00000000 X ??_C@_0BC@KGHICOOK@get_success_count?$AA@  # src/game/cSC4CitySituationManager/SUB12142016_0052DC40_MU.cpp
+00000000 X ??_C@_0BD@DJAJJGAF@activate_situation?$AA@  # src/game/cSC4CitySituationManager/SUB12142016_0052DC40_MU.cpp
+00000000 X ??_C@_0BD@ENOKHAEF@get_current_target?$AA@  # src/game/cSC4CitySituationManager/SUB12142016_0052DC40_MU.cpp
+00000000 X ?Init@CSM_0052DC40@@QAEDXZ  # src/game/cSC4CitySituationManager/SUB12142016_0052DC40_MU.cpp
+00000000 X ?ReadDeltaXY_008A2180@@YAHPAUInputStream_008A2180@@PAF1@Z  # src/o1/_unsorted/SUB12142016_008A2180_MU.cpp
+00000000 X ?GetFieldVariant@cGZPersistDBSerialRecord_0097621F@@UAE_NPAPAVcIGZVariant@@@Z  # src/o1/cGZPersistDBSerialRecord/SUB12142016_0097621F_MU.cpp
+00000000 X ?SaveBmp@cGZImageConv2_0097CB63@@QAE_NPAVcIGZPersistDBSerialRecord_0097CB63@@@Z  # src/o1/cGZImageConv2/SUB12142016_0097CB63_MU.cpp
+00000000 X ?SetCellFormat@cGZWinGrid_009AC519@@QAE_NHHABUcGridFormatBase_009AC519@@@Z  # src/o1/cGZWinGrid/SUB12142016_009AC519_MU.cpp
+00000000 X ?InsertText@cGZWinTextEdit_009C07E1@@QAE_NPBVcMsgStr_009C07E1@@@Z  # src/o1/cGZWinTextEdit/SUB12142016_009C07E1_MU.cpp

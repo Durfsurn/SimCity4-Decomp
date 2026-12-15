@@ -1001,6 +1001,7 @@
 /INCLUDE:??_C@_06EOIELIPE@filter?$AA@
 /INCLUDE:??_C@_06EPADOJLJ@noflip?$AA@
 /INCLUDE:??_C@_06EPMMJFDC@define?$AA@
+/INCLUDE:??_C@_06FGHBLKF@sitmgr?$AA@
 /INCLUDE:??_C@_06FGOCGDC@?5?5?5?$HN?6?6?$AA@
 /INCLUDE:??_C@_06FHLCKAHH@toggle?$AA@
 /INCLUDE:??_C@_06FJGIOGFI@startZ?$AA@
@@ -1419,6 +1420,7 @@
 /INCLUDE:??_C@_08MCLONFBO@RMD?5?$CFs?$AN?6?$AA@
 /INCLUDE:??_C@_08MCNOGLF@windings?$AA@
 /INCLUDE:??_C@_08MECDCDIC@Slovenia?$AA@
+/INCLUDE:??_C@_08MEKMGFFG@show_CSI?$AA@
 /INCLUDE:??_C@_08MFFAALKH@MaxSpeed?$AA@
 /INCLUDE:??_C@_08MFHBFKGE@joulukuu?$AA@
 /INCLUDE:??_C@_08MGFCPLHH@BankRate?$AA@
@@ -1657,6 +1659,7 @@
 /INCLUDE:??_C@_0BA@HNCOHBJG@GZWinMoveWindow?$AA@
 /INCLUDE:??_C@_0BA@IDBBLODP@fillcolorhilite?$AA@
 /INCLUDE:??_C@_0BA@IEMLNAJB@filesortprimary?$AA@
+/INCLUDE:??_C@_0BA@IHDNNAIP@get_target_name?$AA@
 /INCLUDE:??_C@_0BA@IJIMMPHF@?$CIfor?5generator?$CJ?$AA@
 /INCLUDE:??_C@_0BA@IMDFFEGJ@garbage_attract?$AA@
 /INCLUDE:??_C@_0BA@IMJFJNNG@FileDescription?$AA@
@@ -1673,6 +1676,7 @@
 /INCLUDE:??_C@_0BA@JFAMMDBP@FamilyNames?4ini?$AA@
 /INCLUDE:??_C@_0BA@JGDELJIP@kModelLODOffset?$AA@
 /INCLUDE:??_C@_0BA@JIPFLNGD@kMinVehicleZoom?$AA@
+/INCLUDE:??_C@_0BA@JJINOKJ@get_active_auto?$AA@
 /INCLUDE:??_C@_0BA@JNOJPEMD@kTexBindMaxFree?$AA@
 /INCLUDE:??_C@_0BA@JOLPFAIF@colorfontnormal?$AA@
 /INCLUDE:??_C@_0BA@JPNMEOII@?$DMname?$DO?5expected?$AA@
@@ -1860,6 +1864,7 @@
 /INCLUDE:??_C@_0BC@KBCKKGAJ@unexpected?5symbol?$AA@
 /INCLUDE:??_C@_0BC@KEPGHFHF@createBurntRubble?$AA@
 /INCLUDE:??_C@_0BC@KGHCHBFF@RestoreTurnPerSec?$AA@
+/INCLUDE:??_C@_0BC@KGHICOOK@get_success_count?$AA@
 /INCLUDE:??_C@_0BC@KHEGDGCL@colorfontdisabled?$AA@
 /INCLUDE:??_C@_0BC@KNBMEBEO@IsDebuggerPresent?$AA@
 /INCLUDE:??_C@_0BC@LJAIEJJF@Sound?3?5?$CFu?0?53D?3?5?$CFu?$AA@
@@ -1894,8 +1899,10 @@
 /INCLUDE:??_C@_0BD@DFEIDFLA@congratulation_msg?$AA@
 /INCLUDE:??_C@_0BD@DHCIEKEK@traffic_accident_2?$AA@
 /INCLUDE:??_C@_0BD@DJADNCKL@glDrawBufferRegion?$AA@
+/INCLUDE:??_C@_0BD@DJAJJGAF@activate_situation?$AA@
 /INCLUDE:??_C@_0BD@DJENAAJK@GL_EXT_cull_vertex?$AA@
 /INCLUDE:??_C@_0BD@DLGLCKBO@?5?5?5Dep?4?5Resource?5?$CD?$AA@
+/INCLUDE:??_C@_0BD@ENOKHAEF@get_current_target?$AA@
 /INCLUDE:??_C@_0BD@EOIJNCJJ@coverage_cells_min?$AA@
 /INCLUDE:??_C@_0BD@EOOADCAH@GetCityEstablished?$AA@
 /INCLUDE:??_C@_0BD@FBEAIKH@?$CFs?$CFs?5?$CF03d_?$CF03d?4png?$AA@
@@ -2235,9 +2242,3 @@
 /INCLUDE:??_C@_0BH@PHAICAPB@PlopMode_Fire_Existing?$AA@
 /INCLUDE:??_C@_0BH@PKCNLNAF@ga_monorail_congestion?$AA@
 /INCLUDE:??_C@_0BH@PKLBKCKB@trip_on_elevated_train?$AA@
-/INCLUDE:??_C@_0BH@PMEMHADK@SymFunctionTableAccess?$AA@
-/INCLUDE:??_C@_0BI@BFOKPGOO@GZFRAMEWORK_DEBUG_LEVEL?$AA@
-/INCLUDE:??_C@_0BI@BKHCNHNB@g_nd_can_export_garbage?$AA@
-/INCLUDE:??_C@_0BI@BPCKIFKE@cSC4CommercialSimulator?$AA@
-/INCLUDE:??_C@_0BI@BPMHKGCC@DirtRoadBridgeExemplars?$AA@
-/INCLUDE:??_C@_0BI@CBELFIAP@SideMotionPitchMaxAngle?$AA@

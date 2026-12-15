@@ -1,3 +1,9 @@
+/INCLUDE:?QueryInterface@cSC4Advisor@@WBA@AE_NIPAPAX@Z
+/INCLUDE:?QueryInterface@cSC4Advisor@@WM@AE_NIPAPAX@Z
+/INCLUDE:?QueryInterface@cSC4AdvisorCityPlanning@@W7AE_NIPAPAX@Z
+/INCLUDE:?QueryInterface@cSC4AdvisorCityPlanning@@WBA@AE_NIPAPAX@Z
+/INCLUDE:?QueryInterface@cSC4AdvisorCityPlanning@@WM@AE_NIPAPAX@Z
+/INCLUDE:?QueryInterface@cSC4City@@W3AE_NIPAPAX@Z
 /INCLUDE:?QueryInterface@cSC4City@@W7AE_NIPAPAX@Z
 /INCLUDE:?QueryInterface@cSC4City@@WM@AE_NIPAPAX@Z
 /INCLUDE:?QueryInterface@cSC4CitySituationAdvice@@W3AE_NIPAPAX@Z
@@ -679,5 +685,3 @@
 /INCLUDE:?_M_lower_bound@?$_Rb_tree@VcRZString@@U?$pair@$$CBVcRZString@@I@_STL@@U?$_Select1st@U?$pair@$$CBVcRZString@@I@_STL@@@3@U?$LR@$00@@V?$allocator@U?$pair@$$CBVcRZString@@I@_STL@@@3@@_STL@@ABEPAU?$_Rb_tree_node@U?$pair@$$CBVcRZString@@I@_STL@@@2@ABVcRZString@@@Z
 /INCLUDE:?_M_lower_bound@?$_Rb_tree@VcRZString@@U?$pair@$$CBVcRZString@@J@_STL@@U?$_Select1st@U?$pair@$$CBVcRZString@@J@_STL@@@3@UG1519Less_00600170@@V?$allocator@U?$pair@$$CBVcRZString@@J@_STL@@@3@@_STL@@ABEPAU?$_Rb_tree_node@U?$pair@$$CBVcRZString@@J@_STL@@@2@ABVcRZString@@@Z
 /INCLUDE:?_M_new_elements_at_back@?$deque@USwitchSeg_00434E30@@V?$allocator@USwitchSeg_00434E30@@@_STL@@@_STL@@IAEXI@Z
-/INCLUDE:?_M_new_node@?$hashtable@IIU?$H@$00@@U?$_Identity@I@_STL@@U?$equal_to@I@3@V?$allocator@I@3@@_STL@@AAEPAU?$_Hashtable_node@I@2@ABI@Z
-/INCLUDE:?_M_new_node@?$hashtable@U?$pair@$$CBGD@_STL@@GU?$hash@G@2@U?$_Select1st@U?$pair@$$CBGD@_STL@@@2@U?$equal_to@G@2@V?$allocator@U?$pair@$$CBGD@_STL@@@2@@_STL@@AAEPAU?$_Hashtable_node@U?$pair@$$CBGD@_STL@@@2@ABU?$pair@$$CBGD@2@@Z
