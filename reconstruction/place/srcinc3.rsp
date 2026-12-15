@@ -1,3 +1,12 @@
+/INCLUDE:??_C@_0BI@IOHCPKLC@g_power_plant_count_gas?$AA@
+/INCLUDE:??_C@_0BI@IPDLFADC@g_bond_payments_monthly?$AA@
+/INCLUDE:??_C@_0BI@JBILEILF@kBackingStoreMaxZoomAll?$AA@
+/INCLUDE:??_C@_0BI@JCEDBBBL@g_masstransit_funding_p?$AA@
+/INCLUDE:??_C@_0BI@JGAKIIP@GZWinGenerateInputEvent?$AA@
+/INCLUDE:??_C@_0BI@KAOPCOO@Add?5New?5Building?4?4?4?5?$CIB?$CJ?$AA@
+/INCLUDE:??_C@_0BI@KFLNLIDH@SideMotionPitchModifier?$AA@
+/INCLUDE:??_C@_0BI@KOEOGHHB@?$CFs?0?$CFs?0?$CFu?0?$CFu?0?$CFu?0?$CFd?0?$CFd?0?$CFd?$AA@
+/INCLUDE:??_C@_0BI@LHBAGDJP@l_monorail_congestion_h?$AA@
 /INCLUDE:??_C@_0BI@LHCLHJIJ@attach_controller_group?$AA@
 /INCLUDE:??_C@_0BI@LLHAKGAJ@DBSegmentDirectoryFiles?$AA@
 /INCLUDE:??_C@_0BI@LNJGCMDE@g_nd_can_import_garbage?$AA@
@@ -1875,13 +1884,3 @@
 /INCLUDE:?QueryInterface@cSndSystem@@WBE@AE_NIPAPAX@Z
 /INCLUDE:?QueryInterface@cSndSystem@@WM@AE_NIPAPAX@Z
 /INCLUDE:?QueryInterface@cSndTrack@@W3AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@cSndTrack@@W7AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@cSndTrack@@WBA@AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@cSndTrack@@WBE@AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@cSndTrack@@WBI@AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@cSndTrack@@WBM@AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@cSndTrack@@WM@AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@cTabStrip152@@W3AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@cTabWin2_152@@W3AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@cWinA152@@WNI@AE_NIPAPAX@Z
-/INCLUDE:?QueryInterface@cWinB152@@WNI@AE_NIPAPAX@Z

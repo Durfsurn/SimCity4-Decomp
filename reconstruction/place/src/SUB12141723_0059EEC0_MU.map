@@ -1,0 +1,21 @@
+# COMDATs of src/game/_unsorted/SUB12141723_0059EEC0_MU.cpp placed at their original addresses (tools/check.py)
+S ??_7EfxB_0059EEC0@@6BEfxA_0059EEC0@@@ .rdata$00A9F7D0
+S ??_7EfxB_0059EEC0@@6B0@@ .rdata$00A9F7DC
+S ??_7EfxC_0059EEC0@@6BEfxB_0059EEC0@@@ .rdata$00A9F810
+S ??_7EfxC_0059EEC0@@6BEfxA_0059EEC0@@@ .rdata$00A9F844
+S ??_7EfxC_0059EEC0@@6B@ .rdata$00A9F850
+S ??_7Effects_0059EEC0@@6BEfxC_0059EEC0@@@ .rdata$00AA0494
+S ??_7Effects_0059EEC0@@6BEfxB_0059EEC0@@@ .rdata$00AA04A0
+S ??_7Effects_0059EEC0@@6BEfxA_0059EEC0@@@ .rdata$00AA04D4
+S ??_7Effects_0059EEC0@@6BEfxObj67_0059EEC0@@@ .rdata$00AA04E0
+S ??_8Effects_0059EEC0@@7BEfxC_0059EEC0@@@ .rdata$00AA04E8
+S ??_8Effects_0059EEC0@@7BEfxB_0059EEC0@@@ .rdata$00AA04F4
+S ??_8Effects_0059EEC0@@7BEfxObj67_0059EEC0@@@ .rdata$00AA04FC
+R ??_7EfxA_0059EEC0@@6B@
+R ??0?$_STLP_alloc_proxy@PADDV?$allocator@D@_STL@@@_STL@@QAE@ABV?$allocator@D@1@PAD@Z
+R ??0?$_String_base@DV?$allocator@D@_STL@@@_STL@@QAE@ABV?$allocator@D@1@@Z
+R ??1?$vector@HV?$allocator@H@_STL@@@_STL@@QAE@XZ
+R ??0?$basic_string@DV?$char_traits@D@_STL@@V?$allocator@D@2@@_STL@@QAE@XZ
+R ?a0_0059EEC0@Effects_0059EEC0@@$4PPPPPPPM@A@AEXXZ
+R ?b0_0059EEC0@Effects_0059EEC0@@$4PPPPPPPM@A@AEXXZ
+R ?c0_0059EEC0@Effects_0059EEC0@@$4PPPPPPPM@A@AEXXZ

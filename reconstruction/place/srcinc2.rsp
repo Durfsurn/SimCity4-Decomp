@@ -1,3 +1,12 @@
+/INCLUDE:??_7cSndSystem@@6BcIGZMessageTarget2@@@
+/INCLUDE:??_7cSndSystem@@6BcIGZSystemService@@@
+/INCLUDE:??_7cSndSystem@@6BcISndEnvironment@@@
+/INCLUDE:??_7cSndSystem@@6BcISndListener@@@
+/INCLUDE:??_7cSndSystem@@6BcISndMixer@@@
+/INCLUDE:??_7cSndSystem@@6BcISndService@@@
+/INCLUDE:??_7cSndTrack@@6BcI206077D2@@@
+/INCLUDE:??_7cSndTrack@@6BcI306077D2@@@
+/INCLUDE:??_7cSndTrack@@6BcI5B34F0AF@@@
 /INCLUDE:??_7cSndTrack@@6BcIAA11A64F@@@
 /INCLUDE:??_7cSndTrack@@6BcIDD583E2D@@@
 /INCLUDE:??_7cSndTrack@@6BcIE9D00A9A@@@
@@ -284,6 +293,9 @@
 /INCLUDE:??_8D1316_0080FFC0_0080FFC0@@7B@
 /INCLUDE:??_8D_5D5D70_005D5D70_005D5D70@@7B@
 /INCLUDE:??_8D_5DF880_005DF880_005DF880@@7B@
+/INCLUDE:??_8Effects_0059EEC0@@7BEfxB_0059EEC0@@@
+/INCLUDE:??_8Effects_0059EEC0@@7BEfxC_0059EEC0@@@
+/INCLUDE:??_8Effects_0059EEC0@@7BEfxObj67_0059EEC0@@@
 /INCLUDE:??_8d38OStrA@@7B@
 /INCLUDE:??_8d38OStrB@@7B@
 /INCLUDE:??_C@_00CNPNBAHC@?$AA@
@@ -2225,12 +2237,3 @@
 /INCLUDE:??_C@_0BI@IFJKAIMM@Cycle?5Lot?5Condition?5?$CIC?$CJ?$AA@
 /INCLUDE:??_C@_0BI@IHPIEMPG@MonorailBridgeExemplars?$AA@
 /INCLUDE:??_C@_0BI@IIIPINHL@g_power_plant_count_oil?$AA@
-/INCLUDE:??_C@_0BI@IOHCPKLC@g_power_plant_count_gas?$AA@
-/INCLUDE:??_C@_0BI@IPDLFADC@g_bond_payments_monthly?$AA@
-/INCLUDE:??_C@_0BI@JBILEILF@kBackingStoreMaxZoomAll?$AA@
-/INCLUDE:??_C@_0BI@JCEDBBBL@g_masstransit_funding_p?$AA@
-/INCLUDE:??_C@_0BI@JGAKIIP@GZWinGenerateInputEvent?$AA@
-/INCLUDE:??_C@_0BI@KAOPCOO@Add?5New?5Building?4?4?4?5?$CIB?$CJ?$AA@
-/INCLUDE:??_C@_0BI@KFLNLIDH@SideMotionPitchModifier?$AA@
-/INCLUDE:??_C@_0BI@KOEOGHHB@?$CFs?0?$CFs?0?$CFu?0?$CFu?0?$CFu?0?$CFd?0?$CFd?0?$CFd?$AA@
-/INCLUDE:??_C@_0BI@LHBAGDJP@l_monorail_congestion_h?$AA@

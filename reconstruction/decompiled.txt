@@ -35265,3 +35265,17 @@
 0084FE90 14F text  # ?FUN_0084FE90_0084FE90@@YAXPAIHUSurf_0084FE90_0084FE90@@1UPar_0084FE90_0084FE90@@@Z  src/game/_unsorted/SUB12141659_0084FE90_MU.cpp
 00851860 F2 text  # _FUN_00851860_00851860  src/game/_unsorted/SUB12141659_00851860_MU.cpp
 008534C0 EF text  # _FUN_008534C0_008534C0  src/game/_unsorted/SUB12141659_008534C0_MU.cpp
+0059EEC0 4E5 text  # ??0Effects_0059EEC0@@QAE@XZ  src/game/_unsorted/SUB12141723_0059EEC0_MU.cpp
+00A9F7D0 4 rdata  # ??_7EfxB_0059EEC0@@6BEfxA_0059EEC0@@@  src/game/_unsorted/SUB12141723_0059EEC0_MU.cpp
+00A9F7DC 4 rdata  # ??_7EfxB_0059EEC0@@6B0@@  src/game/_unsorted/SUB12141723_0059EEC0_MU.cpp
+00A9F810 4 rdata  # ??_7EfxC_0059EEC0@@6BEfxB_0059EEC0@@@  src/game/_unsorted/SUB12141723_0059EEC0_MU.cpp
+00A9F844 4 rdata  # ??_7EfxC_0059EEC0@@6BEfxA_0059EEC0@@@  src/game/_unsorted/SUB12141723_0059EEC0_MU.cpp
+00A9F850 4 rdata  # ??_7EfxC_0059EEC0@@6B@  src/game/_unsorted/SUB12141723_0059EEC0_MU.cpp
+00AA0494 4 rdata  # ??_7Effects_0059EEC0@@6BEfxC_0059EEC0@@@  src/game/_unsorted/SUB12141723_0059EEC0_MU.cpp
+00AA04A0 4 rdata  # ??_7Effects_0059EEC0@@6BEfxB_0059EEC0@@@  src/game/_unsorted/SUB12141723_0059EEC0_MU.cpp
+00AA04D4 4 rdata  # ??_7Effects_0059EEC0@@6BEfxA_0059EEC0@@@  src/game/_unsorted/SUB12141723_0059EEC0_MU.cpp
+00AA04E0 4 rdata  # ??_7Effects_0059EEC0@@6BEfxObj67_0059EEC0@@@  src/game/_unsorted/SUB12141723_0059EEC0_MU.cpp
+00AA04E8 C rdata  # ??_8Effects_0059EEC0@@7BEfxC_0059EEC0@@@  src/game/_unsorted/SUB12141723_0059EEC0_MU.cpp
+00AA04F4 8 rdata  # ??_8Effects_0059EEC0@@7BEfxB_0059EEC0@@@  src/game/_unsorted/SUB12141723_0059EEC0_MU.cpp
+00AA04FC 10 rdata  # ??_8Effects_0059EEC0@@7BEfxObj67_0059EEC0@@@  src/game/_unsorted/SUB12141723_0059EEC0_MU.cpp
+00653130 3ED text  # ?F@Self7_00653130@@QAEXXZ  src/game/_unsorted/SUB12141723_00653130_MU.cpp

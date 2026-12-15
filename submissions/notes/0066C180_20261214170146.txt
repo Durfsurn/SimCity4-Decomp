@@ -1,1 +1,0 @@
-0066C180	ploppable-llama	Looked again: vtable for slot 0x24 is loaded from g before the Make call, ecx reloaded from fac.p after it; no C++ virtual-call form gives vtable-of-X with this=Y, so this looks like an object-model question (g/fac aliasing) rather than a lever; skipped.

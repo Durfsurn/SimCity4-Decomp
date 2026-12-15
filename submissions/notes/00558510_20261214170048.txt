@@ -1,1 +1,0 @@
-00558510	ploppable-llama	Also no change: normalize via 3-iteration loop over (&d.x)[k], nz temp, nx/ny/nz temps then assign, inv in own block; d=V3v(d.x/len,...) 0.114; statement permutations of the 3 multiplies all worse (yxz 0.011). The fxch means orig keeps inv live past the d.z multiply.
