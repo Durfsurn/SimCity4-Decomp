@@ -565,11 +565,6 @@ extern undefined PTR_s_advisor_heads_00b07c98;
 extern undefined PTR_s_sc4___advice__08x_08x_00b07ce0;
 extern uint iRam00000000;
 extern code *pcRam0574c34b;
-uint unique0x10000833;
-uint _auStack_a0;
-uint NAN;
-uint unique0x10000e1c;
-uint unique0x10000ccc;
 
 /* mac: cSC4Advice::Init (mac 0032ca64, fp) */
 
@@ -872,4 +867,5 @@ char TS_00408C70::FUN_00408c70(int param_2)
 
 
 
+// submitted: ploppable-llama; model claude-opus-5-5
 // submitted: ploppable-llama; model claude-opus-5-5

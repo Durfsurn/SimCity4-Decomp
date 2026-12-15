@@ -1,0 +1,4 @@
+# COMDATs of src/game/_unsorted/SUB12142301_00666900_MU.cpp placed at their original addresses (tools/check.py)
+R ??1cRZString@@QAE@XZ
+R ?erase@?$vector@USX00757430_00757430_00666900@@V?$allocator@USX00757430_00757430_00666900@@@_STL@@@_STL@@QAEPAUSX00757430_00757430_00666900@@PAU3@@Z
+R ?insert@?$vector@UP_00665DB0_00666900@@V?$allocator@UP_00665DB0_00666900@@@_STL@@@_STL@@QAEPAUP_00665DB0_00666900@@PAU3@ABU3@@Z

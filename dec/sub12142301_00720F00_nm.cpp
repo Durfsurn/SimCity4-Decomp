@@ -568,13 +568,7 @@ char __fastcall FUN_00720f00(int param_1, int _edx, uint param_2)
                         pa += 5;
                     }
                     while (--i != 0);
-                    I7(0x558) = 0;
-                    I7(0x55c) = 0;
-                    I7(0x560) = 0;
-                    I7(0x564) = 0;
-                    I7(0x568) = 0;
-                    I7(0x56c) = 0;
-                    W7(0x570) = 0;
+                    for (int k = 0; k < 13; k++) ((short*)(param_1 + 0x558))[k] = 0;
                     W7(0x572) = 0;
                     VC1(*(int**)(param_1 + 0x3c),27,0);
                     break;
@@ -712,4 +706,6 @@ char __fastcall FUN_00720f00(int param_1, int _edx, uint param_2)
 // improves: 00720F00
 // submitted: noratheexplora
 // fixes-bug: the slot-27 (+0x6c) call on the +0x3c member stood after break (dead code); the original makes it before the break
+// improves: 00720F00
+// submitted: ploppable-llama; model claude-opus-5-5
 // improves: 00720F00

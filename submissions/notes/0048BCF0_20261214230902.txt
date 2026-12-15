@@ -1,0 +1,1 @@
+0048BCF0	ploppable-llama	ploppable-llama: LotObjectB ctor variants (all in body, id first, init list for all, ids.clear(), chained byte zero) 0.018-0.268, none beat 0.014.

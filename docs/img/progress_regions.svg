@@ -16,13 +16,13 @@
 <text x='691' y='23' fill='#8b949e'>Set aside</text>
 <text x='16' y='61' fill='#8b949e' font-weight='600'>Game code</text>
 <text x='16' y='77' fill='#8b949e' font-size='11'>4,371.6 KB</text>
-<rect x='190.00' y='52' width='278.21' height='26' rx='3' fill='#2f9e44'><title>Integrated: 2,268.5 KB (51.89%)</title></rect>
-<rect x='470.21' y='52' width='2.62' height='26' rx='0' fill='#8fce6b'><title>Matched, not integrated: 21.2 KB (0.49%)</title></rect>
-<rect x='472.83' y='52' width='91.55' height='26' rx='3' fill='#3b8eea'><title>Near: 757.4 KB (17.32%)</title></rect>
-<rect x='566.38' y='52' width='133.38' height='26' rx='3' fill='#8b7cf0'><title>Draft: 1,096.0 KB (25.07%)</title></rect>
-<rect x='701.77' y='52' width='22.65' height='26' rx='3' fill='#e8963a'><title>Rough: 199.5 KB (4.56%)</title></rect>
-<rect x='726.42' y='52' width='3.58' height='26' rx='0' fill='#8a8f98'><title>Not started: 29.0 KB (0.66%)</title></rect>
-<text x='742' y='64' fill='#8b949e' font-weight='600'>52.38%</text>
+<rect x='190.00' y='52' width='279.18' height='26' rx='3' fill='#2f9e44'><title>Integrated: 2,276.3 KB (52.07%)</title></rect>
+<rect x='471.18' y='52' width='2.64' height='26' rx='0' fill='#8fce6b'><title>Matched, not integrated: 21.4 KB (0.49%)</title></rect>
+<rect x='473.82' y='52' width='91.88' height='26' rx='3' fill='#3b8eea'><title>Near: 760.0 KB (17.39%)</title></rect>
+<rect x='567.70' y='52' width='132.40' height='26' rx='3' fill='#8b7cf0'><title>Draft: 1,088.0 KB (24.89%)</title></rect>
+<rect x='702.10' y='52' width='22.65' height='26' rx='3' fill='#e8963a'><title>Rough: 199.5 KB (4.56%)</title></rect>
+<rect x='726.74' y='52' width='3.26' height='26' rx='0' fill='#8a8f98'><title>Not started: 26.4 KB (0.60%)</title></rect>
+<text x='742' y='64' fill='#8b949e' font-weight='600'>52.56%</text>
 <text x='742' y='78' fill='#8b949e' font-size='11'>integrated</text>
 <text x='16' y='109' fill='#8b949e' font-weight='600'>Framework</text>
 <text x='16' y='125' fill='#8b949e' font-size='11'>1,452.1 KB</text>

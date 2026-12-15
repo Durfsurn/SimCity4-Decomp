@@ -1,0 +1,1 @@
+00505E50	ploppable-llama	ploppable-llama: matched the 174 B base Read (DB size 821 B spans 8 more functions 00505F00..00506160 not in the function DB: subclass Read overrides calling 00505E50 then reading fields, GetError at slot 0x48 returns bool). Drafts for all 8 in .local/work/00505E50/00505E50_b.cpp

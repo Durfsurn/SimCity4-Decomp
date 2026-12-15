@@ -1,0 +1,10 @@
+# COMDATs of src/game/cSC4Advice/SUB12142301_00408C70_M.cpp placed at their original addresses (tools/check.py)
+S ??_C@_07BLLGFBLI@effects?$AA@ .rdata$00A809A8
+S ??_C@_08DAKAAABN@class_id?$AA@ .rdata$00A809B0
+S ??_C@_0L@LCHNKBIO@no_timeout?$AA@ .rdata$00A809BC
+S ??_C@_07EMFBDGOD@persist?$AA@ .rdata$00A809C8
+S ??_C@_07KMMNMMFF@command?$AA@ .rdata$00A809D0
+S ??_C@_05GFHEIIDD@event?$AA@ .rdata$00A809D8
+S ??_C@_09DMMJBPOL@news_only?$AA@ .rdata$00A809E0
+R ??_C@_05PHLGJONK@title?$AA@
+R ??_C@_07ONPBMBOP@message?$AA@

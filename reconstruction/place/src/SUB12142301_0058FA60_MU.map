@@ -1,0 +1,7 @@
+# COMDATs of src/game/cSC4EffectsManager/SUB12142301_0058FA60_MU.cpp placed at their original addresses (tools/check.py)
+S ??_7cSC4EffectsManager_0058FA60@@6BcEffectBase94_0058FA60@@@ .rdata$00A9F198
+S ??_7cSC4EffectsManager_0058FA60@@6BIEffectMapsSecond_0058FA60@@@ .rdata$00A9F1F8
+S ??_7cSC4EffectsManager_0058FA60@@6BIEffectMaps_0058FA60@@@ .rdata$00A9F210
+S ??_7cSC4EffectsManager_0058FA60@@6BIEffectsThird_0058FA60@@@ .rdata$00A9F240
+S ??_7cSC4EffectsManager_0058FA60@@6BIEffectsDraw_0058FA60@@@ .rdata$00A9F250
+S ??_7cSC4EffectsManager_0058FA60@@6BIEffectsManager_0058FA60@@@ .rdata$00A9F264

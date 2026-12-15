@@ -109,7 +109,7 @@ struct LZone { V4 V4 V4 V1 V1 V1 virtual unsigned Color(int zone); virtual unsig
 struct LModel {
   V4 V4 V4 V1 V1 V1
   virtual void Tag(unsigned id, int zero);
-  V1  V1 V4 V4 V4
+  V4 V4 V4 V4
   virtual char Is(int n);
 };
 struct LObj {
@@ -425,3 +425,6 @@ void LDev::SetEmptyLotBaseTexture(LLot* lot)
 // submitted: devol-tool; model none (volatile removed by script)
 // improves: 006CC970
 // cleaner: volatile removed (automatic)
+// submitted: ploppable-llama; model claude-opus-5-5
+// fixes-bug: model Is() called through vtable slot +0x78; the original calls +0x80 (slot 32): two placeholder slots were missing in LModel
+// improves: 006CC970

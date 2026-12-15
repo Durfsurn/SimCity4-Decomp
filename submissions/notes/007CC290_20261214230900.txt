@@ -1,0 +1,1 @@
+007CC290	ploppable-llama	ploppable-llama: o3 as 16-byte struct (V3+pad, float[4], {pad;V3}, {V3;w}) grows the frame (0.216-0.226); not solved.
