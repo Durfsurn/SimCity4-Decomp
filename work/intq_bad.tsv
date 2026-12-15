@@ -8,3 +8,4 @@ gm1523_00683AF0	12bd1e8b66686fccf560ed19a7861c99c4d55c83	range 00AAF7D4+18 (rdat
 gm1194_004766F0	66a591d0d6fa11f2e87d3437f413c031e1c2ad02	range 00A8A6B8+1 overlaps or leaves its section
 sub12131530_00537130_mu	be047df564e6b0414282f01c0b3e37ba3cd0d1be	lld-link: error: <root>: undefined symbol: _kMaxDrop
 sub12140814_0060DCE0_mu	0abbfdd6e4632c7ad074c5eed62ee1cb7baead33	range 00AA78E0+C (rdata) overlaps 00AA78E0+8 of src/game/cSC4NetworkLotManager/GM846_0060DAC0_M.cpp (gen_scaffold would refuse the build)
+sub12141918_006D89C0_m	e0ff0a12ad1a384ffc0b64c746faec25f31693db	range 00AB2150+88 (rdata) overlaps 00AB2150+4 of src/game/cSC4PathFinder/GM5_006D6CA0_M.cpp (gen_scaffold would refuse the build)

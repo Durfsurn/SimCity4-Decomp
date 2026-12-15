@@ -10,8 +10,17 @@
 extern "C" double __cdecl sqrt(double);
 extern "C" double __cdecl fabs(double);
 #pragma intrinsic(sqrt, fabs)
-struct K6Vec { float x, y, z; };
+struct K6Vec {
+    float x, y, z;
+    __forceinline K6Vec() {}
+    __forceinline K6Vec(float a, float b, float c) : x(a), y(b), z(c) {}
+    __forceinline K6Vec(const K6Vec &o) : x(o.x), y(o.y), z(o.z) {}
+};
+__forceinline K6Vec operator-(const K6Vec &a, const K6Vec &b) { return K6Vec(a.x - b.x, a.y - b.y, a.z - b.z); }
+__forceinline K6Vec operator+(const K6Vec &a, const K6Vec &b) { return K6Vec(a.x + b.x, a.y + b.y, a.z + b.z); }
+__forceinline K6Vec operator*(const K6Vec &a, float s) { return K6Vec(a.x * s, a.y * s, a.z * s); }
 struct K6Ctl { V4 V1 V1 V1 virtual void GetPos(K6Vec*); V4 V1 V1 V1 virtual void GetOff(K6Vec*); V4 V4 V4 V1 V1 V1 virtual bool Has(int); };
+struct K6Vec2 { float x, y; };
 struct K6Cam {
     char p0[0x44]; K6Vec target; char p50[0x108 - 0x50]; int zoom;
     void GetViewportSize(int* w, int* h); bool SetTargetPos(K6Vec* p); bool SetTargetVel(K6Vec* v);
@@ -33,8 +42,9 @@ __forceinline int K6_Round(float v) { float t = v + 12582912.0f; return *(int*)&
 __forceinline const float& K6_Max(const float& a, const float& b) { return a < b ? b : a; }
 __forceinline const int& K6_Min(const int& a, const int& b) { return a < b ? a : b; }
 __forceinline float K6_Clamp(float v, float lo, float hi) { if (v < lo) return lo; if (v > hi) return hi; return v; }
+struct cSC4AutomataManager { virtual void UpdateCameraFollow(float ms); };
 #pragma code_seg(".text$00507470")
-void K6_Update(float ms)
+void cSC4AutomataManager::UpdateCameraFollow(float ms)
 {
     float dt = ms * 0.001f;
     float tbl[6];
@@ -60,19 +70,14 @@ void K6_Update(float ms)
     pos.z = g_b21ba4;
     g_b21b94 = 1;
     g_b21b8c->GetPos(&pos);
-    float dx = pos.x - g_b21bb4.x;
-    float dy = pos.y - g_b21bb4.y;
-    float dz = pos.z - g_b21bb4.z;
     K6Vec prev = pos;
-    float inv = 1.0 / dt;
+    K6Vec vel = pos - g_b21bb4;
+    float inv = 1.0f / dt;
+    vel.x *= inv; vel.y *= inv; vel.z *= inv;
     K6Vec off;
     off.x = g_b21ba4;
     off.y = g_b21ba4;
     off.z = g_b21ba4;
-    K6Vec vel;
-    vel.x = dx * inv;
-    vel.y = dy * inv;
-    vel.z = dz * inv;
     g_b21b8c->GetOff(&off);
     K6Vec ahead;
     ahead.x = off.x + pos.x;
@@ -93,25 +98,23 @@ void K6_Update(float ms)
         h1 = c_138->Def();
         h2 = c_138->Def();
     }
-    K6Vec gnd;
-    gnd.x = pos.x;
-    gnd.y = K6_Max(h1, h2);
-    gnd.z = pos.z;
+    K6Vec gnd(pos.x, K6_Max(h1, h2), pos.z);
     K6View* vw = g_b43dd8;
     vw->ToView(&prev);
     K6View* c_162 = vw;
     K6Vec c_1690 = ahead;
     c_162->ToView(&ahead);
     c_162->ToView(&gnd);
-    float ex = prev.x - ahead.x;
-    float ey = prev.y - ahead.y;
-    float einv = 1.0f / (float)sqrt(ey * ey + ex * ex);
-    float nx = ex * einv;
-    float ny = ey * einv;
-    bool up = ny > 0.25f;
-    bool r = nx > 0.25f;
-    bool dn = ny < -0.25f;
-    bool l = nx < -0.25f;
+    K6Vec d;
+    d.x = prev.x - ahead.x;
+    d.y = prev.y - ahead.y;
+    float einv = 1.0f / (float)sqrt(d.y * d.y + d.x * d.x);
+    d.x *= einv;
+    d.y *= einv;
+    bool r = d.x > 0.25f;
+    bool l = d.x < -0.25f;
+    bool dn = d.y < -0.25f;
+    bool up = d.y > 0.25f;
     unsigned int c_256 = g_b21b90;
     unsigned int fl = c_256;
     if (!r && !l)
@@ -168,52 +171,17 @@ void K6_Update(float ms)
     }
     c_162->UnProject(&prev);
     K6Vec tg = cam->target;
-    K6Vec d1;
-    d1.x = prev.x - tg.x;
-    d1.y = prev.y - tg.y;
-    d1.z = prev.z - tg.z;
-    K6Vec s1;
-    s1.y = d1.y * 0.825f;
-    s1.x = d1.x * 0.825f;
-    s1.z = d1.z * 0.825f;
-    K6Vec s;
-    s.x = s1.x + vel.x;
-    s.y = s1.y + vel.y;
-    s.z = s1.z + vel.z;
+    K6Vec s = (prev - tg) * 0.825f + vel;
     float k = K6_Clamp(dt * 2.5f, 0.0f, 1.0f);
-    float k1 = 1.0f - k;
-    K6Vec c_1589 = g_b21bb4;
     g_b21bb4 = pos;
-    K6Vec a;
-    a.x = g_b21ba8.x * k1;
-    a.y = g_b21ba8.y * k1;
-    a.z = g_b21ba8.z * k1;
-    K6Vec b;
-    b.x = s.x * k;
-    b.z = s.z * k;
-    K6Vec nv;
-    nv.x = b.x + a.x;
-    b.y = s.y * k;
-    nv.y = b.y + a.y;
-    nv.z = b.z + a.z;
-    K6Vec c_75 = nv;
-    K6Vec c_1663 = g_b21ba8;
-    K6Vec c_259 = c_1663;
-    K6Vec c_1664 = c_75;
-    g_b21ba8 = c_1664;
-    K6Vec m;
-    m.x = nv.x * dt;
-    m.y = nv.y * dt;
-    m.z = nv.z * dt;
-    K6Vec nt;
-    nt.x = m.x + tg.x;
-    nt.y = m.y + tg.y;
-    nt.z = m.z + tg.z;
+    K6Vec nv = s * k + g_b21ba8 * (1.0f - k);
+    g_b21ba8 = nv;
+    K6Vec nt = nv * dt + tg;
     cam->SetTargetPos(&nt);
     cam->SetTargetVel(&g_b21ba8);
     g_b21b94 = 0;
 }
 #pragma code_seg()
-// submitted: noratheexplora
-// fixes-bug: the two camera calls at the end were swapped: the original first passes the new target point nt (call 0x7CD810) and then &g_b21ba8 (call 0x7CBC60); volatile and W_addr scaffolding removed
+// submitted: ploppable-llama; model claude-opus-5-5
+// fixes-bug: draft was a cdecl free function (plain ret); the original is the thiscall virtual cSC4AutomataManager::UpdateCameraFollow(float) (ret 4)
 // improves: 00507470

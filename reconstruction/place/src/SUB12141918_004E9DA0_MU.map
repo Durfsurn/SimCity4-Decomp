@@ -1,0 +1,4 @@
+# COMDATs of src/game/cSC4AudioAmbienceManager/SUB12141918_004E9DA0_MU.cpp placed at their original addresses (tools/check.py)
+R ??1?$cRZAutoRefCount@VcIGZUnknown@@@@QAE@XZ
+R ?AsPPVoid@?$cRZAutoRefCount@VcIGZUnknown@@@@QAEPAPAXXZ
+R ?clear@?$_List_base@PAVcISC4Occupant_004E9DA0@@V?$cGZAllocatorServiceSTLAllocator_004E9DA0@PAVcISC4Occupant_004E9DA0@@@@@_STL@@QAEXXZ
