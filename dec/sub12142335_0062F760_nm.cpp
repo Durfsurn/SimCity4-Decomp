@@ -62,7 +62,6 @@ int Obj3_838::Pick(int *a1, int *a2, char flag, float f, int p6)
     {
         int bd = 0x7fffffff;
         int k = res.size();
-        if (k > 0)
         {
             for (int j = 0; j < k; j++)
             {
@@ -87,4 +86,7 @@ int Obj3_838::Pick(int *a1, int *a2, char flag, float f, int p6)
 #pragma code_seg()
 // submitted: noratheexplora
 // fixes-bug: best draft reads the uninitialised index j in the best-match loop, frees the newly stored buffer instead of the old one and never stores _M_end_of_storage (dead after return); clean rewrite with STLport vector<int> push_back + swap
+// improves: 0062F760
+
+// submitted: ploppable-llama; model claude-opus-5-5
 // improves: 0062F760

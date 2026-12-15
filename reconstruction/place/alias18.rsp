@@ -706,6 +706,7 @@
 "/alternatename:?GetBuildingWealth_004D5E30@@YAHPAVcISC4Lot_004D5E30@@@Z=?FUN_004d3260@@YAHPAUG210S_004D3260@@@Z"
 "/alternatename:?GetCOMDirector945785@@YAPAVcRZCOMDllDirector@@XZ=?F00945785@tkS1@@QAEXXZ"
 "/alternatename:?GetCOMDirector9DA5FE@@YAPAVcRZCOMDllDirector@@XZ=?GetCOMDirector041740BA@@YAPAVcRZCOMDllDirector@@XZ"
+"/alternatename:?GetCOMDirector_004E8EA0_004E8EA0@@YAPAUDir_004E8EA0_004E8EA0@@XZ=?GetCOMDirectorFDB5CA17@@YAPAVcRZCOMDllDirector@@XZ"
 "/alternatename:?GetCancelButton@cGZWinMsgBox@@UAEPAVcIGZWin@@XZ=?GetIGZUnknown@cRZMessage2Standard@@UAEPAVcIGZUnknown@@XZ"
 "/alternatename:?GetCap@Zone873_006B91D0@@QAEHXZ=?FUN_006ba810@@YIHH@Z"
 "/alternatename:?GetCapacity@cSC4LandfillZone@@QAEXPAI00@Z=?FUN_006ba7b0@@YIXHHPAH00@Z"
@@ -1015,4 +1016,3 @@
 "/alternatename:?GetKeyEquivalent@cGZWin_007BE4E0@@UAEIXZ=?GetKeyEquivalent@cGZWin@@UAEIXZ"
 "/alternatename:?GetKeyFilter@cGZPersistCacheStrategyBasic@@UAEPAVcIGZPersistResourceKeyFilter@@XZ=?GZGetCapture@cGZWinMgrBase@@UAEPAVcIGZWin@@XZ"
 "/alternatename:?GetKeyVector_00476EE0@Hist12_00476EE0@@QAE?AUMIt12_00476EE0@@H@Z=_sub_00476E40"
-"/alternatename:?GetKey_00602F70@G189T_004E1790@@QAEXPAUG189K_004E1790@@@Z=?FUN_00602f70@@YIXHHPAI@Z"

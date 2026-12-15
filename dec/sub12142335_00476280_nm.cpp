@@ -48,8 +48,8 @@ bool cSC4HistoryWarehouse_00476280::GetMinMaxAverage(unsigned key, const cIGZDat
     HRange_00476280 r(&it->list, d1, d2, false);
     mn = 3.4028235e+38f;
     mx = -3.4028235e+38f;
-    bool f1 = false;
     bool f2 = false;
+    bool f1 = false;
     float sum = 0.0f;
     float count = 0.0f;
     if (r.cur != *r.endp) {
@@ -91,4 +91,7 @@ bool cSC4HistoryWarehouse_00476280::GetMinMaxAverage(unsigned key, const cIGZDat
 }
 #pragma code_seg()
 // submitted: noratheexplora
+// improves: 00476280
+
+// submitted: ploppable-llama; model claude-opus-5-5
 // improves: 00476280

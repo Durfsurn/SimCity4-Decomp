@@ -89,8 +89,9 @@ bool cSC4AutomataManager::TranslateDispatchLocation(const DispatchLocation* loc,
         V3 d = b - a;
         float k = g_frac507 * 0.5f;
         V3 dk = d * k;
-        V3 m = a + dk;
-        *out = m;
+        out->x = a.x + dk.x;
+        out->y = a.y + dk.y;
+        out->z = a.z + dk.z;
         out->y = terrain->GetAltitude(out->x, out->z);
         break;
     }
@@ -102,4 +103,6 @@ bool cSC4AutomataManager::TranslateDispatchLocation(const DispatchLocation* loc,
 #pragma code_seg()
 // submitted: noratheexplora
 // fixes-bug: cSC4AutomataManager::TranslateDispatchLocation rewritten: best draft reads uninitialised EBP/ESI/EDI (unaff_*) for the terrain object and the midpoint, calls slot 97 with no args in case 3 and drops the second cell lookup; now 4-case switch with one bool result, midpoint a + (b-a)*(k*0.5f) then terrain altitude
+// improves: 00507120
+// submitted: ploppable-llama; model claude-opus-5-5
 // improves: 00507120

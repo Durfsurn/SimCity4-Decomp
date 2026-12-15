@@ -24115,3 +24115,5 @@ dec/sub12142312_009B4ECC_mu.cpp
 dec/sub12142312_009B5FB1_mu.cpp
 dec/sub12142312_009BF3E0_mu.cpp
 dec/sub12142312_009D4C69_mu.cpp
+dec/sub12142335_004E8EA0_mu.cpp
+dec/sub12142335_0061DB00_mu.cpp
